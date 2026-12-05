@@ -1,5 +1,5 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "scope": "editorial relevance, not political viewpoint or factual verification",
   "positive": [
     "跨国贸易与区域组织",
@@ -8,18 +8,30 @@
     "全国社会经济指标",
     "选举与议席变化",
     "跨国军事装备采购",
-    "公共卫生新趋势"
+    "公共卫生新趋势",
+    "战略相关军事巡航与监测",
+    "国际安全政策及官方立场",
+    "重要国际论坛及高级外交访问",
+    "国际制裁与联盟协调",
+    "国家及区域组织预算",
+    "资本流动及财富税制",
+    "人口婚姻宗教等社会结构指标",
+    "军事事故及有信息增量的后续说法"
   ],
   "conditional": [
     "重大灾害",
-    "极端天气"
+    "极端天气",
+    "普通贸易技术监管",
+    "一般政府施政纲领",
+    "历史调查及遗骸发现"
   ],
   "default_exclude": [
     "普通行政调整",
     "一般国内行业监管",
     "普通地方商业投资",
     "地方治安交通救援",
-    "娱乐体育"
+    "娱乐体育",
+    "普通教育测评变化"
   ],
   "exceptions": "重大制度变化、战略产业投资、重大公共安全事件仍需审核；不得根据政治立场筛选；保留各洲覆盖，真实性独立门控。",
   "samples": [
@@ -142,6 +154,122 @@
       "title": "三人在车辆涉水事故后获救",
       "label": "不收录",
       "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E01",
+      "title": "英法联合约40个国家加强对俄罗斯影子船队的制裁",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E02",
+      "title": "欧盟讨论2028—2034年约1.78万亿欧元预算",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E03",
+      "title": "德国国防部长反对重新谈判欧洲安全框架",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E04",
+      "title": "英国支持北约加强乌克兰邻国防空合作",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E05",
+      "title": "法国和意大利推动欧盟强制进口商品原产地标识",
+      "label": "重大时才收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E06",
+      "title": "德国联邦与各州政府加强无人机防御合作",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E07",
+      "title": "英国财政大臣据报排除本届议会期间实施富人离境税",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E08",
+      "title": "塞尔维亚执政党宣布抵制总统选举",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E09",
+      "title": "瑞典首相公布政府施政纲领",
+      "label": "重大时才收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E10",
+      "title": "波兰非天主教婚姻占比超过半数",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E11",
+      "title": "德国学生教育测评成绩近年来再次下降",
+      "label": "不收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "E12",
+      "title": "爱尔兰在图阿姆发现另外21名儿童的遗骸",
+      "label": "重大时才收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "A01",
+      "title": "中国东部战区宣布在东海进行战备警巡",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "A02",
+      "title": "日本防卫省通报中国军机在西南诸岛附近活动",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "A03",
+      "title": "中日围绕钓鱼岛及其附属岛屿附近海警活动出现争议",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "A04",
+      "title": "卡塔尔举办多哈论坛",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "A05",
+      "title": "巴基斯坦副总理兼外长赴卡塔尔参加多哈论坛",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "A06",
+      "title": "美军战机在霍尔木兹海峡附近坠毁",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
+    },
+    {
+      "id": "A07",
+      "title": "伊朗方面提出美军战机因友军误击坠毁的说法",
+      "label": "收录",
+      "verification": "not independently rechecked; preference label only"
     }
-  ]
+  ],
+  "event_updates": "同一事件合并展示，保留各方有信息增量的说法，注明归属与不确定性；不因偏好降低核验标准。",
+  "calibration": "39 labels, 23 include, 5 conditional, 11 exclude; sample selection bias, no geographic preference inference."
 }

@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - '.github/workflows/collector-pilot.yml'
+      - 'registry/**'
+      - 'pipeline/**'
 permissions:
   contents: read
 jobs:

@@ -3,6 +3,7 @@ from pathlib import Path
 from email.utils import parsedate_to_datetime
 from html import unescape
 import re
+import feedparser
 
 def parse_date(s):
     if not s: return None
@@ -22,16 +23,13 @@ def collect(s):
     try:
         req=urllib.request.Request(s['url'],headers={'User-Agent':'GlobalAffairsPilot/0.1'})
         with urllib.request.urlopen(req,timeout=15) as response:
-            root=ET.fromstring(response.read(3000000))
+            raw=response.read(3000000)
+        feed=feedparser.parse(raw)
         items=[]
-        for e in root.findall('.//item')+root.findall('.//{*}entry'):
-            title=e.findtext('title') or e.findtext('{*}title')
-            link=e.findtext('link')
-            if not link:
-                node=e.find('{*}link')
-                link=node.get('href') if node is not None else None
+        for e in feed.entries:
+            title=e.get('title'); link=e.get('link')
             if title and link and link.startswith(('https://','http://')):
-                items.append({'id':hashlib.sha256(link.encode()).hexdigest(),'title':title,'url':link,'source_id':s['id'],'region':s['region'],'published':e.findtext('pubDate') or e.findtext('{*}published') or e.findtext('{*}updated') or e.findtext('{*}date'),'summary':clean(e.findtext('description') or e.findtext('{*}summary') or e.findtext('{*}description'))})
+                items.append({'id':hashlib.sha256(link.encode()).hexdigest(),'title':clean(title),'url':link,'source_id':s['id'],'region':s['region'],'published':e.get('published') or e.get('updated'),'summary':clean(e.get('summary'))})
         return {'id':s['id'],'status':'ok' if items else 'empty','items':items[:30]}
     except Exception as e: return {'id':s['id'],'status':'error','error':str(e),'items':[]}
 def main():

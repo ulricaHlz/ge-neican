@@ -16,12 +16,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: pip install 'feedparser>=6,<7' 'trafilatura>=2,<3'
       - run: python -m py_compile pipeline/collector.py
       - run: python pipeline/collector.py
       - run: python -m py_compile pipeline/event_cluster.py
       - run: python pipeline/event_cluster.py
-      - run: pip install 'trafilatura>=2,<3'
       - run: python pipeline/extractor.py
+      - run: python pipeline/review_queue.py
       - uses: actions/upload-artifact@v4
         with:
           name: pilot-results

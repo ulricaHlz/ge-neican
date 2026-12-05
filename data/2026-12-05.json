@@ -941,7 +941,14 @@
       "immediate_score": 85,
       "longitudinal_score": 85,
       "related_events": [],
-      "event_relations": [],
+      "event_relations": [
+        {
+          "date": "2026-11-29",
+          "type": "earlier_observation_same_vessel",
+          "causal": false,
+          "source": "https://www.cna.com.tw/news/aopl/202612050198.aspx"
+        }
+      ],
       "importance_history": [
         {
           "at": "2026-12-06T03:58:33+08:00",
@@ -994,6 +1001,37 @@
           "kind": "initial",
           "note": "补录实际事件日期及来源报道日期"
         }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-29",
+          "text": "菲方海警公开关注中国科研船活动；该日期为中央社12月5日报道回溯的早期节点。",
+          "status": "菲方说法",
+          "sources": [
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612050198.aspx",
+              "type": "国家通讯社及官媒"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "text": "双方海警发布各自对峙情况的说明，中方确认采取水炮措施。",
+          "status": "双方声明",
+          "sources": [
+            {
+              "name": "中国海警（国防部转载）",
+              "url": "https://www.mod.gov.cn/gfbw/qwfb/yw_214049/16504059.html",
+              "type": "政府原始资料"
+            },
+            {
+              "name": "Manila Bulletin（引菲律宾海警）",
+              "url": "https://mb.com.ph/2026/12/05/china-defends-water-cannon-use-accuses-philippines-of-threatening-its-research-vessel",
+              "type": "国家及地区非官方媒体"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1005,7 +1043,7 @@
         "布干维尔"
       ],
       "title": "巴新议会未批准布干维尔独立公投结果，总理提出15年过渡路径",
-      "facts": "巴新总理办公室12月4日新闻稿称，议会对批准2019年布干维尔公投结果的动议以25票赞成、81票反对表决，未达到89票门槛。总理提出为期15年的自治、经济发展及宪法磋商安排。当地媒体引述议员对表决门槛的合宪性提出质疑。",
+      "facts": "巴新总理办公室12月4日新闻稿称，议会对批准2019年布干维尔公投结果的动议以25票赞成、81票反对表决，未达到89票门槛。总理提出为期15年的自治、经济发展及宪法磋商安排。当地媒体引述议员对表决门槛的合宪性提出质疑。 总理办公室同日另一份演讲稿却称门槛已经达到，与上述具体票数及当地报道冲突，议会正式记录仍需核实。",
       "background": "2019年布干维尔公投支持独立比例为97.7%，公投后的政治地位仍需法定程序处理。",
       "impact": "表决结果及后续磋商关系到巴新与布干维尔的政治安排。",
       "uncertainty": "同日总理办公室另一份演讲文本称门槛已经达到，与新闻稿及议员所述票数冲突。以有具体票数并获当地报道支持的新闻稿为当前记录，仍需议会正式记录核实；15年安排是提案。",
@@ -1032,7 +1070,7 @@
           "reason": "本轮按重要性及长期关联价值分层"
         }
       ],
-      "verification_status": "多来源核对，具体声明按归属记录",
+      "verification_status": "官方文本存在冲突；当地媒体支持新闻稿票数，待正式议会记录",
       "display_level": "A",
       "discovery_channel": "定向国家、地区及原始资料检索",
       "primary_source": {
@@ -1418,7 +1456,7 @@
         "name": "Belga（BX1转载）",
         "url": "https://bx1.be/categories/news/crise-gouvernementale-les-partenaires-de-la-coalition-convies-par-bart-de-wever-lundi-a-14h00/"
       },
-      "source_type": "国家通讯社及官媒",
+      "source_type": "国家及地区非官方媒体",
       "original_publisher": "Belga",
       "syndication_of": "Belga",
       "verification_sources": [
@@ -1432,7 +1470,7 @@
         {
           "name": "Belga（BX1转载）",
           "url": "https://bx1.be/categories/news/crise-gouvernementale-les-partenaires-de-la-coalition-convies-par-bart-de-wever-lundi-a-14h00/",
-          "type": "国家通讯社及官媒"
+          "type": "国家及地区非官方媒体"
         },
         {
           "name": "TVL",

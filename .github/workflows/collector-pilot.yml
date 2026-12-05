@@ -20,6 +20,8 @@ jobs:
       - run: python pipeline/collector.py
       - run: python -m py_compile pipeline/event_cluster.py
       - run: python pipeline/event_cluster.py
+      - run: pip install 'trafilatura>=2,<3'
+      - run: python pipeline/extractor.py
       - uses: actions/upload-artifact@v4
         with:
           name: pilot-results

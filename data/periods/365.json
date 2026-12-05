@@ -77,6 +77,75 @@
           "value": "4.7%"
         }
       ]
+    },
+    {
+      "event_id": "us-payroll-revisions-365",
+      "region": "美洲",
+      "category": "经济",
+      "time": "2026-12-04",
+      "title": "美国就业数据的连续修订与劳动力市场变化",
+      "facts": "9月就业估计先上修后下修，说明实时统计存在不确定性。11月就业净减少6000人，失业率为4.0%。不能仅凭单月变化认定经济衰退。",
+      "timeline": [
+        {
+          "date": "2026-10-02",
+          "title": "9月就业初值",
+          "text": "9月新增2.9万人。",
+          "status": "初值，已被修订",
+          "sources": [
+            {
+              "name": "BLS 10月2日发布",
+              "url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+              "type": "官方"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "title": "第一次修订及10月初值",
+          "text": "9月上修至6万人，10月初值16.5万人。",
+          "status": "历史版本，已被修订",
+          "sources": [
+            {
+              "name": "BLS 11月6日发布",
+              "url": "https://www.bls.gov/news.release/empsit.htm",
+              "type": "官方"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "title": "最新修订",
+          "text": "9月与10月分别为0.3万及14.4万人，合计较上次下修7.8万人；11月减少0.6万人。",
+          "status": "最新公布值，仍可能修订",
+          "sources": [
+            {
+              "name": "BLS 12月4日存档",
+              "url": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf",
+              "type": "官方"
+            }
+          ]
+        }
+      ],
+      "current_status": "截至12月4日的最新统计，非最终年度值",
+      "analysis_basis": "对比三次官方发布；早期数值仅作为历史版本，不计入最新统计。",
+      "coverage_note": "单一国家的就业事件链，不代表全球或全年经济格局。",
+      "sources": [
+        {
+          "name": "BLS 10月2日发布",
+          "url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+          "type": "官方"
+        },
+        {
+          "name": "BLS 11月6日发布",
+          "url": "https://www.bls.gov/news.release/empsit.htm",
+          "type": "官方"
+        },
+        {
+          "name": "BLS 12月4日存档",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf",
+          "type": "官方"
+        }
+      ]
     }
   ]
 }

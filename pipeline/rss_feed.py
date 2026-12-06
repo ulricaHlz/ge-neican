@@ -8,8 +8,10 @@ from urllib.parse import quote
 import xml.etree.ElementTree as ET
 try:
     from .news_history import render_history, news_filename
+    from .feed_content import paragraphs, render_supplements
 except ImportError:
     from news_history import render_history, news_filename
+    from feed_content import paragraphs, render_supplements
 
 BASE = "https://ulricahlz.github.io/ge-neican/"
 ATOM = "http://www.w3.org/2005/Atom"
@@ -101,13 +103,11 @@ def build_feed(data_root, feed_path="feed.xml"):
         ET.SubElement(item, "link").text = BASE if event.get("category") == "订阅服务" else BASE + "news/" + news_filename(event["event_id"])
         ET.SubElement(item, "guid", isPermaLink="false").text = "ge-neican:" + event["event_id"]
         ET.SubElement(item, "pubDate").text = format_datetime(event_date(event).astimezone(timezone.utc), usegmt=True)
-        facts = event.get("facts") or ""
-        paragraphs = facts if isinstance(facts, list) else [facts]
         body = []
-        for paragraph in paragraphs:
-            text = paragraph if isinstance(paragraph, str) else paragraph.get("text", "")
-            if text:
-                body.append("<p>" + escape(text).replace("\n", "<br />") + "</p>")
+        if event.get('current_status'):
+            body.append(paragraphs(event['current_status'], '当前状态'))
+        body.append(paragraphs(event.get('facts') or ''))
+        body.append(render_supplements(event))
         body.append(render_history(event))
         sources = []
         for source in event.get("sources", []):

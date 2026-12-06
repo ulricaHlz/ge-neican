@@ -13,8 +13,10 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 try:
     from .rss_feed import BASE, ATOM, event_date, region_title, isolate_feed
+    from .feed_content import paragraphs, render_supplements
 except ImportError:
     from rss_feed import BASE, ATOM, event_date, region_title, isolate_feed
+    from feed_content import paragraphs, render_supplements
 
 LOCAL = timezone(timedelta(hours=8))
 KINDS = {'weekly': '周报', 'monthly': '月报', 'yearly': '年报'}
@@ -208,10 +210,8 @@ def topic_body(report, event):
               escape(' ｜ '.join(meta)) + '</small></p>']
     if event.get('current_status'):
         result.append('<p style="' + paragraph + '">当前状态：' + escape(str(event['current_status'])) + '</p>')
-    facts = event.get('facts') or []
-    for fact in facts if isinstance(facts, list) else [facts]:
-        text = fact if isinstance(fact, str) else fact.get('text', '')
-        result.append('<p style="' + paragraph + '">' + escape(text).replace('\n', '<br />') + '</p>')
+    result.append(paragraphs(event.get('facts') or ''))
+    result.append(render_supplements(event))
     if event.get('timeline'):
         result.append('<div class="timeline" style="border-left:2px solid #888;margin:16px 0 16px 6px;padding-left:18px">')
         for node in sorted(event['timeline'], key=lambda n: n.get('date', '')):

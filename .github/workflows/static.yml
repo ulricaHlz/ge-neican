@@ -8,13 +8,13 @@ on:
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
-  # Calendar-edition maintenance; separate from the existing chat monitor.
+  # Refresh published topic feeds; separate from the existing chat monitor.
   schedule:
     - cron: '15 0,4,8,12,16,20 * * *'
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -37,18 +37,9 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Validate and refresh calendar editions
+      - name: Validate topic subscriptions
         run: |
           python -B -m unittest discover -s tests
-          git pull --ff-only origin main
-          python -B pipeline/digest_feed.py
-          git add data/digests
-          if ! git diff --cached --quiet; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Refresh public calendar news editions'
-            git push origin HEAD:main
-          fi
           echo "SITE_REVISION=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Setup Pages
         uses: actions/configure-pages@v5

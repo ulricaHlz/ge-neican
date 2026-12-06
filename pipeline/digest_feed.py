@@ -176,12 +176,95 @@ def build_opml(include_latest=True):
     return ET.tostring(root, encoding='utf-8', xml_declaration=True)
 
 
+def topic_filename(kind, identity):
+    return f'topic-{kind}-{sha256(identity.encode()).hexdigest()[:20]}.html'
+
+
+def topic_date(event):
+    updates = list(event.get('updates', [])) + [
+        {'kind': 'substantive_update', 'at': node.get('date')}
+        for node in event.get('timeline', [])]
+    return event_date({**event, 'updates': updates})
+
+
+def source_links(sources):
+    return ' · '.join(
+        f'<a href="{escape(s["url"], quote=True)}">{escape(s.get("name") or "原始来源")}</a>'
+        for s in sources if s.get('url', '').startswith('https://'))
+
+
+def topic_body(report, event):
+    result = []
+    facts = event.get('facts') or []
+    for fact in facts if isinstance(facts, list) else [facts]:
+        text = fact if isinstance(fact, str) else fact.get('text', '')
+        result.append('<p>' + escape(text).replace('\n', '<br>') + '</p>')
+    result.append('<p>观察区间：' + escape(report['from']) + ' 至 ' + escape(report['to']) + '</p>')
+    if event.get('region') or event.get('category'):
+        result.append('<p>' + escape(' · '.join(str(event[k]) for k in ('region', 'category') if event.get(k))) + '</p>')
+    if event.get('timeline'):
+        result.append('<h2>事件进展</h2>')
+        for node in sorted(event['timeline'], key=lambda n: n.get('date', '')):
+            result.append('<h3>' + escape(' · '.join(str(node[k]) for k in ('date', 'title') if node.get(k))) + '</h3>')
+            result.append('<p>' + escape(str(node.get('text', ''))) + '</p>')
+            links = source_links(node.get('sources', []))
+            if links:
+                result.append('<p>节点来源：' + links + '</p>')
+    for key, label in [('current_status', '当前状态'), ('analysis_basis', '分析依据'),
+                       ('coverage_note', '证据范围')]:
+        if event.get(key):
+            result.append('<p><strong>' + label + '：</strong>' + escape(str(event[key])) + '</p>')
+    if report.get('coverage'):
+        result.append('<p>' + escape(report['coverage']) + '</p>')
+    links = source_links(event.get('sources', []))
+    if links:
+        result.append('<p>来源：' + links + '</p>')
+    return ''.join(result)
+
+
+def build_topic_feed(report, kind):
+    if report.get('mode') != 'reviewed':
+        raise ValueError('Topic RSS requires a reviewed period report')
+    root = ET.Element('rss', version='2.0')
+    channel = ET.SubElement(root, 'channel')
+    for tag, text in {'title': '阁《内部参考》·' + KINDS[kind], 'link': BASE,
+                      'description': '与网站滚动专题同步；每条为一个事件或专题，持续更新进展。',
+                      'language': 'zh-CN'}.items():
+        ET.SubElement(channel, tag).text = text
+    ET.SubElement(channel, f'{{{ATOM}}}link', href=BASE + f'feed-{kind}.xml', rel='self', type='application/rss+xml')
+    events = {}
+    for event in report['items']:
+        if event.get('display_level') in {'C', 'exclude'}:
+            continue
+        if not event.get('event_id'):
+            raise ValueError('Topic RSS requires a stable event ID')
+        events[event['event_id']] = event
+    selected = sorted(events.values(), key=lambda e: (topic_date(e), e['event_id']), reverse=True)
+    for event in selected:
+        item = ET.SubElement(channel, 'item')
+        ET.SubElement(item, 'title').text = event['title']
+        ET.SubElement(item, 'link').text = BASE + 'reports/' + topic_filename(kind, event['event_id'])
+        ET.SubElement(item, 'guid', isPermaLink='false').text = f'ge-neican:topic:{kind}:' + event['event_id']
+        ET.SubElement(item, 'pubDate').text = format_datetime(topic_date(event).astimezone(timezone.utc), usegmt=True)
+        ET.SubElement(item, 'description').text = topic_body(report, event)
+        if event.get('category'):
+            ET.SubElement(item, 'category').text = event['category']
+    if selected:
+        ET.SubElement(channel, 'lastBuildDate').text = format_datetime(topic_date(selected[0]).astimezone(timezone.utc), usegmt=True)
+    return ET.tostring(root, encoding='utf-8', xml_declaration=True)
+
+
 def stage_subscriptions(data_root, destination):
     reports = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((data_root / 'digests').glob('*.json'))]
     (destination / 'reports').mkdir(exist_ok=True)
     links = []
-    for kind, name in KINDS.items():
-        (destination / f'feed-{kind}.xml').write_bytes(build_digest_feed(reports, kind))
+    for (kind, name), days in zip(KINDS.items(), (7, 30, 365)):
+        report = json.loads((data_root / 'periods' / f'{days}.json').read_text(encoding='utf-8'))
+        (destination / f'feed-{kind}.xml').write_bytes(build_topic_feed(report, kind))
+        for event in report['items']:
+            if event.get('display_level') not in {'C', 'exclude'}:
+                (destination / 'reports' / topic_filename(kind, event['event_id'])).write_text(
+                    page(event['title'], topic_body(report, event)), encoding='utf-8')
         links.append(f'<li><a href="feed-{kind}.xml">{name}订阅链接</a></li>')
     for report in reports:
         (destination / 'reports' / (report['id'] + '.html')).write_text(render_report(report), encoding='utf-8')
@@ -204,10 +287,12 @@ def stage_subscriptions(data_root, destination):
         '已有最新形势订阅时，只需添加周报、月报、年报三个地址，避免与 feed-mobile.xml 重复订阅。'
         '长按订阅 → Get Info → Notify About New Articles 可开启通知。</p>'
         '<ul><li><a href="feed.xml">最新形势订阅链接</a></li>' + ''.join(links) + '</ul>'
-        '<p>周报按北京时间周一至周日，月报按自然月，年报按自然年。当前期持续更新，同一期身份固定；'
-        '跨期后独立发送一次“本期汇总”。系统每四小时检查一次，期末通知预计在新期间首日北京时间 08:15 的检查中生成，实际运行及手机接收可能延迟。'
-        '已读正文是否刷新取决于阅读器，可点击文章标题打开最新网页。网页原有七天、三十天、一年滚动专题继续保留。</p>'
-        '<h2>已生成的新闻汇编</h2><ul>' + archive + '</ul>'), encoding='utf-8')
+        '<p>周报、月报、年报与网站的七天、三十天、一年滚动专题同步。每条是一个事件或专题，'
+        '点开可查看事实、时间线、当前状态和原始来源，不再把整期汇编作为订阅条目。'
+        '同一专题保持固定身份持续更新，新专题在阅读器获取后可触发提醒；旧专题修改是否提醒取决于阅读器。'
+        '程序每四小时检查；内容仍需来源核验，不会自动编造新的专题判断。</p>'
+        '<p>旧的测试通知或整期汇编可能仍保留在阅读器本地。阅读后消失时，可点右上角筛选按钮关闭隐藏已读。</p>'
+        '<h2>早期已生成的新闻汇编存档（不再作为 RSS 条目）</h2><ul>' + archive + '</ul>'), encoding='utf-8')
 
 
 if __name__ == '__main__':

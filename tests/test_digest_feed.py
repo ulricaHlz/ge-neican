@@ -14,6 +14,10 @@ class DigestTests(unittest.TestCase):
         with TemporaryDirectory() as directory:
             root = Path(directory)
             (root / 'digests').mkdir()
+            (root / 'periods').mkdir()
+            for days in (7, 30, 365):
+                (root / 'periods' / f'{days}.json').write_text(json.dumps({
+                    'mode': 'reviewed', 'from': '2026-12-01', 'to': '2026-12-06', 'items': []}))
             target = root / 'site'
             target.mkdir()
             stage_subscriptions(root, target)

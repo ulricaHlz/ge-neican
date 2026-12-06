@@ -12,7 +12,7 @@ SOURCE_TYPES = {
     "public_media",
     "state_media",
 }
-COLLECTION_METHODS = {"manual", "rss"}
+COLLECTION_METHODS = {"manual", "rss", "html"}
 STATUSES = {"active", "disabled", "pending_validation"}
 COUNTRY_CODE = re.compile(r"^(?:[A-Z]{2}|GLOBAL|AFRICA|ASIA)$")
 LANGUAGE_TAG = re.compile(r"^[a-z]{2,3}(?:-[A-Z]{2})?$")
@@ -54,6 +54,8 @@ def validate_sources(sources):
         method = source.get("method")
         if method and method not in COLLECTION_METHODS:
             errors.append(f"{source_id}: unsupported collection method {method}")
+        if method == "html" and not source.get("link_pattern"):
+            errors.append(f"{source_id}: HTML monitoring requires a link_pattern")
         status = source.get("status")
         if status and status not in STATUSES:
             errors.append(f"{source_id}: unsupported status {status}")

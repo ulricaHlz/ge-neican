@@ -2,7 +2,10 @@
 import json, argparse, datetime, os, tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
-from editorial_scoring import classify_scores
+try:
+    from .editorial_scoring import classify_scores
+except ImportError:
+    from editorial_scoring import classify_scores
 ROOT=Path(__file__).resolve().parents[1]
 REGIONS={'亚洲','欧洲','美洲','非洲','大洋洲'}
 def validate(n):

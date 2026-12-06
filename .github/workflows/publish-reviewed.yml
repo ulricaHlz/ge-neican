@@ -1,0 +1,46 @@
+name: Publish reviewed news
+on:
+  push:
+    branches: [main]
+    paths: ['data/reviewed/**.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: publish-reviewed-news
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate approvals and materialize public archives
+        run: |
+          python -B -m unittest discover -s tests
+          git pull --ff-only origin main
+          python -B pipeline/reviewed_publish.py --apply
+          python -B pipeline/stage_pages.py "$RUNNER_TEMP/reviewed-site-check" "$(git rev-parse HEAD)"
+      - name: Commit reviewed records only
+        run: |
+          git add -- data
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Publish explicitly reviewed news records'
+            git push origin HEAD:main
+          fi
+          echo "PUBLISHED_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Trigger Pages even for a bot-authored commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run static.yml --ref main
+          printf '## Reviewed news stored\n\nCommit: `%s`. Pages deployment dispatched; deployment success must be checked separately.\n' "$PUBLISHED_SHA" >> "$GITHUB_STEP_SUMMARY"

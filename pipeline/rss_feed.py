@@ -45,7 +45,7 @@ def region_title(event):
 
 
 def event_date(event):
-    values = [event.get("reported_at"), event.get("event_time"), event.get("time")]
+    values = [event.get("published_at"), event.get("reported_at"), event.get("event_time"), event.get("time")]
     values.extend(update.get("at") or update.get("date") for update in event.get("updates", [])
                   if update.get("kind") in {"substantive_update", "claim_revision"})
     dates = []

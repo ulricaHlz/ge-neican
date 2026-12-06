@@ -251,5 +251,40 @@
     "type": "public_media",
     "method": "rss",
     "status": "pending_validation"
+  },
+  {
+    "id": "AJ_EN", "region": "亚洲", "countries": ["QA"], "languages": ["en"],
+    "name": "Al Jazeera English", "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "type": "public_media", "method": "rss", "status": "pending_validation", "monitor_lane": "urgent"
+  },
+  {
+    "id": "YNET_EN", "region": "亚洲", "countries": ["IL"], "languages": ["en"],
+    "name": "Ynetnews", "url": "https://www.ynetnews.com/Integration/StoryRss3089.xml",
+    "type": "media", "method": "rss", "status": "pending_validation", "monitor_lane": "urgent"
+  },
+  {
+    "id": "IL_PMO", "region": "亚洲", "countries": ["IL"], "languages": ["he"],
+    "name": "以色列总理办公室发布索引",
+    "url": "https://www.gov.il/he/departments/prime_ministers_office/govil-landing-page?DisplayMode=Search",
+    "type": "government", "method": "html", "status": "pending_validation", "monitor_lane": "urgent",
+    "link_pattern": "^https://www\\.gov\\.il/he/pages/"
+  },
+  {
+    "id": "JP_MOFA", "region": "亚洲", "countries": ["JP"], "languages": ["en"],
+    "name": "日本外务省发布索引", "url": "https://www.mofa.go.jp/press/release/",
+    "type": "government", "method": "html", "status": "pending_validation", "monitor_lane": "routine",
+    "link_pattern": "^https://www\\.mofa\\.go\\.jp/(?:press/release/pressite_|a_o/ocn/.*pageite_).*\\.html$"
+  },
+  {
+    "id": "AU_FM", "region": "大洋洲", "countries": ["AU"], "languages": ["en"],
+    "name": "澳大利亚外交部长发布", "url": "https://www.foreignminister.gov.au/rss.xml",
+    "type": "government", "method": "rss", "status": "pending_validation", "monitor_lane": "urgent"
+  },
+  {
+    "id": "YNET_INDEX", "region": "亚洲", "countries": ["IL"], "languages": ["en"],
+    "name": "Ynetnews 新闻首页", "url": "https://www.ynetnews.com/",
+    "type": "media", "method": "html", "status": "pending_validation", "monitor_lane": "urgent",
+    "link_pattern": "^https://www\\.ynetnews\\.com/article/[A-Za-z0-9_-]+$",
+    "exclude_titles": ["Contact us", "Accessibility Statement", "Terms of Use", "Privacy Policy"]
   }
 ]

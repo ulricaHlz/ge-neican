@@ -1,0 +1,70 @@
+name: News source discovery
+on:
+  schedule:
+    - cron: '7 0,4,8,12,16,20 * * *'
+  workflow_dispatch:
+    inputs:
+      lane:
+        description: Source group
+        type: choice
+        options: [all, urgent, routine]
+        default: all
+  push:
+    branches: [main]
+    paths: ['pipeline/news_monitor.py', 'registry/sources.json', '.github/workflows/news-monitor.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: news-source-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: ${{ fromJSON(inputs.lane == 'urgent' && '["urgent"]' || inputs.lane == 'routine' && '["routine"]' || '["urgent","routine"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore last observed candidate metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LANE: ${{ matrix.lane }}
+        run: |
+          artifact_id=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/artifacts" -f name="news-monitor-$LANE" -f per_page=1 --jq '.artifacts[0].id // empty')
+          if [ -n "$artifact_id" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact_id/zip" > previous.zip
+            unzip -p previous.zip candidates.json > previous-candidates.json
+          fi
+      - name: Collect public source metadata without model calls
+        env:
+          LANE: ${{ matrix.lane }}
+        run: python -B pipeline/news_monitor.py --lane "$LANE" --previous previous-candidates.json
+      - name: Retain candidates and explicit source failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-monitor-${{ matrix.lane }}
+          path: monitoring-output/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Record the result separately from publication
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          path = Path('monitoring-output/health.json')
+          if path.exists():
+              r = json.loads(path.read_text())
+              print(f"## {r['lane']} discovery\n")
+              print(f"Observed: {r['observed']}; new candidate URLs: {r['new_candidates']}; verified: 0; published: 0; model calls: 0.\n")
+              print('|Source|Status|Items|\n|---|---|---|')
+              for s in r['health']:
+                  print(f"|{s['source_id']}|{s['status']}|{s.get('count', 0)}|")
+          PY

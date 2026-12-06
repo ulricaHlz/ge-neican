@@ -6,8 +6,23 @@
 
 1. 读取最新 main、registry/editorial_preferences.json、registry/sources.json、已入库公开/储备事件和最新 News source discovery 产物。无法访问产物时，从已登记一手来源、本地语言媒体及原始网页直接检索补核，记录产物读取失败。优先检查与既有重大事件有关的新增节点和覆盖不足地区，不因数量目标放宽事实门槛。
 2. 合并同一具体行动/事件，识别转载与共同原始信息来源。选出有明确实质变化、跨国或全国性影响、持续观察价值的线索。只打开需要核验的资料，不对整批候选重复生成长稿。涉及死亡、军事战果、指控、选举结果、政策生效等，不能以两家媒体共同转述同一方的说法当作独立确认。
-3. 自动编辑只将确认可发布的事件写入 data/reviewed/新的唯一文件名。拿不准、原文打不开、日期或数字矛盾、价值不足等写入 data/editorial-runs/本轮记录，保留原因及可复查链接，不放进待发布目录。没有合格事件就不造稿、不写空批准文件。记录该轮实际检查、入选、暂缓、拒绝和失败数量。
-4. 推送批准文件后，检查 Publish reviewed news 与 Pages，核对线上release.json、日档和RSS。成功写候选、提交批准文件、实际入库、部署成功分别记录。没有工具权限或发布失败就如实报告，不绕过验证脚本直接写公开日档。
+3. **先交接再扩充**：读完少量最有价值新闻的原始来源后，立即通过 GitHub create_file 在 main 创建 `data/editorial-inbox/YYYYMMDD-HHMM-唯一后缀.json`，使用下面的本轮记录格式。不要等所有地区、所有候选核完才写第一份文件；不要只在聊天中列出已核验新闻。后续可用新的唯一文件追加另一小批。没有合格条目也必须写带真实暂缓原因的记录。文件内容是UTF-8文本，由GitHub工具编码，不能自己再做base64。不要调用本地路径或依赖云任务不存在的终端。
+4. 交接文件会自动触发 Publish reviewed news。程序逐条复用原核验门禁，合格项生成data/reviewed批准文件并入库；不合格项转为暂缓，保留具体报错，不阻塞其他合格新闻。`data/editorial-runs/同名文件`是程序产出的逐条处理结果，不能由模型伪造。已处理交接与批准不可改写，修订用新文件且保留事件ID/原日期。
+5. 核对交接提交、Publish reviewed news、publication回执、Pages及线上release.json/日档/RSS。不能因为网页工具打不开release.json就跳过交接；先保存编辑成果，再将无法独立核对部署列为验证失败。无写入权限则报告具体失败工具与错误，不声称入库成功、不绕过门禁直接改公开日档。
+
+## 本轮记录：唯一交接入口
+
+顶层字段：`run_id`、`reviewed_by`（明确为自动模型编辑）、带时区的真实`reviewed_at`、`approved`、`held`、`rejected`、`coverage_notes`。三个列表即使空也必须存在。approved中的每条事件使用下文批准items的完整字段，尤其editorial_review/source_checks；不要再套items或decision。held/rejected每条包含`lead_id`、`title`、`reason`（真实且具体）、`sources`（实际拿到的链接，未取得可为空，不能造链接）。
+
+最小的**暂缓记录格式示例（不是新闻，不要直接提交示例）**：
+
+```json
+{"run_id":"实际轮次唯一ID","reviewed_by":"自动模型编辑","reviewed_at":"实际ISO时间含时区","approved":[],"held":[{"lead_id":"实际线索ID","title":"实际线索标题","reason":"具体未解决事项或原文读取错误","sources":[]}],"rejected":[],"coverage_notes":"本轮实际检查范围，不冒充全面覆盖"}
+```
+
+GitHub工具调用：repository_full_name=`ulricaHlz/ge-neican`，branch=`main`，path=`data/editorial-inbox/唯一文件名.json`，message写实际轮次，content为完整JSON文本。若create_file出现已存在，换新文件名，不覆盖旧成果。成功返回commit SHA后检查该提交的push工作流。若模型没有工作流读取工具，至少确认文件及其程序回执；不能把“批准记录提交”说成“发布成功”。
+
+每轮必须有持久记录或者具体写入失败证据才可结束，聊天总结不代替交接。不允许为满足该要求伪造阅读、放松核验、复制以前的批准。大量低价值候选留待后续，不以全量研究耗尽发布机会。
 
 ## 自动批准文件字段
 

@@ -2,7 +2,7 @@ name: Publish reviewed news
 on:
   push:
     branches: [main]
-    paths: ['data/reviewed/**.json']
+    paths: ['data/reviewed/**.json', 'data/editorial-inbox/**.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,9 +26,10 @@ jobs:
         run: |
           python -B -m unittest discover -s tests
           git pull --ff-only origin main
+          python -B pipeline/editorial_intake.py --apply
           python -B pipeline/reviewed_publish.py --apply
           python -B pipeline/stage_pages.py "$RUNNER_TEMP/reviewed-site-check" "$(git rev-parse HEAD)"
-      - name: Commit reviewed records only
+      - name: Commit reviewed records and durable per-lead decisions
         run: |
           git add -- data
           if ! git diff --cached --quiet; then

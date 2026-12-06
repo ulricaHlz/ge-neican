@@ -54,3 +54,12 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Verify the live release, news archives and four RSS feeds
+        run: python -B pipeline/verify_live.py "$RUNNER_TEMP/ge-neican-pages" "$SITE_REVISION" --output "$RUNNER_TEMP/live-verification.json"
+      - name: Retain live acceptance evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-site-verification
+          path: ${{ runner.temp }}/live-verification.json
+          if-no-files-found: warn

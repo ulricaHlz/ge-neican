@@ -2,6 +2,7 @@
 import json, argparse, datetime, os, tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
+from editorial_scoring import classify_scores
 ROOT=Path(__file__).resolve().parents[1]
 REGIONS={'亚洲','欧洲','美洲','非洲','大洋洲'}
 def validate(n):
@@ -14,8 +15,15 @@ def validate(n):
     except Exception: errors.append('invalid date')
     if n.get('verification') not in ('A','B','C'): errors.append('unverified')
     if n.get('verification')=='C' and not n.get('uncertainty'): errors.append('attribution required')
-    score=n.get('importance_score')
-    if not isinstance(score,(int,float)) or not 60<=score<=100: errors.append('importance')
+    immediate=n.get('immediate_score');longitudinal=n.get('longitudinal_score')
+    if immediate is not None or longitudinal is not None:
+        try:
+            expected_level=classify_scores(immediate,longitudinal)
+            if n.get('display_level')!=expected_level:errors.append('display level does not match scores')
+        except ValueError:errors.append('importance')
+    else:
+        score=n.get('importance_score')
+        if not isinstance(score,(int,float)) or not 60<=score<=100: errors.append('importance')
     sources=n.get('sources',[])
     if not sources or any(urlsplit(s.get('url','')).scheme!='https' or urlsplit(s.get('url','')).path in ('','/') for s in sources): errors.append('specific source required')
     if n.get('verification') in ('A','B') and len({urlsplit(s.get('url','')).hostname for s in sources})<2: errors.append('independent evidence review required')

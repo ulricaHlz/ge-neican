@@ -12,9 +12,9 @@ import xml.etree.ElementTree as ET
 from zipfile import ZIP_DEFLATED, ZipFile
 
 try:
-    from .rss_feed import BASE, ATOM, event_date
+    from .rss_feed import BASE, ATOM, event_date, region_title
 except ImportError:
-    from rss_feed import BASE, ATOM, event_date
+    from rss_feed import BASE, ATOM, event_date, region_title
 
 LOCAL = timezone(timedelta(hours=8))
 KINDS = {'weekly': '周报', 'monthly': '月报', 'yearly': '年报'}
@@ -242,7 +242,7 @@ def build_topic_feed(report, kind):
     selected = sorted(events.values(), key=lambda e: (topic_date(e), e['event_id']), reverse=True)
     for event in selected:
         item = ET.SubElement(channel, 'item')
-        ET.SubElement(item, 'title').text = event['title']
+        ET.SubElement(item, 'title').text = region_title(event)
         ET.SubElement(item, 'link').text = BASE + 'reports/' + topic_filename(kind, event['event_id'])
         ET.SubElement(item, 'guid', isPermaLink='false').text = f'ge-neican:topic:{kind}:' + event['event_id']
         ET.SubElement(item, 'pubDate').text = format_datetime(topic_date(event).astimezone(timezone.utc), usegmt=True)

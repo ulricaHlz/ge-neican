@@ -12,6 +12,19 @@ ATOM = "http://www.w3.org/2005/Atom"
 ET.register_namespace("atom", ATOM)
 
 
+def region_title(event):
+    continents = {"亚洲", "欧洲", "美洲", "非洲", "大洋洲"}
+    regions = []
+    extra = event.get("regions", [])
+    extra = extra if isinstance(extra, list) else []
+    for region in [event.get("region"), *extra]:
+        if region in continents and region not in regions:
+            regions.append(region)
+    label = "【" + ("·".join(regions) if regions else "地区待核") + "】"
+    title = event["title"]
+    return title if title.startswith(label) else label + title
+
+
 def event_date(event):
     values = [event.get("reported_at"), event.get("event_time"), event.get("time")]
     values.extend(update.get("at") or update.get("date") for update in event.get("updates", [])
@@ -61,7 +74,7 @@ def build_feed(data_root, feed_path="feed.xml"):
     for event in selected:
         item = ET.SubElement(channel, "item")
         identity = quote(event["event_id"], safe="")
-        ET.SubElement(item, "title").text = event["title"]
+        ET.SubElement(item, "title").text = region_title(event)
         ET.SubElement(item, "link").text = BASE if event.get("category") == "订阅服务" else BASE + "#event-" + identity
         ET.SubElement(item, "guid", isPermaLink="false").text = "ge-neican:" + event["event_id"]
         ET.SubElement(item, "pubDate").text = format_datetime(event_date(event).astimezone(timezone.utc), usegmt=True)

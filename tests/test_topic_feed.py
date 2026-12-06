@@ -9,18 +9,18 @@ class TopicFeedTests(unittest.TestCase):
     def setUp(self):
         self.report = {'mode': 'reviewed', 'from': '2026-11-30', 'to': '2026-12-06',
                        'coverage': '仅覆盖已核验节点', 'items': [
-                           {'event_id': 'topic-a', 'title': 'An event & its progress', 'time': '2026-12-01',
+                           {'event_id': 'topic-a', 'title': 'An event & its progress', 'region': '欧洲', 'time': '2026-12-01',
                             'facts': 'Evidence <checked>', 'timeline': [
                                 {'date': '2026-12-03', 'title': 'New step', 'text': 'New evidence',
                                  'sources': [{'name': 'Official', 'url': 'https://example.com/news'}]}],
                             'current_status': 'Awaiting confirmation', 'coverage_note': 'Partial coverage'},
-                           {'event_id': 'topic-b', 'title': 'Another event', 'time': '2026-12-02', 'facts': 'Fact'},
+                           {'event_id': 'topic-b', 'title': 'Another event', 'region': '非洲', 'time': '2026-12-02', 'facts': 'Fact'},
                            {'event_id': 'private', 'title': 'Hidden', 'time': '2026-12-02', 'display_level': 'C'}]}
 
     def test_each_public_topic_is_its_own_item_with_stable_identity(self):
         xml = ET.fromstring(build_topic_feed(self.report, 'weekly'))
         items = xml.findall('channel/item')
-        self.assertEqual([x.findtext('title') for x in items], ['An event & its progress', 'Another event'])
+        self.assertEqual([x.findtext('title') for x in items], ['【欧洲】An event & its progress', '【非洲】Another event'])
         self.assertEqual(items[0].findtext('guid'), 'ge-neican:topic:weekly:topic-a')
         self.assertIn('03 Dec 2026', items[0].findtext('pubDate'))
         revised = copy.deepcopy(self.report)

@@ -4,16 +4,23 @@ from tempfile import TemporaryDirectory
 import unittest
 import xml.etree.ElementTree as ET
 
-from pipeline.rss_feed import build_feed
+from pipeline.rss_feed import build_feed, region_title
 
 
 class RssTests(unittest.TestCase):
+    def test_region_title_uses_existing_metadata_without_guessing(self):
+        self.assertEqual(region_title({'title': '新闻', 'region': '亚洲'}), '【亚洲】新闻')
+        self.assertEqual(region_title({'title': '新闻', 'region': '欧洲', 'regions': ['欧洲', '美洲']}),
+                         '【欧洲·美洲】新闻')
+        self.assertEqual(region_title({'title': '【非洲】新闻', 'region': '非洲'}), '【非洲】新闻')
+        self.assertEqual(region_title({'title': '新闻', 'region': '未知'}), '【地区待核】新闻')
+
     def test_public_deduplication_xml_escaping_and_stable_identity(self):
         with TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "index.json").write_text('["2026-12-06", "2026-12-05"]')
             for day, title in [("2026-12-06", "New <news> & update"), ("2026-12-05", "Old")]:
-                rows = [{"event_id": "one", "title": title, "time": day, "facts": "A & B",
+                rows = [{"event_id": "one", "title": title, "region": "亚洲", "time": day, "facts": "A & B",
                          "sources": [{"name": "Source <A>", "url": "https://example.com/news?a=1&b=2"},
                                      {"name": "Unsafe", "url": "javascript:alert(1)"}]},
                         {"event_id": "reserve", "title": "Hidden", "time": day, "display_level": "C"}]
@@ -21,7 +28,7 @@ class RssTests(unittest.TestCase):
             xml = ET.fromstring(build_feed(root))
             items = xml.findall("channel/item")
             self.assertEqual(len(items), 1)
-            self.assertEqual(items[0].findtext("title"), "New <news> & update")
+            self.assertEqual(items[0].findtext("title"), "【亚洲】New <news> & update")
             self.assertEqual(items[0].findtext("guid"), "ge-neican:one")
             self.assertIn("GMT", items[0].findtext("pubDate"))
             body = ET.fromstring("<div>" + items[0].findtext("description") + "</div>")

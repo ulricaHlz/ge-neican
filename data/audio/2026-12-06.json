@@ -6,7 +6,7 @@
   "coverage": {
     "episodes_visible_72h": 5,
     "episodes_visible_24h": 2,
-    "actual_transcripts": 11,
+    "actual_transcripts": 12,
     "publication_times_exact": true,
     "complete_feed_verified": false,
     "listing_episodes_discovered": 15,
@@ -146,9 +146,25 @@
       "published_at": "2026-11-28T16:02:09.787Z",
       "title": "1129|伊朗逼退美舰队、俄核潜艇入列、美空军云平台被黑、日篡改大屠杀史实、英生鲜锁进防盗盒、特朗普自曝深度刺探中国情报",
       "audio_url": "https://media.xyzcdn.net/69f28bdc1dc6a6d4d79670ad/lv8UzzorieYQgOOHkhQ2aEM4R1i2.m4a",
-      "status": "pending_audio_asr",
+      "status": "machine_transcript_unreviewed",
       "transcript_available": false,
-      "linked_event_ids": []
+      "transcript_storage": "ephemeral_ci_runner",
+      "linked_event_ids": ["20261126-fr-iter-seventh-sector-module"],
+      "acceptance_run": {
+        "completed_at": "2026-12-06T15:45:49+08:00",
+        "download": "completed",
+        "download_bytes": 13649107,
+        "duration_seconds": 843.1,
+        "transcription": "completed",
+        "device": "cpu",
+        "model": "faster-whisper small",
+        "language": "zh",
+        "segment_count": 302,
+        "last_segment_end_seconds": 839.76,
+        "run_url": "https://github.com/ulricaHlz/ge-neican/actions/runs/47624129880",
+        "workflow_result": "failure",
+        "lead_review": "转录步骤成功。自动线索检查在 650–703 秒窗口命中模块、安装和数量，项目名未命中。用节目 10:59 的章节说明定位，并用 ITER 官方公告核对事实。全文未留存，其他节目主张未纳入本次验收。"
+      }
     },
     {
       "episode_id": "6b09a94c8006ecbdc5fa6953",

@@ -10,11 +10,11 @@ import tempfile
 
 try:
     from .publisher import validate
-    from .news_history import validate_history
+    from .news_history import validate_history, validate_history_enrichment
     from .auto_editor import validate_automated_review
 except ImportError:
     from publisher import validate
-    from news_history import validate_history
+    from news_history import validate_history, validate_history_enrichment
     from auto_editor import validate_automated_review
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -72,7 +72,7 @@ def publish_directory(data_root, inputs, now, apply=False):
                 raise ValueError('Duplicate public event ID: ' + row['event_id'])
             identities[row['event_id']] = (day, row)
     receipts, changed_days, reviewed_ids = [], set(), set()
-    result = {'added': 0, 'updated': 0, 'skipped_bundles': 0, 'apply': apply, 'receipts': []}
+    result = {'added': 0, 'updated': 0, 'history_enriched': 0, 'skipped_bundles': 0, 'apply': apply, 'receipts': []}
     for path in sorted(inputs.glob('*.json')):
         raw = path.read_bytes()
         fingerprint, compatible_hashes = input_fingerprints(raw)
@@ -92,29 +92,34 @@ def publish_directory(data_root, inputs, now, apply=False):
         delay(reviewed_at, now)
         events = []
         for item in bundle['items']:
+            identity = item['event_id']
+            old_day, old = identities.get(identity, (None, None))
+            history_patch = item.get('change_kind') == 'history_enrichment' and 'history_review' in item
             candidate = {**item, 'reviewed_by': bundle['reviewed_by']}
-            errors = validate(candidate)
             local_review_date = aware(reviewed_at).astimezone(timezone(timedelta(hours=8))).date()
-            errors.extend(validate_history(item, local_review_date))
-            errors.extend(validate_automated_review(bundle, item))
-            if candidate.get('verification') not in {'A', 'B'}:
-                errors.append('only verified A/B evidence approvals may publish')
-            if candidate.get('display_level', 'B') not in {'A', 'B'}:
-                errors.append('reserve and excluded events cannot publish')
+            if history_patch:
+                errors = validate_history_enrichment(bundle, item, old, local_review_date)
+            else:
+                errors = validate(candidate)
+                errors.extend(validate_history(item, local_review_date))
+                errors.extend(validate_automated_review(bundle, item))
+                if candidate.get('verification') not in {'A', 'B'}:
+                    errors.append('only verified A/B evidence approvals may publish')
+                if candidate.get('display_level', 'B') not in {'A', 'B'}:
+                    errors.append('reserve and excluded events cannot publish')
             if errors:
                 raise ValueError(path.name + ': ' + '; '.join(errors))
-            identity = item['event_id']
             if identity in reviewed_ids:
                 raise ValueError('Same event appears in multiple unprocessed approvals')
             reviewed_ids.add(identity)
-            old_day, old = identities.get(identity, (None, None))
-            if old_day and old['time'] != item['time']:
+            if old_day and not history_patch and old['time'] != item['time']:
                 raise ValueError('An update must retain the original event date')
             day = old_day or item['time']
             if datetime.fromisoformat(day).date() > local_review_date:
                 raise ValueError('A future occurrence cannot be published as current news')
             hidden = {'reviewed_by', 'evidence_notes', 'first_discovered_at', 'source_published_at', 'candidate_ids'}
-            published = {**(old or {}), **{k: v for k, v in item.items() if k not in hidden}}
+            published = ({**old, 'history': item['history']} if history_patch else
+                         {**(old or {}), **{k: v for k, v in item.items() if k not in hidden}})
             if not old:
                 # Site publication time is distinct from source and event dates.
                 published['published_at'] = now
@@ -123,14 +128,16 @@ def publish_directory(data_root, inputs, now, apply=False):
             if kind not in {'new_record', 'substantive_update', 'claim_revision', 'history_enrichment'}:
                 raise ValueError('Unsupported editorial change kind')
             updates.append({'at': reviewed_at, 'kind': kind,
-                            'note': '来源及关键事实经编辑审核后入库。'})
+                            'note': ('仅补充经来源核对的历史背景；当前新闻事实及证据等级未重审或改写。' if history_patch
+                                     else '来源及关键事实经编辑审核后入库。')})
             published['updates'] = updates
             archive = archives.setdefault(day, {'items': []})
             archive['items'] = [r for r in archive['items'] if r['event_id'] != identity] + [published]
             identities[identity] = (day, published)
             changed_days.add(day)
-            result['updated' if old else 'added'] += 1
+            result['history_enriched' if history_patch else ('updated' if old else 'added')] += 1
             events.append({'event_id': identity, 'archive_date': day, 'previous_record': old,
+                           'change_kind': kind,
                            'source_published_at': item.get('source_published_at'),
                            'first_discovered_at': item.get('first_discovered_at'),
                            'reviewed_at': reviewed_at, 'stored_at': now,

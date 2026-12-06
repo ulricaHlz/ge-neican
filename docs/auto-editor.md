@@ -54,9 +54,19 @@ GitHub工具调用：repository_full_name=`ulricaHlz/ge-neican`，branch=`main`�
 
 ## 历史事件时间线按需提供
 
+**时间跨度由理解事件所需的背景决定，不受已入库资料、7/30/90天或当年限制。** 可以主动检索去年、前年乃至更早的政府档案、原始公告、协定、裁决和当时报道，再补入当前新闻下方。公开库/储备库是找线索的入口，不是历史材料的边界。优先为持续冲突、政策制度变迁、投资项目、多年谈判和反复出现的争议补齐关键背景；零散一次性事件可不加。
+
+从当前事件提出具体溯源问题：争议何时出现、现行制度如何形成、此前有何协议/承诺或关键转折。一般选择3–6个最能帮助理解的节点（是篇幅建议，不是配额），允许跨多年，不凑无关同国新闻。区分“直接前情”“制度背景”“争议背景”等；相似或相关事件不是因果链。对旧计划保留“当时宣布/计划”的表述，不能用计划证明已落实。每节点必须有独立小标题、真实精度的日期、简短正文及可点击的具体证据来源。没有可靠前情仍可省略。
+
 只给帮助理解且可逐节点追溯的新闻添加timeline（也兼容history）；每个节点含实际date、简短title、text、具体sources，可加status区分背景/声明/已确认结果。日期只有年/月时保留该精度，不补造日期。不得用共享聊天总结作为证据、把相关当因果、用同国无关事件凑节点，或把未来计划写成已发生历史。无可靠前情就省略整个字段。
 
 正文直接写新闻，不加“最新进展”标题，不加“这次改变什么”或“接下来观察什么”栏目。有历史时，正文下面显示“历史事件时间线”、小日期、加粗节点标题、正文、来源，以及左侧圆点竖虚线。新RSS GUID保持固定。仅回补既有历史、不改变当前事件结论时change_kind="history_enrichment"，不伪装成当天新事件。
+
+### 只补历史的安全交接
+
+在editorial-inbox的approved中可提交只改历史的对象，**严格仅含**`event_id`、`change_kind:"history_enrichment"`、非空`history`、`evidence_notes`、`history_review`。history_review含value_rationale（旧节点与当前事件为何相关）和source_checks（每个节点的每个URL均有实际read_at、read_status=read、supports_claim=true、original_origin）。顶层仍为真实reviewed_by/reviewed_at。节点包含date/title/text/sources，必要时status说明其背景性质。
+
+这一通道只适用于已公开事件，程序禁止夹带title/facts/time/verification/sources等当前新闻字段，不会提升当前新闻证据等级，不会伪造新事件或刷新RSS新闻发布日期。当前结论也要改时仍走原完整新闻核验门禁。旧history/timeline内容如需保留在新history中，需逐节点核对来源；原档和publication.previous_record仍可追溯，不能凭空填原文未给出的日期或事实。
 
 ## 保持范围
 

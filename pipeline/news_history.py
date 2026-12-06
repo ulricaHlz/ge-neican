@@ -51,6 +51,48 @@ def validate_history(event, as_of=None):
             for error in node_errors(node, as_of or local_today())]
 
 
+def validate_history_enrichment(bundle, patch, existing, as_of):
+    """A narrowly scoped background edit cannot re-approve current news claims."""
+    allowed = {'event_id', 'change_kind', 'history', 'history_review', 'evidence_notes'}
+    errors = []
+    if not existing:
+        errors.append('history enrichment requires an existing public event')
+    if set(patch) - allowed:
+        errors.append('history enrichment cannot change current facts, dates, grades or other fields')
+    if not patch.get('history') or not patch.get('evidence_notes'):
+        errors.append('nonempty sourced history and actual review notes required')
+    errors.extend(validate_history(patch, as_of))
+    review = patch.get('history_review')
+    if not isinstance(review, dict) or not review.get('value_rationale'):
+        return errors + ['history relevance rationale required']
+    checks = review.get('source_checks')
+    if not isinstance(checks, list):
+        return errors + ['actual historical source reading records required']
+    read = set()
+    for check in checks:
+        try:
+            at = datetime.fromisoformat(check['read_at'].replace('Z', '+00:00'))
+            reviewed = datetime.fromisoformat(bundle['reviewed_at'].replace('Z', '+00:00'))
+            if (at.tzinfo is None or at > reviewed or check.get('read_status') != 'read'
+                    or check.get('supports_claim') is not True or not check.get('original_origin')):
+                raise ValueError()
+            read.add(check['url'])
+        except (KeyError, TypeError, ValueError, AttributeError):
+            errors.append('invalid or failed historical source read')
+    nodes = patch.get('history', [])
+    if not isinstance(nodes, list):
+        return errors
+    for node in nodes:
+        if isinstance(node, dict):
+            if not node.get('title'):
+                errors.append('new historical nodes require a short summary title')
+            sources = node.get('sources', [])
+            for source in sources if isinstance(sources, list) else []:
+                if isinstance(source, dict) and source.get('url') not in read:
+                    errors.append('every historical source must have an actual reading record')
+    return errors
+
+
 def news_filename(identity):
     return sha256(identity.encode()).hexdigest()[:20] + '.html'
 

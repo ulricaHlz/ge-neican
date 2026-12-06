@@ -71,8 +71,13 @@ def ingest_directory(data, inbox, now, apply=False):
                                       decision='held', reason='Publication gate: ' + str(error)))
                 result['held'] += 1
                 continue
-            decisions.append(dict(lead_id=identity, title=item['title'], decision='approved',
-                                  reason=item['editorial_review']['value_rationale'], approval_file=name))
+            history_patch = item.get('change_kind') == 'history_enrichment' and 'history_review' in item
+            old_title = next((row['title'] for day in json.loads((data / 'index.json').read_text(encoding='utf-8'))
+                              for row in json.loads((data / (day + '.json')).read_text(encoding='utf-8'))['items']
+                              if row['event_id'] == identity), identity) if history_patch else None
+            review = item['history_review'] if history_patch else item['editorial_review']
+            decisions.append(dict(lead_id=identity, title=old_title if history_patch else item['title'], decision='approved',
+                                  reason=review['value_rationale'], approval_file=name))
             writes.append((data / 'reviewed' / name, bundle))
             result['approved'] += 1
         audit = dict(run_id=run['run_id'], input_file=source.name, input_hash=fingerprint,

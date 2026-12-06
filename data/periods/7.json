@@ -85,7 +85,9 @@
     },
     {
       "event_id": "us-payroll-revisions-7",
-      "supporting_event_ids": ["20261205-us-payroll"],
+      "supporting_event_ids": [
+        "20261205-us-payroll"
+      ],
       "counter_event_ids": [],
       "revision_history": [],
       "region": "美洲",
@@ -641,6 +643,74 @@
       "current_status": "冲突延续；未从单次袭击推断谈判结果",
       "evidence_event_ids": [
         "20261203-riyadh-houthi-missile"
+      ]
+    },
+    {
+      "event_id": "hormuz-shipping-7",
+      "title": "霍尔木兹海峡航运安全：官方声明与独立海事事件证据",
+      "facts": "将海峡通航争议与海事机构报告对照，确认存在具体航运安全事件，但事故数量、原因及各方指控仍需区分。",
+      "region": "亚洲",
+      "regions": [
+        "亚洲"
+      ],
+      "category": "军事",
+      "time": "2026-12-05",
+      "theaters": [
+        "美以伊"
+      ],
+      "sources": [
+        {
+          "name": "新华社（汇总美伊声明）",
+          "url": "https://www.news.cn/world/20261205/904f95b6357c4a7bbcd0cc52f5b2f8d4/c.html",
+          "type": "国家通讯社及官媒"
+        },
+        {
+          "name": "英国海事贸易行动办公室",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=b0f613be-22a6-4641-bb35-75d832a2ed62"
+        },
+        {
+          "name": "以色列时报（引伊朗国营电视及海事机构）",
+          "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "title": "美伊就海峡布雷和通航安全发表不一致说法",
+          "text": "新华社报道，美国中央司令部12月4日称近日摧毁一艘伊朗无人布雷艇，并称国际航道未发现水雷；伊朗革命卫队海军同日则宣称有油轮触雷，强调其对海峡航行的控制。",
+          "status": "双方声明；非独立确认",
+          "sources": [
+            {
+              "name": "新华社（汇总美伊声明）",
+              "url": "https://www.news.cn/world/20261205/904f95b6357c4a7bbcd0cc52f5b2f8d4/c.html",
+              "type": "国家通讯社及官媒"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "title": "伊朗通报多艘油轮爆炸；UKMTO确认独立船舶事故",
+          "text": "伊朗革命卫队称五艘油轮发生爆炸及火灾。英国海事贸易行动办公室12月5日发布多起阿联酋附近油轮安全事件通报，其中至少一艘发生火灾后扑灭。现有证据不能把英国通报的个案与伊朗所称五艘逐一对应。",
+          "status": "部分独立证据；不能对应全部船只",
+          "sources": [
+            {
+              "name": "英国海事贸易行动办公室",
+              "url": "https://www.ukmto.org/recent-incidents?gsid=b0f613be-22a6-4641-bb35-75d832a2ed62"
+            },
+            {
+              "name": "以色列时报（引伊朗国营电视及海事机构）",
+              "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/"
+            }
+          ]
+        }
+      ],
+      "current_status": "部分海事事件有独立通报；责任归属和伊方总数尚未核实",
+      "coverage_note": "仅覆盖两条已核验归档事件，不代表全部期间事件。",
+      "analysis_basis": "自下而上，按不同来源与证据强度区分声明和确认事实。",
+      "facts_is_editorial_note": true,
+      "evidence_event_ids": [
+        "20261204-hormuz-mine-claims",
+        "20261205-hormuz-tanker-claims"
       ]
     }
   ]

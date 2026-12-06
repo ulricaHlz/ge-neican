@@ -1,14 +1,14 @@
 {
   "date": "2026-12-05",
-  "measured_at": "2026-12-06T08:00:00+08:00",
-  "basis": "12月5日归档文件双层去重统计，含12月2日至5日回补及部分时间仅精确到日的旧记录；不等于严格24小时有效事件数。旧来源分类沿用前轮暂计，新记录按已查阅来源分类。",
-  "public_count": 53,
+  "measured_at": "2026-12-06T12:02:12+08:00",
+  "basis": "12月5日归档文件双层event_id去重；含回补，不等于滚动24小时。来源类别按明确字段统计，未分类旧记录不沿用推测比例。",
+  "public_count": 55,
   "reserve_count": 12,
-  "unique_total": 65,
+  "unique_total": 67,
   "public_regions": {
-    "亚洲": 13,
+    "亚洲": 14,
     "欧洲": 9,
-    "美洲": 10,
+    "美洲": 11,
     "非洲": 11,
     "大洋洲": 10
   },
@@ -20,32 +20,28 @@
   },
   "categories": {
     "政治": 36,
-    "军事": 14,
-    "经济": 15
+    "军事": 15,
+    "经济": 16
   },
   "primary_source_counts": {
-    "政府原始资料": 15,
+    "尚待分类": 21,
     "国家通讯社及官媒": 12,
-    "国际商业通讯社": 8,
-    "国家及地区非官方媒体": 28,
-    "独立网络信息渠道": 0,
-    "智库和研究机构": 0,
-    "尚待分类": 2
+    "国家及地区非官方媒体": 25,
+    "政府原始资料": 9
   },
-  "reuters_primary_count": 8,
-  "reuters_primary_share": 0.12307692307692308,
+  "reuters_primary_count": null,
+  "reuters_primary_share": null,
   "reuters_involved_count": 13,
-  "reuters_involved_share": 0.2,
-  "big_three_primary_count": 8,
-  "big_three_primary_share": 0.12307692307692308,
+  "reuters_involved_share": 0.19402985074626866,
+  "big_three_primary_count": null,
+  "big_three_primary_share": null,
   "confirmed_independent_network_discovery_count": 0,
   "confirmed_independent_network_discovery_share": 0,
   "notes": [
-    "旧记录来源分类沿用暂计，未逐条重新核验；部分历史来源为列表。",
-    "新收录含单方声明及单一来源，不能全部称为独立交叉核验。",
-    "已取得乌克兰总统官方讲话全文及ABC Pacific节目文字摘要；未取得独立网络完整转录。",
-    "以公开层归档数量衡量，欧洲仍有缺口；严格24小时覆盖未达验收标准。",
-    "12月6日未另建空白日报；本轮回补保留实际报道日期。"
+    "21条旧记录缺明确来源分类字段；不将前次估算当作准确统计。",
+    "本轮播客线索来自节目文字提纲，不是完整ASR；音频发现的7条历史回补另存12月3日和4日。",
+    "12月6日新增的是既有事件进展，未另建空白日报。",
+    "严格滚动24小时仍未满足覆盖目标。"
   ],
   "public_missing_by_region": {
     "亚洲": 0,
@@ -53,5 +49,6 @@
     "美洲": 0,
     "非洲": 0,
     "大洋洲": 0
-  }
+  },
+  "audio_status_path": "data/audio/2026-12-06.json"
 }

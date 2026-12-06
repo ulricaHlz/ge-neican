@@ -1,0 +1,62 @@
+name: One-episode audio acceptance
+on:
+  push:
+    branches: [codex/audio-acceptance-6b0af082]
+permissions:
+  contents: read
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'faster-whisper==1.2.1'
+      - name: Download and transcribe the full public episode
+        run: >-
+          python -B pipeline/audio_transcribe.py
+          https://www.xiaoyuzhoufm.com/episode/6b0af0824f8498e1dc578ce4
+          --model small --output "$RUNNER_TEMP/episode/transcript.json"
+      - name: Record metadata and check the ITER lead
+        run: |
+          python -B - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          import av
+
+          folder = Path(os.environ['RUNNER_TEMP']) / 'episode'
+          audio = folder / 'transcript.m4a'
+          transcript = json.loads((folder / 'transcript.json').read_text())
+          segments = transcript['segments']
+          with av.open(audio) as container:
+              duration = round(container.duration / av.time_base, 2)
+          if not segments or audio.stat().st_size != 13649107 or duration < 800:
+              raise SystemExit('Unexpected full-episode audio or transcript')
+          window = [s for s in segments if 650 <= s['start'] <= 703]
+          text = ''.join(s['text'] for s in window)
+          evidence = {
+              'project': 'ITER' in text.upper() or '热核聚变' in text,
+              'module': '模块' in text,
+              'installation': '安装' in text or '就位' in text,
+              'count': '七' in text or '7' in text,
+          }
+          print(json.dumps({
+              'episode_id': '6b0af0824f8498e1dc578ce4',
+              'download_bytes': audio.stat().st_size,
+              'duration_seconds': duration,
+              'segments': len(segments),
+              'last_segment_end': segments[-1]['end'],
+              'language': transcript['language'],
+              'model': transcript['model'],
+              'lead_window_seconds': [650, 703],
+              'lead_checks': evidence,
+          }))
+          if not all(evidence.values()):
+              raise SystemExit('The selected lead needs further review')
+          PY

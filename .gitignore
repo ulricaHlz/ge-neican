@@ -2,3 +2,18 @@
 # Downloaded podcast recordings
 data/audio/transcripts/*.m4a
 data/audio/transcripts/*.json
+
+# Environment, credentials and private server configuration
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+credentials.json
+.ssh/
+id_rsa
+id_ed25519
+*.pem
+*.key
+ssh_config
+gpu_config.local.*

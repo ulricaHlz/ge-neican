@@ -28,6 +28,7 @@ def stage(root: Path, destination: Path, revision: str) -> int:
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(root / relative, target)
     (destination / "feed.xml").write_bytes(build_feed(root / "data"))
+    (destination / "feed-mobile.xml").write_bytes(build_feed(root / "data", "feed-mobile.xml"))
     homepage = destination / "index.html"
     html = homepage.read_text(encoding="utf-8")
     html = html.replace('<title>', '<link rel="alternate" type="application/rss+xml" title="阁《内部参考》RSS" href="feed.xml"><title>', 1)

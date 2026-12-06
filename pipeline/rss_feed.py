@@ -28,7 +28,7 @@ def event_date(event):
     return max(dates)
 
 
-def build_feed(data_root):
+def build_feed(data_root, feed_path="feed.xml"):
     dates = json.loads((data_root / "index.json").read_text(encoding="utf-8"))
     events = {}
     for day in sorted(dates, reverse=True):
@@ -53,7 +53,7 @@ def build_feed(data_root):
     for tag, text in {"title": "阁《内部参考》", "link": BASE,
                       "description": "国际时事公开新闻与实质更新", "language": "zh-CN"}.items():
         ET.SubElement(channel, tag).text = text
-    ET.SubElement(channel, f"{{{ATOM}}}link", href=BASE + "feed.xml", rel="self",
+    ET.SubElement(channel, f"{{{ATOM}}}link", href=BASE + feed_path, rel="self",
                   type="application/rss+xml")
     selected = sorted(events.values(), key=lambda item: (event_date(item), item["event_id"]), reverse=True)[:100]
     if selected:

@@ -31,7 +31,8 @@ jobs:
       - run: python pipeline/semantic_pairs.py
       - run: python -m unittest discover -s tests
       - run: python -B pipeline/period_evidence.py
-      - run: python -B pipeline/quality_report.py
+      - name: Save archive quality measurements
+        run: python -B pipeline/quality_report.py > pilot-output/quality-report.json
       - uses: actions/upload-artifact@v4
         with:
           name: pilot-results

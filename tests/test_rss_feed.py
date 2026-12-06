@@ -1,0 +1,24 @@
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+import xml.etree.ElementTree as ET
+
+from pipeline.rss_feed import build_feed
+
+
+class RssTests(unittest.TestCase):
+    def test_public_deduplication_xml_escaping_and_stable_identity(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "index.json").write_text('["2026-12-06", "2026-12-05"]')
+            for day, title in [("2026-12-06", "New <news> & update"), ("2026-12-05", "Old")]:
+                rows = [{"event_id": "one", "title": title, "time": day, "facts": "A & B"},
+                        {"event_id": "reserve", "title": "Hidden", "time": day, "display_level": "C"}]
+                (root / f"{day}.json").write_text(json.dumps({"items": rows}))
+            xml = ET.fromstring(build_feed(root))
+            items = xml.findall("channel/item")
+            self.assertEqual(len(items), 1)
+            self.assertEqual(items[0].findtext("title"), "New <news> & update")
+            self.assertEqual(items[0].findtext("guid"), "ge-neican:one")
+            self.assertIn("GMT", items[0].findtext("pubDate"))

@@ -5,6 +5,7 @@ import json
 import re
 import shutil
 from pathlib import Path
+from rss_feed import build_feed
 
 
 def stage(root: Path, destination: Path, revision: str) -> int:
@@ -26,6 +27,15 @@ def stage(root: Path, destination: Path, revision: str) -> int:
         target = destination / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(root / relative, target)
+    (destination / "feed.xml").write_bytes(build_feed(root / "data"))
+    homepage = destination / "index.html"
+    html = homepage.read_text(encoding="utf-8")
+    html = html.replace('<title>', '<link rel="alternate" type="application/rss+xml" title="阁《内部参考》RSS" href="feed.xml"><title>', 1)
+    html = html.replace('<footer>', '<p><a href="feed.xml">RSS 订阅</a> · 将此链接添加到手机 RSS 阅读器，并在阅读器中开启通知。</p><footer>', 1)
+    html = html.replace("a.append(make('h3',String(++j)", "a.id='event-'+encodeURIComponent(n.event_id||n.title);a.append(make('h3',String(++j)", 1)
+    html = html.replace("const ds=dates.slice(0,feedLimit);", "const ds=location.hash.startsWith('#event-')?dates:dates.slice(0,feedLimit);", 1)
+    html = html.replace("start()</script>", "start();new MutationObserver(()=>{const target=document.getElementById(location.hash.slice(1));if(target)target.scrollIntoView()}).observe(el('news'),{childList:true})</script>", 1)
+    homepage.write_text(html, encoding="utf-8")
     (destination / "release.json").write_text(
         json.dumps({"commit": revision}) + "\n", encoding="utf-8"
     )

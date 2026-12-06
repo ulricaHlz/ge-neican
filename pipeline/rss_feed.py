@@ -12,6 +12,25 @@ ATOM = "http://www.w3.org/2005/Atom"
 ET.register_namespace("atom", ATOM)
 
 
+def isolate_feed(content, feed_path):
+    """A permanent new subscription identity, independent of retired reader items."""
+    root = ET.fromstring(content)
+    channel = root.find("channel")
+    self_link = channel.find(f"{{{ATOM}}}link")
+    if self_link is None:
+        self_link = ET.SubElement(channel, f"{{{ATOM}}}link", rel="self", type="application/rss+xml")
+    self_link.set("href", BASE + feed_path)
+    for item in list(channel.findall("item")):
+        if item.findtext("category") == "订阅服务":
+            channel.remove(item)
+            continue
+        guid = item.find("guid")
+        if guid is None or not guid.text:
+            raise ValueError("Isolated subscriptions require stable item IDs")
+        guid.text = "ge-neican:reader-v2:" + guid.text.removeprefix("ge-neican:")
+    return ET.tostring(root, encoding="utf-8", xml_declaration=True)
+
+
 def region_title(event):
     continents = {"亚洲", "欧洲", "美洲", "非洲", "大洋洲"}
     regions = []

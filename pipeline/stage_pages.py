@@ -5,7 +5,7 @@ import json
 import re
 import shutil
 from pathlib import Path
-from rss_feed import build_feed
+from rss_feed import build_feed, isolate_feed
 from digest_feed import stage_subscriptions
 
 
@@ -31,6 +31,7 @@ def stage(root: Path, destination: Path, revision: str) -> int:
     (destination / "feed.xml").write_bytes(build_feed(root / "data"))
     (destination / "feed-mobile.xml").write_bytes(build_feed(root / "data", "feed-mobile.xml"))
     stage_subscriptions(root / "data", destination)
+    (destination / "feeds/latest.xml").write_bytes(isolate_feed(build_feed(root / "data"), "feeds/latest.xml"))
     homepage = destination / "index.html"
     html = homepage.read_text(encoding="utf-8")
     html = html.replace('<title>', '<link rel="alternate" type="application/rss+xml" title="阁《内部参考》RSS" href="feed.xml"><title>', 1)

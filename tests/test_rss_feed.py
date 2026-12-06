@@ -4,10 +4,20 @@ from tempfile import TemporaryDirectory
 import unittest
 import xml.etree.ElementTree as ET
 
-from pipeline.rss_feed import build_feed, region_title
+from pipeline.rss_feed import build_feed, region_title, isolate_feed
 
 
 class RssTests(unittest.TestCase):
+    def test_new_subscription_separates_old_reader_identity_without_changing_news_dates(self):
+        source = b'<rss version="2.0"><channel><item><guid isPermaLink="false">ge-neican:one</guid><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate><title>News</title></item></channel></rss>'
+        first = ET.fromstring(isolate_feed(source, 'feeds/latest.xml'))
+        second = ET.fromstring(isolate_feed(source, 'feeds/latest.xml'))
+        self.assertNotEqual(first.findtext('channel/item/guid'), 'ge-neican:one')
+        self.assertEqual(first.findtext('channel/item/guid'), second.findtext('channel/item/guid'))
+        self.assertEqual(first.findtext('channel/item/pubDate'), 'Sun, 06 Dec 2026 00:00:00 GMT')
+        self.assertEqual(first.find('channel/{http://www.w3.org/2005/Atom}link').attrib['href'],
+                         'https://ulricahlz.github.io/ge-neican/feeds/latest.xml')
+
     def test_region_title_uses_existing_metadata_without_guessing(self):
         self.assertEqual(region_title({'title': '新闻', 'region': '亚洲'}), '【亚洲】新闻')
         self.assertEqual(region_title({'title': '新闻', 'region': '欧洲', 'regions': ['欧洲', '美洲']}),

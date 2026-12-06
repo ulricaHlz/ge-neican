@@ -28,12 +28,17 @@ class DigestTests(unittest.TestCase):
                 self.assertEqual(len(ET.fromstring(data).findall('body/outline/outline')), 3)
             self.assertIn('download="subscriptions-reports.opml"',
                           (target / 'subscriptions.html').read_text(encoding='utf-8'))
+            with ZipFile(target / 'neican-subscriptions.zip') as package:
+                fresh = ET.fromstring(package.read('neican-subscriptions.opml'))
+                urls = [n.attrib['xmlUrl'] for n in fresh.findall('body/outline/outline')]
+                self.assertEqual(len(urls), 4)
+                self.assertTrue(all('/feeds/' in url for url in urls))
 
     def test_reports_only_import_does_not_duplicate_latest_feed(self):
         outlines = ET.fromstring(build_opml(include_latest=False)).findall('body/outline/outline')
         self.assertEqual(len(outlines), 3)
         self.assertEqual({item.attrib['xmlUrl'].rsplit('/', 1)[1] for item in outlines},
-                         {'feed-weekly.xml', 'feed-monthly.xml', 'feed-yearly.xml'})
+                         {'weekly.xml', 'monthly.xml', 'yearly.xml'})
 
     def test_calendar_boundaries(self):
         self.assertEqual(tuple(map(str, bounds('weekly', '2027-01-01'))), ('2026-12-28', '2027-01-03'))

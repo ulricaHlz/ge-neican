@@ -12,9 +12,9 @@ import xml.etree.ElementTree as ET
 from zipfile import ZIP_DEFLATED, ZipFile
 
 try:
-    from .rss_feed import BASE, ATOM, event_date, region_title
+    from .rss_feed import BASE, ATOM, event_date, region_title, isolate_feed
 except ImportError:
-    from rss_feed import BASE, ATOM, event_date, region_title
+    from rss_feed import BASE, ATOM, event_date, region_title, isolate_feed
 
 LOCAL = timezone(timedelta(hours=8))
 KINDS = {'weekly': '周报', 'monthly': '月报', 'yearly': '年报'}
@@ -168,12 +168,14 @@ def build_digest_feed(reports, kind):
     return ET.tostring(root, encoding='utf-8', xml_declaration=True)
 
 
-def build_opml(include_latest=True):
+def build_opml(include_latest=True, fresh=True):
     root = ET.Element('opml', version='2.0')
     ET.SubElement(ET.SubElement(root, 'head'), 'title').text = '阁《内部参考》订阅'
     folder = ET.SubElement(ET.SubElement(root, 'body'), 'outline', text='阁《内部参考》', title='阁《内部参考》')
     feeds = [('最新形势', 'feed.xml')] if include_latest else []
     for name, filename in feeds + [(name, f'feed-{kind}.xml') for kind, name in KINDS.items()]:
+        if fresh:
+            filename = 'feeds/' + ('latest' if filename == 'feed.xml' else filename[5:-4]) + '.xml'
         ET.SubElement(folder, 'outline', type='rss', text='阁《内部参考》·' + name,
                       title='阁《内部参考》·' + name, xmlUrl=BASE + filename, htmlUrl=BASE)
     return ET.tostring(root, encoding='utf-8', xml_declaration=True)
@@ -274,10 +276,13 @@ def build_topic_feed(report, kind):
 def stage_subscriptions(data_root, destination):
     reports = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((data_root / 'digests').glob('*.json'))]
     (destination / 'reports').mkdir(exist_ok=True)
+    (destination / 'feeds').mkdir(exist_ok=True)
     links = []
     for (kind, name), days in zip(KINDS.items(), (7, 30, 365)):
         report = json.loads((data_root / 'periods' / f'{days}.json').read_text(encoding='utf-8'))
-        (destination / f'feed-{kind}.xml').write_bytes(build_topic_feed(report, kind))
+        feed = build_topic_feed(report, kind)
+        (destination / f'feed-{kind}.xml').write_bytes(feed)
+        (destination / 'feeds' / f'{kind}.xml').write_bytes(isolate_feed(feed, f'feeds/{kind}.xml'))
         for event in report['items']:
             if event.get('display_level') not in {'C', 'exclude'}:
                 (destination / 'reports' / topic_filename(kind, event['event_id'])).write_text(
@@ -289,8 +294,17 @@ def stage_subscriptions(data_root, destination):
     (destination / 'subscriptions-reports.opml').write_bytes(build_opml(include_latest=False))
     with ZipFile(destination / 'subscriptions-reports.zip', 'w', compression=ZIP_DEFLATED) as package:
         package.writestr('subscriptions-reports.opml', build_opml(include_latest=False))
+    (destination / 'neican-subscriptions.opml').write_bytes(build_opml(fresh=True))
+    with ZipFile(destination / 'neican-subscriptions.zip', 'w', compression=ZIP_DEFLATED) as package:
+        package.writestr('neican-subscriptions.opml', build_opml(fresh=True))
     archive = ''.join(f'<li><a href="reports/{r["id"]}.html">{title(r)}</a></li>' for r in sorted(reports, key=lambda r: r['from'], reverse=True))
     (destination / 'subscriptions.html').write_text(page('订阅与周月年归档',
+        '<p><a href="neican-subscriptions.zip" download="neican-subscriptions.zip" '
+        'style="display:inline-block;padding:12px 18px;background:#1769aa;color:white;border-radius:8px">'
+        '旧条目仍出现？下载独立的新四订阅包</a></p>'
+        '<p>如果删除订阅再添加后仍出现测试消息或旧整期汇编，可用此包迁移到独立的新订阅。'
+        '下载 ZIP 后在“文件”中解压，删除旧四订阅，再导入 neican-subscriptions.opml。'
+        '新地址以后保持固定；迁移后需重新开启各订阅通知。收藏和阅读状态请先自行保留。</p>'
         '<p><a href="subscriptions-reports.opml" download="subscriptions-reports.opml" '
         'style="display:inline-block;padding:12px 18px;background:#1769aa;color:white;border-radius:8px">'
         '下载周报、月报、年报导入文件</a></p>'

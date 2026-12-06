@@ -44,9 +44,19 @@ def render_supplements(event):
         result.append(paragraphs(event.get(key, ''), label))
     metrics = event.get('metrics')
     if isinstance(metrics, list) and metrics:
-        result.append(card(''.join('<p><small>' + text(m.get('label', '')) +
-                                  '</small><br /><strong>' + text(m.get('value', '')) + '</strong></p>'
-                                  for m in metrics if isinstance(m, dict))))
+        entries = [m for m in metrics if isinstance(m, dict)]
+        cells = []
+        for index in range(0, len(entries), 2):
+            row = []
+            for metric in entries[index:index + 2]:
+                row.append('<td style="width:50%;vertical-align:top;padding:8px 10px;text-align:left">'
+                           '<small style="display:block;font-size:13px;line-height:1.6;color:#888">' +
+                           text(metric.get('label', '')) + '</small><br />'
+                           '<strong style="font-size:21px;line-height:1.5">' +
+                           text(metric.get('value', '')) + '</strong></td>')
+            cells.append('<tr>' + ''.join(row) + '</tr>')
+        result.append(card('<table role="presentation" style="width:100%;border-collapse:collapse;'
+                           'table-layout:fixed"><tbody>' + ''.join(cells) + '</tbody></table>'))
     for visual in event.get('visuals', []) or []:
         if not isinstance(visual, dict):
             continue

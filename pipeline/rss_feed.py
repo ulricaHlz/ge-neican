@@ -69,8 +69,8 @@ def build_feed(data_root, feed_path="feed.xml"):
     ET.SubElement(channel, f"{{{ATOM}}}link", href=BASE + feed_path, rel="self",
                   type="application/rss+xml")
     selected = sorted(events.values(), key=lambda item: (event_date(item), item["event_id"]), reverse=True)[:100]
-    if selected:
-        ET.SubElement(channel, "lastBuildDate").text = format_datetime(event_date(selected[0]).astimezone(timezone.utc), usegmt=True)
+    # A presentation change rebuilds the feed even when no event date changes.
+    ET.SubElement(channel, "lastBuildDate").text = format_datetime(datetime.now(timezone.utc), usegmt=True)
     for event in selected:
         item = ET.SubElement(channel, "item")
         identity = quote(event["event_id"], safe="")

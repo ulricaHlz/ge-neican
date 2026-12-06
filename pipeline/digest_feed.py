@@ -198,8 +198,8 @@ def source_links(sources):
 
 def topic_body(report, event):
     # Paragraphs and small/strong remain readable when RSS readers remove inline CSS.
-    paragraph = 'margin:12px 0;line-height:1.75'
-    muted = 'color:#888;font-size:.82em;line-height:1.6'
+    paragraph = 'font-size:17px;margin:10px 0;line-height:1.75'
+    muted = 'color:#888;font-size:14px;line-height:1.6'
     meta = [str(event[k]) for k in ('region', 'category') if event.get(k)]
     meta.append(report['from'] + ' 至 ' + report['to'])
     result = ['<p style="' + paragraph + '"><small style="' + muted + '">' +
@@ -211,19 +211,21 @@ def topic_body(report, event):
         text = fact if isinstance(fact, str) else fact.get('text', '')
         result.append('<p style="' + paragraph + '">' + escape(text).replace('\n', '<br />') + '</p>')
     if event.get('timeline'):
-        result.append('<div style="border-left:2px solid #888;margin:24px 0 20px 5px;padding-left:18px">')
+        result.append('<div class="timeline" style="border-left:2px solid #888;margin:16px 0 16px 6px;padding-left:18px">')
         for node in sorted(event['timeline'], key=lambda n: n.get('date', '')):
-            result.append('<div style="padding:0 0 24px">')
+            result.append('<div class="timeline-node" style="position:relative;padding:0 0 20px">')
+            result.append('<span aria-hidden="true" style="position:absolute;display:block;left:-24px;top:8px;'
+                          'width:10px;height:10px;border-radius:50%;background:#aaa"></span>')
             date_label = ' · '.join(str(node[k]) for k in ('date', 'status') if node.get(k))
-            result.append('<p style="margin:0 0 6px"><small style="' + muted + '">● ' +
+            result.append('<p style="margin:0 0 6px"><small style="' + muted + '">' +
                           escape(date_label) + '</small></p>')
             if node.get('title'):
-                result.append('<p style="margin:4px 0 10px;line-height:1.6"><strong>' +
-                              escape(str(node['title'])) + '</strong></p>')
+                result.append('<h4 style="font-size:17px;font-weight:650;margin:3px 0;line-height:1.65">' +
+                              escape(str(node['title'])) + '</h4>')
             result.append('<p style="' + paragraph + '">' + escape(str(node.get('text', ''))).replace('\n', '<br />') + '</p>')
             links = source_links(node.get('sources', []))
             if links:
-                result.append('<p style="margin:10px 0 0"><small style="' + muted + '">' + links + '</small></p>')
+                result.append('<p style="margin:10px 0 0"><small style="font-size:12px;line-height:1.7">' + links + '</small></p>')
             result.append('</div>')
         result.append('</div>')
     for key, label in [('analysis_basis', '分析依据'), ('coverage_note', '证据范围')]:
@@ -265,8 +267,7 @@ def build_topic_feed(report, kind):
         ET.SubElement(item, 'description').text = topic_body(report, event)
         if event.get('category'):
             ET.SubElement(item, 'category').text = event['category']
-    if selected:
-        ET.SubElement(channel, 'lastBuildDate').text = format_datetime(topic_date(selected[0]).astimezone(timezone.utc), usegmt=True)
+    ET.SubElement(channel, 'lastBuildDate').text = format_datetime(datetime.now(timezone.utc), usegmt=True)
     return ET.tostring(root, encoding='utf-8', xml_declaration=True)
 
 

@@ -50,6 +50,9 @@ class TopicFeedTests(unittest.TestCase):
         self.assertTrue(any('2026-12-03' in ''.join(node.itertext()) for node in dates))
         self.assertIn('border-left:', html)
         self.assertNotIn('节点来源：', html)
+        self.assertTrue(tree.findall('.//div/div/span[@aria-hidden="true"]'))
+        self.assertEqual(tree.findtext('.//div/div/h4'), 'New step')
+        self.assertTrue(all('●' not in ''.join(node.itertext()) for node in dates))
 
     def test_raw_period_is_not_published(self):
         self.report['mode'] = 'raw'

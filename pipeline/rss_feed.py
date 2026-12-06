@@ -41,6 +41,13 @@ def build_feed(data_root):
                 raise ValueError("RSS requires a stable event ID")
             if identity not in events or event_date(event) > event_date(events[identity]):
                 events[identity] = event
+    notices = data_root / "rss-notices.json"
+    if notices.is_file():
+        now = datetime.now(timezone.utc)
+        for notice in json.loads(notices.read_text(encoding="utf-8")):
+            expires = datetime.fromisoformat(notice["expires_at"])
+            if event_date(notice) <= now < expires:
+                events[notice["event_id"]] = notice
     root = ET.Element("rss", version="2.0")
     channel = ET.SubElement(root, "channel")
     for tag, text in {"title": "阁《内部参考》", "link": BASE,
@@ -55,7 +62,7 @@ def build_feed(data_root):
         item = ET.SubElement(channel, "item")
         identity = quote(event["event_id"], safe="")
         ET.SubElement(item, "title").text = event["title"]
-        ET.SubElement(item, "link").text = BASE + "#event-" + identity
+        ET.SubElement(item, "link").text = BASE if event.get("category") == "订阅服务" else BASE + "#event-" + identity
         ET.SubElement(item, "guid", isPermaLink="false").text = "ge-neican:" + event["event_id"]
         ET.SubElement(item, "pubDate").text = format_datetime(event_date(event).astimezone(timezone.utc), usegmt=True)
         facts = event.get("facts") or ""

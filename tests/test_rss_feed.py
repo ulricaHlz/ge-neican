@@ -13,7 +13,9 @@ class RssTests(unittest.TestCase):
             root = Path(directory)
             (root / "index.json").write_text('["2026-12-06", "2026-12-05"]')
             for day, title in [("2026-12-06", "New <news> & update"), ("2026-12-05", "Old")]:
-                rows = [{"event_id": "one", "title": title, "time": day, "facts": "A & B"},
+                rows = [{"event_id": "one", "title": title, "time": day, "facts": "A & B",
+                         "sources": [{"name": "Source <A>", "url": "https://example.com/news?a=1&b=2"},
+                                     {"name": "Unsafe", "url": "javascript:alert(1)"}]},
                         {"event_id": "reserve", "title": "Hidden", "time": day, "display_level": "C"}]
                 (root / f"{day}.json").write_text(json.dumps({"items": rows}))
             xml = ET.fromstring(build_feed(root))
@@ -22,3 +24,10 @@ class RssTests(unittest.TestCase):
             self.assertEqual(items[0].findtext("title"), "New <news> & update")
             self.assertEqual(items[0].findtext("guid"), "ge-neican:one")
             self.assertIn("GMT", items[0].findtext("pubDate"))
+            body = ET.fromstring("<div>" + items[0].findtext("description") + "</div>")
+            self.assertEqual(body.findtext("p"), "A & B")
+            links = body.findall("p/a")
+            self.assertEqual(len(links), 1)
+            self.assertEqual(links[0].text, "Source <A>")
+            self.assertEqual(links[0].attrib["href"], "https://example.com/news?a=1&b=2")
+            self.assertNotIn("https://", "".join(body.itertext()))

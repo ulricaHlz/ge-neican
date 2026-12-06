@@ -2,6 +2,7 @@
 
 from datetime import datetime, timezone
 from email.utils import format_datetime
+from html import escape
 import json
 from urllib.parse import quote
 import xml.etree.ElementTree as ET
@@ -57,11 +58,22 @@ def build_feed(data_root):
         ET.SubElement(item, "link").text = BASE + "#event-" + identity
         ET.SubElement(item, "guid", isPermaLink="false").text = "ge-neican:" + event["event_id"]
         ET.SubElement(item, "pubDate").text = format_datetime(event_date(event).astimezone(timezone.utc), usegmt=True)
-        facts = event.get("facts", "")
-        if isinstance(facts, list):
-            facts = "\n".join(row if isinstance(row, str) else row.get("text", "") for row in facts)
-        source_lines = [f"{source.get('name', '来源')} {source['url']}" for source in event.get("sources", []) if source.get("url", "").startswith("https://")]
-        ET.SubElement(item, "description").text = str(facts) + "\n\n" + "\n".join(source_lines)
+        facts = event.get("facts") or ""
+        paragraphs = facts if isinstance(facts, list) else [facts]
+        body = []
+        for paragraph in paragraphs:
+            text = paragraph if isinstance(paragraph, str) else paragraph.get("text", "")
+            if text:
+                body.append("<p>" + escape(text).replace("\n", "<br />") + "</p>")
+        sources = []
+        for source in event.get("sources", []):
+            url = source.get("url", "")
+            if url.startswith("https://"):
+                name = source.get("name") or "原始来源"
+                sources.append(f'<a href="{escape(url, quote=True)}">{escape(name)}</a>')
+        if sources:
+            body.append("<p>来源：" + " · ".join(sources) + "</p>")
+        ET.SubElement(item, "description").text = "".join(body)
         if event.get("category"):
             ET.SubElement(item, "category").text = event["category"]
     return ET.tostring(root, encoding="utf-8", xml_declaration=True)

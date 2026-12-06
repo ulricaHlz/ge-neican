@@ -50,7 +50,7 @@ def build_feed(data_root, feed_path="feed.xml"):
                 events[notice["event_id"]] = notice
     root = ET.Element("rss", version="2.0")
     channel = ET.SubElement(root, "channel")
-    for tag, text in {"title": "阁《内部参考》", "link": BASE,
+    for tag, text in {"title": "阁《内部参考》·最新形势", "link": BASE,
                       "description": "国际时事公开新闻与实质更新", "language": "zh-CN"}.items():
         ET.SubElement(channel, tag).text = text
     ET.SubElement(channel, f"{{{ATOM}}}link", href=BASE + feed_path, rel="self",

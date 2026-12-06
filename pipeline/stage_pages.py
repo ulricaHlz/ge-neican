@@ -6,6 +6,7 @@ import re
 import shutil
 from pathlib import Path
 from rss_feed import build_feed
+from digest_feed import stage_subscriptions
 
 
 def stage(root: Path, destination: Path, revision: str) -> int:
@@ -29,10 +30,11 @@ def stage(root: Path, destination: Path, revision: str) -> int:
         shutil.copyfile(root / relative, target)
     (destination / "feed.xml").write_bytes(build_feed(root / "data"))
     (destination / "feed-mobile.xml").write_bytes(build_feed(root / "data", "feed-mobile.xml"))
+    stage_subscriptions(root / "data", destination)
     homepage = destination / "index.html"
     html = homepage.read_text(encoding="utf-8")
     html = html.replace('<title>', '<link rel="alternate" type="application/rss+xml" title="阁《内部参考》RSS" href="feed.xml"><title>', 1)
-    html = html.replace('<footer>', '<p><a href="feed.xml">RSS 订阅</a> · 将此链接添加到手机 RSS 阅读器，并在阅读器中开启通知。</p><footer>', 1)
+    html = html.replace('<footer>', '<p><a href="subscriptions.html">最新形势 · 周报 · 月报 · 年报订阅与归档</a></p><footer>', 1)
     html = html.replace("a.append(make('h3',String(++j)", "a.id='event-'+encodeURIComponent(n.event_id||n.title);a.append(make('h3',String(++j)", 1)
     html = html.replace("const ds=dates.slice(0,feedLimit);", "const ds=location.hash.startsWith('#event-')?dates:dates.slice(0,feedLimit);", 1)
     html = html.replace("start()</script>", "start();new MutationObserver(()=>{const target=document.getElementById(location.hash.slice(1));if(target)target.scrollIntoView()}).observe(el('news'),{childList:true})</script>", 1)

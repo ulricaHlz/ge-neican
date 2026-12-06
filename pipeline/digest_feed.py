@@ -1,0 +1,204 @@
+"""Persistent calendar editions of public archived news; no generated analysis."""
+
+import argparse
+import calendar
+from datetime import date, datetime, time, timedelta, timezone
+from email.utils import format_datetime
+from hashlib import sha256
+from html import escape
+import json
+from pathlib import Path
+import xml.etree.ElementTree as ET
+
+try:
+    from .rss_feed import BASE, ATOM, event_date
+except ImportError:
+    from rss_feed import BASE, ATOM, event_date
+
+LOCAL = timezone(timedelta(hours=8))
+KINDS = {'weekly': '周报', 'monthly': '月报', 'yearly': '年报'}
+
+
+def bounds(kind, day):
+    day = date.fromisoformat(day) if isinstance(day, str) else day
+    if kind == 'weekly':
+        start = day - timedelta(days=day.weekday())
+        return start, start + timedelta(days=6)
+    if kind == 'monthly':
+        return day.replace(day=1), day.replace(day=calendar.monthrange(day.year, day.month)[1])
+    if kind == 'yearly':
+        return date(day.year, 1, 1), date(day.year, 12, 31)
+    raise ValueError('Unknown calendar kind')
+
+
+def refresh(data_root, now=None):
+    """Upsert snapshots, retaining first publication and a content revision journal."""
+    now = (now or datetime.now(LOCAL)).astimezone(LOCAL)
+    today = now.date()
+    target = data_root / 'digests'
+    target.mkdir(exist_ok=True)
+    events, archive_days = {}, []
+    for day in sorted(set(json.loads((data_root / 'index.json').read_text(encoding='utf-8')))):
+        if date.fromisoformat(day) > today:
+            continue
+        archive_days.append(day)
+        for event in json.loads((data_root / f'{day}.json').read_text(encoding='utf-8'))['items']:
+            if event.get('display_level') in {'C', 'exclude'}:
+                continue
+            identity = event.get('event_id')
+            if not identity:
+                raise ValueError('Calendar editions require stable event IDs')
+            # Date membership uses the underlying event date, not a later revision date.
+            stamp = event_date({'time': event.get('event_time') or event.get('time') or day})
+            if stamp > now:
+                continue
+            if identity not in events or (event_date(event), day) > (event_date(events[identity][0]), events[identity][2]):
+                events[identity] = (event, stamp.astimezone(LOCAL).date(), day)
+    groups = {}
+    for path in target.glob('*.json'):
+        previous = json.loads(path.read_text(encoding='utf-8'))
+        groups[(previous['kind'], date.fromisoformat(previous['from']), date.fromisoformat(previous['to']))] = []
+    for event, day, archive in events.values():
+        for kind in KINDS:
+            start, end = bounds(kind, day)
+            group = groups.setdefault((kind, start, end), [])
+            group.append({**event, 'archive_date': archive})
+    reports = []
+    for (kind, start, end), items in sorted(groups.items()):
+        identity = f'{kind}-{start}'
+        path = target / f'{identity}.json'
+        old = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+        closes_at = datetime.combine(end + timedelta(days=1), time(8, 15), tzinfo=LOCAL)
+        payload = {'id': identity, 'kind': kind, 'from': str(start), 'to': str(end),
+                   'status': 'ongoing' if now < closes_at else 'closed',
+                   'archive_days': [d for d in archive_days if str(start) <= d <= str(min(end, today))],
+                   'items': sorted(items, key=lambda e: (event_date(e), e['event_id']), reverse=True)}
+        fingerprint = sha256(json.dumps(payload, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+        if old.get('fingerprint') == fingerprint:
+            reports.append(old)
+            continue
+        stamp = now.isoformat(timespec='seconds')
+        report = {**payload, 'fingerprint': fingerprint,
+                  'first_published_at': old.get('first_published_at', stamp), 'updated_at': stamp,
+                  'revision_history': old.get('revision_history', []) + [
+                      {'at': stamp, 'events': len(items), 'kind': 'created' if not old else
+                       ('closed' if old['status'] == 'ongoing' and payload['status'] == 'closed' else 'updated')} ]}
+        if old.get('closure_notice_at'):
+            report['closure_notice_at'] = old['closure_notice_at']
+        elif old.get('status') == 'ongoing' and payload['status'] == 'closed':
+            report['closure_notice_at'] = stamp
+        path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        reports.append(report)
+    # Retain earlier editions even if the input index later becomes shorter.
+    seen = {r['id'] for r in reports}
+    reports.extend(json.loads(p.read_text(encoding='utf-8')) for p in sorted(target.glob('*.json'))
+                   if p.stem not in seen)
+    return reports
+
+
+def body(report):
+    status = '持续更新中' if report['status'] == 'ongoing' else '本期已结期，后续核验仍可修订'
+    result = [f'<p>{report["from"]} 至 {report["to"]} · {status}</p>',
+              '<p>已入库公开新闻汇编；未经独立的专题分析审核。缺少归档的日期不代表当天没有新闻。</p>',
+              f'<p>首次发布：{report["first_published_at"]}；最近更新：{report["updated_at"]}（北京时间）</p>',
+              f'<p>去重事件 {len(report["items"])} 条；已有日报 {len(report["archive_days"])} 天：' +
+              escape('、'.join(report['archive_days'])) + '</p>']
+    for event in report['items']:
+        result.append('<h2>' + escape(event['title']) + '</h2>')
+        result.append('<p>' + escape(str(event.get('region') or '地区未分类')) + ' · ' +
+                      escape(str(event.get('time', ''))) + '</p>')
+        facts = event.get('facts') or []
+        for fact in facts if isinstance(facts, list) else [facts]:
+            text = fact if isinstance(fact, str) else fact.get('text', '')
+            result.append('<p>' + escape(text).replace('\n', '<br>') + '</p>')
+        links = [f'<a href="{escape(s["url"], quote=True)}">{escape(s.get("name") or "原始来源")}</a>'
+                 for s in event.get('sources', []) if s.get('url', '').startswith('https://')]
+        result.append('<p>来源：' + (' · '.join(links) or '未提供可用链接，待补核') + '</p>')
+        result.append(f'<p>事件 ID：{escape(event["event_id"])}；<a href="{BASE}data/{event["archive_date"]}.json">归档依据</a></p>')
+    result.append('<h2>本期更新记录</h2><ul>')
+    labels = {'created': '首次汇编', 'updated': '内容修订', 'closed': '期末汇总'}
+    for revision in report['revision_history']:
+        result.append(f'<li>{revision["at"]} · {labels[revision["kind"]]} · {revision["events"]} 条事件</li>')
+    result.append('</ul>')
+    return ''.join(result)
+
+
+def page(title, content):
+    return ('<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<title>{escape(title)}</title><style>body{{max-width:800px;margin:2em auto;padding:0 20px;'
+            'font:18px/1.8 system-ui;overflow-wrap:anywhere}a{color:#1769aa}h2{margin-top:2em}</style>'
+            f'<a href="{BASE}">返回新闻网站</a><h1>{escape(title)}</h1>{content}</html>')
+
+
+def title(report):
+    return f'{KINDS[report["kind"]]}｜{report["from"]}—{report["to"]}'
+
+
+def render_report(report):
+    return page(title(report), body(report))
+
+
+def build_digest_feed(reports, kind):
+    root = ET.Element('rss', version='2.0')
+    channel = ET.SubElement(root, 'channel')
+    for tag, text in {'title': '阁《内部参考》·' + KINDS[kind], 'link': BASE + 'subscriptions.html',
+                      'description': '按自然期间归档的已入库新闻汇编，同期持续更新；期末单独通知。',
+                      'language': 'zh-CN'}.items():
+        ET.SubElement(channel, tag).text = text
+    ET.SubElement(channel, f'{{{ATOM}}}link', href=BASE + f'feed-{kind}.xml', rel='self', type='application/rss+xml')
+    selected = sorted((r for r in reports if r['kind'] == kind), key=lambda r: r['from'], reverse=True)[:24]
+    stamps = []
+    for report in selected:
+        for closed in (False, True) if report.get('closure_notice_at') else (False,):
+            stamp = report['closure_notice_at'] if closed else report['first_published_at']
+            stamps.extend([stamp, report['updated_at']])
+            item = ET.SubElement(channel, 'item')
+            ET.SubElement(item, 'title').text = ('【本期汇总】' if closed else '') + title(report)
+            ET.SubElement(item, 'link').text = BASE + 'reports/' + report['id'] + '.html'
+            ET.SubElement(item, 'guid', isPermaLink='false').text = 'ge-neican:digest:' + report['id'] + (':closed' if closed else '')
+            ET.SubElement(item, 'pubDate').text = format_datetime(datetime.fromisoformat(stamp).astimezone(timezone.utc), usegmt=True)
+            ET.SubElement(item, 'description').text = body(report)
+    if stamps:
+        ET.SubElement(channel, 'lastBuildDate').text = format_datetime(datetime.fromisoformat(max(stamps)).astimezone(timezone.utc), usegmt=True)
+    return ET.tostring(root, encoding='utf-8', xml_declaration=True)
+
+
+def build_opml():
+    root = ET.Element('opml', version='2.0')
+    ET.SubElement(ET.SubElement(root, 'head'), 'title').text = '阁《内部参考》订阅'
+    folder = ET.SubElement(ET.SubElement(root, 'body'), 'outline', text='阁《内部参考》', title='阁《内部参考》')
+    for name, filename in [('最新形势', 'feed.xml')] + [(name, f'feed-{kind}.xml') for kind, name in KINDS.items()]:
+        ET.SubElement(folder, 'outline', type='rss', text='阁《内部参考》·' + name,
+                      title='阁《内部参考》·' + name, xmlUrl=BASE + filename, htmlUrl=BASE)
+    return ET.tostring(root, encoding='utf-8', xml_declaration=True)
+
+
+def stage_subscriptions(data_root, destination):
+    reports = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((data_root / 'digests').glob('*.json'))]
+    (destination / 'reports').mkdir(exist_ok=True)
+    links = []
+    for kind, name in KINDS.items():
+        (destination / f'feed-{kind}.xml').write_bytes(build_digest_feed(reports, kind))
+        links.append(f'<li><a href="feed-{kind}.xml">{name}订阅链接</a></li>')
+    for report in reports:
+        (destination / 'reports' / (report['id'] + '.html')).write_text(render_report(report), encoding='utf-8')
+    (destination / 'subscriptions.opml').write_bytes(build_opml())
+    archive = ''.join(f'<li><a href="reports/{r["id"]}.html">{title(r)}</a></li>' for r in sorted(reports, key=lambda r: r['from'], reverse=True))
+    (destination / 'subscriptions.html').write_text(page('订阅与周月年归档',
+        '<p><a href="subscriptions.opml">下载四订阅 OPML 导入清单</a></p>'
+        '<p>在 NetNewsWire 中用 OPML 导入功能选择此文件；也可点下方链接，复制地址后在 Feeds 右下角“＋”逐个添加。'
+        '已有最新形势订阅时，只需添加周报、月报、年报三个地址，避免与 feed-mobile.xml 重复订阅。'
+        '长按订阅 → Get Info → Notify About New Articles 可开启通知。</p>'
+        '<ul><li><a href="feed.xml">最新形势订阅链接</a></li>' + ''.join(links) + '</ul>'
+        '<p>周报按北京时间周一至周日，月报按自然月，年报按自然年。当前期持续更新，同一期身份固定；'
+        '跨期后独立发送一次“本期汇总”。系统每四小时检查一次，期末通知预计在新期间首日北京时间 08:15 的检查中生成，实际运行及手机接收可能延迟。'
+        '已读正文是否刷新取决于阅读器，可点击文章标题打开最新网页。网页原有七天、三十天、一年滚动专题继续保留。</p>'
+        '<h2>已生成的新闻汇编</h2><ul>' + archive + '</ul>'), encoding='utf-8')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--data', type=Path, default=Path(__file__).resolve().parents[1] / 'data')
+    args = parser.parse_args()
+    print(f'Refreshed {len(refresh(args.data))} calendar editions')

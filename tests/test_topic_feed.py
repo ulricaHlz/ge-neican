@@ -40,6 +40,17 @@ class TopicFeedTests(unittest.TestCase):
         self.assertIn('Partial coverage', html)
         self.assertNotIn('../', topic_filename('weekly', '../untrusted/id'))
 
+    def test_reading_layout_separates_dates_from_titles_and_puts_status_first(self):
+        html = topic_body(self.report, self.report['items'][0])
+        tree = ET.fromstring('<article>' + html + '</article>')
+        self.assertLess(html.index('Awaiting confirmation'), html.index('New step'))
+        self.assertEqual(tree.findall('.//h3'), [])
+        self.assertEqual(tree.findall('.//h2'), [])
+        dates = tree.findall('.//div/div/p/small')
+        self.assertTrue(any('2026-12-03' in ''.join(node.itertext()) for node in dates))
+        self.assertIn('border-left:', html)
+        self.assertNotIn('节点来源：', html)
+
     def test_raw_period_is_not_published(self):
         self.report['mode'] = 'raw'
         with self.assertRaises(ValueError):

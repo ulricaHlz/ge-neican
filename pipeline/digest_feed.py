@@ -127,8 +127,11 @@ def body(report):
 def page(title, content):
     return ('<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{escape(title)}</title><style>body{{max-width:800px;margin:2em auto;padding:0 20px;'
-            'font:18px/1.8 system-ui;overflow-wrap:anywhere}a{color:#1769aa}h2{margin-top:2em}</style>'
+            '<meta name="color-scheme" content="light dark">'
+            f'<title>{escape(title)}</title><style>body{{max-width:760px;margin:24px auto;padding:0 22px;'
+            'font:17px/1.75 system-ui;overflow-wrap:anywhere}a{color:#1769aa}h1{font-size:1.4em;line-height:1.45}'
+            'h2{margin-top:2em}p{margin:12px 0}small{font-size:.82em}'
+            '@media(prefers-color-scheme:dark){body{background:#101010;color:#eee}a{color:#6799d8}}</style>'
             f'<a href="{BASE}">返回新闻网站</a><h1>{escape(title)}</h1>{content}</html>')
 
 
@@ -194,31 +197,44 @@ def source_links(sources):
 
 
 def topic_body(report, event):
-    result = []
+    # Paragraphs and small/strong remain readable when RSS readers remove inline CSS.
+    paragraph = 'margin:12px 0;line-height:1.75'
+    muted = 'color:#888;font-size:.82em;line-height:1.6'
+    meta = [str(event[k]) for k in ('region', 'category') if event.get(k)]
+    meta.append(report['from'] + ' 至 ' + report['to'])
+    result = ['<p style="' + paragraph + '"><small style="' + muted + '">' +
+              escape(' ｜ '.join(meta)) + '</small></p>']
+    if event.get('current_status'):
+        result.append('<p style="' + paragraph + '">当前状态：' + escape(str(event['current_status'])) + '</p>')
     facts = event.get('facts') or []
     for fact in facts if isinstance(facts, list) else [facts]:
         text = fact if isinstance(fact, str) else fact.get('text', '')
-        result.append('<p>' + escape(text).replace('\n', '<br>') + '</p>')
-    result.append('<p>观察区间：' + escape(report['from']) + ' 至 ' + escape(report['to']) + '</p>')
-    if event.get('region') or event.get('category'):
-        result.append('<p>' + escape(' · '.join(str(event[k]) for k in ('region', 'category') if event.get(k))) + '</p>')
+        result.append('<p style="' + paragraph + '">' + escape(text).replace('\n', '<br />') + '</p>')
     if event.get('timeline'):
-        result.append('<h2>事件进展</h2>')
+        result.append('<div style="border-left:2px solid #888;margin:24px 0 20px 5px;padding-left:18px">')
         for node in sorted(event['timeline'], key=lambda n: n.get('date', '')):
-            result.append('<h3>' + escape(' · '.join(str(node[k]) for k in ('date', 'title') if node.get(k))) + '</h3>')
-            result.append('<p>' + escape(str(node.get('text', ''))) + '</p>')
+            result.append('<div style="padding:0 0 24px">')
+            date_label = ' · '.join(str(node[k]) for k in ('date', 'status') if node.get(k))
+            result.append('<p style="margin:0 0 6px"><small style="' + muted + '">● ' +
+                          escape(date_label) + '</small></p>')
+            if node.get('title'):
+                result.append('<p style="margin:4px 0 10px;line-height:1.6"><strong>' +
+                              escape(str(node['title'])) + '</strong></p>')
+            result.append('<p style="' + paragraph + '">' + escape(str(node.get('text', ''))).replace('\n', '<br />') + '</p>')
             links = source_links(node.get('sources', []))
             if links:
-                result.append('<p>节点来源：' + links + '</p>')
-    for key, label in [('current_status', '当前状态'), ('analysis_basis', '分析依据'),
-                       ('coverage_note', '证据范围')]:
+                result.append('<p style="margin:10px 0 0"><small style="' + muted + '">' + links + '</small></p>')
+            result.append('</div>')
+        result.append('</div>')
+    for key, label in [('analysis_basis', '分析依据'), ('coverage_note', '证据范围')]:
         if event.get(key):
-            result.append('<p><strong>' + label + '：</strong>' + escape(str(event[key])) + '</p>')
+            result.append('<p style="' + paragraph + '"><small style="' + muted + '">' + label + '：' +
+                          escape(str(event[key])) + '</small></p>')
     if report.get('coverage'):
-        result.append('<p>' + escape(report['coverage']) + '</p>')
+        result.append('<p><small style="' + muted + '">' + escape(report['coverage']) + '</small></p>')
     links = source_links(event.get('sources', []))
     if links:
-        result.append('<p>来源：' + links + '</p>')
+        result.append('<p style="margin-top:18px"><small style="' + muted + '">参考来源：' + links + '</small></p>')
     return ''.join(result)
 
 

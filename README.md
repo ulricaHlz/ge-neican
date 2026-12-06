@@ -60,6 +60,12 @@
 5. 对重要议题回查过去7/30天，必要时扩展至90天，补齐早期事件并建立关联；时间先后或相关性不等于因果。
 6. 公开页面保留原始来源链接。即使不单列核验说明，也须在事实表述中交代重要不确定性。
 
+### 事件关系标准
+
+`pipeline/editorial_graph.py` 区分文章、事件、议题和事件关系。相同议题不等于相同事件，也不自动产生因果关系。允许的关系类型为：`continuation`（延续）、`response`（回应）、`contradiction`（事实或声明冲突）、`correction`（更正）、`policy_reversal`（政策逆转）、`context`（背景关联）、`temporal_association`（时间关联）、`supersedes`（新记录取代旧判断）和 `causes`（因果）。
+
+每条关系须记录目标事件、编辑理由和证据等级：`editorial_association`、`source_supported` 或 `claim_level_evidence`。只有同时提供可访问的具体证据链接并标记为 `claim_level_evidence` 时，才允许使用 `causes`；否则应使用时间关联、背景关联或回应等非因果类型。更正与逆转保留原事件及理由，不静默覆盖历史。
+
 ## 05 · 音视频发现与转录
 
 当前重点播客：[国际热搜局（小宇宙）](https://www.xiaoyuzhoufm.com/podcast/69f28bdc1dc6a6d4d79670ad)，并尝试接入喜马拉雅相关节目。每日北京时间12点轮次计划检查过去24小时发布的全部音频（不限期数），回查72小时遗漏与失败节目，跨平台同一期去重。

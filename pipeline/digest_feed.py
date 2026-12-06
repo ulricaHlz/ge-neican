@@ -164,11 +164,12 @@ def build_digest_feed(reports, kind):
     return ET.tostring(root, encoding='utf-8', xml_declaration=True)
 
 
-def build_opml():
+def build_opml(include_latest=True):
     root = ET.Element('opml', version='2.0')
     ET.SubElement(ET.SubElement(root, 'head'), 'title').text = '阁《内部参考》订阅'
     folder = ET.SubElement(ET.SubElement(root, 'body'), 'outline', text='阁《内部参考》', title='阁《内部参考》')
-    for name, filename in [('最新形势', 'feed.xml')] + [(name, f'feed-{kind}.xml') for kind, name in KINDS.items()]:
+    feeds = [('最新形势', 'feed.xml')] if include_latest else []
+    for name, filename in feeds + [(name, f'feed-{kind}.xml') for kind, name in KINDS.items()]:
         ET.SubElement(folder, 'outline', type='rss', text='阁《内部参考》·' + name,
                       title='阁《内部参考》·' + name, xmlUrl=BASE + filename, htmlUrl=BASE)
     return ET.tostring(root, encoding='utf-8', xml_declaration=True)
@@ -184,9 +185,11 @@ def stage_subscriptions(data_root, destination):
     for report in reports:
         (destination / 'reports' / (report['id'] + '.html')).write_text(render_report(report), encoding='utf-8')
     (destination / 'subscriptions.opml').write_bytes(build_opml())
+    (destination / 'subscriptions-reports.opml').write_bytes(build_opml(include_latest=False))
     archive = ''.join(f'<li><a href="reports/{r["id"]}.html">{title(r)}</a></li>' for r in sorted(reports, key=lambda r: r['from'], reverse=True))
     (destination / 'subscriptions.html').write_text(page('订阅与周月年归档',
-        '<p><a href="subscriptions.opml">下载四订阅 OPML 导入清单</a></p>'
+        '<p><a href="subscriptions-reports.opml">已有最新形势：一次导入周报、月报、年报</a></p>'
+        '<p><a href="subscriptions.opml">首次使用：下载全部四订阅 OPML 清单</a></p>'
         '<p>在 NetNewsWire 中用 OPML 导入功能选择此文件；也可点下方链接，复制地址后在 Feeds 右下角“＋”逐个添加。'
         '已有最新形势订阅时，只需添加周报、月报、年报三个地址，避免与 feed-mobile.xml 重复订阅。'
         '长按订阅 → Get Info → Notify About New Articles 可开启通知。</p>'

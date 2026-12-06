@@ -9,6 +9,12 @@ from pipeline.digest_feed import bounds, refresh, build_digest_feed, render_repo
 
 
 class DigestTests(unittest.TestCase):
+    def test_reports_only_import_does_not_duplicate_latest_feed(self):
+        outlines = ET.fromstring(build_opml(include_latest=False)).findall('body/outline/outline')
+        self.assertEqual(len(outlines), 3)
+        self.assertEqual({item.attrib['xmlUrl'].rsplit('/', 1)[1] for item in outlines},
+                         {'feed-weekly.xml', 'feed-monthly.xml', 'feed-yearly.xml'})
+
     def test_calendar_boundaries(self):
         self.assertEqual(tuple(map(str, bounds('weekly', '2027-01-01'))), ('2026-12-28', '2027-01-03'))
         self.assertEqual(str(bounds('monthly', '2028-02-15')[1]), '2028-02-29')

@@ -1,0 +1,56 @@
+{
+  "run_id": "20261206-2029-israel-coalition-fix-b",
+  "input_file": "20261206-2029-israel-coalition-fix-b.json",
+  "input_hash": "0f25ea86f67905fcc8adf166be4acdebf433a9972f7ddf996be60c99d5cd704f",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-06T20:29:27+08:00",
+  "processed_at": "2026-12-06T12:32:18+00:00",
+  "coverage_notes": "本轮读取最新自动编辑协议、编辑偏好、来源登记、12月5日及12月6日公开档案、储备档案与上轮交接/程序回执。针对上轮因缺verification字段被暂缓的以色列组阁更新，实际打开并阅读Reuters（Investing.com转载）、Al Jazeera/AFP及The Guardian三篇报道，保留原event_id及事件日期，补齐verification=B。其余四条暂缓线索未在本轮完成新增原文核验，继续暂缓。已恢复的英国—非盟资金公告不重复创建。未完成全洲覆盖；未取得本轮音频ASR新产物。",
+  "decisions": [
+    {
+      "lead_id": "gambia-count",
+      "title": "冈比亚总统选举计票",
+      "reason": "地区媒体披露部分计票，但未取得选举委员会最终结果；来源覆盖的选区与计票时点不同，不能据此发布最终结果。",
+      "sources": [
+        "https://3news.com/news/world/gambia-presidential-election-barrow-results",
+        "https://standard.gm/election-results"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "nz-investor-visa",
+      "title": "新西兰投资移民政策调整",
+      "reason": "已读取移民局原始公告，但本轮没有第二条已实际阅读且独立支持同一政策细节的来源；政策生效日期为12月7日，不能提前表述为已生效。",
+      "sources": [
+        "https://www.immigration.govt.nz/about-us/news-centre/investor-visa-changes-take-effect-on-7-december/"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "us-military-execution",
+      "title": "美国军事司法死刑执行",
+      "reason": "已读取美国陆军公告，但美联社原文本轮未能读取，缺少独立来源核验；暂不发布涉及具体执行事实的报道。",
+      "sources": [
+        "https://www.army.mil/article/297291",
+        "https://apnews.com/article/b51d6938e90e97eff319af229f0a2487"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "doha-lavrov",
+      "title": "俄罗斯外长与卡塔尔埃米尔会面",
+      "reason": "已读取卡塔尔埃米尔办公室原始通报，但尚未取得第二个实际阅读的独立来源；并需与多哈论坛既有记录区分会见和论坛出席。",
+      "sources": [
+        "https://www.diwan.gov.qa/en/briefing-room/news/general/ao/2026/december/5/hh-the-amir-meets-with-heads-of-state-and-government-participating-in-doha-forum"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261206-israel-coalition-deadline",
+      "title": "以色列组阁谈判进入最后期限，极端正统派领导人审议兵役豁免提案",
+      "decision": "held",
+      "reason": "Publication gate: Audit timestamps must include a timezone"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

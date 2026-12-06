@@ -1,0 +1,39 @@
+import copy
+import unittest
+from pipeline.auto_editor import validate_automated_review
+
+
+class AutoEditorTests(unittest.TestCase):
+    def setUp(self):
+        self.bundle = {'editor_mode': 'automated', 'reviewed_at': '2026-12-06T11:00:00+00:00'}
+        self.item = {'sources': [{'url': 'https://example.com/a'}, {'url': 'https://example.org/b'}],
+                     'editorial_review': {'value_rationale': 'A concrete cross-border policy change',
+                        'material_uncertainty': False, 'claim_status': 'confirmed', 'claim_type': 'reported_event',
+                        'source_checks': [
+                            {'url': 'https://example.com/a', 'original_origin': 'Original newsroom A',
+                             'read_status': 'read', 'read_at': '2026-12-06T10:00:00+00:00', 'supports_claim': True},
+                            {'url': 'https://example.org/b', 'original_origin': 'Original newsroom B',
+                             'read_status': 'read', 'read_at': '2026-12-06T10:30:00+00:00', 'supports_claim': True}]}}
+
+    def test_explicit_read_evidence_and_independent_origins_are_required(self):
+        self.assertEqual(validate_automated_review(self.bundle, self.item), [])
+        self.item['editorial_review']['source_checks'][1]['original_origin'] = 'Original newsroom A'
+        self.assertTrue(validate_automated_review(self.bundle, self.item))
+        self.item['editorial_review']['material_uncertainty'] = True
+        self.assertTrue(validate_automated_review(self.bundle, self.item))
+
+    def test_failed_reads_and_missing_review_are_not_approvals(self):
+        self.item['editorial_review']['source_checks'][0]['read_status'] = 'blocked'
+        self.assertTrue(validate_automated_review(self.bundle, self.item))
+        self.item.pop('editorial_review')
+        self.assertTrue(validate_automated_review(self.bundle, self.item))
+
+    def test_an_announcement_exception_requires_an_actual_official_page(self):
+        review = self.item['editorial_review']
+        review.update(claim_status='official_announcement', claim_type='policy_announcement')
+        self.assertTrue(validate_automated_review(self.bundle, self.item))
+        self.item['sources'][0]['url'] = 'https://www.mofa.go.jp/press/release/notice.html'
+        review['source_checks'][0].update(url=self.item['sources'][0]['url'], source_kind='official')
+        self.assertEqual(validate_automated_review(self.bundle, self.item), [])
+        review['claim_type'] = 'reported_event'
+        self.assertTrue(validate_automated_review(self.bundle, self.item))

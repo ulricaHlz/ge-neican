@@ -6,6 +6,10 @@ from html import escape
 import json
 from urllib.parse import quote
 import xml.etree.ElementTree as ET
+try:
+    from .news_history import render_history, news_filename
+except ImportError:
+    from news_history import render_history, news_filename
 
 BASE = "https://ulricahlz.github.io/ge-neican/"
 ATOM = "http://www.w3.org/2005/Atom"
@@ -94,7 +98,7 @@ def build_feed(data_root, feed_path="feed.xml"):
         item = ET.SubElement(channel, "item")
         identity = quote(event["event_id"], safe="")
         ET.SubElement(item, "title").text = region_title(event)
-        ET.SubElement(item, "link").text = BASE if event.get("category") == "订阅服务" else BASE + "#event-" + identity
+        ET.SubElement(item, "link").text = BASE if event.get("category") == "订阅服务" else BASE + "news/" + news_filename(event["event_id"])
         ET.SubElement(item, "guid", isPermaLink="false").text = "ge-neican:" + event["event_id"]
         ET.SubElement(item, "pubDate").text = format_datetime(event_date(event).astimezone(timezone.utc), usegmt=True)
         facts = event.get("facts") or ""
@@ -104,6 +108,7 @@ def build_feed(data_root, feed_path="feed.xml"):
             text = paragraph if isinstance(paragraph, str) else paragraph.get("text", "")
             if text:
                 body.append("<p>" + escape(text).replace("\n", "<br />") + "</p>")
+        body.append(render_history(event))
         sources = []
         for source in event.get("sources", []):
             url = source.get("url", "")

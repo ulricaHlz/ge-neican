@@ -1,7 +1,7 @@
 """Publish explicit editorial approvals and retain idempotent audit receipts."""
 
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 import json
 import os
@@ -10,8 +10,12 @@ import tempfile
 
 try:
     from .publisher import validate
+    from .news_history import validate_history
+    from .auto_editor import validate_automated_review
 except ImportError:
     from publisher import validate
+    from news_history import validate_history
+    from auto_editor import validate_automated_review
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -78,6 +82,9 @@ def publish_directory(data_root, inputs, now, apply=False):
         for item in bundle['items']:
             candidate = {**item, 'reviewed_by': bundle['reviewed_by']}
             errors = validate(candidate)
+            local_review_date = aware(reviewed_at).astimezone(timezone(timedelta(hours=8))).date()
+            errors.extend(validate_history(item, local_review_date))
+            errors.extend(validate_automated_review(bundle, item))
             if candidate.get('verification') not in {'A', 'B'}:
                 errors.append('only verified A/B evidence approvals may publish')
             if candidate.get('display_level', 'B') not in {'A', 'B'}:
@@ -92,7 +99,7 @@ def publish_directory(data_root, inputs, now, apply=False):
             if old_day and old['time'] != item['time']:
                 raise ValueError('An update must retain the original event date')
             day = old_day or item['time']
-            if datetime.fromisoformat(day).date() > aware(reviewed_at).date():
+            if datetime.fromisoformat(day).date() > local_review_date:
                 raise ValueError('A future occurrence cannot be published as current news')
             hidden = {'reviewed_by', 'evidence_notes', 'first_discovered_at', 'source_published_at', 'candidate_ids'}
             published = {**(old or {}), **{k: v for k, v in item.items() if k not in hidden}}
@@ -100,7 +107,10 @@ def publish_directory(data_root, inputs, now, apply=False):
                 # Site publication time is distinct from source and event dates.
                 published['published_at'] = now
             updates = list((old or {}).get('updates', []))
-            updates.append({'at': reviewed_at, 'kind': 'substantive_update' if old else 'new_record',
+            kind = item.get('change_kind', 'substantive_update') if old else 'new_record'
+            if kind not in {'new_record', 'substantive_update', 'claim_revision', 'history_enrichment'}:
+                raise ValueError('Unsupported editorial change kind')
+            updates.append({'at': reviewed_at, 'kind': kind,
                             'note': '来源及关键事实经编辑审核后入库。'})
             published['updates'] = updates
             archive = archives.setdefault(day, {'items': []})

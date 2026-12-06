@@ -4,9 +4,10 @@ import argparse
 import json
 import re
 import shutil
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from rss_feed import build_feed, isolate_feed
-from digest_feed import stage_subscriptions
+from digest_feed import stage_subscriptions, page
 
 
 def stage(root: Path, destination: Path, revision: str) -> int:
@@ -28,9 +29,16 @@ def stage(root: Path, destination: Path, revision: str) -> int:
         target = destination / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(root / relative, target)
-    (destination / "feed.xml").write_bytes(build_feed(root / "data"))
+    feed = build_feed(root / "data")
+    (destination / "feed.xml").write_bytes(feed)
     (destination / "feed-mobile.xml").write_bytes(build_feed(root / "data", "feed-mobile.xml"))
     stage_subscriptions(root / "data", destination)
+    (destination / "news").mkdir(exist_ok=True)
+    for item in ET.fromstring(feed).findall('channel/item'):
+        filename = item.findtext('link', '').rsplit('/', 1)[-1]
+        if re.fullmatch(r'[a-f0-9]{20}\.html', filename):
+            (destination / 'news' / filename).write_text(
+                page(item.findtext('title'), item.findtext('description', '')), encoding='utf-8')
     (destination / "feeds/latest.xml").write_bytes(isolate_feed(build_feed(root / "data"), "feeds/latest.xml"))
     homepage = destination / "index.html"
     html = homepage.read_text(encoding="utf-8")
@@ -39,6 +47,19 @@ def stage(root: Path, destination: Path, revision: str) -> int:
     html = html.replace("a.append(make('h3',String(++j)", "a.id='event-'+encodeURIComponent(n.event_id||n.title);a.append(make('h3',String(++j)", 1)
     html = html.replace("const ds=dates.slice(0,feedLimit);", "const ds=location.hash.startsWith('#event-')?dates:dates.slice(0,feedLimit);", 1)
     html = html.replace("start()</script>", "start();new MutationObserver(()=>{const target=document.getElementById(location.hash.slice(1));if(target)target.scrollIntoView()}).observe(el('news'),{childList:true})</script>", 1)
+    # Latest-news history follows the facts; period-topic ordering stays unchanged.
+    changes = [
+        ("let a=make('article','');", "let deferredHistory=null;let a=make('article','');"),
+        ("if(n.timeline?.length){", "const timeline=n.history??n.timeline;if(timeline?.length){"),
+        ("tl.className='timeline';for(const step of n.timeline)", "tl.className=activePeriod==='today'?'timeline news-history':'timeline';for(const step of timeline)"),
+        ("a.append(tl)}if(Array.isArray(n.metrics)", "if(activePeriod==='today')deferredHistory=tl;else a.append(tl)}if(Array.isArray(n.metrics)"),
+        ("for(const v of n.visuals||[])", "if(deferredHistory){a.append(make('h4','历史事件时间线'),deferredHistory)}for(const v of n.visuals||[])"),
+    ]
+    for before, after in changes:
+        if html.count(before) != 1:
+            raise ValueError('Homepage history rendering changed; review the staging adapter')
+        html = html.replace(before, after, 1)
+    html = html.replace('</style>', '.news-history{border-left-style:dashed;border-left-width:1px}</style>', 1)
     homepage.write_text(html, encoding="utf-8")
     (destination / "release.json").write_text(
         json.dumps({"commit": revision}) + "\n", encoding="utf-8"

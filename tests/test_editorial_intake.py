@@ -36,7 +36,7 @@ class EditorialIntakeTests(unittest.TestCase):
         (root / 'index.json').write_text('[]')
         inbox = root / 'editorial-inbox'
         inbox.mkdir()
-        (inbox / 'run.json').write_text(json.dumps(run or self.run))
+        (inbox / 'run.json').write_text(json.dumps(run or self.run) + '\n')
         return root, inbox
 
     def test_single_handoff_publishes_approved_and_retains_held_reason(self):
@@ -53,6 +53,9 @@ class EditorialIntakeTests(unittest.TestCase):
             audit = json.loads((root / 'editorial-runs/run.json').read_text(encoding='utf-8'))
             self.assertTrue(any(d['decision'] == 'held' and 'single-party' in d['reason']
                                 for d in audit['decisions']))
+            original = (inbox / 'run.json').read_bytes()
+            (inbox / 'run.json').write_bytes(original.replace(b'\r\n', b'\n') if b'\r\n' in original
+                                             else original.replace(b'\n', b'\r\n'))
             self.assertEqual(ingest_directory(root, inbox, self.now, apply=True)['skipped'], 1)
             self.assertEqual(publish_directory(root, root / 'reviewed', self.now, apply=True)['added'], 0)
 

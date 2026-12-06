@@ -16,6 +16,12 @@ def feed_rows(raw):
              item.findtext('description')) for item in ET.fromstring(raw).findall('./channel/item')]
 
 
+def text_digest(raw):
+    # Compare UTF-8 static content across Windows worktrees and Linux artifacts.
+    # Only CRLF/LF is normalized; changed text/data must still fail acceptance.
+    return sha256(raw.replace(b'\r\n', b'\n')).digest()
+
+
 def verify(stage, revision, fetch):
     release = json.loads(fetch('release.json'))
     if release.get('commit') != revision:
@@ -23,7 +29,7 @@ def verify(stage, revision, fetch):
     checked = ['release.json']
     public_index = json.loads((stage / 'data/index.json').read_text(encoding='utf-8'))
     for path in ['index.html', 'data/index.json', *[f'data/{day}.json' for day in public_index]]:
-        if sha256(fetch(path)).digest() != sha256((stage / path).read_bytes()).digest():
+        if text_digest(fetch(path)) != text_digest((stage / path).read_bytes()):
             raise ValueError('Live public content differs: ' + path)
         checked.append(path)
     for name in ('latest', 'weekly', 'monthly', 'yearly'):
@@ -41,7 +47,7 @@ def verify(stage, revision, fetch):
             if not link.startswith(BASE):
                 raise ValueError('Unexpected public article URL')
             article = link[len(BASE):]
-            if sha256(fetch(article)).digest() != sha256((stage / article).read_bytes()).digest():
+            if text_digest(fetch(article)) != text_digest((stage / article).read_bytes()):
                 raise ValueError('Live article differs: ' + article)
             checked.append(article)
     return dict(status='verified', revision=revision,

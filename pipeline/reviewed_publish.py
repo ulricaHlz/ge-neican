@@ -49,6 +49,18 @@ def delay(start, end):
     return seconds
 
 
+def input_fingerprints(raw):
+    """Preserve immutable JSON across Git's LF/CRLF checkout conversion.
+
+    Read legacy byte hashes too. Escaped newlines inside string values are not
+    changed, and any substantive JSON edit still invalidates the receipt.
+    """
+    normalized = raw.replace(b'\r\n', b'\n')
+    canonical = sha256(normalized).hexdigest()
+    return canonical, {canonical, sha256(raw).hexdigest(),
+                       sha256(normalized.replace(b'\n', b'\r\n')).hexdigest()}
+
+
 def publish_directory(data_root, inputs, now, apply=False):
     index_path = data_root / 'index.json'
     days = json.loads(index_path.read_text(encoding='utf-8'))
@@ -63,11 +75,11 @@ def publish_directory(data_root, inputs, now, apply=False):
     result = {'added': 0, 'updated': 0, 'skipped_bundles': 0, 'apply': apply, 'receipts': []}
     for path in sorted(inputs.glob('*.json')):
         raw = path.read_bytes()
-        fingerprint = sha256(raw).hexdigest()
+        fingerprint, compatible_hashes = input_fingerprints(raw)
         receipt_path = data_root / 'publication' / path.name
         if receipt_path.exists():
             previous = json.loads(receipt_path.read_text(encoding='utf-8'))
-            if previous['input_hash'] != fingerprint:
+            if previous['input_hash'] not in compatible_hashes:
                 raise ValueError('A published approval is immutable; create a new approval file')
             result['skipped_bundles'] += 1
             continue

@@ -33,7 +33,7 @@ class ReviewedPublishTests(unittest.TestCase):
                         first_discovered_at='2026-12-06T08:00:00+00:00')
             bundle = {'decision': 'approved', 'reviewed_by': 'fixture reviewer',
                       'reviewed_at': '2026-12-06T09:00:00+00:00', 'items': [item]}
-            (inputs / 'first.json').write_text(json.dumps(bundle))
+            (inputs / 'first.json').write_text(json.dumps(bundle) + '\n')
             plan = publish_directory(root, inputs, '2026-12-06T10:00:00+00:00')
             self.assertEqual(plan['updated'], 1)
             self.assertEqual(json.loads((root / '2026-12-05.json').read_text())['items'][0]['title'], 'Old')
@@ -48,6 +48,9 @@ class ReviewedPublishTests(unittest.TestCase):
             self.assertEqual(receipt['events'][0]['review_to_store_seconds'], 3600)
             self.assertIsNone(receipt['events'][0]['source_to_store_seconds'])
             self.assertEqual(receipt['events'][0]['previous_record']['title'], 'Old')
+            original = (inputs / 'first.json').read_bytes()
+            (inputs / 'first.json').write_bytes(original.replace(b'\r\n', b'\n') if b'\r\n' in original
+                                               else original.replace(b'\n', b'\r\n'))
             again = publish_directory(root, inputs, '2026-12-06T11:00:00+00:00', apply=True)
             self.assertEqual(again['updated'], 0)
             self.assertEqual(again['skipped_bundles'], 1)

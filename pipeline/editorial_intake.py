@@ -11,9 +11,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 try:
-    from .reviewed_publish import aware, publish_directory, write_json
+    from .reviewed_publish import aware, input_fingerprints, publish_directory, write_json
 except ImportError:
-    from reviewed_publish import aware, publish_directory, write_json
+    from reviewed_publish import aware, input_fingerprints, publish_directory, write_json
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -24,11 +24,11 @@ def ingest_directory(data, inbox, now, apply=False):
     seen = set()
     for source in sorted(inbox.glob('*.json')):
         raw = source.read_bytes()
-        fingerprint = sha256(raw).hexdigest()
+        fingerprint, compatible_hashes = input_fingerprints(raw)
         output = data / 'editorial-runs' / source.name
         if output.exists():
             audit = json.loads(output.read_text(encoding='utf-8'))
-            if audit['input_hash'] != fingerprint:
+            if audit['input_hash'] not in compatible_hashes:
                 raise ValueError('Processed editorial input is immutable; use a new filename')
             result['skipped'] += 1
             continue

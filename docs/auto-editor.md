@@ -28,6 +28,20 @@ GitHub工具调用：repository_full_name=`ulricaHlz/ge-neican`，branch=`main`�
 
 顶层沿用现有批准文件：decision="approved"、editor_mode="automated"、reviewed_by（明确为自动模型编辑，不能冒称人工）、带时区reviewed_at、非空items。每条仍须满足publisher的稳定event_id、实际日期、地区/类别、facts、明确source链接、A/B核验及公开层评分、evidence_notes等要求。新事件与旧事件实质更新分开计数；更新保留原event_id和事件日期。
 
+### 必需字段逐项检查（不能只填文字状态）
+
+每条approved对象必须有：`event_id`、`title`、`time`（YYYY-MM-DD事件原日期）、`region`（亚洲/欧洲/美洲/非洲/大洋洲之一）、`category`（政治/军事/经济之一）、`facts`、`verification`（严格为字面量`A`或`B`）、`immediate_score`和`longitudinal_score`（0–100数字）、匹配的`display_level`（A/B）、`sources`（至少两个不同域名的具体HTTPS来源对象`{name,url}`）、`evidence_notes`、`editorial_review`。
+
+`verification_status="confirmed"`等说明字段**不能替代verification**，`display_level="A"`也不代表核验等级。二者分别表达证据状态与新闻价值。不要因漏字段就让脚本默认B；证据不够必须held。评分映射：即时>=80或即时>=70且长期>=75为A；否则即时>=60或即时>=50且长期>=65为B，低于此不公开。已有事件更新可从真实原记录继承字段，再检查完整性，不得改事件日期、覆盖既有更新历史或另起ID。
+
+精简结构提示（仅字段结构，不可把占位符当新闻提交）：
+
+```json
+{"event_id":"稳定ID","title":"核验后的标题","time":"原事件日期","region":"亚洲","category":"政治","facts":"实际核验事实","verification":"B","immediate_score":65,"longitudinal_score":70,"display_level":"B","sources":[{"name":"实际出处1","url":"具体HTTPS链接1"},{"name":"实际出处2","url":"具体HTTPS链接2"}],"evidence_notes":"具体核验与差异","editorial_review":{"value_rationale":"具体价值和增量","material_uncertainty":false,"claim_status":"confirmed","claim_type":"reported_event","source_checks":[{"url":"与sources中一致的真实URL1","read_at":"实际ISO时间含时区","read_status":"read","supports_claim":true,"original_origin":"真实原始出处1"},{"url":"与sources中一致的真实URL2","read_at":"实际ISO时间含时区","read_status":"read","supports_claim":true,"original_origin":"真实原始出处2"}]}}
+```
+
+先检查程序产出的editorial-runs；若是缺字段/枚举/日期不兼容导致held，且真实核验材料足够，按报错修正后新建另一份inbox；保留失败原记录，不改写它，也不重复提交错误格式。若证据本身不足，继续held，不能为让流水线变绿而调整核验结论。
+
 每个item增加editorial_review：
 
 - value_rationale：入选的实际价值及新增事实；不写泛泛影响模板。

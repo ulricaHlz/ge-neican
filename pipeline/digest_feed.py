@@ -9,6 +9,7 @@ from html import escape
 import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
+from zipfile import ZIP_DEFLATED, ZipFile
 
 try:
     from .rss_feed import BASE, ATOM, event_date
@@ -186,10 +187,19 @@ def stage_subscriptions(data_root, destination):
         (destination / 'reports' / (report['id'] + '.html')).write_text(render_report(report), encoding='utf-8')
     (destination / 'subscriptions.opml').write_bytes(build_opml())
     (destination / 'subscriptions-reports.opml').write_bytes(build_opml(include_latest=False))
+    with ZipFile(destination / 'subscriptions-reports.zip', 'w', compression=ZIP_DEFLATED) as package:
+        package.writestr('subscriptions-reports.opml', build_opml(include_latest=False))
     archive = ''.join(f'<li><a href="reports/{r["id"]}.html">{title(r)}</a></li>' for r in sorted(reports, key=lambda r: r['from'], reverse=True))
     (destination / 'subscriptions.html').write_text(page('订阅与周月年归档',
-        '<p><a href="subscriptions-reports.opml">已有最新形势：一次导入周报、月报、年报</a></p>'
-        '<p><a href="subscriptions.opml">首次使用：下载全部四订阅 OPML 清单</a></p>'
+        '<p><a href="subscriptions-reports.opml" download="subscriptions-reports.opml" '
+        'style="display:inline-block;padding:12px 18px;background:#1769aa;color:white;border-radius:8px">'
+        '下载周报、月报、年报导入文件</a></p>'
+        '<p><a href="subscriptions-reports.zip" download="subscriptions-reports.zip">'
+        'iPhone 备用下载：ZIP 压缩包</a></p>'
+        '<p>请在 Safari 中点击下载按钮，无需长按或在分享菜单中寻找保存。'
+        '如果 OPML 仍显示为文字，改点 ZIP 下载；下载后打开“文件”→“下载项”，点 ZIP 解压，'
+        '再到 NetNewsWire → 齿轮 → Import Subscriptions，选择解压出来的 subscriptions-reports.opml。</p>'
+        '<p><a href="subscriptions.opml" download="subscriptions.opml">首次使用：下载全部四订阅 OPML 清单</a></p>'
         '<p>在 NetNewsWire 中用 OPML 导入功能选择此文件；也可点下方链接，复制地址后在 Feeds 右下角“＋”逐个添加。'
         '已有最新形势订阅时，只需添加周报、月报、年报三个地址，避免与 feed-mobile.xml 重复订阅。'
         '长按订阅 → Get Info → Notify About New Articles 可开启通知。</p>'

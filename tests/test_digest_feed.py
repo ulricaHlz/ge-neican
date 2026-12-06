@@ -4,11 +4,27 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 import xml.etree.ElementTree as ET
+from zipfile import ZipFile
 
-from pipeline.digest_feed import bounds, refresh, build_digest_feed, render_report, build_opml
+from pipeline.digest_feed import bounds, refresh, build_digest_feed, render_report, build_opml, stage_subscriptions
 
 
 class DigestTests(unittest.TestCase):
+    def test_download_package_contains_valid_utf8_three_feed_list(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'digests').mkdir()
+            target = root / 'site'
+            target.mkdir()
+            stage_subscriptions(root, target)
+            with ZipFile(target / 'subscriptions-reports.zip') as package:
+                self.assertEqual(package.namelist(), ['subscriptions-reports.opml'])
+                data = package.read('subscriptions-reports.opml')
+                self.assertIn('周报', data.decode('utf-8'))
+                self.assertEqual(len(ET.fromstring(data).findall('body/outline/outline')), 3)
+            self.assertIn('download="subscriptions-reports.opml"',
+                          (target / 'subscriptions.html').read_text(encoding='utf-8'))
+
     def test_reports_only_import_does_not_duplicate_latest_feed(self):
         outlines = ET.fromstring(build_opml(include_latest=False)).findall('body/outline/outline')
         self.assertEqual(len(outlines), 3)

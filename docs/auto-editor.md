@@ -4,6 +4,16 @@
 
 ## 每轮实际操作
 
+### 按新闻类型核验（2026-12-08用户授权，优先于旧的一律双原始来源要求）
+
+日常新闻不以拿到裁判原文、独立现场证明或第二份原始材料作为一律前提。使用 `registry/news-evidence-policy.json` 登记的官媒、公共媒体、通讯社及可靠地区媒体，实际阅读具体新闻全文并检查日期、主体、结果和限定条件后，可按“据某媒体报道”发布。官媒身份不是万能确认；同源转载如实标明，不伪装两个独立来源。可靠来源有冲突、核心表述拿不准或只有标题/搜索摘要时继续暂缓。
+
+新增 `claim_status="attributed_report"` 通道：`verification="B"`；`claim_type` 为court_outcome、reported_event、policy_announcement、diplomatic_statement、signed_document、corporate_announcement或research_report；`attribution` 为明确出处的短语，并须原样出现在公开title或facts中。sources可只有一个具体HTTPS链接，source_checks至少一条真实已读、支持限定表述的记录。媒体用source_kind="news_media"，政府原始公告用source_kind="official"；不能仅凭自填标签把未登记网站当可靠媒体。新增媒体须核实实际机构及域名后登记，不为放行虚构媒体身份。
+
+法院裁决可以依据可靠媒体的明确庭审报道，无须强制索取裁判书；不得混淆无须答辩、撤诉、无罪、一审和终审。公司停产/复产可写“公司表示”，不要求独立进厂验证；研究可报道报告发现，不把预测写成已发生损失；政策、外交、签署公告可按实际文件写宣布/计划/签署，不写成已经执行或完成。明确单方归属不等于独立证实。死亡、军事战果、袭击责任及严重指控不得借普通reported_event类型宣称已确认；可报道其声明存在时须清楚归属与未独立证实范围，并仍通过现有适用通道，不能偷换claim_type。
+
+`material_uncertainty=false`仅表示实际要发布的限定报道没有未解决重大疑点，不表示底层单方说法已独立证实。原confirmed通道仍要求两个独立原始来源；历史来源和真实阅读时间要求不变。官媒/可靠媒体报道不得仅因没有裁判原文、另一媒体打不开或同源公告而被自动丢弃。优先重查因此暂缓的高价值线索，以新交接记录发布或合并原事件，不自动批准旧暂缓、不改旧回执；保持原ID、日期、GUID和网站/Feed同步验收。此调整不修改原每小时监测任务或音频调度。
+
 ### 统一增量入口（2026-12-08，优先于下文逐批重读）
 
 每轮先读 `data/lead-queue-summary.json`，它是有上限的未核验待办摘要；需要下一批时再读 `data/lead-queue.json`，不是重读所有日期档案或整个聊天。程序把来源采集和聊天导入按具体URL合并，列出待核验、已有事件关联提示、已处理、暂缓及到期复查；`related_event_ids`只是链接匹配提示，不是语义合并或核验结果。先处理更正、实质变化及高价值线索，其余保留排队；没有合格项如实零发布。
@@ -66,7 +76,7 @@ GitHub工具调用：repository_full_name=`ulricaHlz/ge-neican`，branch=`main`�
 
 ### 必需字段逐项检查（不能只填文字状态）
 
-每条approved对象必须有：`event_id`、`title`、`time`（YYYY-MM-DD事件原日期）、`region`（亚洲/欧洲/美洲/非洲/大洋洲之一）、`category`（政治/军事/经济之一）、`facts`、`verification`（严格为字面量`A`或`B`）、`immediate_score`和`longitudinal_score`（0–100数字）、匹配的`display_level`（A/B）、`sources`（至少两个不同域名的具体HTTPS来源对象`{name,url}`）、`evidence_notes`、`editorial_review`。
+每条approved对象必须有：`event_id`、`title`、`time`（YYYY-MM-DD事件原日期）、`region`（亚洲/欧洲/美洲/非洲/大洋洲之一）、`category`（政治/军事/经济之一）、`facts`、`verification`（严格为字面量`A`或`B`）、`immediate_score`和`longitudinal_score`（0–100数字）、匹配的`display_level`（A/B）、`sources`（具体HTTPS来源对象`{name,url}`；attributed_report可一项，其他通道保留至少两个不同域名）、`evidence_notes`、`editorial_review`。
 
 `verification_status="confirmed"`等说明字段**不能替代verification**，`display_level="A"`也不代表核验等级。二者分别表达证据状态与新闻价值。不要因漏字段就让脚本默认B；证据不够必须held。评分映射：即时>=80或即时>=70且长期>=75为A；否则即时>=60或即时>=50且长期>=65为B，低于此不公开。已有事件更新可从真实原记录继承字段，再检查完整性，不得改事件日期、覆盖既有更新历史或另起ID。
 
@@ -82,9 +92,9 @@ GitHub工具调用：repository_full_name=`ulricaHlz/ge-neican`，branch=`main`�
 
 - value_rationale：入选的实际价值及新增事实；不写泛泛影响模板。
 - material_uncertainty：仅在核心发布事实已无未解决重大疑点时为false。
-- claim_status：confirmed，或official_announcement。
+- claim_status：confirmed、official_announcement，或上文attributed_report。
 - claim_type：confirmed事项用reported_event；official_announcement仅限policy_announcement、diplomatic_statement、signed_document，事实表述仅到“宣布、表示、签署”等已由原文验证的层级，不把承诺写为落实，不把军事战果/伤亡声称归入这个例外。
-- source_checks：至少两项，url须来自本条sources，包含真实read_at、read_status="read"、supports_claim=true、original_origin（真正原始机构/作者，而不是转载站点）。读取失败不得填read；同源转载不得改名伪装独立来源。confirmed至少两个独立原始来源；official_announcement至少有实际读过的政府/机构原始文件，source_kind="official"，并交叉核对报道。
+- source_checks：attributed_report至少一项；其他通道至少两项，url须来自本条sources，包含真实read_at、read_status="read"、supports_claim=true、original_origin（真正原始机构/作者，而不是转载站点）。读取失败不得填read；同源转载不得改名伪装独立来源。confirmed至少两个独立原始来源；official_announcement至少有实际读过的政府/机构原始文件，source_kind="official"，并交叉核对报道。
 
 保留evidence_notes说明具体核验、差异和排除内容；精确源发布时间无法核准时source_published_at为null，不以抓取时间冒充源发布时间。脚本拒绝不合规批准；它校验的是编辑记录结构和来源关系声明，不能替代真实阅读。
 

@@ -4,8 +4,10 @@ from pathlib import Path
 from urllib.parse import urlsplit
 try:
     from .editorial_scoring import classify_scores
+    from .auto_editor import attributed_report_errors
 except ImportError:
     from editorial_scoring import classify_scores
+    from auto_editor import attributed_report_errors
 ROOT=Path(__file__).resolve().parents[1]
 REGIONS={'亚洲','欧洲','美洲','非洲','大洋洲'}
 def validate(n):
@@ -29,7 +31,8 @@ def validate(n):
         if not isinstance(score,(int,float)) or not 60<=score<=100: errors.append('importance')
     sources=n.get('sources',[])
     if not sources or any(urlsplit(s.get('url','')).scheme!='https' or urlsplit(s.get('url','')).path in ('','/') for s in sources): errors.append('specific source required')
-    if n.get('verification') in ('A','B') and len({urlsplit(s.get('url','')).hostname for s in sources})<2: errors.append('independent evidence review required')
+    if n.get('verification') in ('A','B') and len({urlsplit(s.get('url','')).hostname for s in sources})<2:
+        if attributed_report_errors(n):errors.append('independent evidence review or eligible attributed report required')
     if not n.get('reviewed_by') or not n.get('evidence_notes'): errors.append('review record required')
     return errors
 def write(path,data):

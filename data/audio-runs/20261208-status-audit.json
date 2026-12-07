@@ -1,0 +1,22 @@
+{
+  "kind": "status_audit",
+  "checked_at": "2026-12-07T18:46:37+00:00",
+  "timezone": "Asia/Singapore",
+  "latest_persisted_execution": "data/audio-runs/20261207-1203.json",
+  "latest_execution_summary": {"asr_completed": 0, "episodes_pending": 6, "audio_downloaded": false, "basis": "Persisted prior-run record, not a new transcription attempt"},
+  "current_accessibility_check": {
+    "episode_id": "6b1568f88b841ef58e573d49",
+    "episode_url": "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49",
+    "page_http_status": 200,
+    "audio_head_http_status": 200,
+    "audio_content_type": "audio/mp4",
+    "reported_audio_bytes": 14445282,
+    "full_download_attempted": false,
+    "asr_attempted": false
+  },
+  "local_dependency_check": {"faster_whisper_available": false, "whisper_available": false, "qwen_asr_available": false, "torch_available": true},
+  "historical_ledger": {"path": "data/audio/2026-12-06.json", "contains_machine_transcript_statuses": true, "private_transcript_contents_revalidated": false},
+  "conclusion": "Continuous download-ASR-review-publication is not verified healthy. Current public audio accessibility does not prove a cloud runner can download or transcribe it. Older transcript ledger metadata is not proof of current execution.",
+  "gpu_called": false,
+  "original_hourly_monitor_modified": false
+}

@@ -1,9 +1,96 @@
 import copy
 import unittest
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from pipeline.auto_editor import validate_automated_review
+from pipeline.publisher import validate
+from pipeline.editorial_intake import ingest_directory
+from pipeline.reviewed_publish import publish_directory
 
 
 class AutoEditorTests(unittest.TestCase):
+    def attributed_item(self):
+        item = copy.deepcopy(self.item)
+        url = 'https://english.news.cn/20261207/specific-court-report/c.html'
+        item.update(event_id='test-court', title='据新华社报道：某案作出裁决',
+                    facts='据新华社报道，法院就该案作出裁决。', time='2026-12-07',
+                    region='大洋洲', category='政治', verification='B', importance_score=70,
+                    reviewed_by='自动模型编辑', evidence_notes='实际阅读具体报道，仅发布报道支持的裁决结果。',
+                    sources=[{'name': '新华社', 'url': url}])
+        review = item['editorial_review']
+        review.update(claim_status='attributed_report', claim_type='court_outcome', attribution='据新华社报道')
+        review['source_checks'] = [dict(url=url, original_origin='新华社法院报道', source_kind='news_media',
+                                       read_status='read', read_at='2026-12-06T10:00:00+00:00', supports_claim=True)]
+        return item
+
+    def test_attributed_court_report_does_not_require_judgment_or_second_outlet(self):
+        item = self.attributed_item()
+        self.assertEqual(validate_automated_review(self.bundle, item), [])
+        self.assertEqual(validate(item), [])
+
+    def test_attributed_report_passes_real_intake_and_publisher_without_losing_attribution(self):
+        with TemporaryDirectory() as temporary:
+            data = Path(temporary)
+            inbox = data / 'editorial-inbox'
+            inbox.mkdir()
+            (data / 'index.json').write_text('[]', encoding='utf-8')
+            run = dict(run_id='fixture-attributed', reviewed_by='自动模型编辑',
+                       reviewed_at='2026-12-07T11:00:00+00:00', approved=[self.attributed_item()],
+                       held=[], rejected=[], coverage_notes='test fixture, never submitted')
+            (inbox / 'test.json').write_text(json.dumps(run), encoding='utf-8')
+            now = '2026-12-07T12:00:00+00:00'
+            self.assertEqual(ingest_directory(data, inbox, now, apply=True)['approved'], 1)
+            self.assertEqual(publish_directory(data, data / 'reviewed', now, apply=True)['added'], 1)
+            row = json.loads((data / '2026-12-07.json').read_text(encoding='utf-8'))['items'][0]
+            self.assertIn('据新华社报道', row['facts'])
+            self.assertEqual(row['editorial_review']['claim_status'], 'attributed_report')
+            self.assertEqual(row['verification'], 'B')
+
+    def test_attributed_report_must_show_attribution_in_public_text(self):
+        item = self.attributed_item()
+        item['title'] = '某案作出裁决'
+        item['facts'] = '法院就该案作出裁决。'
+        self.assertTrue(validate_automated_review(self.bundle, item))
+        self.assertTrue(validate(item))
+
+    def test_single_report_does_not_become_confirmed_or_military_proof(self):
+        for change in [{'claim_status': 'confirmed'}, {'claim_type': 'military_result'}]:
+            item = self.attributed_item()
+            item['editorial_review'].update(change)
+            self.assertTrue(validate_automated_review(self.bundle, item))
+        item = self.attributed_item()
+        item['verification'] = 'A'
+        self.assertTrue(validate_automated_review(self.bundle, item))
+
+    def test_trusted_outlet_suffix_spoof_and_blocked_read_are_rejected(self):
+        for host in ['english.news.cn.evil.test', 'notnews.cn']:
+            item = self.attributed_item()
+            url = 'https://' + host + '/report.html'
+            item['sources'][0]['url'] = item['editorial_review']['source_checks'][0]['url'] = url
+            self.assertTrue(validate_automated_review(self.bundle, item))
+            self.assertTrue(validate(item))
+        item = self.attributed_item()
+        item['editorial_review']['source_checks'][0]['read_status'] = 'blocked'
+        self.assertTrue(validate_automated_review(self.bundle, item))
+
+    def test_trusted_outlet_label_cannot_make_unknown_domain_trusted(self):
+        item = self.attributed_item()
+        url = 'https://unregistered.example/report.html'
+        item['sources'][0]['url'] = item['editorial_review']['source_checks'][0]['url'] = url
+        self.assertTrue(validate_automated_review(self.bundle, item))
+
+    def test_single_official_notice_can_be_attributed_without_media_copy(self):
+        item = self.attributed_item()
+        url = 'https://www.mofa.go.jp/press/release/notice.html'
+        item.update(title='据日本外务省公告：将举行会谈', facts='据日本外务省公告，将举行会谈。')
+        item['sources'] = [{'name': '日本外务省', 'url': url}]
+        review = item['editorial_review']
+        review.update(claim_type='diplomatic_statement', attribution='据日本外务省公告')
+        review['source_checks'][0].update(url=url, source_kind='official', original_origin='日本外务省')
+        self.assertEqual(validate_automated_review(self.bundle, item), [])
+        self.assertEqual(validate(item), [])
+
     def setUp(self):
         self.bundle = {'editor_mode': 'automated', 'reviewed_at': '2026-12-06T11:00:00+00:00'}
         self.item = {'sources': [{'url': 'https://example.com/a'}, {'url': 'https://example.org/b'}],

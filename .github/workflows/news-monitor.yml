@@ -11,7 +11,7 @@ on:
         default: all
   push:
     branches: [main]
-    paths: ['pipeline/news_monitor.py', 'registry/sources.json', '.github/workflows/news-monitor.yml']
+    paths: ['pipeline/news_monitor.py', 'pipeline/lead_queue.py', 'registry/sources.json', '.github/workflows/news-monitor.yml']
 permissions:
   contents: read
   actions: read

@@ -117,7 +117,7 @@ def publish_directory(data_root, inputs, now, apply=False):
             day = old_day or item['time']
             if datetime.fromisoformat(day).date() > local_review_date:
                 raise ValueError('A future occurrence cannot be published as current news')
-            hidden = {'reviewed_by', 'evidence_notes', 'first_discovered_at', 'source_published_at', 'candidate_ids'}
+            hidden = {'reviewed_by', 'evidence_notes', 'first_discovered_at', 'source_published_at', 'candidate_ids', 'lead_versions'}
             published = ({**old, 'history': item['history']} if history_patch else
                          {**(old or {}), **{k: v for k, v in item.items() if k not in hidden}})
             if not old:

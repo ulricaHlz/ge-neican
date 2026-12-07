@@ -28,6 +28,7 @@ jobs:
           git pull --ff-only origin main
           python -B pipeline/editorial_intake.py --apply
           python -B pipeline/reviewed_publish.py --apply
+          python -B pipeline/lead_queue.py
           python -B pipeline/stage_pages.py "$RUNNER_TEMP/reviewed-site-check" "$(git rev-parse HEAD)"
       - name: Commit reviewed records and durable per-lead decisions
         run: |

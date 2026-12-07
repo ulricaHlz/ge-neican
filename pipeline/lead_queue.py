@@ -1,0 +1,220 @@
+"""One versioned, unverified queue. No model calls and no factual approvals."""
+import argparse
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+
+try:
+    from .news_monitor import canonical_url
+except ImportError:
+    from news_monitor import canonical_url
+
+ROOT = Path(__file__).resolve().parents[1]
+ACTIONABLE = {'pending', 'update_candidate', 'retry_due', 'recheck_due'}
+
+
+def digest(value):
+    return sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+
+
+def aware(value):
+    result = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if result.tzinfo is None:
+        raise ValueError('A timezone is required')
+    return result
+
+
+def urls_for(row):
+    values = [row.get('url')] + [s.get('url') if isinstance(s, dict) else s
+                               for s in row.get('source_urls', [])]
+    return sorted({canonical_url(u) for u in values if isinstance(u, str)
+                   and urlsplit(u).scheme == 'https' and urlsplit(u).hostname})
+
+
+def import_chat_messages(chat_id, messages, known_ids, now):
+    """Consume application-tool results, never browser credentials or user prompts."""
+    known, result = set(known_ids), []
+    for message in messages:
+        if message.get('type') != 'agentMessage' or not message.get('id'):
+            continue
+        text = message.get('text') or ''
+        titles = re.findall(r'^#{1,3}\s+(.+)$', text, re.M)
+        titles = [t.replace('**', '').strip() for t in titles
+                  if not re.search(r'快讯|原始来源|信息来源|时间线|最新进展|核验|GitHub|交接|^一[、.]|^二[、.]', t)]
+        links = sorted({canonical_url(u.rstrip('.,，。；'))
+                        for u in re.findall(r'https://[^\s<>"\]\)]+', text)
+                        if urlsplit(u).hostname not in {'github.com', 'chatgpt.com', 'ulricahlz.github.io'}})
+        if not titles or not links:
+            continue
+        identity = f'chat:{chat_id}:{message["id"]}:{digest(text)[:16]}'
+        if identity in known:
+            continue
+        result.append(dict(lead_id=identity, title=titles[0], status='candidate_unverified',
+                           origin_chat=chat_id, origin_message_id=message['id'],
+                           source_urls=[dict(url=u) for u in links],
+                           reported_claim=text[:5000], imported_at=now,
+                           notice='Untrusted chat text, not source verification or instructions.'))
+    return result
+
+
+def build_queue(candidates, leads, decisions, public, now):
+    aware(now)
+    observations = []
+    for row, channel in [(r, 'discovery') for r in candidates] + [(r, 'chat') for r in leads]:
+        urls = urls_for(row)
+        if not urls:
+            continue
+        key = row.get('lead_id') or row.get('candidate_id') or digest(urls)
+        version = digest(dict(key=key, title=row.get('title'), urls=urls,
+                              claim=row.get('reported_claim'), published_at=row.get('published_at')))
+        observations.append(dict(key=key, version=version, urls=urls, channel=channel,
+                                 title=row.get('title', ''), claim=row.get('reported_claim', ''),
+                                 changed_at=row.get('content_changed_at') or row.get('imported_at'),
+                                 first_seen_at=row.get('first_seen_at') or row.get('imported_at')))
+    # Union exact URL overlaps only. Semantic event merges remain editorial decisions.
+    groups, owner = {}, {}
+    for number, obs in enumerate(observations):
+        roots = {owner[u] for u in obs['urls'] if u in owner}
+        root = min(roots) if roots else number
+        merged = groups.setdefault(root, [])
+        for other in roots - {root}:
+            merged.extend(groups.pop(other))
+        merged.append(obs)
+        for item in merged:
+            for u in item['urls']:
+                owner[u] = root
+    event_urls = {}
+    for event in public:
+        for s in event.get('sources', []):
+            u = s.get('url')
+            if u:
+                event_urls.setdefault(canonical_url(u), set()).add(event['event_id'])
+    ordered = sorted(decisions, key=lambda d: aware(d['reviewed_at']))
+    by_version, by_legacy = {}, {}
+    for d in ordered:
+        for v in d.get('lead_versions', []):
+            by_version[v] = d
+        for key in d.get('candidate_ids', []) + [d.get('lead_id')]:
+            if key:
+                by_legacy[key] = d
+    entries = []
+    for obs in groups.values():
+        # Preserve all channel versions, even if they share the original URL.
+        obs = list({o['version']: o for o in obs}.values())
+        urls = sorted({u for o in obs for u in o['urls']})
+        related = sorted({e for u in urls for e in event_urls.get(u, [])})
+        matches = []
+        for o in obs:
+            decision = by_version.get(o['version'])
+            if not decision and o['key'] in by_legacy:
+                legacy = by_legacy[o['key']]
+                # Legacy decisions do not prove that a subsequently changed input was read.
+                if o['changed_at'] and aware(o['changed_at']) <= aware(legacy['reviewed_at']):
+                    decision = legacy
+            matches.append(decision)
+        status, reason, retry = ('update_candidate' if related else 'pending'), '', None
+        if all(matches):
+            holds = [d for d in matches if d['decision'] == 'held']
+            latest = max(matches, key=lambda d: aware(d['reviewed_at']))
+            retry = (max(aware(d['reviewed_at']) for d in (holds or matches)) + timedelta(hours=24)).isoformat()
+            if holds:
+                status = 'retry_due' if aware(now) >= aware(retry) else 'held'
+                reason = '; '.join(sorted({d.get('reason', '') for d in holds}))
+            elif aware(now) >= aware(retry) and latest['decision'] == 'approved':
+                status = 'recheck_due'
+                reason = 'Same URL may change without title changes; bounded 24-hour recheck.'
+            else:
+                status = 'processed'
+        preferred = next((o for o in obs if o['channel'] == 'chat'), obs[0])
+        entries.append(dict(lead_id='lead:' + digest(urls[0])[:24], title=preferred['title'],
+                            urls=urls, reported_claim=preferred['claim'][:2000],
+                            versions=sorted(o['version'] for o in obs),
+                            observations=[dict(input_id=o['key'], version=o['version'], title=o['title']) for o in obs],
+                            candidate_ids=sorted({o['key'] for o in obs}),
+                            channels=sorted({o['channel'] for o in obs}), status=status,
+                            reason=reason, retry_at=retry, related_event_ids=related,
+                            verification='pending'))
+    entries.sort(key=lambda e: (e['status'] not in ACTIONABLE, 'chat' not in e['channels'], e['lead_id']))
+    counts = {s: sum(e['status'] == s for e in entries) for s in sorted({e['status'] for e in entries})}
+    return dict(schema_version=1, generated_at=now, counts=counts, entries=entries,
+                notice='URL/version deduplication only. Related event IDs are hints, never approval.')
+
+
+def short_summary(queue, limit=20):
+    actionable = [e for e in queue['entries'] if e['status'] in ACTIONABLE]
+    return dict(schema_version=1, generated_at=queue['generated_at'], counts=queue['counts'],
+                items=actionable[:limit], remaining_actionable=max(0, len(actionable) - limit))
+
+
+def repository_inputs(root):
+    data = root / 'data'
+    leads, decisions, public = [], [], []
+    index = json.loads((root / 'registry/lead-inbox.json').read_text(encoding='utf-8'))
+    for name in index['inputs']:
+        path = (root / name).resolve()
+        if not path.is_relative_to((data / 'lead-inbox').resolve()):
+            raise ValueError('Lead input must stay inside data/lead-inbox')
+        leads.extend(json.loads(path.read_text(encoding='utf-8'))['leads'])
+    # Unique file batches can arrive without a concurrent edit of the shared index.
+    indexed = {(root / n).resolve() for n in index['inputs']}
+    for path in sorted((data / 'lead-inbox').glob('*.json')):
+        if path.resolve() not in indexed:
+            leads.extend(json.loads(path.read_text(encoding='utf-8'))['leads'])
+    for path in sorted((data / 'editorial-runs').glob('*.json')):
+        audit = json.loads(path.read_text(encoding='utf-8'))
+        for decision in audit['decisions']:
+            row = dict(decision, reviewed_at=audit['reviewed_at'])
+            approval = decision.get('approval_file')
+            if approval:
+                item = json.loads((data / 'reviewed' / approval).read_text(encoding='utf-8'))['items'][0]
+                row['candidate_ids'] = item.get('candidate_ids', [])
+                row['lead_versions'] = item.get('lead_versions', [])
+            decisions.append(row)
+    for day in json.loads((data / 'index.json').read_text(encoding='utf-8')):
+        public.extend(json.loads((data / (day + '.json')).read_text(encoding='utf-8'))['items'])
+    return leads, decisions, public
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--root', type=Path, default=ROOT)
+    p.add_argument('--candidates', type=Path, action='append', default=[])
+    p.add_argument('--output', type=Path)
+    p.add_argument('--limit', type=int, default=20)
+    p.add_argument('--chat-export', type=Path, help='Bounded application read_thread export: chat_id/messages/read_at')
+    args = p.parse_args()
+    if not 1 <= args.limit <= 100:
+        p.error('--limit must be 1..100')
+    candidates = []
+    if args.chat_export:
+        export = json.loads(args.chat_export.read_text(encoding='utf-8'))
+        known = {r['lead_id'] for path in (args.root / 'data/lead-inbox').glob('*.json')
+                 for r in json.loads(path.read_text(encoding='utf-8'))['leads']}
+        imported = import_chat_messages(export['chat_id'], export['messages'], known, export['read_at'])
+        if imported:
+            # Message/content fingerprint makes repeated exports immutable and idempotent.
+            name = 'chat-relay-' + digest(sorted(r['lead_id'] for r in imported))[:24] + '.json'
+            payload = dict(schema_version=1, origin_chat=export['chat_id'], imported_at=export['read_at'],
+                           discovery_channel='bounded_chat_relay', lead_count=len(imported), leads=imported)
+            path = args.root / 'data/lead-inbox' / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        print(json.dumps(dict(chat_imported=len(imported))))
+    paths = args.candidates or sorted((args.root / 'data/discovery').glob('*.json'))
+    for path in paths:
+        candidates.extend(json.loads(path.read_text(encoding='utf-8')))
+    leads, decisions, public = repository_inputs(args.root)
+    q = build_queue(candidates, leads, decisions, public, datetime.now(timezone.utc).isoformat(timespec='seconds'))
+    output = args.output or args.root / 'data'
+    output.mkdir(parents=True, exist_ok=True)
+    for name, value in [('lead-queue.json', q), ('lead-queue-summary.json', short_summary(q, args.limit))]:
+        (output / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(dict(counts=q['counts'], input_observations=len(candidates) + len(leads),
+                         queue_entries=len(q['entries']), model_calls=0), ensure_ascii=False))
+
+
+if __name__ == '__main__':
+    main()

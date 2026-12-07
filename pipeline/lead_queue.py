@@ -132,11 +132,17 @@ def build_queue(candidates, leads, decisions, public, now):
                 reason = 'Same URL may change without title changes; bounded 24-hour recheck.'
             else:
                 status = 'processed'
-        preferred = next((o for o in obs if o['channel'] == 'chat'), obs[0])
+        needs = [not d or (d['decision'] in {'approved', 'held'} and
+                 aware(now) >= aware(d['reviewed_at']) + timedelta(hours=24)) for d in matches]
+        pending_obs = [o for o, need in zip(obs, needs) if need]
+        display_obs = pending_obs or obs
+        preferred = next((o for o in display_obs if o['channel'] == 'chat'), display_obs[0])
         entries.append(dict(lead_id='lead:' + digest(urls[0])[:24], title=preferred['title'],
                             urls=urls, reported_claim=preferred['claim'][:2000],
                             versions=sorted(o['version'] for o in obs),
-                            observations=[dict(input_id=o['key'], version=o['version'], title=o['title']) for o in obs],
+                            observations=[dict(input_id=o['key'], version=o['version'], title=o['title'],
+                                               needs_review=need, decision=d['decision'] if d else None)
+                                          for o, d, need in zip(obs, matches, needs)],
                             candidate_ids=sorted({o['key'] for o in obs}),
                             channels=sorted({o['channel'] for o in obs}), status=status,
                             reason=reason, retry_at=retry, related_event_ids=related,

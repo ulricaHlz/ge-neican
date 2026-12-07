@@ -99,6 +99,16 @@ class LeadQueueTests(unittest.TestCase):
                     lead_versions=first['observations'])
         self.assertEqual(build_queue([raw], [], [hold], [], NOW)['entries'][0]['status'], 'held')
 
+    def test_new_source_does_not_reprompt_the_already_reviewed_chat_body(self):
+        chat = dict(lead_id='chat:done', title='Old chat story', reported_claim='Long old body',
+                    imported_at=NOW, source_urls=[dict(url='https://example.com/news/1')])
+        first = build_queue([], [chat], [], [], NOW)['entries'][0]
+        done = dict(decision='rejected', reviewed_at=NOW, lead_versions=first['versions'])
+        raw = self.observation()
+        row = build_queue([raw], [chat], [done], [], NOW)['entries'][0]
+        self.assertEqual(row['reported_claim'], '')
+        self.assertEqual(sum(o['needs_review'] for o in row['observations']), 1)
+
 
 if __name__ == '__main__':
     unittest.main()

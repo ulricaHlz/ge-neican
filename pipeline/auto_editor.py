@@ -39,7 +39,7 @@ def validate_automated_review(bundle, item):
         else:
             errors.append('original information origin required')
         host = urlsplit(check.get('url') or '').hostname or ''
-        government_host = host.endswith(('.gov', '.go.jp', '.gov.uk', '.gov.il', '.gov.au', '.gov.cn', '.gov.za', '.europa.eu'))
+        government_host = host.endswith(('.gov', '.go.jp', '.gov.uk', '.gov.il', '.gov.au', '.gov.cn', '.gov.za', '.govt.nz', '.europa.eu'))
         if check.get('source_kind') == 'official' and government_host and check.get('read_status') == 'read':
             official = True
     if review.get('claim_status') == 'confirmed':

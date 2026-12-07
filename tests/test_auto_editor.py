@@ -37,3 +37,18 @@ class AutoEditorTests(unittest.TestCase):
         self.assertEqual(validate_automated_review(self.bundle, self.item), [])
         review['claim_type'] = 'reported_event'
         self.assertTrue(validate_automated_review(self.bundle, self.item))
+
+    def test_new_zealand_policy_notice_is_official_but_not_a_military_confirmation(self):
+        review = self.item['editorial_review']
+        review.update(claim_status='official_announcement', claim_type='policy_announcement')
+        original = 'https://www.beehive.govt.nz/release/policy-notice'
+        self.item['sources'][0]['url'] = original
+        check = review['source_checks'][0]
+        check.update(url=original, source_kind='official')
+        self.assertEqual(validate_automated_review(self.bundle, self.item), [])
+        spoof = 'https://www.beehive.govt.nz.evil.test/release/policy-notice'
+        self.item['sources'][0]['url'] = check['url'] = spoof
+        self.assertTrue(validate_automated_review(self.bundle, self.item))
+        self.item['sources'][0]['url'] = check['url'] = original
+        review['claim_type'] = 'military_result'
+        self.assertTrue(validate_automated_review(self.bundle, self.item))

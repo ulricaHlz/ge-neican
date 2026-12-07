@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "scope": "editorial relevance, not political viewpoint or factual verification",
   "positive": [
     "跨国贸易与区域组织",
@@ -386,5 +386,24 @@
   ],
   "event_updates": "同一事件合并展示，保留各方有信息增量的说法，注明归属与不确定性；不因偏好降低核验标准。",
   "calibration": "39 labels, 23 include, 5 conditional, 11 exclude; sample selection bias, no geographic preference inference.",
-  "aggregation": "Merge same event across countries and sources; related distinct events share topic, retain separate IDs. Inclusion labels do not imply separate cards."
+  "aggregation": "Merge same event across countries and sources; related distinct events share topic, retain separate IDs. Inclusion labels do not imply separate cards.",
+  "daily_coverage": {
+    "timezone": "Asia/Singapore",
+    "regions": [
+      "亚洲",
+      "欧洲",
+      "美洲",
+      "非洲",
+      "大洋洲"
+    ],
+    "target_per_region": 10,
+    "quality_first": true,
+    "hard_quota": false,
+    "new_event_counting": "Count unique newly published event_ids once, in their primary region. Separate event updates, historical enrichments and older backfill; never count reposts or cross-region duplicates toward new-event totals.",
+    "priority": "Material change, public impact, strategic or explanatory value, traceable evidence. Expand local-language and primary-source discovery before accepting weaker stories.",
+    "shortfall": "Report actual counts, source access failures and verification gaps. Do not lower evidence or news-value thresholds, duplicate events or relabel old news as new.",
+    "cadence_hours": 4,
+    "publication": "Use existing editorial-inbox gates and shared website/RSS deployment, with publication receipts and live verification.",
+    "history": "Optional sourced historical context, including earlier years, where it explains the event; preserve original IDs, dates and RSS GUIDs."
+  }
 }

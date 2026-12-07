@@ -1,0 +1,39 @@
+{
+  "run_id": "20261207-1032-hourly-regional-b",
+  "input_file": "20261207-1032-hourly-regional-b.json",
+  "input_hash": "bc1e5ead10e2aa25e6a9fa8ad35af52e57f59475c69830ce332123e361a79c9b",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-07T02:34:58.721Z",
+  "processed_at": "2026-12-07T02:35:10+00:00",
+  "coverage_notes": "第二小批处理3个lead_id，核验太平洋区域渔业会议、智利委内瑞拉领事安排、罗马尼亚能源部长辞职。累计处理7/48，剩41条待核，未取得自动发现产物或音频新转录。",
+  "decisions": [
+    {
+      "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:29",
+      "title": "智利、委内瑞拉宣布临时领事服务",
+      "reason": "Emol与El Estímulo原文均可读，双方外交部门说法一致，但核心为未来服务安排，尚未直接读取官方公告链接，不以两家转述替代官方公告门禁。",
+      "sources": [
+        "https://www.emol.com/noticias/Nacional/2026/12/05/1219167/consulado-movil-cancilleria-venezuela-chile.html",
+        "https://elestimulo.com/migracion/2026-12-06/consulado-movil-chile-venezuela/"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:16",
+      "title": "罗马尼亚能源部长辞职",
+      "reason": "两家报道均读取，核心来自部长及总理的公开声明；暂未获得独立事实核验，且尚未证明全国能源政策实质变化。",
+      "sources": [
+        "https://www.romania-actualitati.ro/stiri/romania/dumitru-chisalita-a-demisionat-din-functia-de-ministru-al-energiei-id238629.html",
+        "https://hotnews.ro/ministrul-energiei-dumitru-chisalita-a-demisionat-2423593"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261205-wcpfc23-tuna-management",
+      "title": "中西太平洋渔业委员会达成南太平洋长鳍金枪鱼临时管理措施",
+      "decision": "approved",
+      "reason": "区域渔业规则涉及岛国经济利益，新增实际会议结果，区别于既有集鱼装置讨论。",
+      "approval_file": "editorial-6180d3244392b68bc976015f.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

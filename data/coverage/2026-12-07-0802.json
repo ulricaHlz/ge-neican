@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-12-07T00:06:46.198Z",
+  "review_window": "北京时间12月7日8点检查；按12月6日reported_at日期作近24小时的粗略代理，非精确24小时统计。12月4日至7日日档并集仅作回补库存统计，包含可能早于72小时的事件。",
+  "reported_on_2026_12_06": {
+    "public": 9,
+    "reserve": 1,
+    "regions_public": {
+      "亚洲": 4,
+      "欧洲": 1,
+      "美洲": 2,
+      "非洲": 1,
+      "大洋洲": 1
+    },
+    "regions_reserve": {
+      "大洋洲": 1
+    },
+    "public_categories": {
+      "政治": 4,
+      "军事": 5,
+      "经济": 0
+    },
+    "primary_source_types_public_and_reserve": {
+      "政府原始资料": 3,
+      "国家通讯社及官媒": 2,
+      "国际商业通讯社": 1,
+      "国家及地区非官方媒体": 4,
+      "独立网络信息渠道": 0,
+      "智库和研究机构": 0
+    },
+    "reuters_primary_count": 1,
+    "reuters_in_sources_count": 2,
+    "three_wires_primary_count": 2,
+    "network_discovery_channel_count": 0,
+    "classification_notes": "按原记录的source_type字段统计，合并国家和地区/国家及地区非官方媒体异名；通讯社计数为对primary_source及original_publisher的关键词匹配，不能代替所有旧记录的逐条归属核验。路透涉及率按sources关键词。"
+  },
+  "archive_union_2026_12_04_to_07": {
+    "public": 86,
+    "reserve": 16,
+    "public_regions": {
+      "亚洲": 20,
+      "欧洲": 16,
+      "美洲": 18,
+      "非洲": 16,
+      "大洋洲": 16
+    },
+    "reserve_regions": {
+      "亚洲": 1,
+      "欧洲": 1,
+      "美洲": 2,
+      "非洲": 5,
+      "大洋洲": 7
+    },
+    "public_source_type_unclassified": 23
+  },
+  "this_run": {
+    "new_records": 1,
+    "substantive_updates": 1,
+    "held": 6,
+    "rejected_duplicates": 1,
+    "history_enrichment": 0,
+    "new_reserve": 0,
+    "actual_audio_transcription": 0,
+    "editorial_inbox": [
+      "20261207-0802-gambia-result",
+      "20261207-0802-pacific-alliance"
+    ]
+  },
+  "limitations": [
+    "12月7日公开档尚不存在（404），未把缺失文件视为零事件发生。",
+    "大量旧记录没有reported_at或source_type字段，不能给出精确24小时总量或可靠全库存来源比例。",
+    "未取得最新自动采集产物，实际执行了按地区和议题的直接网页检索。",
+    "每日100条、公开50至80条、各洲约10条精选及独立网络覆盖目标未证实达标。",
+    "仅新增一条经核验历史日期补录，未补历史时间线或完成本轮储备扩充。"
+  ]
+}

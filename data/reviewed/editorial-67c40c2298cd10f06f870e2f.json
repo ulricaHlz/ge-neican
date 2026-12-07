@@ -1,0 +1,181 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "Codex自动模型编辑",
+  "reviewed_at": "2026-12-07T15:58:35+00:00",
+  "items": [
+    {
+      "event_id": "20261204-transnet-port-cyberattack",
+      "time": "2026-12-04",
+      "event_time": "2026-12-04",
+      "reported_at": "2026-12-07",
+      "region": "非洲",
+      "category": "经济",
+      "title": "南非Transnet五座集装箱码头受网络攻击影响，系统修复后分阶段恢复",
+      "facts": "Transnet港口公司在12月4日发现恶意软件后隔离NAVIS系统，并于12月6日宣布不可抗力。Business Day报道事件影响五座集装箱码头。南非交通部长12月7日确认系统修复工作完成；公司同日通报码头将分阶段上线，从德班Pier 1开始，每批恢复两座并进行稳定性检查。系统修复不等于五座码头已全部复运，也不等于不可抗力已解除。",
+      "background": "南非港口此前已面临物流拥堵，独立运营的德班门户码头使用另一系统，本次事件与其原有拥堵问题应分开。",
+      "impact": "涉及南非主要集装箱物流和区域供应链；码头恢复、客户接口开放及积压货物处理是不同阶段。",
+      "uncertainty": "全面复运及不可抗力解除尚未取得完成确认；攻击者、损失和数据安全结论未独立核实，不推断与LG事件有关。",
+      "countries": [
+        "南非"
+      ],
+      "entities": [
+        "Transnet Port Terminals",
+        "南非交通部"
+      ],
+      "topic_ids": [
+        "south-africa-port-logistics",
+        "critical-infrastructure-cybersecurity"
+      ],
+      "theaters": [],
+      "immediate_score": 76,
+      "longitudinal_score": 80,
+      "display_level": "A",
+      "verification": "B",
+      "verification_status": "confirmed",
+      "source_type": "政府与企业原始通报及本地媒体",
+      "sources": [
+        {
+          "name": "南非交通部12月7日声明",
+          "url": "https://www.gov.za/news/media-statements/minister-barbara-creecy-speaks-transnet-port-terminals-force-majeure"
+        },
+        {
+          "name": "Transnet港口公司12月7日声明",
+          "url": "https://www.transnet.net/getFile.ashx?id=36243"
+        },
+        {
+          "name": "Business Day原文",
+          "url": "https://www.businessday.co.za/economy/2026-12-07-recovery-under-way-after-cyberattack-on-transnet-operating-system/"
+        },
+        {
+          "name": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/transnet-port-terminals-recovers-navis-system-begins-phased-restoration-terminals"
+        },
+        {
+          "name": "南非政府2021年历史档案",
+          "url": "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29"
+        }
+      ],
+      "primary_source": {
+        "name": "南非交通部12月7日声明",
+        "url": "https://www.gov.za/news/media-statements/minister-barbara-creecy-speaks-transnet-port-terminals-force-majeure"
+      },
+      "verification_sources": [
+        {
+          "name": "Transnet港口公司12月7日声明",
+          "url": "https://www.transnet.net/getFile.ashx?id=36243"
+        },
+        {
+          "name": "Business Day原文",
+          "url": "https://www.businessday.co.za/economy/2026-12-07-recovery-under-way-after-cyberattack-on-transnet-operating-system/"
+        },
+        {
+          "name": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/transnet-port-terminals-recovers-navis-system-begins-phased-restoration-terminals"
+        }
+      ],
+      "original_publisher": "南非交通部监督声明；Transnet港口公司运营声明；Business Day本地报道",
+      "discovery_channel": "用户分享跨聊天复查，重新核读原文",
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:2096c029-18f0-4282-a2c4-79f8cb0f3dfe"
+      ],
+      "source_published_at": null,
+      "first_discovered_at": null,
+      "evidence_notes": "已实际读取交通部、SAnews和Business Day正文；Moneyweb403，未填成功。Transnet声明通过完整检索正文读取，未伪称PDF下载或现场确认。交通部声明和Transnet运营方分别归属；SAnews、Business Day所引公司声明不另算第三份独立运行证据。当前事实限定为事件及各方已公开通报的恢复阶段，不认定全部复运、无数据泄露或不可抗力解除。该事件尚未见于现有公开库，与燃油枢纽市场准入是不同事件。",
+      "editorial_review": {
+        "value_rationale": "全国关键物流设施遭网络事件影响，政府与运营方公开的恢复阶段具有实质信息增量；补上分享消息未交接的缺口，按12月4日事件原日期补录。",
+        "material_uncertainty": false,
+        "claim_status": "confirmed",
+        "claim_type": "reported_event",
+        "source_checks": [
+          {
+            "url": "https://www.gov.za/news/media-statements/minister-barbara-creecy-speaks-transnet-port-terminals-force-majeure",
+            "original_origin": "南非交通部监督及部长12月7日声明",
+            "source_kind": "official",
+            "read_at": "2026-12-07T15:57:34+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "read_method": "https_body"
+          },
+          {
+            "url": "https://www.transnet.net/getFile.ashx?id=36243",
+            "original_origin": "Transnet港口公司12月7日运营声明",
+            "source_kind": "official",
+            "read_at": "2026-12-07T15:57:34+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "read_method": "web_search_fulltext"
+          },
+          {
+            "url": "https://www.businessday.co.za/economy/2026-12-07-recovery-under-way-after-cyberattack-on-transnet-operating-system/",
+            "original_origin": "Transnet港口公司12月7日运营声明",
+            "source_kind": "media",
+            "read_at": "2026-12-07T15:57:34+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "read_method": "https_body"
+          },
+          {
+            "url": "https://www.sanews.gov.za/south-africa/transnet-port-terminals-recovers-navis-system-begins-phased-restoration-terminals",
+            "original_origin": "Transnet港口公司12月7日运营声明",
+            "source_kind": "official",
+            "read_at": "2026-12-07T15:57:34+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "read_method": "https_body"
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2021-07-29",
+          "title": "上一轮港口网络事件后的恢复通报",
+          "text": "南非政府曾通报7月22日网络事件后的港口与NAVIS恢复，并说明部分系统仍分阶段恢复。这是历史背景，不证明本次攻击者或原因相同。",
+          "sources": [
+            {
+              "name": "南非政府2021年通报",
+              "url": "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "title": "发现恶意软件并隔离系统",
+          "text": "Business Day回顾，运营方发现恶意软件后采取隔离措施，影响码头作业。",
+          "sources": [
+            {
+              "name": "Business Day",
+              "url": "https://www.businessday.co.za/economy/2026-12-07-recovery-under-way-after-cyberattack-on-transnet-operating-system/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "title": "运营方宣布不可抗力",
+          "text": "Business Day报道Transnet港口公司宣布不可抗力；本条未确认该安排已经解除。",
+          "sources": [
+            {
+              "name": "Business Day",
+              "url": "https://www.businessday.co.za/economy/2026-12-07-recovery-under-way-after-cyberattack-on-transnet-operating-system/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "title": "系统修复后进入分阶段恢复",
+          "text": "交通部与公司通报恢复工作进展；码头上线、客户链接开放和全面复运不能混为一谈。",
+          "sources": [
+            {
+              "name": "南非交通部",
+              "url": "https://www.gov.za/news/media-statements/minister-barbara-creecy-speaks-transnet-port-terminals-force-majeure"
+            },
+            {
+              "name": "Transnet港口公司",
+              "url": "https://www.transnet.net/getFile.ashx?id=36243"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

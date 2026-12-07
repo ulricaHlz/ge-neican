@@ -1,0 +1,31 @@
+{
+  "run_id": "20261207-share-transnet-repair-a",
+  "input_file": "20261207-share-transnet-repair-a.json",
+  "input_hash": "3702771a0702831eaa56b309eb1fd0ecfc3ce27211a2810674af3373ff9b442f",
+  "reviewed_by": "Codex自动模型编辑",
+  "reviewed_at": "2026-12-07T15:58:35+00:00",
+  "processed_at": "2026-12-07T15:59:08+00:00",
+  "coverage_notes": "针对用户分享6b16d68b-135c-83ea-affc-3b56a232d9b6的两条后续查漏：英国导弹已合并；南非港口网络事件未交接，补核后申请新增1条较早日期补录（非洲）。持续跨聊天自动中转尚未建立，不将此单次补漏说成已修复自动同步；原每小时任务不改。本轮并未复核此前已交接的LG、美股交易、英伟达和中菲四项全部线索。",
+  "decisions": [
+    {
+      "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:5805ad3c-aa99-407b-b82a-74186f84004d",
+      "title": "英国新一批风暴阴影导弹交付计划",
+      "reason": "已于23d8090提交合并更新到20261206-uk-ukraine-interflex-visit；线上RSS已核对存在，不再另建重复事件。",
+      "sources": [
+        {
+          "name": "线上已有事件",
+          "url": "https://ulricahlz.github.io/ge-neican/news/94433c53d6193d0fcc1b.html"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261204-transnet-port-cyberattack",
+      "title": "南非Transnet五座集装箱码头受网络攻击影响，系统修复后分阶段恢复",
+      "decision": "approved",
+      "reason": "全国关键物流设施遭网络事件影响，政府与运营方公开的恢复阶段具有实质信息增量；补上分享消息未交接的缺口，按12月4日事件原日期补录。",
+      "approval_file": "editorial-67c40c2298cd10f06f870e2f.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

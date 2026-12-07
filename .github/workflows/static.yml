@@ -51,9 +51,12 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/ge-neican-pages
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify the live release, news archives and four RSS feeds
         run: python -B pipeline/verify_live.py "$RUNNER_TEMP/ge-neican-pages" "$SITE_REVISION" --output "$RUNNER_TEMP/live-verification.json"
       - name: Retain live acceptance evidence

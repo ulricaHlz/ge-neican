@@ -29,13 +29,29 @@ def inline(value):
     escaped=re.sub(r'`([^`]+)`',r'<code>\1</code>',escaped)
     return escaped
 
-def render_markdown(text):
+def render_formula(formula):
+    url=formula['image_url']
+    prefix='https://raw.githubusercontent.com/ulricaHlz/ge-neican/main/assets/ai/math/'
+    if not url.startswith(prefix) or not re.fullmatch(r'[a-z0-9-]+\.png',url[len(prefix):]):
+        raise ValueError('Formula image must be a versioned repository PNG')
+    fallback=html.escape(formula['fallback'],quote=True)
+    width=int(formula['width'])
+    if not 1<=width<=600:raise ValueError('Invalid formula width')
+    return ('<div><p><img src="'+html.escape(url,quote=True)+'" alt="'+fallback+'" width="'+str(width)+'" style="max-width:100%;height:auto;background:#fff;" /></p>'
+            '<p><strong>文字版：</strong>'+fallback+'</p></div>')
+
+def render_markdown(text,formulas=None):
     """Render the deliberately small editorial subset, without raw HTML or JS."""
     lines=text.strip().splitlines()
     out=[];i=0
+    formula_map={f['id']:f for f in (formulas or [])}
     while i<len(lines):
         s=lines[i].strip()
         if not s:i+=1;continue
+        if s.startswith(':::formula '):
+            key=s.removeprefix(':::formula ')
+            if key not in formula_map:raise ValueError('Undefined formula: '+key)
+            out.append(render_formula(formula_map[key]));i+=1;continue
         if s.startswith('## '):
             out.append('<h3>'+inline(s[3:])+'</h3>');i+=1;continue
         if s.startswith('|'):
@@ -57,13 +73,13 @@ def render_markdown(text):
                 out.append('<li>'+inline(re.sub('^'+pattern,'',lines[i].strip()))+'</li>');i+=1
             out.append('</'+tag+'>');continue
         para=[s];i+=1
-        while i<len(lines) and lines[i].strip() and not re.match(r'(?:## |\||\d+\. |\- )',lines[i].strip()):
+        while i<len(lines) and lines[i].strip() and not re.match(r'(?:## |\||\d+\. |\- |:::formula )',lines[i].strip()):
             para.append(lines[i].strip());i+=1
         out.append('<p>'+inline(' '.join(para))+'</p>')
     return ''.join(out)
 
 def article_html(record):
-    pieces=['<p>'+inline(record['metadata'])+'</p>',render_markdown(record['body']),'<h3>原始资料与核对位置</h3><ul>']
+    pieces=['<p>'+inline(record['metadata'])+'</p>',render_markdown(record['body'],record.get('formulas')),'<h3>原始资料与核对位置</h3><ul>']
     for src in record['sources']:
         if urlparse(src['url']).scheme!='https':raise ValueError('Source must use HTTPS')
         pieces.append('<li><a href="'+html.escape(src['url'],quote=True)+'">'+html.escape(src['url'])+'</a> — '+inline(src['locator'])+'</li>')

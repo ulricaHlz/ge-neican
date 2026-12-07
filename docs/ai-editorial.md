@@ -16,4 +16,6 @@ python pipeline/ai_feed.py --check
 python -m unittest discover -s tests -p test_ai_feed.py
 ```
 
-仅生成`ai-feed.xml`，不改全球新闻或主题RSS。HTML使用基础标题、段落、列表与表格，数学使用Unicode文本，XML统一转义；description与content:encoded提供同一完整内容。保留既有发布日期可降低重推风险，但不同阅读器对正文更新的行为仍由客户端决定。
+仅生成`ai-feed.xml`，不改全球新闻或主题RSS。HTML使用基础标题、段落、列表、表格与自适应宽度公式图，数学使用版本化PNG公式图、中文变量释义与可独立阅读的纯文字备用说明，XML统一转义；description与content:encoded提供同一完整内容。保留既有发布日期可降低重推风险，但不同阅读器对正文更新的行为仍由客户端决定。
+
+公式以独立 `:::formula id` 段落引用同一记录中的公式定义。数学LaTeX仅用于离线制图，不直接交给RSS阅读器渲染。图片使用内容版本化路径；图片关闭时仍有中文alt与可见文字版。重新制图可运行 `python pipeline/render_ai_math.py`（需要matplotlib）；CI生成Feed不需要该依赖。

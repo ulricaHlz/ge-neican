@@ -45,5 +45,25 @@ class AIFeedIntegrity(unittest.TestCase):
     def test_table_structure_is_preserved(self):
         table=feed.render_markdown('| A | B |\n| --- | --- |\n| 1 | 2 |')
         self.assertIn('<th>A</th>',table);self.assertIn('<td>2</td>',table)
+    def test_formulas_have_text_even_without_images(self):
+        seen=0
+        for record in self.data['items']:
+            body=feed.article_html(record)
+            self.assertNotIn(':::formula',body)
+            for formula in record.get('formulas',[]):
+                seen+=1
+                self.assertIn('文字版：',body)
+                self.assertIn(formula['fallback'],body)
+                self.assertTrue((BASE/formula['image_path']).is_file())
+                self.assertIn('max-width:100%;height:auto',body)
+        self.assertGreaterEqual(seen,12)
+    def test_undefined_formula_is_rejected(self):
+        with self.assertRaisesRegex(ValueError,'Undefined formula'):
+            feed.render_markdown(':::formula missing')
+    def test_formula_cannot_embed_arbitrary_remote_image(self):
+        record=next(r for r in self.data['items'] if r.get('formulas'))
+        f=copy.deepcopy(record['formulas'][0]);f['image_url']='https://example.com/image.png'
+        with self.assertRaisesRegex(ValueError,'versioned repository PNG'):
+            feed.render_formula(f)
 
 if __name__=='__main__':unittest.main()

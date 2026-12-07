@@ -2,11 +2,20 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'pipeline'))
 from pipeline.event_merge import merge_directory, record_hash
 from pipeline.reviewed_publish import publish_directory
+from stage_pages import alias_page
 
 
 class EventMergeTests(unittest.TestCase):
+    def test_old_article_page_has_redirect_and_visible_fallback_link(self):
+        html = alias_page('first')
+        self.assertIn('http-equiv="refresh"', html)
+        self.assertIn('查看同一事件的现有记录', html)
+        self.assertIn('https://ulricahlz.github.io/ge-neican/news/', html)
+
     def prepare(self, root):
         target = dict(event_id='first', time='2026-12-06', region='亚洲', category='经济', verification='B',
                       title='Original report', facts='Original facts', published_at='2026-12-07T20:00:00Z',

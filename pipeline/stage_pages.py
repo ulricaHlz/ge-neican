@@ -12,6 +12,13 @@ from digest_feed import stage_subscriptions, page
 from news_history import news_filename
 
 
+def alias_page(canonical):
+    target = 'https://ulricahlz.github.io/ge-neican/news/' + news_filename(canonical)
+    body = '<p>此重复条目已合并，<a href="' + escape(target, quote=True) + '">查看同一事件的现有记录</a>。</p>'
+    return page('事件已合并', body).replace('<meta charset="utf-8">',
+        '<meta charset="utf-8"><meta http-equiv="refresh" content="0;url=' + escape(target, quote=True) + '">', 1)
+
+
 def stage(root: Path, destination: Path, revision: str) -> int:
     index = Path("data/index.json")
     days = json.loads((root / index).read_text(encoding="utf-8"))
@@ -45,10 +52,7 @@ def stage(root: Path, destination: Path, revision: str) -> int:
     alias_file = root / 'data/event-aliases.json'
     if alias_file.exists():
         for old, canonical in json.loads(alias_file.read_text(encoding='utf-8')).items():
-            target = 'https://ulricahlz.github.io/ge-neican/news/' + news_filename(canonical)
-            body = '<p>此重复条目已合并，<a href="' + escape(target, quote=True) + '">查看同一事件的现有记录</a>。</p>'
-            document = page('事件已合并', body).replace('<head>', '<head><meta http-equiv="refresh" content="0;url=' + escape(target, quote=True) + '">', 1)
-            (destination / 'news' / news_filename(old)).write_text(document, encoding='utf-8')
+            (destination / 'news' / news_filename(old)).write_text(alias_page(canonical), encoding='utf-8')
     homepage = destination / "index.html"
     html = homepage.read_text(encoding="utf-8")
     html = html.replace('<title>', '<link rel="alternate" type="application/rss+xml" title="阁《内部参考》RSS" href="feed.xml"><title>', 1)

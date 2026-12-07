@@ -1,0 +1,22 @@
+{
+  "run_id": "20261207-2005-duplicate-audit-c",
+  "input_file": "20261207-2005-duplicate-audit-c.json",
+  "input_hash": "3c60a48bfed8a1d7bac440fc8984f98b7b25913ce32a6aea9a6ab77cdb7b2d48",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-07T12:06:09.686Z",
+  "processed_at": "2026-12-07T12:06:21+00:00",
+  "coverage_notes": "核对已上线版本a8afffaa2d5e99ecb9ed548fe6d80f8abf49a5c4全部12个公开日期档，共130个唯一ID；12月7日有明确首次发布时间的14个ID，扣除本轮新西兰重复ID后为13个独立事件，3个当日事件（亚洲2、欧洲1）、10个较早补录（欧洲3、美洲3、非洲2、大洋洲2）。按当天发生的独立事件统计缺口亚洲8、欧洲9、美洲10、非洲10、大洋洲10。全库可辨识本日3个既有事件实质更新；本轮新增英国瑞士事件含3个历史节点，非独立历史回补。本轮两条真正新增，一条误重复已公开，四条暂缓。部分旧记录缺精确发布时间，不能把此统计视为全量发布日数据。唯一小时导入批次无新增；本轮复核42/46，未完成逐项核对历史回执。未扩充储备、未新增音频，未取得自动采集产物。线上验收文件确认该revision release/日档/四RSS比对通过，重复问题是编辑去重而非部署失败。",
+  "decisions": [
+    {
+      "lead_id": "nz-investor-visa",
+      "title": "新西兰投资移民长租住宅基金政策重复记录",
+      "reason": "全档案复核发现本轮批准的20261207-nz-aip-build-to-rent与既有20261203-nz-aip-build-to-rent是同一政策，原记录已写明12月7日生效及实施指引。本轮误以新ID重复入库；应保留20261203-nz-aip-build-to-rent及原日期和GUID，将新ID标记为待合并，不将它计作独立新事件。当前编辑协议未给出已公开重复条目撤回/合并的安全交接格式，本轮不直接修改公开日档或旧批准文件。此排除记录不等于实际撤回。",
+      "sources": [
+        "https://www.immigration.govt.nz/about-us/news-centre/investor-visa-changes-take-effect-on-7-december/",
+        "https://www.propertynz.co.nz/media-releases/build-to-rent-opens-to-investor-visa-capital-unlocking-greater-options-for-renters"
+      ],
+      "decision": "rejected"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

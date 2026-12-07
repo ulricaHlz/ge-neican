@@ -4,16 +4,26 @@
   "inputs": [
     {
       "chat_id": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-      "observed_updated_at": 1796658832.517191,
-      "last_successful_read_at": "2026-12-07T17:33:03+00:00",
+      "observed_updated_at": 1796667903.23423,
+      "last_successful_read_at": "2026-12-07T20:36:38+00:00",
       "seen_message_ids": [
         "828b7e74-8e0f-42d9-8b12-ee0f8e31c655",
         "5805ad3c-aa99-407b-b82a-74186f84004d",
-        "2096c029-18f0-4282-a2c4-79f8cb0f3dfe"
+        "2096c029-18f0-4282-a2c4-79f8cb0f3dfe",
+        "2bcd1568-853d-47e3-8dfe-872433e8ffe4"
       ],
-      "imported_batch": "data/lead-inbox/chat-relay-4bfabf0d7bb4eb26e3c184b6.json",
+      "imported_batch": "data/lead-inbox/chat-relay-96f20b8fe676b15e6e9f22c0.json",
       "gap": false,
-      "coverage": "Latest turn read; earlier history not reread, prior registered batches remain queued."
+      "coverage": "Read latest turn through the previously seen message boundary: one new assistant news message relayed, prior news skipped by content identity and GitHub handoff ignored. Older history not reread; prior registered batches remain queued.",
+      "imported_lead_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:5805ad3c-aa99-407b-b82a-74186f84004d:b39b8722116812e1",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:2096c029-18f0-4282-a2c4-79f8cb0f3dfe:8c8b528730d35fff",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:2bcd1568-853d-47e3-8dfe-872433e8ffe4:f4738ebaed2f4d2a"
+      ],
+      "imported_batches": [
+        "data/lead-inbox/chat-relay-4bfabf0d7bb4eb26e3c184b6.json",
+        "data/lead-inbox/chat-relay-96f20b8fe676b15e6e9f22c0.json"
+      ]
     }
   ],
   "notice": "Only a successful read/handoff checkpoint; not factual verification or publication."

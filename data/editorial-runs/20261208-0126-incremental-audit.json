@@ -1,0 +1,57 @@
+{
+  "run_id": "20261208-0126-incremental-audit",
+  "input_file": "20261208-0126-incremental-audit.json",
+  "input_hash": "7e855aab3b84f16d1302f770732277a6812ab77ff954b16b07edcc5c7e2e58fd",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-07T17:26:46.898Z",
+  "processed_at": "2026-12-07T17:32:19+00:00",
+  "coverage_notes": "本轮读取统一增量协议、聊天配置及队列摘要；队列待处理2118、更新候选20、暂缓2、已处理4。实际核验非洲冈比亚及大洋洲气象雷达两条，未完成其他地区及全面覆盖。relay_unavailable：当前工具目录无read_thread或等效可按指定聊天ID分页读取助手消息的工具，未导入新聊天消息。",
+  "decisions": [
+    {
+      "lead_id": "lead:0d373e960e04bb7110d134e5",
+      "title": "所罗门群岛、新西兰：首套气象雷达正式启用",
+      "lead_versions": [
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46",
+          "version": "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a",
+          "title": "所罗门群岛、新西兰：首套气象雷达正式启用"
+        }
+      ],
+      "candidate_ids": [
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sibconline.com.sb/solomon-islands-commissions-first-ever-weather-radar/"
+        }
+      ],
+      "reason": "指定SIBC原文无法读取，检索到政府及其他媒体此前的计划报道，不能证明12月4日正式启用。",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:366298a1546b00ec54818fc8",
+      "title": "冈比亚：巴罗赢得第三个总统任期",
+      "lead_versions": [
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:30",
+          "version": "0709558cf25c0a9a881f7373706be77ff6196b88eae0a86990463bf9efdc6ee3",
+          "title": "冈比亚：巴罗赢得第三个总统任期"
+        }
+      ],
+      "candidate_ids": [
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:30"
+      ],
+      "sources": [
+        {
+          "url": "https://iec.gm/"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+        }
+      ],
+      "reason": "选举委员会主页未显示本次正式结果，指定半岛电视台原文无法读取；路透与美联社报道均依赖选举结果公告，尚未取得独立原始结果证据。",
+      "decision": "held"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

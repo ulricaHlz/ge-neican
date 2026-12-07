@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T20:11:06+00:00",
+  "generated_at": "2026-12-07T20:21:24+00:00",
   "counts": {
     "held": 1,
     "pending": 2138,
-    "processed": 9,
+    "processed": 10,
     "update_candidate": 19
   },
   "entries": [
@@ -67099,6 +67099,40 @@
       "retry_at": "2026-12-08T19:54:19+00:00",
       "related_event_ids": [
         "20261204-solomon-first-weather-radar"
+      ],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:25cc4ee5c1dfdf11976cfa29",
+      "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
+      "urls": [
+        "https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-iw-konjunkturprognose-2027-nur-noch-ein-prozent-wachstum.html",
+        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49"
+      ],
+      "reported_claim": "真实CPU机器转录277.09—295.13秒谈德国IW预测。播客称2027年增长约1%、赤字2170亿欧元；本轮回溯IW当前原文为2200亿，不能照抄播客数字。新闻发布日期应为IW原文12月5日，不是音频或本轮处理日期。",
+      "versions": [
+        "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0"
+      ],
+      "observations": [
+        {
+          "input_id": "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast",
+          "version": "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0",
+          "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-08T20:20:19+00:00",
+      "related_event_ids": [
+        "20261205-germany-iw-winter-forecast"
       ],
       "verification": "pending"
     },

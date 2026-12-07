@@ -1,0 +1,69 @@
+{
+  "run_id": "20261207-1203-hourly-b",
+  "input_file": "20261207-1203-hourly-b.json",
+  "input_hash": "da8b9192e604fc6b1fd10ca42a660333ba8817c437d7f33818edfb8f7f95b2a3",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-07T04:06:28.794Z",
+  "processed_at": "2026-12-07T04:06:40+00:00",
+  "coverage_notes": "本批处理4个原小时lead_id及2条节目简介发现的线索，累计小时导入15/48已作决定或提交，33条未核。首批程序回执已读：俄罗斯党主席条目批准、新西兰临时内阁公告被官方例外门禁暂缓（疑似政府域名识别问题，不改证据性质绕过）。小宇宙节目列表已读，识别24小时内2期（12月7日日播和12月6日午间观察），另回查12月6日、5日、4日日播及12月5日午间观察；精确发布时间仅有页面相对时间，12月4日一期为72小时边界回查。喜马拉雅节目页与给定音频链接均不可读取，容器请求DNS解析失败；未获得音频字节，whisper/faster_whisper/qwen_asr均未安装，实际ASR 0期。仅用节目简介发现线索，保留节目队列。未取得最新自动发现产物，未完成五洲全量或跨年历史。",
+  "decisions": [
+    {
+      "lead_id": "audio:6b149df28b841ef58e564c95:passport",
+      "title": "菲律宾国防部长护照案检方建议起诉说法",
+      "reason": "节目简介宣称检方建议起诉；12月3日同一当地媒体Daily Tribune随后刊登司法部澄清，称网络流传文件非正式、检方尚未正式发出决定。尚未获得之后正式决定，不能发布起诉结论。仅读取节目简介，未转录音频。",
+      "sources": [
+        "https://www.xiaoyuzhoufm.com/episode/6b149df28b841ef58e564c95",
+        "https://tribune.net.ph/2026/12/02/prosecutors-gibo-lied-on-passport-form",
+        "https://tribune.net.ph/2026/12/03/doj-disowns-circulating-teodoro-indictment-document"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "audio:6b1568f88b841ef58e573d49:nuclear-principles",
+      "title": "日本自民党讨论无核三原则紧急例外",
+      "reason": "小宇宙节目简介提示12月6日NHK讨论；共同社同稿多站转载不能计作独立来源。11月朝日电视台报道早期讨论并非12月6日新证据，尚未取得NHK原节目或独立当天报道。未转录音频。",
+      "sources": [
+        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49",
+        "https://news.livedoor.com/article/detail/32991470/",
+        "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021109124.shtml",
+        "https://news.tv-asahi.co.jp/news_politics/articles/000547016.html"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:11",
+      "title": "英国乌克兰飞行员培训合作",
+      "reason": "英国国防部12月6日原文已读，内容与公开事件20261206-uk-ukraine-interflex-visit一致，无实质增量。",
+      "sources": [
+        "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:23",
+      "title": "美国国防部长要求1.5万亿美元预算",
+      "reason": "Breaking Defense原文已读，与公开事件20261205-us-defense-budget-forum同一演讲；1.5万亿美元是预算请求而非已批准，无新行动。",
+      "sources": [
+        "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:30",
+      "title": "冈比亚总统选举结果",
+      "reason": "半岛电视台及美联社12月6日报道已读，与原公开事件20261205-5的胜选结果一致，无新增实质进展。",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261205-zaporizhzhia-offsite-power-restored",
+      "title": "扎波罗热核电站恢复外部供电，国际原子能机构斡旋局部停火",
+      "decision": "approved",
+      "reason": "核设施安全及双方局部停火具有显著国际公共影响，且提供独立于旧基础设施受袭事件的实际进展。",
+      "approval_file": "editorial-1d457d63befbbff256be8055.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

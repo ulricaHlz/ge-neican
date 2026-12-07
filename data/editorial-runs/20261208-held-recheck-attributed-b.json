@@ -1,0 +1,50 @@
+{
+  "run_id": "20261208-held-recheck-attributed-b",
+  "input_file": "20261208-held-recheck-attributed-b.json",
+  "input_hash": "11448dceaff8153d67bdeac0d875bedc0093076c90d3dda0aa898aa7007718eb",
+  "reviewed_by": "Codex自动模型编辑",
+  "reviewed_at": "2026-12-07T20:09:56+00:00",
+  "processed_at": "2026-12-07T20:11:06+00:00",
+  "coverage_notes": "真实重读韩联社、Transport Topics、El Financiero及LB.ua正文；拟新增两条较早事件补录，冈比亚按已公开库去重，不将其当新发布；密码学研究限制保留具体证据缺口。单方进度及政策宣布均明确归属，不冒充独立确认。",
+  "decisions": [
+    {
+      "lead_id": "lead:60da3a0c1a6014350fba7efc",
+      "title": "美国据报考虑限制AI密码学研究",
+      "reason": "本轮读到LB.ua转述路透的完整文章，但路透原文读取超时；有关机密研究暂停及监管提案的高度具体主张尚未取得可复核原报道，暂缓细节。不是因为必须已有正式政策才可报道；不能把考虑中的安排写成已实施。",
+      "sources": [
+        "https://en.lb.ua/news/2026/12/07/53310_reuters_us_weighs_sweeping_curbs.html"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:366298a1546b00ec54818fc8",
+      "title": "冈比亚：巴罗赢得第三个总统任期",
+      "lead_versions": [
+        "0709558cf25c0a9a881f7373706be77ff6196b88eae0a86990463bf9efdc6ee3"
+      ],
+      "candidate_ids": [
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:30"
+      ],
+      "reason": "本轮实际读取远端data/2026-12-05.json，已存在20261205-5，明确写选委会宣布巴罗获胜及证据边界；同一事件没有新进展，不重复发布。此处是公开库重复核对，不是本轮重新核验选票或公平性。",
+      "sources": [
+        "https://github.com/ulricaHlz/ge-neican/blob/main/data/2026-12-05.json"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261207-lg-energy-cyberattack",
+      "title": "LG新能源称网络攻击后一度停产，15处设施已有10处恢复生产",
+      "decision": "approved",
+      "reason": "跨国电池生产网络中断及恢复进度涉及制造业网络韧性与汽车供应链，具有重要经济价值。",
+      "approval_file": "editorial-db16ddf58aa1a5856b5754d1.json"
+    },
+    {
+      "lead_id": "20261207-mexico-minimum-wage-announcement",
+      "title": "墨西哥宣布2027年最低工资普遍上调10.5%，北部边境上调5%",
+      "decision": "approved",
+      "reason": "全国最低工资调整影响劳动收入、用工成本与边境经济，具有宏观和社会经济价值。",
+      "approval_file": "editorial-5f46715267da4b0b0da9ee56.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

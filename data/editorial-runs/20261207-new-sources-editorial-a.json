@@ -1,0 +1,64 @@
+{
+  "run_id": "20261207-new-sources-editorial-a",
+  "input_file": "20261207-new-sources-editorial-a.json",
+  "input_hash": "dc9660b16de67013a6f0b203366df0a6ee18a22abea2b56e63a1994f3c012d8b",
+  "reviewed_by": "Codex自动模型编辑",
+  "reviewed_at": "2026-12-07T14:36:20+00:00",
+  "processed_at": "2026-12-07T14:36:52+00:00",
+  "coverage_notes": "实际重跑12个新增来源：6项ok，127个候选URL；3项403、ANTARA本机证书失败、Nairametrics超时、总统府manual_pending。候选标题筛选后本小批核验6个高价值事件，申请新增2条较早日期补录（非洲1/大洋洲1），实质更新2条（欧洲1/大洋洲1），暂缓2条。未核验其余候选，不称整批已审核；无新增亚洲、美洲事件，不为配额凑数。全站当日统计由现有coverage流程另算，本批不能冒充每天五洲10条达标。没有修改原每小时任务、来源规则、发布门槛或网站排版。",
+  "decisions": [
+    {
+      "lead_id": "d6e67bbdb9753e9018b715fe33131499fda433ad9e162afab99312d9357f3b5b",
+      "title": "斐济前三名政府高官采购案获判无须答辩",
+      "reason": "已读PINA全文但其明确来源为Fiji Times，同源转载不算第二证据；FBC具体文章直读超时，FijiLive直读403，尚未取得独立完整庭审报道或裁判原文。",
+      "sources": [
+        {
+          "name": "PINA转载Fiji Times",
+          "url": "https://pina.com.fj/2026/12/07/bainimarama-sayed-khaiyum-and-sharma-acquitted-in-procurement-case/"
+        }
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "f77169fa92ab1966f4fe82dc2fe73ad7562e690bf6e08103313039ec58f4f1a1",
+      "title": "美国据报考虑限制AI密码学研究",
+      "reason": "已读LB.ua全文，核心依据路透匿名消息源；没有取得正式规则或企业独立确认，报道本身也称是否构成政府正式要求及执行方式不明，不能按政策已实施发布。",
+      "sources": [
+        {
+          "name": "LB.ua转述路透",
+          "url": "https://en.lb.ua/news/2026/12/07/53310_reuters_us_weighs_sweeping_curbs.html"
+        }
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261206-uk-ukraine-interflex-visit",
+      "title": "英乌防务合作增加导弹交付计划，英国拟于2027年1月提供新一批“风暴阴影”",
+      "decision": "approved",
+      "reason": "此轮访英的实质新增供应计划，更新已有访英事件，避免另建一条重复新闻。",
+      "approval_file": "editorial-dfad9cd32ad8ffe02409a427.json"
+    },
+    {
+      "lead_id": "20261204-nauru-fiji-health-entry",
+      "title": "瑙鲁对来自斐济旅客实施HIV检测规定，WHO与UNAIDS反对旅行关联强制检测",
+      "decision": "approved",
+      "reason": "补入原始国际组织联合立场和ABC实际采访，合并原旅行检测事件；发布的是政策争议和各方公开立场，不认定命令已废止。",
+      "approval_file": "editorial-ecb502c8582288ac6707fb7a.json"
+    },
+    {
+      "lead_id": "20261201-south-africa-island-view-access",
+      "title": "南非议会支持扩大德班燃油枢纽准入，推动新进入者使用储运设施",
+      "decision": "approved",
+      "reason": "全国能源进口基础设施准入的重要政策议题，保留12月1日原事件日期作为补录。",
+      "approval_file": "editorial-3dafc9dcabcadf09c2351eee.json"
+    },
+    {
+      "lead_id": "20261205-pacific-wfp-cyclone-insurance",
+      "title": "粮食署为五个太平洋岛国人道响应购买气旋保险，年度保障上限390万美元",
+      "decision": "approved",
+      "reason": "五个岛国灾害资金保障的跨国安排，粮食署与保险方分别确认；保留最早报道日补录，未把保障写成已赔付。",
+      "approval_file": "editorial-06fce2b4aacdef223a905152.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

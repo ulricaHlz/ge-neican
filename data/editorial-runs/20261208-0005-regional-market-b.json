@@ -1,0 +1,52 @@
+{
+  "run_id": "20261208-0005-regional-market-b",
+  "input_file": "20261208-0005-regional-market-b.json",
+  "input_hash": "43776ff5151ada02d06bf783529916cfcdb429adfddf40500fec7d80f79cd864",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-07T16:05:11.294Z",
+  "processed_at": "2026-12-07T16:05:22+00:00",
+  "coverage_notes": "本批核验新增小时线索余下2条、旧批次所罗门选举主席线索及墨西哥工资线索。亚洲1条较早补录，暂缓3条；本轮两批合计拟新增较早事件2条、既有实质更新1条、历史节点随新稿1个、暂缓3条，12月8日当天新发生0条，各洲目标缺口10。新导入4条均已作编辑决定，旧48条未全处理，未遍历全部历史程序回执所以不声称精确累计完成率。登记地区媒体检索包括Punch、PINA、台湾证券交易所、菲律宾国家通讯社及当地渠道，非洲、欧洲及大洋洲未获本轮可批准的独立新事件；未取得采集产物，未新增ASR。",
+  "decisions": [
+    {
+      "lead_id": "hourly:20261207-140638z:lg-energy",
+      "title": "LG新能源全球停产及部分复产",
+      "reason": "美联社原文更新为韩国时间12月7日22时公司称15处设施中10处复产，早期7处数据已不是最新。但仍为公司说法，DART原文及韩联社英文链接实际读取失败，未取得独立生产恢复证据，继续暂缓。",
+      "sources": [
+        "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b",
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
+        "https://en.yna.co.kr/view/AEN20261207004054320"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:45",
+      "title": "所罗门群岛选举委员会主席就职",
+      "reason": "政府选举委员会公告与Solomon Times、PACNEWS所见报道均来自同一委员会声明，尚未取得独立原始证据；且为原主席连任，非重大制度变化，暂不公开。",
+      "sources": [
+        "https://solomons.gov.sb/mrs-taeasi-sanga-sworn-in-as-chairperson-of-the-electoral-commission/",
+        "https://www.solomontimes.com/news/taeasi-sanga-sworn-in-as-electoral-commission-chairperson/13462",
+        "https://islandsbusiness.com/pacnews/pacnews-two-07-december-2026/"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261207-mexico-minimum-wage-announcement",
+      "title": "墨西哥宣布2027年最低工资提高10.5%",
+      "reason": "已找到多家媒体当日报道及11月26日政府启动协商公告，但未取得12月7日最终政策原文；不以旧协商公告核验新方案，暂缓。",
+      "sources": [
+        "https://www.gob.mx/stps/prensa/consejo-de-representantes-de-la-conasami-se-instala-en-sesion-permanente-para-definir-los-salarios-minimos-de-2027-441793?idiom=es-MX",
+        "https://oem.com.mx/elsoldemexico/finanzas/salario-minimo-aumentara-en-2027-a-10-5-y-5-en-la-frontera-33485527",
+        "https://www.reuters.com/business/world-at-work/mexico-announces-105-minimum-wage-increase-2027-2026-12-07/"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261207-taiwan-equity-index-drop",
+      "title": "台湾加权股价指数12月7日下跌5.07%，半导体股承压",
+      "decision": "approved",
+      "reason": "单日市场显著波动，涉及全球半导体供应链估值及跨境出口政策预期，与先前公司披露存在主题关联而非确定因果。",
+      "approval_file": "editorial-2be597c97e0c0a3d164ee82d.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

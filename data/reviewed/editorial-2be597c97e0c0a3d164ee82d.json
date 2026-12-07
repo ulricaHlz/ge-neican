@@ -1,0 +1,130 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-07T16:05:11.294Z",
+  "items": [
+    {
+      "event_id": "20261207-taiwan-equity-index-drop",
+      "candidate_ids": [
+        "hourly:20261207-140638z:nvidia-tw"
+      ],
+      "title": "台湾加权股价指数12月7日下跌5.07%，半导体股承压",
+      "time": "2026-12-07",
+      "event_time": "2026-12-07",
+      "reported_at": "2026-12-07",
+      "region": "亚洲",
+      "category": "经济",
+      "facts": "台湾证券交易所公布12月7日加权股价指数收于38886.28点，较前一交易日下降2077.18点，跌幅约5.07%。中央社报道台积电下跌5.31%，并采访分析师说明市场对美国芯片出口管制和AI供应链合规风险的担忧；The Edge Malaysia亦报道台湾及韩国市场当日表现。",
+      "background": "英伟达此前提交季度报告延期通知，相关事件已在本站另有记录。",
+      "impact": "半导体权重股波动对台湾整体指数影响较大，市场同时关注美国出口政策及全球AI投资预期。",
+      "uncertainty": "交易所数据确认跌幅，但无法将全部跌幅归因于英伟达内部调查；分析师解释属于市场判断。不同统计口径成交金额不直接比较。",
+      "verification": "A",
+      "verification_status": "confirmed",
+      "immediate_score": 82,
+      "longitudinal_score": 75,
+      "display_level": "A",
+      "countries": [
+        "中国（台湾地区）",
+        "美国"
+      ],
+      "entities": [
+        "台湾证券交易所",
+        "台积电",
+        "英伟达"
+      ],
+      "topic_ids": [
+        "semiconductor-export-controls",
+        "taiwan-stock-market"
+      ],
+      "related_events": [
+        "20261205-4"
+      ],
+      "event_relations": [
+        {
+          "event_id": "20261205-4",
+          "type": "topic_related"
+        }
+      ],
+      "importance_history": [
+        {
+          "at": "2026-12-07T16:05:11.294Z",
+          "level": "A",
+          "immediate_score": 82,
+          "longitudinal_score": 75
+        }
+      ],
+      "theaters": [],
+      "sources": [
+        {
+          "name": "台湾证券交易所12月市场成交信息",
+          "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=html"
+        },
+        {
+          "name": "中央社英文报道（采访市场分析师）",
+          "url": "https://focustaiwan.tw/business/202612070013"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "url": "https://theedgemalaysia.com/node/828743"
+        },
+        {
+          "name": "英伟达提交SEC的延期披露文件",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        }
+      ],
+      "primary_source": {
+        "name": "台湾证券交易所12月市场成交信息",
+        "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=html"
+      },
+      "source_type": "国家及地区非官方媒体",
+      "original_publisher": "台湾证券交易所原始交易统计（六类体系中非官方市场机构近似分类）",
+      "discovery_channel": "小时追踪线索入口；交易所统计复核",
+      "verification_sources": [
+        {
+          "name": "中央社英文报道（采访市场分析师）",
+          "url": "https://focustaiwan.tw/business/202612070013"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "url": "https://theedgemalaysia.com/node/828743"
+        }
+      ],
+      "source_published_at": null,
+      "evidence_notes": "交易所12月7日表格确认收盘值与下跌点数；中央社英文报道及The Edge Malaysia分别提供跌幅及市场背景。跌幅按前一收盘40963.46点计算约5.07%。SEC文件确认延期披露背景，不是股价因果证据。该交易日市场变化与12月4日公司披露属于不同事件，关联而不重复建档。",
+      "editorial_review": {
+        "value_rationale": "单日市场显著波动，涉及全球半导体供应链估值及跨境出口政策预期，与先前公司披露存在主题关联而非确定因果。",
+        "material_uncertainty": false,
+        "claim_status": "confirmed",
+        "claim_type": "reported_event",
+        "source_checks": [
+          {
+            "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=html",
+            "read_at": "2026-12-07T16:05:11.294Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "台湾证券交易所原始成交统计",
+            "source_kind": "media"
+          },
+          {
+            "url": "https://focustaiwan.tw/business/202612070013",
+            "read_at": "2026-12-07T16:05:11.294Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "中央社记者Frances Huang采访分析师",
+            "source_kind": "media"
+          },
+          {
+            "url": "https://theedgemalaysia.com/node/828743",
+            "read_at": "2026-12-07T16:05:11.294Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "The Edge Malaysia市场报道（独立性不单独作为门禁依据）",
+            "source_kind": "media"
+          }
+        ]
+      },
+      "updates": []
+    }
+  ]
+}

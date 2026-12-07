@@ -1,0 +1,42 @@
+{
+  "run_id": "20261207-1707-quality-followthrough-a",
+  "input_file": "20261207-1707-quality-followthrough-a.json",
+  "input_hash": "89d824cd2e400b7497f78055a1fd49e8245643770782cd8becf00374ec00cab4",
+  "reviewed_by": "自动模型编辑（Codex实跑补核）",
+  "reviewed_at": "2026-12-07T09:07:16+00:00",
+  "processed_at": "2026-12-07T09:09:11+00:00",
+  "coverage_notes": "在16点轮次之后实际补核3条：越捷行动计划为12月7日事件；大湖联合声明与新西兰12月3日政策为较早补录（后者7日生效），保留旧ID日期。拟新增公开3条，不是50条、不含重复更新；越捷附1个2025-01历史节点，新西兰附公告节点。每洲目标仍有缺口，不能把补录当当天新发生。斐济采购案第二原文未直读，暂缓。France/越南政府域名识别修复保留所有事实门槛；iROZHLAS直连403但搜索返回完整署名正文，明确读取途径。未操作小时任务或音频。",
+  "decisions": [
+    {
+      "lead_id": "20261207-fiji-procurement-acquittal",
+      "title": "斐济前总理等采购案无罪裁决",
+      "reason": "PINA转载Fiji Times完整正文已通过直接HTTP读取；FBC直读超时、网页工具亦失败。搜索索引虽返回另一媒体短文，当前仍未取得第二独立原文直读记录，暂缓正式批准。",
+      "sources": [
+        "https://pina.com.fj/2026/12/07/bainimarama-sayed-khaiyum-and-sharma-acquitted-in-procurement-case/",
+        "https://www.fbcnews.com.fj/news/bainimarama-sayed-khaiyum-and-sharma-acquitted/"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261205-drc-great-lakes-contact-group",
+      "title": "大湖地区国际联络小组呼吁停止刚果（金）东部军事升级并开辟人道通道",
+      "decision": "approved",
+      "reason": "多国联合外交立场将冲突降级、人道援助和跨境公共卫生安全关联起来，具有区域安全追踪价值。",
+      "approval_file": "editorial-7190f9f8b49d03b11c9a88e6.json"
+    },
+    {
+      "lead_id": "20261207-vietnam-czech-strategic-action-plan",
+      "title": "越南与捷克公布2027—2029年战略伙伴关系行动计划",
+      "decision": "held",
+      "reason": "Publication gate: editorial-ae2a0ab068efab0333ccd1a1.json: failed or unsupported source read"
+    },
+    {
+      "lead_id": "20261203-nz-aip-build-to-rent",
+      "title": "新西兰投资签证长租住宅基金新规生效，投资须经批准基金",
+      "decision": "approved",
+      "reason": "投资移民与机构长租住宅供给政策出现生效节点，涉及跨境资本及住房政策；补录此前待核验的重要政策。",
+      "approval_file": "editorial-76a0330a1ed8ccec563e77fd.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

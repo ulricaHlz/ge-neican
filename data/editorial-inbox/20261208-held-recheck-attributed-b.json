@@ -1,0 +1,161 @@
+{
+  "run_id": "20261208-held-recheck-attributed-b",
+  "reviewed_by": "Codex自动模型编辑",
+  "reviewed_at": "2026-12-07T20:09:56+00:00",
+  "approved": [
+    {
+      "event_id": "20261207-lg-energy-cyberattack",
+      "title": "LG新能源称网络攻击后一度停产，15处设施已有10处恢复生产",
+      "time": "2026-12-06",
+      "event_time": "2026-12-06",
+      "reported_at": "2026-12-07",
+      "region": "亚洲",
+      "category": "经济",
+      "facts": "据韩联社及Transport Topics转载的彭博报道，LG新能源表示，12月6日发现网络攻击后关闭网络系统，一度暂停全球生产。截至12月7日韩国时间22时，公司称15处设施中10处经检查恢复生产，其余设施待安全检查后分阶段恢复。韩联社较早报道的7处复产对应当日15时，不能与较晚数字混为同一时点。",
+      "uncertainty": "复产进度为公司说法，未独立进厂核验；攻击者身份、是否使用AI、最终损失及全面复产时间未确认，不据报道推断。",
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "immediate_score": 78,
+      "longitudinal_score": 72,
+      "display_level": "B",
+      "countries": [
+        "韩国"
+      ],
+      "topic_ids": [
+        "industrial-cybersecurity",
+        "battery-supply-chain"
+      ],
+      "sources": [
+        {
+          "name": "韩联社：较早复产进度",
+          "url": "https://en.yna.co.kr/view/AEN20261207004054320"
+        },
+        {
+          "name": "Transport Topics（转载Bloomberg）",
+          "url": "https://www.ttnews.com/article/lg-energy-cyberattack"
+        }
+      ],
+      "primary_source": {
+        "name": "Bloomberg，经Transport Topics转载",
+        "url": "https://www.ttnews.com/article/lg-energy-cyberattack"
+      },
+      "source_type": "国际商业通讯社",
+      "original_publisher": "Bloomberg；复产进度原始信息为LG新能源声明",
+      "discovery_channel": "统一线索暂缓复核",
+      "candidate_ids": [
+        "hourly:20261207-140638z:lg-energy"
+      ],
+      "source_published_at": null,
+      "evidence_notes": "本轮重读韩联社完整正文及Transport Topics刊载彭博全文。15时7处与22时10处为先后快照，均源自LG声明，不伪装独立生产证明；不采用此前打不开的AP或DART作为已读证据。",
+      "editorial_review": {
+        "value_rationale": "跨国电池生产网络中断及恢复进度涉及制造业网络韧性与汽车供应链，具有重要经济价值。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "corporate_announcement",
+        "attribution": "据韩联社及Transport Topics转载的彭博报道",
+        "source_checks": [
+          {
+            "url": "https://en.yna.co.kr/view/AEN20261207004054320",
+            "read_at": "2026-12-07T19:49:53.206066+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "LG新能源声明（韩联社转述）",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.ttnews.com/article/lg-energy-cyberattack",
+            "read_at": "2026-12-07T19:50:46.264241+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "LG新能源声明（彭博报道，经Transport Topics转载）",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "20261207-mexico-minimum-wage-announcement",
+      "title": "墨西哥宣布2027年最低工资普遍上调10.5%，北部边境上调5%",
+      "time": "2026-12-07",
+      "event_time": "2026-12-07",
+      "reported_at": "2026-12-07",
+      "region": "美洲",
+      "category": "经济",
+      "facts": "据墨西哥《金融家报》报道，总统辛鲍姆12月7日在晨间记者会上宣布，2027年全国一般最低工资上调10.5%，北部边境地区上调5%。劳工部长表示调整涉及约740万名劳动者。报道将此描述为政府、雇主与劳方达成的一致安排；本条报道政策宣布，不将2027年安排写成已经落实的收入变化。",
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "immediate_score": 74,
+      "longitudinal_score": 72,
+      "display_level": "B",
+      "countries": [
+        "墨西哥"
+      ],
+      "topic_ids": [
+        "mexico-minimum-wage"
+      ],
+      "sources": [
+        {
+          "name": "El Financiero：最低工资宣布报道",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/12/07/salario-minimo-2027-en-cuanto-queda-con-el-aumento-de-105-por-ciento/"
+        }
+      ],
+      "primary_source": {
+        "name": "El Financiero",
+        "url": "https://www.elfinanciero.com.mx/nacional/2026/12/07/salario-minimo-2027-en-cuanto-queda-con-el-aumento-de-105-por-ciento/"
+      },
+      "source_type": "国家及地区非官方媒体",
+      "original_publisher": "El Financiero，公开记者会报道",
+      "discovery_channel": "统一线索暂缓复核；墨西哥本地媒体",
+      "candidate_ids": [
+        "20261207-mexico-minimum-wage-announcement"
+      ],
+      "source_published_at": null,
+      "evidence_notes": "本轮HTTP200实际读取El Financiero文章正文，核对宣布日期、两类涨幅及受影响人数；没有沿用此前协商文件或打不开的路透/OEM作为已读原文。未刊载正文未取得的具体工资金额。",
+      "editorial_review": {
+        "value_rationale": "全国最低工资调整影响劳动收入、用工成本与边境经济，具有宏观和社会经济价值。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "policy_announcement",
+        "attribution": "据墨西哥《金融家报》报道",
+        "source_checks": [
+          {
+            "url": "https://www.elfinanciero.com.mx/nacional/2026/12/07/salario-minimo-2027-en-cuanto-queda-con-el-aumento-de-105-por-ciento/",
+            "read_at": "2026-12-07T19:59:43.782978+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "El Financiero记者会报道",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    }
+  ],
+  "held": [
+    {
+      "lead_id": "lead:60da3a0c1a6014350fba7efc",
+      "title": "美国据报考虑限制AI密码学研究",
+      "reason": "本轮读到LB.ua转述路透的完整文章，但路透原文读取超时；有关机密研究暂停及监管提案的高度具体主张尚未取得可复核原报道，暂缓细节。不是因为必须已有正式政策才可报道；不能把考虑中的安排写成已实施。",
+      "sources": [
+        "https://en.lb.ua/news/2026/12/07/53310_reuters_us_weighs_sweeping_curbs.html"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "lead_id": "lead:366298a1546b00ec54818fc8",
+      "title": "冈比亚：巴罗赢得第三个总统任期",
+      "lead_versions": [
+        "0709558cf25c0a9a881f7373706be77ff6196b88eae0a86990463bf9efdc6ee3"
+      ],
+      "candidate_ids": [
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:30"
+      ],
+      "reason": "本轮实际读取远端data/2026-12-05.json，已存在20261205-5，明确写选委会宣布巴罗获胜及证据边界；同一事件没有新进展，不重复发布。此处是公开库重复核对，不是本轮重新核验选票或公平性。",
+      "sources": [
+        "https://github.com/ulricaHlz/ge-neican/blob/main/data/2026-12-05.json"
+      ]
+    }
+  ],
+  "coverage_notes": "真实重读韩联社、Transport Topics、El Financiero及LB.ua正文；拟新增两条较早事件补录，冈比亚按已公开库去重，不将其当新发布；密码学研究限制保留具体证据缺口。单方进度及政策宣布均明确归属，不冒充独立确认。"
+}
+

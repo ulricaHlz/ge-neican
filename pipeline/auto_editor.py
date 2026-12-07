@@ -32,13 +32,16 @@ def attributed_report_errors(item):
         parsed = urlsplit(check.get('url') or '')
         host = parsed.hostname or ''
         outlet = any(host == domain or host.endswith('.' + domain) for domain in policy['newsroom_hosts'])
+        research = (review.get('claim_type') == 'research_report' and check.get('source_kind') == 'research'
+                    and any(host == domain or host.endswith('.' + domain)
+                            for domain in policy.get('research_hosts', [])))
         valid_page = (parsed.scheme == 'https' and parsed.path not in ('', '/')
                       and check.get('url') in source_urls and check.get('read_status') == 'read'
                       and check.get('supports_claim') is True and bool(check.get('original_origin')))
         trusted |= valid_page and ((outlet and check.get('source_kind') == 'news_media')
-                                 or (official_host(host) and check.get('source_kind') == 'official'))
+                                 or (official_host(host) and check.get('source_kind') == 'official') or research)
     if not trusted:
-        errors.append('attributed report requires an actually-read registered newsroom or official document')
+        errors.append('attributed report requires an actually-read registered newsroom, research report or official document')
     return errors
 
 

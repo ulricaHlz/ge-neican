@@ -87,15 +87,17 @@ def run_batch(root, page, now, transcriber, max_episodes=2, keep_audio=False):
     for row in state['items']:
         transcript = root / row['episode_id'] / 'transcript.json'
         audio = transcript.with_suffix('.m4a')
-        if not row.get('transcript_available') and transcript.exists() and audio.exists() and audio.stat().st_size:
+        if transcript.exists() and audio.exists() and audio.stat().st_size:
             try:
                 saved = json.loads(transcript.read_text(encoding='utf-8'))
                 if saved.get('status') == 'machine_transcript_unreviewed' and saved.get('segments'):
+                    was_completed = bool(row.get('transcript_available'))
                     row.update(status='machine_transcript_unreviewed', transcript_available=True,
                                transcript_storage='private', segment_count=len(saved['segments']),
                                transcript_sha256=hashlib.sha256(transcript.read_bytes()).hexdigest(),
                                audio_sha256=hashlib.sha256(audio.read_bytes()).hexdigest(), audio_bytes=audio.stat().st_size)
-                    recovered.append(row['episode_id'])
+                    if not was_completed:
+                        recovered.append(row['episode_id'])
             except (ValueError, OSError):
                 pass
         if row.get('status') == 'machine_transcript_unreviewed':

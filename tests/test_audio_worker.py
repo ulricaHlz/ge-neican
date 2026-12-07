@@ -21,6 +21,25 @@ def episode(eid, published):
 
 
 class AudioWorkerTests(unittest.TestCase):
+    def test_legacy_completed_private_files_are_hashed_before_cache_cleanup(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            folder = root / 'one'
+            folder.mkdir()
+            (folder / 'transcript.json').write_text(json.dumps({'status': 'machine_transcript_unreviewed',
+                'segments': [{'start': 0, 'end': 120, 'text': 'speech'}]}), encoding='utf-8')
+            (folder / 'transcript.m4a').write_bytes(b'complete test audio')
+            (root / 'audio-state.json').write_text(json.dumps({'items': [dict(episode_id='one',
+                url='https://www.xiaoyuzhoufm.com/episode/one', audio_url='https://media.example/one.m4a',
+                published_at='2026-12-07T16:00:00Z', status='machine_transcript_unreviewed',
+                transcript_available=True)]}), encoding='utf-8')
+            run_batch(root, listing([episode('one', '2026-12-07T16:00:00Z')]), NOW, lambda *args: None,
+                      max_episodes=0)
+            self.assertFalse((folder / 'transcript.m4a').exists())
+            saved = json.loads((root / 'audio-state.json').read_text(encoding='utf-8'))['items'][0]
+            self.assertTrue(saved['transcript_sha256'])
+            self.assertEqual(saved['status'], 'machine_transcript_unreviewed')
+
     def test_listing_uses_exact_public_dates_and_reports_a_pagination_gap(self):
         rows, coverage = parse_listing(listing([episode('one', '2026-12-07T16:00:00Z'),
                                                episode('old', '2026-12-01T16:00:00Z')]), NOW)

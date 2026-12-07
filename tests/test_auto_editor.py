@@ -10,6 +10,18 @@ from pipeline.reviewed_publish import publish_directory
 
 
 class AutoEditorTests(unittest.TestCase):
+    def test_registered_primary_research_report_can_be_attributed(self):
+        item = self.attributed_item()
+        item.update(title='据IW报告：经济增长预测', facts='据IW报告，经济增长率预计为1%。')
+        review = item['editorial_review']
+        review.update(claim_type='research_report', attribution='据IW报告')
+        for host, accepted in [('www.iwkoeln.de', True), ('iwkoeln.de.evil.test', False)]:
+            url = 'https://' + host + '/presse/specific-forecast.html'
+            item['sources'] = [{'name': 'IW研究原文', 'url': url}]
+            review['source_checks'][0].update(url=url, original_origin='IW研究组', source_kind='research')
+            with self.subTest(host=host):
+                self.assertEqual(not validate_automated_review(self.bundle, item), accepted)
+
     def attributed_item(self):
         item = copy.deepcopy(self.item)
         url = 'https://english.news.cn/20261207/specific-court-report/c.html'

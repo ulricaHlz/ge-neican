@@ -8,11 +8,17 @@
 
 日常新闻不以拿到裁判原文、独立现场证明或第二份原始材料作为一律前提。使用 `registry/news-evidence-policy.json` 登记的官媒、公共媒体、通讯社及可靠地区媒体，实际阅读具体新闻全文并检查日期、主体、结果和限定条件后，可按“据某媒体报道”发布。官媒身份不是万能确认；同源转载如实标明，不伪装两个独立来源。可靠来源有冲突、核心表述拿不准或只有标题/搜索摘要时继续暂缓。
 
-新增 `claim_status="attributed_report"` 通道：`verification="B"`；`claim_type` 为court_outcome、reported_event、policy_announcement、diplomatic_statement、signed_document、corporate_announcement或research_report；`attribution` 为明确出处的短语，并须原样出现在公开title或facts中。sources可只有一个具体HTTPS链接，source_checks至少一条真实已读、支持限定表述的记录。媒体用source_kind="news_media"，政府原始公告用source_kind="official"；不能仅凭自填标签把未登记网站当可靠媒体。新增媒体须核实实际机构及域名后登记，不为放行虚构媒体身份。
+新增 `claim_status="attributed_report"` 通道：`verification="B"`；`claim_type` 为court_outcome、reported_event、policy_announcement、diplomatic_statement、signed_document、corporate_announcement或research_report；`attribution` 为明确出处的短语，并须原样出现在公开title或facts中。sources可只有一个具体HTTPS链接，source_checks至少一条真实已读、支持限定表述的记录。媒体用source_kind="news_media"，政府原始公告用source_kind="official"，research_hosts登记的研究机构仅在research_report类型用source_kind="research"；不能仅凭自填标签把未登记网站当可靠媒体。新增媒体须核实实际机构及域名后登记，不为放行虚构媒体身份。
 
 法院裁决可以依据可靠媒体的明确庭审报道，无须强制索取裁判书；不得混淆无须答辩、撤诉、无罪、一审和终审。公司停产/复产可写“公司表示”，不要求独立进厂验证；研究可报道报告发现，不把预测写成已发生损失；政策、外交、签署公告可按实际文件写宣布/计划/签署，不写成已经执行或完成。明确单方归属不等于独立证实。死亡、军事战果、袭击责任及严重指控不得借普通reported_event类型宣称已确认；可报道其声明存在时须清楚归属与未独立证实范围，并仍通过现有适用通道，不能偷换claim_type。
 
 `material_uncertainty=false`仅表示实际要发布的限定报道没有未解决重大疑点，不表示底层单方说法已独立证实。原confirmed通道仍要求两个独立原始来源；历史来源和真实阅读时间要求不变。官媒/可靠媒体报道不得仅因没有裁判原文、另一媒体打不开或同源公告而被自动丢弃。优先重查因此暂缓的高价值线索，以新交接记录发布或合并原事件，不自动批准旧暂缓、不改旧回执；保持原ID、日期、GUID和网站/Feed同步验收。此调整不修改原每小时监测任务或音频调度。
+
+### 音频执行分工（2026-12-08恢复实跑，优先于旧的云端自行ASR要求）
+
+云端没有ASR环境时不要反复把节目简介当转录，也不重复尝试不存在的执行工具。本机CPU工作程序与定时任务负责每4小时发现过去24小时全部节目并补72小时失败/遗漏，去重下载和转录，完整正文只在本机。具体见docs/audio-worker.md。云编辑在原12点音频轮次和有新音频线索时读取data/audio-runs/latest.json及统一队列，按实际成功回执判断覆盖；超过8小时无执行回执或有失败/分页缺口应报告，定时任务开启不代表转录成功。喜马拉雅未验证RSS时明确覆盖未知。
+
+本机从新转录抽取少量带节目URL与时间戳的未核验线索进入lead-inbox，不公开整期转录、不直接写正式新闻；云编辑照常回溯原始新闻核验、同事件合并并经原入库/部署验收。普通新闻不能直接照抄主播说法，模型误识别和数字差异必须与原始证据核对。原每小时监测任务、网站每4小时、8点覆盖和12点音频处理时段均保留。
 
 ### 统一增量入口（2026-12-08，优先于下文逐批重读）
 

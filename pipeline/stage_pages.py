@@ -5,9 +5,11 @@ import json
 import re
 import shutil
 import xml.etree.ElementTree as ET
+from html import escape
 from pathlib import Path
 from rss_feed import build_feed, isolate_feed
 from digest_feed import stage_subscriptions, page
+from news_history import news_filename
 
 
 def stage(root: Path, destination: Path, revision: str) -> int:
@@ -40,6 +42,13 @@ def stage(root: Path, destination: Path, revision: str) -> int:
             (destination / 'news' / filename).write_text(
                 page(item.findtext('title'), item.findtext('description', '')), encoding='utf-8')
     (destination / "feeds/latest.xml").write_bytes(isolate_feed(build_feed(root / "data"), "feeds/latest.xml"))
+    alias_file = root / 'data/event-aliases.json'
+    if alias_file.exists():
+        for old, canonical in json.loads(alias_file.read_text(encoding='utf-8')).items():
+            target = 'https://ulricahlz.github.io/ge-neican/news/' + news_filename(canonical)
+            body = '<p>此重复条目已合并，<a href="' + escape(target, quote=True) + '">查看同一事件的现有记录</a>。</p>'
+            document = page('事件已合并', body).replace('<head>', '<head><meta http-equiv="refresh" content="0;url=' + escape(target, quote=True) + '">', 1)
+            (destination / 'news' / news_filename(old)).write_text(document, encoding='utf-8')
     homepage = destination / "index.html"
     html = homepage.read_text(encoding="utf-8")
     html = html.replace('<title>', '<link rel="alternate" type="application/rss+xml" title="阁《内部参考》RSS" href="feed.xml"><title>', 1)

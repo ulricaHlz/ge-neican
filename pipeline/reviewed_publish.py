@@ -63,6 +63,8 @@ def input_fingerprints(raw):
 
 def publish_directory(data_root, inputs, now, apply=False):
     index_path = data_root / 'index.json'
+    alias_path = data_root / 'event-aliases.json'
+    aliases = json.loads(alias_path.read_text(encoding='utf-8')) if alias_path.exists() else {}
     days = json.loads(index_path.read_text(encoding='utf-8'))
     archives = {day: json.loads((data_root / f'{day}.json').read_text(encoding='utf-8')) for day in days}
     identities = {}
@@ -93,6 +95,8 @@ def publish_directory(data_root, inputs, now, apply=False):
         events = []
         for item in bundle['items']:
             identity = item['event_id']
+            if identity in aliases:
+                raise ValueError('Merged duplicate ID; update canonical event ' + aliases[identity])
             old_day, old = identities.get(identity, (None, None))
             history_patch = item.get('change_kind') == 'history_enrichment' and 'history_review' in item
             candidate = {**item, 'reviewed_by': bundle['reviewed_by']}

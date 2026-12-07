@@ -872,5 +872,465 @@
     "status": "pending_validation",
     "monitor_lane": "routine",
     "link_pattern": "/\\d{4}/\\d{2}/\\d{2}/[^/?]+"
+  },
+  {
+    "id": "INT_IAEA",
+    "region": "全球",
+    "countries": [
+      "GLOBAL"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "International Atomic Energy Agency",
+    "url": "https://www.iaea.org/newscenter/pressreleases",
+    "type": "international",
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "routine",
+    "link_pattern": "/newscenter/pressreleases/[^/?]+",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "US_SEC_RULES",
+    "region": "美洲",
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "US Securities and Exchange Commission rules",
+    "url": "https://www.sec.gov/rules-regulations",
+    "type": "government",
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "routine",
+    "link_pattern": "/(?:rules-regulations/[^?#]+|files/[^?#]+|file/[^?#]+)",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "US_BLS",
+    "region": "美洲",
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "US Bureau of Labor Statistics newsroom",
+    "url": "https://www.bls.gov/newsroom/",
+    "type": "government",
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "routine",
+    "link_pattern": "/(?:news.release/[^?#]+|bls/news-release/[^?#]+)",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "ZA_PRESIDENCY",
+    "region": "非洲",
+    "countries": [
+      "ZA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "South African Presidency",
+    "url": "https://www.thepresidency.gov.za/",
+    "type": "government",
+    "method": "manual",
+    "status": "pending_validation",
+    "monitor_lane": "routine",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "error",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "checked_at": "2026-12-07T14:25:42+00:00",
+      "scope": "index candidate extraction only; no article or factual verification",
+      "tested_url": "https://www.thepresidency.gov.za/media",
+      "note": "Homepage returned navigation only; guessed /media returned 404. Keep homepage as manual reference, not an automated news index."
+    }
+  },
+  {
+    "id": "ZA_PARLIAMENT",
+    "region": "非洲",
+    "countries": [
+      "ZA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "Parliament of South Africa",
+    "url": "https://www.parliament.gov.za/press-release",
+    "type": "government",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/press-releases/[^/?]+",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "ok",
+      "http_status": 200,
+      "count": 35,
+      "checked_at": "2026-12-07T14:25:42+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "PAC_PINA",
+    "region": "大洋洲",
+    "countries": [
+      "GLOBAL"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "Pacific Islands News Association / PACNEWS",
+    "url": "https://pina.com.fj/",
+    "type": "aggregator",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/\\d{4}/\\d{2}/\\d{2}/[^/?]+/",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "exclude_titles": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "Read more",
+      "Read More"
+    ],
+    "last_discovery_check": {
+      "status": "ok",
+      "http_status": 200,
+      "count": 37,
+      "checked_at": "2026-12-07T14:25:42+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "ID_ANTARA",
+    "region": "亚洲",
+    "countries": [
+      "ID"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "ANTARA English",
+    "url": "https://en.antaranews.com/",
+    "type": "state_media",
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "routine",
+    "link_pattern": "/news/\\d+/[^/?]+",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "error",
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)>",
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "UA_LB",
+    "region": "欧洲",
+    "countries": [
+      "UA"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "LB.ua English",
+    "url": "https://en.lb.ua/",
+    "type": "media",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/news/\\d{4}/\\d{2}/\\d{2}/[^/?]+",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "ok",
+      "http_status": 200,
+      "count": 21,
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "NG_NAIRAMETRICS",
+    "region": "非洲",
+    "countries": [
+      "NG"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "Nairametrics",
+    "url": "https://nairametrics.com/",
+    "type": "media",
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "routine",
+    "link_pattern": "/\\d{4}/\\d{2}/\\d{2}/[^/?]+/",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "error",
+      "error": "TimeoutError: The read operation timed out",
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "AU_ABS",
+    "region": "大洋洲",
+    "countries": [
+      "AU"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "Australian Bureau of Statistics media centre",
+    "url": "https://www.abs.gov.au/media-centre/media-releases",
+    "type": "government",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/media-centre/media-releases/[^/?]+",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "ok",
+      "http_status": 200,
+      "count": 20,
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "INT_WORLDBANK",
+    "region": "全球",
+    "countries": [
+      "GLOBAL"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "World Bank press releases",
+    "url": "https://www.worldbank.org/ext/en/news",
+    "type": "international",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/(?:en/news/press-release|ext/en/news/press-release)/\\d{4}/\\d{2}/\\d{2}/[^/?]+",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "ok",
+      "http_status": 200,
+      "count": 6,
+      "checked_at": "2026-12-07T14:25:42+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "US_NASA",
+    "region": "美洲",
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "NASA news releases",
+    "url": "https://www.nasa.gov/news/all-news/",
+    "type": "government",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/(?:news-release/[^/?]+|missions/[^?#]+|general/[^/?]+|blogs/[^?#]+)",
+    "discovery_provenance": {
+      "kind": "workflow_source_comparison",
+      "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "imported_on": "2026-12-07",
+      "scope": "source entry point only; prior chat claims and read logs are not verification"
+    },
+    "last_discovery_check": {
+      "status": "ok",
+      "http_status": 200,
+      "count": 8,
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "scope": "index candidate extraction only; no article or factual verification"
+    }
   }
 ]

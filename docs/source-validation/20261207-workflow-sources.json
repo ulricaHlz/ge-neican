@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+  "scope": "source-index discovery acceptance, not article reading or news approval",
+  "source_count_before": 54,
+  "source_count_after": 66,
+  "added_sources": [
+    "INT_IAEA",
+    "US_SEC_RULES",
+    "US_BLS",
+    "ZA_PRESIDENCY",
+    "ZA_PARLIAMENT",
+    "PAC_PINA",
+    "ID_ANTARA",
+    "UA_LB",
+    "NG_NAIRAMETRICS",
+    "AU_ABS",
+    "INT_WORLDBANK",
+    "US_NASA"
+  ],
+  "accepted_sources": [
+    "ZA_PARLIAMENT",
+    "PAC_PINA",
+    "UA_LB",
+    "AU_ABS",
+    "INT_WORLDBANK",
+    "US_NASA"
+  ],
+  "pending_sources": [
+    "INT_IAEA",
+    "US_SEC_RULES",
+    "US_BLS",
+    "ZA_PRESIDENCY",
+    "ID_ANTARA",
+    "NG_NAIRAMETRICS"
+  ],
+  "final_candidate_url_count": 127,
+  "verified_news": 0,
+  "published_news": 0,
+  "attempts": [
+    {
+      "checked_at": "2026-12-07T14:24:08+00:00",
+      "lane": "routine",
+      "health": [
+        {
+          "source_id": "INT_IAEA",
+          "status": "error",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "US_SEC_RULES",
+          "status": "error",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "US_BLS",
+          "status": "error",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "ZA_PRESIDENCY",
+          "status": "ok",
+          "http_status": 200,
+          "count": 1
+        },
+        {
+          "source_id": "ZA_PARLIAMENT",
+          "status": "error",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "source_id": "PAC_PINA",
+          "status": "ok",
+          "http_status": 200,
+          "count": 38
+        },
+        {
+          "source_id": "ID_ANTARA",
+          "status": "error",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)>"
+        },
+        {
+          "source_id": "UA_LB",
+          "status": "ok",
+          "http_status": 200,
+          "count": 21
+        },
+        {
+          "source_id": "NG_NAIRAMETRICS",
+          "status": "error",
+          "error": "TimeoutError: The read operation timed out"
+        },
+        {
+          "source_id": "AU_ABS",
+          "status": "ok",
+          "http_status": 200,
+          "count": 20
+        },
+        {
+          "source_id": "INT_WORLDBANK",
+          "status": "empty",
+          "http_status": 200,
+          "count": 0
+        },
+        {
+          "source_id": "US_NASA",
+          "status": "ok",
+          "http_status": 200,
+          "count": 8
+        }
+      ],
+      "observed": 88,
+      "new_candidates": 88,
+      "retained_candidates": 88,
+      "verified": 0,
+      "published": 0,
+      "model_calls": 0
+    },
+    {
+      "checked_at": "2026-12-07T14:25:42+00:00",
+      "lane": "routine",
+      "health": [
+        {
+          "source_id": "ZA_PRESIDENCY",
+          "status": "error",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "source_id": "ZA_PARLIAMENT",
+          "status": "ok",
+          "http_status": 200,
+          "count": 35
+        },
+        {
+          "source_id": "PAC_PINA",
+          "status": "ok",
+          "http_status": 200,
+          "count": 37
+        },
+        {
+          "source_id": "INT_WORLDBANK",
+          "status": "ok",
+          "http_status": 200,
+          "count": 6
+        }
+      ],
+      "observed": 78,
+      "new_candidates": 78,
+      "retained_candidates": 78,
+      "verified": 0,
+      "published": 0,
+      "model_calls": 0
+    }
+  ],
+  "notes": [
+    "First presidency result was PAIA navigation, not accepted as a news candidate. Final configuration uses manual homepage reference.",
+    "PINA numeric comment links excluded in second attempt.",
+    "South African Parliament index corrected from /press-releases to /press-release.",
+    "World Bank index corrected to /ext/en/news.",
+    "HTML index discovery does not establish news date, freshness, source independence or truth.",
+    "No scheduled tasks, hourly monitor, article data or publishing thresholds changed."
+  ]
+}

@@ -96,7 +96,11 @@ def build_queue(candidates, leads, decisions, public, now):
     by_version, by_legacy = {}, {}
     for d in ordered:
         for v in d.get('lead_versions', []):
-            by_version[v] = d
+            # Cloud editors may copy an observation object instead of only its hash.
+            # Accept both documented representations, never arbitrary mutable keys.
+            version = v.get('version') if isinstance(v, dict) else v
+            if isinstance(version, str) and re.fullmatch(r'[a-f0-9]{64}', version):
+                by_version[version] = d
         for key in d.get('candidate_ids', []) + [d.get('lead_id')]:
             if key:
                 by_legacy[key] = d

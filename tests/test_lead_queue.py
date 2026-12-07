@@ -92,6 +92,13 @@ class LeadQueueTests(unittest.TestCase):
         changed[1]['text'] += '\nCorrection: earlier claim withdrawn.'
         self.assertEqual(len(import_chat_messages('chat1', changed, [a[0]['lead_id']], NOW)), 1)
 
+    def test_real_editor_observation_objects_are_accepted_as_versions(self):
+        raw = self.observation()
+        first = build_queue([raw], [], [], [], NOW)['entries'][0]
+        hold = dict(decision='held', reviewed_at=NOW, reason='Original unavailable',
+                    lead_versions=first['observations'])
+        self.assertEqual(build_queue([raw], [], [hold], [], NOW)['entries'][0]['status'], 'held')
+
 
 if __name__ == '__main__':
     unittest.main()

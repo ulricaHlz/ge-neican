@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:55:21+00:00",
+  "generated_at": "2026-12-07T20:04:56+00:00",
   "counts": {
     "held": 2,
-    "pending": 2139,
-    "processed": 7,
+    "pending": 2138,
+    "processed": 8,
     "update_candidate": 19
   },
   "items": [
@@ -29,41 +29,6 @@
       ],
       "candidate_ids": [
         "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:01"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending"
-    },
-    {
-      "lead_id": "lead:04aeab5402639e80bf7fcb52",
-      "title": "LG新能源全球停产及部分复产",
-      "urls": [
-        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
-        "https://en.yna.co.kr/view/AEN20261207004054320",
-        "https://www.ajunews.com/view/20261207160337221",
-        "https://www.yna.co.kr/view/AKR20261207056351003",
-        "https://www.yna.co.kr/view/AKR20261207130000003"
-      ],
-      "reported_claim": "初始：聊天称12月6日发现网络攻击，12月7日披露全球停产。后续：聊天称12月7日北京时间14:00已有15处设施中的7处恢复，另外8处待检查。设施与法人数量口径不同；攻击性质、实际产能恢复、披露时间和损失待核验。",
-      "versions": [
-        "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1"
-      ],
-      "observations": [
-        {
-          "input_id": "hourly:20261207-140638z:lg-energy",
-          "version": "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1",
-          "title": "LG新能源全球停产及部分复产",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "hourly:20261207-140638z:lg-energy"
       ],
       "channels": [
         "chat"
@@ -710,7 +675,39 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending"
+    },
+    {
+      "lead_id": "lead:6f07c2ebbc6c063266a47567",
+      "title": "中国、美国：美军高层披露中国曾进行太空武器拦截试验",
+      "urls": [
+        "https://ktvz.com/politics/cnn-us-politics/2026/12/06/chinese-space-weapon-intercepted-a-missile-in-test-us-admiral-says/",
+        "https://www.ajupress.com/view/20261206174804815"
+      ],
+      "reported_claim": "**02｜中国、美国：美军高层披露中国曾进行太空武器拦截试验**\n\n实际试验据称发生于10月下旬；12月4日媒体披露，12月5日美军高层公开回应 · 军事\n\n美国印太司令部司令帕帕罗在里根国防论坛表示，中国曾尝试利用部署在轨道上的武器拦截从地面发射的导弹。\n\n目前公开证据主要来自美国军事官员及情报消息人士，中国方面尚未公开确认相关试验及其结果。\n\n**影响：** 如果相关技术得到进一步证实，导弹防御与反卫星能力之间的技术边界将更加模糊，可能加速中美天基军事系统竞争。\n\n来源：、。\n\n",
+      "versions": [
+        "fc04a00b525d1493fe7b8606b4180d3f54cefc8ae12b085c59c3355346713cb8"
+      ],
+      "observations": [
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:02",
+          "version": "fc04a00b525d1493fe7b8606b4180d3f54cefc8ae12b085c59c3355346713cb8",
+          "title": "中国、美国：美军高层披露中国曾进行太空武器拦截试验",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:02"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
     }
   ],
-  "remaining_actionable": 2138
+  "remaining_actionable": 2137
 }

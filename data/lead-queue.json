@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:55:21+00:00",
+  "generated_at": "2026-12-07T20:04:56+00:00",
   "counts": {
     "held": 2,
-    "pending": 2139,
-    "processed": 7,
+    "pending": 2138,
+    "processed": 8,
     "update_candidate": 19
   },
   "entries": [
@@ -29,41 +29,6 @@
       ],
       "candidate_ids": [
         "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:01"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending"
-    },
-    {
-      "lead_id": "lead:04aeab5402639e80bf7fcb52",
-      "title": "LG新能源全球停产及部分复产",
-      "urls": [
-        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
-        "https://en.yna.co.kr/view/AEN20261207004054320",
-        "https://www.ajunews.com/view/20261207160337221",
-        "https://www.yna.co.kr/view/AKR20261207056351003",
-        "https://www.yna.co.kr/view/AKR20261207130000003"
-      ],
-      "reported_claim": "初始：聊天称12月6日发现网络攻击，12月7日披露全球停产。后续：聊天称12月7日北京时间14:00已有15处设施中的7处恢复，另外8处待检查。设施与法人数量口径不同；攻击性质、实际产能恢复、披露时间和损失待核验。",
-      "versions": [
-        "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1"
-      ],
-      "observations": [
-        {
-          "input_id": "hourly:20261207-140638z:lg-energy",
-          "version": "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1",
-          "title": "LG新能源全球停产及部分复产",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "hourly:20261207-140638z:lg-energy"
       ],
       "channels": [
         "chat"
@@ -67064,6 +67029,43 @@
       "reason": "",
       "retry_at": null,
       "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:04aeab5402639e80bf7fcb52",
+      "title": "LG新能源全球停产及部分复产",
+      "urls": [
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
+        "https://en.yna.co.kr/view/AEN20261207004054320",
+        "https://www.ajunews.com/view/20261207160337221",
+        "https://www.yna.co.kr/view/AKR20261207056351003",
+        "https://www.yna.co.kr/view/AKR20261207130000003"
+      ],
+      "reported_claim": "初始：聊天称12月6日发现网络攻击，12月7日披露全球停产。后续：聊天称12月7日北京时间14:00已有15处设施中的7处恢复，另外8处待检查。设施与法人数量口径不同；攻击性质、实际产能恢复、披露时间和损失待核验。",
+      "versions": [
+        "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1"
+      ],
+      "observations": [
+        {
+          "input_id": "hourly:20261207-140638z:lg-energy",
+          "version": "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1",
+          "title": "LG新能源全球停产及部分复产",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "hourly:20261207-140638z:lg-energy"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-08T20:04:45.304000+00:00",
+      "related_event_ids": [
+        "20261206-lg-energy-solution-cyber-disruption"
+      ],
       "verification": "pending"
     },
     {

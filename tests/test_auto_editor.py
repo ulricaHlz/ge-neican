@@ -52,3 +52,30 @@ class AutoEditorTests(unittest.TestCase):
         self.item['sources'][0]['url'] = check['url'] = original
         review['claim_type'] = 'military_result'
         self.assertTrue(validate_automated_review(self.bundle, self.item))
+
+    def test_french_official_statement_requires_real_gouv_fr_host(self):
+        review = self.item['editorial_review']
+        review.update(claim_status='official_announcement', claim_type='diplomatic_statement')
+        check = review['source_checks'][0]
+        original = 'https://www.diplomatie.gouv.fr/en/statement'
+        self.item['sources'][0]['url'] = original
+        check.update(url=original, source_kind='official')
+        self.assertEqual(validate_automated_review(self.bundle, self.item), [])
+        spoof = 'https://www.diplomatie.gouv.fr.evil.test/en/statement'
+        self.item['sources'][0]['url'] = check['url'] = spoof
+        self.assertTrue(validate_automated_review(self.bundle, self.item))
+        self.item['sources'][0]['url'] = check['url'] = original
+        review['claim_type'] = 'military_result'
+        self.assertTrue(validate_automated_review(self.bundle, self.item))
+
+    def test_vietnam_government_newspaper_is_an_exact_official_host(self):
+        review = self.item['editorial_review']
+        review.update(claim_status='official_announcement', claim_type='signed_document')
+        check = review['source_checks'][0]
+        for host, accepted in [('baochinhphu.vn', True), ('en.baochinhphu.vn', True),
+                               ('baochinhphu.vn.evil.test', False), ('notbaochinhphu.vn', False)]:
+            url = 'https://' + host + '/specific-action-plan.htm'
+            self.item['sources'][0]['url'] = check['url'] = url
+            check['source_kind'] = 'official'
+            with self.subTest(host=host):
+                self.assertEqual(not validate_automated_review(self.bundle, self.item), accepted)

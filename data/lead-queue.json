@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T15:58:15+00:00",
+  "generated_at": "2026-12-08T15:59:48+00:00",
   "counts": {
-    "held": 4,
+    "held": 3,
     "pending": 3608,
-    "processed": 34,
+    "processed": 36,
     "recheck_due": 1,
-    "update_candidate": 40
+    "update_candidate": 39
   },
   "entries": [
     {
@@ -78,43 +78,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T12:44:51+00:00",
       "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
-      "lead_id": "lead:bd42ed7948fad5b8ba6d6faa",
-      "title": "Saudi Arabia briefly issues warning in Riyadh province",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-warning-in-riyadh-province/4151180"
-      ],
-      "reported_claim": "",
-      "versions": [
-        "b69ef828247381fd66c57c255903af9125de591231ae201146a2567c5b1bf048"
-      ],
-      "observations": [
-        {
-          "input_id": "9aec89e091057225dae82a52fd1b3702ac9c4adf97ddd9701f1eadf516d91594",
-          "version": "b69ef828247381fd66c57c255903af9125de591231ae201146a2567c5b1bf048",
-          "title": "Saudi Arabia briefly issues warning in Riyadh province",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "9aec89e091057225dae82a52fd1b3702ac9c4adf97ddd9701f1eadf516d91594"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261207-riyadh-houthi-missile-alert"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T12:44:39+00:00",
-      "first_seen_at": "2026-12-08T12:44:39+00:00"
     },
     {
       "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
@@ -128296,6 +128259,43 @@
       "first_seen_at": "2026-12-08T12:44:39+00:00"
     },
     {
+      "lead_id": "lead:bd42ed7948fad5b8ba6d6faa",
+      "title": "Saudi Arabia briefly issues warning in Riyadh province",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-warning-in-riyadh-province/4151180"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "b69ef828247381fd66c57c255903af9125de591231ae201146a2567c5b1bf048"
+      ],
+      "observations": [
+        {
+          "input_id": "9aec89e091057225dae82a52fd1b3702ac9c4adf97ddd9701f1eadf516d91594",
+          "version": "b69ef828247381fd66c57c255903af9125de591231ae201146a2567c5b1bf048",
+          "title": "Saudi Arabia briefly issues warning in Riyadh province",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "9aec89e091057225dae82a52fd1b3702ac9c4adf97ddd9701f1eadf516d91594"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-09T15:59:33.461000+00:00",
+      "related_event_ids": [
+        "20261207-riyadh-houthi-missile-alert"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T12:44:39+00:00",
+      "first_seen_at": "2026-12-08T12:44:39+00:00"
+    },
+    {
       "lead_id": "lead:0eacd90771966f0feb34b0e6",
       "title": "印度尼西亚巴布亚骚乱持续发酵，军方已撤离约3500名居民",
       "urls": [
@@ -129467,7 +129467,7 @@
           "version": "d3d293b9def592136c484d20a4d55cae1eb545680f47b38e9b7883c242dca7bf",
           "title": "World Food Programme Scales Up Food Assistance as Displacement and Hunger Rise in Yemen",
           "needs_review": false,
-          "decision": "held"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
@@ -129476,9 +129476,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "具体原文为2026年11月30日；不能把索引当前显示或再次发现当今天新增进展。可作后续也门人道报道的历史材料，本轮不充数发布。",
-      "retry_at": "2026-12-09T09:09:54+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-09T15:59:33.461000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

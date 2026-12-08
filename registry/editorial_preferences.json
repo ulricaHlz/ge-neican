@@ -419,7 +419,7 @@
     "stale_after_hours": 24,
     "timezone": "Asia/Singapore",
     "priority": "与五洲覆盖并列的每日编辑重点",
-    "minimum_substantive_updates_per_theater": 1,
+    "minimum_substantive_updates_per_theater": 5,
     "minimum_is_soft": true,
     "not_a_publication_cap": true,
     "eligible_changes": [
@@ -436,7 +436,11 @@
       "history_only_enrichment",
       "older_backfill_without_current_development"
     ],
-    "priority_rule": "每轮优先补当天尚无实质更新的战区；一条达标后仍继续发布重要合格增量。",
-    "zero_update_rule": "当天没有可发布增量时继续换源复核，并在当日战区回执逐项记录已读来源、暂缓理由和缺口，不能以旧闻或刷新日期凑更新。"
+    "priority_rule": "每轮优先补当天未达到5个不同事件的战区；达到5条后仍继续发布重要合格增量，不以5条为上限。",
+    "zero_update_rule": "当天没有可发布增量时继续换源复核，并在当日战区回执逐项记录已读来源、暂缓理由和缺口，不能以旧闻或刷新日期凑更新。",
+    "minimum_distinct_events_per_theater": 5,
+    "counting_unit": "distinct_event_id_with_new_publication_or_substantive_update_today",
+    "counting": "按新加坡自然日，每个战区当天已实际发布的新事件或实质更新所涉及的不同event_id计数；同一事件多次更新仅计1条，不拆分同一事件、重复转载或跨战区复制来凑数。一个事件可在相关战区展示，但全站新闻总数仅计一次。",
+    "shortfall_rule": "未达到5条时继续扩展来源和核验，逐区记录实际有效数、距5条缺口、已读来源与暂缓原因；不降低质量、不刷新旧日期、不重复计数。"
   }
 }

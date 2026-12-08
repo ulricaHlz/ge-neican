@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T12:44:39+00:00",
+  "generated_at": "2026-12-08T12:44:45+00:00",
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,16 +8,16 @@
   "queue": {
     "counts": {
       "held": 6,
-      "pending": 3447,
-      "processed": 18,
-      "update_candidate": 38
+      "pending": 3443,
+      "processed": 21,
+      "update_candidate": 39
     },
-    "generated_at": "2026-12-08T12:44:39+00:00",
+    "generated_at": "2026-12-08T12:44:45+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 14,
+      "open": 15,
       "due": 10,
       "closed": 40
     },
@@ -198,21 +198,18 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261208-1957-coverage-115754748.json",
-    "reviewed_at": "2026-12-08T11:57:54.748Z",
+    "audit_file": "data/editorial-runs/20261208-manual-missing-three.json",
+    "reviewed_at": "2026-12-08T12:42:04+00:00",
     "stored_event_ids": [
-      "20261208-finland-ukraine-civil-protection-summit",
-      "20261208-nz-emissions-projections-2026"
+      "20261208-nimroz-airstrike-statements",
+      "20261208-papua-wamena-evacuations",
+      "20261208-qatar-umm-salal-condemnation"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:22f450b9b6ea48cfaef59e57",
-        "reason": "本轮尝试直接打开候选中的美联社文章，工具返回不可访问；未读到联合国计划的具体原文，因此不把聊天摘要当事实。"
-      },
-      {
-        "lead_id": "20261207-mauritius-maac-cable",
-        "reason": "发现当地报道及运营商转述，但两篇具体网页直接打开失败；政府网站已读内容仅支持峰会召开、不支持电缆具体项目。现有登记媒体名单未含相关地方媒体，未确认可用发布通道。"
+        "lead_id": "followup:20261208-nimroz-pakistan-confirmation",
+        "reason": "Dawn403、Reuters具体链接超时；已读阿方声明不支持巴方确认与该战果数字。仅保留此具体后续待核，不阻塞归属明确的阿方报道。"
       }
     ],
     "rejected_count": 0
@@ -222,8 +219,8 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 17,
-        "recent_new_events": 17,
+        "new_publications": 20,
+        "recent_new_events": 20,
         "older_backfills": 0,
         "earlier_event_dates": 16,
         "updated_events": 4,
@@ -304,11 +301,12 @@
         "20261205-2",
         "20261207-gaza-winter-shelter-emergency",
         "20261207-iran-diplomatic-proposal-mediation",
-        "20261207-russia-iran-foreign-ministers-call"
+        "20261207-russia-iran-foreign-ministers-call",
+        "20261208-qatar-umm-salal-condemnation"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [

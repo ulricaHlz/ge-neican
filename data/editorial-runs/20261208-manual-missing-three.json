@@ -1,0 +1,44 @@
+{
+  "run_id": "20261208-manual-missing-three",
+  "input_file": "20261208-manual-missing-three.json",
+  "input_hash": "9032faec3b04ee61c01e85d6e1f2fe12cacc01b356c80e04553d0f4f0824ce0d",
+  "reviewed_by": "Codex自动模型编辑（用户要求的手动补核）",
+  "reviewed_at": "2026-12-08T12:42:04+00:00",
+  "processed_at": "2026-12-08T12:44:45+00:00",
+  "coverage_notes": "仅处理用户点名的三件事。已读与失败来源见每条evidence_notes；3条按归属报道提交，尼姆鲁兹巴方确认与战果子项待补。非全量新闻审核，不改原每小时任务。",
+  "decisions": [
+    {
+      "lead_id": "followup:20261208-nimroz-pakistan-confirmation",
+      "title": "巴方确认空袭及超过36人死亡说法",
+      "reason": "Dawn403、Reuters具体链接超时；已读阿方声明不支持巴方确认与该战果数字。仅保留此具体后续待核，不阻塞归属明确的阿方报道。",
+      "sources": [
+        "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
+        "https://www.reuters.com/world/asia-pacific/pakistan-says-more-than-three-dozen-terrorists-killed-airstrikes-afghanistan-2026-12-08/"
+      ],
+      "retry_at": "2026-12-08T16:43:05.415046+00:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261208-qatar-umm-salal-condemnation",
+      "title": "路透社：卡塔尔谴责其液化天然气运输船遇袭，船企称无人受伤",
+      "decision": "approved",
+      "reason": "海湾能源航运遇袭及卡塔尔外交抗议具有实质公共价值；与旧油轮触雷事件不强行合并。",
+      "approval_file": "editorial-9c84c5d8a99e4cc3895afd0f.json"
+    },
+    {
+      "lead_id": "20261208-nimroz-airstrike-statements",
+      "title": "阿纳多卢通讯社：阿富汗方面称尼姆鲁兹遭巴基斯坦空袭",
+      "decision": "approved",
+      "reason": "新的跨境军事行动说法具有即时价值；已核实的报道按明确归属发布，不因未取得巴方更新而照抄或堵住所有可发布内容。",
+      "approval_file": "editorial-88691a8fdf17fb0564cb13ea.json"
+    },
+    {
+      "lead_id": "20261208-papua-wamena-evacuations",
+      "title": "路透社：印尼军方称已从巴布亚瓦梅纳撤离逾3600名居民",
+      "decision": "approved",
+      "reason": "军方披露累计撤离规模且通讯社采访到撤离居民，是此前外交呼吁以外的实质人道进展。",
+      "approval_file": "editorial-c337927d6f90cf45a19e4640.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

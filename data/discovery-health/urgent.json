@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-12-08T07:06:59+00:00",
+  "lane": "urgent",
+  "environment": "GitHub Actions",
+  "health": [
+    {
+      "source_id": "AJ_EN",
+      "status": "ok",
+      "http_status": 200,
+      "count": 25,
+      "dated_count": 25,
+      "recent_count": 25,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-08T06:46:53+00:00",
+      "latest_source_date": null,
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "method": "rss"
+    },
+    {
+      "source_id": "YNET_EN",
+      "status": "stale",
+      "http_status": 200,
+      "count": 4,
+      "dated_count": 4,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-09-07T12:32:57+00:00",
+      "latest_source_date": null,
+      "url": "https://www.ynetnews.com/Integration/StoryRss3089.xml",
+      "method": "rss"
+    },
+    {
+      "source_id": "IL_PMO",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.gov.il/he/departments/prime_ministers_office/govil-landing-page?DisplayMode=Search",
+      "method": "html"
+    },
+    {
+      "source_id": "AU_FM",
+      "status": "error",
+      "error": "TimeoutError: The read operation timed out",
+      "url": "https://www.foreignminister.gov.au/rss.xml",
+      "method": "rss"
+    },
+    {
+      "source_id": "YNET_INDEX",
+      "status": "freshness_unknown",
+      "http_status": 200,
+      "count": 11,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 11,
+      "latest_published_at": null,
+      "latest_source_date": null,
+      "url": "https://www.ynetnews.com/",
+      "method": "html"
+    },
+    {
+      "source_id": "NL_DEFENCE",
+      "status": "ok",
+      "http_status": 200,
+      "count": 6,
+      "dated_count": 5,
+      "recent_count": 2,
+      "recent_date_only_count": 0,
+      "undated_count": 1,
+      "latest_published_at": "2026-12-07T15:23:24+00:00",
+      "latest_source_date": null,
+      "url": "https://www.defensie.nl/",
+      "method": "html"
+    }
+  ],
+  "observed": 46,
+  "new_candidates": 14,
+  "retained_candidates": 225,
+  "verified": 0,
+  "published": 0,
+  "model_calls": 0
+}

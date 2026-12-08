@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:07:06+00:00",
+  "generated_at": "2026-12-08T07:07:37+00:00",
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,11 +8,11 @@
   "queue": {
     "counts": {
       "held": 1,
-      "pending": 2820,
-      "processed": 18,
-      "update_candidate": 32
+      "pending": 2912,
+      "processed": 15,
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-08T07:07:06+00:00",
+    "generated_at": "2026-12-08T07:07:37+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -303,15 +303,15 @@
   ],
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-08T07:06:59+00:00",
+    "generated_at": "2026-12-08T07:07:37+00:00",
     "counts": {
       "manual_pending": 4,
-      "error": 29,
-      "ok": 11,
-      "stale": 2,
       "empty": 4,
-      "freshness_unknown": 18,
-      "blocked": 1,
+      "ok": 21,
+      "error": 11,
+      "stale": 2,
+      "freshness_unknown": 23,
+      "blocked": 4,
       "dated_index": 2
     },
     "attention": [
@@ -320,98 +320,48 @@
         "status": "empty",
         "url": "https://www.africanews.com/feed/rss",
         "error": null,
-        "environment": "Windows system TLS",
-        "last_attempt_at": "2026-12-08T06:58:32+00:00",
-        "retry_after": null,
-        "consecutive_failures": 2
-      },
-      {
-        "source_id": "AF_RFI",
-        "status": "error",
-        "url": "https://www.rfi.fr/en/africa/rss",
-        "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
-        "retry_after": null,
-        "consecutive_failures": 1
-      },
-      {
-        "source_id": "AJ_EN",
-        "status": "error",
-        "url": "https://www.aljazeera.com/xml/rss/all.xml",
-        "error": "URLError: <urlopen error timed out>",
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
-        "retry_after": null,
-        "consecutive_failures": 1
-      },
-      {
-        "source_id": "AM_BBC_MUNDO",
-        "status": "error",
-        "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-        "error": "URLError: <urlopen error timed out>",
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
-        "retry_after": null,
-        "consecutive_failures": 1
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
+        "retry_after": "2026-12-08T15:07:02+00:00",
+        "consecutive_failures": 3
       },
       {
         "source_id": "AO_CIPRA",
         "status": "freshness_unknown",
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
         "retry_after": null,
         "consecutive_failures": 0
-      },
-      {
-        "source_id": "AS_CNA",
-        "status": "error",
-        "url": "https://www.channelnewsasia.com/rssfeeds/8395884",
-        "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
-        "retry_after": null,
-        "consecutive_failures": 1
       },
       {
         "source_id": "AS_HK",
         "status": "error",
         "url": "https://news.rthk.hk/rthk/en/rss.htm",
-        "error": "URLError: <urlopen error timed out>",
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "error": "ParseError: not well-formed (invalid token): line 115, column 772",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
         "retry_after": null,
-        "consecutive_failures": 1
+        "consecutive_failures": 2
       },
       {
         "source_id": "AS_THAI",
-        "status": "error",
+        "status": "blocked",
         "url": "https://www.thaipbsworld.com/feed/",
-        "error": "URLError: <urlopen error timed out>",
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "error": "HTTP 200 challenge page; no news was collected",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
         "retry_after": null,
-        "consecutive_failures": 1
-      },
-      {
-        "source_id": "AU",
-        "status": "error",
-        "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
-        "error": "URLError: <urlopen error timed out>",
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
-        "retry_after": null,
-        "consecutive_failures": 1
+        "consecutive_failures": 2
       },
       {
         "source_id": "AU_ABS",
         "status": "freshness_unknown",
         "url": "https://www.abs.gov.au/media-centre/media-releases",
         "error": null,
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -420,23 +370,73 @@
         "status": "error",
         "url": "https://www.foreignminister.gov.au/rss.xml",
         "error": "TimeoutError: The read operation timed out",
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:06:59+00:00",
+        "retry_after": null,
+        "consecutive_failures": 2
+      },
+      {
+        "source_id": "AU_PM",
+        "status": "blocked",
+        "url": "https://www.pm.gov.au/media",
+        "error": "HTTP 200 challenge page; no news was collected",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
         "retry_after": null,
         "consecutive_failures": 1
       },
       {
-        "source_id": "AU_PM",
+        "source_id": "BD_STAR",
         "status": "freshness_unknown",
-        "url": "https://www.pm.gov.au/media",
+        "url": "https://www.thedailystar.net/news",
         "error": null,
-        "environment": "local Windows system TLS; not proof of cloud reachability",
-        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
         "retry_after": null,
         "consecutive_failures": 0
+      },
+      {
+        "source_id": "CA",
+        "status": "manual_pending",
+        "url": "https://www.canada.ca/en/news/web-feeds.html",
+        "error": null,
+        "environment": "GitHub Actions",
+        "last_attempt_at": null,
+        "retry_after": null,
+        "consecutive_failures": 0
+      },
+      {
+        "source_id": "CD_ACP",
+        "status": "freshness_unknown",
+        "url": "https://acp.cd/",
+        "error": null,
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
+        "retry_after": null,
+        "consecutive_failures": 0
+      },
+      {
+        "source_id": "CL_EMOL",
+        "status": "error",
+        "url": "https://www.emol.com/noticias/Nacional/",
+        "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
+        "retry_after": null,
+        "consecutive_failures": 2
+      },
+      {
+        "source_id": "CL_SUBREI",
+        "status": "error",
+        "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias",
+        "error": "HTTPError: HTTP Error 403: Forbidden",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-08T07:07:02+00:00",
+        "retry_after": null,
+        "consecutive_failures": 2
       }
     ],
-    "remaining_attention": 46,
+    "remaining_attention": 36,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

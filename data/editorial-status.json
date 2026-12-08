@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T08:46:57+00:00",
+  "generated_at": "2026-12-08T09:13:28+00:00",
   "counts": {
     "open": 11,
-    "due": 8,
+    "due": 9,
     "closed": 39
   },
   "due_items": [
@@ -128,6 +128,22 @@
       "lead_versions": [],
       "candidate_ids": [],
       "audit_file": "data/editorial-runs/20261208-audio-followup-three.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "theater:20261208:yemen-strike-casualty-claims",
+      "title": "也门空袭伤亡及具体打击目标的最新说法",
+      "reason": "发现AFP/France24及AP线索，但具体原文直接读取失败；未以聚合摘要填充伤亡数字或独立责任认定。",
+      "last_reviewed_at": "2026-12-08T05:09:09+00:00",
+      "retry_at": "2026-12-08T09:09:09+00:00",
+      "due": true,
+      "sources": [
+        "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+        "https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91"
+      ],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261208-three-theater-catchup.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
@@ -262,7 +278,7 @@
       "reason": "发现AFP/France24及AP线索，但具体原文直接读取失败；未以聚合摘要填充伤亡数字或独立责任认定。",
       "last_reviewed_at": "2026-12-08T05:09:09+00:00",
       "retry_at": "2026-12-08T09:09:09+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
         "https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91"

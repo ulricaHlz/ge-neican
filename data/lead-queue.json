@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T08:46:57+00:00",
+  "generated_at": "2026-12-08T09:13:28+00:00",
   "counts": {
     "held": 3,
-    "pending": 3082,
-    "processed": 15,
-    "update_candidate": 37
+    "pending": 3127,
+    "processed": 16,
+    "update_candidate": 36
   },
   "entries": [
     {
@@ -628,58 +628,6 @@
       "reason": "",
       "retry_at": null,
       "related_event_ids": [],
-      "verification": "pending"
-    },
-    {
-      "lead_id": "lead:25cc4ee5c1dfdf11976cfa29",
-      "title": "也门与沙特电信合作项目（待核验）",
-      "urls": [
-        "https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-iw-konjunkturprognose-2027-nur-noch-ein-prozent-wachstum.html",
-        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49"
-      ],
-      "reported_claim": "节目称也门内阁批准与沙特合资的电信公司项目。须查也门内阁、通讯部门及沙特相关主体原始公告，区分项目批准、设立公司和实际运营。",
-      "versions": [
-        "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0",
-        "2556f65870d694240fcdb2d6e68340b82214f6c0a543ecea44440e38f68e0cff",
-        "537346bc2876d89837ed7e7143a1c12e6f1ca96044956d3d5b5a0e4202ab5367"
-      ],
-      "observations": [
-        {
-          "input_id": "audio:6b1568f88b841ef58e573d49:422.45-yemen-saudi-telecom",
-          "version": "2556f65870d694240fcdb2d6e68340b82214f6c0a543ecea44440e38f68e0cff",
-          "title": "也门与沙特电信合作项目（待核验）",
-          "needs_review": true,
-          "decision": null
-        },
-        {
-          "input_id": "audio:6b1568f88b841ef58e573d49:520.65-reusable-launch-standards",
-          "version": "537346bc2876d89837ed7e7143a1c12e6f1ca96044956d3d5b5a0e4202ab5367",
-          "title": "重复使用运载火箭标准体系发布说法（待核验）",
-          "needs_review": true,
-          "decision": null
-        },
-        {
-          "input_id": "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast",
-          "version": "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0",
-          "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast",
-        "audio:6b1568f88b841ef58e573d49:422.45-yemen-saudi-telecom",
-        "audio:6b1568f88b841ef58e573d49:520.65-reusable-launch-standards"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261205-germany-iw-winter-forecast"
-      ],
       "verification": "pending"
     },
     {
@@ -2660,9 +2608,7 @@
       ],
       "reported_claim": "节目讨论尼泊尔就业收费政策、雇主认证和就业法修订。机器转录中的劳工流向与适用对象不清楚，不能据此认定是入境外劳政策；需核读劳动部门实际公告。",
       "versions": [
-        "41bf19c3994e609d4a9ae0d97a41d77afc309b0c197ee2a7ee365b66089eb3a7",
-        "ca714ae7219d7a80e770b857cdf1883e2ce658b79261ffab6ba1cada4864fd83",
-        "f809820fa270d0cddf0d05375e3dc516e9fb918249557f178c62d1130e371aed"
+        "41bf19c3994e609d4a9ae0d97a41d77afc309b0c197ee2a7ee365b66089eb3a7"
       ],
       "observations": [
         {
@@ -2671,14 +2617,62 @@
           "title": "尼泊尔海外就业收费与招聘规范（待核验）",
           "needs_review": true,
           "decision": null
-        },
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b16b32e1cf81347ed86c328:349.48-nepal-employment-fees"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:ba01e979a00e3129dd04dbba",
+      "title": "英特尔先进封装量产规格说法（待核验）",
+      "urls": [
+        "https://www.xiaoyuzhoufm.com/episode/6b16b32e1cf81347ed86c328"
+      ],
+      "reported_claim": "节目称英特尔先进封装达到更大规格并进入量产，提到9倍光罩、120毫米及硅桥数量。这些是未核验的转录数字，须追溯公司技术文件、产品和量产阶段，不能当已证实成果。",
+      "versions": [
+        "ca714ae7219d7a80e770b857cdf1883e2ce658b79261ffab6ba1cada4864fd83"
+      ],
+      "observations": [
         {
           "input_id": "audio:6b16b32e1cf81347ed86c328:552.12-intel-packaging",
           "version": "ca714ae7219d7a80e770b857cdf1883e2ce658b79261ffab6ba1cada4864fd83",
           "title": "英特尔先进封装量产规格说法（待核验）",
           "needs_review": true,
           "decision": null
-        },
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b16b32e1cf81347ed86c328:552.12-intel-packaging"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:ba01e979a00e3129dd04dbba",
+      "title": "英国青少年社交账号保护措施（待核验）",
+      "urls": [
+        "https://www.xiaoyuzhoufm.com/episode/6b16b32e1cf81347ed86c328"
+      ],
+      "reported_claim": "节目称英国通信管理局公布Meta青少年账号保护承诺，涉及隐藏社交关系列表及关闭部分推荐功能。实施日期和具体功能须核读Ofcom原始文件，不能把计划当已生效。",
+      "versions": [
+        "f809820fa270d0cddf0d05375e3dc516e9fb918249557f178c62d1130e371aed"
+      ],
+      "observations": [
         {
           "input_id": "audio:6b16b32e1cf81347ed86c328:817.62-uk-meta-teen-protection",
           "version": "f809820fa270d0cddf0d05375e3dc516e9fb918249557f178c62d1130e371aed",
@@ -2688,8 +2682,6 @@
         }
       ],
       "candidate_ids": [
-        "audio:6b16b32e1cf81347ed86c328:349.48-nepal-employment-fees",
-        "audio:6b16b32e1cf81347ed86c328:552.12-intel-packaging",
         "audio:6b16b32e1cf81347ed86c328:817.62-uk-meta-teen-protection"
       ],
       "channels": [
@@ -3238,6 +3230,68 @@
       "related_event_ids": [
         "20261205-china-ph-maritime"
       ],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:e0da115f29f19a6a64837fce",
+      "title": "也门与沙特电信合作项目（待核验）",
+      "urls": [
+        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49"
+      ],
+      "reported_claim": "节目称也门内阁批准与沙特合资的电信公司项目。须查也门内阁、通讯部门及沙特相关主体原始公告，区分项目批准、设立公司和实际运营。",
+      "versions": [
+        "2556f65870d694240fcdb2d6e68340b82214f6c0a543ecea44440e38f68e0cff"
+      ],
+      "observations": [
+        {
+          "input_id": "audio:6b1568f88b841ef58e573d49:422.45-yemen-saudi-telecom",
+          "version": "2556f65870d694240fcdb2d6e68340b82214f6c0a543ecea44440e38f68e0cff",
+          "title": "也门与沙特电信合作项目（待核验）",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b1568f88b841ef58e573d49:422.45-yemen-saudi-telecom"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:e0da115f29f19a6a64837fce",
+      "title": "重复使用运载火箭标准体系发布说法（待核验）",
+      "urls": [
+        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49"
+      ],
+      "reported_claim": "节目称国家航天局发布重复使用运载火箭标准体系1.0版，涉及设计、试验、制造、发射与回收复用。日期、文件及分类数量须核读具体原文；机器转录不作为事实证实。",
+      "versions": [
+        "537346bc2876d89837ed7e7143a1c12e6f1ca96044956d3d5b5a0e4202ab5367"
+      ],
+      "observations": [
+        {
+          "input_id": "audio:6b1568f88b841ef58e573d49:520.65-reusable-launch-standards",
+          "version": "537346bc2876d89837ed7e7143a1c12e6f1ca96044956d3d5b5a0e4202ab5367",
+          "title": "重复使用运载火箭标准体系发布说法（待核验）",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b1568f88b841ef58e573d49:520.65-reusable-launch-standards"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
       "verification": "pending"
     },
     {
@@ -8243,6 +8297,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:0c36bf3b1b6874db7cd55cd6",
+      "title": "Pakistani premier offers condolences to Australia's Albanese over citizen's death in attack on mining site",
+      "urls": [
+        "https://www.aa.com.tr/en/asia-pacific/pakistani-premier-offers-condolences-to-australias-albanese-over-citizens-death-in-attack-on-mining-site/4151415"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "f560297add128197e7a3549341942f401b56d061ab2b805516841cac77bd73ce"
+      ],
+      "observations": [
+        {
+          "input_id": "b669a730fd11f8df65c37f5c1e158fd05723bb9bc480938002c3ec2dc0850172",
+          "version": "f560297add128197e7a3549341942f401b56d061ab2b805516841cac77bd73ce",
+          "title": "Pakistani premier offers condolences to Australia's Albanese over citizen's death in attack on mining site",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "b669a730fd11f8df65c37f5c1e158fd05723bb9bc480938002c3ec2dc0850172"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:0c372889c65206cb87b17f22",
       "title": "Africa: Africa's Cotton Waste Could Soon Find a Second Life in Construction and Manufacturing",
       "urls": [
@@ -9689,6 +9774,37 @@
       ],
       "candidate_ids": [
         "9c88ada908dffbac420b805d1cc02d31d20c24861a5f21cdb0e7eb9e32252d3d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:10aefbfb0c1ab30b068dc9b8",
+      "title": "Sovereign, unified Syria serves Syrians, region: US special envoy",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/sovereign-unified-syria-serves-syrians-region-us-special-envoy/4151342"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "576aadee2d6449289cf03e02bc289ffb2de278a6798bd9f4e927b60096771c72"
+      ],
+      "observations": [
+        {
+          "input_id": "d1848c2f6b618a86ad90d80ebc4e85c5a7f3bc33afb7d9c861cd38905c5f26bd",
+          "version": "576aadee2d6449289cf03e02bc289ffb2de278a6798bd9f4e927b60096771c72",
+          "title": "Sovereign, unified Syria serves Syrians, region: US special envoy",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d1848c2f6b618a86ad90d80ebc4e85c5a7f3bc33afb7d9c861cd38905c5f26bd"
       ],
       "channels": [
         "discovery"
@@ -17305,6 +17421,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:257ee673d5f2d7ff12722dae",
+      "title": "Colombian president fires sniper rifle from Black Hawk during military drill",
+      "urls": [
+        "https://www.aa.com.tr/en/world/colombian-president-fires-sniper-rifle-from-black-hawk-during-military-drill/4151534"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "559fc971dcee51e4d841f1214d1345380dfe63e76abaab8c26d980dbf2824de8"
+      ],
+      "observations": [
+        {
+          "input_id": "49ed7920e52244922766be897f07626e8c5fafe58ac1950a81006915d522f51c",
+          "version": "559fc971dcee51e4d841f1214d1345380dfe63e76abaab8c26d980dbf2824de8",
+          "title": "Colombian president fires sniper rifle from Black Hawk during military drill",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "49ed7920e52244922766be897f07626e8c5fafe58ac1950a81006915d522f51c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:258a7440971a020523e460ca",
       "title": "Tesla, SpaceX call off merger talks over valuation deadlock",
       "urls": [
@@ -18441,6 +18588,37 @@
       ],
       "candidate_ids": [
         "4bb64a786acd0d7e512254d5079db21d4508307502e0f3b1b10e5262cb24354e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:28a1211b4d9945c5cbc743d3",
+      "title": "FACTBOX - Syria 2 years after Assad’s fall: What has been achieved, what remains?",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/factbox-syria-2-years-after-assad-s-fall-what-has-been-achieved-what-remains/4151484"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "0aec85e5a7bf4bd26e4fa8be511b8969795364312978eed40d5bc0065f719641"
+      ],
+      "observations": [
+        {
+          "input_id": "7088864d9016660cdb4fddfac1e97b92b66ffa2ed0cfedce27687725153a3988",
+          "version": "0aec85e5a7bf4bd26e4fa8be511b8969795364312978eed40d5bc0065f719641",
+          "title": "FACTBOX - Syria 2 years after Assad’s fall: What has been achieved, what remains?",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "7088864d9016660cdb4fddfac1e97b92b66ffa2ed0cfedce27687725153a3988"
       ],
       "channels": [
         "discovery"
@@ -23513,6 +23691,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:37316a2a299868db843a40d0",
+      "title": "WhatsApp rolls out 'Scam Alert' tool to flag suspicious messages from unknown contacts",
+      "urls": [
+        "https://www.aa.com.tr/en/science-technology/whatsapp-rolls-out-scam-alert-tool-to-flag-suspicious-messages-from-unknown-contacts/4151346"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "823395c0aa61f8ba8d1daa10c79bca45ee071988a2d72872f827ee6ff4fbf30a"
+      ],
+      "observations": [
+        {
+          "input_id": "62a5e0ef51f1ff377b9b9da393e573a03b2ac70786ed9fc6fdba1f8b2e7bab4a",
+          "version": "823395c0aa61f8ba8d1daa10c79bca45ee071988a2d72872f827ee6ff4fbf30a",
+          "title": "WhatsApp rolls out 'Scam Alert' tool to flag suspicious messages from unknown contacts",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "62a5e0ef51f1ff377b9b9da393e573a03b2ac70786ed9fc6fdba1f8b2e7bab4a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:3733788f9ed1df20df211e2a",
       "title": "Grenade injures Lebanese security forces during Hezbollah protests",
       "urls": [
@@ -25280,6 +25489,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:3c7d11676a763b9e2f4430c7",
+      "title": "Morning Briefing: Dec. 8, 2026",
+      "urls": [
+        "https://www.aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "ede2c9f995cb374909834fcd70b58e7ca0dbe64db37bed613ca8ec18fba34814"
+      ],
+      "observations": [
+        {
+          "input_id": "f9f1cd820e150ab939296e0b9f0996e805caeb6a4b4f5f54fc8b5028cc9c8998",
+          "version": "ede2c9f995cb374909834fcd70b58e7ca0dbe64db37bed613ca8ec18fba34814",
+          "title": "Morning Briefing: Dec. 8, 2026",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "f9f1cd820e150ab939296e0b9f0996e805caeb6a4b4f5f54fc8b5028cc9c8998"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:3c8eef29a9b39f844ad2fb8d",
       "title": "Premier Atu calls for respect",
       "urls": [
@@ -26489,6 +26729,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:4086133fb1f70714748f28fa",
+      "title": "Yemeni army says it carried out 507 strikes against Houthi positions",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/yemeni-army-says-it-carried-out-507-strikes-against-houthi-positions/4150909"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "991833894ff05382b54f490ecdda9e5511ffdce3ac63fb2ac3e67ecfcc8474c9"
+      ],
+      "observations": [
+        {
+          "input_id": "bb0171a6795ab97a6d199911c84e937285737f8e8891fa7d61fb672e939424d3",
+          "version": "991833894ff05382b54f490ecdda9e5511ffdce3ac63fb2ac3e67ecfcc8474c9",
+          "title": "Yemeni army says it carried out 507 strikes against Houthi positions",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "bb0171a6795ab97a6d199911c84e937285737f8e8891fa7d61fb672e939424d3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:40b6b20ffd7a6ee6e2fca5a7",
       "title": "New acting secretaries appointed to EC, information ministry",
       "urls": [
@@ -27439,6 +27710,37 @@
       ],
       "candidate_ids": [
         "7701729b957dfbeafb42bc4b36a9eb5868f15b886c7b58fe176852bab12d0135"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:43fbdc2bee6889fbc05740df",
+      "title": "Trump demands 'retribution,' calls juvenile suspect 'animal' after fatal US subway attack",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/trump-demands-retribution-calls-juvenile-suspect-animal-after-fatal-us-subway-attack/4151388"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "311d6404fec68f2c7e9ac647863a8cb5f5d6e1ae0320e92a24d65f32e6008761"
+      ],
+      "observations": [
+        {
+          "input_id": "cade2f0f3fbf4ac9736d1f58b42717422bd36b2b042d8a6988abbe823064485f",
+          "version": "311d6404fec68f2c7e9ac647863a8cb5f5d6e1ae0320e92a24d65f32e6008761",
+          "title": "Trump demands 'retribution,' calls juvenile suspect 'animal' after fatal US subway attack",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "cade2f0f3fbf4ac9736d1f58b42717422bd36b2b042d8a6988abbe823064485f"
       ],
       "channels": [
         "discovery"
@@ -30521,6 +30823,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:4bda937e0dd70d7e64193c33",
+      "title": "Gold prices steady as US Fed begins final policy meeting of 2026",
+      "urls": [
+        "https://www.aa.com.tr/en/economy/gold-prices-steady-as-us-fed-begins-final-policy-meeting-of-2026/4151384"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "923b88158c21bfcc06524caf3778170c556f4c0f69e3a88ef0dd4b7a338f5dcc"
+      ],
+      "observations": [
+        {
+          "input_id": "a9e375a1a8326681afff510345855d5aea6debf6471efdcd5151de615662a406",
+          "version": "923b88158c21bfcc06524caf3778170c556f4c0f69e3a88ef0dd4b7a338f5dcc",
+          "title": "Gold prices steady as US Fed begins final policy meeting of 2026",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "a9e375a1a8326681afff510345855d5aea6debf6471efdcd5151de615662a406"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:4bfc0399da13a36462c181ed",
       "title": "Shettima seeks two million Ogun votes for Tinubu, challenges South-West",
       "urls": [
@@ -31595,6 +31928,37 @@
       ],
       "candidate_ids": [
         "6b533006645a6ba2d60833a38d2562603a388bbfe4a72e84bef06c78360b576b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:4dd16b85d6e299b096820409",
+      "title": "EU targets Amazon, Microsoft cloud services over barriers to switching providers",
+      "urls": [
+        "https://www.aa.com.tr/en/economy/eu-targets-amazon-microsoft-cloud-services-over-barriers-to-switching-providers/4151533"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "8606fe38564f063337b35595578aaecd4abfa030bd7079e152dd2947766b24b9"
+      ],
+      "observations": [
+        {
+          "input_id": "c650be4a409072395835ac89c0d3bf5ab11abdff70d8485841556e3f529efd28",
+          "version": "8606fe38564f063337b35595578aaecd4abfa030bd7079e152dd2947766b24b9",
+          "title": "EU targets Amazon, Microsoft cloud services over barriers to switching providers",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "c650be4a409072395835ac89c0d3bf5ab11abdff70d8485841556e3f529efd28"
       ],
       "channels": [
         "discovery"
@@ -32753,6 +33117,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:511f824aa37e94ff4667e86a",
+      "title": "US military seeks definition of victory nearly 10 months into Iran war",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/top-us-commander-seeks-to-define-victory-in-iran-war-amid-strategic-uncertainty-report/4151337"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "fcf4216035857467bf43e7d86a920ebf66ab609cab8b5842580e624c40dd2598"
+      ],
+      "observations": [
+        {
+          "input_id": "9d915beebc7d41744687e9dd0270fb4a378b48be02790aef1b8835f2d6c3e755",
+          "version": "fcf4216035857467bf43e7d86a920ebf66ab609cab8b5842580e624c40dd2598",
+          "title": "US military seeks definition of victory nearly 10 months into Iran war",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "9d915beebc7d41744687e9dd0270fb4a378b48be02790aef1b8835f2d6c3e755"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:511f87b36288c8e24873796a",
       "title": "Seized corruption assets could fund disability welfare :Hasyim",
       "urls": [
@@ -33116,6 +33511,37 @@
       ],
       "candidate_ids": [
         "bad04b679b4b21ead3f4bf1fc8c1cf859a0a9ec16d74da9a7b17e5d6ea1afd0a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:525ae0cadd78e7009812263f",
+      "title": "Sharaa joins Syrians in marking 2nd anniversary of Liberation Day amid nationwide celebrations",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/sharaa-joins-syrians-in-marking-2nd-anniversary-of-liberation-day-amid-nationwide-celebrations/4151376"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "ccbf407591026c9288312d90be129120cba8bb0cab2b5f561628baf3e1bf9b1c"
+      ],
+      "observations": [
+        {
+          "input_id": "5dce18a23d25e588e8c40221dc65cc831b1e7a62070262727459724435bef735",
+          "version": "ccbf407591026c9288312d90be129120cba8bb0cab2b5f561628baf3e1bf9b1c",
+          "title": "Sharaa joins Syrians in marking 2nd anniversary of Liberation Day amid nationwide celebrations",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "5dce18a23d25e588e8c40221dc65cc831b1e7a62070262727459724435bef735"
       ],
       "channels": [
         "discovery"
@@ -34914,6 +35340,37 @@
       ],
       "candidate_ids": [
         "25de8aec79c404cf2da55c4231966887297c725d5b4667f3ae462b3697050ff0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:58659648390cbfaf737b3024",
+      "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/4151423"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "e45e977f9111814151b1de97307126b6669213bdf62d17330f12e88849bf3c3f"
+      ],
+      "observations": [
+        {
+          "input_id": "7a5f218e821f7edc84eab1b9cf41fed6f45d81af7341a7b5caed550499f75cba",
+          "version": "e45e977f9111814151b1de97307126b6669213bdf62d17330f12e88849bf3c3f",
+          "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "7a5f218e821f7edc84eab1b9cf41fed6f45d81af7341a7b5caed550499f75cba"
       ],
       "channels": [
         "discovery"
@@ -43640,6 +44097,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:6fea17545fabbd9e93b1240c",
+      "title": "Afghanistan claims Pakistani strikes kill 3 in Nimroz province",
+      "urls": [
+        "https://www.aa.com.tr/en/asia-pacific/afghanistan-claims-pakistani-strikes-kill-3-in-nimroz-province/4151287"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "23a295ec9a851d633956fdc787c38c7a237c3504c0ceec89e0f7b82d1e15f834"
+      ],
+      "observations": [
+        {
+          "input_id": "6fc2b912450d29be3abb5a2a4f2e6f008026ea2d2697e9aa01945e1f6c9b6475",
+          "version": "23a295ec9a851d633956fdc787c38c7a237c3504c0ceec89e0f7b82d1e15f834",
+          "title": "Afghanistan claims Pakistani strikes kill 3 in Nimroz province",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "6fc2b912450d29be3abb5a2a4f2e6f008026ea2d2697e9aa01945e1f6c9b6475"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:6fecafe6fa856f0199c8820e",
       "title": "Data blackout: NBS, DMO, OAGF delays leave investors flying blind",
       "urls": [
@@ -44869,6 +45357,37 @@
       ],
       "candidate_ids": [
         "7d26f514efadd273ba673a6abf9fef7352707d9f6ecc83eb2bc2e228a67c03dd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:7376f6657bd7394bb7a15137",
+      "title": "Saudi wealth fund launches ports company with investment set to top $13B",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/saudi-wealth-fund-launches-ports-company-with-investment-set-to-top-13b/4150657"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "d8833ef8b7392f5240bf83c4a3259301a2c708b96014ad750d13ede7b6ed9615"
+      ],
+      "observations": [
+        {
+          "input_id": "34085fca5f5f18e268f6fcedc408c25e59d1ba14f480cbad37353f29c4882572",
+          "version": "d8833ef8b7392f5240bf83c4a3259301a2c708b96014ad750d13ede7b6ed9615",
+          "title": "Saudi wealth fund launches ports company with investment set to top $13B",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "34085fca5f5f18e268f6fcedc408c25e59d1ba14f480cbad37353f29c4882572"
       ],
       "channels": [
         "discovery"
@@ -55858,6 +56377,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:8e2586fbfc02143fa672b404",
+      "title": "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/trump-says-zelenskyy-will-be-first-one-invited-to-g20-if-he-ends-war/4151255"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "ad53fea9b7418eb06b94f3382ca651752249c11c41962e12ee21e5646fcf2c3d"
+      ],
+      "observations": [
+        {
+          "input_id": "d46ca48b4471aa37a549e8aed2d217c36b187d4fea73ee4a066f1a49a38188a1",
+          "version": "ad53fea9b7418eb06b94f3382ca651752249c11c41962e12ee21e5646fcf2c3d",
+          "title": "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d46ca48b4471aa37a549e8aed2d217c36b187d4fea73ee4a066f1a49a38188a1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:8e353adea2e08935c0dd9b90",
       "title": "UK Parliament Considers Bill to Reset Brexit Relationship With EU",
       "urls": [
@@ -57273,6 +57823,37 @@
       ],
       "candidate_ids": [
         "7903bd4aa0e39643fd448879c99058143aada9104b1fe70d24a078b3962e8165"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:91bf730a0581366dda7f5d43",
+      "title": "FACTBOX - Syria 2 years after Assad’s fall: What has been achieved, what remains?",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/factbox-syria-2-years-after-assad-s-fall-what-has-been-achieved-what-remains/4151484"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "9db156c505b73214364c052b099e7399dc755855dd751419eef15a236c3b60fa"
+      ],
+      "observations": [
+        {
+          "input_id": "672424e0cb605e7b364d425cc586a963a4bced30643a35d4c1e7abfc5ac66585",
+          "version": "9db156c505b73214364c052b099e7399dc755855dd751419eef15a236c3b60fa",
+          "title": "FACTBOX - Syria 2 years after Assad’s fall: What has been achieved, what remains?",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "672424e0cb605e7b364d425cc586a963a4bced30643a35d4c1e7abfc5ac66585"
       ],
       "channels": [
         "discovery"
@@ -60789,6 +61370,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:9b81be406fe40c79e86e8982",
+      "title": "Iran says it halted direct contacts with US but remains open to talks with Vance",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iran-says-it-halted-direct-contacts-with-us-but-remains-open-to-talks-with-vance/4151248"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "2fc5c3c788fc2acef52304db805ecd4b73332e73520264b6e22560858eb30a2e"
+      ],
+      "observations": [
+        {
+          "input_id": "ad58169b92d9b1409dd4c333a80c5bbcce576b8209b9b6de4a6e05819f88e561",
+          "version": "2fc5c3c788fc2acef52304db805ecd4b73332e73520264b6e22560858eb30a2e",
+          "title": "Iran says it halted direct contacts with US but remains open to talks with Vance",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ad58169b92d9b1409dd4c333a80c5bbcce576b8209b9b6de4a6e05819f88e561"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:9b9250d74f7d3ce6b5379058",
       "title": "42nd Farmers' Day: Growing interest in agriculture presents opportunity to build stronger economy – Eric Opoku",
       "urls": [
@@ -62618,6 +63230,68 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:9f6450166a0a0c66e4e6783e",
+      "title": "Saudi-led coalition says it intercepted Houthi drone headed toward western Saudi Arabia",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-headed-toward-western-saudi-arabia/4150653"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "fe17eabbda61f6b653ebc932e9b2f128a9852dceecf0d0943986f7ba05981b48"
+      ],
+      "observations": [
+        {
+          "input_id": "c08d01b139a55666b55841b4d309ee2897f9f9102f34a7cb74c6aa164ef6a225",
+          "version": "fe17eabbda61f6b653ebc932e9b2f128a9852dceecf0d0943986f7ba05981b48",
+          "title": "Saudi-led coalition says it intercepted Houthi drone headed toward western Saudi Arabia",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "c08d01b139a55666b55841b4d309ee2897f9f9102f34a7cb74c6aa164ef6a225"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:9f9e56c779694cfc3799cf43",
+      "title": "Trump says 'good chance' Cuban government could fall",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/trump-says-good-chance-cuban-government-could-fall/4151253"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "7dc28657c6e1bfbd0e0fe20f89446cbc4dfedc41cf67b3a0fd42ddb6ce8ca4b1"
+      ],
+      "observations": [
+        {
+          "input_id": "bc860a1e615253c394c3133a3169be693b3cfe5e4e6bc273c0d0f449ef7ac95f",
+          "version": "7dc28657c6e1bfbd0e0fe20f89446cbc4dfedc41cf67b3a0fd42ddb6ce8ca4b1",
+          "title": "Trump says 'good chance' Cuban government could fall",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "bc860a1e615253c394c3133a3169be693b3cfe5e4e6bc273c0d0f449ef7ac95f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:9fe04d42992640f9912c72bc",
       "title": "Surprise marmot colony discovered on Vancouver Island",
       "urls": [
@@ -63641,6 +64315,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:a1fbe4c7ade6890328a44b21",
+      "title": "Jewish US congressman says Israel's actions in Gaza meet definition of genocide",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/jewish-us-congressman-says-israels-actions-in-gaza-meet-definition-of-genocide/4151254"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "673d945a0e1e3ec1514c2666e795eb9b650ef090235fd2f4e27b7c374b408f2e"
+      ],
+      "observations": [
+        {
+          "input_id": "b0eaff4c91708774f0a92213190c05b4d6809d8aad324627a94e5e00845438b8",
+          "version": "673d945a0e1e3ec1514c2666e795eb9b650ef090235fd2f4e27b7c374b408f2e",
+          "title": "Jewish US congressman says Israel's actions in Gaza meet definition of genocide",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "b0eaff4c91708774f0a92213190c05b4d6809d8aad324627a94e5e00845438b8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:a21126f3c27f2d4806eac116",
       "title": "Consumers pay as coal terminal holds back Rs6.4bn in royalties",
       "urls": [
@@ -64385,6 +65090,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:a3abc040a6d80767f8ff71aa",
+      "title": "Iran summons Azerbaijan's ambassador over Aliyev’s White House remarks",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/iran-summons-azerbaijans-ambassador-over-aliyev-s-white-house-remarks/4150480"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "bfd4b75c346db5f0ec7306a4d579efe1cf5c91152fb4cf5d34637749f82f7738"
+      ],
+      "observations": [
+        {
+          "input_id": "78a13a3772056259cd0276cd976524537c14e62ad29e75e144d7a03de4075a36",
+          "version": "bfd4b75c346db5f0ec7306a4d579efe1cf5c91152fb4cf5d34637749f82f7738",
+          "title": "Iran summons Azerbaijan's ambassador over Aliyev’s White House remarks",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "78a13a3772056259cd0276cd976524537c14e62ad29e75e144d7a03de4075a36"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:a3cae1a3d0a770698d4358fc",
       "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
       "urls": [
@@ -64664,6 +65400,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:a4860a90b1d4eae328c0f33c",
+      "title": "Sudan's Burhan says army advancing toward Darfur, Kordofan regions",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/sudans-burhan-says-army-advancing-toward-darfur-kordofan-regions/4150529"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "245fc227e2122c7e0d6d4bf9ae22e224256a3a13afcc97368406f3f7a6aa2725"
+      ],
+      "observations": [
+        {
+          "input_id": "c64bfc25ca1a0678f28056ad1ae625b0550d34e79f7ea4baf4653ba25e790805",
+          "version": "245fc227e2122c7e0d6d4bf9ae22e224256a3a13afcc97368406f3f7a6aa2725",
+          "title": "Sudan's Burhan says army advancing toward Darfur, Kordofan regions",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "c64bfc25ca1a0678f28056ad1ae625b0550d34e79f7ea4baf4653ba25e790805"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:a488e8f2a7d1e46cd586ecf3",
       "title": "Six Israelis, including IDF soldier, arrested on suspicion of spying for Iran",
       "urls": [
@@ -64901,6 +65668,37 @@
       ],
       "candidate_ids": [
         "41690a4ebc45cddae668868f5f5c4c5f8af039780fbd35ca7cec5c8e61324529"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:a517f0848dfca825dd3f15e1",
+      "title": "Japan’s Takaichi tops Forbes list of world's most powerful women",
+      "urls": [
+        "https://www.aa.com.tr/en/asia-pacific/japan-s-takaichi-tops-forbes-list-of-worlds-most-powerful-women/4151358"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "941fd4cb36bcbb1d7e0d5f1b8dcdc6517c534afd66b47f8e29d0e25312673158"
+      ],
+      "observations": [
+        {
+          "input_id": "965b3bbc7af3eb092fff4a210ff8323e5c662deadc69dcf698375d50304ba140",
+          "version": "941fd4cb36bcbb1d7e0d5f1b8dcdc6517c534afd66b47f8e29d0e25312673158",
+          "title": "Japan’s Takaichi tops Forbes list of world's most powerful women",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "965b3bbc7af3eb092fff4a210ff8323e5c662deadc69dcf698375d50304ba140"
       ],
       "channels": [
         "discovery"
@@ -67671,6 +68469,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:ad0a984a8da1481714d34959",
+      "title": "EXPLAINER - Germany’s right-wing AfD seeks historic win in vote for Saxony-Anhalt’s state premier",
+      "urls": [
+        "https://www.aa.com.tr/en/europe/explainer-germany-s-right-wing-afd-seeks-historic-win-in-vote-for-saxony-anhalt-s-state-premier/4151257"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "87b18342cc706209141c2a1868bb6616017f51e434cf60c4b45322ff5a8e01ee"
+      ],
+      "observations": [
+        {
+          "input_id": "d8841d6be3671b605b118af732faec64f45c8d83278ca37ba7d6d54451e6eb5a",
+          "version": "87b18342cc706209141c2a1868bb6616017f51e434cf60c4b45322ff5a8e01ee",
+          "title": "EXPLAINER - Germany’s right-wing AfD seeks historic win in vote for Saxony-Anhalt’s state premier",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d8841d6be3671b605b118af732faec64f45c8d83278ca37ba7d6d54451e6eb5a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:ad2f5b05e7e4b255cd128082",
       "title": "Families say search for missing MH370 plane resumes",
       "urls": [
@@ -69035,6 +69864,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:b0eb66b1c55a951bbeeb515a",
+      "title": "Tanker struck by 'unknown projectile' in Hormuz, maritime watchdog says",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-hormuz-maritime-watchdog-says-/4150854"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "d72e373e7a21b09e82cf4079d0787e37500bb2c114611caca25e880fbf8440f0"
+      ],
+      "observations": [
+        {
+          "input_id": "7cb99e5e3bdf6c57ad0f1ea3e8f4ae4a648dcae5919743849bef24c4ab9e603e",
+          "version": "d72e373e7a21b09e82cf4079d0787e37500bb2c114611caca25e880fbf8440f0",
+          "title": "Tanker struck by 'unknown projectile' in Hormuz, maritime watchdog says",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "7cb99e5e3bdf6c57ad0f1ea3e8f4ae4a648dcae5919743849bef24c4ab9e603e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:b1319117bdc71a1f85d7bb3b",
       "title": "From a ‘honeymoon’ to a ‘game-changing’ policy",
       "urls": [
@@ -69903,6 +70763,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:b43e205ff750005f1c6d8ce3",
+      "title": "FACTBOX – Accusations at home and abroad: Netanyahu's turbulent years in office",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/factbox-accusations-at-home-and-abroad-netanyahus-turbulent-years-in-office/4150622"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "14de137ccf5591931473034c88494a85d1bd9c7854ac0b0a489e81cbf682a986"
+      ],
+      "observations": [
+        {
+          "input_id": "11497dce4190852bc833d75e6baaf187e847899832b1f36ae1c63e8ec6cff48f",
+          "version": "14de137ccf5591931473034c88494a85d1bd9c7854ac0b0a489e81cbf682a986",
+          "title": "FACTBOX – Accusations at home and abroad: Netanyahu's turbulent years in office",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "11497dce4190852bc833d75e6baaf187e847899832b1f36ae1c63e8ec6cff48f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:b43f2fdfc1ea40c3f067c2c3",
       "title": "GoVeda Launches AI IP Intelligence Agent for Innovators and IP Professionals",
       "urls": [
@@ -69923,6 +70814,37 @@
       ],
       "candidate_ids": [
         "ae4595e130e798ac30539327afbed08c2d04f79ff6444e50410167ac9762a062"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:b442ba7cfe869bde1abc018a",
+      "title": "UK to ban under-16s from holding social media accounts from May 2027",
+      "urls": [
+        "https://www.aa.com.tr/en/science-technology/uk-to-ban-under-16s-from-holding-social-media-accounts-from-may-2027/4151356"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "83d062e584e17ae48496d3fe00defb6b942584d361f70bfeaf1c3c0d8f0206f4"
+      ],
+      "observations": [
+        {
+          "input_id": "4f28dc090f9e9471ea601ff28cdf84c0361e60262d71eaee964cee49be8b1977",
+          "version": "83d062e584e17ae48496d3fe00defb6b942584d361f70bfeaf1c3c0d8f0206f4",
+          "title": "UK to ban under-16s from holding social media accounts from May 2027",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "4f28dc090f9e9471ea601ff28cdf84c0361e60262d71eaee964cee49be8b1977"
       ],
       "channels": [
         "discovery"
@@ -74119,6 +75041,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:bf73852b9c60fbf16df9dfb7",
+      "title": "Palestinians face home demolition orders, arrests in occupied West Bank",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/palestinians-face-home-demolition-orders-arrests-in-occupied-west-bank/4151251"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "656289266e32d4b47cf342e6c6d6d9864fe7f95e4b1c9ecd4098102035410dca"
+      ],
+      "observations": [
+        {
+          "input_id": "e92d8a95502ce3867d66558bedb1448aad75ed57ef3b80148f7c86ebe89b14f4",
+          "version": "656289266e32d4b47cf342e6c6d6d9864fe7f95e4b1c9ecd4098102035410dca",
+          "title": "Palestinians face home demolition orders, arrests in occupied West Bank",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "e92d8a95502ce3867d66558bedb1448aad75ed57ef3b80148f7c86ebe89b14f4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:bf9b805f3daf465a12392b4d",
       "title": "La Cámara de los Comunes británica respalda inicialmente una ley que acercaría Reino Unido a la UE tras el Brexit",
       "urls": [
@@ -74243,6 +75196,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:bfce6b18a1a5759364b2d258",
+      "title": "Iran’s Revolutionary Guard says 3 oil tankers struck naval mines and caught fire in Strait of Hormuz",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-3-oil-tankers-struck-naval-mines-and-caught-fire-in-strait-of-hormuz/4150740"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "54d2f5b4b6daac979db3c3d75ec7f80f9670ea2dbc61eaf9800efcabed21bd16"
+      ],
+      "observations": [
+        {
+          "input_id": "601c6056be13f144088e0f31423062c158f9b6990dcac8d3f5d13a68fbcd7704",
+          "version": "54d2f5b4b6daac979db3c3d75ec7f80f9670ea2dbc61eaf9800efcabed21bd16",
+          "title": "Iran’s Revolutionary Guard says 3 oil tankers struck naval mines and caught fire in Strait of Hormuz",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "601c6056be13f144088e0f31423062c158f9b6990dcac8d3f5d13a68fbcd7704"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:bfeb30dfe10e4ece1ef476dd",
       "title": "PM Wale: SI losses US$79 million annually to climate change",
       "urls": [
@@ -74325,6 +75309,37 @@
       ],
       "candidate_ids": [
         "e4256c8abf0ad109cf0867552cc847559583cbeab956767ecf231efec3c17d34"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:c02b44142e16f5c851ac3c3b",
+      "title": "Syria rebuilds ties with neighbors 2 years after Assad’s ouster",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/syria-rebuilds-ties-with-neighbors-2-years-after-assad-s-ouster/4151526"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "8f406aaab74a30036dc25e1c75555c26ef453de52fe49febff5382e3c8e7967a"
+      ],
+      "observations": [
+        {
+          "input_id": "d1459372f013c64ba61f7f92fd814c50ac5cac75235c5e65bcf409fe9688a1ab",
+          "version": "8f406aaab74a30036dc25e1c75555c26ef453de52fe49febff5382e3c8e7967a",
+          "title": "Syria rebuilds ties with neighbors 2 years after Assad’s ouster",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d1459372f013c64ba61f7f92fd814c50ac5cac75235c5e65bcf409fe9688a1ab"
       ],
       "channels": [
         "discovery"
@@ -76534,6 +77549,37 @@
       ],
       "candidate_ids": [
         "f2f3be25cb5481ba909d2e628fd7af4d73b4eb1c1cf21374d436fe3510e802f8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:c681743b2b7686ec4f48048b",
+      "title": "6 more Palestinians killed in Gaza, death toll tops 74,800",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/6-more-palestinians-killed-in-gaza-death-toll-tops-74-800/4150496"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "f803b7328bb49566cc2015496ee04cae3b5ccccabcd3656265572d7c8a4b78da"
+      ],
+      "observations": [
+        {
+          "input_id": "cf2bca6818935f0998848907c4b08f3b5e23647dd855e30e69565086684f9884",
+          "version": "f803b7328bb49566cc2015496ee04cae3b5ccccabcd3656265572d7c8a4b78da",
+          "title": "6 more Palestinians killed in Gaza, death toll tops 74,800",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "cf2bca6818935f0998848907c4b08f3b5e23647dd855e30e69565086684f9884"
       ],
       "channels": [
         "discovery"
@@ -79428,6 +80474,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:cffc83fd167dbbc245cbdd80",
+      "title": "Hegseth drafts order to halt US aid to Ukraine, pull troops from Europe if government shuts down: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/hegseth-drafts-order-to-halt-us-aid-to-ukraine-pull-troops-from-europe-if-government-shuts-down-report/4151252"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "22d7bfa207d55cff6b0ba87980834a6d440ddfb6c68c45e2436eeef6cf26e2f4"
+      ],
+      "observations": [
+        {
+          "input_id": "21ae2fa5d4024d38f751969b3be57f6d667d5f736ce6d9f20930a3b7508c0ff2",
+          "version": "22d7bfa207d55cff6b0ba87980834a6d440ddfb6c68c45e2436eeef6cf26e2f4",
+          "title": "Hegseth drafts order to halt US aid to Ukraine, pull troops from Europe if government shuts down: Report",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "21ae2fa5d4024d38f751969b3be57f6d667d5f736ce6d9f20930a3b7508c0ff2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:d004f7360568c3690c395d8a",
       "title": "Owner of truck comes forward after falling rock kills Melbourne bus driver",
       "urls": [
@@ -79510,6 +80587,37 @@
       ],
       "candidate_ids": [
         "f7c1d65b20e6ad76b45d96bedea3d02bae11f3f527ab181c0d6998469ea4f6cd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:d0166b132f0fe67af482618f",
+      "title": "Tesla's Shanghai factory reaches 5M vehicle production milestone",
+      "urls": [
+        "https://www.aa.com.tr/en/economy/teslas-shanghai-factory-reaches-5m-vehicle-production-milestone/4151417"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "3ccf52c3c15cf235316df88052e1deb0d8a2db8e2b40287b02cd1b3b3d2c20fd"
+      ],
+      "observations": [
+        {
+          "input_id": "ed9d031519108d652c06f7f65d7b719e5cca5ca9373e67fb86a5cf3caeef7845",
+          "version": "3ccf52c3c15cf235316df88052e1deb0d8a2db8e2b40287b02cd1b3b3d2c20fd",
+          "title": "Tesla's Shanghai factory reaches 5M vehicle production milestone",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ed9d031519108d652c06f7f65d7b719e5cca5ca9373e67fb86a5cf3caeef7845"
       ],
       "channels": [
         "discovery"
@@ -82466,6 +83574,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:d86323451c2be78836205d6d",
+      "title": "Israel targets homes, shells several areas in southern Lebanon",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israel-targets-homes-shells-several-areas-in-southern-lebanon/4151249"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "e962fd1babf0e313d55df144aeee5bbe658e955b4c3164c9fe8948d5bc83097c"
+      ],
+      "observations": [
+        {
+          "input_id": "ff81ea6b45bccece78561d25bf50e480c8343b45b29c7c1cc73686d80fc9e6a4",
+          "version": "e962fd1babf0e313d55df144aeee5bbe658e955b4c3164c9fe8948d5bc83097c",
+          "title": "Israel targets homes, shells several areas in southern Lebanon",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ff81ea6b45bccece78561d25bf50e480c8343b45b29c7c1cc73686d80fc9e6a4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:d8792dfeb850be060b3f30a8",
       "title": "人民网北京12月2日电 （记者赵竹青）6G离走进千行百业还有多远？在近日举行的第五届6G前沿技术与趋势暨《电信科学》创刊70周年论坛上，答案正变得清晰。 工业和信息化部信息通信发展司副司长孙姬表示，当前，6G已进入技术攻关纵深推进、标准研制全面深入的关键阶段，需要产学研用各方进一步凝聚共识、集智攻关。",
       "urls": [
@@ -85382,6 +86521,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:dfc1a9e90f81d7667ef26a3e",
+      "title": "OpenAI ignored warnings over Canadian school shooting suspect months before attack: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/world/openai-ignored-warnings-over-canadian-school-shooting-suspect-months-before-attack-report/4151363"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "d7f17795337384bae5bb187d3e1fc4853cb2de8033d06b6ec58267a080f2d97b"
+      ],
+      "observations": [
+        {
+          "input_id": "b6697f48122020018aa6447e0cdd9fb1648228f7f144ca9e38d7e32cabb56895",
+          "version": "d7f17795337384bae5bb187d3e1fc4853cb2de8033d06b6ec58267a080f2d97b",
+          "title": "OpenAI ignored warnings over Canadian school shooting suspect months before attack: Report",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "b6697f48122020018aa6447e0cdd9fb1648228f7f144ca9e38d7e32cabb56895"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:dfc3abf394eb0be90ddc8a44",
       "title": "Zichis CEO seeks local supply chains to curb Nigeria’s animal feed costs",
       "urls": [
@@ -85588,6 +86758,37 @@
       ],
       "candidate_ids": [
         "f44a0ae364298504303853823670c9c330c657286d84e2b90df9b8e67674b48c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:e034581e9ad5868c80310051",
+      "title": "NASA's Roman Space Telescope unveils its first images of the universe",
+      "urls": [
+        "https://www.aa.com.tr/en/science-technology/nasas-roman-space-telescope-unveils-its-first-images-of-the-universe/4151326"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "63fd8864da2ced68dd5a6692c46d867a78d69ed1a9e6c7fab57c7859637398bb"
+      ],
+      "observations": [
+        {
+          "input_id": "c2520f9e1288ae42e9354621f15bcd7963b713994c0d6e0acc76eeef8dc6b343",
+          "version": "63fd8864da2ced68dd5a6692c46d867a78d69ed1a9e6c7fab57c7859637398bb",
+          "title": "NASA's Roman Space Telescope unveils its first images of the universe",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "c2520f9e1288ae42e9354621f15bcd7963b713994c0d6e0acc76eeef8dc6b343"
       ],
       "channels": [
         "discovery"
@@ -87996,6 +89197,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:e6b346255335a3e41f38e6eb",
+      "title": "Gas supplies, restored transport links and prisoner transfers mark progress, while water sharing and border demarcation remain under discussion",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/syria-rebuilds-ties-with-neighbors-2-years-after-assad-s-ouster/4151526"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "2ced060770ca5470fa79a8be27f2d81a6bcfc82f74ead4cf104fb86b1612fa5d"
+      ],
+      "observations": [
+        {
+          "input_id": "f4292108d369a846906a35567e8dc1efb311a00babef276d9ed816db13317aaf",
+          "version": "2ced060770ca5470fa79a8be27f2d81a6bcfc82f74ead4cf104fb86b1612fa5d",
+          "title": "Gas supplies, restored transport links and prisoner transfers mark progress, while water sharing and border demarcation remain under discussion",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "f4292108d369a846906a35567e8dc1efb311a00babef276d9ed816db13317aaf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:e6cf0b6434c31366eb21d360",
       "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
       "urls": [
@@ -88512,6 +89744,37 @@
       ],
       "candidate_ids": [
         "90670857d9a58ca1daa563f5af2a1a7f220ebaf459ce6d6279d82138e2aba9e1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:e83c91ce1181d7c54b0b1551",
+      "title": "Israeli army rounds up 14 Palestinians in renewed West Bank raids",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israeli-army-rounds-up-14-palestinians-in-renewed-west-bank-raids/4151486"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "6f179b904ff82a834017a0bd65c4f970062ff51e48164bb05ea5ce33af71eba1"
+      ],
+      "observations": [
+        {
+          "input_id": "39a0998fb846cc4ff62d9b79f64f79161d1e4c002b97b220754538c40aa1f1a4",
+          "version": "6f179b904ff82a834017a0bd65c4f970062ff51e48164bb05ea5ce33af71eba1",
+          "title": "Israeli army rounds up 14 Palestinians in renewed West Bank raids",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "39a0998fb846cc4ff62d9b79f64f79161d1e4c002b97b220754538c40aa1f1a4"
       ],
       "channels": [
         "discovery"
@@ -92584,6 +93847,37 @@
       "verification": "pending"
     },
     {
+      "lead_id": "lead:f37cbbd887aba08b99313a58",
+      "title": "Israel expands boundaries of nature reserve in occupied West Bank",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israel-expands-boundaries-of-nature-reserve-in-occupied-west-bank/4151341"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "88cb82d2f0b655e21b386fc9743fc043f73da9bd9eb76c90ba231fd18bb952e4"
+      ],
+      "observations": [
+        {
+          "input_id": "ca8d34b0185a31c06a81f0c7faff00c0777f34dbd84754a7ddfb2b39edb2b6ef",
+          "version": "88cb82d2f0b655e21b386fc9743fc043f73da9bd9eb76c90ba231fd18bb952e4",
+          "title": "Israel expands boundaries of nature reserve in occupied West Bank",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ca8d34b0185a31c06a81f0c7faff00c0777f34dbd84754a7ddfb2b39edb2b6ef"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
       "lead_id": "lead:f38e2939805b851cc9408949",
       "title": "Investigation Details How Western Government Policy Enabled China's Rise in the Skies",
       "urls": [
@@ -92945,6 +94239,37 @@
       ],
       "candidate_ids": [
         "51c3cbf71b811afb69ad65ab15bebbec0a7e21ee431dee719a2a5e80380497e1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:f460f32c8bec8a7f01b60454",
+      "title": "Israel’s Eisenkot told Trump Iranian chemical threat not imminent: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-told-trump-iranian-chemical-threat-not-imminent-report/4151250"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "0d9a1ac1a0d4d64367f6dc5bd5823b1da7b726aeac3c0e6fcdb3265e32369319"
+      ],
+      "observations": [
+        {
+          "input_id": "e911f8b1d5ad76d3a706567f837a62d1396e06958baef66becc17275e3c7c7b1",
+          "version": "0d9a1ac1a0d4d64367f6dc5bd5823b1da7b726aeac3c0e6fcdb3265e32369319",
+          "title": "Israel’s Eisenkot told Trump Iranian chemical threat not imminent: Report",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "e911f8b1d5ad76d3a706567f837a62d1396e06958baef66becc17275e3c7c7b1"
       ],
       "channels": [
         "discovery"
@@ -97165,16 +98490,16 @@
           "decision": "approved"
         },
         {
-          "input_id": "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
-          "version": "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab",
-          "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
+          "input_id": "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
+          "version": "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
+          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
           "needs_review": false,
           "decision": "approved"
         },
         {
-          "input_id": "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
-          "version": "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
-          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
+          "input_id": "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
+          "version": "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab",
+          "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
           "needs_review": false,
           "decision": "approved"
         },
@@ -97304,6 +98629,40 @@
       "retry_at": "2026-12-09T04:36:15+00:00",
       "related_event_ids": [
         "20261207-eu-merger-guidelines-adopted"
+      ],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:25cc4ee5c1dfdf11976cfa29",
+      "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
+      "urls": [
+        "https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-iw-konjunkturprognose-2027-nur-noch-ein-prozent-wachstum.html",
+        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49"
+      ],
+      "reported_claim": "真实CPU机器转录277.09—295.13秒谈德国IW预测。播客称2027年增长约1%、赤字2170亿欧元；本轮回溯IW当前原文为2200亿，不能照抄播客数字。新闻发布日期应为IW原文12月5日，不是音频或本轮处理日期。",
+      "versions": [
+        "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0"
+      ],
+      "observations": [
+        {
+          "input_id": "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast",
+          "version": "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0",
+          "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-08T20:20:19+00:00",
+      "related_event_ids": [
+        "20261205-germany-iw-winter-forecast"
       ],
       "verification": "pending"
     },

@@ -8,7 +8,15 @@
       "read_only": true,
       "max_turn_pages": 2,
       "purpose": "Only relay new assistant news with original external links; never change its hourly automation."
+    },
+    {
+      "thread_id": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "title": "国际时事资讯工作流：21国扩大版与来源对照",
+      "enabled": true,
+      "read_only": true,
+      "max_turn_pages": 2,
+      "purpose": "Read linked news summaries as unverified leads; preserve the local daily workflow and the original hourly monitor."
     }
   ],
-  "note": "Application read_thread capability is required. GitHub has no ChatGPT credentials. Other daily workflow is a source reference, not another editor."
+  "note": "Read-only application chat relay. Chat summaries are leads, not source verification or publishing approval. Never modify either source workflow."
 }

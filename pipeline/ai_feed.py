@@ -125,7 +125,31 @@ def build(data):
         body=article_html(r)
         ET.SubElement(item,'description').text=body
         ET.SubElement(item,'{'+CONTENT+'}encoded').text=body
-    return ET.tostring(root,encoding='utf-8',xml_declaration=True)+b'\n'
+    # Preserve independently published concurrent additions from an explicit,
+    # immutable source snapshot. This is migration provenance, not a new review.
+    identities={r['guid'] for r in data['items']}
+    extensions=[]
+    for extension in data.get('published_extensions',[]):
+        raw=extension['xml']
+        if not extension.get('provenance') or hashlib.sha256(raw.encode()).hexdigest()!=extension.get('sha256'):
+            raise ValueError('Published extension hash/provenance mismatch')
+        wrapper=ET.fromstring('<root xmlns:content="'+CONTENT+'">'+raw+'</root>')
+        if len(wrapper)!=1:raise ValueError('Malformed published extension')
+        item=wrapper[0]
+        if item.tag!='item' or not all(item.findtext(k) for k in ('title','guid','link','pubDate','description')):
+            raise ValueError('Malformed published extension')
+        guid=item.findtext('guid')
+        if guid in identities:raise ValueError('Duplicate GUID')
+        identities.add(guid)
+        if urlparse(item.findtext('link')).scheme!='https':raise ValueError('Extension link must use HTTPS')
+        description=item.findtext('description')
+        encoded=item.findtext('{'+CONTENT+'}encoded')
+        if encoded is not None and encoded!=description:raise ValueError('Extension HTML fields differ')
+        if re.search(r'<\s*(script|iframe|object|embed|form)\b|\bon\w+\s*=|javascript\s*:',description,re.I):
+            raise ValueError('Unsafe extension HTML')
+        extensions.append(raw.encode('utf-8'))
+    output=ET.tostring(root,encoding='utf-8',xml_declaration=True)+b'\n'
+    return output.replace(b'</channel></rss>',b''.join(extensions)+b'</channel></rss>',1)
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--data',default='data/ai/reports.json');p.add_argument('--output',default='ai-feed.xml');p.add_argument('--check',action='store_true');args=p.parse_args()

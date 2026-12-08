@@ -41,6 +41,16 @@ def import_chat_messages(chat_id, messages, known_ids, now):
         if message.get('type') != 'agentMessage' or not message.get('id'):
             continue
         text = message.get('text') or ''
+        # Local daily summaries use linked bold bullets rather than headings.
+        # Keep each story's sources scoped to its own paragraph and retain the
+        # real parent message ID; never merge an entire edition into one event.
+        bullets = re.findall(r'^- \*\*([^\n*]+)\*\*([\s\S]*?)(?=\n\n|\n- \*\*|\Z)', text, re.M)
+        linked = [(title.rstrip('：:'), body) for title, body in bullets if 'https://' in body]
+        if linked and not re.search(r'^#{1,3}\s+', text, re.M):
+            for title, body in linked:
+                synthetic = dict(message, text='## ' + title + '\n' + body)
+                result.extend(import_chat_messages(chat_id, [synthetic], known, now))
+            continue
         titles = re.findall(r'^#{1,3}\s+(.+)$', text, re.M)
         titles = [t.replace('**', '').strip() for t in titles
                   if not re.search(r'快讯|原始来源|信息来源|时间线|最新进展|核验|GitHub|交接|^一[、.]|^二[、.]', t)]

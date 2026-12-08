@@ -92,6 +92,16 @@ class LeadQueueTests(unittest.TestCase):
         changed[1]['text'] += '\nCorrection: earlier claim withdrawn.'
         self.assertEqual(len(import_chat_messages('chat1', changed, [a[0]['lead_id']], NOW)), 1)
 
+    def test_local_daily_bullets_are_separate_traceable_leads(self):
+        text = '今天已更新。\n\n- **中德关系**：据中方通报举行对话。[原文](https://www.fmprc.gov.cn/news/1)\n- **俄乌**：新增援助承诺。[原文](https://www.gov.uk/news/2)\n\n其余38条不是今天发生。'
+        messages = [dict(type='agentMessage', id='daily-real-id', text=text)]
+        leads = import_chat_messages('local-daily', messages, [], NOW)
+        self.assertEqual(len(leads), 2)
+        self.assertEqual([x['title'] for x in leads], ['中德关系', '俄乌'])
+        self.assertTrue(all(x['origin_message_id'] == 'daily-real-id' for x in leads))
+        self.assertTrue(all(len(x['source_urls']) == 1 for x in leads))
+        self.assertEqual(import_chat_messages('local-daily', messages, [x['lead_id'] for x in leads], NOW), [])
+
     def test_real_editor_observation_objects_are_accepted_as_versions(self):
         raw = self.observation()
         first = build_queue([raw], [], [], [], NOW)['entries'][0]

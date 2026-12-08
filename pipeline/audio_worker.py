@@ -76,7 +76,7 @@ def parse_listing(page, now):
     return rows, coverage
 
 
-def run_batch(root, page, now, transcriber, max_episodes=2, keep_audio=False):
+def run_batch(root, page, now, transcriber, max_episodes=2, keep_audio=False, episode_ids=None):
     root = Path(root)
     ledger = root / 'audio-state.json'
     state = json.loads(ledger.read_text(encoding='utf-8')) if ledger.exists() else {'items': []}
@@ -113,7 +113,17 @@ def run_batch(root, page, now, transcriber, max_episodes=2, keep_audio=False):
                   discovery=coverage, attempted_this_run=0, completed_this_run=0,
                   failed_this_run=0, episodes=[], recovered_private_transcripts=recovered, gpu_called=False)
     write_json(ledger, state)
-    work = select_work(state['items'], now)[:max_episodes]
+    selection = state['items']
+    retry_hours = 72
+    if episode_ids:
+        selection = [r for r in selection if r['episode_id'] in set(episode_ids)]
+        if set(episode_ids) - {r['episode_id'] for r in selection}:
+            raise ValueError('Explicit backfill IDs must already exist in the durable queue')
+        ages = [(now - datetime.fromisoformat(r['published_at'].replace('Z', '+00:00'))).total_seconds() / 3600
+                for r in selection]
+        retry_hours = max(72, int(max(ages, default=0)) + 1)
+        result['explicit_backfill_ids'] = list(episode_ids)
+    work = select_work(selection, now, retry_hours=retry_hours)[:max_episodes]
     for row in work:
         result['attempted_this_run'] += 1
         output = root / row['episode_id'] / 'transcript.json'
@@ -170,6 +180,7 @@ def main():
     parser.add_argument('--model', default='small')
     parser.add_argument('--max-episodes', type=int, default=2)
     parser.add_argument('--keep-audio', action='store_true')
+    parser.add_argument('--episode-id', action='append', help='Explicitly backfill an already queued episode, even after 72h')
     args = parser.parse_args()
     if args.max_episodes < 1:
         parser.error('--max-episodes must be positive')
@@ -196,7 +207,7 @@ def main():
             if not audio.exists():
                 download(info['audio_url'], audio)
             transcribe(info, audio, output, args.model)
-        result = run_batch(args.root, page, datetime.now(timezone.utc), execute, args.max_episodes, args.keep_audio)
+        result = run_batch(args.root, page, datetime.now(timezone.utc), execute, args.max_episodes, args.keep_audio, args.episode_id)
         print(json.dumps(result, ensure_ascii=False))
         if result['failed_this_run']:
             raise SystemExit(1)

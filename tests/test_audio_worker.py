@@ -21,6 +21,21 @@ def episode(eid, published):
 
 
 class AudioWorkerTests(unittest.TestCase):
+    def test_explicit_backfill_does_not_lose_queued_episode_after_72h(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            row = dict(episode_id='old', title='Explicit backlog', published_at='2026-12-04T10:00:00Z',
+                       url='https://www.xiaoyuzhoufm.com/episode/old', audio_url='https://media.example/old.m4a',
+                       status='pending_audio_asr', transcript_available=False)
+            (root / 'audio-state.json').write_text(json.dumps({'items': [row]}), encoding='utf-8')
+            def transcribe(row, output):
+                output.parent.mkdir(parents=True, exist_ok=True)
+                output.write_text(json.dumps({'status': 'machine_transcript_unreviewed',
+                    'segments': [{'start': 0, 'end': 10, 'text': 'Actual speech'}]}), encoding='utf-8')
+                output.with_suffix('.m4a').write_bytes(b'complete test audio')
+            result = run_batch(root, listing([]), NOW, transcribe, episode_ids=['old'])
+            self.assertEqual(result['completed_this_run'], 1)
+
     def test_legacy_completed_private_files_are_hashed_before_cache_cleanup(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)

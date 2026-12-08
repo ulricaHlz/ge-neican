@@ -23,7 +23,24 @@ class AIFeedIntegrity(unittest.TestCase):
         root=E.fromstring(feed.build(self.data));ch=root.find('channel')
         self.assertEqual(ch.find('{'+feed.ATOM+'}link').get('href'),feed.SELF)
         self.assertEqual(len(self.data['preserved_items']),25)
-        self.assertEqual(len(root.findall('channel/item')),30)
+        self.assertEqual(len(root.findall('channel/item')),30+len(self.data.get('published_extensions',[])))
+
+    def test_concurrent_published_extensions_are_checked_and_preserved(self):
+        import hashlib
+        d=copy.deepcopy(self.data)
+        raw='<item><title>Retained event</title><link>https://example.com/news/1</link><guid isPermaLink="false">retained-event</guid><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><description>&lt;p&gt;Existing published body.&lt;/p&gt;</description></item>'
+        extension=dict(xml=raw,sha256=hashlib.sha256(raw.encode()).hexdigest(),provenance='Previously published concurrent writer')
+        d['published_extensions']=[extension]
+        self.assertIn(b'retained-event',feed.build(d))
+        d['published_extensions'][0]['xml']=raw.replace('Existing','Altered')
+        with self.assertRaisesRegex(ValueError,'extension hash'):feed.build(d)
+
+    def test_concurrent_extension_cannot_duplicate_reviewed_identity(self):
+        import hashlib
+        d=copy.deepcopy(self.data)
+        raw='<item><title>Duplicate</title><link>https://example.com/news/1</link><guid>'+d['items'][0]['guid']+'</guid><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><description>Existing body</description></item>'
+        d['published_extensions']=[dict(xml=raw,sha256=hashlib.sha256(raw.encode()).hexdigest(),provenance='Existing writer')]
+        with self.assertRaisesRegex(ValueError,'Duplicate GUID'):feed.build(d)
     def test_duplicate_guids_are_rejected(self):
         d=copy.deepcopy(self.data);d['items'][1]['guid']=d['items'][0]['guid']
         with self.assertRaisesRegex(ValueError,'Duplicate GUID'):feed.build(d)

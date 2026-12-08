@@ -30,10 +30,36 @@
     "pina.com.fj",
     "sibconline.com.sb",
     "ttnews.com",
-    "elfinanciero.com.mx"
+    "elfinanciero.com.mx",
+    "graphic.com.gh",
+    "emol.com",
+    "romania-actualitati.ro"
   ],
   "scope": "Host matching records an editorial source policy, not proof a particular article is accurate. Read the specific report, verify its scope, preserve attribution and material uncertainty. Never label a single report independent confirmation.",
   "research_hosts": [
     "iwkoeln.de"
+  ],
+  "newsroom_registration_checks": [
+    {
+      "checked_at": "2026-12-08T04:31:13+00:00",
+      "host": "graphic.com.gh",
+      "publisher": "Graphic Communications Group Ltd",
+      "identity_url": "https://corporate.graphic.com.gh/about-us/",
+      "note": "Publisher about page links Graphic Online and identifies Daily Graphic newsroom; article attribution remains required."
+    },
+    {
+      "checked_at": "2026-12-08T04:31:13+00:00",
+      "host": "emol.com",
+      "publisher": "Emol / El Mercurio",
+      "identity_url": "https://www.emol.com/",
+      "note": "Read masthead, El Mercurio newspaper link, named article author and editorial publication timestamp."
+    },
+    {
+      "checked_at": "2026-12-08T04:31:13+00:00",
+      "host": "romania-actualitati.ro",
+      "publisher": "Radio România Actualități",
+      "identity_url": "https://www.romania-actualitati.ro/stiri/romania/dumitru-chisalita-a-demisionat-din-functia-de-ministru-al-energiei-id238629.html",
+      "note": "Read named editor, Radiojurnal source, broadcaster masthead and SRR podcast link; use explicit broadcaster attribution."
+    }
   ]
 }

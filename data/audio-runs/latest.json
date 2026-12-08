@@ -1,42 +1,56 @@
 {
   "kind": "audio_execution",
-  "checked_at": "2026-12-08T03:53:57+00:00",
-  "finished_at": "2026-12-08T03:53:57+00:00",
+  "checked_at": "2026-12-08T07:56:29+00:00",
+  "finished_at": "2026-12-08T08:04:37+00:00",
   "discovery": {
     "visible_episodes": 15,
-    "discovered_past_72h": 5,
+    "discovered_past_72h": 6,
     "discovered_past_24h": 2,
     "visible_list_reaches_72h_boundary": true,
-    "ximalaya": "not_verified: no validated RSS endpoint configured"
+    "ximalaya": "not_required_by_user"
   },
-  "attempted_this_run": 0,
-  "completed_this_run": 0,
+  "attempted_this_run": 1,
+  "completed_this_run": 1,
   "failed_this_run": 0,
-  "episodes": [],
+  "episodes": [
+    {
+      "episode_id": "6b16163d1cf81347ed851511",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b16163d1cf81347ed851511",
+      "published_at": "2026-12-08T04:00:00.000Z",
+      "status": "machine_transcript_unreviewed",
+      "segment_count": 172,
+      "audio_bytes": 8141548,
+      "audio_sha256": "276ec1f6ad318fdf6fab900896180538a254989e5f50e345fcbf2bf92e90b045",
+      "audio_duration_seconds": 502.85,
+      "final_speech_end": 502.57,
+      "model": "small",
+      "transcript_sha256": "15bcde7c272c50960dcb3734c97d81a8f06b2b6ad1dd749f39e359c93fe541a0",
+      "transcript_storage": "private",
+      "fact_verification": "pending",
+      "audio_storage": "download_cache_removed_after_success"
+    }
+  ],
   "recovered_private_transcripts": [],
   "gpu_called": false,
   "pending_total": 0,
-  "completed_total": 6,
+  "completed_total": 7,
+  "storage": {
+    "free_bytes": 2924036096,
+    "downloaded_audio_cache_remaining": 0
+  },
   "lead_handoff": {
-    "lead_count": 3,
-    "lead_batch": "data/lead-inbox/audio-20261208-0353-context-9e4a.json",
-    "status": "remotely_verified",
-    "previous_batch": "data/lead-inbox/audio-20261208-0241-verified-discovery.json",
+    "lead_count": 6,
+    "lead_batches": [
+      "data/lead-inbox/audio-20261208-0800-0754b.json",
+      "data/lead-inbox/audio-20261208-0806-dca8.json"
+    ],
     "previous_batch_readback_verified": true,
     "assessed_episode_ids": [
-      "6b1552f38b841ef58e571949",
-      "6b149df28b841ef58e564c95",
-      "6b141c731cf81347ed8344aa",
-      "6b1362a61cf81347ed8253d4"
-    ],
-    "remaining_partial_episode_ids": [
       "6b16b32e1cf81347ed86c328",
-      "6b1568f88b841ef58e573d49"
+      "6b1568f88b841ef58e573d49",
+      "6b16163d1cf81347ed851511"
     ],
+    "status": "remotely_verified",
     "formal_news_published_this_run": 0
-  },
-  "storage": {
-    "free_bytes": 5376118784,
-    "downloaded_audio_cache_remaining": 0
   }
 }

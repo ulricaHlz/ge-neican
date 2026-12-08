@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:45:53+00:00",
+  "generated_at": "2026-12-08T02:46:59+00:00",
   "counts": {
     "held": 1,
-    "pending": 2535,
-    "processed": 11,
+    "pending": 2532,
+    "processed": 14,
     "update_candidate": 21
   },
   "items": [
@@ -203,37 +203,6 @@
       "channels": [
         "chat",
         "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending"
-    },
-    {
-      "lead_id": "lead:1a8f100f60d212b05574371b",
-      "title": "韩联社：NHN Cloud披露光州数据中心入侵，个人信息泄露尚未确认",
-      "urls": [
-        "https://www.yna.co.kr/amp/view/AKR20261207016800017"
-      ],
-      "reported_claim": "机器转录未核验线索：韩联社：NHN Cloud披露光州数据中心入侵，个人信息泄露尚未确认。节目数字及人名须回溯原始来源；这里不将转录当独立证实。",
-      "versions": [
-        "486f9d12b2207c6c347f2d9c737066dcec08870ab26d24751c30594eb6c3ffa9"
-      ],
-      "observations": [
-        {
-          "input_id": "audio:6b16b32e1cf81347ed86c328:497.76-nhn-cloud-intrusion",
-          "version": "486f9d12b2207c6c347f2d9c737066dcec08870ab26d24751c30594eb6c3ffa9",
-          "title": "韩联社：NHN Cloud披露光州数据中心入侵，个人信息泄露尚未确认",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "audio:6b16b32e1cf81347ed86c328:497.76-nhn-cloud-intrusion"
-      ],
-      "channels": [
-        "chat"
       ],
       "status": "pending",
       "reason": "",
@@ -678,7 +647,67 @@
         "20261206-us-equity-23h-launch"
       ],
       "verification": "pending"
+    },
+    {
+      "lead_id": "lead:650fa3859837a210f36682de",
+      "title": "黎巴嫩：总统呼吁通过司法和政治渠道解决真主党相关争端",
+      "urls": [
+        "https://english.news.cn/20261206/3c41886c40ea40fb8534499c007c925a/c.html",
+        "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance",
+        "https://www.tagesschau.de/archiv?datum=2026-12-06&filter=politik"
+      ],
+      "reported_claim": "**08｜黎巴嫩：总统呼吁通过司法和政治渠道解决真主党相关争端**\n\n12月6日 · 政治、军事安全\n\n黎巴嫩总统约瑟夫·奥恩呼吁各方保持克制。此前，政府决定将一宗涉及真主党的爆炸物运输案件移交司法委员会，引发连续抗议活动。\n\n争议同时涉及此前政府要求真主党解除武装的政策。\n\n**影响：** 黎巴嫩国家安全机构与真主党之间的权力冲突正在从军事问题延伸至司法及国内政治领域。\n\n来源：、。\n\n",
+      "versions": [
+        "3ee0faacdf9716eebccc4b80815bfca0bd5b3f96e2eb96e649d314bf2b9784cd",
+        "4e46e100d857155407f08859e00e349e7194dfd63f124e5a8c23b1549242db99",
+        "8876d981587e8282004a881bd006d8d6db688665ce19165f0394d3cee7a79102",
+        "a80e138a985cc154cb2da2175f996d51ea8a0d21ac9509a645cd902b8ecc7c03"
+      ],
+      "observations": [
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:08",
+          "version": "8876d981587e8282004a881bd006d8d6db688665ce19165f0394d3cee7a79102",
+          "title": "黎巴嫩：总统呼吁通过司法和政治渠道解决真主党相关争端",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:14",
+          "version": "3ee0faacdf9716eebccc4b80815bfca0bd5b3f96e2eb96e649d314bf2b9784cd",
+          "title": "法国、意大利：勒庞与梅洛尼举行会面",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:17",
+          "version": "4e46e100d857155407f08859e00e349e7194dfd63f124e5a8c23b1549242db99",
+          "title": "德国、以色列：德国总统再次强调两国方案",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:20",
+          "version": "a80e138a985cc154cb2da2175f996d51ea8a0d21ac9509a645cd902b8ecc7c03",
+          "title": "德国：瓦根克内希特联盟内部出现新的人员退出",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:08",
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:14",
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:17",
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:20"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
     }
   ],
-  "remaining_actionable": 2536
+  "remaining_actionable": 2533
 }

@@ -1,0 +1,88 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "Codex音频线索原文核读编辑",
+  "reviewed_at": "2026-12-08T02:44:56+00:00",
+  "items": [
+    {
+      "event_id": "20261206-nhn-cloud-gwangju-intrusion",
+      "title": "韩联社：NHN Cloud披露光州数据中心入侵，个人信息泄露尚未确认",
+      "time": "2026-12-06",
+      "event_time": "2026-12-06",
+      "reported_at": "2026-12-07",
+      "region": "亚洲",
+      "category": "经济",
+      "countries": [
+        "韩国"
+      ],
+      "topic_ids": [
+        "nhn-cloud-intrusion"
+      ],
+      "facts": "据韩联社援引NHN Cloud公告报道，公司12月6日披露云服务发生未授权访问及恶意软件安装。公司称最早入侵尝试发生在11月29日，涉及利用英伟达GPU驱动漏洞访问光州数据中心容器，并发现受影响客户实例对外通信痕迹。公司已采取隔离节点、阻断路径及删除受泄露权限等措施，继续调查影响范围。",
+      "background": "云平台的虚拟化管理层承载多个客户实例，基础设施漏洞可能影响使用该服务的企业。",
+      "impact": "事件反映AI及云基础设施的驱动与虚拟化安全风险；客户是否受影响须依据具体实例和调查结果判断。",
+      "uncertainty": "截至该报道，公司称尚未确认个人信息泄露；这不等于已证明没有数据泄露。攻击者归属和最终损失尚未确认。",
+      "sources": [
+        {
+          "name": "韩联社公司公告报道",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261207016800017"
+        }
+      ],
+      "source_published_at": "2026-12-07T08:05:00+09:00",
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "immediate_score": 78,
+      "longitudinal_score": 80,
+      "display_level": "A",
+      "discovery_channel": "国际热搜局真实音频转录→原文核读",
+      "candidate_ids": [
+        "audio:6b16b32e1cf81347ed86c328:497.76-nhn-cloud-intrusion"
+      ],
+      "lead_versions": [
+        "486f9d12b2207c6c347f2d9c737066dcec08870ab26d24751c30594eb6c3ffa9"
+      ],
+      "evidence_notes": "实际下载并转录节目；只以核读的具体原文支持发布，已修正口播中容易误读的条件、时间及统计口径。",
+      "editorial_review": {
+        "value_rationale": "事件反映AI及云基础设施的驱动与虚拟化安全风险；客户是否受影响须依据具体实例和调查结果判断。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "corporate_announcement",
+        "attribution": "据韩联社援引NHN Cloud公告报道",
+        "source_checks": [
+          {
+            "url": "https://www.yna.co.kr/amp/view/AKR20261207016800017",
+            "read_at": "2026-12-08T02:44:56+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "NHN Cloud incident disclosure reported by Yonhap",
+            "source_kind": "news_media"
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-11-29",
+          "title": "公司追溯到最早入侵尝试",
+          "text": "据公司披露，最早尝试发生于11月29日；这一日期来自事后调查。",
+          "sources": [
+            {
+              "name": "韩联社公司公告报道",
+              "url": "https://www.yna.co.kr/amp/view/AKR20261207016800017"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "title": "公司公告披露安全事件",
+          "text": "公司披露未授权访问及恶意软件安装，表示已采取紧急处置措施。",
+          "sources": [
+            {
+              "name": "韩联社公司公告报道",
+              "url": "https://www.yna.co.kr/amp/view/AKR20261207016800017"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

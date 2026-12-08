@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T05:13:46+00:00",
+  "lookback_hours": 24,
+  "backfill_hours": 72,
+  "source_of_work": "User requested independent monitoring and catch-up for all three existing theaters.",
+  "theaters": [
+    {
+      "theater": "胡塞沙特战区",
+      "checked_at": "2026-12-08T05:13:46+00:00",
+      "source_checks": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh-region/4151182",
+          "read_at": "2026-12-08T05:09:09+00:00",
+          "read_status": "read",
+          "supports_claim": true,
+          "original_origin": "沙特联军与沙特民防声明（阿纳多卢报道；同源通报不作独立战果证实）",
+          "source_kind": "news_media"
+        },
+        {
+          "url": "https://aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-warning-in-riyadh-province/4151180",
+          "read_at": "2026-12-08T05:09:09+00:00",
+          "read_status": "read",
+          "supports_claim": true,
+          "original_origin": "沙特联军与沙特民防声明（阿纳多卢报道；同源通报不作独立战果证实）",
+          "source_kind": "news_media"
+        }
+      ],
+      "last_substantive_update": "2026-12-08T05:10:36+00:00",
+      "added_event_ids": [
+        "20261207-riyadh-houthi-missile-alert"
+      ],
+      "updated_event_ids": [
+        "20261207-riyadh-houthi-missile-alert"
+      ],
+      "update_note": "同一ID后续仅补足正文可见的核验限定；仍计一次新增。",
+      "held": [
+        {
+          "lead_id": "theater:20261208:yemen-strike-casualty-claims",
+          "title": "也门空袭伤亡及具体打击目标的最新说法",
+          "reason": "发现AFP/France24及AP线索，但具体原文直接读取失败；未以聚合摘要填充伤亡数字或独立责任认定。",
+          "sources": [
+            "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+            "https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91"
+          ]
+        }
+      ],
+      "no_publish_reason": null
+    },
+    {
+      "theater": "俄乌战区",
+      "checked_at": "2026-12-08T05:13:46+00:00",
+      "source_checks": [
+        {
+          "url": "https://www.streetinsider.com/Reuters/NATOs%2Beastern%2Bpositions%2Bnot%2Bup%2Bfor%2Bdiscussion%2Bin%2Bany%2Bpeace%2Btalks,%2BRutte%2Bsays/27444311.html",
+          "read_at": "2026-12-08T05:09:09+00:00",
+          "read_status": "read",
+          "supports_claim": true,
+          "original_origin": "Reuters；Lili Bayer报道，Bart Meijer及Andrew Heavens编辑",
+          "source_kind": "news_media"
+        }
+      ],
+      "last_substantive_update": "2026-12-08T05:10:36+00:00",
+      "added_event_ids": [
+        "20261207-nato-eastern-posture-peace-talks"
+      ],
+      "updated_event_ids": [],
+      "update_note": null,
+      "held": [],
+      "no_publish_reason": null
+    },
+    {
+      "theater": "美以伊战区",
+      "checked_at": "2026-12-08T05:13:46+00:00",
+      "source_checks": [
+        {
+          "url": "https://www.news.cn/world/20261207/176584dceb7a4648aea526a8c27c1d9f/c.html",
+          "read_at": "2026-12-08T05:09:09+00:00",
+          "read_status": "read",
+          "supports_claim": true,
+          "original_origin": "伊朗外交部记者会（新华社记者刁慧琳、沙达提报道）",
+          "source_kind": "news_media"
+        }
+      ],
+      "last_substantive_update": "2026-12-08T05:10:36+00:00",
+      "added_event_ids": [
+        "20261207-iran-diplomatic-proposal-mediation"
+      ],
+      "updated_event_ids": [],
+      "update_note": null,
+      "held": [],
+      "no_publish_reason": null
+    }
+  ],
+  "publication": {
+    "new_unique_events": 3,
+    "visible_attribution_correction": 1,
+    "main_revision": "eba209bf606901778be78a52106fa4d07ae7bb22",
+    "pages_run": 47992383339,
+    "status": "success",
+    "website_and_four_rss_acceptance": "success",
+    "online_item_checks": [
+      {
+        "event_id": "20261207-riyadh-houthi-missile-alert",
+        "title": "沙特联军称拦截射向利雅得的弹道导弹，民防解除警报",
+        "theaters": [
+          "胡塞沙特"
+        ],
+        "article_url": "https://ulricahlz.github.io/ge-neican/news/89ffffab69d430ac53f6.html",
+        "history_nodes": 2,
+        "rss_matches": 1,
+        "boundary_in_rss": true
+      },
+      {
+        "event_id": "20261207-nato-eastern-posture-peace-talks",
+        "title": "路透社：吕特称北约东翼部署不纳入乌克兰和平谈判",
+        "theaters": [
+          "俄乌"
+        ],
+        "article_url": "https://ulricahlz.github.io/ge-neican/news/740af601624611a45d82.html",
+        "history_nodes": 0,
+        "rss_matches": 1
+      },
+      {
+        "event_id": "20261207-iran-diplomatic-proposal-mediation",
+        "title": "新华社：伊朗称谈判方案仍有效，巴基斯坦和卡塔尔继续斡旋",
+        "theaters": [
+          "美以伊"
+        ],
+        "article_url": "https://ulricahlz.github.io/ge-neican/news/4124d9515af7279a4021.html",
+        "history_nodes": 0,
+        "rss_matches": 1
+      }
+    ],
+    "html_history_and_unverified_boundary_checked": true
+  },
+  "maintenance": {
+    "tests_passed": 125,
+    "watch_registry": "registry/theater-watch.json",
+    "independent_of_continent_quotas": true,
+    "existing_relay_automation_updated": true,
+    "existing_schedule_preserved": true,
+    "original_hourly_task_modified": false,
+    "gpu_called": false
+  },
+  "notice": "All event dates remain 2026-12-07; publication on 2026-12-08 is catch-up, not a claim these events occurred today. Military outcomes remain explicitly attributed and independently unverified."
+}

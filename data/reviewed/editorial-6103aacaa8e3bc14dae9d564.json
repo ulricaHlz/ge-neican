@@ -1,0 +1,53 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "Codex自动模型编辑（重要暂缓事项溯源）",
+  "reviewed_at": "2026-12-08T13:15:40.877950+00:00",
+  "items": [
+    {
+      "event_id": "20261207-un-2027-humanitarian-appeal",
+      "time": "2026-12-07",
+      "region": "非洲",
+      "category": "政治",
+      "title": "联合国提出2027年370亿美元人道援助募资需求，覆盖苏丹等危机地区",
+      "facts": "据美联社报道，联合国人道主义事务协调厅12月7日发布年度援助概览，寻求370亿美元，为2027年41个国家约1.48亿人提供援助。苏丹、中东和乌克兰等危机均在范围内。这是全球募资需求与援助目标，不代表款项已经筹齐或援助已经完成。",
+      "verification": "B",
+      "immediate_score": 82,
+      "longitudinal_score": 85,
+      "display_level": "A",
+      "sources": [
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/united-nations-humanitarian-aid-sudan-ukraine-mideast-df5392c63844cf4a093c9cecbf2b07aa"
+        }
+      ],
+      "uncertainty": "本轮实际读到美联社具体报道，尚未完整核读联合国原始需求表；不追加未核实分项金额。跨地区事项在非洲主分类展示，数字为全球合计。",
+      "evidence_notes": "实际核读AP全文中370亿美元、41国和1.48亿人的核心表述。直接URL读取曾失败，通过已索引报道入口重试取得正文；不把失败重试记录当作正文核读。",
+      "independently_verified": false,
+      "candidate_ids": [
+        "lead:22f450b9b6ea48cfaef59e57",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:35574c3dc2a9a1dd"
+      ],
+      "lead_versions": [
+        "edc58eb57424c95740c8098d02d5322ec228d00765e5cd1991854d795cd2f620"
+      ],
+      "editorial_review": {
+        "value_rationale": "援助规模和覆盖目标直接关系苏丹等重大危机的资金缺口，适合及时提供具体、有限定的公共信息，而非因机构原表暂不可读无限暂缓。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "美联社",
+        "source_checks": [
+          {
+            "url": "https://apnews.com/article/united-nations-humanitarian-aid-sudan-ukraine-mideast-df5392c63844cf4a093c9cecbf2b07aa",
+            "read_at": "2026-12-08T13:13:15+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "AP report of OCHA annual humanitarian overview",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    }
+  ]
+}

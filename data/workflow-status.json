@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:00:12+00:00",
+  "generated_at": "2026-12-08T13:16:43+00:00",
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 7,
+      "held": 5,
       "pending": 3611,
-      "processed": 28,
+      "processed": 30,
       "update_candidate": 41
     },
-    "generated_at": "2026-12-08T13:00:12+00:00",
+    "generated_at": "2026-12-08T13:16:43+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 13,
-      "due": 6,
-      "closed": 43
+      "open": 11,
+      "due": 7,
+      "closed": 45
     },
     "due_items": [
       {
@@ -50,21 +50,6 @@
         "lead_versions": [],
         "candidate_ids": [],
         "audit_file": "data/editorial-runs/20261207-1611-coverage-c.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:60da3a0c1a6014350fba7efc",
-        "title": "美国据报考虑限制AI密码学研究",
-        "reason": "本轮读到LB.ua转述路透的完整文章，但路透原文读取超时；有关机密研究暂停及监管提案的高度具体主张尚未取得可复核原报道，暂缓细节。不是因为必须已有正式政策才可报道；不能把考虑中的安排写成已实施。",
-        "last_reviewed_at": "2026-12-07T20:09:56+00:00",
-        "retry_at": "2026-12-08T00:09:56+00:00",
-        "due": true,
-        "sources": [
-          "https://en.lb.ua/news/2026/12/07/53310_reuters_us_weighs_sweeping_curbs.html"
-        ],
-        "lead_versions": [],
-        "candidate_ids": [],
-        "audit_file": "data/editorial-runs/20261208-held-recheck-attributed-b.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
@@ -128,31 +113,58 @@
         ],
         "audit_file": "data/editorial-runs/20261208-source-followup-news.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:84a769484985345c6e221041",
+        "title": "World Food Programme Scales Up Food Assistance as Displacement and Hunger Rise in Yemen",
+        "reason": "具体原文为2026年11月30日；不能把索引当前显示或再次发现当今天新增进展。可作后续也门人道报道的历史材料，本轮不充数发布。",
+        "last_reviewed_at": "2026-12-08T09:09:54+00:00",
+        "retry_at": "2026-12-08T13:09:54+00:00",
+        "due": true,
+        "sources": [
+          "https://www.wfp.org/news/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"
+        ],
+        "lead_versions": [
+          "d3d293b9def592136c484d20a4d55cae1eb545680f47b38e9b7883c242dca7bf"
+        ],
+        "candidate_ids": [
+          "872a9565d39d3814b8fb41c7213f882faf7f78ce53486a441920ca65a33423bb"
+        ],
+        "audit_file": "data/editorial-runs/20261208-houthi-saudi-fill-a.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:e6d7dc23431aac5c66668a16",
+        "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+        "reason": "具体联合国原稿本轮读取失败，不能从RSS标题或其他聊天补造也门饥饿新数据。",
+        "last_reviewed_at": "2026-12-08T09:09:54+00:00",
+        "retry_at": "2026-12-08T13:09:54+00:00",
+        "due": true,
+        "sources": [
+          "https://news.un.org/feed/view/en/story/2026/12/1168951"
+        ],
+        "lead_versions": [
+          "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
+        ],
+        "candidate_ids": [
+          "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
+        ],
+        "audit_file": "data/editorial-runs/20261208-houthi-saudi-fill-a.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261208-backlog-continuation-b.json",
-    "reviewed_at": "2026-12-08T12:58:25.601879+00:00",
+    "audit_file": "data/editorial-runs/20261208-source-trace-c.json",
+    "reviewed_at": "2026-12-08T13:15:40.877950+00:00",
     "stored_event_ids": [
-      "20261205-nigeria-plateau-violence",
-      "20261205-us-paparo-space-interceptor-claim",
-      "20261206-japan-nonnuclear-emergency-debate",
-      "20261208-khamis-mushait-gas-station-drone"
+      "20261207-un-2027-humanitarian-appeal",
+      "20261207-us-nsa-ai-cryptography-proposals"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:ab6cdbf07734bdbb9534aa28",
-        "reason": "Bernama具体文章请求超时且web读取不可用，Alaraby具体报道返回403；本轮未能读到所称哈马斯正式声明的报道正文。保留已有受访高级成员确认的公开记录，不将未读正式讣告写为已取得，也不要求只有取得原始声明才可报道。下轮换可读可靠转载复核。"
-      },
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "reason": "本轮实际读到总理办公室12月4日新闻稿称25票赞成、81票反对未达门槛；同日演讲却称门槛已达。修正ABG入口后读到12月2日总统声明称未批准，日期又与12月4日稿不同。未取得议会逐次表决记录，仍不能确定不同轮次或文稿错误；不宣布已独立或确认相反结果。"
-      }
-    ],
-    "rejected_count": 3
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-08",
@@ -183,28 +195,28 @@
         "target_gap": 0
       },
       "美洲": {
-        "new_publications": 8,
-        "recent_new_events": 8,
+        "new_publications": 9,
+        "recent_new_events": 9,
         "older_backfills": 0,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 9,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "非洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 6,
         "older_backfills": 1,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "大洋洲": {
         "new_publications": 8,

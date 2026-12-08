@@ -131,10 +131,29 @@
       "en"
     ],
     "name": "南非政府新闻",
-    "url": "https://www.sanews.gov.za/",
+    "url": "https://www.sanews.gov.za/south-africa",
     "type": "government",
-    "method": "manual",
-    "status": "pending_validation"
+    "method": "html",
+    "status": "active",
+    "link_pattern": "^https://www\\.sanews\\.gov\\.za/south-africa/[a-z0-9][a-z0-9-]+$",
+    "card_tag": "article",
+    "last_discovery_check": {
+      "source_id": "ZA",
+      "status": "ok",
+      "http_status": 200,
+      "count": 20,
+      "dated_count": 20,
+      "recent_count": 19,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-07T12:00:00+00:00",
+      "latest_source_date": null,
+      "url": "https://www.sanews.gov.za/south-africa",
+      "method": "html",
+      "checked_at": "2026-12-08T06:58:32+00:00",
+      "environment": "local Windows system TLS; cloud run must verify separately",
+      "scope": "index and dated candidate extraction only; no factual approval"
+    }
   },
   {
     "id": "KE",
@@ -1331,6 +1350,181 @@
       "count": 8,
       "checked_at": "2026-12-07T14:24:08+00:00",
       "scope": "index candidate extraction only; no article or factual verification"
+    }
+  },
+  {
+    "id": "NL_DEFENCE",
+    "region": "欧洲",
+    "countries": [
+      "NL"
+    ],
+    "languages": [
+      "nl"
+    ],
+    "name": "荷兰国防部新闻",
+    "url": "https://www.defensie.nl/",
+    "type": "government",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "urgent",
+    "link_pattern": "/nieuws/\\d{8}-[^/?]+$",
+    "card_tag": "li",
+    "last_discovery_check": {
+      "source_id": "NL_DEFENCE",
+      "status": "ok",
+      "http_status": 200,
+      "count": 6,
+      "dated_count": 5,
+      "recent_count": 2,
+      "recent_date_only_count": 0,
+      "undated_count": 1,
+      "latest_published_at": "2026-12-07T15:23:24+00:00",
+      "latest_source_date": null,
+      "url": "https://www.defensie.nl/",
+      "method": "html",
+      "checked_at": "2026-12-08T06:58:32+00:00",
+      "environment": "local Windows system TLS; cloud run must verify separately",
+      "scope": "index and dated candidate extraction only; no factual approval"
+    }
+  },
+  {
+    "id": "US_HOUSE_FA",
+    "region": "美洲",
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "美国众议院外交事务委员会",
+    "url": "https://foreignaffairs.house.gov/news",
+    "type": "government",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/news/press-releases/[^/?]+$",
+    "card_class": "views-row",
+    "card_date_format": "%B %d, %Y",
+    "last_discovery_check": {
+      "source_id": "US_HOUSE_FA",
+      "status": "dated_index",
+      "http_status": 200,
+      "count": 10,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 1,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": "2026-12-07",
+      "url": "https://foreignaffairs.house.gov/news",
+      "method": "html",
+      "checked_at": "2026-12-08T06:58:32+00:00",
+      "environment": "local Windows system TLS; cloud run must verify separately",
+      "scope": "index and dated candidate extraction only; no factual approval"
+    }
+  },
+  {
+    "id": "US_HOUSE_CCP",
+    "region": "美洲",
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "美国众议院对华特别委员会",
+    "url": "https://chinaselectcommittee.house.gov/media/press-releases",
+    "type": "government",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/media/press-releases/[^/?]+$",
+    "card_class": "views-row",
+    "card_date_format": "%B %d, %Y",
+    "last_discovery_check": {
+      "source_id": "US_HOUSE_CCP",
+      "status": "dated_index",
+      "http_status": 200,
+      "count": 16,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 1,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": "2026-12-07",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases",
+      "method": "html",
+      "checked_at": "2026-12-08T06:58:32+00:00",
+      "environment": "local Windows system TLS; cloud run must verify separately",
+      "scope": "index and dated candidate extraction only; no factual approval"
+    }
+  },
+  {
+    "id": "INT_SIPRI",
+    "region": "欧洲",
+    "countries": [
+      "GLOBAL"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "SIPRI研究发布",
+    "url": "https://www.sipri.org/rss/combined.xml",
+    "type": "international",
+    "method": "rss",
+    "status": "active",
+    "monitor_lane": "routine",
+    "last_discovery_check": {
+      "source_id": "INT_SIPRI",
+      "status": "ok",
+      "http_status": 200,
+      "count": 10,
+      "dated_count": 10,
+      "recent_count": 1,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-07T16:07:03+00:00",
+      "latest_source_date": null,
+      "url": "https://www.sipri.org/rss/combined.xml",
+      "method": "rss",
+      "checked_at": "2026-12-08T06:58:32+00:00",
+      "environment": "local Windows system TLS; cloud run must verify separately",
+      "scope": "index and dated candidate extraction only; no factual approval"
+    }
+  },
+  {
+    "id": "INT_WFP",
+    "region": "全球",
+    "countries": [
+      "GLOBAL"
+    ],
+    "languages": [
+      "en"
+    ],
+    "name": "世界粮食计划署新闻",
+    "url": "https://www.wfp.org/news",
+    "type": "international",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "^https://www\\.wfp\\.org/news/[a-z0-9][a-z0-9-]+$",
+    "card_tag": "article",
+    "last_discovery_check": {
+      "source_id": "INT_WFP",
+      "status": "ok",
+      "http_status": 200,
+      "count": 26,
+      "dated_count": 25,
+      "recent_count": 3,
+      "recent_date_only_count": 0,
+      "undated_count": 1,
+      "latest_published_at": "2026-12-07T12:00:00+00:00",
+      "latest_source_date": null,
+      "url": "https://www.wfp.org/news",
+      "method": "html",
+      "checked_at": "2026-12-08T06:58:32+00:00",
+      "environment": "local Windows system TLS; cloud run must verify separately",
+      "scope": "index and dated candidate extraction only; no factual approval"
     }
   }
 ]

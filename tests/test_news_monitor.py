@@ -2,14 +2,56 @@ from datetime import datetime, timezone
 import unittest
 from unittest.mock import MagicMock, patch
 
-from pipeline.news_monitor import canonical_url, parse_feed, parse_index, merge_candidates, select_sources, collect_source
+from pipeline.news_monitor import canonical_url, parse_feed, parse_index, merge_candidates, select_sources, collect_source, stamp
 
 
 class MonitorTests(unittest.TestCase):
+    def test_stream_budget_stops_a_response_that_keeps_sending_small_chunks(self):
+        response=MagicMock();response.status=200;response.read1.return_value=b'x';response.__enter__.return_value=response
+        with patch('pipeline.news_monitor.urlopen',return_value=response), patch('pipeline.news_monitor.time.monotonic',side_effect=[0,0,30]):
+            result=collect_source({'id':'T','url':'https://example.com/feed','region':'欧洲','method':'rss'})
+        self.assertEqual(result['status'],'error')
+        self.assertIn('read budget',result['error'])
+
+    def test_explicit_central_european_zone_is_not_discarded_or_guessed(self):
+        self.assertEqual(stamp('07 Dec 2026 17:07:03 CET'),'2026-12-07T16:07:03+00:00')
+        self.assertIsNone(stamp('07 Dec 2026 17:07:03 UNKNOWN'))
+
+    def test_card_time_is_attached_only_to_its_own_article(self):
+        source = {'id':'T','url':'https://example.com/news','region':'欧洲','link_pattern':r'/news/[a-z-]+$', 'card_tag':'article'}
+        raw = b'<article><time datetime="2026-12-07T12:00:00Z"></time><a href="/news/new-report">New report</a></article><article><a href="/news/unknown-report">Unknown date</a></article>'
+        rows = parse_index(raw, source)
+        self.assertEqual(rows[0]['published_at'], '2026-12-07T12:00:00+00:00')
+        self.assertIsNone(rows[1]['published_at'])
+
+    def test_plain_card_date_keeps_day_precision_without_fabricating_time(self):
+        source = {'id':'T','url':'https://example.com/news','region':'美洲','link_pattern':r'/news/[a-z-]+$', 'card_class':'views-row', 'card_date_format':'%B %d, %Y'}
+        raw=b'<div class="views-row"><a href="/news/transcript">Transcript released</a><div>December 7, 2026</div></div>'
+        row=parse_index(raw,source)[0]
+        self.assertEqual(row['source_date'],'2026-12-07')
+        self.assertIsNone(row['published_at'])
+
+    def test_http_200_challenge_is_blocked_not_empty(self):
+        response=MagicMock();response.status=200;response.read1.side_effect=[b'<html><iframe src="/_Incapsula_Resource">Request unsuccessful</iframe></html>',b''];response.__enter__.return_value=response
+        with patch('pipeline.news_monitor.urlopen',return_value=response):
+            result=collect_source({'id':'T','url':'https://example.com/news','region':'欧洲','method':'html','link_pattern':r'/news/'})
+        self.assertEqual(result['status'],'blocked')
+
+    def test_undated_index_links_do_not_prove_source_is_current(self):
+        response=MagicMock();response.status=200;response.read1.side_effect=[b'<a href="/news/one">Specific report</a>',b''];response.__enter__.return_value=response
+        with patch('pipeline.news_monitor.urlopen',return_value=response):
+            result=collect_source({'id':'T','url':'https://example.com/news','region':'欧洲','method':'html','link_pattern':r'/news/'})
+        self.assertEqual(result['status'],'freshness_unknown')
+        self.assertEqual(result['count'],1)
+
+    def test_html_document_at_rss_url_is_not_a_valid_empty_feed(self):
+        with self.assertRaisesRegex(ValueError,'RSS|Atom'):
+            parse_feed(b'<html><body>Home page</body></html>',{'id':'T','url':'https://example.com/feed','region':'欧洲'})
+
     def test_http_success_with_old_news_is_reported_stale(self):
         response = MagicMock()
         response.status = 200
-        response.read.return_value = b'<rss><channel><item><title>Old</title><link>https://example.com/a</link><pubDate>Fri, 01 Jan 2010 00:00:00 GMT</pubDate></item></channel></rss>'
+        response.read1.side_effect = [b'<rss><channel><item><title>Old</title><link>https://example.com/a</link><pubDate>Fri, 01 Jan 2010 00:00:00 GMT</pubDate></item></channel></rss>', b'']
         response.__enter__.return_value = response
         with patch('pipeline.news_monitor.urlopen', return_value=response):
             result = collect_source({'id': 'TEST', 'url': 'https://example.com/feed', 'region': '亚洲', 'method': 'rss'})

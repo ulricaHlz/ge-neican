@@ -7,6 +7,9 @@ from urllib.parse import urlsplit
 
 
 def official_host(host):
+    policy = json.loads((Path(__file__).resolve().parents[1] / 'registry/news-evidence-policy.json').read_text(encoding='utf-8'))
+    if any(host == domain or host.endswith('.' + domain) for domain in policy.get('official_hosts', [])):
+        return True
     return (host.endswith(('.gov', '.go.jp', '.gov.uk', '.gov.il', '.gov.au', '.gov.cn', '.gov.za',
                            '.govt.nz', '.gov.qa', '.gc.ca', '.gouv.fr', '.europa.eu'))
             or host == 'baochinhphu.vn' or host.endswith('.baochinhphu.vn'))

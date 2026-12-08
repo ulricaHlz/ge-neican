@@ -72,6 +72,7 @@ jobs:
           print('最近编辑已入库事件:', ', '.join(r['latest_editorial']['stored_event_ids']) or '无')
           print('批准但未证实入库:', len(r['latest_editorial']['approved_not_stored']))
           print('待复查:', r['editorial']['counts'])
+          print('来源最近实测状态:', r['source_health']['counts'], '; 详情:', r['source_health']['evidence_file'])
           for name, row in r['daily_coverage']['regions'].items():
               print(name, '近期新事件:', row['recent_new_events'], '; 距5条缺口:', row['minimum_gap'])
           for name, row in r['theaters'].items():

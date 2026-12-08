@@ -5,7 +5,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'registry/theater-watch.json', 'registry/audio-policy.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
+    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'pipeline/source_health.py', 'registry/sources.json', 'registry/theater-watch.json', 'registry/audio-policy.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
   schedule:
     - cron: '25 0,4,8,12,16,20 * * *'
   workflow_dispatch:
@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   queue:
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request' && github.event.workflow_run.conclusion == 'success')
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request' && contains(fromJSON('["success","failure"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -43,17 +43,24 @@ jobs:
           python -B -m unittest discover -s tests -p test_editorial_status.py
           git pull --ff-only origin main
           if [ "$EVENT_NAME" = workflow_run ]; then
-            mkdir -p data/discovery
-            test -s discovery-input/news-monitor-urgent/candidates.json
-            test -s discovery-input/news-monitor-routine/candidates.json
-            cp discovery-input/news-monitor-urgent/candidates.json data/discovery/urgent.json
-            cp discovery-input/news-monitor-routine/candidates.json data/discovery/routine.json
+            mkdir -p data/discovery data/discovery-health
+            found=0
+            for lane in urgent routine; do
+              if [ -s "discovery-input/news-monitor-$lane/candidates.json" ] && [ -s "discovery-input/news-monitor-$lane/health.json" ]; then
+                cp "discovery-input/news-monitor-$lane/candidates.json" "data/discovery/$lane.json"
+                cp "discovery-input/news-monitor-$lane/health.json" "data/discovery-health/$lane.json"
+                found=1
+              fi
+            done
+            test "$found" = 1
           fi
+          python -B pipeline/source_health.py
           python -B pipeline/lead_queue.py
       - name: Persist queue without calling a model or publishing candidates
         run: |
-          git add -- data/lead-queue.json data/lead-queue-summary.json data/editorial-status.json data/editorial-status-summary.json data/workflow-status.json
+          git add -- data/lead-queue.json data/lead-queue-summary.json data/editorial-status.json data/editorial-status-summary.json data/workflow-status.json data/source-health.json
           if [ -d data/discovery ]; then git add -- data/discovery; fi
+          if [ -d data/discovery-health ]; then git add -- data/discovery-health; fi
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

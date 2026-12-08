@@ -93,6 +93,16 @@ def build_report(root, now, revision=None, acceptance=None):
                     and at and at <= instant and required <= set(acceptance.get('paths', [])))
         deployment.update(status='verified' if verified else 'not_verified',
                           checked_at=acceptance.get('checked_at'), evidence_file='live-verification.json')
+    source_health = read(root / 'data/source-health.json', {})
+    source_rows = source_health.get('sources', {})
+    attention = [dict(source_id=k, status=v['status'], url=v.get('url'), error=v.get('error'),
+                      environment=v.get('environment'), last_attempt_at=v.get('last_attempt_at'), retry_after=v.get('retry_after'),
+                      consecutive_failures=v.get('consecutive_failures', 0))
+                 for k, v in sorted(source_rows.items()) if v['status'] not in {'ok', 'dated_index'}]
+    source_summary = dict(evidence_file='data/source-health.json', generated_at=source_health.get('generated_at'),
+                          counts=source_health.get('counts', {}), attention=attention[:12],
+                          remaining_attention=max(0, len(attention)-12),
+                          notice='Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news.')
     queue = read(root / 'data/lead-queue-summary.json', {})
     return dict(schema_version=1, generated_at=now, date=today.isoformat(), timezone='Asia/Singapore',
                 revision=revision, model_calls=0,
@@ -104,7 +114,7 @@ def build_report(root, now, revision=None, acceptance=None):
                     stored_event_ids=sorted(stored), approved_not_stored=sorted(pending),
                     held=[dict(lead_id=d['lead_id'], reason=d.get('reason')) for d in latest.get('decisions', []) if d['decision']=='held'],
                     rejected_count=sum(d['decision']=='rejected' for d in latest.get('decisions', []))),
-                daily_coverage=status['daily_coverage'], theaters=theaters, audio=audio, relay=relay,
+                daily_coverage=status['daily_coverage'], theaters=theaters, audio=audio, relay=relay, source_health=source_summary,
                 deployment=deployment,
                 notice='Derived view of existing evidence. Receipt current is not full coverage. Stored is not deployed. Theater counts use explicit tags; suspected duplicate event IDs require editorial correction. No factual approval or source read is implied.')
 

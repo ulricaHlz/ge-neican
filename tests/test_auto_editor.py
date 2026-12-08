@@ -10,6 +10,14 @@ from pipeline.reviewed_publish import publish_directory
 
 
 class AutoEditorTests(unittest.TestCase):
+    def test_registered_defence_ministry_domain_is_exact_and_not_a_suffix_spoof(self):
+        item = self.attributed_item()
+        for host, accepted in [('www.defensie.nl', True), ('defensie.nl.evil.test', False)]:
+            url='https://' + host + '/nieuws/specific-announcement'
+            item['sources']=[{'name':'荷兰国防部','url':url}]
+            item['editorial_review']['source_checks'][0].update(url=url,source_kind='official',original_origin='Netherlands Ministry of Defence')
+            self.assertEqual(not validate_automated_review(self.bundle,item),accepted)
+
     def test_qatar_official_document_host_and_spoof(self):
         item = self.attributed_item()
         for host, accepted in [('www.diwan.gov.qa', True), ('diwan.gov.qa.evil.test', False)]:

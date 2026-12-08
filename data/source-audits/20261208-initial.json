@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T06:49:21+00:00",
+  "environment": "local Windows system TLS; not proof of cloud reachability",
+  "counts": {
+    "manual_pending": 5,
+    "error": 29,
+    "ok": 25,
+    "stale": 2,
+    "empty": 5
+  },
+  "tested": 66,
+  "health": [
+    {
+      "source_id": "CA",
+      "status": "manual_pending",
+      "url": "https://www.canada.ca/en/news/web-feeds.html",
+      "method": "manual",
+      "name": "加拿大政府",
+      "count": 0
+    },
+    {
+      "source_id": "JP",
+      "status": "error",
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+      "method": "rss",
+      "name": "NHK",
+      "count": 0
+    },
+    {
+      "source_id": "CN",
+      "status": "manual_pending",
+      "url": "https://www.mfa.gov.cn/",
+      "method": "manual",
+      "name": "中国外交部",
+      "count": 0
+    },
+    {
+      "source_id": "IN",
+      "status": "manual_pending",
+      "url": "https://www.pib.gov.in/",
+      "method": "manual",
+      "name": "印度新闻局",
+      "count": 0
+    },
+    {
+      "source_id": "ZA",
+      "status": "manual_pending",
+      "url": "https://www.sanews.gov.za/",
+      "method": "manual",
+      "name": "南非政府新闻",
+      "count": 0
+    },
+    {
+      "source_id": "UN",
+      "status": "ok",
+      "http_status": 200,
+      "count": 30,
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "method": "rss",
+      "name": "联合国"
+    },
+    {
+      "source_id": "EU",
+      "status": "ok",
+      "http_status": 200,
+      "count": 20,
+      "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+      "method": "rss",
+      "name": "欧盟理事会"
+    },
+    {
+      "source_id": "UK",
+      "status": "ok",
+      "http_status": 200,
+      "count": 20,
+      "url": "https://www.gov.uk/search/news-and-communications.atom",
+      "method": "rss",
+      "name": "英国政府"
+    },
+    {
+      "source_id": "US",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.state.gov/rss-feed/press-releases/feed/",
+      "method": "rss",
+      "name": "美国国务院",
+      "count": 0
+    },
+    {
+      "source_id": "CA_CBC",
+      "status": "error",
+      "error": "URLError: <urlopen error ('证书的 CN 名与传递的值不匹配。',)>",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+      "method": "rss",
+      "name": "加拿大CBC",
+      "count": 0
+    },
+    {
+      "source_id": "US_FED",
+      "status": "stale",
+      "http_status": 200,
+      "count": 20,
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "method": "rss",
+      "name": "美国联邦储备委员会"
+    },
+    {
+      "source_id": "AF_RFI",
+      "status": "error",
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "url": "https://www.rfi.fr/en/africa/rss",
+      "method": "rss",
+      "name": "法国国际广播电台非洲新闻",
+      "count": 0
+    },
+    {
+      "source_id": "AS_CNA",
+      "status": "error",
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "url": "https://www.channelnewsasia.com/rssfeeds/8395884",
+      "method": "rss",
+      "name": "新加坡CNA亚洲新闻",
+      "count": 0
+    },
+    {
+      "source_id": "KE",
+      "status": "ok",
+      "http_status": 200,
+      "count": 4,
+      "url": "https://www.kenyanews.go.ke/feed/",
+      "method": "rss",
+      "name": "肯尼亚通讯社"
+    },
+    {
+      "source_id": "AF_ALL",
+      "status": "ok",
+      "http_status": 200,
+      "count": 33,
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+      "method": "rss",
+      "name": "AllAfrica"
+    },
+    {
+      "source_id": "AF_AN",
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "url": "https://www.africanews.com/feed/rss",
+      "method": "rss",
+      "name": "Africanews"
+    },
+    {
+      "source_id": "BR_AG",
+      "status": "ok",
+      "http_status": 200,
+      "count": 10,
+      "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+      "method": "rss",
+      "name": "Agência Brasil"
+    },
+    {
+      "source_id": "NZ",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.rnz.co.nz/rss/national.xml",
+      "method": "rss",
+      "name": "新西兰RNZ",
+      "count": 0
+    },
+    {
+      "source_id": "AU",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+      "method": "rss",
+      "name": "澳大利亚ABC",
+      "count": 0
+    },
+    {
+      "source_id": "US_AP",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "method": "rss",
+      "name": "美国PBS NewsHour",
+      "count": 0
+    },
+    {
+      "source_id": "YNET_EN",
+      "status": "stale",
+      "http_status": 200,
+      "count": 4,
+      "url": "https://www.ynetnews.com/Integration/StoryRss3089.xml",
+      "method": "rss",
+      "name": "Ynetnews"
+    },
+    {
+      "source_id": "IL_PMO",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.gov.il/he/departments/prime_ministers_office/govil-landing-page?DisplayMode=Search",
+      "method": "html",
+      "name": "以色列总理办公室发布索引",
+      "count": 0
+    },
+    {
+      "source_id": "EU_DW",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://rss.dw.com/rdf/rss-en-all",
+      "method": "rss",
+      "name": "德国之声",
+      "count": 0
+    },
+    {
+      "source_id": "JP_MOFA",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.mofa.go.jp/press/release/",
+      "method": "html",
+      "name": "日本外务省发布索引",
+      "count": 0
+    },
+    {
+      "source_id": "YNET_INDEX",
+      "status": "ok",
+      "http_status": 200,
+      "count": 11,
+      "url": "https://www.ynetnews.com/",
+      "method": "html",
+      "name": "Ynetnews 新闻首页"
+    },
+    {
+      "source_id": "PK_DAWN",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.dawn.com/latest-news",
+      "method": "html",
+      "name": "Dawn",
+      "count": 0
+    },
+    {
+      "source_id": "BD_STAR",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.thedailystar.net/news",
+      "method": "html",
+      "name": "The Daily Star",
+      "count": 0
+    },
+    {
+      "source_id": "VN_PLUS",
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "url": "https://en.vietnamplus.vn/",
+      "method": "html",
+      "name": "VietnamPlus"
+    },
+    {
+      "source_id": "AS_HK",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://news.rthk.hk/rthk/en/rss.htm",
+      "method": "rss",
+      "name": "香港电台英文新闻",
+      "count": 0
+    },
+    {
+      "source_id": "FR_FRANCE24",
+      "status": "ok",
+      "http_status": 200,
+      "count": 24,
+      "url": "https://www.france24.com/en/rss",
+      "method": "rss",
+      "name": "France 24"
+    },
+    {
+      "source_id": "AS_THAI",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.thaipbsworld.com/feed/",
+      "method": "rss",
+      "name": "Thai PBS World",
+      "count": 0
+    },
+    {
+      "source_id": "AJ_EN",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "method": "rss",
+      "name": "Al Jazeera English",
+      "count": 0
+    },
+    {
+      "source_id": "PE_PERUANO",
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "url": "https://elperuano.pe/",
+      "method": "html",
+      "name": "El Peruano"
+    },
+    {
+      "source_id": "ES_EP",
+      "status": "ok",
+      "http_status": 200,
+      "count": 60,
+      "url": "https://www.europapress.es/internacional/",
+      "method": "html",
+      "name": "Europa Press"
+    },
+    {
+      "source_id": "CL_EMOL",
+      "status": "error",
+      "error": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+      "url": "https://www.emol.com/noticias/Nacional/",
+      "method": "html",
+      "name": "Emol",
+      "count": 0
+    },
+    {
+      "source_id": "AU_FM",
+      "status": "error",
+      "error": "TimeoutError: The read operation timed out",
+      "url": "https://www.foreignminister.gov.au/rss.xml",
+      "method": "rss",
+      "name": "澳大利亚外交部长发布",
+      "count": 0
+    },
+    {
+      "source_id": "NG_PUNCH",
+      "status": "ok",
+      "http_status": 200,
+      "count": 60,
+      "url": "https://punchng.com/",
+      "method": "html",
+      "name": "Punch"
+    },
+    {
+      "source_id": "SO_HIIRAAN",
+      "status": "ok",
+      "http_status": 200,
+      "count": 13,
+      "url": "https://www.hiiraan.com/",
+      "method": "html",
+      "name": "Hiiraan Online"
+    },
+    {
+      "source_id": "DE_TAGESSCHAU",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.tagesschau.de/xml/rss2",
+      "method": "rss",
+      "name": "Tagesschau",
+      "count": 0
+    },
+    {
+      "source_id": "RO_RADIO",
+      "status": "error",
+      "error": "TimeoutError: The read operation timed out",
+      "url": "https://www.romania-actualitati.ro/stiri/",
+      "method": "html",
+      "name": "Radio Romania Actualitati",
+      "count": 0
+    },
+    {
+      "source_id": "AO_CIPRA",
+      "status": "ok",
+      "http_status": 200,
+      "count": 12,
+      "url": "https://cipra.gov.ao/noticias",
+      "method": "html",
+      "name": "CIPRA Angola"
+    },
+    {
+      "source_id": "AM_BBC_MUNDO",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+      "method": "rss",
+      "name": "BBC Mundo",
+      "count": 0
+    },
+    {
+      "source_id": "GH_GRAPHIC",
+      "status": "ok",
+      "http_status": 200,
+      "count": 53,
+      "url": "https://www.graphic.com.gh/news.html",
+      "method": "html",
+      "name": "Daily Graphic"
+    },
+    {
+      "source_id": "CL_SUBREI",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias",
+      "method": "html",
+      "name": "SUBREI",
+      "count": 0
+    },
+    {
+      "source_id": "NZ_IMMIGRATION",
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "url": "https://www.immigration.govt.nz/about-us/news-centre/",
+      "method": "html",
+      "name": "Immigration New Zealand"
+    },
+    {
+      "source_id": "NZ_BEEHIVE",
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "url": "https://www.beehive.govt.nz/releases",
+      "method": "html",
+      "name": "New Zealand Government Beehive"
+    },
+    {
+      "source_id": "AU_PM",
+      "status": "ok",
+      "http_status": 200,
+      "count": 12,
+      "url": "https://www.pm.gov.au/media",
+      "method": "html",
+      "name": "Australian Prime Minister"
+    },
+    {
+      "source_id": "MZ_PRESIDENCY",
+      "status": "ok",
+      "http_status": 200,
+      "count": 8,
+      "url": "https://presidencia.gov.mz/",
+      "method": "html",
+      "name": "Mozambique Presidency"
+    },
+    {
+      "source_id": "PAC_FFA",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.ffa.int/",
+      "method": "html",
+      "name": "Pacific Islands Forum Fisheries Agency",
+      "count": 0
+    },
+    {
+      "source_id": "SB_SIBC",
+      "status": "ok",
+      "http_status": 200,
+      "count": 44,
+      "url": "https://sibconline.com.sb/",
+      "method": "html",
+      "name": "Solomon Islands Broadcasting Corporation"
+    },
+    {
+      "source_id": "WS_OBSERVER",
+      "status": "ok",
+      "http_status": 200,
+      "count": 32,
+      "url": "https://www.samoaobserver.ws/",
+      "method": "html",
+      "name": "Samoa Observer"
+    },
+    {
+      "source_id": "US_SEC_RULES",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.sec.gov/rules-regulations",
+      "method": "html",
+      "name": "US Securities and Exchange Commission rules",
+      "count": 0
+    },
+    {
+      "source_id": "INT_IAEA",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.iaea.org/newscenter/pressreleases",
+      "method": "html",
+      "name": "International Atomic Energy Agency",
+      "count": 0
+    },
+    {
+      "source_id": "ZA_PRESIDENCY",
+      "status": "manual_pending",
+      "url": "https://www.thepresidency.gov.za/",
+      "method": "manual",
+      "name": "South African Presidency",
+      "count": 0
+    },
+    {
+      "source_id": "US_BLS",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.bls.gov/newsroom/",
+      "method": "html",
+      "name": "US Bureau of Labor Statistics newsroom",
+      "count": 0
+    },
+    {
+      "source_id": "PAC_PINA",
+      "status": "ok",
+      "http_status": 200,
+      "count": 37,
+      "url": "https://pina.com.fj/",
+      "method": "html",
+      "name": "Pacific Islands News Association / PACNEWS"
+    },
+    {
+      "source_id": "ZA_PARLIAMENT",
+      "status": "ok",
+      "http_status": 200,
+      "count": 35,
+      "url": "https://www.parliament.gov.za/press-release",
+      "method": "html",
+      "name": "Parliament of South Africa"
+    },
+    {
+      "source_id": "UA_LB",
+      "status": "ok",
+      "http_status": 200,
+      "count": 21,
+      "url": "https://en.lb.ua/",
+      "method": "html",
+      "name": "LB.ua English"
+    },
+    {
+      "source_id": "NG_NAIRAMETRICS",
+      "status": "ok",
+      "http_status": 200,
+      "count": 60,
+      "url": "https://nairametrics.com/",
+      "method": "html",
+      "name": "Nairametrics"
+    },
+    {
+      "source_id": "ID_ANTARA",
+      "status": "ok",
+      "http_status": 200,
+      "count": 46,
+      "url": "https://en.antaranews.com/",
+      "method": "html",
+      "name": "ANTARA English"
+    },
+    {
+      "source_id": "AU_ABS",
+      "status": "ok",
+      "http_status": 200,
+      "count": 20,
+      "url": "https://www.abs.gov.au/media-centre/media-releases",
+      "method": "html",
+      "name": "Australian Bureau of Statistics media centre"
+    },
+    {
+      "source_id": "INT_WORLDBANK",
+      "status": "ok",
+      "http_status": 200,
+      "count": 6,
+      "url": "https://www.worldbank.org/ext/en/news",
+      "method": "html",
+      "name": "World Bank press releases"
+    },
+    {
+      "source_id": "US_NASA",
+      "status": "ok",
+      "http_status": 200,
+      "count": 7,
+      "url": "https://www.nasa.gov/news/all-news/",
+      "method": "html",
+      "name": "NASA news releases"
+    },
+    {
+      "source_id": "FJ_FBC",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.fbcnews.com.fj/news/",
+      "method": "html",
+      "name": "Fiji Broadcasting Corporation",
+      "count": 0
+    },
+    {
+      "source_id": "TO_MATANGI",
+      "status": "error",
+      "error": "URLError: <urlopen error _ssl.c:985: The handshake operation timed out>",
+      "url": "https://matangitonga.to/",
+      "method": "html",
+      "name": "Matangi Tonga",
+      "count": 0
+    },
+    {
+      "source_id": "CD_ACP",
+      "status": "error",
+      "error": "TimeoutError: The read operation timed out",
+      "url": "https://acp.cd/",
+      "method": "html",
+      "name": "Agence Congolaise de Presse",
+      "count": 0
+    }
+  ],
+  "notice": "Initial runtime used the prior collector; ok meant candidate links returned, not guaranteed recent dated news. New collector separates freshness_unknown and challenge pages."
+}

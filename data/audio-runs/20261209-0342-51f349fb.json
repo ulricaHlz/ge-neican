@@ -1,0 +1,59 @@
+{
+  "kind": "audio_execution",
+  "checked_at": "2026-12-08T19:34:39+00:00",
+  "discovery": {
+    "visible_episodes": 15,
+    "discovered_past_72h": 6,
+    "discovered_past_24h": 2,
+    "visible_list_reaches_72h_boundary": true,
+    "ximalaya": "not_required_by_user"
+  },
+  "attempted_this_run": 1,
+  "completed_this_run": 1,
+  "failed_this_run": 0,
+  "episodes": [
+    {
+      "episode_id": "6b1804dc8b841ef58e5b2f04",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b1804dc8b841ef58e5b2f04",
+      "title": "1209|海峡危机、黑客突袭、AI变局、登月消息、迈克尔・杰克逊红夹克再创拍卖传奇",
+      "published_at": "2026-12-08T16:00:17.978Z",
+      "status": "machine_transcript_unreviewed",
+      "segment_count": 294,
+      "audio_bytes": 16182994,
+      "audio_sha256": "afa0fe158d4ded4614acf48b21bab7357be4ec10738baf4442acea35c08c48ce",
+      "audio_duration_seconds": 999.62,
+      "final_speech_end": 993.64,
+      "model": "small",
+      "transcript_sha256": "51f349fb69ff8bfac6185aec69a05b225e0128300991d5f85144c05dba2a83dd",
+      "transcript_storage": "private",
+      "fact_verification": "pending",
+      "audio_storage": "download_cache_removed_after_success"
+    }
+  ],
+  "recovered_private_transcripts": [],
+  "gpu_called": false,
+  "pending_total": 0,
+  "completed_total": 8,
+  "finished_at": "2026-12-08T19:40:25+00:00",
+  "execution_output_recovery": {
+    "stage": "console_output",
+    "error": "UnicodeEncodeError: GBK could not encode episode title character",
+    "audio_and_transcript_saved": true,
+    "recovered": true,
+    "remedy": "Reran with python -X utf8; completed transcript hash deduplicated, no additional ASR",
+    "validation_checked_at": "2026-12-08T19:41:19+00:00",
+    "validation_attempted": 0
+  },
+  "lead_handoff": {
+    "lead_count": 6,
+    "status": "durably_handed_off",
+    "batch": "data/lead-inbox/audio-20261209-0342-51f349fb.json",
+    "formal_news_published_this_run": 0
+  },
+  "storage": {
+    "free_bytes": 1744486400,
+    "low_space": false,
+    "downloaded_audio_cache_remaining": 0
+  }
+}
+

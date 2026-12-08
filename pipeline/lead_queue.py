@@ -44,7 +44,8 @@ def import_chat_messages(chat_id, messages, known_ids, now):
         # Daily editions contain numbered bold stories beneath region headings.
         # Scope each story before collecting URLs; charts inside a story stay
         # with that story, while the following region/deep-dive section does not.
-        numbered = re.split(r'(?=^\*\*\d{2}｜)', text, flags=re.M)[1:]
+        numbered = (re.split(r'(?=^\*\*\d{2}｜)', text, flags=re.M)[1:]
+                    if re.search(r'^#\s+.*(?<!非)日报', text, re.M) else [])
         if numbered:
             for chunk in numbered:
                 chunk = re.split(r'^#\s+[一二三四五六七八九十]+、', chunk, flags=re.M)[0]

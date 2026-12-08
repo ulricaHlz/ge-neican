@@ -23,3 +23,12 @@ class DailyChatSplitTests(unittest.TestCase):
         messages = [dict(type='userMessage', id='user',
                          text='**01｜用户指令**\nhttps://one.example/report')]
         self.assertEqual(import_chat_messages('source-chat', messages, [], '2026-12-08T04:30:00Z'), [])
+
+    def test_numbered_subsections_inside_single_alert_do_not_change_identity(self):
+        body = ('# 【重大突发快讯｜非日报】\n## 芯片调查\n'
+                '**01｜公司回应**\n公司声明。\n'
+                '**02｜政府回应**\n[原文](https://one.example/report)')
+        messages = [dict(type='agentMessage', id='real-alert-id', text=body)]
+        leads = import_chat_messages('source-chat', messages, [], '2026-12-08T04:30:00Z')
+        self.assertEqual(len(leads), 1)
+        self.assertEqual(leads[0]['title'], '芯片调查')

@@ -56,5 +56,29 @@
       "no_publish_reason"
     ]
   },
-  "counting": "One event may appear in multiple relevant theater filters but remains one event_id/GUID and counts only once in daily publication totals."
+  "counting": "One event may appear in multiple relevant theater filters but remains one event_id/GUID and counts only once in daily publication totals.",
+  "daily_update_goal": {
+    "timezone": "Asia/Singapore",
+    "priority": "与五洲覆盖并列的每日编辑重点",
+    "minimum_substantive_updates_per_theater": 1,
+    "minimum_is_soft": true,
+    "hard_quota": false,
+    "not_a_publication_cap": true,
+    "eligible_changes": [
+      "new_verified_event",
+      "substantive_update_to_existing_event",
+      "correction_of_published_claim"
+    ],
+    "excluded_changes": [
+      "source_check_only",
+      "candidate_collection_only",
+      "tag_only_change",
+      "timestamp_refresh",
+      "repost",
+      "history_only_enrichment",
+      "older_backfill_without_current_development"
+    ],
+    "priority_rule": "每轮优先补当天尚无实质更新的战区；一条达标后仍继续发布重要合格增量。",
+    "zero_update_rule": "当天没有可发布增量时继续换源复核，并在当日战区回执逐项记录已读来源、暂缓理由和缺口，不能以旧闻或刷新日期凑更新。"
+  }
 }

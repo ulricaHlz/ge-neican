@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T11:36:16+00:00",
+  "generated_at": "2026-12-08T11:56:39+00:00",
   "counts": {
-    "open": 13,
-    "due": 9,
-    "closed": 39
+    "open": 12,
+    "due": 10,
+    "closed": 40
   },
   "due_items": [
     {
@@ -118,19 +118,6 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
-      "lead_id": "hourly-lg-13-plants-20261208",
-      "title": "LG新能源13处复产说法",
-      "reason": "本轮尝试读取韩联社、SBS及首尔经济日报三个具体链接均失败；保留已发布10处复产记录，不把未读原文的13处说法直接改入。",
-      "last_reviewed_at": "2026-12-08T02:44:56+00:00",
-      "retry_at": "2026-12-08T06:44:56+00:00",
-      "due": true,
-      "sources": [],
-      "lead_versions": [],
-      "candidate_ids": [],
-      "audit_file": "data/editorial-runs/20261208-audio-followup-three.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
       "lead_id": "theater:20261208:yemen-strike-casualty-claims",
       "title": "也门空袭伤亡及具体打击目标的最新说法",
       "reason": "发现AFP/France24及AP线索，但具体原文直接读取失败；未以聚合摘要填充伤亡数字或独立责任认定。",
@@ -144,6 +131,52 @@
       "lead_versions": [],
       "candidate_ids": [],
       "audit_file": "data/editorial-runs/20261208-three-theater-catchup.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:65ac2bc9a7fd1401bcd68d93",
+      "title": "中国前11个月外贸数据与集成电路出口说法（待逐项核验）",
+      "reason": "人民币总量已核读发布；美元顺差和芯片分类增长等子项尚未取得可读原表或具体报道支持，暂缓这些子项。",
+      "last_reviewed_at": "2026-12-08T07:42:15+00:00",
+      "retry_at": "2026-12-08T11:42:15+00:00",
+      "due": true,
+      "sources": [
+        "https://economy.caixin.com/2026-01-14/102403577.html",
+        "https://finance.people.com.cn/n1/2026/1208/c1004-40847709.html",
+        "https://money.udn.com/money/story/5603/9926993",
+        "https://news.cnyes.com/news/id/6684130",
+        "https://www.cnfin.com/hg-lb/detail/20261208/4506006_1.html"
+      ],
+      "lead_versions": [
+        "f263f9d88aeaad24f3069f76ff47104e11eea16d0bbbcfbe352f47fd0722a34a"
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e70b4119-46f0-44b9-a90d-5abdb9046cbc:53e6d73dc34d2ff6"
+      ],
+      "audit_file": "data/editorial-runs/20261208-source-followup-news.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:9fb43be062eeb446def0323b",
+      "title": "美国：五角大楼拟定停止援乌及从欧洲撤军的命令草案，特朗普将海外军事部署与政府拨款挂钩",
+      "reason": "核心命令草案尚未核读到；AOL具体链接404，未取得可读的原始命令或所引核心报道。荷兰援助公告已另行发布，不重复算新增。",
+      "last_reviewed_at": "2026-12-08T07:42:15+00:00",
+      "retry_at": "2026-12-08T11:42:15+00:00",
+      "due": true,
+      "sources": [
+        "https://truthsocial.com/@realDonaldTrump/117746419851110130",
+        "https://www.aol.com/articles/hegseth-prepares-directive-end-ukraine-support-government-shutdown-233356000.html",
+        "https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekra%C3%AFne",
+        "https://www.straitstimes.com/world/united-states/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat",
+        "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
+      ],
+      "lead_versions": [
+        "09743a7faa5cd95ae92c4b77069058b698b14a98b83d14a258cb115c83b8766b"
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:7d7031a2-9f90-45c8-895f-15f571d2e369:0e8bda2350824887"
+      ],
+      "audit_file": "data/editorial-runs/20261208-source-followup-news.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
@@ -159,7 +192,7 @@
         "recent_new_events": 17,
         "older_backfills": 0,
         "earlier_event_dates": 16,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

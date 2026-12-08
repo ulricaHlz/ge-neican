@@ -18,7 +18,8 @@ class AIFeedIntegrity(unittest.TestCase):
         opd=byid['ai-intelligence:knowledge:opd'];grpo=byid['ai-intelligence:knowledge:grpo'];ravo=byid['https://arxiv.org/html/2612.00724']
         self.assertEqual(opd['link'],ravo['link'])
         self.assertNotEqual(opd['body'],ravo['body']);self.assertNotEqual(opd['body'],grpo['body'])
-        self.assertTrue(opd['title'].startswith('OPD：'));self.assertTrue(grpo['title'].startswith('GRPO：'))
+        self.assertTrue(opd['title'].removeprefix('【知识】').startswith('OPD：'))
+        self.assertTrue(grpo['title'].removeprefix('【知识】').startswith('GRPO：'))
     def test_existing_subscription_identity(self):
         root=E.fromstring(feed.build(self.data));ch=root.find('channel')
         self.assertEqual(ch.find('{'+feed.ATOM+'}link').get('href'),feed.SELF)

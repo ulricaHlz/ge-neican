@@ -79,6 +79,22 @@ def render_markdown(text,formulas=None):
     return ''.join(out)
 
 def article_html(record):
+    # Retain an independently authored published revision without interpreting
+    # its HTML as Markdown or silently reverting it to an older source body.
+    published=record.get('published_body')
+    if published is not None:
+        raw=published['html']
+        if not published.get('provenance') or hashlib.sha256(raw.encode()).hexdigest()!=published.get('sha256'):
+            raise ValueError('Published body hash/provenance mismatch')
+        if re.search(r'<\s*(script|iframe|object|embed|form)\b|\bon\w+\s*=|javascript\s*:',raw,re.I):
+            raise ValueError('Unsafe published body HTML')
+        document=ET.fromstring('<article>'+raw+'</article>')
+        for node in document.iter():
+            if node.tag=='a' and urlparse(node.get('href','')).scheme!='https':
+                raise ValueError('Published source links must use HTTPS')
+            if node.tag=='img' and not node.get('src','').startswith('https://raw.githubusercontent.com/ulricaHlz/ge-neican/main/assets/ai/math/'):
+                raise ValueError('Published formula images must remain in the versioned repository')
+        return raw
     pieces=['<p>'+inline(record['metadata'])+'</p>',render_markdown(record['body'],record.get('formulas')),'<h3>原始资料与核对位置</h3><ul>']
     for src in record['sources']:
         if urlparse(src['url']).scheme!='https':raise ValueError('Source must use HTTPS')

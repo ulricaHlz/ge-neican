@@ -69,9 +69,11 @@ def import_chat_messages(chat_id, messages, known_ids, now):
                 synthetic = dict(message, text='## ' + title + '\n' + body)
                 result.extend(import_chat_messages(chat_id, [synthetic], known, now))
             continue
+        breaking = re.findall(r'^#{1,3}[ \t]+【[^\n】]*快讯[^\n】]*】[ \t]*(.+)$', text, re.M)
         titles = re.findall(r'^#{1,3}\s+(.+)$', text, re.M)
         titles = [t.replace('**', '').strip() for t in titles
                   if not re.search(r'快讯|原始来源|信息来源|时间线|最新进展|核验|GitHub|交接|^一[、.]|^二[、.]', t)]
+        titles = breaking + titles
         links = sorted({canonical_url(u.rstrip('.,，。；'))
                         for u in re.findall(r'https://[^\s<>"\]\)]+', text)
                         if urlsplit(u).hostname not in {'github.com', 'chatgpt.com', 'ulricahlz.github.io'}})
@@ -101,7 +103,8 @@ def build_queue(candidates, leads, decisions, public, now):
         observations.append(dict(key=key, version=version, urls=urls, channel=channel,
                                  title=row.get('title', ''), claim=row.get('reported_claim', ''),
                                  changed_at=row.get('content_changed_at') or row.get('imported_at'),
-                                 first_seen_at=row.get('first_seen_at') or row.get('imported_at')))
+                                 first_seen_at=row.get('first_seen_at') or row.get('imported_at'),
+                                 published_at=row.get('published_at')))
     # Union exact URL overlaps only. Semantic event merges remain editorial decisions.
     groups, owner = {}, {}
     for number, obs in enumerate(observations):
@@ -168,6 +171,15 @@ def build_queue(candidates, leads, decisions, public, now):
         pending_obs = [o for o, need in zip(obs, needs) if need]
         display_obs = pending_obs or obs
         preferred = next((o for o in display_obs if o['channel'] == 'chat'), display_obs[0])
+        # Selection hints only: no importance hint approves or verifies a claim.
+        times = [aware(o[k]) for o in display_obs for k in ('changed_at', 'published_at') if o.get(k)]
+        first_seen = [aware(o['first_seen_at']) for o in obs if o.get('first_seen_at')]
+        title = preferred['title']
+        correction = bool(re.search(r'更正|撤回|辟谣|\bcorrection\b|\bretract', title, re.I))
+        material = bool(re.search(r'空袭|遇袭|袭击|撤离|停火|制裁|紧急|复产|加息|降息|'
+                                  r'\bairstrikes?\b|\battack\b|\bevacu|\bceasefire\b|\bsanctions?\b', title, re.I)
+                        or '重大突发快讯' in preferred['claim'][:100])
+        priority = 3 if correction else 2 if material or related else 1 if preferred['channel'] == 'chat' else 0
         entries.append(dict(lead_id='lead:' + digest(urls[0])[:24], title=preferred['title'],
                             urls=urls, reported_claim=preferred['claim'][:2000],
                             versions=sorted(o['version'] for o in obs),
@@ -177,17 +189,41 @@ def build_queue(candidates, leads, decisions, public, now):
                             candidate_ids=sorted({o['key'] for o in obs}),
                             channels=sorted({o['channel'] for o in obs}), status=status,
                             reason=reason, retry_at=retry, related_event_ids=related,
-                            verification='pending'))
-    entries.sort(key=lambda e: (e['status'] not in ACTIONABLE, 'chat' not in e['channels'], e['lead_id']))
+                            verification='pending', priority_hint=priority,
+                            priority_reason=('correction_hint' if correction else 'material_development_hint' if material
+                                             else 'existing_event_followup' if related else 'chat_lead' if priority else 'routine'),
+                            latest_observed_at=max(times).isoformat() if times else None,
+                            first_seen_at=min(first_seen).isoformat() if first_seen else None))
+    entries.sort(key=priority_key)
     counts = {s: sum(e['status'] == s for e in entries) for s in sorted({e['status'] for e in entries})}
     return dict(schema_version=1, generated_at=now, counts=counts, entries=entries,
                 notice='URL/version deduplication only. Related event IDs are hints, never approval.')
 
 
+def priority_key(entry):
+    at = entry.get('latest_observed_at')
+    stamp = aware(at).timestamp() if at else 0
+    return (entry['status'] not in ACTIONABLE, -entry.get('priority_hint', 0), -stamp, entry['lead_id'])
+
+
 def short_summary(queue, limit=20):
     actionable = [e for e in queue['entries'] if e['status'] in ACTIONABLE]
+    actionable.sort(key=priority_key)
+    reserve = max(1, limit // 3) if limit > 1 and len(actionable) > limit else 0
+    priority_items = actionable[:limit - reserve]
+    remaining = actionable[limit - reserve:]
+    # A fixed four-hour slot avoids refresh-driven churn. For an unchanged
+    # backlog every remaining item appears within ceil(pool/reserve) slots.
+    remaining.sort(key=lambda e: (e.get('first_seen_at') or '', e['lead_id']))
+    cycle = int(aware(queue['generated_at']).timestamp() // (4 * 3600))
+    start = (cycle * reserve) % len(remaining) if remaining else 0
+    rotated = (remaining[start:] + remaining[:start])[:reserve]
     return dict(schema_version=1, generated_at=queue['generated_at'], counts=queue['counts'],
-                items=actionable[:limit], remaining_actionable=max(0, len(actionable) - limit))
+                items=priority_items + rotated, remaining_actionable=max(0, len(actionable) - limit),
+                priority_item_ids=[e['lead_id'] for e in priority_items],
+                backlog_rotation_ids=[e['lead_id'] for e in rotated],
+                selection_policy='Important/correction hints and newest observations first; one third reserved for four-hour backlog rotation. Selection is not review or approval.',
+                rotation_cycle=cycle)
 
 
 def repository_inputs(root):

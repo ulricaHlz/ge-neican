@@ -1,0 +1,309 @@
+{
+  "checked_at": "2026-12-08T07:35:46+00:00",
+  "scope": "Public endpoint and advertised-feed probes; no factual verification",
+  "initial": [
+    {
+      "id": "RTHK",
+      "url": "https://rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "id": "PINA",
+      "url": "https://pina.com.fj/",
+      "final_url": "https://pina.com.fj/",
+      "status": 200,
+      "bytes": 366773,
+      "content_type": "text/html; charset=UTF-8",
+      "feeds": [
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "PINA » Feed",
+          "href": "https://pina.com.fj/feed/"
+        },
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "PINA » Comments Feed",
+          "href": "https://pina.com.fj/comments/feed/"
+        },
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "PINA » Home Comments Feed",
+          "href": "https://pina.com.fj/home/feed/"
+        }
+      ]
+    },
+    {
+      "id": "FBC",
+      "url": "https://www.fbcnews.com.fj/news/",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "id": "GRAPHIC",
+      "url": "https://www.graphic.com.gh/news.html",
+      "final_url": "https://www.graphic.com.gh/news.html",
+      "status": 200,
+      "bytes": 230416,
+      "content_type": "text/html; charset=utf-8",
+      "feeds": [
+        {
+          "href": "/news.feed?type=rss",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Ghana News Today : Top Ghana News Headlines  - Daily Graphic - Graphic Online"
+        },
+        {
+          "href": "/news.feed?type=atom",
+          "rel": "alternate",
+          "type": "application/atom+xml",
+          "title": "Ghana News Today : Top Ghana News Headlines  - Daily Graphic - Graphic Online"
+        }
+      ]
+    },
+    {
+      "id": "CN_FINANCE",
+      "url": "https://finance.people.com.cn/",
+      "final_url": "https://finance.people.com.cn/",
+      "status": 200,
+      "bytes": 91975,
+      "content_type": "text/html",
+      "feeds": []
+    },
+    {
+      "id": "CNFIN",
+      "url": "https://www.cnfin.com/",
+      "final_url": "https://www.cnfin.com/",
+      "status": 200,
+      "bytes": 195664,
+      "content_type": "text/html; charset=utf-8",
+      "feeds": []
+    },
+    {
+      "id": "CN_TRADE",
+      "url": "https://finance.people.com.cn/n1/2026/1208/c1004-40847709.html",
+      "final_url": "https://finance.people.com.cn/n1/2026/1208/c1004-40847709.html",
+      "status": 200,
+      "bytes": 42052,
+      "content_type": "text/html",
+      "feeds": []
+    },
+    {
+      "id": "CN_TRADE_DETAIL",
+      "url": "https://www.cnfin.com/hg-lb/detail/20261208/4506006_1.html",
+      "final_url": "https://www.cnfin.com/hg-lb/detail/20261208/4506006_1.html",
+      "status": 200,
+      "bytes": 54894,
+      "content_type": "text/html; charset=utf-8",
+      "feeds": []
+    },
+    {
+      "id": "AOL_SHUTDOWN",
+      "url": "https://www.aol.com/articles/hegseth-prepares-directive-end-ukraine-support-government-shutdown-233356000.html",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    }
+  ],
+  "undated_indexes": [
+    {
+      "id": "YNET_INDEX",
+      "url": "https://www.ynetnews.com/",
+      "final_url": "https://www.ynetnews.com/category/3083",
+      "status": 200,
+      "bytes": 532264,
+      "content_type": "text/html; charset=utf-8",
+      "feeds": []
+    },
+    {
+      "id": "PK_DAWN",
+      "url": "https://www.dawn.com/latest-news",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "BD_STAR",
+      "url": "https://www.thedailystar.net/news",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "RO_RADIO",
+      "url": "https://www.romania-actualitati.ro/stiri/",
+      "error": "URLError: <urlopen error _ssl.c:985: The handshake operation timed out>"
+    },
+    {
+      "id": "ES_EP",
+      "url": "https://www.europapress.es/internacional/",
+      "final_url": "https://www.europapress.es/internacional/",
+      "status": 200,
+      "bytes": 235621,
+      "content_type": "text/html",
+      "feeds": []
+    },
+    {
+      "id": "NG_PUNCH",
+      "url": "https://punchng.com/",
+      "final_url": "https://punchng.com/",
+      "status": 200,
+      "bytes": 316644,
+      "content_type": "text/html; charset=UTF-8",
+      "feeds": [
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Punch Newspapers » Feed",
+          "href": "https://punchng.com/feed/"
+        },
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Punch Newspapers » Comments Feed",
+          "href": "https://punchng.com/comments/feed/"
+        }
+      ]
+    },
+    {
+      "id": "SO_HIIRAAN",
+      "url": "https://www.hiiraan.com/",
+      "final_url": "https://www.hiiraan.com/",
+      "status": 200,
+      "bytes": 112927,
+      "content_type": "text/html; charset=UTF-8",
+      "feeds": [
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Somali news RSS feed",
+          "href": "https://hiiraan.com/news.xml"
+        }
+      ]
+    },
+    {
+      "id": "CD_ACP",
+      "url": "https://acp.cd/",
+      "error": "URLError: <urlopen error _ssl.c:985: The handshake operation timed out>"
+    },
+    {
+      "id": "MZ_PRESIDENCY",
+      "url": "https://presidencia.gov.mz/",
+      "final_url": "https://presidencia.gov.mz/",
+      "status": 200,
+      "bytes": 93271,
+      "content_type": "text/html; charset=UTF-8",
+      "feeds": [
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Presidencia da Republica de Mocambique » Feed",
+          "href": "https://presidencia.gov.mz/?feed=rss2"
+        },
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Presidencia da Republica de Mocambique » Feed de comentários",
+          "href": "https://presidencia.gov.mz/?feed=comments-rss2"
+        }
+      ]
+    },
+    {
+      "id": "AO_CIPRA",
+      "url": "https://cipra.gov.ao/noticias",
+      "final_url": "https://cipra.gov.ao/noticias",
+      "status": 200,
+      "bytes": 35480,
+      "content_type": "text/html; charset=UTF-8",
+      "feeds": []
+    },
+    {
+      "id": "SB_SIBC",
+      "url": "https://sibconline.com.sb/",
+      "final_url": "https://sibconline.com.sb/",
+      "status": 200,
+      "bytes": 218462,
+      "content_type": "text/html; charset=utf-8",
+      "feeds": [
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "SIBC News",
+          "href": "/feed/"
+        }
+      ]
+    },
+    {
+      "id": "PAC_FFA",
+      "url": "https://www.ffa.int/",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "WS_OBSERVER",
+      "url": "https://www.samoaobserver.ws/",
+      "final_url": "https://www.samoaobserver.ws/",
+      "status": 200,
+      "bytes": 125838,
+      "content_type": "text/html; charset=utf-8",
+      "feeds": []
+    },
+    {
+      "id": "TO_MATANGI",
+      "url": "https://matangitonga.to/",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "id": "ZA_PARLIAMENT",
+      "url": "https://www.parliament.gov.za/press-release",
+      "final_url": "https://www.parliament.gov.za/press-release",
+      "status": 200,
+      "bytes": 63262,
+      "content_type": "text/html; charset=UTF-8",
+      "feeds": []
+    },
+    {
+      "id": "ID_ANTARA",
+      "url": "https://en.antaranews.com/",
+      "final_url": "https://en.antaranews.com/",
+      "status": 200,
+      "bytes": 117406,
+      "content_type": "text/html; charset=UTF-8",
+      "feeds": []
+    },
+    {
+      "id": "UA_LB",
+      "url": "https://en.lb.ua/",
+      "final_url": "https://en.lb.ua/",
+      "status": 200,
+      "bytes": 27218,
+      "content_type": "text/html; charset=UTF-8",
+      "feeds": [
+        {
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "LB.ua RSS",
+          "href": "https://lb.ua/export/rss.xml"
+        }
+      ]
+    },
+    {
+      "id": "NG_NAIRAMETRICS",
+      "url": "https://nairametrics.com/",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "id": "AU_ABS",
+      "url": "https://www.abs.gov.au/media-centre/media-releases",
+      "final_url": "https://www.abs.gov.au/media-centre/media-releases",
+      "status": 200,
+      "bytes": 92995,
+      "content_type": "text/html; charset=utf-8",
+      "feeds": []
+    },
+    {
+      "id": "INT_WORLDBANK",
+      "url": "https://www.worldbank.org/ext/en/news",
+      "final_url": "https://www.worldbank.org/ext/en/news",
+      "status": 200,
+      "bytes": 42977,
+      "content_type": "text/html; charset=utf-8",
+      "feeds": []
+    }
+  ],
+  "pina_feed_note": "Advertised /feed/ returned a single No Feed Access stub, rejected after content inspection; dated HTML cards retained."
+}

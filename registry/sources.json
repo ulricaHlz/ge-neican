@@ -345,10 +345,22 @@
       "en"
     ],
     "name": "香港电台英文新闻",
-    "url": "https://news.rthk.hk/rthk/en/rss.htm",
+    "url": "https://rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
     "type": "public_media",
     "method": "rss",
-    "status": "pending_validation"
+    "status": "pending_validation",
+    "previous_collection_url": "https://news.rthk.hk/rthk/en/rss.htm",
+    "last_discovery_check": {
+      "source_id": "AS_HK",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
+      "method": "rss",
+      "signature": "18d9055876176ff1c9adf2fa7a3db18c756406a471c0bdbd4d91f4fb5506f12f",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    }
   },
   {
     "id": "AS_THAI",
@@ -585,7 +597,26 @@
     "method": "html",
     "status": "active",
     "monitor_lane": "routine",
-    "link_pattern": "/noticia-[^?]+\\.html"
+    "link_pattern": "/noticia-[^?]+\\.html",
+    "card_class": "portada-list__item",
+    "last_discovery_check": {
+      "source_id": "ES_EP",
+      "status": "ok",
+      "http_status": 200,
+      "count": 20,
+      "dated_count": 20,
+      "recent_count": 20,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-08T01:59:58+00:00",
+      "latest_source_date": null,
+      "url": "https://www.europapress.es/internacional/",
+      "method": "html",
+      "signature": "1be18bdeb55e1baf5ceb42429291561bf2c21f34e072ff81d4c975e48fcbfcd5",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    }
   },
   {
     "id": "PE_PERUANO",
@@ -664,12 +695,23 @@
       "en"
     ],
     "name": "Punch",
-    "url": "https://punchng.com/",
+    "url": "https://punchng.com/feed/",
     "type": "media",
-    "method": "html",
+    "method": "rss",
     "status": "pending_validation",
     "monitor_lane": "routine",
-    "link_pattern": "/[a-z0-9]+(?:-[a-z0-9]+){3,}/?$"
+    "previous_collection_url": "https://punchng.com/",
+    "last_discovery_check": {
+      "source_id": "NG_PUNCH",
+      "status": "error",
+      "error": "TimeoutError: The read operation timed out",
+      "url": "https://punchng.com/feed/",
+      "method": "rss",
+      "signature": "590edf9531a11141e6e9e7c73b4c727a19d77a5e46a4b858f83ad998009e0286",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    }
   },
   {
     "id": "SO_HIIRAAN",
@@ -681,12 +723,30 @@
       "en"
     ],
     "name": "Hiiraan Online",
-    "url": "https://www.hiiraan.com/",
+    "url": "https://hiiraan.com/news.xml",
     "type": "media",
-    "method": "html",
+    "method": "rss",
     "status": "active",
     "monitor_lane": "routine",
-    "link_pattern": "/news4/\\d{4}/"
+    "previous_collection_url": "https://www.hiiraan.com/",
+    "last_discovery_check": {
+      "source_id": "SO_HIIRAAN",
+      "status": "ok",
+      "http_status": 200,
+      "count": 20,
+      "dated_count": 20,
+      "recent_count": 20,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-07T13:44:22+00:00",
+      "latest_source_date": null,
+      "url": "https://hiiraan.com/news.xml",
+      "method": "rss",
+      "signature": "f99313c28979dc447425f99c6bb39ce05e0ba9f1721f3beec31b5afed0b13495",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    }
   },
   {
     "id": "CD_ACP",
@@ -715,12 +775,30 @@
       "pt"
     ],
     "name": "Mozambique Presidency",
-    "url": "https://presidencia.gov.mz/",
+    "url": "https://presidencia.gov.mz/?feed=rss2",
     "type": "government",
-    "method": "html",
+    "method": "rss",
     "status": "active",
     "monitor_lane": "routine",
-    "link_pattern": "\\?p=\\d+"
+    "previous_collection_url": "https://presidencia.gov.mz/",
+    "last_discovery_check": {
+      "source_id": "MZ_PRESIDENCY",
+      "status": "ok",
+      "http_status": 200,
+      "count": 10,
+      "dated_count": 10,
+      "recent_count": 8,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-07T13:03:49+00:00",
+      "latest_source_date": null,
+      "url": "https://presidencia.gov.mz/?feed=rss2",
+      "method": "rss",
+      "signature": "6296af1313b7366da14bf6d183e7147f19c88a79b8e9b858c4a32966ef76738e",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    }
   },
   {
     "id": "AO_CIPRA",
@@ -749,12 +827,36 @@
       "en"
     ],
     "name": "Daily Graphic",
-    "url": "https://www.graphic.com.gh/news.html",
+    "url": "https://www.graphic.com.gh/news.feed?type=rss",
     "type": "state_media",
-    "method": "html",
-    "status": "pending_validation",
+    "method": "rss",
+    "status": "active",
     "monitor_lane": "routine",
-    "link_pattern": "/news/[^?]+\\.html"
+    "previous_collection_url": "https://www.graphic.com.gh/news.html",
+    "link_pattern": "/news/[^?]+\\.html",
+    "card_tag": "tr",
+    "card_date_pattern": "\\b\\d{2}-\\d{2}-\\d{2}\\b",
+    "card_date_format": "%d-%m-%y",
+    "rss_probe_note": "Second local check retrieved 25 dated reports successfully; HTML table also parsed 50 day-only rows.",
+    "fallback_reference_url": "https://www.graphic.com.gh/news.html",
+    "last_discovery_check": {
+      "source_id": "GH_GRAPHIC",
+      "status": "ok",
+      "http_status": 200,
+      "count": 25,
+      "dated_count": 25,
+      "recent_count": 25,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-08T07:19:25+00:00",
+      "latest_source_date": null,
+      "url": "https://www.graphic.com.gh/news.feed?type=rss",
+      "method": "rss",
+      "signature": "ef4aa8c437797bec52e869e1c907799fab6c5948831c91d92bbffcbfeec97d0a",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    }
   },
   {
     "id": "FJ_FBC",
@@ -834,12 +936,23 @@
       "en"
     ],
     "name": "Solomon Islands Broadcasting Corporation",
-    "url": "https://sibconline.com.sb/",
+    "url": "https://sibconline.com.sb/feed/",
     "type": "public_media",
-    "method": "html",
-    "status": "active",
+    "method": "rss",
+    "status": "pending_validation",
     "monitor_lane": "routine",
-    "link_pattern": "/[a-z0-9]+(?:-[a-z0-9]+){3,}/?$"
+    "previous_collection_url": "https://sibconline.com.sb/",
+    "last_discovery_check": {
+      "source_id": "SB_SIBC",
+      "status": "error",
+      "error": "TimeoutError: The read operation timed out",
+      "url": "https://sibconline.com.sb/feed/",
+      "method": "rss",
+      "signature": "f8260d2bd18257df6589695a8b6035e8a1624e58d90a361e574c142fffdd949d",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    }
   },
   {
     "id": "PAC_FFA",
@@ -1032,12 +1145,26 @@
       "scope": "source entry point only; prior chat claims and read logs are not verification"
     },
     "last_discovery_check": {
-      "status": "ok",
+      "source_id": "ZA_PARLIAMENT",
+      "status": "dated_index",
       "http_status": 200,
       "count": 35,
-      "checked_at": "2026-12-07T14:25:42+00:00",
-      "scope": "index candidate extraction only; no article or factual verification"
-    }
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 5,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": "2026-12-07",
+      "url": "https://www.parliament.gov.za/press-release",
+      "method": "html",
+      "signature": "0d5769d61aa5bf58d3e0f8552c8213bf498ffdb7d037914dd77b6f07f3748a7e",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    },
+    "card_tag": "tr",
+    "card_date_pattern": "\\b\\d{1,2} [A-Z][a-z]{2} \\d{4}\\b",
+    "card_date_format": "%d %b %Y"
   },
   {
     "id": "PAC_PINA",
@@ -1054,7 +1181,6 @@
     "method": "html",
     "status": "active",
     "monitor_lane": "routine",
-    "link_pattern": "/\\d{4}/\\d{2}/\\d{2}/[^/?]+/",
     "discovery_provenance": {
       "kind": "workflow_source_comparison",
       "origin_chat": "01a237f4-9a51-7100-b306-b4d28c8b8469",
@@ -1167,12 +1293,27 @@
       "Read More"
     ],
     "last_discovery_check": {
+      "source_id": "PAC_PINA",
       "status": "ok",
       "http_status": 200,
-      "count": 37,
-      "checked_at": "2026-12-07T14:25:42+00:00",
-      "scope": "index candidate extraction only; no article or factual verification"
-    }
+      "count": 32,
+      "dated_count": 32,
+      "recent_count": 8,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-07T19:58:45+00:00",
+      "latest_source_date": null,
+      "url": "https://pina.com.fj/",
+      "method": "html",
+      "signature": "eed3baae7609a2ab31e265f01856de82854d1cd2fae45b67a9b73cc9b25339b1",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    },
+    "previous_collection_url": "https://pina.com.fj/",
+    "link_pattern": "/\\d{4}/\\d{2}/\\d{2}/[^/?]+/",
+    "card_class": "td_module_wrap",
+    "rss_probe_note": "Advertised /feed/ returned a No Feed Access item; retain actual dated HTML news cards instead."
   },
   {
     "id": "ID_ANTARA",
@@ -1275,7 +1416,7 @@
     "url": "https://www.abs.gov.au/media-centre/media-releases",
     "type": "government",
     "method": "html",
-    "status": "active",
+    "status": "pending_validation",
     "monitor_lane": "routine",
     "link_pattern": "/media-centre/media-releases/[^/?]+",
     "discovery_provenance": {
@@ -1285,12 +1426,24 @@
       "scope": "source entry point only; prior chat claims and read logs are not verification"
     },
     "last_discovery_check": {
-      "status": "ok",
+      "source_id": "AU_ABS",
+      "status": "stale",
       "http_status": 200,
       "count": 20,
-      "checked_at": "2026-12-07T14:24:08+00:00",
-      "scope": "index candidate extraction only; no article or factual verification"
-    }
+      "dated_count": 20,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-04T00:30:00+00:00",
+      "latest_source_date": null,
+      "url": "https://www.abs.gov.au/media-centre/media-releases",
+      "method": "html",
+      "signature": "2c37ba5d68826da4e8186a7c81161b6604d9277b18da736c191d5c9922a9c129",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    },
+    "card_class": "views-row"
   },
   {
     "id": "INT_WORLDBANK",
@@ -1525,6 +1678,80 @@
       "checked_at": "2026-12-08T06:58:32+00:00",
       "environment": "local Windows system TLS; cloud run must verify separately",
       "scope": "index and dated candidate extraction only; no factual approval"
+    }
+  },
+  {
+    "id": "CN_PEOPLE_FINANCE",
+    "region": "亚洲",
+    "countries": [
+      "CN"
+    ],
+    "languages": [
+      "zh"
+    ],
+    "name": "人民网经济科技",
+    "url": "https://finance.people.com.cn/",
+    "type": "state_media",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/n1/\\d{4}/\\d{4}/c\\d+-\\d+\\.html$",
+    "url_date_pattern": "/n1/(\\d{4}/\\d{4})/",
+    "url_date_format": "%Y/%m%d",
+    "last_discovery_check": {
+      "source_id": "CN_PEOPLE_FINANCE",
+      "status": "dated_index",
+      "http_status": 200,
+      "count": 48,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 32,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": "2026-12-08",
+      "url": "https://finance.people.com.cn/",
+      "method": "html",
+      "signature": "78e03bfcdecbac2b9c8be5720ad3a10d128e9dd48b1b76506efedb7668745369",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
+    }
+  },
+  {
+    "id": "CN_CNFIN",
+    "region": "亚洲",
+    "countries": [
+      "CN"
+    ],
+    "languages": [
+      "zh"
+    ],
+    "name": "新华财经",
+    "url": "https://www.cnfin.com/",
+    "type": "state_media",
+    "method": "html",
+    "status": "active",
+    "monitor_lane": "routine",
+    "link_pattern": "/(?:hg-lb|yw-lb|zcdt-lb)/detail/\\d{8}/\\d+_\\d+\\.html$",
+    "url_date_pattern": "/detail/(\\d{8})/",
+    "url_date_format": "%Y%m%d",
+    "last_discovery_check": {
+      "source_id": "CN_CNFIN",
+      "status": "dated_index",
+      "http_status": 200,
+      "count": 10,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 10,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": "2026-12-08",
+      "url": "https://www.cnfin.com/",
+      "method": "html",
+      "signature": "8ea0b27001020ff8e8583be497ec772ee5c8c9dffa846cf4c6676e2762ee181e",
+      "checked_at": "2026-12-08T07:34:12+00:00",
+      "environment": "local Windows system TLS",
+      "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
     }
   }
 ]

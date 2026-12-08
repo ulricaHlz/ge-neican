@@ -6,6 +6,33 @@ from pipeline.news_monitor import canonical_url, parse_feed, parse_index, merge_
 
 
 class MonitorTests(unittest.TestCase):
+    def test_valid_rss_denial_stub_is_not_a_current_news_source(self):
+        response=MagicMock();response.status=200;response.read1.side_effect=[b'<rss><channel><item><title>No Feed Access</title><link>https://example.com/2026/12/08/</link><pubDate>Tue, 08 Dec 2026 07:00:00 GMT</pubDate></item></channel></rss>',b''];response.__enter__.return_value=response
+        with patch('pipeline.news_monitor.urlopen',return_value=response):
+            result=collect_source({'id':'T','url':'https://example.com/feed/','region':'大洋洲','method':'rss'})
+        self.assertEqual(result['status'],'blocked')
+        self.assertEqual(result['count'],0)
+
+    def test_configured_url_date_preserves_calendar_precision_only(self):
+        source={'id':'CN','url':'https://example.com/','region':'亚洲','link_pattern':r'/n1/2026/','url_date_pattern':r'/n1/(\d{4}/\d{4})/', 'url_date_format':'%Y/%m%d'}
+        rows=parse_index(b'<a href="/n1/2026/1208/report.html">Trade</a><a href="/n1/2026/0231/bad.html">Bad date</a>',source)
+        self.assertEqual(rows[0]['source_date'],'2026-12-08')
+        self.assertEqual(rows[0]['date_basis'],'url_path')
+        self.assertIsNone(rows[0]['published_at'])
+        self.assertNotIn('source_date',rows[1])
+
+    def test_numeric_card_date_is_scoped_and_does_not_invent_a_timezone(self):
+        source={'id':'GH','url':'https://example.com/','region':'非洲','link_pattern':r'/news/', 'card_tag':'tr','card_date_pattern':r'\b\d{2}-\d{2}-\d{2}\b', 'card_date_format':'%d-%m-%y'}
+        row=parse_index(b'<table><tr><td><a href="/news/report">Report</a></td><td>07-12-26</td></tr></table>',source)[0]
+        self.assertEqual(row['source_date'],'2026-12-07')
+        self.assertIsNone(row['published_at'])
+
+    def test_date_only_datetime_keeps_the_reported_day(self):
+        source={'id':'X','url':'https://example.com/','region':'欧洲','link_pattern':r'/news/','card_tag':'article'}
+        row=parse_index(b'<article><time datetime="2026-12-08"></time><a href="/news/report">Report</a></article>',source)[0]
+        self.assertEqual(row['source_date'],'2026-12-08')
+        self.assertIsNone(row['published_at'])
+
     def test_stream_budget_stops_a_response_that_keeps_sending_small_chunks(self):
         response=MagicMock();response.status=200;response.read1.return_value=b'x';response.__enter__.return_value=response
         with patch('pipeline.news_monitor.urlopen',return_value=response), patch('pipeline.news_monitor.time.monotonic',side_effect=[0,0,30]):

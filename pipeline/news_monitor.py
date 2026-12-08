@@ -46,10 +46,18 @@ def candidate(source, title, url, published=None):
     url = canonical_url(urljoin(source['url'], url))
     if urlsplit(url).scheme != 'https' or not clean(title):
         return None
-    return {'candidate_id': sha256(url.encode()).hexdigest(), 'url': url, 'title': clean(title),
-            'source_id': source['id'], 'source_name': source.get('name', source['id']),
-            'channel_region': source['region'], 'published_at': stamp(published),
-            'verification': 'pending'}
+    row = {'candidate_id': sha256(url.encode()).hexdigest(), 'url': url, 'title': clean(title),
+           'source_id': source['id'], 'source_name': source.get('name', source['id']),
+           'channel_region': source['region'], 'published_at': stamp(published), 'verification': 'pending'}
+    if not row['published_at'] and source.get('url_date_pattern') and source.get('url_date_format'):
+        match = re.search(source['url_date_pattern'], urlsplit(url).path)
+        if match:
+            try:
+                row.update(source_date=datetime.strptime(match.group(1), source['url_date_format']).date().isoformat(),
+                           date_precision='day', date_basis='url_path')
+            except (ValueError, IndexError):
+                pass
+    return row
 
 
 def parse_feed(raw, source):
@@ -160,8 +168,13 @@ def parse_index(raw, source):
         explicit = re.search(r'<time\b[^>]*\bdatetime=["\']([^"\']+)', card, re.I)
         published = stamp(explicit.group(1)) if explicit else None
         day = None
-        if not published and source.get('card_date_format'):
-            date_text = re.search(r'[A-Z][a-z]+ \d{1,2}, \d{4}', clean(card))
+        if explicit and not published:
+            try:
+                day = datetime.strptime(explicit.group(1)[:10], '%Y-%m-%d').date().isoformat()
+            except ValueError:
+                pass
+        if not published and not day and source.get('card_date_format'):
+            date_text = re.search(source.get('card_date_pattern', r'[A-Z][a-z]+ \d{1,2}, \d{4}'), clean(card))
             if date_text:
                 try:
                     day = datetime.strptime(date_text.group(), source['card_date_format']).date().isoformat()
@@ -169,8 +182,11 @@ def parse_index(raw, source):
                     pass
         for row in parser.rows:
             row['published_at'] = published
-            if day:
-                row.update(source_date=day, date_precision='day')
+            if published:
+                for key in ('source_date', 'date_precision', 'date_basis'):
+                    row.pop(key, None)
+            elif day:
+                row.update(source_date=day, date_precision='day', date_basis='card_text')
         rows.extend(parser.rows)
     return rows
 
@@ -224,6 +240,9 @@ def collect_source(source):
             return {'source_id': source['id'], 'status': 'blocked', 'http_status': code,
                     'error': 'HTTP 200 challenge page; no news was collected', 'count': 0, 'items': []}
         rows = parse_index(raw, source) if source['method'] == 'html' else parse_feed(raw, source)
+        if len(rows) == 1 and rows[0]['title'].strip().casefold() in {'no feed access', 'feed disabled', 'rss feed is disabled'}:
+            return {'source_id': source['id'], 'status': 'blocked', 'http_status': code,
+                    'count': 0, 'error': 'RSS contains an access-denial stub, not news', 'items': []}
         rows = list({r['candidate_id']: r for r in rows}.values())[:60]
         cutoff = datetime.now(timezone.utc) - timedelta(hours=72)
         instant = datetime.now(timezone.utc)
@@ -265,10 +284,13 @@ def main():
     previous_health = json.loads(health_file.read_text('utf-8')).get('sources', {}) if health_file.exists() else {}
     def attempt(source):
         old = previous_health.get(source['id'], {})
-        if not args.force_check and not should_check(old, now):
+        signature = sha256(json.dumps({k: source.get(k) for k in
+            ('url', 'method', 'link_pattern', 'card_tag', 'card_class', 'card_date_format',
+             'card_date_pattern', 'url_date_pattern', 'url_date_format', 'exclude_titles')}, sort_keys=True).encode()).hexdigest()
+        if not args.force_check and not should_check(old, now, signature=signature):
             return dict(source_id=source['id'], status='backoff', retry_after=old['retry_after'], items=[])
         result = collect_source(source)
-        result.update(url=source['url'], method=source['method'])
+        result.update(url=source['url'], method=source['method'], signature=signature)
         return result
     with ThreadPoolExecutor(max_workers=5) as pool:
         health = list(pool.map(attempt, sources))

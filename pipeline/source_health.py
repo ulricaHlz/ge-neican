@@ -15,7 +15,9 @@ def at(value):
     return result
 
 
-def should_check(row, now):
+def should_check(row, now, signature=None):
+    if signature and row.get('signature') != signature:
+        return True
     return not row.get('retry_after') or at(row['retry_after']) <= at(now)
 
 
@@ -29,12 +31,13 @@ def merge_health(previous, reports):
             if observation['status'] == 'backoff' or ((old.get('last_observed_at') or old.get('last_attempt_at')) and at(old.get('last_observed_at') or old['last_attempt_at']) >= at(checked)):
                 continue
             failed = observation['status'] in FAILURES
-            consecutive = old.get('consecutive_failures', 0) + 1 if failed else 0
+            changed = observation.get('signature') and observation['signature'] != old.get('signature')
+            consecutive = (0 if changed else old.get('consecutive_failures', 0)) + 1 if failed else 0
             row = {k: v for k, v in observation.items() if k != 'items'}
             row.update(environment=report.get('environment', 'unspecified'), last_observed_at=checked, last_attempt_at=(old.get('last_attempt_at') if observation['status'] == 'manual_pending' else checked), consecutive_failures=consecutive)
             if observation['status'] in {'ok', 'dated_index'}:
                 row['last_current_at'] = checked
-            elif old.get('last_current_at'):
+            elif not changed and old.get('last_current_at'):
                 row['last_current_at'] = old['last_current_at']
             if failed and consecutive >= 3:
                 row['retry_after'] = (at(checked) + timedelta(hours=min(24, 8 * 2**min(consecutive-3, 2)))).isoformat(timespec='seconds')

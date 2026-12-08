@@ -3,6 +3,14 @@ from pipeline.source_health import merge_health, should_check
 
 
 class SourceHealthTests(unittest.TestCase):
+    def test_repaired_endpoint_does_not_inherit_old_backoff_or_failure_count(self):
+        row={'signature':'old','retry_after':'2026-12-09T00:00:00Z'}
+        self.assertTrue(should_check(row,'2026-12-08T10:00:00Z',signature='fixed'))
+        self.assertFalse(should_check(row,'2026-12-08T10:00:00Z',signature='old'))
+        state=merge_health({'sources':{'X':dict(row,last_attempt_at='2026-12-08T08:00:00Z',status='error',consecutive_failures=4)}},[dict(checked_at='2026-12-08T10:00:00Z',health=[dict(source_id='X',signature='fixed',status='error')])])
+        self.assertEqual(state['sources']['X']['consecutive_failures'],1)
+        self.assertNotIn('retry_after',state['sources']['X'])
+
     def test_repeated_failed_attempts_back_off_but_skips_do_not_fake_new_reads(self):
         state = {}
         for hour in (0, 4, 8):

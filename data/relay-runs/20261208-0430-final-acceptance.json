@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "run_id": "relay-20261208-0430-final-acceptance",
+  "finished_at": "2026-12-08T04:56:51+00:00",
+  "previous_run": "data/relay-runs/20261208-0430-acceptance.json",
+  "news_added": 6,
+  "remaining_editorial_holds": 19,
+  "remaining_due": 17,
+  "new_unverified_chat_leads": 50,
+  "known_gambia_duplicate_still_unmerged": true,
+  "effective_recent_daily_coverage": {
+    "亚洲": 6,
+    "欧洲": 5,
+    "美洲": 5,
+    "非洲": 4,
+    "大洋洲": 5
+  },
+  "code_fixes": {
+    "daily_relay": {
+      "commit": "002cbdf1d6458dde13a47f02600c331c8cf97162",
+      "actual_original_export_reimported": 0,
+      "non_daily_alerts_preserved": true
+    },
+    "canadian_official_sources": true
+  },
+  "deployment": {
+    "revision": "96c235e60fa26cc931c23b649f8147276bd6bd02",
+    "pages_run": 47990247778,
+    "pages_job": 147220489481,
+    "status": "success",
+    "live_release_and_four_rss_acceptance": "success",
+    "local_tests": 124,
+    "concurrent_ai_recovery": {
+      "source_commit": "79d9d5793a2a2f3d0d5ffa0c05d97e86f63b6e54",
+      "publication_items_preserved": 37,
+      "title_categories_synced": 30,
+      "extension_items_preserved": 7,
+      "authored_body_preserved": 1,
+      "stable_guid_link_pubdate_unchanged": true,
+      "serialization_only_changes": "Category element order normalized; bare ampersand in K&K escaped without changing displayed text.",
+      "new_fact_verification_claimed": false
+    }
+  },
+  "original_hourly_task_modified": false,
+  "gpu_called": false
+}

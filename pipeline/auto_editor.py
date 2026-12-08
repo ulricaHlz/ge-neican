@@ -19,6 +19,9 @@ def attributed_report_errors(item):
         return ['attributed report required']
     policy = json.loads((Path(__file__).resolve().parents[1] / 'registry/news-evidence-policy.json').read_text(encoding='utf-8'))
     errors = []
+    if review.get('claim_type') == 'military_statement':
+        if item.get('independently_verified') is not False or not str(item.get('uncertainty') or '').strip():
+            errors.append('military statement must explicitly remain unconfirmed with public uncertainty')
     if item.get('verification') != 'B' or review.get('claim_type') not in policy['attributed_report_types']:
         errors.append('attributed report requires B evidence and an eligible claim type')
     attribution = str(review.get('attribution') or '').strip()

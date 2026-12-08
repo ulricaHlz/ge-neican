@@ -1,5 +1,13 @@
 # 每四小时自动核验与编辑协议
 
+## 三个战区专项检查（2026-12-08用户追加）
+
+每轮额外分别核查俄乌、美以伊、胡塞沙特，独立于五洲每天5–10条软目标；某洲数量达标不能跳过战区。读registry/theater-watch.json，检查过去24小时实质进展、补72小时遗漏，优先复核超过24小时未实质更新的战区。胡塞沙特的既定范围保留也门/胡塞、沙特相关冲突与加沙；不凭地名泛化纳入。
+
+按同事件原ID/日期/GUID更新，不同具体行动才新建；保留真实归属，不把同源转载当独立核验。现增加military_statement明确归属通道：仅报道声明本身，verification=B、claim_status=attributed_report、independently_verified=false，公开uncertainty必须明确战果/伤亡/责任未经独立证实；禁止把军事说法塞进普通reported_event冒充确认。来源须实际核读并通过登记来源门禁。没有合格增量可以零发布，不能为三个战区凑新闻。
+
+每轮写唯一data/theater-runs回执，逐区记录检查时间、实际来源、最近实质更新时间、新增/更新/暂缓与零发布原因；只检查、改标签或修改检查时间不算实质新闻更新。发布后核对theaters、网页按钮筛选、日期档和RSS实际可见，沿用既有发布与Pages验收。原每小时监测、四小时节奏、8点覆盖与12点音频不变。
+
 ## 2026-12-08用户确认的自主整理闭环（优先于下文旧数量及旧暂缓计数）
 
 每轮主动执行，不等用户催问。先读`data/editorial-status-summary.json`，再读`data/lead-queue-summary.json`；完整台账在`data/editorial-status.json`。统一暂缓台账包含旧审核中未正确连接候选的事项，不能只看lead-queue中的held=1。台账由代码依据实际审核、批准、publication回执和公开档案重建，不由模型手写计数或伪造销账。

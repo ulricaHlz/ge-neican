@@ -409,5 +409,13 @@
     "minimum_is_soft": true,
     "goal_basis": "今日首次发布且事件日期在当天及此前三个自然日内；更早补录、实质更新和历史补充单列，不冒充新事件。",
     "autonomous_recheck": true
+  },
+  "theater_coverage": {
+    "cadence_hours": 4,
+    "independent_of_continent_quotas": true,
+    "registry": "registry/theater-watch.json",
+    "receipt_directory": "data/theater-runs",
+    "hard_quota": false,
+    "stale_after_hours": 24
   }
 }

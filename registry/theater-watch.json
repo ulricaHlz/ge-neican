@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "cadence_hours": 4,
+  "independent_of_continent_quotas": true,
+  "lookback_hours": 24,
+  "backfill_hours": 72,
+  "stale_after_hours": 24,
+  "hard_quota": false,
+  "publication": "Existing editorial-inbox, immutable publication receipts and Pages/live RSS acceptance only.",
+  "theaters": [
+    {
+      "name": "俄乌战区",
+      "tag": "俄乌",
+      "scope": "俄乌战事、直接相关谈判及援助、制裁与欧洲安全安排；一般俄欧内政不得仅凭地名纳入。",
+      "source_entrypoints": [
+        "https://www.nato.int/",
+        "https://www.president.gov.ua/en/news",
+        "https://www.gov.uk/government/organisations/ministry-of-defence",
+        "https://www.reuters.com/world/europe/"
+      ]
+    },
+    {
+      "name": "美以伊战区",
+      "tag": "美以伊",
+      "scope": "美国、以色列、伊朗直接冲突、核与停火外交、海峡航运安全；一般三国内政不纳入。",
+      "source_entrypoints": [
+        "https://www.news.cn/world/byctsj/index.htm",
+        "https://www.iaea.org/newscenter",
+        "https://www.ukmto.org/recent-incidents",
+        "https://aa.com.tr/en/middle-east"
+      ]
+    },
+    {
+      "name": "胡塞沙特战区",
+      "tag": "胡塞沙特",
+      "scope": "也门/胡塞与沙特相关冲突、红海/曼德海峡相关航运，以及用户原已确认的加沙范围；不把所有沙特或伊朗新闻纳入。",
+      "source_entrypoints": [
+        "https://aa.com.tr/en/middle-east",
+        "https://www.spa.gov.sa/",
+        "https://www.ukmto.org/recent-incidents",
+        "https://www.ochaopt.org/updates"
+      ]
+    }
+  ],
+  "source_notice": "Entry URLs guide discovery, not proof an endpoint or specific report was read successfully. Log each actual source read and failure.",
+  "per_run_receipt": {
+    "directory": "data/theater-runs",
+    "fields": [
+      "checked_at",
+      "theater",
+      "source_checks",
+      "last_substantive_update",
+      "added_event_ids",
+      "updated_event_ids",
+      "held",
+      "no_publish_reason"
+    ]
+  },
+  "counting": "One event may appear in multiple relevant theater filters but remains one event_id/GUID and counts only once in daily publication totals."
+}

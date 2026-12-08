@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T20:48:48+00:00",
+  "generated_at": "2026-12-08T20:51:11+00:00",
   "counts": {
     "open": 8,
-    "due": 5,
+    "due": 2,
     "closed": 51
   },
   "due_items": [
@@ -28,58 +28,6 @@
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e70b4119-46f0-44b9-a90d-5abdb9046cbc:53e6d73dc34d2ff6"
       ],
       "audit_file": "data/editorial-runs/20261208-source-followup-news.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:e6d7dc23431aac5c66668a16",
-      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-      "reason": "具体联合国原稿本轮读取失败，不能从RSS标题或其他聊天补造也门饥饿新数据。",
-      "last_reviewed_at": "2026-12-08T09:09:54+00:00",
-      "retry_at": "2026-12-08T13:09:54+00:00",
-      "due": true,
-      "sources": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168951"
-      ],
-      "lead_versions": [
-        "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
-      ],
-      "candidate_ids": [
-        "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
-      ],
-      "audit_file": "data/editorial-runs/20261208-houthi-saudi-fill-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "20261207-mauritius-maac-cable",
-      "title": "毛里求斯公布非洲-亚洲海底电缆项目",
-      "reason": "发现当地报道及运营商转述，但两篇具体网页直接打开失败；政府网站已读内容仅支持峰会召开、不支持电缆具体项目。现有登记媒体名单未含相关地方媒体，未确认可用发布通道。",
-      "last_reviewed_at": "2026-12-08T11:57:54.748Z",
-      "retry_at": "2026-12-08T15:57:54+00:00",
-      "due": true,
-      "sources": [
-        "https://platformafrica.com/2026/12/07/mauritius-unveils-the-mauritius-africa-asia-cable-connecting-to-the-america-india-connect-initiative/",
-        "https://defimedia.info/us-africa-business-summit-2026-connectivite-mauritius-telecom-et-emtel-sassocient-pour-un-nouveau"
-      ],
-      "lead_versions": [],
-      "candidate_ids": [],
-      "audit_file": "data/editorial-runs/20261208-1957-coverage-115754748.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "20261204-png-bougainville-vote-current-conflict",
-      "title": "布干维尔议会表决结果及15年过渡安排",
-      "reason": "本轮实际读到总理办公室12月4日新闻稿称25票赞成、81票反对未达门槛；同日演讲却称门槛已达。修正ABG入口后读到12月2日总统声明称未批准，日期又与12月4日稿不同。未取得议会逐次表决记录，仍不能确定不同轮次或文稿错误；不宣布已独立或确认相反结果。",
-      "last_reviewed_at": "2026-12-08T12:58:25.601879+00:00",
-      "retry_at": "2026-12-08T16:58:25+00:00",
-      "due": true,
-      "sources": [
-        "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/",
-        "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/",
-        "https://abg.gov.pg/index.php?/news/read/statement-from-president-on-ratification-by-national-parliament"
-      ],
-      "lead_versions": [],
-      "candidate_ids": [],
-      "audit_file": "data/editorial-runs/20261208-backlog-continuation-b.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -111,28 +59,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 1,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
-      },
-      "欧洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 4,
         "target_gap": 9
+      },
+      "欧洲": {
+        "new_publications": 2,
+        "recent_new_events": 2,
+        "older_backfills": 0,
+        "earlier_event_dates": 2,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "美洲": {
         "new_publications": 2,
@@ -147,28 +95,28 @@
         "target_gap": 8
       },
       "非洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,

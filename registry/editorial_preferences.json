@@ -414,7 +414,6 @@
     "cadence_hours": 4,
     "independent_of_continent_quotas": true,
     "registry": "registry/theater-watch.json",
-    "receipt_directory": "data/theater-runs",
     "hard_quota": false,
     "stale_after_hours": 24,
     "timezone": "Asia/Singapore",
@@ -441,6 +440,7 @@
     "minimum_distinct_events_per_theater": 5,
     "counting_unit": "distinct_event_id_with_new_publication_or_substantive_update_today",
     "counting": "按新加坡自然日，每个战区当天已实际发布的新事件或实质更新所涉及的不同event_id计数；同一事件多次更新仅计1条，不拆分同一事件、重复转载或跨战区复制来凑数。一个事件可在相关战区展示，但全站新闻总数仅计一次。",
-    "shortfall_rule": "未达到5条时继续扩展来源和核验，逐区记录实际有效数、距5条缺口、已读来源与暂缓原因；不降低质量、不刷新旧日期、不重复计数。"
+    "shortfall_rule": "未达到5条时继续扩展来源和核验，逐区记录实际有效数、距5条缺口、已读来源与暂缓原因；不降低质量、不刷新旧日期、不重复计数。",
+    "receipt_record": "Existing editorial-inbox coverage_notes, preserved by editorial-runs; derived counts in data/workflow-status.json."
   }
 }

@@ -10,6 +10,14 @@ from pipeline.reviewed_publish import publish_directory
 
 
 class AutoEditorTests(unittest.TestCase):
+    def test_qatar_official_document_host_and_spoof(self):
+        item = self.attributed_item()
+        for host, accepted in [('www.diwan.gov.qa', True), ('diwan.gov.qa.evil.test', False)]:
+            url = 'https://' + host + '/en/briefing-room/specific-meeting'
+            item['sources'] = [{'name': '卡塔尔埃米尔办公室', 'url': url}]
+            item['editorial_review']['source_checks'][0].update(url=url, source_kind='official', original_origin='Amiri Diwan')
+            self.assertEqual(not validate_automated_review(self.bundle, item), accepted)
+
     def test_registered_primary_research_report_can_be_attributed(self):
         item = self.attributed_item()
         item.update(title='据IW报告：经济增长预测', facts='据IW报告，经济增长率预计为1%。')

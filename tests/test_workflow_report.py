@@ -57,6 +57,11 @@ class WorkflowReportTests(unittest.TestCase):
         evidence['checked_at'] = '2026-12-09T06:00:00Z'
         self.assertNotEqual(build_report(self.root, NOW, 'wanted', evidence)['deployment']['status'], 'verified')
 
+    def test_removed_platform_overrides_historical_unknown_receipt(self):
+        self.put('registry/audio-policy.json', {'ximalaya': {'enabled': False}})
+        self.put('data/audio-runs/latest.json', {'finished_at': NOW, 'discovery': {'ximalaya': 'coverage_unknown'}})
+        self.assertEqual(build_report(self.root, NOW)['audio']['ximalaya'], 'not_required_by_user')
+
     def test_missing_stale_and_failed_audio_are_not_healthy(self):
         self.assertEqual(build_report(self.root, NOW)['audio']['status'], 'unknown')
         self.put('data/audio-runs/latest.json', dict(finished_at='2026-12-07T00:00:00Z', failed_this_run=0))

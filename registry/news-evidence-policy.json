@@ -36,11 +36,15 @@
     "emol.com",
     "romania-actualitati.ro",
     "aa.com.tr",
-    "streetinsider.com"
+    "streetinsider.com",
+    "premiumtimesng.com",
+    "primicias.ec",
+    "acp.cd"
   ],
   "scope": "Host matching records an editorial source policy, not proof a particular article is accurate. Read the specific report, verify its scope, preserve attribution and material uncertainty. Never label a single report independent confirmation.",
   "research_hosts": [
-    "iwkoeln.de"
+    "iwkoeln.de",
+    "wwf.org.au"
   ],
   "newsroom_registration_checks": [
     {
@@ -75,7 +79,37 @@
       "publisher": "StreetInsider Reuters syndication",
       "identity_url": "https://www.streetinsider.com/Reuters/NATOs%2Beastern%2Bpositions%2Bnot%2Bup%2Bfor%2Bdiscussion%2Bin%2Bany%2Bpeace%2Btalks,%2BRutte%2Bsays/27444311.html",
       "note": "Read Reuters byline, named reporter/editor and full syndicated text. Original origin remains Reuters; never count the reprint as another independent source."
+    },
+    {
+      "host": "premiumtimesng.com",
+      "publisher": "Premium Times Nigeria",
+      "identity_url": "https://www.premiumtimesng.com/business/business-news/930264-nnpc-signs-deal-with-chinese-firms-to-revamp-warri-port-harcourt-refineries.html",
+      "checked_at": "2026-12-08T06:02:42+00:00",
+      "note": "Read full article, named reporter Abdulkareem Mojeed, masthead and company-statement attribution; not independent confirmation of project execution."
+    },
+    {
+      "host": "primicias.ec",
+      "publisher": "Primicias Ecuador",
+      "identity_url": "https://www.primicias.ec/seguridad/quito-excarabinero-chileno-asesinatos-dictadura-pinochet-ecuador-interpol-138760/",
+      "checked_at": "2026-12-08T06:02:42+00:00",
+      "note": "Read Redacción Primicias byline, full article and attributed minister statement; no independent custody or conviction verification implied."
+    },
+    {
+      "host": "acp.cd",
+      "publisher": "Agence Congolaise de Presse",
+      "identity_url": "https://acp.cd/anglais/eastern-drc-ongoing-fighting-seriously-undermines-the-ebola-response-who/",
+      "checked_at": "2026-12-08T06:02:42+00:00",
+      "note": "Read full specific report and footer identifying national press agency established in 1960; underlying origin is WHO Director-General statement."
     }
   ],
-  "military_statement_scope": "Only the existence and content of an explicitly attributed military statement may be reported with B evidence, independently_verified=false and visible uncertainty. No independent confirmation of combat results, casualty counts or responsibility is inferred. Do not use ordinary reported_event to bypass this boundary."
+  "military_statement_scope": "Only the existence and content of an explicitly attributed military statement may be reported with B evidence, independently_verified=false and visible uncertainty. No independent confirmation of combat results, casualty counts or responsibility is inferred. Do not use ordinary reported_event to bypass this boundary.",
+  "research_registration_checks": [
+    {
+      "host": "wwf.org.au",
+      "publisher": "WWF-Australia",
+      "identity_url": "https://wwf.org.au/hubfs/wwf-migration/prod/Resource%20Library/file_Shock%20Treatment-FMWA%20Brief%203-final-01122026.pdf",
+      "checked_at": "2026-12-08T06:02:42+00:00",
+      "note": "Read original report named authors/WWF office, key messages and Figure 5; register only research_report attribution, not independent economic-statistics verification."
+    }
+  ]
 }

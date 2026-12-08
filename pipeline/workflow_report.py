@@ -73,7 +73,9 @@ def build_report(root, now, revision=None, acceptance=None):
     age_hours = (instant-audio_time).total_seconds()/3600 if audio_time else None
     audio['status'] = ('unknown' if age_hours is None or age_hours < 0 else 'stale' if age_hours > 8
                        else 'attention' if audio.get('failed_this_run') or audio.get('pending_total') else 'receipt_current')
-    audio['ximalaya'] = audio_raw.get('discovery', {}).get('ximalaya', 'coverage_unknown')
+    audio_policy = read(root / 'registry/audio-policy.json', {})
+    audio['ximalaya'] = ('not_required_by_user' if audio_policy.get('ximalaya', {}).get('enabled') is False
+                         else audio_raw.get('discovery', {}).get('ximalaya', 'coverage_unknown'))
     audio['evidence_file'] = 'data/audio-runs/latest.json' if audio_raw else None
     relay = []
     for row in read(root / 'data/relay-state.json', {}).get('inputs', []):

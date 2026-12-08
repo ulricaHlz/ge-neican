@@ -72,7 +72,7 @@ def parse_listing(page, now):
                     discovered_past_24h=sum(now - datetime.fromisoformat(r['published_at'].replace('Z', '+00:00'))
                                              <= timedelta(hours=24) for r in rows),
                     visible_list_reaches_72h_boundary=bool(dates and min(dates) <= now - timedelta(hours=72)),
-                    ximalaya='not_verified: no validated RSS endpoint configured')
+                    ximalaya='not_required_by_user')
     return rows, coverage
 
 

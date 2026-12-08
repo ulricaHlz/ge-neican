@@ -5,7 +5,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'registry/theater-watch.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
+    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'registry/theater-watch.json', 'registry/audio-policy.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
   schedule:
     - cron: '25 0,4,8,12,16,20 * * *'
   workflow_dispatch:

@@ -21,6 +21,10 @@ def episode(eid, published):
 
 
 class AudioWorkerTests(unittest.TestCase):
+    def test_discovery_does_not_treat_removed_platform_as_missing_coverage(self):
+        _, coverage = parse_listing(listing([episode('one', '2026-12-07T16:00:00Z')]), NOW)
+        self.assertEqual(coverage['ximalaya'], 'not_required_by_user')
+
     def test_explicit_backfill_does_not_lose_queued_episode_after_72h(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)

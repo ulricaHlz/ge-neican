@@ -76,7 +76,7 @@ jobs:
               print(name, '近期新事件:', row['recent_new_events'], '; 距5条缺口:', row['minimum_gap'])
           for name, row in r['theaters'].items():
               print(name, '有效不同事件:', row['distinct_events'], '; 距5条缺口:', row['minimum_gap'])
-          print('音频回执:', r['audio']['status'], '; 喜马拉雅:', r['audio']['ximalaya'])
+          print('音频回执:', r['audio']['status'], '; 喜马拉雅（已取消）:', r['audio']['ximalaya'])
           print('详情与暂缓原因见本次 live-site-verification 附件中的 workflow-status.json。入库不等于上线，来源未核读不计完成。')
           PY
       - name: Retain live acceptance evidence

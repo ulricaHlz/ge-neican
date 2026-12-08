@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "run_id": "relay-20261208-0430-acceptance",
+  "finished_at": "2026-12-08T04:42:32+00:00",
+  "automation_id": "2ab8e63f-fc2d-4bc5-afd1-1202eb16f103",
+  "relay": {
+    "new_unverified_leads": 50,
+    "batch": "data/lead-inbox/chat-relay-b5202c91ca0fced4e63e53c5.json",
+    "batch_readback_verified": true,
+    "checkpoint_readback_verified": true,
+    "twenty_one_country_new_leads": 0,
+    "note": "Latest four linked bullets already present by real message and content identity. No whole-history coverage claimed."
+  },
+  "editorial": {
+    "batches": [
+      "data/editorial-inbox/20261208-1230-relay-due-recheck-a.json",
+      "data/editorial-inbox/20261208-1230-relay-regional-b.json"
+    ],
+    "new_records": 6,
+    "resolved_previous_holds": 3,
+    "remaining_holds": 19,
+    "remaining_due": 17,
+    "publication_receipts": [
+      {
+        "path": "data/publication/editorial-53b2ddad997308ab1b6d3f1d.json",
+        "events": [
+          {
+            "event_id": "20261206-romania-energy-minister-resignation",
+            "stored_at": "2026-12-08T04:32:41+00:00",
+            "change_kind": "new_record"
+          }
+        ]
+      },
+      {
+        "path": "data/publication/editorial-eb8e80695d55f1a0fa7aa4bb.json",
+        "events": [
+          {
+            "event_id": "20261205-chile-venezuela-mobile-consulate",
+            "stored_at": "2026-12-08T04:32:41+00:00",
+            "change_kind": "new_record"
+          }
+        ]
+      },
+      {
+        "path": "data/publication/editorial-027163003f3c65a80bdf2c5f.json",
+        "events": [
+          {
+            "event_id": "20261206-ghana-libya-detainee-release-statement",
+            "stored_at": "2026-12-08T04:32:41+00:00",
+            "change_kind": "new_record"
+          }
+        ]
+      },
+      {
+        "path": "data/publication/editorial-354494a7c77afac65e792a11.json",
+        "events": [
+          {
+            "event_id": "20261207-eu-merger-guidelines-adopted",
+            "stored_at": "2026-12-08T04:38:57+00:00",
+            "change_kind": "new_record"
+          }
+        ]
+      },
+      {
+        "path": "data/publication/editorial-7c3b7c74863778fcce81f515.json",
+        "events": [
+          {
+            "event_id": "20261207-canada-inuit-arctic-infrastructure-meeting",
+            "stored_at": "2026-12-08T04:38:57+00:00",
+            "change_kind": "new_record"
+          }
+        ]
+      },
+      {
+        "path": "data/publication/editorial-7006cc5292c4561ed58a3cfd.json",
+        "events": [
+          {
+            "event_id": "20261207-vanuatu-msg-membership-call",
+            "stored_at": "2026-12-08T04:38:57+00:00",
+            "change_kind": "new_record"
+          }
+        ]
+      }
+    ],
+    "known_unresolved_duplicate": {
+      "target_event_id": "20261205-5",
+      "duplicate_event_id": "20261206-gambia-presidential-election-results",
+      "reason": "Existing merge gate requires matching event dates, common specific source URL and record publication timestamps. These records differ by election date versus result date, have different source links, and original lacks published_at. No unsafe merge or archive deletion attempted.",
+      "excluded_from_effective_coverage": true
+    },
+    "effective_recent_daily_coverage": {
+      "亚洲": 6,
+      "欧洲": 5,
+      "美洲": 5,
+      "非洲": 4,
+      "大洋洲": 5
+    },
+    "note": "Effective coverage subtracts the identified duplicate; raw program tally still counts it. No invented tenth item or hard quota."
+  },
+  "verification": {
+    "release": {
+      "commit": "c9eacacd0cb49052061b16650ef0ef5f0789b17f"
+    },
+    "items": [
+      {
+        "event_id": "20261206-romania-energy-minister-resignation",
+        "online_archive_count": 1,
+        "feeds": {
+          "feed.xml": 1,
+          "feed-weekly.xml": 0,
+          "feed-monthly.xml": 0,
+          "feed-yearly.xml": 0
+        },
+        "history_nodes": 0
+      },
+      {
+        "event_id": "20261205-chile-venezuela-mobile-consulate",
+        "online_archive_count": 1,
+        "feeds": {
+          "feed.xml": 1,
+          "feed-weekly.xml": 0,
+          "feed-monthly.xml": 0,
+          "feed-yearly.xml": 0
+        },
+        "history_nodes": 0
+      },
+      {
+        "event_id": "20261206-ghana-libya-detainee-release-statement",
+        "online_archive_count": 1,
+        "feeds": {
+          "feed.xml": 1,
+          "feed-weekly.xml": 0,
+          "feed-monthly.xml": 0,
+          "feed-yearly.xml": 0
+        },
+        "history_nodes": 0
+      },
+      {
+        "event_id": "20261207-eu-merger-guidelines-adopted",
+        "online_archive_count": 1,
+        "feeds": {
+          "feed.xml": 1,
+          "feed-weekly.xml": 0,
+          "feed-monthly.xml": 0,
+          "feed-yearly.xml": 0
+        },
+        "history_nodes": 2
+      },
+      {
+        "event_id": "20261207-canada-inuit-arctic-infrastructure-meeting",
+        "online_archive_count": 1,
+        "feeds": {
+          "feed.xml": 1,
+          "feed-weekly.xml": 0,
+          "feed-monthly.xml": 0,
+          "feed-yearly.xml": 0
+        },
+        "history_nodes": 0
+      },
+      {
+        "event_id": "20261207-vanuatu-msg-membership-call",
+        "online_archive_count": 1,
+        "feeds": {
+          "feed.xml": 1,
+          "feed-weekly.xml": 0,
+          "feed-monthly.xml": 0,
+          "feed-yearly.xml": 0
+        },
+        "history_nodes": 0
+      }
+    ],
+    "feed_counts": {
+      "feed.xml": 100,
+      "feed-weekly.xml": 11,
+      "feed-monthly.xml": 8,
+      "feed-yearly.xml": 5
+    },
+    "known_duplicate_gambia": [
+      "20261205-5",
+      "20261206-gambia-presidential-election-results"
+    ],
+    "pages_run_id": 47988175549,
+    "pages_job_id": 147214573584,
+    "final_conclusion": "success",
+    "live_acceptance_step": "success",
+    "local_tests": 121,
+    "technical_fixes": [
+      "Numbered daily relay split keeps each story's sources and real parent message ID; exact reimports deduplicate.",
+      "Canadian federal .gc.ca source recognition with lookalike and unread-source rejection tests."
+    ],
+    "deployment_retry": {
+      "initial_failure": "Uploaded artifact was not yet visible to deploy-pages API (0 artifacts returned).",
+      "retry_count": 1,
+      "final_result": "success"
+    }
+  },
+  "original_hourly_task_modified": false,
+  "gpu_called": false
+}

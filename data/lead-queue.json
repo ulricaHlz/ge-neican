@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:16:43+00:00",
+  "generated_at": "2026-12-08T15:33:12+00:00",
   "counts": {
     "held": 5,
     "pending": 3611,
-    "processed": 30,
+    "processed": 29,
+    "recheck_due": 1,
     "update_candidate": 41
   },
   "entries": [
@@ -2836,6 +2837,43 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-07T14:28:09+00:00",
       "first_seen_at": "2026-12-07T14:28:09+00:00"
+    },
+    {
+      "lead_id": "lead:7f48399f9e259374ab057012",
+      "title": "Britain to Supply Ukraine With New Batch of Long-Range Storm Shadow Missiles",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/07/53304_britain_supply_ukraine_new_batch.html"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "b4c36f0be49802c21c47dd390b9a14c5c6c4abde914af8a9e1fb646cddab9c30"
+      ],
+      "observations": [
+        {
+          "input_id": "8005a35796d581e596aa2389c042c712e594ef0ab4e871cf41f7d5437e41e3a8",
+          "version": "b4c36f0be49802c21c47dd390b9a14c5c6c4abde914af8a9e1fb646cddab9c30",
+          "title": "Britain to Supply Ukraine With New Batch of Long-Range Storm Shadow Missiles",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "8005a35796d581e596aa2389c042c712e594ef0ab4e871cf41f7d5437e41e3a8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-08T14:36:20+00:00",
+      "related_event_ids": [
+        "20261206-uk-ukraine-interflex-visit"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
       "lead_id": "lead:bd658e942e68148f276d3f95",
@@ -129115,43 +129153,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-07T20:20:19+00:00",
       "first_seen_at": "2026-12-07T20:20:19+00:00"
-    },
-    {
-      "lead_id": "lead:7f48399f9e259374ab057012",
-      "title": "Britain to Supply Ukraine With New Batch of Long-Range Storm Shadow Missiles",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/07/53304_britain_supply_ukraine_new_batch.html"
-      ],
-      "reported_claim": "",
-      "versions": [
-        "b4c36f0be49802c21c47dd390b9a14c5c6c4abde914af8a9e1fb646cddab9c30"
-      ],
-      "observations": [
-        {
-          "input_id": "8005a35796d581e596aa2389c042c712e594ef0ab4e871cf41f7d5437e41e3a8",
-          "version": "b4c36f0be49802c21c47dd390b9a14c5c6c4abde914af8a9e1fb646cddab9c30",
-          "title": "Britain to Supply Ukraine With New Batch of Long-Range Storm Shadow Missiles",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "8005a35796d581e596aa2389c042c712e594ef0ab4e871cf41f7d5437e41e3a8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-08T14:36:20+00:00",
-      "related_event_ids": [
-        "20261206-uk-ukraine-interflex-visit"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
       "lead_id": "lead:04aeab5402639e80bf7fcb52",

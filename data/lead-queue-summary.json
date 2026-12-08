@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:50:26+00:00",
+  "generated_at": "2026-12-08T07:50:57+00:00",
   "counts": {
     "held": 3,
-    "pending": 2986,
-    "processed": 17,
-    "update_candidate": 34
+    "pending": 3080,
+    "processed": 16,
+    "update_candidate": 35
   },
   "items": [
     {
@@ -204,6 +204,49 @@
       "retry_at": null,
       "related_event_ids": [
         "20261207-fiji-green-climate-fund-office"
+      ],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:0d373e960e04bb7110d134e5",
+      "title": "Solomon Islands commissions first-ever weather radar",
+      "urls": [
+        "https://www.sibconline.com.sb/solomon-islands-commissions-first-ever-weather-radar/"
+      ],
+      "reported_claim": "",
+      "versions": [
+        "09c4eb23df2633dd4480fc35cd64bcfadaa6e4cadd7afc7510381bfa506dc4fa",
+        "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a"
+      ],
+      "observations": [
+        {
+          "input_id": "149ecd3fe7a0248a53a907dd7d1587e26d7f4d5aa824b51d9797f02a3b0d8cba",
+          "version": "09c4eb23df2633dd4480fc35cd64bcfadaa6e4cadd7afc7510381bfa506dc4fa",
+          "title": "Solomon Islands commissions first-ever weather radar",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46",
+          "version": "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a",
+          "title": "所罗门群岛、新西兰：首套气象雷达正式启用",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "149ecd3fe7a0248a53a907dd7d1587e26d7f4d5aa824b51d9797f02a3b0d8cba",
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46"
+      ],
+      "channels": [
+        "chat",
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261204-solomon-first-weather-radar"
       ],
       "verification": "pending"
     },
@@ -648,40 +691,7 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending"
-    },
-    {
-      "lead_id": "lead:2dadbd1d2feec1cdf1ce5bf4",
-      "title": "澳大利亚：研究报告警告亚洲电气化可能影响澳能源出口",
-      "urls": [
-        "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification"
-      ],
-      "reported_claim": "**03｜澳大利亚：研究报告警告亚洲电气化可能影响澳能源出口**\n\n12月6日至7日披露 · 经济、研究报告\n\nWWF-Australia最新分析指出，多个亚洲主要贸易伙伴正在以快于澳大利亚的速度推进电气化，可能逐渐降低对进口化石能源的依赖。\n\n2010年以来电力在能源消费中的占比增幅\n\n澳大利亚\n\n**0.7个百分点**\n\n亚洲样本下限\n\n**2.5个百分点**\n\n亚洲样本上限\n\n**13.9个百分点**\n\n来自研究所覆盖的九个亚洲贸易伙伴，不代表整个亚洲平均值。\n\n澳大利亚本财年煤炭与天然气出口收入预计约1450亿澳元。亚洲能源消费结构变化可能带来长期出口压力。\n\n来源：。\n\n",
-      "versions": [
-        "e4d618e9c403702522510002b372de2a8936a164efeb3c4ea2009290f5773c5f"
-      ],
-      "observations": [
-        {
-          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:42",
-          "version": "e4d618e9c403702522510002b372de2a8936a164efeb3c4ea2009290f5773c5f",
-          "title": "澳大利亚：研究报告警告亚洲电气化可能影响澳能源出口",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:42"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261206-wwf-australia-electrification-export-risk"
-      ],
-      "verification": "pending"
     }
   ],
-  "remaining_actionable": 3000
+  "remaining_actionable": 3095
 }

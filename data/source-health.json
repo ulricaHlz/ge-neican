@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:50:21+00:00",
+  "generated_at": "2026-12-08T07:50:57+00:00",
   "counts": {
     "manual_pending": 4,
     "empty": 4,
-    "ok": 26,
-    "error": 13,
+    "ok": 29,
+    "error": 11,
     "stale": 3,
-    "freshness_unknown": 14,
+    "freshness_unknown": 13,
     "blocked": 4,
     "dated_index": 5
   },
-  "current_timestamp_sources": 26,
+  "current_timestamp_sources": 29,
   "current_date_only_sources": 5,
   "sources": {
     "CA": {
@@ -19,8 +19,9 @@
       "status": "manual_pending",
       "url": "https://www.canada.ca/en/news/web-feeds.html",
       "method": "manual",
+      "signature": "45d034735f6a0e4aa9dc53b9155c867f60e9820bf2e3c2afa7dd0105b962e640",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
       "last_attempt_at": null,
       "consecutive_failures": 0
     },
@@ -37,18 +38,20 @@
       "latest_source_date": null,
       "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
       "method": "rss",
+      "signature": "e1b542abb36b3864932ba873134b9ed8ae9acf659c02d7f6ceea4bd31115e729",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "CN": {
       "source_id": "CN",
       "status": "manual_pending",
       "url": "https://www.mfa.gov.cn/",
       "method": "manual",
+      "signature": "96f418b431294970071da3623ee2726b325526d352c86b8b879df4b646cfa7a8",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
       "last_attempt_at": null,
       "consecutive_failures": 0
     },
@@ -57,8 +60,9 @@
       "status": "manual_pending",
       "url": "https://www.pib.gov.in/",
       "method": "manual",
+      "signature": "5db747d826549867d00b9faf1985c5cf24edf900dfc2070849fd3897089a4611",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
       "last_attempt_at": null,
       "consecutive_failures": 0
     },
@@ -75,11 +79,12 @@
       "latest_source_date": null,
       "url": "https://www.sanews.gov.za/south-africa",
       "method": "html",
+      "signature": "5c670f61b6f213b7a7dc321963528461f420314148837a928b1b323d0f419dd3",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "UN": {
       "source_id": "UN",
@@ -94,11 +99,12 @@
       "latest_source_date": null,
       "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "method": "rss",
+      "signature": "492c44d74d069c6975e57c8985ba3d49743b66808399c73835b0bb84988e4f32",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "EU": {
       "source_id": "EU",
@@ -113,11 +119,12 @@
       "latest_source_date": null,
       "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
       "method": "rss",
+      "signature": "490fe7efc1b83b131bf0cf4a3b0b4079a3956479b5617ff244ad4399506489c4",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "UK": {
       "source_id": "UK",
@@ -132,11 +139,12 @@
       "latest_source_date": null,
       "url": "https://www.gov.uk/search/news-and-communications.atom",
       "method": "rss",
+      "signature": "293c49098f11548d5f2f7c99852405830000fb1505818b71bef2d09d58d41db8",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "US": {
       "source_id": "US",
@@ -144,10 +152,11 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://www.state.gov/rss-feed/press-releases/feed/",
       "method": "rss",
+      "signature": "b41fda878b54c63b15939c07517651c4b1a5dd02cbef234ea033da7c189c53af",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "CA_CBC": {
       "source_id": "CA_CBC",
@@ -162,11 +171,12 @@
       "latest_source_date": null,
       "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
       "method": "rss",
+      "signature": "f9523c68bfb9fffb0769c30c03f9fe7a0c443af20d1bcc19301ea2274c5ea227",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "US_FED": {
       "source_id": "US_FED",
@@ -181,10 +191,11 @@
       "latest_source_date": null,
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "method": "rss",
+      "signature": "6bc41d08451876ea86470e53bb07cc9f7256fa4a0f2a6449e5cc471c4589adc8",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "AF_RFI": {
       "source_id": "AF_RFI",
@@ -199,11 +210,12 @@
       "latest_source_date": null,
       "url": "https://www.rfi.fr/en/africa/rss",
       "method": "rss",
+      "signature": "7c9597a9bad0c11cf4b3ba89e0d2280f01840cc9c927d351985517245314a86b",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "AS_CNA": {
       "source_id": "AS_CNA",
@@ -218,11 +230,12 @@
       "latest_source_date": null,
       "url": "https://www.channelnewsasia.com/rssfeeds/8395884",
       "method": "rss",
+      "signature": "9663fc8c518ac04217d8a52dd0cc2686e4d1c3a6d6eb64df7a0e3b5ea27409b1",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "KE": {
       "source_id": "KE",
@@ -233,15 +246,16 @@
       "recent_count": 4,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-07T17:57:53+00:00",
+      "latest_published_at": "2026-12-08T07:32:13+00:00",
       "latest_source_date": null,
       "url": "https://www.kenyanews.go.ke/feed/",
       "method": "rss",
+      "signature": "307ad411d13fafe7b0ac12e83121efc50dc561996ce55a8a8e83f8bea1fb8ecd",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "AF_ALL": {
       "source_id": "AF_ALL",
@@ -256,11 +270,12 @@
       "latest_source_date": null,
       "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
       "method": "rss",
+      "signature": "92310872496327d7ab4c5ff9782c51981efa17b864d279306c5e896477f919a7",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "AF_AN": {
       "source_id": "AF_AN",
@@ -275,11 +290,11 @@
       "latest_source_date": null,
       "url": "https://www.africanews.com/feed/rss",
       "method": "rss",
+      "signature": "8015e5660ee365d4290cd11c462fc3a532614f3b5b079bd7d28d3cf7d01a924b",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 3,
-      "retry_after": "2026-12-08T15:07:02+00:00"
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "BR_AG": {
       "source_id": "BR_AG",
@@ -294,11 +309,12 @@
       "latest_source_date": null,
       "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
       "method": "rss",
+      "signature": "76a54b5823e261cf2a8eb98a5a552c4df5580f7e60f002a5a00505a6d552f40b",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "NZ": {
       "source_id": "NZ",
@@ -309,15 +325,16 @@
       "recent_count": 46,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-08T06:50:53+00:00",
+      "latest_published_at": "2026-12-08T07:37:38+00:00",
       "latest_source_date": null,
       "url": "https://www.rnz.co.nz/rss/national.xml",
       "method": "rss",
+      "signature": "027bbe9565fcb66f5440067f491169947c339de8d8d47975a91ebfa7fdb2aa89",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "AU": {
       "source_id": "AU",
@@ -328,15 +345,16 @@
       "recent_count": 25,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-08T07:01:53+00:00",
+      "latest_published_at": "2026-12-08T07:39:57+00:00",
       "latest_source_date": null,
       "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
       "method": "rss",
+      "signature": "6f5eed0032721f4c360e442dcd78cf92a7448a25ec5400f9a0de8e5815c34f77",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "US_AP": {
       "source_id": "US_AP",
@@ -351,11 +369,12 @@
       "latest_source_date": null,
       "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
       "method": "rss",
+      "signature": "ffad73ce75f9113dbb955b993d15f08cb6cfb7a662ddb2b2a9d07c4e14673fc4",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "YNET_EN": {
       "source_id": "YNET_EN",
@@ -370,10 +389,11 @@
       "latest_source_date": null,
       "url": "https://www.ynetnews.com/Integration/StoryRss3089.xml",
       "method": "rss",
+      "signature": "c6bf4c382687e8c6bc78de1fec3d3114e6a2f839dc81f76fb9297ffc5af3b1b4",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:06:59+00:00",
-      "last_attempt_at": "2026-12-08T07:06:59+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:20+00:00",
+      "last_attempt_at": "2026-12-08T07:50:20+00:00",
+      "consecutive_failures": 1
     },
     "IL_PMO": {
       "source_id": "IL_PMO",
@@ -381,10 +401,11 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://www.gov.il/he/departments/prime_ministers_office/govil-landing-page?DisplayMode=Search",
       "method": "html",
+      "signature": "d3b7e65b3eba639aa8aeb5f50de7bf21ceb26e7927d58555f00f2e35cd33b35e",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:06:59+00:00",
-      "last_attempt_at": "2026-12-08T07:06:59+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:20+00:00",
+      "last_attempt_at": "2026-12-08T07:50:20+00:00",
+      "consecutive_failures": 1
     },
     "EU_DW": {
       "source_id": "EU_DW",
@@ -395,15 +416,16 @@
       "recent_count": 30,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-08T06:25:00+00:00",
+      "latest_published_at": "2026-12-08T07:40:00+00:00",
       "latest_source_date": null,
       "url": "https://rss.dw.com/rdf/rss-en-all",
       "method": "rss",
+      "signature": "dad5678396e3e907bebc1122251c1821e5aab0c76344f48142bcf5d03f486ac9",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "JP_MOFA": {
       "source_id": "JP_MOFA",
@@ -411,10 +433,11 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://www.mofa.go.jp/press/release/",
       "method": "html",
+      "signature": "86a919fd234649ce248ccce68711f02d04fd7637d8564ffcb11fcb394e0c1f20",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "YNET_INDEX": {
       "source_id": "YNET_INDEX",
@@ -429,28 +452,23 @@
       "latest_source_date": null,
       "url": "https://www.ynetnews.com/",
       "method": "html",
+      "signature": "a7a97d1a444463d371bdf1ef48541c56441b54ffaea286609696710027532c54",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:06:59+00:00",
-      "last_attempt_at": "2026-12-08T07:06:59+00:00",
+      "last_observed_at": "2026-12-08T07:50:20+00:00",
+      "last_attempt_at": "2026-12-08T07:50:20+00:00",
       "consecutive_failures": 0
     },
     "PK_DAWN": {
       "source_id": "PK_DAWN",
-      "status": "freshness_unknown",
-      "http_status": 200,
-      "count": 60,
-      "dated_count": 0,
-      "recent_count": 0,
-      "recent_date_only_count": 0,
-      "undated_count": 60,
-      "latest_published_at": null,
-      "latest_source_date": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://www.dawn.com/latest-news",
       "method": "html",
+      "signature": "aadaef9a289d4283bc573f372f5dd323893ddc217f81eabe124eebcd5142ea09",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 0
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "BD_STAR": {
       "source_id": "BD_STAR",
@@ -465,9 +483,10 @@
       "latest_source_date": null,
       "url": "https://www.thedailystar.net/news",
       "method": "html",
+      "signature": "78397105679f78c6a627bb6130d26df12c307ee9b30c3a633eaab9b508cc54cd",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "VN_PLUS": {
@@ -483,23 +502,31 @@
       "latest_source_date": null,
       "url": "https://en.vietnamplus.vn/",
       "method": "html",
+      "signature": "3c9ef06b4316b1115cdb6e82136f8a76b1d238989445fd8fdb044678c1e9880c",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 3,
-      "retry_after": "2026-12-08T15:07:02+00:00"
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "AS_HK": {
       "source_id": "AS_HK",
-      "status": "error",
-      "error": "URLError: <urlopen error timed out>",
+      "status": "ok",
+      "http_status": 200,
+      "count": 20,
+      "dated_count": 20,
+      "recent_count": 20,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-08T05:21:22+00:00",
+      "latest_source_date": null,
       "url": "https://rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
       "method": "rss",
       "signature": "18d9055876176ff1c9adf2fa7a3db18c756406a471c0bdbd4d91f4fb5506f12f",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
-      "consecutive_failures": 1
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 0,
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "FR_FRANCE24": {
       "source_id": "FR_FRANCE24",
@@ -510,15 +537,16 @@
       "recent_count": 24,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-08T07:01:27+00:00",
+      "latest_published_at": "2026-12-08T07:28:42+00:00",
       "latest_source_date": null,
       "url": "https://www.france24.com/en/rss",
       "method": "rss",
+      "signature": "7f5574c324a1062d449e6c5c962f1686e39ab18db4d613b3bfc6be2a80ccaa67",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "AS_THAI": {
       "source_id": "AS_THAI",
@@ -528,10 +556,11 @@
       "count": 0,
       "url": "https://www.thaipbsworld.com/feed/",
       "method": "rss",
+      "signature": "306e2a21b5172a268b844c4e09d3371d7a37f66d9e12c32a9642aab30b277b3e",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "AJ_EN": {
       "source_id": "AJ_EN",
@@ -542,15 +571,16 @@
       "recent_count": 25,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-08T06:46:53+00:00",
+      "latest_published_at": "2026-12-08T07:28:35+00:00",
       "latest_source_date": null,
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "method": "rss",
+      "signature": "e196bfffb3b024246321ff0923c39d7e47dec2e620528fa0050352f698d0922b",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:06:59+00:00",
-      "last_attempt_at": "2026-12-08T07:06:59+00:00",
+      "last_observed_at": "2026-12-08T07:50:20+00:00",
+      "last_attempt_at": "2026-12-08T07:50:20+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:06:59+00:00"
+      "last_current_at": "2026-12-08T07:50:20+00:00"
     },
     "PE_PERUANO": {
       "source_id": "PE_PERUANO",
@@ -565,10 +595,11 @@
       "latest_source_date": null,
       "url": "https://elperuano.pe/",
       "method": "html",
+      "signature": "a4ead665da1b823b67943084d874a34c63e0cb72eaca4c73eea6f9d09657e91e",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "ES_EP": {
       "source_id": "ES_EP",
@@ -584,11 +615,11 @@
       "url": "https://www.europapress.es/internacional/",
       "method": "html",
       "signature": "1be18bdeb55e1baf5ceb42429291561bf2c21f34e072ff81d4c975e48fcbfcd5",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:34:12+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "CL_EMOL": {
       "source_id": "CL_EMOL",
@@ -596,10 +627,11 @@
       "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
       "url": "https://www.emol.com/noticias/Nacional/",
       "method": "html",
+      "signature": "e68905d909772f426f2c7a89c98bb4db5833208a4bd4d9130a26abffd097b523",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "AU_FM": {
       "source_id": "AU_FM",
@@ -607,22 +639,31 @@
       "error": "TimeoutError: The read operation timed out",
       "url": "https://www.foreignminister.gov.au/rss.xml",
       "method": "rss",
+      "signature": "2ef4018e7bc0d93e53b30ff21e2b1c12175794326157c372ad8ea374926d3856",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:06:59+00:00",
-      "last_attempt_at": "2026-12-08T07:06:59+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:20+00:00",
+      "last_attempt_at": "2026-12-08T07:50:20+00:00",
+      "consecutive_failures": 1
     },
     "NG_PUNCH": {
       "source_id": "NG_PUNCH",
-      "status": "error",
-      "error": "TimeoutError: The read operation timed out",
+      "status": "ok",
+      "http_status": 200,
+      "count": 30,
+      "dated_count": 30,
+      "recent_count": 28,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-08T08:13:01+00:00",
+      "latest_source_date": null,
       "url": "https://punchng.com/feed/",
       "method": "rss",
       "signature": "590edf9531a11141e6e9e7c73b4c727a19d77a5e46a4b858f83ad998009e0286",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
-      "consecutive_failures": 1
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 0,
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "SO_HIIRAAN": {
       "source_id": "SO_HIIRAAN",
@@ -633,16 +674,16 @@
       "recent_count": 20,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-07T13:44:22+00:00",
+      "latest_published_at": "2026-12-08T07:47:52+00:00",
       "latest_source_date": null,
       "url": "https://hiiraan.com/news.xml",
       "method": "rss",
       "signature": "f99313c28979dc447425f99c6bb39ce05e0ba9f1721f3beec31b5afed0b13495",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:34:12+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "DE_TAGESSCHAU": {
       "source_id": "DE_TAGESSCHAU",
@@ -653,15 +694,16 @@
       "recent_count": 40,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-08T06:56:23+00:00",
+      "latest_published_at": "2026-12-08T07:49:22+00:00",
       "latest_source_date": null,
       "url": "https://www.tagesschau.de/xml/rss2",
       "method": "rss",
+      "signature": "7174e5d05210e3ffcae32f222d3431ccf8d3a7c5e8a8311a5d6a46580886fbc1",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "RO_RADIO": {
       "source_id": "RO_RADIO",
@@ -676,9 +718,10 @@
       "latest_source_date": null,
       "url": "https://www.romania-actualitati.ro/stiri/",
       "method": "html",
+      "signature": "ec4be6511ca4985304207206c84254dbe7e24bf3a0b793ba417b323ff1ff1054",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "AO_CIPRA": {
@@ -694,9 +737,10 @@
       "latest_source_date": null,
       "url": "https://cipra.gov.ao/noticias",
       "method": "html",
+      "signature": "0793b92853baa541308345d235361a396881ce27efd669a8007df23d121aeb89",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "AM_BBC_MUNDO": {
@@ -712,11 +756,12 @@
       "latest_source_date": null,
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "method": "rss",
+      "signature": "e4e414df2d7181b27a41b39f6eceb3f4f1b694a0cf6cc3bd71cb71aed04a8e79",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "GH_GRAPHIC": {
       "source_id": "GH_GRAPHIC",
@@ -732,11 +777,11 @@
       "url": "https://www.graphic.com.gh/news.feed?type=rss",
       "method": "rss",
       "signature": "ef4aa8c437797bec52e869e1c907799fab6c5948831c91d92bbffcbfeec97d0a",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:34:12+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "CL_SUBREI": {
       "source_id": "CL_SUBREI",
@@ -744,10 +789,11 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias",
       "method": "html",
+      "signature": "4cf5ba989dd4936683b043326059e1b830ea67e6cb939e68ea98202e7c453af9",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "NZ_IMMIGRATION": {
       "source_id": "NZ_IMMIGRATION",
@@ -757,10 +803,11 @@
       "count": 0,
       "url": "https://www.immigration.govt.nz/about-us/news-centre/",
       "method": "html",
+      "signature": "8b9408e1f4849b2f0bd0923ff5348c9de9f338cbe6db58de81b92f1a434de59b",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "NZ_BEEHIVE": {
       "source_id": "NZ_BEEHIVE",
@@ -770,11 +817,11 @@
       "count": 0,
       "url": "https://www.beehive.govt.nz/releases",
       "method": "html",
+      "signature": "dd53f737692d4bfc5ccb2cdf3149f38f59e09eb9f9b854569c1acf4e52fbcdb7",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 3,
-      "retry_after": "2026-12-08T15:07:02+00:00"
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "AU_PM": {
       "source_id": "AU_PM",
@@ -784,9 +831,10 @@
       "count": 0,
       "url": "https://www.pm.gov.au/media",
       "method": "html",
+      "signature": "d1ce5f77fa3fae1e92afcc66b4cdb367b81b4c3d11ce4f89e7872784022d6d60",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 1
     },
     "MZ_PRESIDENCY": {
@@ -803,11 +851,11 @@
       "url": "https://presidencia.gov.mz/?feed=rss2",
       "method": "rss",
       "signature": "6296af1313b7366da14bf6d183e7147f19c88a79b8e9b858c4a32966ef76738e",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:34:12+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "PAC_FFA": {
       "source_id": "PAC_FFA",
@@ -822,22 +870,31 @@
       "latest_source_date": null,
       "url": "https://www.ffa.int/",
       "method": "html",
+      "signature": "e51aa0560f03f346e328479ab5610248b3c7908619970aed486c4ef8ff4c2040",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "SB_SIBC": {
       "source_id": "SB_SIBC",
-      "status": "error",
-      "error": "TimeoutError: The read operation timed out",
+      "status": "ok",
+      "http_status": 200,
+      "count": 30,
+      "dated_count": 30,
+      "recent_count": 6,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-08T06:00:12+00:00",
+      "latest_source_date": null,
       "url": "https://sibconline.com.sb/feed/",
       "method": "rss",
       "signature": "f8260d2bd18257df6589695a8b6035e8a1624e58d90a361e574c142fffdd949d",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
-      "consecutive_failures": 1
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 0,
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "WS_OBSERVER": {
       "source_id": "WS_OBSERVER",
@@ -852,9 +909,10 @@
       "latest_source_date": null,
       "url": "https://www.samoaobserver.ws/",
       "method": "html",
+      "signature": "cac178869ebdebdc2857e713f5958a19138a158219db5d3255d212987570917b",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "US_SEC_RULES": {
@@ -863,10 +921,11 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://www.sec.gov/rules-regulations",
       "method": "html",
+      "signature": "44fe62430be6bb56419822a1e7376d784eb7fecfdb1cc72109e8087c182f13ac",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "INT_IAEA": {
       "source_id": "INT_IAEA",
@@ -874,18 +933,20 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://www.iaea.org/newscenter/pressreleases",
       "method": "html",
+      "signature": "9f87488003e2d956f4bac142cd56ba472f4a89396357378357d6c1ec8b8a0080",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "ZA_PRESIDENCY": {
       "source_id": "ZA_PRESIDENCY",
       "status": "manual_pending",
       "url": "https://www.thepresidency.gov.za/",
       "method": "manual",
+      "signature": "d6cd22ae46620da64d9ee2c0eef30f6679105ed5862546d20a8de6a112442ca0",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
       "last_attempt_at": null,
       "consecutive_failures": 0
     },
@@ -895,10 +956,11 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://www.bls.gov/newsroom/",
       "method": "html",
+      "signature": "6198d04c427f23366ec8a2a2ad6ceb28d1553e6ac98ed3259d023f37b06bccf3",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 2
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "PAC_PINA": {
       "source_id": "PAC_PINA",
@@ -914,11 +976,11 @@
       "url": "https://pina.com.fj/",
       "method": "html",
       "signature": "eed3baae7609a2ab31e265f01856de82854d1cd2fae45b67a9b73cc9b25339b1",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:34:12+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "ZA_PARLIAMENT": {
       "source_id": "ZA_PARLIAMENT",
@@ -934,11 +996,11 @@
       "url": "https://www.parliament.gov.za/press-release",
       "method": "html",
       "signature": "0d5769d61aa5bf58d3e0f8552c8213bf498ffdb7d037914dd77b6f07f3748a7e",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:34:12+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "UA_LB": {
       "source_id": "UA_LB",
@@ -953,9 +1015,10 @@
       "latest_source_date": null,
       "url": "https://en.lb.ua/",
       "method": "html",
+      "signature": "8d2dfef9c4c4cec67c210cdb8709595a9b7b9222c3ef14d51c9b7b9631ab82bf",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "NG_NAIRAMETRICS": {
@@ -971,27 +1034,29 @@
       "latest_source_date": null,
       "url": "https://nairametrics.com/",
       "method": "html",
+      "signature": "116522127e02314e12d9082941e0158767d9856264c46d8b76fad89669dfb39b",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "ID_ANTARA": {
       "source_id": "ID_ANTARA",
       "status": "freshness_unknown",
       "http_status": 200,
-      "count": 47,
+      "count": 48,
       "dated_count": 0,
       "recent_count": 0,
       "recent_date_only_count": 0,
-      "undated_count": 47,
+      "undated_count": 48,
       "latest_published_at": null,
       "latest_source_date": null,
       "url": "https://en.antaranews.com/",
       "method": "html",
+      "signature": "94922663f8ce2afe7424664ad33f03897c409a2d84ecf38140b1e85ab0c9680b",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "AU_ABS": {
@@ -1008,10 +1073,10 @@
       "url": "https://www.abs.gov.au/media-centre/media-releases",
       "method": "html",
       "signature": "2c37ba5d68826da4e8186a7c81161b6604d9277b18da736c191d5c9922a9c129",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
-      "consecutive_failures": 1
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 2
     },
     "INT_WORLDBANK": {
       "source_id": "INT_WORLDBANK",
@@ -1026,21 +1091,30 @@
       "latest_source_date": null,
       "url": "https://www.worldbank.org/ext/en/news",
       "method": "html",
+      "signature": "9bc81989eb8ad9eeacd751b4e80a8476b055d27609f22f67f593cb23ee03337f",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "US_NASA": {
       "source_id": "US_NASA",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "status": "freshness_unknown",
+      "http_status": 200,
+      "count": 7,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 7,
+      "latest_published_at": null,
+      "latest_source_date": null,
       "url": "https://www.nasa.gov/news/all-news/",
       "method": "html",
+      "signature": "bcc2dc517b59c6c384d547b3cbfbd8fc8f1778d146c6a0f929d1769ee53706d1",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 1
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 0
     },
     "FJ_FBC": {
       "source_id": "FJ_FBC",
@@ -1055,28 +1129,23 @@
       "latest_source_date": null,
       "url": "https://www.fbcnews.com.fj/news/",
       "method": "html",
+      "signature": "6a402e2975942af17eb10d507587f4c1f10ef3fe31867faa32bbf9c18111a7de",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "TO_MATANGI": {
       "source_id": "TO_MATANGI",
-      "status": "freshness_unknown",
-      "http_status": 200,
-      "count": 19,
-      "dated_count": 0,
-      "recent_count": 0,
-      "recent_date_only_count": 0,
-      "undated_count": 19,
-      "latest_published_at": null,
-      "latest_source_date": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "url": "https://matangitonga.to/",
       "method": "html",
+      "signature": "3ac70b9f8b4df45b29083897c337676be7ebf236b17ac3689604c1693674f61a",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
-      "consecutive_failures": 0
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
+      "consecutive_failures": 1
     },
     "CD_ACP": {
       "source_id": "CD_ACP",
@@ -1091,9 +1160,10 @@
       "latest_source_date": null,
       "url": "https://acp.cd/",
       "method": "html",
+      "signature": "0075e72e73a0f03f489f6a1e9375eecb38b0977c45e02920025144ae07da5e2c",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0
     },
     "NL_DEFENCE": {
@@ -1109,11 +1179,12 @@
       "latest_source_date": null,
       "url": "https://www.defensie.nl/",
       "method": "html",
+      "signature": "61db333ea17447871bf5391dbbaba0028c0139f60c891275416c9733885e27af",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:06:59+00:00",
-      "last_attempt_at": "2026-12-08T07:06:59+00:00",
+      "last_observed_at": "2026-12-08T07:50:20+00:00",
+      "last_attempt_at": "2026-12-08T07:50:20+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:06:59+00:00"
+      "last_current_at": "2026-12-08T07:50:20+00:00"
     },
     "US_HOUSE_FA": {
       "source_id": "US_HOUSE_FA",
@@ -1128,11 +1199,12 @@
       "latest_source_date": "2026-12-07",
       "url": "https://foreignaffairs.house.gov/news",
       "method": "html",
+      "signature": "888874329766b150f52d7799429695b17f1e7cacb5b9f1f26dc6f8112e28daa6",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "US_HOUSE_CCP": {
       "source_id": "US_HOUSE_CCP",
@@ -1147,11 +1219,12 @@
       "latest_source_date": "2026-12-07",
       "url": "https://chinaselectcommittee.house.gov/media/press-releases",
       "method": "html",
+      "signature": "3f345b543d957acfa652de502ac19ea1de167479b6706d029e36c1d28fae2bec",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "INT_SIPRI": {
       "source_id": "INT_SIPRI",
@@ -1166,11 +1239,12 @@
       "latest_source_date": null,
       "url": "https://www.sipri.org/rss/combined.xml",
       "method": "rss",
+      "signature": "659e736eb70ace7b4cd1011c0d078e79e38a18ab14860b8f8d15c5b2dbe4b7ea",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "INT_WFP": {
       "source_id": "INT_WFP",
@@ -1185,11 +1259,12 @@
       "latest_source_date": null,
       "url": "https://www.wfp.org/news",
       "method": "html",
+      "signature": "adba0d1d5dc989e68af824766d3e81537ce0c31dbd554502d944166959438610",
       "environment": "GitHub Actions",
-      "last_observed_at": "2026-12-08T07:07:02+00:00",
-      "last_attempt_at": "2026-12-08T07:07:02+00:00",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:07:02+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "CN_PEOPLE_FINANCE": {
       "source_id": "CN_PEOPLE_FINANCE",
@@ -1205,11 +1280,11 @@
       "url": "https://finance.people.com.cn/",
       "method": "html",
       "signature": "78e03bfcdecbac2b9c8be5720ad3a10d128e9dd48b1b76506efedb7668745369",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:34:12+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     },
     "CN_CNFIN": {
       "source_id": "CN_CNFIN",
@@ -1225,11 +1300,11 @@
       "url": "https://www.cnfin.com/",
       "method": "html",
       "signature": "8ea0b27001020ff8e8583be497ec772ee5c8c9dffa846cf4c6676e2762ee181e",
-      "environment": "local Windows system TLS",
-      "last_observed_at": "2026-12-08T07:34:12+00:00",
-      "last_attempt_at": "2026-12-08T07:34:12+00:00",
+      "environment": "GitHub Actions",
+      "last_observed_at": "2026-12-08T07:50:28+00:00",
+      "last_attempt_at": "2026-12-08T07:50:28+00:00",
       "consecutive_failures": 0,
-      "last_current_at": "2026-12-08T07:34:12+00:00"
+      "last_current_at": "2026-12-08T07:50:28+00:00"
     }
   },
   "notice": "Latest recorded discovery evidence, not permanent availability or fact verification. Date-only sources do not prove exact 72-hour freshness. Three failed attempts back off for 8/16/24 hours; explicit force-check remains available."

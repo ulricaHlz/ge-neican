@@ -404,6 +404,10 @@
     "shortfall": "Report actual counts, source access failures and verification gaps. Do not lower evidence or news-value thresholds, duplicate events or relabel old news as new.",
     "cadence_hours": 4,
     "publication": "Use existing editorial-inbox gates and shared website/RSS deployment, with publication receipts and live verification.",
-    "history": "Optional sourced historical context, including earlier years, where it explains the event; preserve original IDs, dates and RSS GUIDs."
+    "history": "Optional sourced historical context, including earlier years, where it explains the event; preserve original IDs, dates and RSS GUIDs.",
+    "minimum_per_region": 5,
+    "minimum_is_soft": true,
+    "goal_basis": "今日首次发布且事件日期在当天及此前三个自然日内；更早补录、实质更新和历史补充单列，不冒充新事件。",
+    "autonomous_recheck": true
   }
 }

@@ -232,8 +232,13 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     for name, value in [('lead-queue.json', q), ('lead-queue-summary.json', short_summary(q, args.limit))]:
         (output / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    try:
+        from .editorial_status import write_status
+    except ImportError:
+        from editorial_status import write_status
+    status = write_status(args.root, output, q['generated_at'])
     print(json.dumps(dict(counts=q['counts'], input_observations=len(candidates) + len(leads),
-                         queue_entries=len(q['entries']), model_calls=0), ensure_ascii=False))
+                         queue_entries=len(q['entries']), editorial_status=status['counts'], model_calls=0), ensure_ascii=False))
 
 
 if __name__ == '__main__':

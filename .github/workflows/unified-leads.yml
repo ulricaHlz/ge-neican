@@ -5,7 +5,9 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'pipeline/lead_queue.py', '.github/workflows/unified-leads.yml']
+    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', '.github/workflows/unified-leads.yml']
+  schedule:
+    - cron: '25 0,4,8,12,16,20 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -38,6 +40,7 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
         run: |
           python -B -m unittest discover -s tests -p test_lead_queue.py
+          python -B -m unittest discover -s tests -p test_editorial_status.py
           git pull --ff-only origin main
           if [ "$EVENT_NAME" = workflow_run ]; then
             mkdir -p data/discovery
@@ -49,7 +52,7 @@ jobs:
           python -B pipeline/lead_queue.py
       - name: Persist queue without calling a model or publishing candidates
         run: |
-          git add -- data/lead-queue.json data/lead-queue-summary.json
+          git add -- data/lead-queue.json data/lead-queue-summary.json data/editorial-status.json data/editorial-status-summary.json
           if [ -d data/discovery ]; then git add -- data/discovery; fi
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'

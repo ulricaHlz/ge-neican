@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T20:55:31+00:00",
+  "generated_at": "2026-12-08T23:29:26+00:00",
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,12 +8,12 @@
   "queue": {
     "counts": {
       "held": 4,
-      "pending": 3606,
-      "processed": 44,
+      "pending": 4131,
+      "processed": 43,
       "recheck_due": 3,
       "update_candidate": 39
     },
-    "generated_at": "2026-12-08T20:55:31+00:00",
+    "generated_at": "2026-12-08T23:29:26+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -163,16 +163,16 @@
   ],
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-08T20:35:01+00:00",
+    "generated_at": "2026-12-08T23:29:25+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 6,
       "ok": 30,
-      "error": 10,
-      "stale": 3,
-      "freshness_unknown": 16,
+      "error": 9,
+      "stale": 4,
+      "freshness_unknown": 17,
       "blocked": 4,
-      "dated_index": 6
+      "dated_index": 5
     },
     "attention": [
       {
@@ -181,9 +181,9 @@
         "url": "https://www.africanews.com/feed/rss",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T10:49:28+00:00",
-        "retry_after": "2026-12-08T18:49:28+00:00",
-        "consecutive_failures": 3
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
+        "retry_after": "2026-12-09T15:28:37+00:00",
+        "consecutive_failures": 4
       },
       {
         "source_id": "AO_CIPRA",
@@ -191,7 +191,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T12:44:51+00:00",
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -201,9 +201,9 @@
         "url": "https://www.thaipbsworld.com/feed/",
         "error": "HTTP 200 challenge page; no news was collected",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T10:49:28+00:00",
-        "retry_after": "2026-12-08T18:49:28+00:00",
-        "consecutive_failures": 3
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
+        "retry_after": "2026-12-09T15:28:37+00:00",
+        "consecutive_failures": 4
       },
       {
         "source_id": "AU_ABS",
@@ -211,9 +211,9 @@
         "url": "https://www.abs.gov.au/media-centre/media-releases",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T09:13:28+00:00",
-        "retry_after": "2026-12-08T17:13:28+00:00",
-        "consecutive_failures": 3
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
+        "retry_after": "2026-12-09T15:28:37+00:00",
+        "consecutive_failures": 4
       },
       {
         "source_id": "AU_FM",
@@ -221,9 +221,9 @@
         "url": "https://www.foreignminister.gov.au/rss.xml",
         "error": "TimeoutError: The read operation timed out",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T10:49:26+00:00",
-        "retry_after": "2026-12-08T18:49:26+00:00",
-        "consecutive_failures": 3
+        "last_attempt_at": "2026-12-08T23:28:36+00:00",
+        "retry_after": "2026-12-09T15:28:36+00:00",
+        "consecutive_failures": 4
       },
       {
         "source_id": "AU_PM",
@@ -231,9 +231,9 @@
         "url": "https://www.pm.gov.au/media",
         "error": "HTTP 200 challenge page; no news was collected",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T10:49:28+00:00",
-        "retry_after": "2026-12-08T18:49:28+00:00",
-        "consecutive_failures": 3
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
+        "retry_after": "2026-12-09T15:28:37+00:00",
+        "consecutive_failures": 4
       },
       {
         "source_id": "BD_STAR",
@@ -241,7 +241,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T12:44:51+00:00",
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -261,7 +261,7 @@
         "url": "https://acp.cd/",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T12:44:51+00:00",
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -271,9 +271,9 @@
         "url": "https://www.emol.com/noticias/Nacional/",
         "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T10:49:28+00:00",
-        "retry_after": "2026-12-08T18:49:28+00:00",
-        "consecutive_failures": 3
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
+        "retry_after": "2026-12-09T15:28:37+00:00",
+        "consecutive_failures": 4
       },
       {
         "source_id": "CL_SUBREI",
@@ -281,9 +281,9 @@
         "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias",
         "error": "HTTPError: HTTP Error 403: Forbidden",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T10:49:28+00:00",
-        "retry_after": "2026-12-08T18:49:28+00:00",
-        "consecutive_failures": 3
+        "last_attempt_at": "2026-12-08T23:28:37+00:00",
+        "retry_after": "2026-12-09T15:28:37+00:00",
+        "consecutive_failures": 4
       },
       {
         "source_id": "CN",
@@ -296,7 +296,7 @@
         "consecutive_failures": 0
       }
     ],
-    "remaining_attention": 31,
+    "remaining_attention": 32,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

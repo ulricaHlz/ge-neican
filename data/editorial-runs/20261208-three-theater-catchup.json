@@ -1,0 +1,43 @@
+{
+  "run_id": "20261208-three-theater-catchup",
+  "input_file": "20261208-three-theater-catchup.json",
+  "input_hash": "b5ace7e0c98a27c0e389540777a6933b8a57fe99cbb5b016c398cee8bbee59e4",
+  "reviewed_by": "自动模型编辑（战区专项核查）",
+  "reviewed_at": "2026-12-08T05:09:09+00:00",
+  "processed_at": "2026-12-08T05:10:36+00:00",
+  "coverage_notes": "三个战区分别核查，胡塞沙特补当前首都警报与拦截声明及两项前情；俄乌补北约议程立场；美以伊补伊朗谈判方案和斡旋通报。其余伤亡线索不依赖摘要发布。三个事件日期均为12月7日，本轮入库属于补漏，不冒称12月8日才发生。",
+  "decisions": [
+    {
+      "lead_id": "theater:20261208:yemen-strike-casualty-claims",
+      "title": "也门空袭伤亡及具体打击目标的最新说法",
+      "reason": "发现AFP/France24及AP线索，但具体原文直接读取失败；未以聚合摘要填充伤亡数字或独立责任认定。",
+      "sources": [
+        "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+        "https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261207-riyadh-houthi-missile-alert",
+      "title": "沙特联军称拦截射向利雅得的弹道导弹，民防解除警报",
+      "decision": "approved",
+      "reason": "利雅得地区再次出现警报及拦截通报，表明首都周边安全风险仍在持续，并有直接面向居民的安全指引。",
+      "approval_file": "editorial-1513777d044e70d3770ff521.json"
+    },
+    {
+      "lead_id": "20261207-nato-eastern-posture-peace-talks",
+      "title": "路透社：吕特称北约东翼部署不纳入乌克兰和平谈判",
+      "decision": "approved",
+      "reason": "这一区分涉及俄乌谈判与欧洲整体安全安排的边界，关系到东翼成员国安全及后续谈判议程。",
+      "approval_file": "editorial-42a82af292a2887350036a43.json"
+    },
+    {
+      "lead_id": "20261207-iran-diplomatic-proposal-mediation",
+      "title": "新华社：伊朗称谈判方案仍有效，巴基斯坦和卡塔尔继续斡旋",
+      "decision": "approved",
+      "reason": "通报显示伊方仍保留外交方案并提及斡旋渠道，对判断美伊外交是否延续具有具体信息增量。",
+      "approval_file": "editorial-1f14809fbcc9e3f42aa95207.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

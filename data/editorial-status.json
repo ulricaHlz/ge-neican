@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T05:10:25+00:00",
+  "generated_at": "2026-12-08T05:10:37+00:00",
   "counts": {
-    "open": 19,
+    "open": 20,
     "due": 17,
     "closed": 27
   },
@@ -501,6 +501,22 @@
       ],
       "audit_file": "data/editorial-runs/20261208-1149-trilateral-recheck-035011341.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "theater:20261208:yemen-strike-casualty-claims",
+      "title": "也门空袭伤亡及具体打击目标的最新说法",
+      "reason": "发现AFP/France24及AP线索，但具体原文直接读取失败；未以聚合摘要填充伤亡数字或独立责任认定。",
+      "last_reviewed_at": "2026-12-08T05:09:09+00:00",
+      "retry_at": "2026-12-08T09:09:09+00:00",
+      "due": false,
+      "sources": [
+        "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+        "https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91"
+      ],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261208-three-theater-catchup.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "closed_items": [
@@ -700,28 +716,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 8,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 2
       },
       "欧洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "美洲": {
         "new_publications": 5,

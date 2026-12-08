@@ -5,7 +5,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', '.github/workflows/unified-leads.yml']
+    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'registry/theater-watch.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
   schedule:
     - cron: '25 0,4,8,12,16,20 * * *'
   workflow_dispatch:
@@ -52,7 +52,7 @@ jobs:
           python -B pipeline/lead_queue.py
       - name: Persist queue without calling a model or publishing candidates
         run: |
-          git add -- data/lead-queue.json data/lead-queue-summary.json data/editorial-status.json data/editorial-status-summary.json
+          git add -- data/lead-queue.json data/lead-queue-summary.json data/editorial-status.json data/editorial-status-summary.json data/workflow-status.json
           if [ -d data/discovery ]; then git add -- data/discovery; fi
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'

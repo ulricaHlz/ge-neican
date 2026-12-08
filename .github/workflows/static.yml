@@ -59,10 +59,32 @@ jobs:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify the live release, news archives and four RSS feeds
         run: python -B pipeline/verify_live.py "$RUNNER_TEMP/ge-neican-pages" "$SITE_REVISION" --output "$RUNNER_TEMP/live-verification.json"
+      - name: Consolidate workflow status with actual live acceptance
+        if: always()
+        run: |
+          python -B pipeline/workflow_report.py --revision "${SITE_REVISION:-$GITHUB_SHA}" --acceptance "$RUNNER_TEMP/live-verification.json" --output "$RUNNER_TEMP/workflow-status.json"
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          from pathlib import Path
+          r = json.loads((Path(os.environ['RUNNER_TEMP'])/'workflow-status.json').read_text())
+          print('## 新闻工作流总览')
+          print('实际线上验收:', r['deployment']['status'], '; 版本:', r['revision'])
+          print('最近编辑已入库事件:', ', '.join(r['latest_editorial']['stored_event_ids']) or '无')
+          print('批准但未证实入库:', len(r['latest_editorial']['approved_not_stored']))
+          print('待复查:', r['editorial']['counts'])
+          for name, row in r['daily_coverage']['regions'].items():
+              print(name, '近期新事件:', row['recent_new_events'], '; 距5条缺口:', row['minimum_gap'])
+          for name, row in r['theaters'].items():
+              print(name, '有效不同事件:', row['distinct_events'], '; 距5条缺口:', row['minimum_gap'])
+          print('音频回执:', r['audio']['status'], '; 喜马拉雅:', r['audio']['ximalaya'])
+          print('详情与暂缓原因见本次 live-site-verification 附件中的 workflow-status.json。入库不等于上线，来源未核读不计完成。')
+          PY
       - name: Retain live acceptance evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: live-site-verification
-          path: ${{ runner.temp }}/live-verification.json
+          path: |
+            ${{ runner.temp }}/live-verification.json
+            ${{ runner.temp }}/workflow-status.json
           if-no-files-found: warn

@@ -250,6 +250,11 @@ def main():
     except ImportError:
         from editorial_status import write_status
     status = write_status(args.root, output, q['generated_at'])
+    try:
+        from .workflow_report import write_report
+    except ImportError:
+        from workflow_report import write_report
+    write_report(args.root, output / 'workflow-status.json', q['generated_at'])
     print(json.dumps(dict(counts=q['counts'], input_observations=len(candidates) + len(leads),
                          queue_entries=len(q['entries']), editorial_status=status['counts'], model_calls=0), ensure_ascii=False))
 

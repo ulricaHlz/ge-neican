@@ -44,17 +44,17 @@
   ],
   "source_notice": "Entry URLs guide discovery, not proof an endpoint or specific report was read successfully. Log each actual source read and failure.",
   "per_run_receipt": {
-    "directory": "data/theater-runs",
+    "record": "data/editorial-inbox/<run_id>.json coverage_notes, preserved by data/editorial-runs/<run_id>.json",
+    "derived_summary": "data/workflow-status.json",
     "fields": [
       "checked_at",
       "theater",
-      "source_checks",
+      "actual_source_urls_and_failures",
       "last_substantive_update",
-      "added_event_ids",
-      "updated_event_ids",
-      "held",
+      "held_reasons",
       "no_publish_reason"
-    ]
+    ],
+    "legacy_directory": "data/theater-runs (historical audit only; no new duplicate per-run narrative required)"
   },
   "counting": "One event may appear in multiple relevant theater filters but remains one event_id/GUID and counts only once in daily publication totals.",
   "daily_update_goal": {

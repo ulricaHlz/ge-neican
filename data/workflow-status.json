@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-08T05:40:04+00:00",
+  "date": "2026-12-08",
+  "timezone": "Asia/Singapore",
+  "revision": null,
+  "model_calls": 0,
+  "queue": {
+    "counts": {
+      "held": 1,
+      "pending": 2686,
+      "processed": 15,
+      "update_candidate": 30
+    },
+    "generated_at": "2026-12-08T05:23:42+00:00",
+    "evidence_file": "data/lead-queue-summary.json"
+  },
+  "editorial": {
+    "counts": {
+      "open": 20,
+      "due": 17,
+      "closed": 27
+    },
+    "due_items": [
+      {
+        "lead_id": "gulf-diplomacy",
+        "title": "海湾安全外交",
+        "reason": "线索过于笼统，缺少具体行动、日期和已核验原始出处；需先确定事件并与既有海湾记录去重。",
+        "last_reviewed_at": "2026-12-06T12:23:35+00:00",
+        "retry_at": "2026-12-06T16:23:35+00:00",
+        "due": true,
+        "sources": [],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261206-2000-recovery-1.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "doha-lavrov",
+        "title": "俄罗斯外长与卡塔尔埃米尔会面",
+        "reason": "已读取卡塔尔埃米尔办公室原始通报，但尚未取得第二个实际阅读的独立来源；并需与多哈论坛既有记录区分会见和论坛出席。",
+        "last_reviewed_at": "2026-12-06T20:29:27+08:00",
+        "retry_at": "2026-12-07T00:29:27+08:00",
+        "due": true,
+        "sources": [
+          "https://www.diwan.gov.qa/en/briefing-room/news/general/ao/2026/december/5/hh-the-amir-meets-with-heads-of-state-and-government-participating-in-doha-forum"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261206-2029-israel-coalition-fix-b.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "us-military-execution",
+        "title": "美国军事司法死刑执行",
+        "reason": "已读取美国陆军公告，但美联社原文本轮未能读取，缺少独立来源核验；暂不发布涉及具体执行事实的报道。",
+        "last_reviewed_at": "2026-12-06T20:29:27+08:00",
+        "retry_at": "2026-12-07T00:29:27+08:00",
+        "due": true,
+        "sources": [
+          "https://www.army.mil/article/297291",
+          "https://apnews.com/article/b51d6938e90e97eff319af229f0a2487"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261206-2029-israel-coalition-fix-b.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "20261204-png-bougainville-vote-current-conflict",
+        "title": "布干维尔议会表决结果及15年过渡安排",
+        "reason": "巴新总理办公室12月4日议会声明称达到确认公投结果门槛，与布干维尔自治政府12月2日声明所述否决存在差异；尚未取得原始逐次表决记录以判断是否不同轮次。原有公开记录需要优先复核，暂不写新结论。",
+        "last_reviewed_at": "2026-12-06T15:56:17.084Z",
+        "retry_at": "2026-12-06T19:56:17+00:00",
+        "due": true,
+        "sources": [
+          "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/",
+          "https://abg.gov.pg/index.php?%2Fnews%2Fread%2Fstatement-from-president-on-ratification-by-national-parliament="
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261206-2356-nz-investor-bougainville.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "20261205-reko-diq",
+        "title": "巴基斯坦与印度就矿区袭击责任发生争议",
+        "reason": "印度媒体转述外交部声明，未取得双方完整原始公告，不发布责任归属。",
+        "last_reviewed_at": "2026-12-07T00:04:46.122Z",
+        "retry_at": "2026-12-07T04:04:46+00:00",
+        "due": true,
+        "sources": [
+          "https://www.newindianexpress.com/india/2026/Dec/06/poorly-orchestrated-gimmicks-mea-rejects-paks-indian-proxies-claim-over-balochistan-mine-attack"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261207-0802-pacific-alliance.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:10",
+        "title": "孟加拉国猴痘首例报告",
+        "reason": "The Business Standard原文读取失败；阿纳多卢报道页面可访问但尚未核对完整正文和卫生部门病例确认原文，不能发布首例结论。",
+        "last_reviewed_at": "2026-12-07T04:04:31.008Z",
+        "retry_at": "2026-12-07T08:04:31+00:00",
+        "due": true,
+        "sources": [
+          "https://www.tbsnews.net/bangladesh/health/bangladesh-confirms-first-mpox-case-iedcr-1624276",
+          "https://www.aa.com.tr/en/asia-pacific/bangladesh-maintains-vigilance-over-mpox-says-no-airport-alert-issued/4149556"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261207-1203-hourly-a.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "audio:6b149df28b841ef58e564c95:passport",
+        "title": "菲律宾国防部长护照案检方建议起诉说法",
+        "reason": "节目简介宣称检方建议起诉；12月3日同一当地媒体Daily Tribune随后刊登司法部澄清，称网络流传文件非正式、检方尚未正式发出决定。尚未获得之后正式决定，不能发布起诉结论。仅读取节目简介，未转录音频。",
+        "last_reviewed_at": "2026-12-07T04:06:28.794Z",
+        "retry_at": "2026-12-07T08:06:28+00:00",
+        "due": true,
+        "sources": [
+          "https://www.xiaoyuzhoufm.com/episode/6b149df28b841ef58e564c95",
+          "https://tribune.net.ph/2026/12/02/prosecutors-gibo-lied-on-passport-form",
+          "https://tribune.net.ph/2026/12/03/doj-disowns-circulating-teodoro-indictment-document"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261207-1203-hourly-b.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "audio:6b1568f88b841ef58e573d49:nuclear-principles",
+        "title": "日本自民党讨论无核三原则紧急例外",
+        "reason": "小宇宙节目简介提示12月6日NHK讨论；共同社同稿多站转载不能计作独立来源。11月朝日电视台报道早期讨论并非12月6日新证据，尚未取得NHK原节目或独立当天报道。未转录音频。",
+        "last_reviewed_at": "2026-12-07T04:06:28.794Z",
+        "retry_at": "2026-12-07T08:06:28+00:00",
+        "due": true,
+        "sources": [
+          "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49",
+          "https://news.livedoor.com/article/detail/32991470/",
+          "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021109124.shtml",
+          "https://news.tv-asahi.co.jp/news_politics/articles/000547016.html"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261207-1203-hourly-b.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:02",
+        "title": "美军高层称中国曾进行太空武器拦截试验",
+        "reason": "Aju Press正文将核心主张归于美国印太司令；CNN转载页面读取失败，未取得独立试验证据，不能作为确认结果发布。",
+        "last_reviewed_at": "2026-12-07T08:06:29.719Z",
+        "retry_at": "2026-12-07T12:06:29+00:00",
+        "due": true,
+        "sources": [
+          "https://www.ajupress.com/view/20261206174804815",
+          "https://ktvz.com/politics/cnn-us-politics/2026/12/06/chinese-space-weapon-intercepted-a-missile-in-test-us-admiral-says/"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261207-1604-coverage-a.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "20261207-ng-voter-card-collection",
+        "title": "尼日利亚选民卡领取安排",
+        "reason": "Punch原文引用12月6日INEC社媒通知，尚未读取该原始公告，且属既有选举流程的阶段性安排，未作当天新政策处理。",
+        "last_reviewed_at": "2026-12-07T08:08:55.898Z",
+        "retry_at": "2026-12-07T12:08:55+00:00",
+        "due": true,
+        "sources": [
+          "https://punchng.com/inec-to-suspend-pvc-collection-december-31/"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261207-1608-coverage-b.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:32",
+        "title": "世卫组织警告刚果（金）战事影响埃博拉防控",
+        "reason": "ACP与半岛电视台都转述WHO总干事社交平台声明，未直接取得12月6日原文及独立袭击证据；12月4日疫情报告已有公开条目，暂不重复或确认死亡结果。",
+        "last_reviewed_at": "2026-12-07T08:08:55.898Z",
+        "retry_at": "2026-12-07T12:08:55+00:00",
+        "due": true,
+        "sources": [
+          "https://acp.cd/anglais/eastern-drc-ongoing-fighting-seriously-undermines-the-ebola-response-who/",
+          "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261207-1608-coverage-b.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:05",
+        "title": "沙特方面通报胡塞袭击后续",
+        "reason": "SPA原始网页本轮仅返回标题，新华社报道虽有现场采访但未充分独立确认新增袭击归属；既有12月5日沙特也门事件不改写，待更多证据。",
+        "last_reviewed_at": "2026-12-07T08:12:26.225Z",
+        "retry_at": "2026-12-07T12:12:26+00:00",
+        "due": true,
+        "sources": [
+          "https://english.news.cn/20261206/38de625cb29f44a58a8ace51ceed49be/c.html"
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261207-1611-coverage-c.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      }
+    ],
+    "remaining_due": 5
+  },
+  "latest_editorial": {
+    "audit_file": "data/editorial-runs/20261208-theater-visible-attribution.json",
+    "reviewed_at": "2026-12-08T05:11:35+00:00",
+    "stored_event_ids": [
+      "20261207-riyadh-houthi-missile-alert"
+    ],
+    "approved_not_stored": [],
+    "held": [],
+    "rejected_count": 0
+  },
+  "daily_coverage": {
+    "date": "2026-12-08",
+    "timezone": "Asia/Singapore",
+    "regions": {
+      "亚洲": {
+        "new_publications": 8,
+        "recent_new_events": 8,
+        "older_backfills": 0,
+        "earlier_event_dates": 8,
+        "updated_events": 3,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 2
+      },
+      "欧洲": {
+        "new_publications": 6,
+        "recent_new_events": 6,
+        "older_backfills": 0,
+        "earlier_event_dates": 6,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 4
+      },
+      "美洲": {
+        "new_publications": 5,
+        "recent_new_events": 5,
+        "older_backfills": 0,
+        "earlier_event_dates": 5,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 5
+      },
+      "非洲": {
+        "new_publications": 5,
+        "recent_new_events": 5,
+        "older_backfills": 0,
+        "earlier_event_dates": 5,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 5
+      },
+      "大洋洲": {
+        "new_publications": 6,
+        "recent_new_events": 5,
+        "older_backfills": 1,
+        "earlier_event_dates": 6,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 5
+      }
+    },
+    "unknown_first_publication_count": 113,
+    "unknown_update_time_count": 1,
+    "goal_basis": "First published today, event date within today and prior three calendar days; older backfills and updates listed separately.",
+    "quality_first": true,
+    "hard_quota": false
+  },
+  "theaters": {
+    "俄乌战区": {
+      "event_ids": [
+        "20261207-nato-eastern-posture-peace-talks"
+      ],
+      "distinct_events": 1,
+      "minimum_goal": 5,
+      "minimum_gap": 4
+    },
+    "美以伊战区": {
+      "event_ids": [
+        "20261205-2",
+        "20261207-iran-diplomatic-proposal-mediation"
+      ],
+      "distinct_events": 2,
+      "minimum_goal": 5,
+      "minimum_gap": 3
+    },
+    "胡塞沙特战区": {
+      "event_ids": [
+        "20261207-riyadh-houthi-missile-alert"
+      ],
+      "distinct_events": 1,
+      "minimum_goal": 5,
+      "minimum_gap": 4
+    }
+  },
+  "audio": {
+    "finished_at": "2026-12-08T03:53:57+00:00",
+    "checked_at": "2026-12-08T03:53:57+00:00",
+    "attempted_this_run": 0,
+    "completed_this_run": 0,
+    "failed_this_run": 0,
+    "pending_total": 0,
+    "completed_total": 6,
+    "status": "receipt_current",
+    "ximalaya": "not_verified: no validated RSS endpoint configured",
+    "evidence_file": "data/audio-runs/latest.json"
+  },
+  "relay": [
+    {
+      "chat_id": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+      "last_successful_read_at": "2026-12-08T04:29:55+00:00",
+      "gap": false,
+      "status": "receipt_current"
+    },
+    {
+      "chat_id": "01a237f4-9a51-7100-b306-b4d28c8b8469",
+      "last_successful_read_at": "2026-12-08T04:29:55+00:00",
+      "gap": false,
+      "status": "receipt_current"
+    }
+  ],
+  "deployment": {
+    "status": "not_checked",
+    "revision": null
+  },
+  "notice": "Derived view of existing evidence. Receipt current is not full coverage. Stored is not deployed. Theater counts use explicit tags; suspected duplicate event IDs require editorial correction. No factual approval or source read is implied."
+}

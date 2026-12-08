@@ -34,6 +34,11 @@ def urls_for(row):
                    and urlsplit(u).scheme == 'https' and urlsplit(u).hostname})
 
 
+def episode_url(url):
+    parsed = urlsplit(url)
+    return parsed.hostname in {'www.xiaoyuzhoufm.com', 'xiaoyuzhoufm.com'} and parsed.path.startswith('/episode/')
+
+
 def import_chat_messages(chat_id, messages, known_ids, now):
     """Consume application-tool results, never browser credentials or user prompts."""
     known, result = set(known_ids), []
@@ -100,7 +105,10 @@ def build_queue(candidates, leads, decisions, public, now):
     # Union exact URL overlaps only. Semantic event merges remain editorial decisions.
     groups, owner = {}, {}
     for number, obs in enumerate(observations):
-        roots = {owner[u] for u in obs['urls'] if u in owner}
+        # An episode contains many unrelated stories. Keep its URL as evidence,
+        # but only an identical input identity can merge through that container.
+        keys = [(u + '\0' + obs['key']) if episode_url(u) else u for u in obs['urls']]
+        roots = {owner[u] for u in keys if u in owner}
         root = min(roots) if roots else number
         merged = groups.setdefault(root, [])
         for other in roots - {root}:
@@ -108,12 +116,12 @@ def build_queue(candidates, leads, decisions, public, now):
         merged.append(obs)
         for item in merged:
             for u in item['urls']:
-                owner[u] = root
+                owner[(u + '\0' + item['key']) if episode_url(u) else u] = root
     event_urls = {}
     for event in public:
         for s in event.get('sources', []):
             u = s.get('url')
-            if u:
+            if u and not episode_url(u):
                 event_urls.setdefault(canonical_url(u), set()).add(event['event_id'])
     ordered = sorted(decisions, key=lambda d: aware(d['reviewed_at']))
     by_version, by_legacy = {}, {}

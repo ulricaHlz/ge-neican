@@ -36,10 +36,14 @@
       "scope": "也门/胡塞与沙特相关冲突、红海/曼德海峡相关航运，以及用户原已确认的加沙范围；不把所有沙特或伊朗新闻纳入。",
       "source_entrypoints": [
         "https://aa.com.tr/en/middle-east",
+        "https://aa.com.tr/en/rss/default?cat=live",
         "https://www.spa.gov.sa/",
         "https://www.ukmto.org/recent-incidents",
-        "https://www.ochaopt.org/updates"
-      ]
+        "https://www.ochaopt.org/updates",
+        "https://www.wfp.org/news",
+        "https://news.maritime-executive.com/"
+      ],
+      "selection_guidance": "每轮不足5条时，从统一队列定向取胡塞/也门/红海/曼德海峡候选分批核读，不只读队列前20条。军事、航运、外交、人道与基础设施均覆盖；播客不同段落不因共享节目URL视为同事件。候选和旧稿不计新增，披露日期与行动日期分开。"
     }
   ],
   "source_notice": "Entry URLs guide discovery, not proof an endpoint or specific report was read successfully. Log each actual source read and failure.",

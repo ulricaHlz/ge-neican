@@ -1,0 +1,89 @@
+{
+  "checked_at": "2026-12-08T09:08:04+00:00",
+  "lane": "urgent",
+  "environment": "local",
+  "health": [
+    {
+      "source_id": "ME_AA_RSS",
+      "status": "ok",
+      "http_status": 200,
+      "count": 30,
+      "dated_count": 30,
+      "recent_count": 30,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-08T08:57:37+00:00",
+      "latest_source_date": null,
+      "url": "https://aa.com.tr/en/rss/default?cat=live",
+      "method": "rss",
+      "signature": "78fa5da620d9e7d09aa59822c4dd7f3a48f2b69dd5c9ca6352611db866806f63"
+    },
+    {
+      "source_id": "ME_AA_INDEX",
+      "status": "freshness_unknown",
+      "http_status": 200,
+      "count": 2,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 2,
+      "latest_published_at": null,
+      "latest_source_date": null,
+      "url": "https://aa.com.tr/en/middle-east",
+      "method": "html",
+      "signature": "d50e70937173f635892508071412192f79c1f0e628640de33d06cfe92e4e26a6"
+    },
+    {
+      "source_id": "ME_UKMTO",
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": null,
+      "url": "https://www.ukmto.org/recent-incidents",
+      "method": "html",
+      "signature": "2000e4952fccd1f976ad592a7f3c6cbf3cc4926a6c2b9e6a03211f4b09ec60b3"
+    },
+    {
+      "source_id": "ME_OCHA_OPT",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://www.ochaopt.org/updates",
+      "method": "html",
+      "signature": "3d9af2ca7edef9110956d3f960916e888b680e2476ce34b4c57bde854755255d"
+    },
+    {
+      "source_id": "ME_MARITIME",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "url": "https://news.maritime-executive.com/",
+      "method": "html",
+      "signature": "fa8020ca32e566fb087f8a9177e6a2c6834344387f1acf59645b2daa7863b878"
+    },
+    {
+      "source_id": "ME_SPA",
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": null,
+      "url": "https://www.spa.gov.sa/",
+      "method": "html",
+      "signature": "60faf23f41e91f4ce2f64624355fd0eec840ea18a4e68849344f75b34afa586a"
+    }
+  ],
+  "observed": 32,
+  "new_candidates": 32,
+  "retained_candidates": 32,
+  "verified": 0,
+  "published": 0,
+  "model_calls": 0
+}

@@ -11,6 +11,18 @@ NOW = '2026-12-08T01:00:00+00:00'
 
 
 class LeadQueueTests(unittest.TestCase):
+    def test_different_audio_segments_do_not_merge_or_inherit_unrelated_public_events(self):
+        episode='https://www.xiaoyuzhoufm.com/episode/abc123'
+        germany='https://example.com/german-forecast'
+        leads=[dict(lead_id='audio:abc123:277-forecast',title='German forecast',source_urls=[episode,germany]),
+               dict(lead_id='audio:abc123:422-yemen',title='Yemen telecom',source_urls=[episode])]
+        public=[dict(event_id='german-event',sources=[dict(url=episode),dict(url=germany)])]
+        entries=build_queue([],leads,[],public,NOW)['entries']
+        self.assertEqual(len(entries),2)
+        yemen=next(e for e in entries if e['title']=='Yemen telecom')
+        self.assertEqual(yemen['related_event_ids'],[])
+        self.assertEqual(yemen['status'],'pending')
+
     def observation(self, **kw):
         return dict(candidate_id='raw-id', title='New agreement',
                     url='https://example.com/news/1?utm_source=x',

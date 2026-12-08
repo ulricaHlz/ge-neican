@@ -1753,5 +1753,146 @@
       "environment": "local Windows system TLS",
       "scope": "Candidate extraction and date precision only; cloud reachability checked separately."
     }
+  },
+  {
+    "id": "ME_AA_RSS",
+    "name": "阿纳多卢通讯社英文实时RSS",
+    "url": "https://aa.com.tr/en/rss/default?cat=live",
+    "method": "rss",
+    "type": "state_media",
+    "region": "亚洲",
+    "countries": [
+      "GLOBAL"
+    ],
+    "monitor_lane": "urgent",
+    "status": "pending_validation",
+    "discovery_provenance": {
+      "kind": "houthi_saudi_coverage_repair",
+      "checked_at": "2026-12-08T09:07:47+00:00",
+      "scope": "Source discovery only; no factual approval"
+    },
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "id": "ME_AA_INDEX",
+    "name": "阿纳多卢通讯社中东索引",
+    "url": "https://aa.com.tr/en/middle-east",
+    "method": "html",
+    "type": "state_media",
+    "link_pattern": "^https://aa\\.com\\.tr/en/middle-east/[^/?]+/\\d+$",
+    "card_class": "pb-4",
+    "card_date_pattern": "\\b\\d{1,2} [A-Z][a-z]+ \\d{4}\\b",
+    "card_date_format": "%d %B %Y",
+    "region": "亚洲",
+    "countries": [
+      "GLOBAL"
+    ],
+    "monitor_lane": "urgent",
+    "status": "pending_validation",
+    "discovery_provenance": {
+      "kind": "houthi_saudi_coverage_repair",
+      "checked_at": "2026-12-08T09:07:47+00:00",
+      "scope": "Source discovery only; no factual approval"
+    },
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "id": "ME_UKMTO",
+    "name": "英国海上贸易行动办公室事件通报",
+    "url": "https://www.ukmto.org/recent-incidents",
+    "method": "html",
+    "type": "government",
+    "link_pattern": "/-/media/ukmto/[^?#]+\\.pdf",
+    "url_date_pattern": "/(\\d{8})[^/]*\\.pdf",
+    "url_date_format": "%Y%m%d",
+    "collection_note": "具体通报PDF为候选；403和无法提取须保留失败，不以入口名称声称读过事件。",
+    "region": "亚洲",
+    "countries": [
+      "GLOBAL"
+    ],
+    "monitor_lane": "urgent",
+    "status": "pending_validation",
+    "discovery_provenance": {
+      "kind": "houthi_saudi_coverage_repair",
+      "checked_at": "2026-12-08T09:07:47+00:00",
+      "scope": "Source discovery only; no factual approval"
+    },
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "id": "ME_OCHA_OPT",
+    "name": "OCHA巴勒斯坦人道更新",
+    "url": "https://www.ochaopt.org/updates",
+    "method": "html",
+    "type": "international",
+    "link_pattern": "^https://www\\.ochaopt\\.org/content/[^/?]+$",
+    "collection_note": "索引发现候选；具体报告日期及新变化须由编辑核读，不把旧人道报告算今日新事。",
+    "region": "亚洲",
+    "countries": [
+      "GLOBAL"
+    ],
+    "monitor_lane": "urgent",
+    "status": "pending_validation",
+    "discovery_provenance": {
+      "kind": "houthi_saudi_coverage_repair",
+      "checked_at": "2026-12-08T09:07:47+00:00",
+      "scope": "Source discovery only; no factual approval"
+    },
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "id": "ME_MARITIME",
+    "name": "The Maritime Executive海事新闻",
+    "url": "https://news.maritime-executive.com/",
+    "method": "html",
+    "type": "media",
+    "link_pattern": "^https://news\\.maritime-executive\\.com/article/[^/?]+$",
+    "collection_note": "海事专业补充来源；没有日期时保留未知，具体文章须核验事件日期和报道日期。",
+    "region": "亚洲",
+    "countries": [
+      "GLOBAL"
+    ],
+    "monitor_lane": "urgent",
+    "status": "pending_validation",
+    "discovery_provenance": {
+      "kind": "houthi_saudi_coverage_repair",
+      "checked_at": "2026-12-08T09:07:47+00:00",
+      "scope": "Source discovery only; no factual approval"
+    },
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "id": "ME_SPA",
+    "name": "沙特通讯社",
+    "url": "https://www.spa.gov.sa/",
+    "method": "html",
+    "type": "state_media",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "link_pattern": "^https://www\\.spa\\.gov\\.sa/(?:en/)?N\\d+$",
+    "collection_note": "实际返回客户端页面而无新闻链接；保留pending_validation和真实空结果，不声称已能稳定采集。",
+    "region": "亚洲",
+    "countries": [
+      "SA"
+    ],
+    "monitor_lane": "urgent",
+    "status": "pending_validation",
+    "discovery_provenance": {
+      "kind": "houthi_saudi_coverage_repair",
+      "checked_at": "2026-12-08T09:07:47+00:00",
+      "scope": "Source discovery only; no factual approval"
+    }
   }
 ]

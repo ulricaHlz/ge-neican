@@ -1,0 +1,83 @@
+{
+  "probes": [
+    {
+      "id": "AA",
+      "url": "https://www.aa.com.tr/en/middle-east",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "id": "UKMTO",
+      "url": "https://www.ukmto.org/recent-incidents",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "SPA",
+      "url": "https://www.spa.gov.sa/",
+      "status": 200,
+      "bytes": 171525,
+      "rss_links": [],
+      "date_examples": [],
+      "rss_head": null
+    },
+    {
+      "id": "OCHA",
+      "url": "https://www.ochaopt.org/updates",
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "id": "RELIEFWEB",
+      "url": "https://reliefweb.int/updates/rss.xml?search=Yemen",
+      "status": 202,
+      "bytes": 0,
+      "rss_links": [],
+      "date_examples": [],
+      "rss_head": ""
+    },
+    {
+      "id": "SABA",
+      "url": "https://www.sabanew.net/",
+      "error": "HTTPError: HTTP Error 406: Not Acceptable"
+    },
+    {
+      "id": "AA_RSS",
+      "url": "https://aa.com.tr/en/rss/default?cat=live",
+      "status": 200,
+      "bytes": 19528,
+      "rss_links": [],
+      "date_examples": [],
+      "rss_head": null
+    },
+    {
+      "id": "MARITIME",
+      "url": "https://news.maritime-executive.com/",
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "id": "OCHA_RETRY",
+      "url": "https://www.ochaopt.org/updates",
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "id": "AA_HTML",
+      "url": "https://aa.com.tr/en/middle-east",
+      "status": 200,
+      "bytes": 458508,
+      "rss_links": [
+        "<link rel=\"alternate\" type=\"application/rss+xml\" href=\"https://www.aa.com.tr/en/rss/\" title=\"Anadolu Ajansı » Rss\"/>"
+      ],
+      "date_examples": [
+        "2026-12-08T05:35:00.92",
+        "2026-12-08T02:35:39.717",
+        "2026-12-08T05:33:20.39",
+        "2026-12-08T02:34:27.413"
+      ],
+      "rss_head": null
+    }
+  ],
+  "cached_reparse": {
+    "url": "https://aa.com.tr/en/middle-east",
+    "fetched_at": "2026-12-08T09:03:57+00:00",
+    "candidate_count": 14,
+    "note": "Earlier actual HTML response had dated stories; latest network attempt returned only two undated links. Keep latest health unknown, never replace it with cached success."
+  }
+}

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:59:57+00:00",
+  "generated_at": "2026-12-08T02:35:43+00:00",
   "counts": {
     "held": 1,
-    "pending": 2336,
+    "pending": 2339,
     "processed": 11,
     "update_candidate": 20
   },
@@ -128,6 +128,37 @@
       ],
       "candidate_ids": [
         "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:28"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:17c916806203c86f486caba7",
+      "title": "AI与网络安全",
+      "urls": [
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "reported_claim": "## AI与网络安全\n：补读Anthropic与OpenAI的密码学联合声明，企业称将加快自身系统迁移，技术细节尚未公开验证。[联合声明](https://www.anthropic.com/news/joint-statement-cryptography)",
+      "versions": [
+        "10c266cab44d2d0f6b36511cbf81396e95f4f17feab7cbbf95097d269e75daba"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:01a237f4-9a51-7100-b306-b4d28c8b8469:msg_083d025de8f6e388016b1769358e1087d09c9daadec4b4eec3:1ca04ad6dbb0354b",
+          "version": "10c266cab44d2d0f6b36511cbf81396e95f4f17feab7cbbf95097d269e75daba",
+          "title": "AI与网络安全",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "chat:01a237f4-9a51-7100-b306-b4d28c8b8469:msg_083d025de8f6e388016b1769358e1087d09c9daadec4b4eec3:1ca04ad6dbb0354b"
       ],
       "channels": [
         "chat"
@@ -676,39 +707,7 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending"
-    },
-    {
-      "lead_id": "lead:6f07c2ebbc6c063266a47567",
-      "title": "中国、美国：美军高层披露中国曾进行太空武器拦截试验",
-      "urls": [
-        "https://ktvz.com/politics/cnn-us-politics/2026/12/06/chinese-space-weapon-intercepted-a-missile-in-test-us-admiral-says/",
-        "https://www.ajupress.com/view/20261206174804815"
-      ],
-      "reported_claim": "**02｜中国、美国：美军高层披露中国曾进行太空武器拦截试验**\n\n实际试验据称发生于10月下旬；12月4日媒体披露，12月5日美军高层公开回应 · 军事\n\n美国印太司令部司令帕帕罗在里根国防论坛表示，中国曾尝试利用部署在轨道上的武器拦截从地面发射的导弹。\n\n目前公开证据主要来自美国军事官员及情报消息人士，中国方面尚未公开确认相关试验及其结果。\n\n**影响：** 如果相关技术得到进一步证实，导弹防御与反卫星能力之间的技术边界将更加模糊，可能加速中美天基军事系统竞争。\n\n来源：、。\n\n",
-      "versions": [
-        "fc04a00b525d1493fe7b8606b4180d3f54cefc8ae12b085c59c3355346713cb8"
-      ],
-      "observations": [
-        {
-          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:02",
-          "version": "fc04a00b525d1493fe7b8606b4180d3f54cefc8ae12b085c59c3355346713cb8",
-          "title": "中国、美国：美军高层披露中国曾进行太空武器拦截试验",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:02"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending"
     }
   ],
-  "remaining_actionable": 2336
+  "remaining_actionable": 2339
 }

@@ -1,0 +1,102 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑（用户授权分批清理旧暂缓）",
+  "reviewed_at": "2026-12-08T06:05:38+00:00",
+  "items": [
+    {
+      "event_id": "20261204-drc-bundibugyo-vaccine-trial",
+      "topic_id": "drc-bundibugyo-outbreak",
+      "region": "非洲",
+      "category": "政治",
+      "time": "2026-12-04",
+      "title": "世卫组织警告战事阻碍刚果（金）埃博拉防控，疫苗试验继续",
+      "facts": "世界卫生组织12月4日通报，刚果（金）本迪布焦病毒病疫情仍有持续传播；截至12月2日累计报告12550例确诊和6209例确诊死亡。候选疫苗ChAdOx1 BDBV于11月30日进入试验，尚非获批疫苗。另据刚果通讯社12月7日报道，世卫组织总干事12月6日警告，东部战事与人口流离失所正在阻碍病例追踪及防控。",
+      "countries": [
+        "刚果（金）"
+      ],
+      "sources": [
+        {
+          "name": "刚果通讯社",
+          "url": "https://acp.cd/anglais/eastern-drc-ongoing-fighting-seriously-undermines-the-ebola-response-who/"
+        },
+        {
+          "name": "世界卫生组织12月4日疫情通报",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+        }
+      ],
+      "uncertainty": "累计病例为WHO截至12月2日口径，不是今天新增；战事影响为世卫组织警告，不代表候选疫苗已经获批。",
+      "discovery_source": "国际热搜局1202节目线索；以世卫组织12月4日通报核验",
+      "verification": "B",
+      "immediate_score": 76,
+      "longitudinal_score": 80,
+      "display_level": "A",
+      "candidate_ids": [
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:32"
+      ],
+      "lead_versions": [],
+      "evidence_notes": "把12月6日防控受阻警告合并进既有疫情事件，不重复建卡；实际复核WHO原通报及ACP全文。避开未独立核实的袭击责任和新增死亡数字。",
+      "editorial_review": {
+        "value_rationale": "把12月6日防控受阻警告合并进既有疫情事件，不重复建卡；实际复核WHO原通报及ACP全文。避开未独立核实的袭击责任和新增死亡数字。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "刚果通讯社",
+        "source_checks": [
+          {
+            "url": "https://acp.cd/anglais/eastern-drc-ongoing-fighting-seriously-undermines-the-ebola-response-who/",
+            "read_at": "2026-12-08T06:05:38+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "WHO Director-General statement reported by ACP",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+            "read_at": "2026-12-08T06:05:38+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "World Health Organization Disease Outbreak News",
+            "source_kind": "official"
+          }
+        ]
+      },
+      "change_kind": "substantive_update",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "title": "针对本迪布焦病毒的候选疫苗进入试验",
+          "text": "WHO通报称ChAdOx1 BDBV进入Tumaini试验，评估预防效果；进入试验不等于有效性已获证实。",
+          "sources": [
+            {
+              "name": "WHO原始通报",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "title": "WHO公布疫情与防控约束",
+          "text": "WHO发布截至12月2日疫情统计，并指出安全局势、人员流动及资源不足影响防控。",
+          "sources": [
+            {
+              "name": "WHO原始通报",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "title": "世卫总干事进一步警告战事阻碍防控",
+          "text": "ACP报道总干事对东部暴力及流离失所阻碍防控的警告；不在此追加未独立核实的袭击伤亡。",
+          "sources": [
+            {
+              "name": "ACP具名报道",
+              "url": "https://acp.cd/anglais/eastern-drc-ongoing-fighting-seriously-undermines-the-ebola-response-who/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

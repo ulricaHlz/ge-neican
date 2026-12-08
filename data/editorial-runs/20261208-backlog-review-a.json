@@ -1,0 +1,92 @@
+{
+  "run_id": "20261208-backlog-review-a",
+  "input_file": "20261208-backlog-review-a.json",
+  "input_hash": "8dc3275337d94731f3163b3bcaf674712d74868bfc87baf2bd557981e8e669e5",
+  "reviewed_by": "自动模型编辑（用户授权分批清理旧暂缓）",
+  "reviewed_at": "2026-12-08T06:05:38+00:00",
+  "processed_at": "2026-12-08T06:09:27+00:00",
+  "coverage_notes": "本批实际复核原20项中的10项：5个新事件提请入库（其中12月4日炼厂项目为较早补录），1个既有刚果金疫情事件实质合并更新，4项明确排除/关闭旧误导线索。没有声称其余10项已经核验或全部清空；余项留在原统一台账，下轮优先复查。新事件日期保留实际发生/公开报道日，不冒充12月8日新闻。NNPC原站、AP执行案及France24也门原文失败不写read。原每小时任务不改；本轮不是五洲或战区覆盖全检。",
+  "decisions": [
+    {
+      "lead_id": "gulf-diplomacy",
+      "title": "海湾安全外交",
+      "reason": "旧线索只有“海湾安全外交”泛称，没有独立具体行动、日期或来源；已有多哈论坛及具体外交接触记录。关闭笼统重复任务，未来具体新事件以新版本入队，不把此泛称无限暂缓。",
+      "sources": [],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261207-ng-voter-card-collection",
+      "title": "尼日利亚选民卡领取安排",
+      "reason": "本轮已读Punch完整报道，核心为既有选举流程的领卡时段/地点安排，未见全国制度改变、结果变化或重大争议。按现行价值标准排除，原因不是缺第二来源。",
+      "sources": [
+        "https://punchng.com/inec-to-suspend-pvc-collection-december-31/"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:45",
+      "title": "所罗门群岛选举委员会主席就职",
+      "reason": "本轮已读所罗门政府原文：原主席返回领导岗位开始新任期，未见重大制度变化。一般人事就职按价值排除，不再因只有同源公告长期暂缓。",
+      "sources": [
+        "https://solomons.gov.sb/mrs-taeasi-sanga-sworn-in-as-chairperson-of-the-electoral-commission/",
+        "https://www.solomontimes.com/news/taeasi-sanga-sworn-in-as-electoral-commission-chairperson/13462",
+        "https://islandsbusiness.com/pacnews/pacnews-two-07-december-2026/"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "audio:6b149df28b841ef58e564c95:passport",
+      "title": "菲律宾国防部长护照案检方建议起诉说法",
+      "reason": "本轮重新核读Daily Tribune 12月3日澄清，网络文件非正式、检方尚未正式发出决定；公开事件20261203-ph-teodoro-passport-review已保留这一更正。关闭旧“建议起诉即已起诉”的误导线索，不重复建卡；以后正式决定应作为新版本核验。",
+      "sources": [
+        "https://www.xiaoyuzhoufm.com/episode/6b149df28b841ef58e564c95",
+        "https://tribune.net.ph/2026/12/02/prosecutors-gibo-lied-on-passport-form",
+        "https://tribune.net.ph/2026/12/03/doj-disowns-circulating-teodoro-indictment-document"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261205-qatar-amir-lavrov-meeting",
+      "title": "卡塔尔通报埃米尔在多哈论坛期间会见俄外长",
+      "decision": "approved",
+      "reason": "高级外交会见有明确官方原文；从既有多哈论坛活动中区分具体双边接触，不把未列明的议题写成已谈妥。",
+      "approval_file": "editorial-b7aa398e0b372b75e3d88207.json"
+    },
+    {
+      "lead_id": "20261204-nnpc-china-refinery-partnership",
+      "title": "NNPC据报与中国相关财团签署两座炼厂合作协议",
+      "decision": "approved",
+      "reason": "跨国能源基础设施合作从初步评估推进至合作协议；以实际读到的具名地区媒体归属报道，不把同源转载当独立确认。原NNPC网页本轮读取失败，未伪填已读。",
+      "approval_file": "editorial-b003bc3324de7a6699a5024d.json"
+    },
+    {
+      "lead_id": "20261206-bangladesh-mpox-confirmation",
+      "title": "孟加拉国通报猴痘病例，卫生部门澄清未发布机场警报",
+      "decision": "approved",
+      "reason": "具有跨境公共卫生价值；实际核读完整报道，保留部门表述差异，不沿用“各机场已全面警报”的笼统结论。",
+      "approval_file": "editorial-dcf7730acdbea51e4f7673f4.json"
+    },
+    {
+      "lead_id": "20261206-wwf-australia-electrification-export-risk",
+      "title": "WWF报告提示亚洲电气化加快带来的澳洲能源出口风险",
+      "decision": "approved",
+      "reason": "实际阅读研究原文关键结论及能源贸易结构，具有长期跨境经济价值；日期采用12月6日首次见到的具名媒体报道日，报告首次发布日期未确认，不冒称报告当天发布。",
+      "approval_file": "editorial-461734ccbc002d5629ec5a78.json"
+    },
+    {
+      "lead_id": "20261205-ecuador-chile-extradition",
+      "title": "厄瓜多尔部长通报逮捕智利前警官，引渡程序待推进",
+      "decision": "approved",
+      "reason": "跨国司法与历史追责进展；本轮实际核读当地媒体全文，以部长通报为归属，不再把独立拘押证明作为报道通报存在的前提，也不宣称引渡完成。",
+      "approval_file": "editorial-09bf5828555c32afbd57b5c7.json"
+    },
+    {
+      "lead_id": "20261204-drc-bundibugyo-vaccine-trial",
+      "title": "世卫组织警告战事阻碍刚果（金）埃博拉防控，疫苗试验继续",
+      "decision": "approved",
+      "reason": "把12月6日防控受阻警告合并进既有疫情事件，不重复建卡；实际复核WHO原通报及ACP全文。避开未独立核实的袭击责任和新增死亡数字。",
+      "approval_file": "editorial-16928639e99d90df0aaa885e.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

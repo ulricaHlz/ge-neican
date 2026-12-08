@@ -1,6 +1,6 @@
 {
   "kind": "audio_execution",
-  "checked_at": "2026-12-08T02:18:05+00:00",
+  "checked_at": "2026-12-08T02:41:49+00:00",
   "discovery": {
     "visible_episodes": 15,
     "discovered_past_72h": 5,
@@ -8,133 +8,32 @@
     "visible_list_reaches_72h_boundary": true,
     "ximalaya": "not_verified: no validated RSS endpoint configured"
   },
-  "attempted_this_run": 3,
-  "completed_this_run": 3,
+  "attempted_this_run": 0,
+  "completed_this_run": 0,
   "failed_this_run": 0,
-  "episodes": [
-    {
-      "episode_id": "6b149df28b841ef58e564c95",
-      "url": "https://www.xiaoyuzhoufm.com/episode/6b149df28b841ef58e564c95",
-      "title": "花60万欧元买外国护照，菲律宾防长特奥多罗被喊下台",
-      "published_at": "2026-12-06T03:30:00.000Z",
-      "status": "machine_transcript_unreviewed",
-      "segment_count": 117,
-      "audio_bytes": 6037415,
-      "audio_sha256": "c3bc1a20288726b1f28901734a9c3fd9912c2388d7110c939d61ff4f68b8ce7f",
-      "audio_duration_seconds": 372.84,
-      "final_speech_end": 360.88,
-      "model": "small",
-      "transcript_sha256": "91a5b89a0a714b3a73691169c4efa853428922ab6f6058a215199d13c9b53330",
-      "transcript_storage": "private",
-      "fact_verification": "pending",
-      "audio_storage": "download_cache_removed_after_success"
-    },
-    {
-      "episode_id": "6b141c731cf81347ed8344aa",
-      "url": "https://www.xiaoyuzhoufm.com/episode/6b141c731cf81347ed8344aa",
-      "title": "1206|美军F-16战机坠毁，伊朗称遭美军误击；比特币跌破5万美元，52万人爆仓；沈海高速隧道起火26人遇难。",
-      "published_at": "2026-12-05T15:57:39.519Z",
-      "status": "machine_transcript_unreviewed",
-      "segment_count": 255,
-      "audio_bytes": 14194525,
-      "audio_sha256": "450224d21277330f5dd999a3a971d7203997276cf7d837728ce399e7d84dae9e",
-      "audio_duration_seconds": 876.78,
-      "final_speech_end": 868.6,
-      "model": "small",
-      "transcript_sha256": "6198b6c649fb1435dcc9eff716f67039eb79c0a0911e91c402ad8b6ebda91280",
-      "transcript_storage": "private",
-      "fact_verification": "pending",
-      "audio_storage": "download_cache_removed_after_success"
-    },
-    {
-      "episode_id": "6b1362a61cf81347ed8253d4",
-      "url": "https://www.xiaoyuzhoufm.com/episode/6b1362a61cf81347ed8253d4",
-      "title": "中东军购大户打不过 “拖鞋军”：沙特和胡塞武装的和谈到底卡在哪里？",
-      "published_at": "2026-12-05T01:11:38.993Z",
-      "status": "machine_transcript_unreviewed",
-      "segment_count": 172,
-      "audio_bytes": 8548432,
-      "audio_sha256": "120663bdaa2d9d5f77f48b57b54b02d6e2c279135e3aeafb7de6e783047a062e",
-      "audio_duration_seconds": 527.98,
-      "final_speech_end": 524.7,
-      "model": "small",
-      "transcript_sha256": "3131596a81fa23b623a48c3c98897691b87c4ec92a057e1207f6980f43bd082d",
-      "transcript_storage": "private",
-      "fact_verification": "pending",
-      "audio_storage": "download_cache_removed_after_success"
-    }
-  ],
+  "episodes": [],
   "recovered_private_transcripts": [],
   "gpu_called": false,
-  "explicit_backfill_ids": [
-    "6b149df28b841ef58e564c95",
-    "6b141c731cf81347ed8344aa",
-    "6b1362a61cf81347ed8253d4"
-  ],
   "pending_total": 0,
   "completed_total": 6,
-  "finished_at": "2026-12-08T02:27:22+00:00",
-  "platform_checks": {
-    "ximalaya": {
-      "checked_at": "2026-12-08T02:29:14+00:00",
-      "status": "blocked_discovery",
-      "album_url": "https://www.ximalaya.com/album/125985012",
-      "album_title": "环球新观察",
-      "browser_result": "Public album loaded but displayed zero tracks.",
-      "public_tracks_api_result": {
-        "ret": 407,
-        "msg": "webtk缺失",
-        "isNeedLogin": false
+  "finished_at": "2026-12-08T02:41:49+00:00",
+  "lead_handoff": {
+    "lead_count": 3,
+    "lead_batch": "data/lead-inbox/audio-20261208-0241-verified-discovery.json",
+    "status": "prepared_not_yet_remotely_verified",
+    "reviewed_audio_ranges": [
+      {
+        "start": 305.53,
+        "end": 336.29
       },
-      "known_enclosure_check": {
-        "http": 200,
-        "content_type": "text/plain; charset=utf-8",
-        "content_length": 7,
-        "result": "not_audio"
+      {
+        "start": 497.76,
+        "end": 529.2
       },
-      "rss_configured": false,
-      "downloaded_episodes": 0,
-      "transcribed_episodes": 0,
-      "next_step": "需要该专辑有效的创作者公开RSS或能正常播放的公开单集链接；不得猜造RSS、绕过访问限制或将其他平台冒充喜马拉雅。"
-    }
-  },
-  "verified_at": "2026-12-08T02:29:14+00:00",
-  "private_transcript_checks": [
-    {
-      "episode_id": "6b16b32e1cf81347ed86c328",
-      "segments": 282,
-      "sha256": "a95a3bc43010419224a5416d958dcc9480be428d26a90573e8bf913dfbe48005",
-      "verified": true
-    },
-    {
-      "episode_id": "6b1552f38b841ef58e571949",
-      "segments": 201,
-      "sha256": "ae4d9b8b9777b9db6af5db0cb0ea7b4f82f450473c89b313807b828cae58f3b2",
-      "verified": true
-    },
-    {
-      "episode_id": "6b1568f88b841ef58e573d49",
-      "segments": 292,
-      "sha256": "ec43ff17d3b0a81092c722049aebdff8a59237048a1fb3558a744ce81f365c09",
-      "verified": true
-    },
-    {
-      "episode_id": "6b149df28b841ef58e564c95",
-      "segments": 117,
-      "sha256": "91a5b89a0a714b3a73691169c4efa853428922ab6f6058a215199d13c9b53330",
-      "verified": true
-    },
-    {
-      "episode_id": "6b141c731cf81347ed8344aa",
-      "segments": 255,
-      "sha256": "6198b6c649fb1435dcc9eff716f67039eb79c0a0911e91c402ad8b6ebda91280",
-      "verified": true
-    },
-    {
-      "episode_id": "6b1362a61cf81347ed8253d4",
-      "segments": 172,
-      "sha256": "3131596a81fa23b623a48c3c98897691b87c4ec92a057e1207f6980f43bd082d",
-      "verified": true
-    }
-  ]
+      {
+        "start": 679.6,
+        "end": 701.6
+      }
+    ]
+  }
 }

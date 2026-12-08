@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:07:37+00:00",
+  "generated_at": "2026-12-08T07:50:21+00:00",
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,11 +8,11 @@
   "queue": {
     "counts": {
       "held": 1,
-      "pending": 2912,
+      "pending": 2989,
       "processed": 15,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-08T07:07:37+00:00",
+    "generated_at": "2026-12-08T07:50:21+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -303,16 +303,16 @@
   ],
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-08T07:07:37+00:00",
+    "generated_at": "2026-12-08T07:50:21+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 4,
-      "ok": 21,
-      "error": 11,
-      "stale": 2,
-      "freshness_unknown": 23,
+      "ok": 26,
+      "error": 13,
+      "stale": 3,
+      "freshness_unknown": 14,
       "blocked": 4,
-      "dated_index": 2
+      "dated_index": 5
     },
     "attention": [
       {
@@ -338,12 +338,12 @@
       {
         "source_id": "AS_HK",
         "status": "error",
-        "url": "https://news.rthk.hk/rthk/en/rss.htm",
-        "error": "ParseError: not well-formed (invalid token): line 115, column 772",
-        "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T07:07:02+00:00",
+        "url": "https://rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
+        "error": "URLError: <urlopen error timed out>",
+        "environment": "local Windows system TLS",
+        "last_attempt_at": "2026-12-08T07:34:12+00:00",
         "retry_after": null,
-        "consecutive_failures": 2
+        "consecutive_failures": 1
       },
       {
         "source_id": "AS_THAI",
@@ -357,13 +357,13 @@
       },
       {
         "source_id": "AU_ABS",
-        "status": "freshness_unknown",
+        "status": "stale",
         "url": "https://www.abs.gov.au/media-centre/media-releases",
         "error": null,
-        "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-08T07:07:02+00:00",
+        "environment": "local Windows system TLS",
+        "last_attempt_at": "2026-12-08T07:34:12+00:00",
         "retry_after": null,
-        "consecutive_failures": 0
+        "consecutive_failures": 1
       },
       {
         "source_id": "AU_FM",
@@ -436,7 +436,7 @@
         "consecutive_failures": 2
       }
     ],
-    "remaining_attention": 36,
+    "remaining_attention": 30,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

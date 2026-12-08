@@ -4,8 +4,8 @@
   "inputs": [
     {
       "chat_id": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-      "observed_updated_at": 1796732071.281777,
-      "last_successful_read_at": "2026-12-08T12:18:15.266Z",
+      "observed_updated_at": 1796747487.618131,
+      "last_successful_read_at": "2026-12-08T16:36:09Z",
       "seen_message_ids": [
         "828b7e74-8e0f-42d9-8b12-ee0f8e31c655",
         "5805ad3c-aa99-407b-b82a-74186f84004d",
@@ -19,11 +19,14 @@
         "e70b4119-46f0-44b9-a90d-5abdb9046cbc",
         "bd40f1c0-5544-466e-8ae5-6d23c7fcd54f",
         "812d9938-d99e-4cf8-a438-0df16027be15",
-        "abf5a93f-7c10-466f-9057-66e2a7c0e2bd"
+        "abf5a93f-7c10-466f-9057-66e2a7c0e2bd",
+        "e83d5a12-d8be-4536-9fa8-bdf8f7668e8f",
+        "19e06864-c7f2-4463-8837-838c0fc0e8e5",
+        "4841234a-f22b-44ce-9fa6-05c88a0c5e79"
       ],
-      "imported_batch": "data/lead-inbox/chat-relay-541678bd45b589ec3b33d9fb.json",
+      "imported_batch": "data/lead-inbox/chat-relay-29308098fa6a55a48fd105d1.json",
       "gap": false,
-      "coverage": "Latest three assistant news messages read; stopped at previously seen Qatar message. Two new linked messages durably relayed and remotely read back. Earlier history not reread; not factual approval or publication.",
+      "coverage": "Three new linked assistant news messages read from the latest turn, stopping at the previously seen Papua message; candidate batch remotely verified. Older turns not imported; no factual verification or publication implied.",
       "imported_lead_ids": [
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:5805ad3c-aa99-407b-b82a-74186f84004d:b39b8722116812e1",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:2096c029-18f0-4282-a2c4-79f8cb0f3dfe:8c8b528730d35fff",
@@ -82,7 +85,10 @@
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e70b4119-46f0-44b9-a90d-5abdb9046cbc:53e6d73dc34d2ff6",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bd40f1c0-5544-466e-8ae5-6d23c7fcd54f:327f97716f964d13",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:812d9938-d99e-4cf8-a438-0df16027be15:63248e89accaa34f",
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:abf5a93f-7c10-466f-9057-66e2a7c0e2bd:65b7adcd7aa6d4a6"
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:abf5a93f-7c10-466f-9057-66e2a7c0e2bd:65b7adcd7aa6d4a6",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e83d5a12-d8be-4536-9fa8-bdf8f7668e8f:38d60bd1e34bd93f",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:19e06864-c7f2-4463-8837-838c0fc0e8e5:9c933c11214feea8",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:4841234a-f22b-44ce-9fa6-05c88a0c5e79:98502d9922a4711b"
       ],
       "imported_batches": [
         "data/lead-inbox/chat-relay-4bfabf0d7bb4eb26e3c184b6.json",
@@ -90,7 +96,8 @@
         "data/lead-inbox/chat-relay-b5202c91ca0fced4e63e53c5.json",
         "data/lead-inbox/chat-source-followup-20261208.json",
         "data/lead-inbox/chat-relay-bd30199fa4b3aa9b22d99d5e.json",
-        "data/lead-inbox/chat-relay-541678bd45b589ec3b33d9fb.json"
+        "data/lead-inbox/chat-relay-541678bd45b589ec3b33d9fb.json",
+        "data/lead-inbox/chat-relay-29308098fa6a55a48fd105d1.json"
       ]
     },
     {
@@ -101,8 +108,20 @@
         "msg_083d025de8f6e388016b1769358e1087d09c9daadec4b4eec3"
       ],
       "gap": false,
-      "coverage": "Latest final assistant summary read; all four linked bold news bullets already exist in repository by exact message/content identity. No new batch needed; older history remains outside this bounded read."
+      "coverage": "Metadata checked: updatedAt exactly matches the successfully relayed checkpoint; no new source content, so body was not reread. last_successful_read_at remains the actual prior body read, not a fresh import.",
+      "last_checked_at": "2026-12-08T16:36:09Z",
+      "metadata_unchanged": true
     }
   ],
-  "notice": "Only a successful read/handoff checkpoint; not factual verification or publication."
+  "notice": "Only a successful read/handoff checkpoint; not factual verification or publication.",
+  "technical_check": {
+    "checked_at": "2026-12-08T16:36:09Z",
+    "editor_last_updated_at": 1796745654.704029,
+    "latest_editorial_audit": "data/editorial-runs/20261208-late-backlog-b-155933461.json",
+    "pages_run_id": 48100381775,
+    "verified_revision": "7deadff3393fdf4a99e723bec7c497d260da3c49",
+    "acceptance_checked_at": "2026-12-08T16:00:52+00:00",
+    "deployment": "verified",
+    "basis": "Actual Pages job verification log covers homepage, public archives and four feeds; retained acceptance artifact exists. No second editorial process started."
+  }
 }

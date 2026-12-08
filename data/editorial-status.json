@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T03:59:56+00:00",
+  "generated_at": "2026-12-08T04:01:02+00:00",
   "counts": {
-    "open": 23,
-    "due": 21,
-    "closed": 23
+    "open": 22,
+    "due": 20,
+    "closed": 24
   },
   "due_items": [
     {
@@ -131,19 +131,6 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
-      "lead_id": "20261206-nz-caretaker-portfolios",
-      "title": "新西兰总理宣布过渡政府职务重分配",
-      "reason": "Publication gate: editorial-280e68b81807841ca5a49903.json: announcement exception requires a read official document and eligible claim type",
-      "last_reviewed_at": "2026-12-07T04:04:31.008Z",
-      "retry_at": "2026-12-07T08:04:31+00:00",
-      "due": true,
-      "sources": [],
-      "lead_versions": [],
-      "candidate_ids": [],
-      "audit_file": "data/editorial-runs/20261207-1203-hourly-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
       "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:10",
       "title": "孟加拉国猴痘首例报告",
       "reason": "The Business Standard原文读取失败；阿纳多卢报道页面可访问但尚未核对完整正文和卫生部门病例确认原文，不能发布首例结论。",
@@ -193,9 +180,25 @@
       "candidate_ids": [],
       "audit_file": "data/editorial-runs/20261207-1203-hourly-b.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:02",
+      "title": "美军高层称中国曾进行太空武器拦截试验",
+      "reason": "Aju Press正文将核心主张归于美国印太司令；CNN转载页面读取失败，未取得独立试验证据，不能作为确认结果发布。",
+      "last_reviewed_at": "2026-12-07T08:06:29.719Z",
+      "retry_at": "2026-12-07T12:06:29+00:00",
+      "due": true,
+      "sources": [
+        "https://www.ajupress.com/view/20261206174804815",
+        "https://ktvz.com/politics/cnn-us-politics/2026/12/06/chinese-space-weapon-intercepted-a-missile-in-test-us-admiral-says/"
+      ],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261207-1604-coverage-a.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 9,
+  "remaining_due": 8,
   "open_items": [
     {
       "lead_id": "gulf-diplomacy",
@@ -318,19 +321,6 @@
       "lead_versions": [],
       "candidate_ids": [],
       "audit_file": "data/editorial-runs/20261207-1032-hourly-regional-b.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "20261206-nz-caretaker-portfolios",
-      "title": "新西兰总理宣布过渡政府职务重分配",
-      "reason": "Publication gate: editorial-280e68b81807841ca5a49903.json: announcement exception requires a read official document and eligible claim type",
-      "last_reviewed_at": "2026-12-07T04:04:31.008Z",
-      "retry_at": "2026-12-07T08:04:31+00:00",
-      "due": true,
-      "sources": [],
-      "lead_versions": [],
-      "candidate_ids": [],
-      "audit_file": "data/editorial-runs/20261207-1203-hourly-a.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -634,6 +624,13 @@
       "reason": "总统府公告与韩联社均已读，证实12月6日迁居；总统办公地点已于2025年12月迁回，本次为官邸装修完成后的行政搬迁，不涉及新增政策或权力制度变化，按质量优先标准不公开。"
     },
     {
+      "lead_id": "20261206-nz-caretaker-portfolios",
+      "title": "新西兰总理宣布过渡政府职务重分配",
+      "status": "published",
+      "event_id": "20261206-nz-caretaker-portfolios",
+      "reason": "Matching approved input actually stored; public record exists."
+    },
+    {
       "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46",
       "title": "所罗门群岛首套天气雷达启用",
       "status": "published",
@@ -768,28 +765,28 @@
         "target_gap": 7
       },
       "非洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
-        "older_backfills": 0,
-        "earlier_event_dates": 3,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
-      },
-      "大洋洲": {
         "new_publications": 4,
-        "recent_new_events": 3,
-        "older_backfills": 1,
+        "recent_new_events": 4,
+        "older_backfills": 0,
         "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
+      },
+      "大洋洲": {
+        "new_publications": 5,
+        "recent_new_events": 4,
+        "older_backfills": 1,
+        "earlier_event_dates": 5,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 1,
+        "target_gap": 6
       }
     },
     "unknown_first_publication_count": 113,

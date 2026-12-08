@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T06:09:27+00:00",
+  "generated_at": "2026-12-08T07:06:59+00:00",
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,17 +8,17 @@
   "queue": {
     "counts": {
       "held": 1,
-      "pending": 2741,
+      "pending": 2823,
       "processed": 15,
       "update_candidate": 32
     },
-    "generated_at": "2026-12-08T06:09:27+00:00",
+    "generated_at": "2026-12-08T07:06:59+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 10,
-      "due": 8,
+      "due": 9,
       "closed": 37
     },
     "due_items": [
@@ -146,6 +146,19 @@
         "lead_versions": [],
         "candidate_ids": [],
         "audit_file": "data/editorial-runs/20261208-held-recheck-attributed-b.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "hourly-lg-13-plants-20261208",
+        "title": "LG新能源13处复产说法",
+        "reason": "本轮尝试读取韩联社、SBS及首尔经济日报三个具体链接均失败；保留已发布10处复产记录，不把未读原文的13处说法直接改入。",
+        "last_reviewed_at": "2026-12-08T02:44:56+00:00",
+        "retry_at": "2026-12-08T06:44:56+00:00",
+        "due": true,
+        "sources": [],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261208-audio-followup-three.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
@@ -290,6 +303,144 @@
       "status": "receipt_current"
     }
   ],
+  "source_health": {
+    "evidence_file": "data/source-health.json",
+    "generated_at": "2026-12-08T07:06:59+00:00",
+    "counts": {
+      "manual_pending": 4,
+      "error": 29,
+      "ok": 11,
+      "stale": 2,
+      "empty": 4,
+      "freshness_unknown": 18,
+      "blocked": 1,
+      "dated_index": 2
+    },
+    "attention": [
+      {
+        "source_id": "AF_AN",
+        "status": "empty",
+        "url": "https://www.africanews.com/feed/rss",
+        "error": null,
+        "environment": "Windows system TLS",
+        "last_attempt_at": "2026-12-08T06:58:32+00:00",
+        "retry_after": null,
+        "consecutive_failures": 2
+      },
+      {
+        "source_id": "AF_RFI",
+        "status": "error",
+        "url": "https://www.rfi.fr/en/africa/rss",
+        "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
+      {
+        "source_id": "AJ_EN",
+        "status": "error",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "error": "URLError: <urlopen error timed out>",
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
+      {
+        "source_id": "AM_BBC_MUNDO",
+        "status": "error",
+        "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "error": "URLError: <urlopen error timed out>",
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
+      {
+        "source_id": "AO_CIPRA",
+        "status": "freshness_unknown",
+        "url": "https://cipra.gov.ao/noticias",
+        "error": null,
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 0
+      },
+      {
+        "source_id": "AS_CNA",
+        "status": "error",
+        "url": "https://www.channelnewsasia.com/rssfeeds/8395884",
+        "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
+      {
+        "source_id": "AS_HK",
+        "status": "error",
+        "url": "https://news.rthk.hk/rthk/en/rss.htm",
+        "error": "URLError: <urlopen error timed out>",
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
+      {
+        "source_id": "AS_THAI",
+        "status": "error",
+        "url": "https://www.thaipbsworld.com/feed/",
+        "error": "URLError: <urlopen error timed out>",
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
+      {
+        "source_id": "AU",
+        "status": "error",
+        "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+        "error": "URLError: <urlopen error timed out>",
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
+      {
+        "source_id": "AU_ABS",
+        "status": "freshness_unknown",
+        "url": "https://www.abs.gov.au/media-centre/media-releases",
+        "error": null,
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 0
+      },
+      {
+        "source_id": "AU_FM",
+        "status": "error",
+        "url": "https://www.foreignminister.gov.au/rss.xml",
+        "error": "TimeoutError: The read operation timed out",
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
+      {
+        "source_id": "AU_PM",
+        "status": "freshness_unknown",
+        "url": "https://www.pm.gov.au/media",
+        "error": null,
+        "environment": "local Windows system TLS; not proof of cloud reachability",
+        "last_attempt_at": "2026-12-08T06:49:21+00:00",
+        "retry_after": null,
+        "consecutive_failures": 0
+      }
+    ],
+    "remaining_attention": 46,
+    "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
+  },
   "deployment": {
     "status": "not_checked",
     "revision": null

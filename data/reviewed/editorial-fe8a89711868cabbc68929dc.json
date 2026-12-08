@@ -1,0 +1,91 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "Codex自动模型编辑（用户指定三条优先核验）",
+  "reviewed_at": "2026-12-08T18:06:54.729264+00:00",
+  "items": [
+    {
+      "event_id": "20261208-us-iran-baranskyi-shipping-sanctions",
+      "time": "2026-12-08",
+      "region": "美洲",
+      "category": "经济",
+      "title": "美国财政部制裁涉伊朗石油运输网络，涉及香港及新加坡企业",
+      "facts": "美国财政部12月8日宣布制裁维克托·巴兰斯基及其关联航运网络，指控有关公司隐匿船舶所有权并协助运输伊朗石油。公告列出新加坡Equus Mare及香港Amstrad Maritime等企业，另将SALUTE LEGEND和HAO FAN两艘船认定为被冻结财产。涉及美国管辖的相关财产须冻结，受制裁主体持股合计达50%的实体也受相应限制。",
+      "sources": [
+        {
+          "name": "美国财政部",
+          "url": "https://home.treasury.gov/news/press-releases/sb0706/"
+        },
+        {
+          "name": "OFAC当日名单",
+          "url": "https://ofac.treasury.gov/recent-actions/20261208"
+        }
+      ],
+      "verification": "B",
+      "display_level": "A",
+      "immediate_score": 88,
+      "longitudinal_score": 86,
+      "independently_verified": false,
+      "candidate_ids": [
+        "lead:0b2371ee64aba828ce7b0a06",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:4841234a-f22b-44ce-9fa6-05c88a0c5e79:98502d9922a4711b"
+      ],
+      "lead_versions": [
+        "663e1dd26da42b3cb67c663b4a2cc12249a6e64b6c14e55af868760d8efe26a9"
+      ],
+      "editorial_review": {
+        "value_rationale": "制裁延伸至第三国航运企业与船舶，影响跨境能源运输及合规；区分名单措施与美方对企业行为的指控。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "policy_announcement",
+        "attribution": "美国财政部",
+        "source_checks": [
+          {
+            "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+            "original_origin": "US Treasury / OFAC December 8 action",
+            "source_kind": "official",
+            "read_at": "2026-12-08T18:03:15.569415+00:00",
+            "read_status": "read",
+            "supports_claim": true
+          },
+          {
+            "url": "https://ofac.treasury.gov/recent-actions/20261208",
+            "original_origin": "US Treasury / OFAC December 8 action",
+            "source_kind": "official",
+            "read_at": "2026-12-08T18:03:15.282085+00:00",
+            "read_status": "read",
+            "supports_claim": true
+          }
+        ]
+      },
+      "theaters": [
+        "美以伊"
+      ],
+      "countries": [
+        "美国",
+        "伊朗",
+        "新加坡",
+        "中国"
+      ],
+      "topic_ids": [
+        "iran-sanctions",
+        "oil-shipping"
+      ],
+      "uncertainty": "名单和措施见美国政府公告；规避制裁、货物来源及运输行为为美方指控，未经本轮独立核实。不采纳伊朗石油收入已归零等未经独立证实的结论，也不把同日其他制裁项目全部计入本运输网络。",
+      "evidence_notes": "财政部与OFAC具体原文均经本机HTTPS实际取得并核读；两页同属一原始信息源，不算独立交叉证实。仅针对可读公告范围发布，不沿用聊天的全部人物、企业总数。",
+      "history": [
+        {
+          "date": "2024-06-10",
+          "title": "BELLA 1已被列为被冻结财产",
+          "text": "本次财政部公告追溯，OFAC于2024年6月10日将BELLA 1认定为相关受制裁船东的财产。此次行动进一步针对其所称背后的管理及关联公司网络。",
+          "sources": [
+            {
+              "name": "美国财政部（本次公告中的历史记录）",
+              "url": "https://home.treasury.gov/news/press-releases/sb0706/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

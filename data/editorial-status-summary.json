@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:36:27+00:00",
+  "generated_at": "2026-12-08T18:08:30+00:00",
   "counts": {
     "open": 6,
-    "due": 3,
+    "due": 6,
     "closed": 50
   },
   "due_items": [
@@ -64,6 +64,59 @@
       "candidate_ids": [],
       "audit_file": "data/editorial-runs/20261208-1957-coverage-115754748.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "followup:20261208-nimroz-pakistan-confirmation",
+      "title": "巴方确认空袭及超过36人死亡说法",
+      "reason": "Dawn403、Reuters具体链接超时；已读阿方声明不支持巴方确认与该战果数字。仅保留此具体后续待核，不阻塞归属明确的阿方报道。",
+      "last_reviewed_at": "2026-12-08T12:42:04+00:00",
+      "retry_at": "2026-12-08T16:43:05+00:00",
+      "due": true,
+      "sources": [
+        "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
+        "https://www.reuters.com/world/asia-pacific/pakistan-says-more-than-three-dozen-terrorists-killed-airstrikes-afghanistan-2026-12-08/"
+      ],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261208-manual-missing-three.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "20261204-png-bougainville-vote-current-conflict",
+      "title": "布干维尔议会表决结果及15年过渡安排",
+      "reason": "本轮实际读到总理办公室12月4日新闻稿称25票赞成、81票反对未达门槛；同日演讲却称门槛已达。修正ABG入口后读到12月2日总统声明称未批准，日期又与12月4日稿不同。未取得议会逐次表决记录，仍不能确定不同轮次或文稿错误；不宣布已独立或确认相反结果。",
+      "last_reviewed_at": "2026-12-08T12:58:25.601879+00:00",
+      "retry_at": "2026-12-08T16:58:25+00:00",
+      "due": true,
+      "sources": [
+        "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/",
+        "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/",
+        "https://abg.gov.pg/index.php?/news/read/statement-from-president-on-ratification-by-national-parliament"
+      ],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261208-backlog-continuation-b.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:ab6cdbf07734bdbb9534aa28",
+      "title": "哈马斯军事翼负责人死亡报道的后续更正线索",
+      "reason": "Bernama具体文章请求超时且web读取不可用，Alaraby具体报道返回403；本轮未能读到所称哈马斯正式声明的报道正文。保留已有受访高级成员确认的公开记录，不将未读正式讣告写为已取得，也不要求只有取得原始声明才可报道。下轮换可读可靠转载复核。",
+      "last_reviewed_at": "2026-12-08T12:58:25.601879+00:00",
+      "retry_at": "2026-12-08T16:58:25+00:00",
+      "due": true,
+      "sources": [
+        "https://web26.bernama.com/en/news.php?id=2644644",
+        "https://www.alaraby.com/news/%D8%AD%D9%85%D8%A7%D8%B3-%D8%AA%D9%86%D8%B9%D9%89-%D9%86%D8%A7%D9%81%D8%B0-%D8%B5%D8%A8%D9%8A%D8%AD-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%81%D8%B9%D9%91%D9%84%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+      ],
+      "lead_versions": [
+        "d5b4e987a0e8a78ea82d4a84fb7e348077d5de478fdece3c4eac3b78c7dee3df"
+      ],
+      "candidate_ids": [
+        "hourly:73ac5864-cf5a-4de5-97a6-35826f58c566"
+      ],
+      "audit_file": "data/editorial-runs/20261208-backlog-continuation-b.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "remaining_due": 0,
@@ -86,28 +139,28 @@
         "target_gap": 10
       },
       "欧洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "非洲": {
         "new_publications": 0,

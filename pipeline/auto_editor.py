@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 
 def official_host(host):
     return (host.endswith(('.gov', '.go.jp', '.gov.uk', '.gov.il', '.gov.au', '.gov.cn', '.gov.za',
-                           '.govt.nz', '.gouv.fr', '.europa.eu'))
+                           '.govt.nz', '.gc.ca', '.gouv.fr', '.europa.eu'))
             or host == 'baochinhphu.vn' or host.endswith('.baochinhphu.vn'))
 
 

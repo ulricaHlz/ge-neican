@@ -1,0 +1,70 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑（来源实跑验收）",
+  "reviewed_at": "2026-12-08T07:02:26+00:00",
+  "items": [
+    {
+      "event_id": "20261207-sipri-top100-arms-revenues",
+      "title": "SIPRI：全球百强军工企业2025年收入增至7660亿美元",
+      "time": "2026-12-07",
+      "region": "欧洲",
+      "category": "军事",
+      "facts": "SIPRI于12月7日发布数据称，全球百强军工企业2025年军售与军事服务收入达到7660亿美元，同比实际增长7.7%，其中85家收入增长。报告称，欧洲企业（不含俄罗斯）的收入增长13%，美国增长3.6%；俄罗斯数据仅覆盖上榜的两家企业，不能外推整个国家产业。统计年份为2025年，披露时间为2026年12月。",
+      "verification": "B",
+      "immediate_score": 78,
+      "longitudinal_score": 86,
+      "display_level": "A",
+      "sources": [
+        {
+          "name": "SIPRI",
+          "url": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"
+        }
+      ],
+      "candidate_ids": [
+        "lead:8635d247792209da77f33968",
+        "a2e08582bc70ff9f6c191d810d94352100935d48489f9564c996d51cef249b80"
+      ],
+      "lead_versions": [
+        "ebf03c05ba9043cdaa3184190e794b9fa23d261076c69a278eac18235ff4c8d3"
+      ],
+      "uncertainty": "数据为SIPRI估算，军工收入不是企业总营业额；部分增长口径排除缺少2024年可比数据的企业。RSS时间与正文披露日期不完全一致，事件日期按正文12月7日，不用抓取时间代替。",
+      "evidence_notes": "新接入的SIPRI RSS实际发现报告链接，并已核读原始研究发布及统计定义。有关同比变化是实际口径；按研究报道归属发布，不称编辑独立审计企业账目。",
+      "editorial_review": {
+        "value_rationale": "新接入的SIPRI RSS实际发现报告链接，并已核读原始研究发布及统计定义。有关同比变化是实际口径；按研究报道归属发布，不称编辑独立审计企业账目。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "research_report",
+        "attribution": "SIPRI",
+        "source_checks": [
+          {
+            "url": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth",
+            "read_at": "2026-12-08T07:02:26+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "SIPRI Arms Industry Database",
+            "source_kind": "research"
+          }
+        ]
+      },
+      "countries": [
+        "全球"
+      ],
+      "scope": "全球研究；地区归属按发布机构，不代表数据仅涵盖欧洲。",
+      "metrics": [
+        {
+          "label": "全球百强军工收入（2025年）",
+          "value": "7660亿美元"
+        },
+        {
+          "label": "同比实际增长",
+          "value": "7.7%"
+        },
+        {
+          "label": "收入增长企业",
+          "value": "85/100家"
+        }
+      ]
+    }
+  ]
+}

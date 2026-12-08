@@ -1,0 +1,33 @@
+{
+  "run_id": "20261208-source-acceptance-news",
+  "input_file": "20261208-source-acceptance-news.json",
+  "input_hash": "cc3b7440ce0496b46a7c243e661a91216d111245273a39a844958031ef1fe2bd",
+  "reviewed_by": "自动模型编辑（来源实跑验收）",
+  "reviewed_at": "2026-12-08T07:02:26+00:00",
+  "processed_at": "2026-12-08T07:07:04+00:00",
+  "coverage_notes": "原66来源完成一次本机真实实测，修复南非手动入口并接入5个重点来源；6个重点入口共提取88条链接，仅此处3条完成原文核验提请发布，不能说88条已核验或新增。来源实测、候选、正式批准和Pages验收分开；未对五洲或战区作本轮全面覆盖。原每小时聊天监测未改。",
+  "decisions": [
+    {
+      "lead_id": "20261207-netherlands-purl-ukraine-aid",
+      "title": "荷兰国防部宣布通过PURL追加3.5亿欧元援乌",
+      "decision": "approved",
+      "reason": "修复后的直接入口实际发现该公告；已核读具体原文，补足欧洲援乌政策增量。与其他国家援助是不同具体行动，未找到同一荷兰公告的既有公开事件。",
+      "approval_file": "editorial-1e1437e3df7e44883f001e5b.json"
+    },
+    {
+      "lead_id": "20261207-sipri-top100-arms-revenues",
+      "title": "SIPRI：全球百强军工企业2025年收入增至7660亿美元",
+      "decision": "approved",
+      "reason": "新接入的SIPRI RSS实际发现报告链接，并已核读原始研究发布及统计定义。有关同比变化是实际口径；按研究报道归属发布，不称编辑独立审计企业账目。",
+      "approval_file": "editorial-41d62b64cd2acc36e7f15a70.json"
+    },
+    {
+      "lead_id": "20261207-nvidia-teter-transcript-release",
+      "title": "美众议院委员会公布英伟达总法律顾问质询记录",
+      "decision": "approved",
+      "reason": "两个直接接入的国会入口实际发现同一质询记录，合为一个事件；核读具体公告及公开摘录，未逐页审阅完整记录，不写成伪证或出口违法已认定。与已公开的10-Q财报事项用主题关联而非混为同一法律程序。",
+      "approval_file": "editorial-cd7df1042ccbed33b4fdc5e5.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

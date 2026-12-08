@@ -1,0 +1,77 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-08T20:55:17.026Z",
+  "items": [
+    {
+      "event_id": "20261208-china-jan-nov-goods-trade",
+      "title": "中国前11个月货物贸易进出口49.8万亿元，同比增长20.8%",
+      "time": "2026-12-08",
+      "region": "亚洲",
+      "category": "经济",
+      "facts": "人民网转引新华社12月8日报道，海关总署当天公布：2026年前11个月，中国货物贸易进出口总值49.8万亿元，同比增长20.8%；其中出口28.87万亿元、增长18.1%，进口20.93万亿元、增长24.6%。新华财经刊载的同口径报道显示，11月当月进出口4.99万亿元、增长27.8%。上述金额均为人民币，不与美元口径混算。 路透社12月8日援引海关数据报道，前11个月美元口径贸易顺差为1.16万亿美元，11月出口同比增长30.2%。同期半导体出口金额同比增长112.1%，出口数量增长3.1%。新华社同日亦报道集成电路出口倍增。金额增长不能等同于数量增长。",
+      "verification": "B",
+      "immediate_score": 75,
+      "longitudinal_score": 78,
+      "display_level": "A",
+      "sources": [
+        {
+          "name": "人民网（新华社）",
+          "url": "https://finance.people.com.cn/n1/2026/1208/c1004-40847709.html"
+        },
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261208/4506006_1.html"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/"
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.xinhuanet.com/20261208/9c10a20045fb4281bae394b733e90068/c.html"
+        }
+      ],
+      "editorial_review": {
+        "value_rationale": "补全旧暂缓项的美元顺差和集成电路出口金额、数量区别，保留既有人民币数据。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "路透社",
+        "source_checks": [
+          {
+            "url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
+            "read_at": "2026-12-08T20:55:17.026Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "China Customs data reported by Reuters",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.xinhuanet.com/20261208/9c10a20045fb4281bae394b733e90068/c.html",
+            "read_at": "2026-12-08T20:55:17.026Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "China Customs data reported by Xinhua",
+            "source_kind": "news_media"
+          }
+        ]
+      },
+      "countries": [
+        "中国"
+      ],
+      "uncertainty": "人民币与美元统计口径分别列示；半导体出口金额与数量增幅不可混同，不将相关性写为因果。",
+      "verification_status": "attributed_report",
+      "evidence_notes": "核读路透社具体报道正文与新华社原文；两者转述海关数据，不作为独立双来源。",
+      "change_kind": "substantive_update",
+      "candidate_ids": [
+        "lead:65ac2bc9a7fd1401bcd68d93",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e70b4119-46f0-44b9-a90d-5abdb9046cbc:53e6d73dc34d2ff6"
+      ],
+      "lead_versions": [
+        "f263f9d88aeaad24f3069f76ff47104e11eea16d0bbbcfbe352f47fd0722a34a"
+      ]
+    }
+  ]
+}

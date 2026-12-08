@@ -1,43 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T12:45:27+00:00",
+  "generated_at": "2026-12-08T13:00:12+00:00",
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 6,
-      "pending": 3619,
-      "processed": 21,
+      "held": 7,
+      "pending": 3611,
+      "processed": 28,
       "update_candidate": 41
     },
-    "generated_at": "2026-12-08T12:45:27+00:00",
+    "generated_at": "2026-12-08T13:00:12+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 15,
-      "due": 10,
-      "closed": 40
+      "open": 13,
+      "due": 6,
+      "closed": 43
     },
     "due_items": [
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "title": "布干维尔议会表决结果及15年过渡安排",
-        "reason": "巴新总理办公室12月4日议会声明称达到确认公投结果门槛，与布干维尔自治政府12月2日声明所述否决存在差异；尚未取得原始逐次表决记录以判断是否不同轮次。原有公开记录需要优先复核，暂不写新结论。",
-        "last_reviewed_at": "2026-12-06T15:56:17.084Z",
-        "retry_at": "2026-12-06T19:56:17+00:00",
-        "due": true,
-        "sources": [
-          "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/",
-          "https://abg.gov.pg/index.php?%2Fnews%2Fread%2Fstatement-from-president-on-ratification-by-national-parliament="
-        ],
-        "lead_versions": [],
-        "candidate_ids": [],
-        "audit_file": "data/editorial-runs/20261206-2356-nz-investor-bougainville.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
       {
         "lead_id": "20261205-reko-diq",
         "title": "巴基斯坦与印度就矿区袭击责任发生争议",
@@ -54,40 +38,6 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
-        "lead_id": "audio:6b1568f88b841ef58e573d49:nuclear-principles",
-        "title": "日本自民党讨论无核三原则紧急例外",
-        "reason": "小宇宙节目简介提示12月6日NHK讨论；共同社同稿多站转载不能计作独立来源。11月朝日电视台报道早期讨论并非12月6日新证据，尚未取得NHK原节目或独立当天报道。未转录音频。",
-        "last_reviewed_at": "2026-12-07T04:06:28.794Z",
-        "retry_at": "2026-12-07T08:06:28+00:00",
-        "due": true,
-        "sources": [
-          "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49",
-          "https://news.livedoor.com/article/detail/32991470/",
-          "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021109124.shtml",
-          "https://news.tv-asahi.co.jp/news_politics/articles/000547016.html"
-        ],
-        "lead_versions": [],
-        "candidate_ids": [],
-        "audit_file": "data/editorial-runs/20261207-1203-hourly-b.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:02",
-        "title": "美军高层称中国曾进行太空武器拦截试验",
-        "reason": "Aju Press正文将核心主张归于美国印太司令；CNN转载页面读取失败，未取得独立试验证据，不能作为确认结果发布。",
-        "last_reviewed_at": "2026-12-07T08:06:29.719Z",
-        "retry_at": "2026-12-07T12:06:29+00:00",
-        "due": true,
-        "sources": [
-          "https://www.ajupress.com/view/20261206174804815",
-          "https://ktvz.com/politics/cnn-us-politics/2026/12/06/chinese-space-weapon-intercepted-a-missile-in-test-us-admiral-says/"
-        ],
-        "lead_versions": [],
-        "candidate_ids": [],
-        "audit_file": "data/editorial-runs/20261207-1604-coverage-a.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
         "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:05",
         "title": "沙特方面通报胡塞袭击后续",
         "reason": "SPA原始网页本轮仅返回标题，新华社报道虽有现场采访但未充分独立确认新增袭击归属；既有12月5日沙特也门事件不改写，待更多证据。",
@@ -96,21 +46,6 @@
         "due": true,
         "sources": [
           "https://english.news.cn/20261206/38de625cb29f44a58a8ace51ceed49be/c.html"
-        ],
-        "lead_versions": [],
-        "candidate_ids": [],
-        "audit_file": "data/editorial-runs/20261207-1611-coverage-c.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:33",
-        "title": "尼日利亚高原州暴力事件后续",
-        "reason": "ICIR正文已读，关键新增伤亡数字源于当地组织声明，Channels Television原文未取得；保留原事件，暂不更新未独立确认的数字。",
-        "last_reviewed_at": "2026-12-07T08:12:26.225Z",
-        "retry_at": "2026-12-07T12:12:26+00:00",
-        "due": true,
-        "sources": [
-          "https://www.icirnigeria.org/plateau-attacks-death-toll-rises-to-80-as-obi-cancels-engagements-atiku-demands-justice/"
         ],
         "lead_versions": [],
         "candidate_ids": [],
@@ -198,31 +133,36 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261208-manual-missing-three.json",
-    "reviewed_at": "2026-12-08T12:42:04+00:00",
+    "audit_file": "data/editorial-runs/20261208-backlog-continuation-b.json",
+    "reviewed_at": "2026-12-08T12:58:25.601879+00:00",
     "stored_event_ids": [
-      "20261208-nimroz-airstrike-statements",
-      "20261208-papua-wamena-evacuations",
-      "20261208-qatar-umm-salal-condemnation"
+      "20261205-nigeria-plateau-violence",
+      "20261205-us-paparo-space-interceptor-claim",
+      "20261206-japan-nonnuclear-emergency-debate",
+      "20261208-khamis-mushait-gas-station-drone"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "followup:20261208-nimroz-pakistan-confirmation",
-        "reason": "Dawn403、Reuters具体链接超时；已读阿方声明不支持巴方确认与该战果数字。仅保留此具体后续待核，不阻塞归属明确的阿方报道。"
+        "lead_id": "lead:ab6cdbf07734bdbb9534aa28",
+        "reason": "Bernama具体文章请求超时且web读取不可用，Alaraby具体报道返回403；本轮未能读到所称哈马斯正式声明的报道正文。保留已有受访高级成员确认的公开记录，不将未读正式讣告写为已取得，也不要求只有取得原始声明才可报道。下轮换可读可靠转载复核。"
+      },
+      {
+        "lead_id": "20261204-png-bougainville-vote-current-conflict",
+        "reason": "本轮实际读到总理办公室12月4日新闻稿称25票赞成、81票反对未达门槛；同日演讲却称门槛已达。修正ABG入口后读到12月2日总统声明称未批准，日期又与12月4日稿不同。未取得议会逐次表决记录，仍不能确定不同轮次或文稿错误；不宣布已独立或确认相反结果。"
       }
     ],
-    "rejected_count": 0
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-08",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 20,
-        "recent_new_events": 20,
+        "new_publications": 23,
+        "recent_new_events": 23,
         "older_backfills": 0,
-        "earlier_event_dates": 16,
+        "earlier_event_dates": 18,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -259,7 +199,7 @@
         "recent_new_events": 5,
         "older_backfills": 1,
         "earlier_event_dates": 6,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -315,9 +255,10 @@
         "20261207-prince-of-wales-red-sea-disclosure",
         "20261207-riyadh-houthi-missile-alert",
         "20261207-saudi-houthi-power-facility-statement",
-        "20261207-yemeni-army-multifront-strike-statement"
+        "20261207-yemeni-army-multifront-strike-statement",
+        "20261208-khamis-mushait-gas-station-drone"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

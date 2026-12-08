@@ -1,0 +1,119 @@
+{
+  "run_id": "20261208-backlog-continuation-b",
+  "input_file": "20261208-backlog-continuation-b.json",
+  "input_hash": "4b309db00945133da2e895288f2d600b66f3154effd54eac542bf253a00cefac",
+  "reviewed_by": "Codex自动模型编辑（用户授权积压复核）",
+  "reviewed_at": "2026-12-08T12:58:25.601879+00:00",
+  "processed_at": "2026-12-08T13:00:10+00:00",
+  "coverage_notes": "本批处理4个可发布事件：3个新入库、1个旧事件实质更新；2项具体暂缓，3条重复候选排除。旧日期不伪装当天事件；尚未核读的其余队列继续保留。原四小时云编辑已补持续清理要求，原每小时监测未修改。",
+  "decisions": [
+    {
+      "lead_id": "lead:ab6cdbf07734bdbb9534aa28",
+      "title": "哈马斯军事翼负责人死亡报道的后续更正线索",
+      "reason": "Bernama具体文章请求超时且web读取不可用，Alaraby具体报道返回403；本轮未能读到所称哈马斯正式声明的报道正文。保留已有受访高级成员确认的公开记录，不将未读正式讣告写为已取得，也不要求只有取得原始声明才可报道。下轮换可读可靠转载复核。",
+      "sources": [
+        "https://web26.bernama.com/en/news.php?id=2644644",
+        "https://www.alaraby.com/news/%D8%AD%D9%85%D8%A7%D8%B3-%D8%AA%D9%86%D8%B9%D9%89-%D9%86%D8%A7%D9%81%D8%B0-%D8%B5%D8%A8%D9%8A%D8%AD-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%81%D8%B9%D9%91%D9%84%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+      ],
+      "candidate_ids": [
+        "hourly:73ac5864-cf5a-4de5-97a6-35826f58c566"
+      ],
+      "lead_versions": [
+        "d5b4e987a0e8a78ea82d4a84fb7e348077d5de478fdece3c4eac3b78c7dee3df"
+      ],
+      "retry_at": "2026-12-08T16:58:25.601879+00:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261204-png-bougainville-vote-current-conflict",
+      "title": "布干维尔议会表决结果及15年过渡安排",
+      "reason": "本轮实际读到总理办公室12月4日新闻稿称25票赞成、81票反对未达门槛；同日演讲却称门槛已达。修正ABG入口后读到12月2日总统声明称未批准，日期又与12月4日稿不同。未取得议会逐次表决记录，仍不能确定不同轮次或文稿错误；不宣布已独立或确认相反结果。",
+      "sources": [
+        "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/",
+        "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/",
+        "https://abg.gov.pg/index.php?/news/read/statement-from-president-on-ratification-by-national-parliament"
+      ],
+      "candidate_ids": [],
+      "lead_versions": [],
+      "retry_at": "2026-12-08T16:58:25.601879+00:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:61c351fe04382a909adc53f7",
+      "title": "Qatar condemns Iranian attack on its tanker as 'hostile act'",
+      "reason": "已实际核读AA同一12月8日报道；卡塔尔对Umm Salal船遇袭的抗议及船企表述已在20261208-qatar-umm-salal-condemnation公开。此版本无新实质事实，不重复发布；bare/www是同一篇文章。",
+      "sources": [
+        "https://aa.com.tr/en/middle-east/qatar-condemns-iranian-attack-on-its-tanker-as-hostile-act/4151585"
+      ],
+      "candidate_ids": [
+        "cd89f5d3aa103cc234d559730fffe0d349f58f78129da17818b1d7dec49c32fe"
+      ],
+      "lead_versions": [
+        "0fd722b05147e041e357dd4f31f3cb40de3be34d575f9b3e2c110d72f4ff0656"
+      ],
+      "event_id": "20261208-qatar-umm-salal-condemnation",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:e2d7ee2910277429144c3066",
+      "title": "Qatar condemns Iranian attack on its tanker as 'hostile act'",
+      "reason": "已实际核读AA同一12月8日报道；卡塔尔对Umm Salal船遇袭的抗议及船企表述已在20261208-qatar-umm-salal-condemnation公开。此版本无新实质事实，不重复发布；bare/www是同一篇文章。",
+      "sources": [
+        "https://www.aa.com.tr/en/middle-east/qatar-condemns-iranian-attack-on-its-tanker-as-hostile-act/4151585"
+      ],
+      "candidate_ids": [
+        "77d1d9d803a5ec63efb4b80e4c34e53d7b864ba2a030688feb8e405df15f7da6"
+      ],
+      "lead_versions": [
+        "06c51711cbbaca4b33e258f0f014079cbfc024b45708b86759293d3de91b5ba6"
+      ],
+      "event_id": "20261208-qatar-umm-salal-condemnation",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:ff3836ec7bd6d00c2c115320",
+      "title": "Congo-Kinshasa: DR Congo Violence Risks Making Halting Ebola Spread 'Nearly Impossible', Says WHO",
+      "reason": "实际读到AllAfrica转载RFI全文，核心为WHO总干事12月6日关于战事阻碍防疫的警告，已合并在20261204-drc-bundibugyo-vaccine-trial。未独立核实的伤亡和流离失所子项不追加，主报道不另建新闻。",
+      "sources": [
+        "https://allafrica.com/stories/202612070082.html"
+      ],
+      "candidate_ids": [
+        "c244827e55d2580b7dcbe487819c49ae85d21f10273b9927280299edebdb9647"
+      ],
+      "lead_versions": [
+        "b68a0a57ee6cbe1d0336ca824f56be9418e9c16bbf669580cd5cd28f74285a78"
+      ],
+      "event_id": "20261204-drc-bundibugyo-vaccine-trial",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261208-khamis-mushait-gas-station-drone",
+      "title": "阿纳多卢通讯社：沙特联军称哈米斯穆谢特加油站遭无人机袭击",
+      "decision": "approved",
+      "reason": "积压复核得到可发布的具体报道；限定来源归属，保留原事件时间，不把未证实主张写成确认。",
+      "approval_file": "editorial-054211131bcc0d11ed0d1680.json"
+    },
+    {
+      "lead_id": "20261206-japan-nonnuclear-emergency-debate",
+      "title": "共同社：自民党高层不排除讨论无核三原则紧急例外",
+      "decision": "approved",
+      "reason": "积压复核得到可发布的具体报道；限定来源归属，保留原事件时间，不把未证实主张写成确认。",
+      "approval_file": "editorial-fd23f92b4bd07870d67f6adf.json"
+    },
+    {
+      "lead_id": "20261205-us-paparo-space-interceptor-claim",
+      "title": "Aju Press：美军印太司令提出中国太空拦截试验说法",
+      "decision": "approved",
+      "reason": "积压复核得到可发布的具体报道；限定来源归属，保留原事件时间，不把未证实主张写成确认。",
+      "approval_file": "editorial-dac060a88d4c8169b15372fb.json"
+    },
+    {
+      "lead_id": "20261205-nigeria-plateau-violence",
+      "title": "ICIR：尼日利亚高原州袭击后总统下令增援，当地组织报告98人死亡",
+      "decision": "approved",
+      "reason": "将已读的较新伤亡口径和总统部署要求合并到旧事件，明确数字归属，避免旧暂缓长期积压和重复卡片。",
+      "approval_file": "editorial-8353f7538b3308d3ef9b1751.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

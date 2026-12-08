@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T08:02:27+00:00",
+  "generated_at": "2026-12-08T08:03:14+00:00",
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -12,12 +12,12 @@
       "processed": 15,
       "update_candidate": 36
     },
-    "generated_at": "2026-12-08T08:02:27+00:00",
+    "generated_at": "2026-12-08T08:03:14+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 12,
+      "open": 13,
       "due": 9,
       "closed": 37
     },
@@ -165,22 +165,17 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261208-source-followup-news.json",
-    "reviewed_at": "2026-12-08T07:42:15+00:00",
+    "audit_file": "data/editorial-runs/20261208-1600-theaters-recheck-a-080301708.json",
+    "reviewed_at": "2026-12-08T08:03:01.708Z",
     "stored_event_ids": [
-      "20261205-wcpfc23-tuna-management",
-      "20261207-fiji-procurement-acquittal",
-      "20261208-china-jan-nov-goods-trade"
+      "20261207-russia-iran-foreign-ministers-call",
+      "20261207-saudi-houthi-power-facility-statement"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:65ac2bc9a7fd1401bcd68d93",
-        "reason": "人民币总量已核读发布；美元顺差和芯片分类增长等子项尚未取得可读原表或具体报道支持，暂缓这些子项。"
-      },
-      {
-        "lead_id": "lead:9fb43be062eeb446def0323b",
-        "reason": "核心命令草案尚未核读到；AOL具体链接404，未取得可读的原始命令或所引核心报道。荷兰援助公告已另行发布，不重复算新增。"
+        "lead_id": "20261205-us-military-execution",
+        "reason": "Publication gate: editorial-09d58985d994f57ae6014cc0.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
       }
     ],
     "rejected_count": 0
@@ -190,10 +185,10 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 11,
-        "recent_new_events": 11,
+        "new_publications": 13,
+        "recent_new_events": 13,
         "older_backfills": 0,
-        "earlier_event_dates": 10,
+        "earlier_event_dates": 12,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -269,19 +264,21 @@
     "美以伊战区": {
       "event_ids": [
         "20261205-2",
-        "20261207-iran-diplomatic-proposal-mediation"
+        "20261207-iran-diplomatic-proposal-mediation",
+        "20261207-russia-iran-foreign-ministers-call"
+      ],
+      "distinct_events": 3,
+      "minimum_goal": 5,
+      "minimum_gap": 2
+    },
+    "胡塞沙特战区": {
+      "event_ids": [
+        "20261207-riyadh-houthi-missile-alert",
+        "20261207-saudi-houthi-power-facility-statement"
       ],
       "distinct_events": 2,
       "minimum_goal": 5,
       "minimum_gap": 3
-    },
-    "胡塞沙特战区": {
-      "event_ids": [
-        "20261207-riyadh-houthi-missile-alert"
-      ],
-      "distinct_events": 1,
-      "minimum_goal": 5,
-      "minimum_gap": 4
     }
   },
   "audio": {

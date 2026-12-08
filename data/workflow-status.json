@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:50:21+00:00",
+  "generated_at": "2026-12-08T07:50:26+00:00",
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 1,
-      "pending": 2989,
-      "processed": 15,
-      "update_candidate": 35
+      "held": 3,
+      "pending": 2986,
+      "processed": 17,
+      "update_candidate": 34
     },
-    "generated_at": "2026-12-08T07:50:21+00:00",
+    "generated_at": "2026-12-08T07:50:26+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 10,
+      "open": 12,
       "due": 9,
       "closed": 37
     },
@@ -165,15 +165,24 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261208-source-acceptance-news.json",
-    "reviewed_at": "2026-12-08T07:02:26+00:00",
+    "audit_file": "data/editorial-runs/20261208-source-followup-news.json",
+    "reviewed_at": "2026-12-08T07:42:15+00:00",
     "stored_event_ids": [
-      "20261207-netherlands-purl-ukraine-aid",
-      "20261207-nvidia-teter-transcript-release",
-      "20261207-sipri-top100-arms-revenues"
+      "20261205-wcpfc23-tuna-management",
+      "20261207-fiji-procurement-acquittal",
+      "20261208-china-jan-nov-goods-trade"
     ],
     "approved_not_stored": [],
-    "held": [],
+    "held": [
+      {
+        "lead_id": "lead:65ac2bc9a7fd1401bcd68d93",
+        "reason": "人民币总量已核读发布；美元顺差和芯片分类增长等子项尚未取得可读原表或具体报道支持，暂缓这些子项。"
+      },
+      {
+        "lead_id": "lead:9fb43be062eeb446def0323b",
+        "reason": "核心命令草案尚未核读到；AOL具体链接404，未取得可读的原始命令或所引核心报道。荷兰援助公告已另行发布，不重复算新增。"
+      }
+    ],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -181,8 +190,8 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 10,
-        "recent_new_events": 10,
+        "new_publications": 11,
+        "recent_new_events": 11,
         "older_backfills": 0,
         "earlier_event_dates": 10,
         "updated_events": 3,
@@ -233,7 +242,7 @@
         "recent_new_events": 6,
         "older_backfills": 1,
         "earlier_event_dates": 7,
-        "updated_events": 0,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

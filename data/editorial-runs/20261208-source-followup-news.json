@@ -1,0 +1,71 @@
+{
+  "run_id": "20261208-source-followup-news",
+  "input_file": "20261208-source-followup-news.json",
+  "input_hash": "336b7bb0803970d0e5db83ebef39651912ee7de0bf73c747ae5a0dd9862acbef",
+  "reviewed_by": "自动模型编辑（来源修复与具体原文核读）",
+  "reviewed_at": "2026-12-08T07:42:15+00:00",
+  "processed_at": "2026-12-08T07:50:26+00:00",
+  "coverage_notes": "优先接入全球国际时事追踪实际引用来源。新增1事件、合并更新2事件；两项未充分支持的说法继续暂缓。访问失败不能伪称已核读。",
+  "decisions": [
+    {
+      "lead_id": "lead:65ac2bc9a7fd1401bcd68d93",
+      "title": "中国前11个月外贸数据与集成电路出口说法（待逐项核验）",
+      "reason": "人民币总量已核读发布；美元顺差和芯片分类增长等子项尚未取得可读原表或具体报道支持，暂缓这些子项。",
+      "lead_versions": [
+        "f263f9d88aeaad24f3069f76ff47104e11eea16d0bbbcfbe352f47fd0722a34a"
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e70b4119-46f0-44b9-a90d-5abdb9046cbc:53e6d73dc34d2ff6"
+      ],
+      "sources": [
+        "https://economy.caixin.com/2026-01-14/102403577.html",
+        "https://finance.people.com.cn/n1/2026/1208/c1004-40847709.html",
+        "https://money.udn.com/money/story/5603/9926993",
+        "https://news.cnyes.com/news/id/6684130",
+        "https://www.cnfin.com/hg-lb/detail/20261208/4506006_1.html"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:9fb43be062eeb446def0323b",
+      "title": "美国：五角大楼拟定停止援乌及从欧洲撤军的命令草案，特朗普将海外军事部署与政府拨款挂钩",
+      "reason": "核心命令草案尚未核读到；AOL具体链接404，未取得可读的原始命令或所引核心报道。荷兰援助公告已另行发布，不重复算新增。",
+      "lead_versions": [
+        "09743a7faa5cd95ae92c4b77069058b698b14a98b83d14a258cb115c83b8766b"
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:7d7031a2-9f90-45c8-895f-15f571d2e369:0e8bda2350824887"
+      ],
+      "sources": [
+        "https://truthsocial.com/@realDonaldTrump/117746419851110130",
+        "https://www.aol.com/articles/hegseth-prepares-directive-end-ukraine-support-government-shutdown-233356000.html",
+        "https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekra%C3%AFne",
+        "https://www.straitstimes.com/world/united-states/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat",
+        "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261208-china-jan-nov-goods-trade",
+      "title": "中国前11个月货物贸易进出口49.8万亿元，同比增长20.8%",
+      "decision": "approved",
+      "reason": "接入追踪聊天实际使用的财经来源后核读具体原文，发布有明确统计期间、币种和同比口径的外贸数据；两篇报道同源，不称独立核验。",
+      "approval_file": "editorial-0ba2548a6439bb6100acc061.json"
+    },
+    {
+      "lead_id": "20261207-fiji-procurement-acquittal",
+      "title": "斐济采购案三人获判无罪后，检方评估是否上诉",
+      "decision": "approved",
+      "reason": "同一采购案出现检方复核这一实质进展，合并更新原事件，保留12月7日原始日期，不重复新增。",
+      "approval_file": "editorial-1d82ef30730a9304108d2e9a.json"
+    },
+    {
+      "lead_id": "20261205-wcpfc23-tuna-management",
+      "title": "西太平洋长鳍金枪鱼新规获通过，捕捞配额分配仍待协商",
+      "decision": "approved",
+      "reason": "地区媒体新增实施细节及未决分配边界，合并原12月5日渔业管理事件，避免将报道日期误作新事件日期。",
+      "approval_file": "editorial-212bff7ffa8fc7a76dfd501f.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

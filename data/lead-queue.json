@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T11:56:39+00:00",
+  "generated_at": "2026-12-08T11:58:09+00:00",
   "counts": {
-    "held": 5,
-    "pending": 3446,
+    "held": 6,
+    "pending": 3445,
     "processed": 18,
     "update_candidate": 38
   },
@@ -448,38 +448,6 @@
       ],
       "candidate_ids": [
         "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:31"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending"
-    },
-    {
-      "lead_id": "lead:22f450b9b6ea48cfaef59e57",
-      "title": "08｜苏丹等危机地区：联合国发布2027年人道主义援助计划",
-      "urls": [
-        "https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa",
-        "https://www.globalissues.org/news/2026/12/07/44779"
-      ],
-      "reported_claim": "## 08｜苏丹等危机地区：联合国发布2027年人道主义援助计划\n\n12月7日 · 政治／人道主义 · 跨地区事项，本期仅计入非洲\n\n联合国及合作机构寻求370亿美元资金，为41个国家约1.48亿人提供援助。\n\n### 部分重点援助需求\n\n**影响：** 国际人道主义资金供给不足与战争、疫情、气候灾害造成的需求增长之间的矛盾进一步扩大。\n\n来源：url联合国新闻报道转载全文https://www.globalissues.org/news/2026/12/07/44779、url美联社https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa。\n\n---\n\n",
-      "versions": [
-        "edc58eb57424c95740c8098d02d5322ec228d00765e5cd1991854d795cd2f620"
-      ],
-      "observations": [
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:35574c3dc2a9a1dd",
-          "version": "edc58eb57424c95740c8098d02d5322ec228d00765e5cd1991854d795cd2f620",
-          "title": "08｜苏丹等危机地区：联合国发布2027年人道主义援助计划",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:35574c3dc2a9a1dd"
       ],
       "channels": [
         "chat"
@@ -108552,6 +108520,38 @@
       "related_event_ids": [
         "20261206-nhn-cloud-gwangju-intrusion"
       ],
+      "verification": "pending"
+    },
+    {
+      "lead_id": "lead:22f450b9b6ea48cfaef59e57",
+      "title": "08｜苏丹等危机地区：联合国发布2027年人道主义援助计划",
+      "urls": [
+        "https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa",
+        "https://www.globalissues.org/news/2026/12/07/44779"
+      ],
+      "reported_claim": "## 08｜苏丹等危机地区：联合国发布2027年人道主义援助计划\n\n12月7日 · 政治／人道主义 · 跨地区事项，本期仅计入非洲\n\n联合国及合作机构寻求370亿美元资金，为41个国家约1.48亿人提供援助。\n\n### 部分重点援助需求\n\n**影响：** 国际人道主义资金供给不足与战争、疫情、气候灾害造成的需求增长之间的矛盾进一步扩大。\n\n来源：url联合国新闻报道转载全文https://www.globalissues.org/news/2026/12/07/44779、url美联社https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa。\n\n---\n\n",
+      "versions": [
+        "edc58eb57424c95740c8098d02d5322ec228d00765e5cd1991854d795cd2f620"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:35574c3dc2a9a1dd",
+          "version": "edc58eb57424c95740c8098d02d5322ec228d00765e5cd1991854d795cd2f620",
+          "title": "08｜苏丹等危机地区：联合国发布2027年人道主义援助计划",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:35574c3dc2a9a1dd"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "held",
+      "reason": "本轮尝试直接打开候选中的美联社文章，工具返回不可访问；未读到联合国计划的具体原文，因此不把聊天摘要当事实。",
+      "retry_at": "2026-12-09T11:57:54.748000+00:00",
+      "related_event_ids": [],
       "verification": "pending"
     },
     {

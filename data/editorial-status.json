@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T11:56:39+00:00",
+  "generated_at": "2026-12-08T11:58:09+00:00",
   "counts": {
-    "open": 12,
+    "open": 14,
     "due": 10,
     "closed": 40
   },
@@ -391,6 +391,45 @@
       ],
       "audit_file": "data/editorial-runs/20261208-houthi-saudi-fill-a.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "20261207-mauritius-maac-cable",
+      "title": "毛里求斯公布非洲-亚洲海底电缆项目",
+      "reason": "发现当地报道及运营商转述，但两篇具体网页直接打开失败；政府网站已读内容仅支持峰会召开、不支持电缆具体项目。现有登记媒体名单未含相关地方媒体，未确认可用发布通道。",
+      "last_reviewed_at": "2026-12-08T11:57:54.748Z",
+      "retry_at": "2026-12-08T15:57:54+00:00",
+      "due": false,
+      "sources": [
+        "https://platformafrica.com/2026/12/07/mauritius-unveils-the-mauritius-africa-asia-cable-connecting-to-the-america-india-connect-initiative/",
+        "https://defimedia.info/us-africa-business-summit-2026-connectivite-mauritius-telecom-et-emtel-sassocient-pour-un-nouveau"
+      ],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261208-1957-coverage-115754748.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:22f450b9b6ea48cfaef59e57",
+      "title": "苏丹等危机地区：联合国发布2027年人道主义援助计划",
+      "reason": "本轮尝试直接打开候选中的美联社文章，工具返回不可访问；未读到联合国计划的具体原文，因此不把聊天摘要当事实。",
+      "last_reviewed_at": "2026-12-08T11:57:54.748Z",
+      "retry_at": "2026-12-08T15:57:54+00:00",
+      "due": false,
+      "sources": [
+        "https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa"
+      ],
+      "lead_versions": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:35574c3dc2a9a1dd",
+          "version": "edc58eb57424c95740c8098d02d5322ec228d00765e5cd1991854d795cd2f620",
+          "title": "08｜苏丹等危机地区：联合国发布2027年人道主义援助计划"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:35574c3dc2a9a1dd"
+      ],
+      "audit_file": "data/editorial-runs/20261208-1957-coverage-115754748.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "closed_items": [
@@ -689,8 +728,8 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 9,
-        "recent_new_events": 9,
+        "new_publications": 10,
+        "recent_new_events": 10,
         "older_backfills": 0,
         "earlier_event_dates": 9,
         "updated_events": 0,
@@ -698,7 +737,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "美洲": {
         "new_publications": 8,
@@ -725,8 +764,8 @@
         "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
+        "new_publications": 8,
+        "recent_new_events": 7,
         "older_backfills": 1,
         "earlier_event_dates": 7,
         "updated_events": 2,
@@ -734,7 +773,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       }
     },
     "unknown_first_publication_count": 113,

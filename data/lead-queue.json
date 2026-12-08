@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T19:44:11+00:00",
+  "generated_at": "2026-12-08T20:35:01+00:00",
   "counts": {
     "held": 3,
     "pending": 3614,
-    "processed": 39,
-    "recheck_due": 1,
+    "processed": 37,
+    "recheck_due": 3,
     "update_candidate": 39
   },
   "entries": [
@@ -729,11 +729,11 @@
     },
     {
       "lead_id": "lead:0d373e960e04bb7110d134e5",
-      "title": "Solomon Islands commissions first-ever weather radar",
+      "title": "所罗门群岛、新西兰：首套气象雷达正式启用",
       "urls": [
         "https://www.sibconline.com.sb/solomon-islands-commissions-first-ever-weather-radar/"
       ],
-      "reported_claim": "",
+      "reported_claim": "**07｜所罗门群岛、新西兰：首套气象雷达正式启用**\n\n12月4日 · 经济、区域合作 · 近72小时补充\n\n所罗门群岛启用首套气象雷达系统，由新西兰政府通过太平洋区域气象合作计划提供资金支持。\n\n项目金额约2000万所罗门群岛元，主要服务于灾害预警、航空安全及气象监测。\n\n来源：。\n\n",
       "versions": [
         "09c4eb23df2633dd4480fc35cd64bcfadaa6e4cadd7afc7510381bfa506dc4fa",
         "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a"
@@ -750,7 +750,7 @@
           "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46",
           "version": "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a",
           "title": "所罗门群岛、新西兰：首套气象雷达正式启用",
-          "needs_review": false,
+          "needs_review": true,
           "decision": "approved"
         }
       ],
@@ -2625,6 +2625,44 @@
       "first_seen_at": "2026-12-07T21:47:20+00:00"
     },
     {
+      "lead_id": "lead:25cc4ee5c1dfdf11976cfa29",
+      "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
+      "urls": [
+        "https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-iw-konjunkturprognose-2027-nur-noch-ein-prozent-wachstum.html",
+        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49"
+      ],
+      "reported_claim": "真实CPU机器转录277.09—295.13秒谈德国IW预测。播客称2027年增长约1%、赤字2170亿欧元；本轮回溯IW当前原文为2200亿，不能照抄播客数字。新闻发布日期应为IW原文12月5日，不是音频或本轮处理日期。",
+      "versions": [
+        "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0"
+      ],
+      "observations": [
+        {
+          "input_id": "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast",
+          "version": "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0",
+          "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-08T20:20:19+00:00",
+      "related_event_ids": [
+        "20261205-germany-iw-winter-forecast"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-07T20:20:19+00:00",
+      "first_seen_at": "2026-12-07T20:20:19+00:00"
+    },
+    {
       "lead_id": "lead:403fcb79bec8bed02e136c1e",
       "title": "No Recognition of Crimea’s Occupation and No Sanctions Relief: Zelenskyy Sets Out Ukraine’s Five Principles",
       "urls": [
@@ -4156,6 +4194,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-06T11:22:53+00:00",
       "first_seen_at": "2026-12-06T11:22:53+00:00"
+    },
+    {
+      "lead_id": "lead:04aeab5402639e80bf7fcb52",
+      "title": "LG新能源全球停产及部分复产",
+      "urls": [
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
+        "https://en.yna.co.kr/view/AEN20261207004054320",
+        "https://www.ajunews.com/view/20261207160337221",
+        "https://www.yna.co.kr/view/AKR20261207056351003",
+        "https://www.yna.co.kr/view/AKR20261207130000003"
+      ],
+      "reported_claim": "初始：聊天称12月6日发现网络攻击，12月7日披露全球停产。后续：聊天称12月7日北京时间14:00已有15处设施中的7处恢复，另外8处待检查。设施与法人数量口径不同；攻击性质、实际产能恢复、披露时间和损失待核验。",
+      "versions": [
+        "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1"
+      ],
+      "observations": [
+        {
+          "input_id": "hourly:20261207-140638z:lg-energy",
+          "version": "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1",
+          "title": "LG新能源全球停产及部分复产",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "hourly:20261207-140638z:lg-energy"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-08T20:04:45.304000+00:00",
+      "related_event_ids": [
+        "20261206-lg-energy-solution-cyber-disruption"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": null,
+      "first_seen_at": null
     },
     {
       "lead_id": "lead:234b746a9c67b145810cce24",
@@ -129380,85 +129459,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T02:44:56+00:00",
       "first_seen_at": "2026-12-08T02:44:56+00:00"
-    },
-    {
-      "lead_id": "lead:25cc4ee5c1dfdf11976cfa29",
-      "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
-      "urls": [
-        "https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-iw-konjunkturprognose-2027-nur-noch-ein-prozent-wachstum.html",
-        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49"
-      ],
-      "reported_claim": "真实CPU机器转录277.09—295.13秒谈德国IW预测。播客称2027年增长约1%、赤字2170亿欧元；本轮回溯IW当前原文为2200亿，不能照抄播客数字。新闻发布日期应为IW原文12月5日，不是音频或本轮处理日期。",
-      "versions": [
-        "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0"
-      ],
-      "observations": [
-        {
-          "input_id": "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast",
-          "version": "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0",
-          "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-08T20:20:19+00:00",
-      "related_event_ids": [
-        "20261205-germany-iw-winter-forecast"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-07T20:20:19+00:00",
-      "first_seen_at": "2026-12-07T20:20:19+00:00"
-    },
-    {
-      "lead_id": "lead:04aeab5402639e80bf7fcb52",
-      "title": "LG新能源全球停产及部分复产",
-      "urls": [
-        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
-        "https://en.yna.co.kr/view/AEN20261207004054320",
-        "https://www.ajunews.com/view/20261207160337221",
-        "https://www.yna.co.kr/view/AKR20261207056351003",
-        "https://www.yna.co.kr/view/AKR20261207130000003"
-      ],
-      "reported_claim": "初始：聊天称12月6日发现网络攻击，12月7日披露全球停产。后续：聊天称12月7日北京时间14:00已有15处设施中的7处恢复，另外8处待检查。设施与法人数量口径不同；攻击性质、实际产能恢复、披露时间和损失待核验。",
-      "versions": [
-        "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1"
-      ],
-      "observations": [
-        {
-          "input_id": "hourly:20261207-140638z:lg-energy",
-          "version": "6f2ac993abe9f5c58a7bdfe81030234600eb560847ba12d675c2fdb0fe2f3ec1",
-          "title": "LG新能源全球停产及部分复产",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "hourly:20261207-140638z:lg-energy"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-08T20:04:45.304000+00:00",
-      "related_event_ids": [
-        "20261206-lg-energy-solution-cyber-disruption"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": null,
-      "first_seen_at": null
     },
     {
       "lead_id": "lead:5527f4f171160a1f218f0123",

@@ -678,64 +678,6 @@
       "change_kind": "substantive_update"
     },
     {
-      "event_id": "20261208-woolworths-second-cyber-incident",
-      "time": "2026-12-08",
-      "region": "大洋洲",
-      "category": "经济",
-      "title": "澳大利亚广播公司：Woolworths第二次网络安全事件导致澳新线上服务中断",
-      "facts": "澳大利亚广播公司12月9日报道，Woolworths集团在12月8日发现新的潜在未经授权活动后隔离相关系统，澳大利亚与新西兰线上购物及会员服务持续中断。此前12月4日公司称约1400万客户资料遭访问。实体门店仍可购物。",
-      "verification": "B",
-      "verification_status": "attributed_report",
-      "immediate_score": 76,
-      "longitudinal_score": 78,
-      "display_level": "A",
-      "sources": [
-        {
-          "name": "澳大利亚广播公司",
-          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406"
-        }
-      ],
-      "discovery_channel": "定向原文核读",
-      "primary_source": {
-        "name": "澳大利亚广播公司",
-        "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406"
-      },
-      "original_publisher": "澳大利亚广播公司",
-      "source_type": "国家通讯社及公共媒体",
-      "editorial_review": {
-        "claim_status": "attributed_report",
-        "claim_type": "corporate_announcement",
-        "attribution": "澳大利亚广播公司",
-        "material_uncertainty": false,
-        "value_rationale": "第二次事件使跨国零售服务中断，具有明确新增影响。",
-        "source_checks": [
-          {
-            "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406",
-            "read_at": "2026-12-09T00:47:24.137Z",
-            "read_status": "read",
-            "supports_claim": true,
-            "original_origin": "澳大利亚广播公司",
-            "source_kind": "news_media"
-          }
-        ]
-      },
-      "uncertainty": "两次事件的关系、恢复时间及AI是否参与攻击尚不明确，不将专家推测写为事实。",
-      "impact": "大型零售商跨国数字服务中断及客户资料泄露涉及广泛公共利益。",
-      "entities": [
-        "澳大利亚",
-        "新西兰",
-        "Woolworths"
-      ],
-      "published_at": "2026-12-09T00:47:40+00:00",
-      "updates": [
-        {
-          "at": "2026-12-09T00:47:24.137Z",
-          "kind": "new_record",
-          "note": "来源及关键事实经编辑审核后入库。"
-        }
-      ]
-    },
-    {
       "event_id": "20261208-thailand-malaysia-border-connectivity",
       "time": "2026-12-08",
       "region": "亚洲",
@@ -1774,6 +1716,85 @@
           "note": "来源及关键事实经编辑审核后入库。"
         }
       ]
+    },
+    {
+      "event_id": "20261208-woolworths-second-cyber-incident",
+      "time": "2026-12-08",
+      "region": "大洋洲",
+      "category": "经济",
+      "title": "澳大利亚政府启动零售业网络安全协调，Woolworths线上服务仍中断",
+      "facts": "据澳大利亚广播公司12月9日报道，Woolworths集团在8日发现进一步潜在未经授权活动后隔离系统，澳新线上购物及会员服务继续受影响，线上订单退款，实体店仍营业。9日网络安全部长伯克召集Woolworths、Coles、Aldi、Metcash及联邦和州有关机构举行紧急协调会议。此前集团披露约1400万客户的资料遭访问。",
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "immediate_score": 83,
+      "longitudinal_score": 80,
+      "display_level": "A",
+      "sources": [
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+        },
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
+        }
+      ],
+      "discovery_channel": "增量队列复核",
+      "primary_source": {
+        "name": "澳大利亚广播公司",
+        "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+      },
+      "original_publisher": "澳大利亚广播公司",
+      "source_type": "公共媒体",
+      "editorial_review": {
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "据澳大利亚广播公司",
+        "value_rationale": "政府启动跨部门协调与持续退款是原事件的重要实质变化。",
+        "material_uncertainty": false,
+        "source_checks": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC政治记者现场报道",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC科技记者报道",
+            "source_kind": "news_media"
+          }
+        ]
+      },
+      "uncertainty": "两次事件是否属于同一次入侵、攻击者及是否使用AI仍未确认；不将线上停运写成全国食品短缺。",
+      "impact": "数字服务中断已影响零售交易及内部运营，政府开始跨部门协调。",
+      "entities": [
+        "澳大利亚",
+        "新西兰",
+        "Woolworths"
+      ],
+      "published_at": "2026-12-09T00:47:40+00:00",
+      "updates": [
+        {
+          "at": "2026-12-09T00:47:24.137Z",
+          "kind": "new_record",
+          "note": "来源及关键事实经编辑审核后入库。"
+        },
+        {
+          "at": "2026-12-09T08:49:54.513Z",
+          "kind": "substantive_update",
+          "note": "来源及关键事实经编辑审核后入库。"
+        }
+      ],
+      "topic_ids": [
+        "critical-infrastructure-cybersecurity"
+      ],
+      "independently_verified": false
     }
   ]
 }

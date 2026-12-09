@@ -1,0 +1,70 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-09T08:49:54.513Z",
+  "items": [
+    {
+      "event_id": "20261204-australia-post-data-breach",
+      "time": "2026-12-04",
+      "region": "大洋洲",
+      "category": "政治",
+      "title": "澳大利亚邮政数据泄露影响逾500万客户，政府调查报告合规性",
+      "facts": "据澳大利亚广播公司12月9日报道，澳大利亚邮政称12月4日发现的数据泄露涉及超过500万客户及超过30万现任和前员工；公司称核心业务及配送未受影响，未有客户银行卡或身份证件数据被访问。澳政府正调查企业是否遵守事件报告规定，公司负责人表示已按协议通知有关部门。",
+      "uncertainty": "受影响人数为企业披露；调查尚未认定违规，攻击来源以及是否与Woolworths事件有关未确认。",
+      "impact": "国有公共服务企业的数据安全与事件披露制度受到审视。",
+      "display_level": "A",
+      "immediate_score": 81,
+      "longitudinal_score": 78,
+      "evidence_notes": "实际核读ABC关于调查及公司回应的报道和澳邮官网通报；不同于Woolworths事件。",
+      "candidate_ids": [
+        "lead:bfd586e5c39325dbe7fdc92d",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bba32965-c2f0-4962-b342-edf60ed29843:eaa104001b9437e6"
+      ],
+      "lead_versions": [
+        "ca6dd7da3156e3bdfede8a30d6211bbb2cfced8022580206d3a306db868fa30b"
+      ],
+      "entities": [
+        "澳大利亚",
+        "Australia Post"
+      ],
+      "topic_ids": [
+        "critical-infrastructure-cybersecurity"
+      ],
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "independently_verified": false,
+      "sources": [
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526"
+        }
+      ],
+      "primary_source": {
+        "name": "澳大利亚广播公司",
+        "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526"
+      },
+      "original_publisher": "澳大利亚广播公司",
+      "source_type": "公共媒体",
+      "discovery_channel": "增量队列复核",
+      "source_published_at": null,
+      "editorial_review": {
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "据澳大利亚广播公司",
+        "value_rationale": "独立公共服务企业泄露及政府调查具全国公共影响。",
+        "material_uncertainty": false,
+        "source_checks": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC对澳邮及政府的采访",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    }
+  ]
+}

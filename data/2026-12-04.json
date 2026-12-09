@@ -1531,6 +1531,136 @@
           "note": "来源及关键事实经编辑审核后入库。"
         }
       ]
+    },
+    {
+      "event_id": "20261204-australia-post-data-breach",
+      "time": "2026-12-04",
+      "region": "大洋洲",
+      "category": "政治",
+      "title": "澳大利亚邮政数据泄露影响逾500万客户，政府调查报告合规性",
+      "facts": "据澳大利亚广播公司12月9日报道，澳大利亚邮政称12月4日发现的数据泄露涉及超过500万客户及超过30万现任和前员工；公司称核心业务及配送未受影响，未有客户银行卡或身份证件数据被访问。澳政府正调查企业是否遵守事件报告规定，公司负责人表示已按协议通知有关部门。",
+      "uncertainty": "受影响人数为企业披露；调查尚未认定违规，攻击来源以及是否与Woolworths事件有关未确认。",
+      "impact": "国有公共服务企业的数据安全与事件披露制度受到审视。",
+      "display_level": "A",
+      "immediate_score": 81,
+      "longitudinal_score": 78,
+      "entities": [
+        "澳大利亚",
+        "Australia Post"
+      ],
+      "topic_ids": [
+        "critical-infrastructure-cybersecurity"
+      ],
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "independently_verified": false,
+      "sources": [
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526"
+        }
+      ],
+      "primary_source": {
+        "name": "澳大利亚广播公司",
+        "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526"
+      },
+      "original_publisher": "澳大利亚广播公司",
+      "source_type": "公共媒体",
+      "discovery_channel": "增量队列复核",
+      "editorial_review": {
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "据澳大利亚广播公司",
+        "value_rationale": "独立公共服务企业泄露及政府调查具全国公共影响。",
+        "material_uncertainty": false,
+        "source_checks": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC对澳邮及政府的采访",
+            "source_kind": "news_media"
+          }
+        ]
+      },
+      "published_at": "2026-12-09T08:50:08+00:00",
+      "updates": [
+        {
+          "at": "2026-12-09T08:49:54.513Z",
+          "kind": "new_record",
+          "note": "来源及关键事实经编辑审核后入库。"
+        }
+      ]
+    },
+    {
+      "event_id": "20261204-png-2027-budget-passed",
+      "time": "2026-12-04",
+      "region": "大洋洲",
+      "category": "经济",
+      "title": "巴新议会通过2027年财政预算，预计实现2.5亿基那盈余",
+      "facts": "巴新总理府12月8日公告确认2027年预算已经通过；当地PNG Sun于12月7日报道，议会在此前周五（12月4日）通过预算。预计收入333.7亿基那、支出331.2亿基那、盈余2.5亿基那。预算包含家庭减负及偿债安排。",
+      "uncertainty": "预算数字是预测，不是已实现的盈余；12月8日为总理确认日期而非表决日期。",
+      "impact": "财政由赤字向计划盈余转换是重要政策节点，落实仍取决于收入和支出执行。",
+      "display_level": "A",
+      "immediate_score": 72,
+      "longitudinal_score": 80,
+      "entities": [
+        "巴布亚新几内亚"
+      ],
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "independently_verified": false,
+      "sources": [
+        {
+          "name": "巴新总理府",
+          "url": "https://www.pmnec.gov.pg/prime-minister-marape-welcomes-2027-surplus-budget-calls-for-continued-fiscal-discipline-and-economic-growth/"
+        },
+        {
+          "name": "PNG Sun",
+          "url": "https://www.pngsun.com/parliament-passes-k33-billion-2027-budget-with-projected-k250-million/"
+        }
+      ],
+      "primary_source": {
+        "name": "巴新总理府",
+        "url": "https://www.pmnec.gov.pg/prime-minister-marape-welcomes-2027-surplus-budget-calls-for-continued-fiscal-discipline-and-economic-growth/"
+      },
+      "original_publisher": "巴新总理府",
+      "source_type": "政府原始资料",
+      "discovery_channel": "增量队列复核",
+      "editorial_review": {
+        "claim_status": "attributed_report",
+        "claim_type": "policy_announcement",
+        "attribution": "巴新总理府",
+        "value_rationale": "确认预算通过及原表决日期，解决到期暂缓。",
+        "material_uncertainty": false,
+        "source_checks": [
+          {
+            "url": "https://www.pmnec.gov.pg/prime-minister-marape-welcomes-2027-surplus-budget-calls-for-continued-fiscal-discipline-and-economic-growth/",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "巴新总理府12月8日公告",
+            "source_kind": "official"
+          },
+          {
+            "url": "https://www.pngsun.com/parliament-passes-k33-billion-2027-budget-with-projected-k250-million/",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "PNG Sun议会报道",
+            "source_kind": "news_media"
+          }
+        ]
+      },
+      "published_at": "2026-12-09T08:50:08+00:00",
+      "updates": [
+        {
+          "at": "2026-12-09T08:49:54.513Z",
+          "kind": "new_record",
+          "note": "来源及关键事实经编辑审核后入库。"
+        }
+      ]
     }
   ]
 }

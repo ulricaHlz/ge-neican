@@ -1,83 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T08:30:39+00:00",
+  "generated_at": "2026-12-09T08:50:10+00:00",
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 5,
-      "pending": 4362,
-      "processed": 72,
+      "held": 4,
+      "pending": 4359,
+      "processed": 74,
       "recheck_due": 13,
-      "update_candidate": 40
+      "update_candidate": 42
     },
-    "generated_at": "2026-12-09T08:30:39+00:00",
+    "generated_at": "2026-12-09T08:50:10+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 7,
-      "due": 1,
-      "closed": 55
+      "open": 6,
+      "due": 0,
+      "closed": 56
     },
-    "due_items": [
-      {
-        "lead_id": "lead:8b1a8defbfd41f9f83f2ae68",
-        "title": "03｜巴布亚新几内亚议会通过2027年度财政预算",
-        "reason": "已核读巴新官方12月2日预算说明及12月8日总理政策解读，数字支持预算目标，但前者明确为12月1日提出，尚未取得证明12月8日议会通过的具体议事记录。不能把预算提出或政策解读写成当日获通过；下轮优先查议会表决/财政部通过公告，可按真实日期和进度改写。",
-        "last_reviewed_at": "2026-12-09T03:20:56+00:00",
-        "retry_at": "2026-12-09T07:20:56+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "巴新国家信息中心",
-            "url": "https://info.gov.pg/k1-16-billion-allocated-for-household-relief-under-2027-budget/"
-          },
-          {
-            "name": "巴新总理府",
-            "url": "https://www.pmnec.gov.pg/pm-marape-2027-budget-delivers-tax-relief-and-continued-support-for-families-students-and-small-businesses/"
-          }
-        ],
-        "lead_versions": [
-          "60e18c06a58b40fca34fee6844d8fa47479c72bd46b15d3febfafa201bbcd491"
-        ],
-        "candidate_ids": [
-          "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:b56ae7b65d451aed"
-        ],
-        "audit_file": "data/editorial-runs/20261209-1125-source-followup.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      }
-    ],
+    "due_items": [],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261209-1250-due-review-c.json",
-    "reviewed_at": "2026-12-09T04:54:13.722Z",
+    "audit_file": "data/editorial-runs/20261209-1650-cyber-budget-084954513.json",
+    "reviewed_at": "2026-12-09T08:49:54.513Z",
     "stored_event_ids": [
-      "20261207-lebanon-hezbollah-judicial-protests",
-      "20261207-sudan-burhan-rsf-disarm-conditions"
+      "20261204-australia-post-data-breach",
+      "20261204-png-2027-budget-passed",
+      "20261208-woolworths-second-cyber-incident"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
-        "reason": "检索英国卫生安全局说明和12月美国媒体报道，英国原文为10月发布、12月更新日不明；尚未核准12月7日全球传播统计、各国样本口径及新的公共卫生变化。不将解释性报道包装成重大新发现。"
-      },
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "reason": "复查同一巴新总理办公室12月4日两份具体文稿，一份明确25票赞成81票反对，另一份称达到89票门槛；未取得能解释两份文稿的议会逐次表决记录，且原公开条目已披露冲突，暂无可核验的新结论。"
-      },
-      {
-        "lead_id": "20261207-mauritius-maac-cable",
-        "reason": "检索得到毛里求斯政府新闻处12月8日公告正文，称12月7日签署商业协议及两家电信公司等额投资；具体政府页面直接打开失败，且govmu.org及找到的专业媒体尚非现行登记域名。保留真实原文线索，需合规访问及登记确认，不改门禁。"
-      },
-      {
-        "lead_id": "lead:e6d7dc23431aac5c66668a16",
-        "reason": "实际检索WFP国家页及11月30日具体公告，确认也门粮食不安全的旧统计和行动，但未取得12月8日联合国简报对应新增原始统计及合规出处；不将11月30日旧发布冒充12月8日新变化，也不将加沙、苏丹与也门合并为单一事件。"
-      }
-    ],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -133,11 +90,11 @@
         "target_gap": 0
       },
       "大洋洲": {
-        "new_publications": 6,
+        "new_publications": 8,
         "recent_new_events": 5,
-        "older_backfills": 1,
-        "earlier_event_dates": 5,
-        "updated_events": 0,
+        "older_backfills": 3,
+        "earlier_event_dates": 7,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

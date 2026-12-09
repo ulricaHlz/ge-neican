@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T20:59:40+00:00",
+  "generated_at": "2026-12-09T21:04:36+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 6,
-      "pending": 4830,
-      "processed": 92,
-      "recheck_due": 28,
+      "held": 7,
+      "pending": 4827,
+      "processed": 95,
+      "recheck_due": 27,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-09T20:59:40+00:00",
+    "generated_at": "2026-12-09T21:04:36+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 7,
+      "open": 8,
       "due": 0,
       "closed": 64
     },
@@ -26,43 +26,21 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
-    "reviewed_at": "2026-12-09T20:59:15.949Z",
+    "audit_file": "data/editorial-runs/20261210-0450-policy-fix-210430432.json",
+    "reviewed_at": "2026-12-09T21:04:30.432Z",
     "stored_event_ids": [
-      "20261209-eu-russia-foreign-recruitment-sanctions-paper"
+      "20261209-canada-g7-critical-minerals-35-partnerships",
+      "20261209-sudan-us-humanitarian-ceasefire-proposal",
+      "20261209-sweden-2027-transitional-budget-framework"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "reason": "重读总理议会声明明确声称达到89票门槛；同日总理府另一文稿搜索仍显示81反对、25赞成但直开失败。未取得议会正式记录，不能裁定原有冲突。"
-      },
-      {
-        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
-        "reason": "Axios 12月7日正文现可读，报道犹他州废水检测及12月2日CDC趋势；但Axios未登记，且仍需全国监测原文支持新增价值，暂不按全国重大疫情发布。"
-      },
-      {
-        "lead_id": "lead:b855dcc718e52a896597a609",
-        "reason": "再次尝试联合国原始稿，直接打开失败；本轮另检索未取得能够解决既有事故范围与时间冲突的原始记录。"
-      },
-      {
-        "lead_id": "lead:e6d7dc23431aac5c66668a16",
-        "reason": "本轮已读WFP具体公告，日期为11月30日，不是12月7日新数据。12月7日EFSA在ReliefWeb索引可见但正文打开失败，不能将旧数据当新进展。"
-      },
-      {
-        "lead_id": "lead:6d53d1313617ca3b4085cc2f",
-        "reason": "RNZ原文直开仍失败；1News 12月5日正文为地区高温、大雨预警及短期公路中断，没有证明候选所称雷击实况，暂不按新事件发布。"
-      },
-      {
-        "lead_id": "lead:6e1437647a9d742e16e13cc1",
-        "reason": "重新打开RFI失败，联合国苏丹11月22日声明全文只证实办公场所受损，没有指认埃塞俄比亚；未能核实核心指控。"
-      },
-      {
-        "lead_id": "lead:339fc0a3cbfe73841032a972",
-        "reason": "France24原文无法访问；Le Monde 12月7日报道有付费限制，仅能核对12月6日集会与基本背景，尚不足以评估实质竞选政策增量。"
+        "lead_id": "lead:35f6aad205fbfd21b6952f26",
+        "reason": "新华财经具体原文https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html直接访问失败，另检索未取得能对应本条拉加德讲话的实际正文；暂不据标题写入。"
       }
     ],
-    "rejected_count": 7
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-10",
@@ -81,6 +59,30 @@
         "target_gap": 8
       },
       "欧洲": {
+        "new_publications": 2,
+        "recent_new_events": 2,
+        "older_backfills": 0,
+        "earlier_event_dates": 2,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 3,
+        "target_gap": 8
+      },
+      "美洲": {
+        "new_publications": 3,
+        "recent_new_events": 2,
+        "older_backfills": 1,
+        "earlier_event_dates": 3,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 3,
+        "target_gap": 8
+      },
+      "非洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
@@ -91,30 +93,6 @@
         "target_goal": 10,
         "minimum_gap": 4,
         "target_gap": 9
-      },
-      "美洲": {
-        "new_publications": 2,
-        "recent_new_events": 1,
-        "older_backfills": 1,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
-      },
-      "非洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
       },
       "大洋洲": {
         "new_publications": 1,

@@ -1,0 +1,109 @@
+{
+  "run_id": "20261210-0450-policy-fix-210430432",
+  "input_file": "20261210-0450-policy-fix-210430432.json",
+  "input_hash": "66e1c75b4094737a18bc6bcac7b78551256f7269e67c8ac3dc306c2f638b8b52",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-09T21:04:30.432Z",
+  "processed_at": "2026-12-09T21:04:36+00:00",
+  "coverage_notes": "本轮第三批：三项实际核读的新事件；复查已修正哈马斯声明，关闭重复；两项美联储会前预测被实际决议取代；拉加德原文访问阻塞。瑞典议会官网直开失败，仅用登记媒体归属。04:30中转回执仍缺，继续独立检索；余下队列未标已读。 原交接因held/rejected缺title未通过，原始文件完整保存在editorial-inbox/failed，当前只修复必需字段并重新交接，事实核验不变。",
+  "decisions": [
+    {
+      "lead_id": "lead:35f6aad205fbfd21b6952f26",
+      "candidate_ids": [
+        "lead:35f6aad205fbfd21b6952f26",
+        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
+      ],
+      "lead_versions": [
+        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
+      ],
+      "reason": "新华财经具体原文https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html直接访问失败，另检索未取得能对应本条拉加德讲话的实际正文；暂不据标题写入。",
+      "retry_at": "2026-12-10T08:50:00+08:00",
+      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+      "sources": [
+        {
+          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
+        }
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:ab6cdbf07734bdbb9534aa28",
+      "candidate_ids": [
+        "lead:ab6cdbf07734bdbb9534aa28",
+        "hourly:73ac5864-cf5a-4de5-97a6-35826f58c566"
+      ],
+      "lead_versions": [
+        "d5b4e987a0e8a78ea82d4a84fb7e348077d5de478fdece3c4eac3b78c7dee3df"
+      ],
+      "reason": "重复：两个候选链接打开失败；另实际核读阿纳多卢12月6日报道，并查阅已公开事件20261206-gaza-hamas-command-strike，确认现有记录已包含12月6日哈马斯声明，未发现实质新增。",
+      "related_event_id": "20261206-gaza-hamas-command-strike",
+      "title": "哈马斯军事翼负责人死亡报道的后续更正线索",
+      "sources": [
+        {
+          "url": "https://web26.bernama.com/en/news.php?id=2644644"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:5d5480bb47e4e3834dc95cd5",
+      "candidate_ids": [
+        "lead:5d5480bb47e4e3834dc95cd5",
+        "ff13599bd07035eb474abfa25f852f1fac722b428e657b017a0023a6ac485ba7"
+      ],
+      "lead_versions": [
+        "23fcdf0d4f909bcd96d24bc408c54594d0cb523ed4b6551d7801a5f53de4f92f"
+      ],
+      "reason": "候选原文https://www.cnfin.com/hg-lb/detail/20261209/4506815_1.html无法直接读取；标题所示会前预测已被实际核读的美联储正式利率决定取代。仅按过时预测排除，不声称读到其正文或其他分析。",
+      "related_event_id": "20261209-us-fed-december-rate-hike",
+      "title": "美联储加息几成定局 焦点转向三大问题",
+      "sources": [
+        {
+          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506815_1.html"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:b5939c31b90b2eafd41fd86f",
+      "candidate_ids": [
+        "lead:b5939c31b90b2eafd41fd86f",
+        "682d7cba676c27f584de4f4f983399ae0dc2f7774aea8d036fd3de6b3764dd79"
+      ],
+      "lead_versions": [
+        "e9b1c8e67ac282b1aa6c5a78249598050b264a324cbc77eeb6402b829fd65e8e"
+      ],
+      "reason": "候选原文https://www.cnfin.com/yw-lb/detail/20261209/4506819_1.html无法直接读取；标题所示会前预测已被实际核读的美联储正式利率决定取代。仅按过时预测排除，不声称读到其正文或其他分析。",
+      "related_event_id": "20261209-us-fed-december-rate-hike",
+      "title": "美联储加息几成定局 焦点转向三大问题",
+      "sources": [
+        {
+          "url": "https://www.cnfin.com/yw-lb/detail/20261209/4506819_1.html"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261209-canada-g7-critical-minerals-35-partnerships",
+      "title": "加拿大自然资源部公布35项关键矿产合作与投资",
+      "decision": "approved",
+      "reason": "通过融资、长期供货及承购安排推动关键矿产供应链多元化。",
+      "approval_file": "editorial-bdcb11cb4d2fdfd83a4268ec.json"
+    },
+    {
+      "lead_id": "20261209-sudan-us-humanitarian-ceasefire-proposal",
+      "title": "美国国务卿称正推动苏丹至少90天人道停火",
+      "decision": "approved",
+      "reason": "苏丹冲突的人道准入与区域外交协调受到进一步关注。",
+      "approval_file": "editorial-02d33200d883491c1923c3cd.json"
+    },
+    {
+      "lead_id": "20261209-sweden-2027-transitional-budget-framework",
+      "title": "瑞典议会通过2027年过渡预算方案",
+      "decision": "approved",
+      "reason": "反映新预算安排与议会财政协调。",
+      "approval_file": "editorial-8a1274b39e752c16f453dd95.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

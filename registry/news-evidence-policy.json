@@ -53,13 +53,16 @@
     "aps.dz",
     "imbc.com",
     "abcnews.com",
-    "thepeninsulaqatar.com"
+    "thepeninsulaqatar.com",
+    "folha.uol.com.br",
+    "gmanetwork.com"
   ],
   "scope": "Host matching records an editorial source policy, not proof a particular article is accurate. Read the specific report, verify its scope, preserve attribution and material uncertainty. Never label a single report independent confirmation.",
   "research_hosts": [
     "iwkoeln.de",
     "wwf.org.au",
-    "sipri.org"
+    "sipri.org",
+    "msf.org"
   ],
   "newsroom_registration_checks": [
     {
@@ -241,6 +244,41 @@
       "identity_url": "https://thepeninsulaqatar.com/pdf/20261209_1796766255-969.pdf#page=3",
       "checked_at": "2026-12-09T03:20:56+00:00",
       "note": "实际核读具体页面中的发布主体/记者署名/政府页脚或报纸报头。转载AP仍为AP原始来源，不计作独立第二来源；单篇来源仍须归属。"
+    },
+    {
+      "host": "gov.br",
+      "publisher": "巴西联邦政府/联邦警察",
+      "identity_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-transfere-da-bolivia-para-o-brasil-lideranca-criminosa-foragida-ha-quase-dez-anos",
+      "checked_at": "2026-12-09T03:50:29+00:00",
+      "note": "实际核读具体发布、日期、机构或记者署名与页脚。MSF只作为自身项目统计报告来源，不登记为政府；转载Reuters仍为同一原始来源。"
+    },
+    {
+      "host": "pmnec.gov.pg",
+      "publisher": "巴新总理及国家执行委员会",
+      "identity_url": "https://www.pmnec.gov.pg/prime-minister-marape-announces-comprehensive-investigation-into-erima-incident-and-port-moresby-evictions/",
+      "checked_at": "2026-12-09T03:50:29+00:00",
+      "note": "实际核读具体发布、日期、机构或记者署名与页脚。MSF只作为自身项目统计报告来源，不登记为政府；转载Reuters仍为同一原始来源。"
+    },
+    {
+      "host": "folha.uol.com.br",
+      "publisher": "Folha de S.Paulo",
+      "identity_url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-fecha-acordo-com-governo-para-reduzir-corte-em-emendas-de-r-17-bi-para-r-11-bi.shtml",
+      "checked_at": "2026-12-09T03:50:29+00:00",
+      "note": "实际核读具体发布、日期、机构或记者署名与页脚。MSF只作为自身项目统计报告来源，不登记为政府；转载Reuters仍为同一原始来源。"
+    },
+    {
+      "host": "gmanetwork.com",
+      "publisher": "GMA News and Public Affairs",
+      "identity_url": "https://www.gmanetwork.com/news/topstories/nation/1012027/canada-australia-korea-nz-raise-concern-over-china-actions-off-ilocos-norte/story/",
+      "checked_at": "2026-12-09T03:50:29+00:00",
+      "note": "实际核读具体发布、日期、机构或记者署名与页脚。MSF只作为自身项目统计报告来源，不登记为政府；转载Reuters仍为同一原始来源。"
+    },
+    {
+      "host": "msf.org",
+      "publisher": "Médecins Sans Frontières",
+      "identity_url": "https://www.msf.org/sudan-drought-and-aid-cuts-worsen-malnutrition-darfur",
+      "checked_at": "2026-12-09T03:50:29+00:00",
+      "note": "实际核读具体发布、日期、机构或记者署名与页脚。MSF只作为自身项目统计报告来源，不登记为政府；转载Reuters仍为同一原始来源。"
     }
   ],
   "military_statement_scope": "Only the existence and content of an explicitly attributed military statement may be reported with B evidence, independently_verified=false and visible uncertainty. No independent confirmation of combat results, casualty counts or responsibility is inferred. Do not use ordinary reported_event to bypass this boundary.",
@@ -264,7 +302,9 @@
     "dppa.un.org",
     "gov.nu",
     "canada.ca",
-    "statehouse.gov.ng"
+    "statehouse.gov.ng",
+    "gov.br",
+    "pmnec.gov.pg"
   ],
   "official_registration_checks": [
     {

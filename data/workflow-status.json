@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:57:48+00:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:47:05+00:00",
+  "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
       "held": 4,
-      "pending": 4844,
-      "processed": 88,
-      "recheck_due": 18,
-      "update_candidate": 44
+      "pending": 4843,
+      "processed": 84,
+      "recheck_due": 24,
+      "update_candidate": 43
     },
-    "generated_at": "2026-12-09T12:57:48+00:00",
+    "generated_at": "2026-12-09T16:47:05+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 5,
+      "open": 6,
       "due": 0,
       "closed": 61
     },
@@ -26,81 +26,81 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261209-2050-display-fix-125732535.json",
-    "reviewed_at": "2026-12-09T12:57:32.535Z",
-    "stored_event_ids": [
-      "20261207-mauritius-maac-cable",
-      "20261208-us-russia-prisoner-exchange-talks",
-      "20261209-italy-ukraine-support-coalition",
-      "20261209-saudi-coalition-interception-statement"
-    ],
+    "audit_file": "data/editorial-runs/20261209-1646-papua-rotation-51170.json",
+    "reviewed_at": "2026-12-09T16:46:51.170Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "20261208-papua-wamena-evacuations",
+        "reason": "Publication gate: Unsupported editorial change kind"
+      }
+    ],
+    "rejected_count": 2
   },
   "daily_coverage": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 13,
-        "recent_new_events": 12,
-        "older_backfills": 1,
-        "earlier_event_dates": 9,
-        "updated_events": 8,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
-      },
-      "欧洲": {
-        "new_publications": 9,
-        "recent_new_events": 9,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 7,
+        "earlier_event_dates": 0,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 1
+        "minimum_gap": 5,
+        "target_gap": 10
+      },
+      "欧洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "美洲": {
-        "new_publications": 8,
-        "recent_new_events": 7,
-        "older_backfills": 1,
-        "earlier_event_dates": 8,
-        "updated_events": 2,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "非洲": {
-        "new_publications": 12,
-        "recent_new_events": 12,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 12,
-        "updated_events": 1,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 10,
-        "recent_new_events": 7,
-        "older_backfills": 3,
-        "earlier_event_dates": 8,
-        "updated_events": 1,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,
@@ -111,39 +111,22 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261207-ukraine-insurance-charter",
-        "20261208-eu-kucoin-russia-sanctions-proposal",
-        "20261208-france-baltics-ukraine-joint-declaration",
-        "20261208-us-russia-prisoner-exchange-talks",
-        "20261209-italy-ukraine-support-coalition"
-      ],
-      "distinct_events": 5,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [
-        "20261206-gaza-hamas-command-strike",
-        "20261208-iran-iraq-fm-visit",
-        "20261208-qatar-umm-salal-condemnation",
-        "20261208-us-iran-baranskyi-shipping-sanctions"
-      ],
-      "distinct_events": 4,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [
-        "20261206-gaza-hamas-command-strike",
-        "20261208-khamis-mushait-gas-station-drone",
-        "20261208-turkiye-condemns-houthi-attacks-saudi",
-        "20261209-riyadh-kingdom-tower-damage",
-        "20261209-saudi-coalition-interception-statement"
-      ],
-      "distinct_events": 5,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     }
   },
   "audio": {

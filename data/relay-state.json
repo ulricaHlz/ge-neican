@@ -4,8 +4,8 @@
   "inputs": [
     {
       "chat_id": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-      "observed_updated_at": 1796789480.340477,
-      "last_successful_read_at": "2026-12-09T04:32:23Z",
+      "observed_updated_at": 1796796669.564452,
+      "last_successful_read_at": "2026-12-09T08:27:54+00:00",
       "seen_message_ids": [
         "828b7e74-8e0f-42d9-8b12-ee0f8e31c655",
         "5805ad3c-aa99-407b-b82a-74186f84004d",
@@ -25,11 +25,12 @@
         "4841234a-f22b-44ce-9fa6-05c88a0c5e79",
         "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
         "b29e70a8-d7b9-425f-b6fb-4f05d1383e26",
-        "4329a076-a653-40b2-99b6-6879293d9ec1"
+        "4329a076-a653-40b2-99b6-6879293d9ec1",
+        "bba32965-c2f0-4962-b342-edf60ed29843"
       ],
-      "imported_batch": "data/lead-inbox/chat-relay-f667f551d0e21f4f7d4e38cf.json",
+      "imported_batch": "data/lead-inbox/chat-relay-a5d71273c60487b6f6c64ffe.json",
       "gap": false,
-      "coverage": "Bounded read reached the previously seen December 9 edition boundary. Two newer assistant news messages relayed as unverified candidates and remotely read back. This is handoff, not source review or publication. Earlier edition processing remains in the queue and editorial receipts.",
+      "coverage": "Bounded latest-turn read reached saved assistant message boundary. One new assistant news update with six source URLs durably handed off and remotely read back. Candidate only, not factual verification or publication.",
       "imported_lead_ids": [
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:5805ad3c-aa99-407b-b82a-74186f84004d:b39b8722116812e1",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:2096c029-18f0-4282-a2c4-79f8cb0f3dfe:8c8b528730d35fff",
@@ -136,7 +137,8 @@
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:7b1ab08a8832fd58",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:360b50df635bbef2",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b29e70a8-d7b9-425f-b6fb-4f05d1383e26:2a3c38817edef9de",
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:4329a076-a653-40b2-99b6-6879293d9ec1:abe2d6ae6be94686"
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:4329a076-a653-40b2-99b6-6879293d9ec1:abe2d6ae6be94686",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bba32965-c2f0-4962-b342-edf60ed29843:eaa104001b9437e6"
       ],
       "imported_batches": [
         "data/lead-inbox/chat-relay-4bfabf0d7bb4eb26e3c184b6.json",
@@ -148,7 +150,7 @@
         "data/lead-inbox/chat-relay-29308098fa6a55a48fd105d1.json",
         "data/lead-inbox/chat-relay-ab0ce84cb73543290bc1e201.json"
       ],
-      "last_checked_at": "2026-12-09T04:32:23Z",
+      "last_checked_at": "2026-12-09T08:28:58Z",
       "metadata_unchanged": false,
       "source_link_gap": true,
       "missing_source_urls": [
@@ -513,9 +515,9 @@
         "msg_083d025de8f6e388016b1769358e1087d09c9daadec4b4eec3"
       ],
       "gap": false,
-      "coverage": "Two bounded turn pages checked: newest turn interrupted with no assistant news; previous assistant message matches saved seen-message boundary. No new assistant news to import. Tool outputs and user instructions were not relayed.",
-      "last_checked_at": "2026-12-09T04:32:23Z",
-      "metadata_unchanged": false,
+      "coverage": "Actual updatedAt unchanged since last successful bounded body read. No new source message; skipped repeated body read. This check is not a new content read or a missed-news claim.",
+      "last_checked_at": "2026-12-09T08:28:58Z",
+      "metadata_unchanged": true,
       "source_latest_turn_status": "interrupted",
       "no_new_assistant_messages": true
     }

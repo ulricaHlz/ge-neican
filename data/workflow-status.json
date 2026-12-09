@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T03:23:31+00:00",
+  "generated_at": "2026-12-09T03:23:37+00:00",
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 4,
-      "pending": 4384,
-      "processed": 46,
+      "held": 5,
+      "pending": 4377,
+      "processed": 56,
       "recheck_due": 6,
-      "update_candidate": 47
+      "update_candidate": 43
     },
-    "generated_at": "2026-12-09T03:23:31+00:00",
+    "generated_at": "2026-12-09T03:23:37+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 6,
+      "open": 7,
       "due": 6,
       "closed": 53
     },
@@ -163,15 +163,24 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261209-1110-source-resolution-canada.json",
-    "reviewed_at": "2026-12-09T03:07:21+00:00",
+    "audit_file": "data/editorial-runs/20261209-1125-source-followup.json",
+    "reviewed_at": "2026-12-09T03:20:56+00:00",
     "stored_event_ids": [
-      "20261208-canada-chile-critical-minerals-statement",
-      "20261208-canada-northern-defence-roadmap"
+      "20261206-lg-energy-solution-cyber-disruption",
+      "20261208-france-baltics-ukraine-joint-declaration",
+      "20261208-kenya-us-health-agreement-court",
+      "20261208-nigeria-state-police-law",
+      "20261208-qatar-umm-salal-condemnation",
+      "20261208-uk-defence-jobs-plan"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:8b1a8defbfd41f9f83f2ae68",
+        "reason": "已核读巴新官方12月2日预算说明及12月8日总理政策解读，数字支持预算目标，但前者明确为12月1日提出，尚未取得证明12月8日议会通过的具体议事记录。不能把预算提出或政策解读写成当日获通过；下轮优先查议会表决/财政部通过公告，可按真实日期和进度改写。"
+      }
+    ],
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-09",
@@ -182,7 +191,7 @@
         "recent_new_events": 4,
         "older_backfills": 0,
         "earlier_event_dates": 4,
-        "updated_events": 4,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -190,16 +199,16 @@
         "target_gap": 6
       },
       "欧洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 5,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "美洲": {
         "new_publications": 4,
@@ -214,16 +223,16 @@
         "target_gap": 6
       },
       "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 7,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 3
       },
       "大洋洲": {
         "new_publications": 3,
@@ -248,11 +257,12 @@
     "俄乌战区": {
       "event_ids": [
         "20261207-ukraine-insurance-charter",
-        "20261208-eu-kucoin-russia-sanctions-proposal"
+        "20261208-eu-kucoin-russia-sanctions-proposal",
+        "20261208-france-baltics-ukraine-joint-declaration"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "美以伊战区": {
       "event_ids": [

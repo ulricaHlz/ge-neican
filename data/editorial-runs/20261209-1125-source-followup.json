@@ -1,0 +1,205 @@
+{
+  "run_id": "20261209-1125-source-followup",
+  "input_file": "20261209-1125-source-followup.json",
+  "input_hash": "1149689fd45891f981ffe3fd57426bbbc992d9b43b87a4b1a4744d264a6d216f",
+  "reviewed_by": "Codex自动模型编辑（跨聊天溯源及既有事件对照）",
+  "reviewed_at": "2026-12-09T03:20:56+00:00",
+  "processed_at": "2026-12-09T03:23:37+00:00",
+  "coverage_notes": "本轮实际处理原25项中的13项：4项新事件、2项原事件实质更新、6项已发布重复线索结清、1项日期/议事阶段暂缓。余12项未核读，不宣称完成。未改原每小时源任务。",
+  "decisions": [
+    {
+      "lead_id": "lead:8b1a8defbfd41f9f83f2ae68",
+      "title": "03｜巴布亚新几内亚议会通过2027年度财政预算",
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:b56ae7b65d451aed"
+      ],
+      "lead_versions": [
+        "60e18c06a58b40fca34fee6844d8fa47479c72bd46b15d3febfafa201bbcd491"
+      ],
+      "reason": "已核读巴新官方12月2日预算说明及12月8日总理政策解读，数字支持预算目标，但前者明确为12月1日提出，尚未取得证明12月8日议会通过的具体议事记录。不能把预算提出或政策解读写成当日获通过；下轮优先查议会表决/财政部通过公告，可按真实日期和进度改写。",
+      "retry_at": "2026-12-09T07:20:56+00:00",
+      "sources": [
+        {
+          "name": "巴新国家信息中心",
+          "url": "https://info.gov.pg/k1-16-billion-allocated-for-household-relief-under-2027-budget/"
+        },
+        {
+          "name": "巴新总理府",
+          "url": "https://www.pmnec.gov.pg/pm-marape-2027-budget-delivers-tax-relief-and-continued-support-for-families-students-and-small-businesses/"
+        }
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:501b2599aaca7d2cf22d667d",
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:dd7a1846ac14613b"
+      ],
+      "lead_versions": [
+        "17edfa1b1eecf9d1902647b0c865922a9ff940de780a56052ce8a3814b8c516b",
+        "e1b7aeb9b600dc06beb58e38c348c9b46bdcda404dfeac17b333acd53fd9d358"
+      ],
+      "title": "03｜欧盟拟将KuCoin纳入新一轮对俄制裁",
+      "related_event_id": "20261208-eu-kucoin-russia-sanctions-proposal",
+      "reason": "重复线索已关联公开事件 20261208-eu-kucoin-russia-sanctions-proposal；逐项对照原卡片及来源，核心事实已覆盖，无新增实质变化。本次仅结清重复输入，不删除新闻、不刷新发布日期。",
+      "sources": [
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/commission-proposes-transaction-ban-kucoin-22nd-package-russia-sanctions-2026-12-08/"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:935d880ebd28e4741d46f4e3",
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:19e9f46612002920"
+      ],
+      "lead_versions": [
+        "cf2143e04594c9493c4cb7ee37a215a43788c9ea671356d90ee695077a72ef6e",
+        "52ad0c6e1f90ce4f430c9ea6e5398e4a550363c6b38e773cf2e65abea69f0ce8"
+      ],
+      "title": "02｜美国扩大针对伊朗石油运输网络的制裁",
+      "related_event_id": "20261208-us-iran-baranskyi-shipping-sanctions",
+      "reason": "重复线索已关联公开事件 20261208-us-iran-baranskyi-shipping-sanctions；逐项对照原卡片及来源，核心事实已覆盖，无新增实质变化。本次仅结清重复输入，不删除新闻、不刷新发布日期。",
+      "sources": [
+        {
+          "name": "美国财政部",
+          "url": "https://home.treasury.gov/news/press-releases/sb0706/"
+        },
+        {
+          "name": "OFAC当日名单",
+          "url": "https://ofac.treasury.gov/recent-actions/20261208"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:5a074d7316b940f78ccfe824",
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:705f22d51a3c238d"
+      ],
+      "lead_versions": [
+        "3f6fc0cddc978d29643ad51de063d8a61249d4c15e9417c3c98d13548cbe5d1c",
+        "7f2319206d4dd05a24c2d43ccf9a9054c6a59f55f6bf28e2f477713b618afd45"
+      ],
+      "title": "01｜澳大利亚央行维持4.85%的现金利率目标",
+      "related_event_id": "20261208-australia-rba-cash-rate-hold",
+      "reason": "重复线索已关联公开事件 20261208-australia-rba-cash-rate-hold；逐项对照原卡片及来源，核心事实已覆盖，无新增实质变化。本次仅结清重复输入，不删除新闻、不刷新发布日期。",
+      "sources": [
+        {
+          "name": "澳大利亚央行",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:4c3a7daadb82c11e15319ce6",
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:360b50df635bbef2"
+      ],
+      "lead_versions": [
+        "477b96b88463fa1d8a7e6a01992c8e94839c257bde9a9f032217ea57ac8da159",
+        "1ce21e94b2cef7f894d12c1486530e9ee62bdbf817cc05e35327ca98897cca1a"
+      ],
+      "title": "05｜斐济检方评估是否就前总理采购案无罪裁决提出上诉",
+      "related_event_id": "20261207-fiji-procurement-acquittal",
+      "reason": "重复线索已关联公开事件 20261207-fiji-procurement-acquittal；逐项对照原卡片及来源，核心事实已覆盖，无新增实质变化。本次仅结清重复输入，不删除新闻、不刷新发布日期。",
+      "sources": [
+        {
+          "name": "斐济广播公司",
+          "url": "https://www.fbcnews.com.fj/news/odpp-weighs-appeal-in-health-tender-case/"
+        },
+        {
+          "name": "PINA（Fiji Times）",
+          "url": "https://pina.com.fj/2026/12/07/bainimarama-sayed-khaiyum-and-sharma-acquitted-in-procurement-case/"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:9574c39ec1376c4589b8e0ef",
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:093275a2fb9574ba"
+      ],
+      "lead_versions": [
+        "cf8f2c3a9053a66294076dbb35e85be313a0961d71c7e608fdd13f68686363b4",
+        "ceb1d1242cb28be68cf1affd2ab9282a0a0766bb5a61deec3337682367af363d"
+      ],
+      "title": "02｜乌克兰民防联盟获得1.15亿欧元新增资金承诺",
+      "related_event_id": "20261208-finland-ukraine-civil-protection-summit",
+      "reason": "重复线索已关联公开事件 20261208-finland-ukraine-civil-protection-summit；逐项对照原卡片及来源，核心事实已覆盖，无新增实质变化。本次仅结清重复输入，不删除新闻、不刷新发布日期。",
+      "sources": [
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/russia-ukraine-zelenskyy-finland-allies-putin-62b1e79b0b03b0775d2ca2f34086e1d1"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:4ae7991b114d40eff0be59c5",
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:6d70e70f88a46eec"
+      ],
+      "lead_versions": [
+        "302df2d3c1379626bc9b3f48143c8ff0f39f7f82b9e2b09a450ecd294caf5897",
+        "58c93ef1f82574d8e8e9aeadde9e267199c83611cd6271172551dbf3c0f1bde4"
+      ],
+      "title": "06｜沙特能源设施再次受到也门冲突波及",
+      "related_event_id": "20261208-khamis-mushait-gas-station-drone",
+      "reason": "重复线索已关联公开事件 20261208-khamis-mushait-gas-station-drone；逐项对照原卡片及来源，核心事实已覆盖，无新增实质变化。本次仅结清重复输入，不删除新闻、不刷新发布日期。",
+      "sources": [
+        {
+          "name": "阿纳多卢通讯社",
+          "url": "https://www.aa.com.tr/en/middle-east/4-injured-in-houthi-drone-attack-on-gas-station-in-saudi-arabia/4151862"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261208-uk-defence-jobs-plan",
+      "title": "英国公布国防就业计划，拟扩大学徒和青年培训机会",
+      "decision": "approved",
+      "reason": "具体制度、产业或地区安全进展，具有跨国及长期影响；同事件实质新增并入原卡片。",
+      "approval_file": "editorial-e760199efdffc675a994c8b0.json"
+    },
+    {
+      "lead_id": "20261208-nigeria-state-police-law",
+      "title": "尼日利亚总统签署警务改革修宪法案，为建立州警察铺路",
+      "decision": "approved",
+      "reason": "具体制度、产业或地区安全进展，具有跨国及长期影响；同事件实质新增并入原卡片。",
+      "approval_file": "editorial-f38c532f8c82bc1185212a5c.json"
+    },
+    {
+      "lead_id": "20261208-france-baltics-ukraine-joint-declaration",
+      "title": "法国与波罗的海三国外长联合声明，推动援乌与对俄制裁协调",
+      "decision": "approved",
+      "reason": "具体制度、产业或地区安全进展，具有跨国及长期影响；同事件实质新增并入原卡片。",
+      "approval_file": "editorial-2867f8d3644347317291d6e3.json"
+    },
+    {
+      "lead_id": "20261208-kenya-us-health-agreement-court",
+      "title": "美联社：肯尼亚高院撤销美肯卫生合作及数据共享安排",
+      "decision": "approved",
+      "reason": "具体制度、产业或地区安全进展，具有跨国及长期影响；同事件实质新增并入原卡片。",
+      "approval_file": "editorial-c2ff4582d0357f63e7bf5fb9.json"
+    },
+    {
+      "lead_id": "20261206-lg-energy-solution-cyber-disruption",
+      "title": "韩国MBC：政府赴LG新能源现场调查，13处生产设施已复产",
+      "decision": "approved",
+      "reason": "具体制度、产业或地区安全进展，具有跨国及长期影响；同事件实质新增并入原卡片。",
+      "approval_file": "editorial-a68971e1ef027ee0bcbd5b44.json"
+    },
+    {
+      "lead_id": "20261208-qatar-umm-salal-condemnation",
+      "title": "卡塔尔就液化天然气船遇袭致函联合国，要求作为安理会文件散发",
+      "decision": "approved",
+      "reason": "具体制度、产业或地区安全进展，具有跨国及长期影响；同事件实质新增并入原卡片。",
+      "approval_file": "editorial-21bc478c5dc93235063ca0b4.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

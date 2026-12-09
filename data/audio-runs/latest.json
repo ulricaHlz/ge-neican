@@ -1,59 +1,142 @@
 {
   "kind": "audio_execution",
-  "checked_at": "2026-12-08T19:34:39+00:00",
+  "checked_at": "2026-12-09T03:33:45+00:00",
   "discovery": {
     "visible_episodes": 15,
-    "discovered_past_72h": 6,
+    "discovered_past_72h": 5,
     "discovered_past_24h": 2,
     "visible_list_reaches_72h_boundary": true,
     "ximalaya": "not_required_by_user"
   },
-  "attempted_this_run": 1,
-  "completed_this_run": 1,
+  "attempted_this_run": 0,
+  "completed_this_run": 0,
   "failed_this_run": 0,
-  "episodes": [
-    {
-      "episode_id": "6b1804dc8b841ef58e5b2f04",
-      "url": "https://www.xiaoyuzhoufm.com/episode/6b1804dc8b841ef58e5b2f04",
-      "title": "1209|海峡危机、黑客突袭、AI变局、登月消息、迈克尔・杰克逊红夹克再创拍卖传奇",
-      "published_at": "2026-12-08T16:00:17.978Z",
-      "status": "machine_transcript_unreviewed",
-      "segment_count": 294,
-      "audio_bytes": 16182994,
-      "audio_sha256": "afa0fe158d4ded4614acf48b21bab7357be4ec10738baf4442acea35c08c48ce",
-      "audio_duration_seconds": 999.62,
-      "final_speech_end": 993.64,
-      "model": "small",
-      "transcript_sha256": "51f349fb69ff8bfac6185aec69a05b225e0128300991d5f85144c05dba2a83dd",
-      "transcript_storage": "private",
-      "fact_verification": "pending",
-      "audio_storage": "download_cache_removed_after_success"
-    }
-  ],
+  "episodes": [],
   "recovered_private_transcripts": [],
   "gpu_called": false,
   "pending_total": 0,
   "completed_total": 8,
-  "finished_at": "2026-12-08T19:40:25+00:00",
-  "execution_output_recovery": {
-    "stage": "console_output",
-    "error": "UnicodeEncodeError: GBK could not encode episode title character",
-    "audio_and_transcript_saved": true,
-    "recovered": true,
-    "remedy": "Reran with python -X utf8; completed transcript hash deduplicated, no additional ASR",
-    "validation_checked_at": "2026-12-08T19:41:19+00:00",
-    "validation_attempted": 0
-  },
+  "finished_at": "2026-12-09T03:33:45+00:00",
+  "validated_existing_transcripts": [
+    {
+      "episode_id": "6b16b32e1cf81347ed86c328",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b16b32e1cf81347ed86c328",
+      "published_at": "2026-12-07T16:00:01.347Z",
+      "audio_bytes": 14200753,
+      "audio_sha256": "9cb1fdcd4dd9dc9a86e7ad69c2107043787dd178dc6711e8f3f26dd8ef1592a6",
+      "transcript_sha256": "a95a3bc43010419224a5416d958dcc9480be428d26a90573e8bf913dfbe48005",
+      "segment_count": 282,
+      "model": "small",
+      "audio_duration_seconds": 877.16,
+      "transcript_storage": "private",
+      "status": "previously_completed_hash_verified"
+    },
+    {
+      "episode_id": "6b1552f38b841ef58e571949",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b1552f38b841ef58e571949",
+      "published_at": "2026-12-07T04:00:00.000Z",
+      "audio_bytes": 8249873,
+      "audio_sha256": "efec5184c0b53b1fd88890c33846e4bba5e5c7863dce6fed8e31f8cf4b92fa65",
+      "transcript_sha256": "ae4d9b8b9777b9db6af5db0cb0ea7b4f82f450473c89b313807b828cae58f3b2",
+      "segment_count": 201,
+      "model": "small",
+      "audio_duration_seconds": 509.55,
+      "transcript_storage": "private",
+      "status": "previously_completed_hash_verified"
+    },
+    {
+      "episode_id": "6b1568f88b841ef58e573d49",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49",
+      "published_at": "2026-12-06T16:37:12.463Z",
+      "audio_bytes": 14445282,
+      "audio_sha256": "2e5b20a49c38ba13119a37d54afc169f624e2541999a12ce24c63805bfe55093",
+      "transcript_sha256": "ec43ff17d3b0a81092c722049aebdff8a59237048a1fb3558a744ce81f365c09",
+      "segment_count": 292,
+      "model": "small",
+      "audio_duration_seconds": null,
+      "transcript_storage": "private",
+      "status": "previously_completed_hash_verified"
+    },
+    {
+      "episode_id": "6b149df28b841ef58e564c95",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b149df28b841ef58e564c95",
+      "published_at": "2026-12-06T03:30:00.000Z",
+      "audio_bytes": 6037415,
+      "audio_sha256": "c3bc1a20288726b1f28901734a9c3fd9912c2388d7110c939d61ff4f68b8ce7f",
+      "transcript_sha256": "91a5b89a0a714b3a73691169c4efa853428922ab6f6058a215199d13c9b53330",
+      "segment_count": 117,
+      "model": "small",
+      "audio_duration_seconds": 372.84,
+      "transcript_storage": "private",
+      "status": "previously_completed_hash_verified"
+    },
+    {
+      "episode_id": "6b141c731cf81347ed8344aa",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b141c731cf81347ed8344aa",
+      "published_at": "2026-12-05T15:57:39.519Z",
+      "audio_bytes": 14194525,
+      "audio_sha256": "450224d21277330f5dd999a3a971d7203997276cf7d837728ce399e7d84dae9e",
+      "transcript_sha256": "6198b6c649fb1435dcc9eff716f67039eb79c0a0911e91c402ad8b6ebda91280",
+      "segment_count": 255,
+      "model": "small",
+      "audio_duration_seconds": 876.78,
+      "transcript_storage": "private",
+      "status": "previously_completed_hash_verified"
+    },
+    {
+      "episode_id": "6b1362a61cf81347ed8253d4",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b1362a61cf81347ed8253d4",
+      "published_at": "2026-12-05T01:11:38.993Z",
+      "audio_bytes": 8548432,
+      "audio_sha256": "120663bdaa2d9d5f77f48b57b54b02d6e2c279135e3aeafb7de6e783047a062e",
+      "transcript_sha256": "3131596a81fa23b623a48c3c98897691b87c4ec92a057e1207f6980f43bd082d",
+      "segment_count": 172,
+      "model": "small",
+      "audio_duration_seconds": 527.98,
+      "transcript_storage": "private",
+      "status": "previously_completed_hash_verified"
+    },
+    {
+      "episode_id": "6b16163d1cf81347ed851511",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b16163d1cf81347ed851511",
+      "published_at": "2026-12-08T04:00:00.000Z",
+      "audio_bytes": 8141548,
+      "audio_sha256": "276ec1f6ad318fdf6fab900896180538a254989e5f50e345fcbf2bf92e90b045",
+      "transcript_sha256": "15bcde7c272c50960dcb3734c97d81a8f06b2b6ad1dd749f39e359c93fe541a0",
+      "segment_count": 172,
+      "model": "small",
+      "audio_duration_seconds": 502.85,
+      "transcript_storage": "private",
+      "status": "previously_completed_hash_verified"
+    },
+    {
+      "episode_id": "6b1804dc8b841ef58e5b2f04",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b1804dc8b841ef58e5b2f04",
+      "published_at": "2026-12-08T16:00:17.978Z",
+      "audio_bytes": 16182994,
+      "audio_sha256": "afa0fe158d4ded4614acf48b21bab7357be4ec10738baf4442acea35c08c48ce",
+      "transcript_sha256": "51f349fb69ff8bfac6185aec69a05b225e0128300991d5f85144c05dba2a83dd",
+      "segment_count": 294,
+      "model": "small",
+      "audio_duration_seconds": 999.62,
+      "transcript_storage": "private",
+      "status": "previously_completed_hash_verified"
+    }
+  ],
   "lead_handoff": {
-    "lead_count": 6,
-    "status": "durably_handed_off",
-    "batch": "data/lead-inbox/audio-20261209-0342-51f349fb.json",
+    "new_lead_count": 0,
+    "unassessed_episode_ids": [],
+    "status": "no_new_transcripts",
     "formal_news_published_this_run": 0
   },
   "storage": {
-    "free_bytes": 1744486400,
+    "free_bytes": 10508218368,
     "low_space": false,
     "downloaded_audio_cache_remaining": 0
+  },
+  "execution_retry": {
+    "initial_attempt": "network_access_denied_before_discovery",
+    "retry": "authorized_network_run_succeeded",
+    "duplicate_asr_performed": false
   }
 }
-

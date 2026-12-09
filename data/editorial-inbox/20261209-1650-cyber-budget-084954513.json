@@ -1,0 +1,217 @@
+{
+  "run_id": "20261209-1650-cyber-budget-084954513",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-09T08:49:54.513Z",
+  "approved": [
+    {
+      "event_id": "20261208-woolworths-second-cyber-incident",
+      "time": "2026-12-08",
+      "region": "大洋洲",
+      "category": "经济",
+      "title": "澳大利亚政府启动零售业网络安全协调，Woolworths线上服务仍中断",
+      "facts": "据澳大利亚广播公司12月9日报道，Woolworths集团在8日发现进一步潜在未经授权活动后隔离系统，澳新线上购物及会员服务继续受影响，线上订单退款，实体店仍营业。9日网络安全部长伯克召集Woolworths、Coles、Aldi、Metcash及联邦和州有关机构举行紧急协调会议。此前集团披露约1400万客户的资料遭访问。",
+      "impact": "数字服务中断已影响零售交易及内部运营，政府开始跨部门协调。",
+      "uncertainty": "两次事件是否属于同一次入侵、攻击者及是否使用AI仍未确认；不将线上停运写成全国食品短缺。",
+      "display_level": "A",
+      "immediate_score": 83,
+      "longitudinal_score": 80,
+      "evidence_notes": "核读ABC当日会议现场报道及线上服务停运报道；保留原事件日期和ID。澳邮属于独立事件，不合并其客户数量。",
+      "candidate_ids": [
+        "lead:bfd586e5c39325dbe7fdc92d",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bba32965-c2f0-4962-b342-edf60ed29843:eaa104001b9437e6"
+      ],
+      "lead_versions": [
+        "ca6dd7da3156e3bdfede8a30d6211bbb2cfced8022580206d3a306db868fa30b"
+      ],
+      "entities": [
+        "澳大利亚",
+        "新西兰",
+        "Woolworths"
+      ],
+      "topic_ids": [
+        "critical-infrastructure-cybersecurity"
+      ],
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "independently_verified": false,
+      "sources": [
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+        },
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
+        }
+      ],
+      "primary_source": {
+        "name": "澳大利亚广播公司",
+        "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+      },
+      "original_publisher": "澳大利亚广播公司",
+      "source_type": "公共媒体",
+      "discovery_channel": "增量队列复核",
+      "source_published_at": null,
+      "editorial_review": {
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "据澳大利亚广播公司",
+        "value_rationale": "政府启动跨部门协调与持续退款是原事件的重要实质变化。",
+        "material_uncertainty": false,
+        "source_checks": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC政治记者现场报道",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC科技记者报道",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "20261204-australia-post-data-breach",
+      "time": "2026-12-04",
+      "region": "大洋洲",
+      "category": "政治",
+      "title": "澳大利亚邮政数据泄露影响逾500万客户，政府调查报告合规性",
+      "facts": "据澳大利亚广播公司12月9日报道，澳大利亚邮政称12月4日发现的数据泄露涉及超过500万客户及超过30万现任和前员工；公司称核心业务及配送未受影响，未有客户银行卡或身份证件数据被访问。澳政府正调查企业是否遵守事件报告规定，公司负责人表示已按协议通知有关部门。",
+      "uncertainty": "受影响人数为企业披露；调查尚未认定违规，攻击来源以及是否与Woolworths事件有关未确认。",
+      "impact": "国有公共服务企业的数据安全与事件披露制度受到审视。",
+      "display_level": "A",
+      "immediate_score": 81,
+      "longitudinal_score": 78,
+      "evidence_notes": "实际核读ABC关于调查及公司回应的报道和澳邮官网通报；不同于Woolworths事件。",
+      "candidate_ids": [
+        "lead:bfd586e5c39325dbe7fdc92d",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bba32965-c2f0-4962-b342-edf60ed29843:eaa104001b9437e6"
+      ],
+      "lead_versions": [
+        "ca6dd7da3156e3bdfede8a30d6211bbb2cfced8022580206d3a306db868fa30b"
+      ],
+      "entities": [
+        "澳大利亚",
+        "Australia Post"
+      ],
+      "topic_ids": [
+        "critical-infrastructure-cybersecurity"
+      ],
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "independently_verified": false,
+      "sources": [
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526"
+        }
+      ],
+      "primary_source": {
+        "name": "澳大利亚广播公司",
+        "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526"
+      },
+      "original_publisher": "澳大利亚广播公司",
+      "source_type": "公共媒体",
+      "discovery_channel": "增量队列复核",
+      "source_published_at": null,
+      "editorial_review": {
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "据澳大利亚广播公司",
+        "value_rationale": "独立公共服务企业泄露及政府调查具全国公共影响。",
+        "material_uncertainty": false,
+        "source_checks": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC对澳邮及政府的采访",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "20261204-png-2027-budget-passed",
+      "time": "2026-12-04",
+      "region": "大洋洲",
+      "category": "经济",
+      "title": "巴新议会通过2027年财政预算，预计实现2.5亿基那盈余",
+      "facts": "巴新总理府12月8日公告确认2027年预算已经通过；当地PNG Sun于12月7日报道，议会在此前周五（12月4日）通过预算。预计收入333.7亿基那、支出331.2亿基那、盈余2.5亿基那。预算包含家庭减负及偿债安排。",
+      "uncertainty": "预算数字是预测，不是已实现的盈余；12月8日为总理确认日期而非表决日期。",
+      "impact": "财政由赤字向计划盈余转换是重要政策节点，落实仍取决于收入和支出执行。",
+      "display_level": "A",
+      "immediate_score": 72,
+      "longitudinal_score": 80,
+      "evidence_notes": "总理府12月8日明确确认预算通过；PNG Sun 12月7日正文确认此前周五表决，纠正聊天称8日通过的日期。按4日较早事件补录。",
+      "candidate_ids": [
+        "lead:8b1a8defbfd41f9f83f2ae68",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:b56ae7b65d451aed"
+      ],
+      "lead_versions": [
+        "60e18c06a58b40fca34fee6844d8fa47479c72bd46b15d3febfafa201bbcd491"
+      ],
+      "entities": [
+        "巴布亚新几内亚"
+      ],
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "independently_verified": false,
+      "sources": [
+        {
+          "name": "巴新总理府",
+          "url": "https://www.pmnec.gov.pg/prime-minister-marape-welcomes-2027-surplus-budget-calls-for-continued-fiscal-discipline-and-economic-growth/"
+        },
+        {
+          "name": "PNG Sun",
+          "url": "https://www.pngsun.com/parliament-passes-k33-billion-2027-budget-with-projected-k250-million/"
+        }
+      ],
+      "primary_source": {
+        "name": "巴新总理府",
+        "url": "https://www.pmnec.gov.pg/prime-minister-marape-welcomes-2027-surplus-budget-calls-for-continued-fiscal-discipline-and-economic-growth/"
+      },
+      "original_publisher": "巴新总理府",
+      "source_type": "政府原始资料",
+      "discovery_channel": "增量队列复核",
+      "source_published_at": null,
+      "editorial_review": {
+        "claim_status": "attributed_report",
+        "claim_type": "policy_announcement",
+        "attribution": "巴新总理府",
+        "value_rationale": "确认预算通过及原表决日期，解决到期暂缓。",
+        "material_uncertainty": false,
+        "source_checks": [
+          {
+            "url": "https://www.pmnec.gov.pg/prime-minister-marape-welcomes-2027-surplus-budget-calls-for-continued-fiscal-discipline-and-economic-growth/",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "巴新总理府12月8日公告",
+            "source_kind": "official"
+          },
+          {
+            "url": "https://www.pngsun.com/parliament-passes-k33-billion-2027-budget-with-projected-k250-million/",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "PNG Sun议会报道",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    }
+  ],
+  "held": [],
+  "rejected": [],
+  "coverage_notes": "16:27主聊天中转已实际持久化一条六URL快讯，核读政府协调与澳邮调查、核对8/9及4/5/6/7日相关事件；Woolworths沿原ID更新，澳邮独立事件与巴新预算按12月4日较早日期补录。巴新旧暂缓已核读换源。起始覆盖亚洲7欧洲5美洲5非洲11大洋洲5；轮换旧待办继续另批审核。原小时任务未改。"
+}

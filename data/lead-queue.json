@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T04:52:50+00:00",
+  "generated_at": "2026-12-09T04:54:35+00:00",
   "counts": {
-    "held": 7,
+    "held": 5,
     "pending": 4359,
-    "processed": 75,
+    "processed": 77,
     "recheck_due": 8,
     "update_candidate": 40
   },
@@ -176058,8 +176058,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "实际查到联合国新闻转载，WFP数据段可读，但联合国原站被robots限制且转载域名未登记；未取得合规具体WFP原文，不直接入库数字。",
-      "retry_at": "2026-12-09T20:50:48.459000+00:00",
+      "reason": "实际检索WFP国家页及11月30日具体公告，确认也门粮食不安全的旧统计和行动，但未取得12月8日联合国简报对应新增原始统计及合规出处；不将11月30日旧发布冒充12月8日新变化，也不将加沙、苏丹与也门合并为单一事件。",
+      "retry_at": "2026-12-10T04:54:13.722000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -176214,8 +176214,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "已打开半岛电视台解释性报道，需核对卫生监测原始资料和传播数据，尚未完成具体统计口径核验。",
-      "retry_at": "2026-12-09T20:48:33.485000+00:00",
+      "reason": "检索英国卫生安全局说明和12月美国媒体报道，英国原文为10月发布、12月更新日不明；尚未核准12月7日全球传播统计、各国样本口径及新的公共卫生变化。不将解释性报道包装成重大新发现。",
+      "retry_at": "2026-12-10T04:54:13.722000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -176243,7 +176243,7 @@
           "version": "1f44db484fc614411cf107348c039459d8eecc10042fcdaf046e6e0587f34f37",
           "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -176252,9 +176252,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "已打开具体报道，尚未完成对司法案件性质、抗议规模及全国影响的核对；需要登记媒体的可读正文。",
-      "retry_at": "2026-12-09T20:48:33.485000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T04:54:13.722000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -176321,7 +176321,7 @@
           "version": "234f8d57cdd7a3d90fbab1835f652826b82dcd5239c37f7f12330d94a0827cf5",
           "title": "Sudan’s army chief demands RSF disarm and UAE end its support",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -176330,9 +176330,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "已打开半岛电视台视频页，并取得Sudan Tribune及Radio Tamazuj报道；仍需核对与既有苏丹事件的重叠及适用登记来源，不能将关于阿联酋的指控当作事实。",
-      "retry_at": "2026-12-09T20:48:33.485000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T04:54:13.722000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

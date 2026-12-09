@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T22:59:16+00:00",
+  "generated_at": "2026-12-09T23:00:06+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,41 +8,32 @@
   "queue": {
     "counts": {
       "held": 8,
-      "pending": 4816,
-      "processed": 103,
+      "pending": 4814,
+      "processed": 105,
       "recheck_due": 27,
       "update_candidate": 44
     },
-    "generated_at": "2026-12-09T22:59:16+00:00",
+    "generated_at": "2026-12-09T23:00:06+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 11,
+      "open": 9,
       "due": 0,
-      "closed": 65
+      "closed": 67
     },
     "due_items": [],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-0650-morning-c-225856.json",
-    "reviewed_at": "2026-12-09T22:58:56.823Z",
+    "audit_file": "data/editorial-runs/20261210-0650-morning-d-225935.json",
+    "reviewed_at": "2026-12-09T22:59:35.660Z",
     "stored_event_ids": [
-      "20261204-kenya-cbk-reserves-weekly-bulletin",
-      "20261209-ukraine-us-europe-security-guarantee-talks"
+      "20261208-turkiye-somalia-baidoa-denial",
+      "20261209-riyadh-kingdom-tower-damage"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "20261208-turkiye-somalia-baidoa-denial",
-        "reason": "Publication gate: editorial-1894c91786e0c76cc6d4a753.json: display level does not match scores"
-      },
-      {
-        "lead_id": "20261209-riyadh-kingdom-tower-damage",
-        "reason": "Publication gate: editorial-ca6e2c262552d0eeccdc5525.json: source attribution must appear in public title or facts"
-      }
-    ],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -54,7 +45,7 @@
         "recent_new_events": 3,
         "older_backfills": 1,
         "earlier_event_dates": 4,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -86,16 +77,16 @@
         "target_gap": 5
       },
       "非洲": {
-        "new_publications": 3,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 3,
         "older_backfills": 1,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "大洋洲": {
         "new_publications": 2,
@@ -137,11 +128,12 @@
     },
     "胡塞沙特战区": {
       "event_ids": [
-        "20261208-gaza-ceasefire-medical-reports"
+        "20261208-gaza-ceasefire-medical-reports",
+        "20261209-riyadh-kingdom-tower-damage"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     }
   },
   "audio": {

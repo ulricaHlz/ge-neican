@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:56:55+00:00",
+  "generated_at": "2026-12-09T12:57:48+00:00",
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,69 +8,34 @@
   "queue": {
     "counts": {
       "held": 4,
-      "pending": 4845,
+      "pending": 4844,
       "processed": 88,
       "recheck_due": 18,
-      "update_candidate": 43
+      "update_candidate": 44
     },
-    "generated_at": "2026-12-09T12:56:55+00:00",
+    "generated_at": "2026-12-09T12:57:48+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 9,
+      "open": 5,
       "due": 0,
-      "closed": 57
+      "closed": 61
     },
     "due_items": [],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261209-2050-due-theater-125638230.json",
-    "reviewed_at": "2026-12-09T12:56:38.230Z",
+    "audit_file": "data/editorial-runs/20261209-2050-display-fix-125732535.json",
+    "reviewed_at": "2026-12-09T12:57:32.535Z",
     "stored_event_ids": [
-      "20261123-canada-interac-security-incident",
-      "20261209-uk-summons-iran-ambassador"
+      "20261207-mauritius-maac-cable",
+      "20261208-us-russia-prisoner-exchange-talks",
+      "20261209-italy-ukraine-support-coalition",
+      "20261209-saudi-coalition-interception-statement"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:b5b508c94045e76bc0893103",
-        "reason": "再次搜索DW原题，仍受robots及正文访问限制，未获得可核读全文，且当前无法证明具有独立重要时事价值。"
-      },
-      {
-        "lead_id": "lead:b855dcc718e52a896597a609",
-        "reason": "核读12月1日Reuters及12月2日AFP原文；Reuters报道沉船，AFP引IOM称船抵达毛里塔尼亚，死亡及失踪统计仍在核实，地方人士口径存在差异。尚无法确定该候选具体事故时间及可准确归属的事实，不能把报道日期写成事故日期或合并伤亡。"
-      },
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "reason": "另检索并核读PNG Sun关于81票反对、25票赞成报道，与已公开表决报道相符；仍未获得可解释总理办公室同日相反表述的议会正式表决记录。现有新闻已保留冲突，不能重复发表或裁定。"
-      },
-      {
-        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
-        "reason": "复查Perijove新报道和英国卫生安全局说明；12月美国Axios具体页面再次打开失败，尚未获得可核读的近期新增监测与日期口径，不将旧变种说明包装成新公共卫生事件。"
-      },
-      {
-        "lead_id": "lead:e6d7dc23431aac5c66668a16",
-        "reason": "已核读Global Issues转载UN News的12月7日简报，明确是12月7日而非12月8日；联合国同日原始记者会页面直接打开失败，WFP新评估找到索引但未取得合规具体正文；加沙已有公开条目，不能将三地区混为新事件。也门新增统计待合规原文。"
-      },
-      {
-        "lead_id": "20261207-mauritius-maac-cable",
-        "reason": "Publication gate: editorial-3ff32f677946a607baf00134.json: display level does not match scores"
-      },
-      {
-        "lead_id": "20261208-us-russia-prisoner-exchange-talks",
-        "reason": "Publication gate: editorial-2d3a708c7796a19c18233b54.json: display level does not match scores"
-      },
-      {
-        "lead_id": "20261209-italy-ukraine-support-coalition",
-        "reason": "Publication gate: editorial-7a5e7eb028e1a9540330cd3c.json: display level does not match scores"
-      },
-      {
-        "lead_id": "20261209-saudi-coalition-interception-statement",
-        "reason": "Publication gate: editorial-7dd7b9f350bff6ad7a548e0a.json: display level does not match scores"
-      }
-    ],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -78,8 +43,8 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 12,
-        "recent_new_events": 11,
+        "new_publications": 13,
+        "recent_new_events": 12,
         "older_backfills": 1,
         "earlier_event_dates": 9,
         "updated_events": 8,
@@ -90,16 +55,16 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 9,
+        "recent_new_events": 9,
         "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 1
       },
       "美洲": {
         "new_publications": 8,
@@ -114,10 +79,10 @@
         "target_gap": 3
       },
       "非洲": {
-        "new_publications": 11,
-        "recent_new_events": 11,
+        "new_publications": 12,
+        "recent_new_events": 12,
         "older_backfills": 0,
-        "earlier_event_dates": 11,
+        "earlier_event_dates": 12,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -149,11 +114,13 @@
       "event_ids": [
         "20261207-ukraine-insurance-charter",
         "20261208-eu-kucoin-russia-sanctions-proposal",
-        "20261208-france-baltics-ukraine-joint-declaration"
+        "20261208-france-baltics-ukraine-joint-declaration",
+        "20261208-us-russia-prisoner-exchange-talks",
+        "20261209-italy-ukraine-support-coalition"
       ],
-      "distinct_events": 3,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [
@@ -171,11 +138,12 @@
         "20261206-gaza-hamas-command-strike",
         "20261208-khamis-mushait-gas-station-drone",
         "20261208-turkiye-condemns-houthi-attacks-saudi",
-        "20261209-riyadh-kingdom-tower-damage"
+        "20261209-riyadh-kingdom-tower-damage",
+        "20261209-saudi-coalition-interception-statement"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     }
   },
   "audio": {

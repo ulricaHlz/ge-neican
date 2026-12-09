@@ -1,14 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T18:10:55+00:00",
+  "generated_at": "2026-12-09T20:56:32+00:00",
   "counts": {
     "held": 7,
     "pending": 4836,
-    "processed": 88,
-    "recheck_due": 25,
+    "processed": 85,
+    "recheck_due": 28,
     "update_candidate": 42
   },
   "items": [
+    {
+      "lead_id": "lead:ab6cdbf07734bdbb9534aa28",
+      "title": "哈马斯军事翼负责人死亡报道的后续更正线索",
+      "urls": [
+        "https://web26.bernama.com/en/news.php?id=2644644",
+        "https://www.alaraby.com/news/%D8%AD%D9%85%D8%A7%D8%B3-%D8%AA%D9%86%D8%B9%D9%89-%D9%86%D8%A7%D9%81%D8%B0-%D8%B5%D8%A8%D9%8A%D8%AD-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%81%D8%B9%D9%91%D9%84%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+      ],
+      "reported_claim": "补充核验到一项需要修正今日日报的事实：哈马斯已于12月6日正式确认其军事翼负责人纳菲兹·萨比赫及另外三名指挥人员死亡。今日日报中「哈马斯尚未正式确认」的表述应予更新。\n\n来源：、。尚未直接取得哈马斯原始声明全文，未写回网站数据库。\n\n该确认实际上发生于今日日报发布前，属于既有报道的事实修正，不作为新突发事件重复推送。本轮其余检索结果尚无达到重大突发标准的新增进展。",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d5b4e987a0e8a78ea82d4a84fb7e348077d5de478fdece3c4eac3b78c7dee3df"
+      ],
+      "observations": [
+        {
+          "input_id": "hourly:73ac5864-cf5a-4de5-97a6-35826f58c566",
+          "version": "d5b4e987a0e8a78ea82d4a84fb7e348077d5de478fdece3c4eac3b78c7dee3df",
+          "title": "哈马斯军事翼负责人死亡报道的后续更正线索",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "hourly:73ac5864-cf5a-4de5-97a6-35826f58c566"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T20:55:17.026000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 3,
+      "priority_reason": "correction_hint",
+      "latest_observed_at": null,
+      "first_seen_at": null
+    },
     {
       "lead_id": "lead:35f6aad205fbfd21b6952f26",
       "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
@@ -517,10 +557,10 @@
       "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:36152fb348d74b711ff729d2",
-      "title": "Chinese salon owner hurt in alleged New York attack",
+      "lead_id": "lead:7486ef9b3504392d89b616b4",
+      "title": "Trump renames California national forest after John Wayne days after airport removal",
       "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1880840-20261209.htm"
+        "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -528,58 +568,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7f441dbf18265f812c95b5a0d28cabad8f859417c9d6127a3f7521073f62f10a"
+        "3985a63b3bb7836350bfe4f66ae88218388113720200a187d3ac3e90a44963e4"
       ],
       "observations": [
         {
-          "input_id": "98403446c5f665369f5592cbdc73e25b58c2c23166b01c14c1c97c2795a54827",
-          "version": "7f441dbf18265f812c95b5a0d28cabad8f859417c9d6127a3f7521073f62f10a",
-          "title": "Chinese salon owner hurt in alleged New York attack",
+          "input_id": "96b784db2673580e1cd7372e7ff19b00d0462fd155334cbf1918cd662becd3c9",
+          "version": "3985a63b3bb7836350bfe4f66ae88218388113720200a187d3ac3e90a44963e4",
+          "title": "Trump renames California national forest after John Wayne days after airport removal",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "98403446c5f665369f5592cbdc73e25b58c2c23166b01c14c1c97c2795a54827"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:331a0a79ff52d05bf19a77bf",
-      "title": "Murders, grievous bodily harm charges increase in Queensland",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-07/queensland-premier-defends-adult-crime-adult-time/107469850"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3328c6640398da8a337304d259aca2555ef1fd340ef463d42d3b721e2bd3904d"
-      ],
-      "observations": [
-        {
-          "input_id": "64927b25ac6574f6064c148b8c3dc37c64a628f0fe1d64ddebf59906e7920670",
-          "version": "3328c6640398da8a337304d259aca2555ef1fd340ef463d42d3b721e2bd3904d",
-          "title": "Murders, grievous bodily harm charges increase in Queensland",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "64927b25ac6574f6064c148b8c3dc37c64a628f0fe1d64ddebf59906e7920670"
+        "96b784db2673580e1cd7372e7ff19b00d0462fd155334cbf1918cd662becd3c9"
       ],
       "channels": [
         "discovery"
@@ -591,14 +592,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:334cda337b9aaaa8ff021359",
-      "title": "News Corruption fuels crime Corruption is creating opportunities for organised crime to flourish, threatening Fiji’s national security, economic development and communities. December 7, 2026 12:50 pm",
+      "lead_id": "lead:7576ea87124ccdb5fde9c42a",
+      "title": "Commentary: The health metrics I track on my wearables - and the ones I treat cautiously",
       "urls": [
-        "https://www.fbcnews.com.fj/news/corruption-fuels-crime/"
+        "https://www.channelnewsasia.com/commentary/health-tracker-sleep-wearable-what-important-6604726"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -606,19 +607,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "93b297db0b842a5d915af687f0551f1a5cace01472498b843f49c93a8d7d0bef"
+        "54a1bc7af3d3ad52b1db7a73f20377a039ebf9735ede4f6a05ffb3b3a38023bf"
       ],
       "observations": [
         {
-          "input_id": "6cbbf4cbbc4a55b9154d377bbebea9bf7edb962e01f09ba23c52b522312fcea9",
-          "version": "93b297db0b842a5d915af687f0551f1a5cace01472498b843f49c93a8d7d0bef",
-          "title": "News Corruption fuels crime Corruption is creating opportunities for organised crime to flourish, threatening Fiji’s national security, economic development and communities. December 7, 2026 12:50 pm",
+          "input_id": "fb312fbfbef6ece56fd496707ec2f928f85d02be3bd0a69207020dcf58f383c8",
+          "version": "54a1bc7af3d3ad52b1db7a73f20377a039ebf9735ede4f6a05ffb3b3a38023bf",
+          "title": "Commentary: The health metrics I track on my wearables - and the ones I treat cautiously",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "6cbbf4cbbc4a55b9154d377bbebea9bf7edb962e01f09ba23c52b522312fcea9"
+        "fb312fbfbef6ece56fd496707ec2f928f85d02be3bd0a69207020dcf58f383c8"
       ],
       "channels": [
         "discovery"
@@ -630,14 +631,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:339fc0a3cbfe73841032a972",
-      "title": "First big rally for centre-left candidate Glucksmann in Paris",
+      "lead_id": "lead:76dd796cde6f698cad07018f",
+      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
       "urls": [
-        "https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris"
+        "https://news.un.org/feed/view/en/story/2026/12/1168906"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -645,19 +646,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f"
+        "da2f55694abc2310a184e9ee450c83a5c141f0167cfd3f2eb4efc464cdf9f27e"
       ],
       "observations": [
         {
-          "input_id": "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a",
-          "version": "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f",
-          "title": "First big rally for centre-left candidate Glucksmann in Paris",
+          "input_id": "9121d4275cecf6c538a7660560273ea67d791e82dfed4e604a1d660c5a1ab578",
+          "version": "da2f55694abc2310a184e9ee450c83a5c141f0167cfd3f2eb4efc464cdf9f27e",
+          "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a"
+        "9121d4275cecf6c538a7660560273ea67d791e82dfed4e604a1d660c5a1ab578"
       ],
       "channels": [
         "discovery"
@@ -669,14 +670,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:35143a6e0ebbf2f1fc1e2892",
-      "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+      "lead_id": "lead:77b6bc5a89f2590632a80e68",
+      "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
       "urls": [
-        "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south"
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -684,19 +685,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "649ee2e3290e7edb56deb9e6f130ea814f4b0bf31c7e1d0fedb028273cc5d8d1"
+        "d9f64f7739726bb429e70eae3d2bfa831862d5c772b105afccb58cbd59421a27"
       ],
       "observations": [
         {
-          "input_id": "970cf900f09a5101462efc689948fbee56be80e238e945f1a40a3e60ffaee9ca",
-          "version": "649ee2e3290e7edb56deb9e6f130ea814f4b0bf31c7e1d0fedb028273cc5d8d1",
-          "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "input_id": "ca688a27006cdc18bac09fd5edb687c617913c993eb5627f3893a13939502053",
+          "version": "d9f64f7739726bb429e70eae3d2bfa831862d5c772b105afccb58cbd59421a27",
+          "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "970cf900f09a5101462efc689948fbee56be80e238e945f1a40a3e60ffaee9ca"
+        "ca688a27006cdc18bac09fd5edb687c617913c993eb5627f3893a13939502053"
       ],
       "channels": [
         "discovery"
@@ -708,14 +709,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:35cd57546403c6e1a0fb42d7",
-      "title": "Community mourns shark attack death of 22-year-old surfer",
+      "lead_id": "lead:789d53a3fefbbc64dbcbdff8",
+      "title": "Ukraine says 85 Ghanaians killed fighting for Russia as Accra counts 62",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-07/narooma-shark-attack-death-phillip-davies-mourned/107469872"
+        "https://www.rfi.fr/en/africa/20261201-ukraine-says-85-ghanaians-killed-fighting-for-russia-as-accra-counts-62"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -723,58 +724,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "73f4e7b4e71445405dea18aabc39b518a060d86f887aae15771655a5ef3e6f39"
+        "19fc7d8759ea5b0e30eb627d5a418edfda0efaad09c9f083f36a629f509bb36e"
       ],
       "observations": [
         {
-          "input_id": "7d1b46016adca3edae9b302bdf57a5124ed55b2802a747a12e64d86b7d1ea111",
-          "version": "73f4e7b4e71445405dea18aabc39b518a060d86f887aae15771655a5ef3e6f39",
-          "title": "Community mourns shark attack death of 22-year-old surfer",
+          "input_id": "dca1f385b0ca5d58a8b8f398eb0d7782c3298d9659f11158b5051f2df4afcfea",
+          "version": "19fc7d8759ea5b0e30eb627d5a418edfda0efaad09c9f083f36a629f509bb36e",
+          "title": "Ukraine says 85 Ghanaians killed fighting for Russia as Accra counts 62",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7d1b46016adca3edae9b302bdf57a5124ed55b2802a747a12e64d86b7d1ea111"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
-      "lead_id": "lead:360e7db4dcacfe495b1f4356",
-      "title": "PREMIUM Samoa Education Aiga Proud grandmother celebrates grandchildren’s graduation and achievements 06 December 2026, 6:00PM",
-      "urls": [
-        "https://www.samoaobserver.ws/category/samoa/123501"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "80e52b42f2a8263653e10c380f915e3277f3ca523077a288766887cf7e929000"
-      ],
-      "observations": [
-        {
-          "input_id": "f6e89d7a24a607bb436fc06a17d38b4dda6941f8f26d26e21f0a2380e9dc468c",
-          "version": "80e52b42f2a8263653e10c380f915e3277f3ca523077a288766887cf7e929000",
-          "title": "PREMIUM Samoa Education Aiga Proud grandmother celebrates grandchildren’s graduation and achievements 06 December 2026, 6:00PM",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f6e89d7a24a607bb436fc06a17d38b4dda6941f8f26d26e21f0a2380e9dc468c"
+        "dca1f385b0ca5d58a8b8f398eb0d7782c3298d9659f11158b5051f2df4afcfea"
       ],
       "channels": [
         "discovery"
@@ -786,12 +748,52 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
+    },
+    {
+      "lead_id": "lead:78e5c61bcf54b7e26671e35a",
+      "title": "Europol: Council appoints Jürgen Ebner as new executive director",
+      "urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/europol-council-appoints-jurgen-ebner-as-new-executive-director/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2befa4a0fe6833a493b37ae4da3dbf69e5b2f2b2cf251a084b38d9b2f99e697b"
+      ],
+      "observations": [
+        {
+          "input_id": "1c78dec05a4475464d43559ce1543bbd09c050627152129160d855cfa07ec55b",
+          "version": "2befa4a0fe6833a493b37ae4da3dbf69e5b2f2b2cf251a084b38d9b2f99e697b",
+          "title": "Europol: Council appoints Jürgen Ebner as new executive director",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "1c78dec05a4475464d43559ce1543bbd09c050627152129160d855cfa07ec55b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     }
   ],
-  "remaining_actionable": 4883,
+  "remaining_actionable": 4886,
   "priority_item_ids": [
+    "lead:ab6cdbf07734bdbb9534aa28",
     "lead:35f6aad205fbfd21b6952f26",
     "lead:3ccd9656a05b5f7d183238b7",
     "lead:457e1fbbdbd7b01843cb25f4",
@@ -804,18 +806,17 @@
     "lead:dbe1dd718fdb079f5339dceb",
     "lead:3a895e1c149f946e029c86bf",
     "lead:f535fe674f5d9a178cde1c9d",
-    "lead:0112229f110463c25d3ff495",
-    "lead:36152fb348d74b711ff729d2"
+    "lead:0112229f110463c25d3ff495"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:331a0a79ff52d05bf19a77bf",
-    "lead:334cda337b9aaaa8ff021359",
-    "lead:339fc0a3cbfe73841032a972",
-    "lead:35143a6e0ebbf2f1fc1e2892",
-    "lead:35cd57546403c6e1a0fb42d7",
-    "lead:360e7db4dcacfe495b1f4356"
+    "lead:7486ef9b3504392d89b616b4",
+    "lead:7576ea87124ccdb5fde9c42a",
+    "lead:76dd796cde6f698cad07018f",
+    "lead:77b6bc5a89f2590632a80e68",
+    "lead:789d53a3fefbbc64dbcbdff8",
+    "lead:78e5c61bcf54b7e26671e35a"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124780
+  "rotation_cycle": 124781
 }

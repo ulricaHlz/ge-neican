@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T18:10:55+00:00",
+  "generated_at": "2026-12-09T20:56:32+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,17 +9,17 @@
     "counts": {
       "held": 7,
       "pending": 4836,
-      "processed": 88,
-      "recheck_due": 25,
+      "processed": 85,
+      "recheck_due": 28,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-09T18:10:55+00:00",
+    "generated_at": "2026-12-09T20:56:32+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 8,
-      "due": 5,
+      "due": 8,
       "closed": 62
     },
     "due_items": [
@@ -144,17 +144,92 @@
         ],
         "audit_file": "data/editorial-runs/20261209-2050-due-theater-125638230.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:6d53d1313617ca3b4085cc2f",
+        "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
+        "reason": "RNZ原文不可访问；已核读1News 12月5日天气预警及局部交通中断，未能对应RNZ所述雷击实况，尚不足确定具体事件与新增全国影响。",
+        "last_reviewed_at": "2026-12-09T16:48:39.975Z",
+        "retry_at": "2026-12-09T20:48:39+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "核查链接",
+            "url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
+          },
+          {
+            "name": "核查链接",
+            "url": "https://www.1news.co.nz/2026/12/05/temperatures-soar-for-some-parts-of-nz-as-rain-warnings-issued-for-others/"
+          }
+        ],
+        "lead_versions": [
+          "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
+        ],
+        "candidate_ids": [
+          "lead:6d53d1313617ca3b4085cc2f",
+          "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
+        ],
+        "audit_file": "data/editorial-runs/20261209-1648-recheck-39975.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:6e1437647a9d742e16e13cc1",
+        "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
+        "reason": "RFI正文访问失败；联合国11月22日声明确认办公场所受损，但不指认来自埃塞俄比亚，不能核实候选核心责任归属。属于较早事件，需补责任说法原文及对方回应范围。",
+        "last_reviewed_at": "2026-12-09T16:48:39.975Z",
+        "retry_at": "2026-12-09T20:48:39+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "核查链接",
+            "url": "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
+          },
+          {
+            "name": "核查链接",
+            "url": "https://sudan.un.org/en/326492-statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-drone"
+          }
+        ],
+        "lead_versions": [
+          "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
+        ],
+        "candidate_ids": [
+          "lead:6e1437647a9d742e16e13cc1",
+          "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
+        ],
+        "audit_file": "data/editorial-runs/20261209-1648-recheck-39975.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:70ad08f619ccb4fae7eaf972",
+        "title": "Gaza's suffering deepens as heavy rains flood tent camps",
+        "reason": "PBS正文两次读取失败。已有20261207-gaza-winter-shelter-emergency，无法比较PBS报道具体日期及是否有新增事实，不能仅按标题销账。",
+        "last_reviewed_at": "2026-12-09T16:48:39.975Z",
+        "retry_at": "2026-12-09T20:48:39+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "核查链接",
+            "url": "https://www.pbs.org/newshour/show/gazas-suffering-deepens-as-heavy-rains-flood-tent-camps"
+          }
+        ],
+        "lead_versions": [
+          "2d468061c90d40339b2618ee740a03fcfe138cd12b2112c0cae2ebb9a3671b39"
+        ],
+        "candidate_ids": [
+          "lead:70ad08f619ccb4fae7eaf972",
+          "c10fe02243b9b88c97316b71f1a0471ac1e6189f5c1c02c327bf0cadf94fca1c"
+        ],
+        "audit_file": "data/editorial-runs/20261209-1648-recheck-39975.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261209-1650-regional-increment-09962.json",
-    "reviewed_at": "2026-12-09T16:50:09.962Z",
+    "audit_file": "data/editorial-runs/20261210-0450-fed-205613504.json",
+    "reviewed_at": "2026-12-09T20:56:13.504Z",
     "stored_event_ids": [
-      "20261208-iran-iraq-fm-visit",
-      "20261209-australia-tiktok-first-under16-enforcement",
-      "20261209-hormuz-iran-tanker-fire-statements"
+      "20261209-us-fed-december-rate-hike"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -189,16 +264,16 @@
         "target_gap": 10
       },
       "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 1,
         "older_backfills": 1,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
         "new_publications": 0,
@@ -264,7 +339,7 @@
     "failed_this_run": 0,
     "pending_total": 0,
     "completed_total": 9,
-    "status": "receipt_current",
+    "status": "stale",
     "ximalaya": "not_required_by_user",
     "evidence_file": "data/audio-runs/latest.json"
   },
@@ -273,7 +348,7 @@
       "chat_id": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
       "last_successful_read_at": "2026-12-09T12:44:21+00:00",
       "gap": false,
-      "status": "receipt_current"
+      "status": "stale"
     },
     {
       "chat_id": "01a237f4-9a51-7100-b306-b4d28c8b8469",

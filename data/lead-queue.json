@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T22:53:11+00:00",
+  "generated_at": "2026-12-09T22:55:27+00:00",
   "counts": {
-    "held": 7,
-    "pending": 4824,
-    "processed": 97,
+    "held": 8,
+    "pending": 4817,
+    "processed": 102,
     "recheck_due": 27,
-    "update_candidate": 43
+    "update_candidate": 44
   },
   "entries": [
     {
@@ -355,6 +355,47 @@
       "retry_at": null,
       "related_event_ids": [
         "20261209-nigeria-state-police-constitutional-amendment"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:05:42+00:00",
+      "first_seen_at": "2026-12-09T03:05:42+00:00"
+    },
+    {
+      "lead_id": "lead:4bc709aa98d3927aa31b932c",
+      "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/us-senate-blocks-bid-to-stop-nuclear-deal-with-saudi-arabia/4152568"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815"
+      ],
+      "observations": [
+        {
+          "input_id": "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1",
+          "version": "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815",
+          "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261208-us-senate-saudi-nuclear-resolution"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -12072,45 +12113,6 @@
       ],
       "candidate_ids": [
         "b3378af5a9604976de673a926631a0aba054320712ef0522892b8d5e02b7e638"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:04ba895c9cd26d4cfe8f5528",
-      "title": "News Parliament to dissolve on December 24: Rabuka Prime Minister Sitiveni Rabuka says Parliament will be dissolved on December 24, as the Government moves towards the proposed constitutional changes and eventual General Election. December 9, 2026 5:15 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/parliament-to-dissolve-on-december-24-rabuka/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "67b9977577c5ceb9683d843bb9678311cebe4ad3a67e90eee6c33c53b474bac2"
-      ],
-      "observations": [
-        {
-          "input_id": "7d85e65fd595ff4ab57c68095f819657e70a5d3dc73d5a826fe4cba69a9d624d",
-          "version": "67b9977577c5ceb9683d843bb9678311cebe4ad3a67e90eee6c33c53b474bac2",
-          "title": "News Parliament to dissolve on December 24: Rabuka Prime Minister Sitiveni Rabuka says Parliament will be dissolved on December 24, as the Government moves towards the proposed constitutional changes and eventual General Election. December 9, 2026 5:15 pm",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7d85e65fd595ff4ab57c68095f819657e70a5d3dc73d5a826fe4cba69a9d624d"
       ],
       "channels": [
         "discovery"
@@ -31923,45 +31925,6 @@
       ],
       "candidate_ids": [
         "eb1e40fa836ff647b43a5a66cbb1e1d43ffe0e73bbd443cd8f5c74ef7974a60e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
-      "lead_id": "lead:4bc709aa98d3927aa31b932c",
-      "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/us-senate-blocks-bid-to-stop-nuclear-deal-with-saudi-arabia/4152568"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815"
-      ],
-      "observations": [
-        {
-          "input_id": "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1",
-          "version": "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815",
-          "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1"
       ],
       "channels": [
         "discovery"
@@ -128472,45 +128435,6 @@
       "first_seen_at": "2026-12-07T06:06:30+00:00"
     },
     {
-      "lead_id": "lead:f25d76bb01bdc0b5dda53aee",
-      "title": "Tesla und SpaceX beenden Fusionsgespräche",
-      "urls": [
-        "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "26706e47911b80b4722e141f3eea4ed7d6951709ff536ab1388a3b3e24978668"
-      ],
-      "observations": [
-        {
-          "input_id": "e3295b6a02509c3cb684fb1bc0c0b6ea4b22991427262af8ed925943fd116a3c",
-          "version": "26706e47911b80b4722e141f3eea4ed7d6951709ff536ab1388a3b3e24978668",
-          "title": "Tesla und SpaceX beenden Fusionsgespräche",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e3295b6a02509c3cb684fb1bc0c0b6ea4b22991427262af8ed925943fd116a3c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
       "lead_id": "lead:f29b4e066e5be37363494c00",
       "title": "'If you call for unity, you must stop the divisive rhetoric': Jamaat ameer",
       "urls": [
@@ -129094,45 +129018,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-07T17:24:59+00:00"
-    },
-    {
-      "lead_id": "lead:f563bbcf7e8b88e70726947b",
-      "title": "View Podcast",
-      "urls": [
-        "https://nairametrics.com/2026/12/05/why-dangote-wanted-10-million-shareholders-in-refinery-ipo-expert/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2adbbf09188df7c8454efe0b3fc3f7b2577620bd2db670095078fd8d3c7992f2"
-      ],
-      "observations": [
-        {
-          "input_id": "479800772466a5cc9de1866c3093128fe9ca8a6d372a24fde71c4e7d49608a1c",
-          "version": "2adbbf09188df7c8454efe0b3fc3f7b2577620bd2db670095078fd8d3c7992f2",
-          "title": "View Podcast",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "479800772466a5cc9de1866c3093128fe9ca8a6d372a24fde71c4e7d49608a1c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
       "lead_id": "lead:f577e09ec0f75595b2cd2ef2",
@@ -154782,123 +154667,6 @@
       ],
       "candidate_ids": [
         "f59d315b217c0e74f779a62ef0c71d1da10210445b258299e29d1ea5ba197fbc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:f415b2492e16d2c7acc52092",
-      "title": "Climate change, geopolitics and SIDS capacity among WCPFC’s major challenges: Dr Tamate",
-      "urls": [
-        "https://pina.com.fj/2026/12/07/climate-change-geopolitics-and-sids-capacity-among-wcpfcs-major-challenges-dr-tamate/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1ff52d225af90336a36a2c587ac0bb2ace8000f8a5b9e6f557581b31761bbb07"
-      ],
-      "observations": [
-        {
-          "input_id": "3b42595137f5d37eee970dc60052a5203aaf2b40fc956bf12cff5638baece43c",
-          "version": "1ff52d225af90336a36a2c587ac0bb2ace8000f8a5b9e6f557581b31761bbb07",
-          "title": "Climate change, geopolitics and SIDS capacity among WCPFC’s major challenges: Dr Tamate",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "3b42595137f5d37eee970dc60052a5203aaf2b40fc956bf12cff5638baece43c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:f4dfd9d83881996c939d6454",
-      "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/07/53288_destroy_shaheds_before_launch.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f4a916e096da8020e73ad7bf0981b02b0eeb405cf54f9e084c7631b09b00b14e"
-      ],
-      "observations": [
-        {
-          "input_id": "0d9f286a86241b9379d8a86c8372527fe2563e0c430c78a442ac32008e7b8a55",
-          "version": "f4a916e096da8020e73ad7bf0981b02b0eeb405cf54f9e084c7631b09b00b14e",
-          "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "0d9f286a86241b9379d8a86c8372527fe2563e0c430c78a442ac32008e7b8a55"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:f54df69e40473c57c03a6e1c",
-      "title": "PenCom seeks pension coverage for Nigerians without regular salaries",
-      "urls": [
-        "https://punchng.com/pencom-seeks-pension-coverage-for-nigerians-without-regular-salaries/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2e07010ec58538441fe153b615df25e74aaa6f8b8633f34d012214e4a696352a"
-      ],
-      "observations": [
-        {
-          "input_id": "e20e96b9606befd1ff5b8b102ce87dc504bc6fcd79fcb86edd7d6d63793346bf",
-          "version": "2e07010ec58538441fe153b615df25e74aaa6f8b8633f34d012214e4a696352a",
-          "title": "PenCom seeks pension coverage for Nigerians without regular salaries",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e20e96b9606befd1ff5b8b102ce87dc504bc6fcd79fcb86edd7d6d63793346bf"
       ],
       "channels": [
         "discovery"
@@ -191755,6 +191523,47 @@
       "first_seen_at": "2026-12-09T11:36:52+00:00"
     },
     {
+      "lead_id": "lead:04ba895c9cd26d4cfe8f5528",
+      "title": "News Parliament to dissolve on December 24: Rabuka Prime Minister Sitiveni Rabuka says Parliament will be dissolved on December 24, as the Government moves towards the proposed constitutional changes and eventual General Election. December 9, 2026 5:15 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/parliament-to-dissolve-on-december-24-rabuka/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "67b9977577c5ceb9683d843bb9678311cebe4ad3a67e90eee6c33c53b474bac2"
+      ],
+      "observations": [
+        {
+          "input_id": "7d85e65fd595ff4ab57c68095f819657e70a5d3dc73d5a826fe4cba69a9d624d",
+          "version": "67b9977577c5ceb9683d843bb9678311cebe4ad3a67e90eee6c33c53b474bac2",
+          "title": "News Parliament to dissolve on December 24: Rabuka Prime Minister Sitiveni Rabuka says Parliament will be dissolved on December 24, as the Government moves towards the proposed constitutional changes and eventual General Election. December 9, 2026 5:15 pm",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "7d85e65fd595ff4ab57c68095f819657e70a5d3dc73d5a826fe4cba69a9d624d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T22:55:05.952000+00:00",
+      "related_event_ids": [
+        "20261209-fiji-parliament-dissolution-date"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
       "lead_id": "lead:35f6aad205fbfd21b6952f26",
       "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
       "urls": [
@@ -195459,6 +195268,84 @@
       "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
+      "lead_id": "lead:f25d76bb01bdc0b5dda53aee",
+      "title": "Tesla und SpaceX beenden Fusionsgespräche",
+      "urls": [
+        "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "26706e47911b80b4722e141f3eea4ed7d6951709ff536ab1388a3b3e24978668"
+      ],
+      "observations": [
+        {
+          "input_id": "e3295b6a02509c3cb684fb1bc0c0b6ea4b22991427262af8ed925943fd116a3c",
+          "version": "26706e47911b80b4722e141f3eea4ed7d6951709ff536ab1388a3b3e24978668",
+          "title": "Tesla und SpaceX beenden Fusionsgespräche",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "e3295b6a02509c3cb684fb1bc0c0b6ea4b22991427262af8ed925943fd116a3c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T22:55:05.952000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:f563bbcf7e8b88e70726947b",
+      "title": "View Podcast",
+      "urls": [
+        "https://nairametrics.com/2026/12/05/why-dangote-wanted-10-million-shareholders-in-refinery-ipo-expert/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2adbbf09188df7c8454efe0b3fc3f7b2577620bd2db670095078fd8d3c7992f2"
+      ],
+      "observations": [
+        {
+          "input_id": "479800772466a5cc9de1866c3093128fe9ca8a6d372a24fde71c4e7d49608a1c",
+          "version": "2adbbf09188df7c8454efe0b3fc3f7b2577620bd2db670095078fd8d3c7992f2",
+          "title": "View Podcast",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "479800772466a5cc9de1866c3093128fe9ca8a6d372a24fde71c4e7d49608a1c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T22:55:05.952000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
       "lead_id": "lead:24ec52e17fa47794893f00dd",
       "title": "Former Cameroon National Team Captain Nicolas Nkoulou Joins WFP to Champion School Meals",
       "urls": [
@@ -195808,6 +195695,123 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-07T21:47:20+00:00",
       "first_seen_at": "2026-12-07T21:47:20+00:00"
+    },
+    {
+      "lead_id": "lead:f415b2492e16d2c7acc52092",
+      "title": "Climate change, geopolitics and SIDS capacity among WCPFC’s major challenges: Dr Tamate",
+      "urls": [
+        "https://pina.com.fj/2026/12/07/climate-change-geopolitics-and-sids-capacity-among-wcpfcs-major-challenges-dr-tamate/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1ff52d225af90336a36a2c587ac0bb2ace8000f8a5b9e6f557581b31761bbb07"
+      ],
+      "observations": [
+        {
+          "input_id": "3b42595137f5d37eee970dc60052a5203aaf2b40fc956bf12cff5638baece43c",
+          "version": "1ff52d225af90336a36a2c587ac0bb2ace8000f8a5b9e6f557581b31761bbb07",
+          "title": "Climate change, geopolitics and SIDS capacity among WCPFC’s major challenges: Dr Tamate",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "3b42595137f5d37eee970dc60052a5203aaf2b40fc956bf12cff5638baece43c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T22:55:05.952000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:f4dfd9d83881996c939d6454",
+      "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/07/53288_destroy_shaheds_before_launch.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f4a916e096da8020e73ad7bf0981b02b0eeb405cf54f9e084c7631b09b00b14e"
+      ],
+      "observations": [
+        {
+          "input_id": "0d9f286a86241b9379d8a86c8372527fe2563e0c430c78a442ac32008e7b8a55",
+          "version": "f4a916e096da8020e73ad7bf0981b02b0eeb405cf54f9e084c7631b09b00b14e",
+          "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0d9f286a86241b9379d8a86c8372527fe2563e0c430c78a442ac32008e7b8a55"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "LB.ua具体正文打开失败（网页接口URL不可访问），仅标题不足以判断，尚未获得替代具体原文。",
+      "retry_at": "2026-12-10T22:55:05.952000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:f54df69e40473c57c03a6e1c",
+      "title": "PenCom seeks pension coverage for Nigerians without regular salaries",
+      "urls": [
+        "https://punchng.com/pencom-seeks-pension-coverage-for-nigerians-without-regular-salaries/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2e07010ec58538441fe153b615df25e74aaa6f8b8633f34d012214e4a696352a"
+      ],
+      "observations": [
+        {
+          "input_id": "e20e96b9606befd1ff5b8b102ce87dc504bc6fcd79fcb86edd7d6d63793346bf",
+          "version": "2e07010ec58538441fe153b615df25e74aaa6f8b8633f34d012214e4a696352a",
+          "title": "PenCom seeks pension coverage for Nigerians without regular salaries",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "e20e96b9606befd1ff5b8b102ce87dc504bc6fcd79fcb86edd7d6d63793346bf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T22:55:05.952000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
       "lead_id": "lead:331a0a79ff52d05bf19a77bf",

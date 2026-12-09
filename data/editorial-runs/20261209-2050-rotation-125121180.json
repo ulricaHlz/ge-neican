@@ -1,0 +1,66 @@
+{
+  "run_id": "20261209-2050-rotation-125121180",
+  "input_file": "20261209-2050-rotation-125121180.json",
+  "input_hash": "2db2be61c83d22a2bdcaccefc55bf4f0c799b117cb017e013f75ace568e152eb",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-09T12:51:21.180Z",
+  "processed_at": "2026-12-09T12:51:34+00:00",
+  "coverage_notes": "完整处理本轮首次摘要六个backlog_rotation_ids：五项批准、一个低价值清单清理排除。实际读纽约市府、法国总统府与新华社、AA伊朗外长抵达与UNHCR报道、路透社WHO记者会及海运专业媒体。刚果（金）沿用原12月4日疫情事件；旧日期均保留。第一批正式入库3项且Pages线上比对步骤成功；本批尚待回执。",
+  "decisions": [
+    {
+      "lead_id": "lead:e598a4a9d7a964b7b21be516",
+      "title": "US Treasury Removes Old Tankers in Sanctions Modernization Effort",
+      "reason": "实际读到Maritime Executive 12月8日全文；涉及八艘据称已退出运营的船舶行政清单清理，并非解除现役运输网络制裁或恢复运力，按日间重要增量标准排除，避免与伊朗新制裁混淆。",
+      "sources": [
+        {
+          "name": "Maritime Executive",
+          "url": "https://news.maritime-executive.com/article/us-treasury-removes-old-tankers-in-sanctions-modernization-effort"
+        }
+      ],
+      "candidate_ids": [
+        "lead:e598a4a9d7a964b7b21be516",
+        "1cb2f984e3a4222b7c25f4741d6c176dd4b27beaa9026eb2d07f782591beacc9"
+      ],
+      "lead_versions": [
+        "39b567d8bb4964fee84732a3c252c8e7a217ac4358954d3988fb87f97d92464e"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261208-nyc-progressive-tax-proposal",
+      "title": "纽约市提出提高百万美元收入者及大型企业税率",
+      "decision": "approved",
+      "reason": "实际核读市府政策原文；为全国重要金融中心税制变化而非普通地方行政。",
+      "approval_file": "editorial-1aaf60f17c03976190c5c8a1.json"
+    },
+    {
+      "lead_id": "20261208-iran-iraq-fm-visit",
+      "title": "阿纳多卢通讯社：伊朗外长赴伊拉克磋商地区局势",
+      "decision": "approved",
+      "reason": "实际打开完整抵达报道，日期为周二12月8日；后续结果尚需核对。",
+      "approval_file": "editorial-4a6492ece96acb9e541bf097.json"
+    },
+    {
+      "lead_id": "20261208-syria-unhcr-returnees-two-years",
+      "title": "联合国难民署称两年内约397万叙利亚流离失所者返乡",
+      "decision": "approved",
+      "reason": "实际核读UNHCR统计的媒体报道，分别列境内外返乡，避免重复计算。",
+      "approval_file": "editorial-bb47556ce49d037629d8f1c2.json"
+    },
+    {
+      "lead_id": "20261208-france-eight-epr2-reactors",
+      "title": "法国启动新增8座EPR2核反应堆规划，最终投资决定目标为2030年",
+      "decision": "approved",
+      "reason": "核读新华社与法国总统府原始公告，明确2030年最终投资决定，不把14座规划写成建设完成。",
+      "approval_file": "editorial-1dd068a7dce96f134b14fa89.json"
+    },
+    {
+      "lead_id": "20261204-drc-bundibugyo-vaccine-trial",
+      "title": "世卫组织警告刚果（金）战事阻断疫情防控，部分地区可能再现埃博拉病例上升",
+      "decision": "approved",
+      "reason": "新披露医疗供应中断、设施关闭与追踪缺口，沿用原事件及已核验历史记录。",
+      "approval_file": "editorial-c19a49c41c1c0ba6251736d2.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

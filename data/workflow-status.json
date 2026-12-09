@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:49:21+00:00",
+  "generated_at": "2026-12-09T12:51:35+00:00",
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,18 +8,18 @@
   "queue": {
     "counts": {
       "held": 5,
-      "pending": 4852,
-      "processed": 81,
+      "pending": 4846,
+      "processed": 87,
       "recheck_due": 18,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-09T12:49:21+00:00",
+    "generated_at": "2026-12-09T12:51:35+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 7,
-      "due": 6,
+      "due": 7,
       "closed": 56
     },
     "due_items": [
@@ -155,68 +155,96 @@
         ],
         "audit_file": "data/editorial-runs/20261209-1250-due-review-c.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:ba06564d9d178318b0c24da0",
+        "title": "Interac says AI-assisted 'data security incident' detected, contained",
+        "reason": "CBC原链接直接访问失败；实际核读Interac 12月5日原始公司公告，确认11月23日事件及核心支付服务未受影响，但企业域名与可读加拿大媒体未在当前归属报道允许列表；待复查合规来源，不把旧事件算作今日新增。",
+        "last_reviewed_at": "2026-12-09T08:51:13.531Z",
+        "retry_at": "2026-12-09T12:51:13+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "候选原文",
+            "url": "https://www.cbc.ca/news/canada/interac-data-security-9.7450260?cmp=rss"
+          },
+          {
+            "name": "Interac原始声明",
+            "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/"
+          }
+        ],
+        "lead_versions": [
+          "c4a7e6f654402da3c74594f4c8318d9c13db7a3663d946153396fe416cc9e2e9"
+        ],
+        "candidate_ids": [
+          "d7e7f79335ff545fa4cb6784e6a1f64a446306ba49f13ca40c380cd0c2d3ffcc"
+        ],
+        "audit_file": "data/editorial-runs/20261209-1650-rotation-fix-085113531.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261209-2050-priority-124906110.json",
-    "reviewed_at": "2026-12-09T12:49:06.110Z",
+    "audit_file": "data/editorial-runs/20261209-2050-rotation-125121180.json",
+    "reviewed_at": "2026-12-09T12:51:21.180Z",
     "stored_event_ids": [
-      "20261207-lebanon-hezbollah-judicial-protests",
-      "20261208-japan-pacific-disaster-alerts-iom",
-      "20261209-au-nab-cyber-disruption"
+      "20261204-drc-bundibugyo-vaccine-trial",
+      "20261208-france-eight-epr2-reactors",
+      "20261208-iran-iraq-fm-visit",
+      "20261208-nyc-progressive-tax-proposal",
+      "20261208-syria-unhcr-returnees-two-years"
     ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 0
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-09",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 10,
-        "recent_new_events": 9,
+        "new_publications": 12,
+        "recent_new_events": 11,
         "older_backfills": 1,
-        "earlier_event_dates": 7,
+        "earlier_event_dates": 9,
         "updated_events": 8,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
-        "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
-      },
-      "美洲": {
         "new_publications": 6,
         "recent_new_events": 6,
         "older_backfills": 0,
         "earlier_event_dates": 6,
-        "updated_events": 2,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
         "target_gap": 4
       },
+      "美洲": {
+        "new_publications": 7,
+        "recent_new_events": 7,
+        "older_backfills": 0,
+        "earlier_event_dates": 7,
+        "updated_events": 2,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 3
+      },
       "非洲": {
         "new_publications": 11,
         "recent_new_events": 11,
         "older_backfills": 0,
         "earlier_event_dates": 11,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -256,12 +284,13 @@
     "美以伊战区": {
       "event_ids": [
         "20261206-gaza-hamas-command-strike",
+        "20261208-iran-iraq-fm-visit",
         "20261208-qatar-umm-salal-condemnation",
         "20261208-us-iran-baranskyi-shipping-sanctions"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     },
     "胡塞沙特战区": {
       "event_ids": [

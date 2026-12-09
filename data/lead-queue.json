@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T21:05:00+00:00",
+  "generated_at": "2026-12-09T22:53:11+00:00",
   "counts": {
     "held": 7,
-    "pending": 4827,
-    "processed": 95,
+    "pending": 4824,
+    "processed": 97,
     "recheck_due": 27,
-    "update_candidate": 42
+    "update_candidate": 43
   },
   "entries": [
     {
@@ -318,6 +318,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:05:42+00:00",
+      "first_seen_at": "2026-12-09T03:05:42+00:00"
+    },
+    {
+      "lead_id": "lead:3ca1869943632ea8712d0ca6",
+      "title": "Nigeria’s president signs constitutional amendment to create state police",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/nigeria-s-president-signs-constitutional-amendment-to-create-state-police/4152536"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d"
+      ],
+      "observations": [
+        {
+          "input_id": "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605",
+          "version": "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d",
+          "title": "Nigeria’s president signs constitutional amendment to create state police",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261209-nigeria-state-police-constitutional-amendment"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-09T03:05:42+00:00",
       "first_seen_at": "2026-12-09T03:05:42+00:00"
     },
@@ -12241,45 +12282,6 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:0665ade6ef21c6b60dcad7bf",
-      "title": "Nigeria allows states to form own police forces amid rising attacks",
-      "urls": [
-        "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "815fe228b5fa5f58445d26320962fae745e290f1739f6464b391a8b714e77a16"
-      ],
-      "observations": [
-        {
-          "input_id": "6b5b74677743dbd33580e4f3806799630d09aa7bda5389cb6b01b709ca1b6b79",
-          "version": "815fe228b5fa5f58445d26320962fae745e290f1739f6464b391a8b714e77a16",
-          "title": "Nigeria allows states to form own police forces amid rising attacks",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "6b5b74677743dbd33580e4f3806799630d09aa7bda5389cb6b01b709ca1b6b79"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
       "lead_id": "lead:068e3d7f9a4244ec90c6f913",
       "title": "Iranian-British man charged with carrying out surveillance for Tehran",
       "urls": [
@@ -12421,45 +12423,6 @@
       ],
       "candidate_ids": [
         "6defd2e4d0fc19f74c914ed4d5fa0cbf60bfafd823a468425037c19d67a3f2cf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:091b16c550169673b2b25c42",
-      "title": "新华财经晚报：11月份CPI温和上涨 PPI涨幅有所回落",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261209/4506771_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3f2bd56cbeeb5a213c1e2f7783f5e3f728b3d29744d1d343d38825407a36aabe"
-      ],
-      "observations": [
-        {
-          "input_id": "ff482674c512aa468dc0f794b5d76601b513ce3e632a6f77ee16c068b933733a",
-          "version": "3f2bd56cbeeb5a213c1e2f7783f5e3f728b3d29744d1d343d38825407a36aabe",
-          "title": "新华财经晚报：11月份CPI温和上涨 PPI涨幅有所回落",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ff482674c512aa468dc0f794b5d76601b513ce3e632a6f77ee16c068b933733a"
       ],
       "channels": [
         "discovery"
@@ -31726,45 +31689,6 @@
       ],
       "candidate_ids": [
         "0954c027d325ecf6620a5a9e2bcb15f8b9ec1cee0ebc790476df10ffc803fa65"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
-      "lead_id": "lead:3ca1869943632ea8712d0ca6",
-      "title": "Nigeria’s president signs constitutional amendment to create state police",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/nigeria-s-president-signs-constitutional-amendment-to-create-state-police/4152536"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d"
-      ],
-      "observations": [
-        {
-          "input_id": "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605",
-          "version": "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d",
-          "title": "Nigeria’s president signs constitutional amendment to create state police",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605"
       ],
       "channels": [
         "discovery"
@@ -194987,6 +194911,84 @@
       "priority_reason": "chat_lead",
       "latest_observed_at": null,
       "first_seen_at": null
+    },
+    {
+      "lead_id": "lead:0665ade6ef21c6b60dcad7bf",
+      "title": "Nigeria allows states to form own police forces amid rising attacks",
+      "urls": [
+        "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "815fe228b5fa5f58445d26320962fae745e290f1739f6464b391a8b714e77a16"
+      ],
+      "observations": [
+        {
+          "input_id": "6b5b74677743dbd33580e4f3806799630d09aa7bda5389cb6b01b709ca1b6b79",
+          "version": "815fe228b5fa5f58445d26320962fae745e290f1739f6464b391a8b714e77a16",
+          "title": "Nigeria allows states to form own police forces amid rising attacks",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "6b5b74677743dbd33580e4f3806799630d09aa7bda5389cb6b01b709ca1b6b79"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T22:52:52.478000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:091b16c550169673b2b25c42",
+      "title": "新华财经晚报：11月份CPI温和上涨 PPI涨幅有所回落",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261209/4506771_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3f2bd56cbeeb5a213c1e2f7783f5e3f728b3d29744d1d343d38825407a36aabe"
+      ],
+      "observations": [
+        {
+          "input_id": "ff482674c512aa468dc0f794b5d76601b513ce3e632a6f77ee16c068b933733a",
+          "version": "3f2bd56cbeeb5a213c1e2f7783f5e3f728b3d29744d1d343d38825407a36aabe",
+          "title": "新华财经晚报：11月份CPI温和上涨 PPI涨幅有所回落",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ff482674c512aa468dc0f794b5d76601b513ce3e632a6f77ee16c068b933733a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T22:52:52.478000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
       "lead_id": "lead:e55e8a6d52651b96a1841d3b",

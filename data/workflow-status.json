@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T16:49:10+00:00",
+  "generated_at": "2026-12-09T16:50:28+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -13,7 +13,7 @@
       "recheck_due": 24,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-09T16:49:10+00:00",
+    "generated_at": "2026-12-09T16:50:28+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -26,46 +26,32 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261209-1648-recheck-39975.json",
-    "reviewed_at": "2026-12-09T16:48:39.975Z",
+    "audit_file": "data/editorial-runs/20261209-1650-regional-increment-09962.json",
+    "reviewed_at": "2026-12-09T16:50:09.962Z",
     "stored_event_ids": [
-      "20261201-buffett-berkshire-obituary",
-      "20261206-malaysia-mh370-search-resumes",
-      "20261208-gaza-ceasefire-medical-reports",
-      "20261208-papua-wamena-evacuations"
+      "20261208-iran-iraq-fm-visit",
+      "20261209-australia-tiktok-first-under16-enforcement",
+      "20261209-hormuz-iran-tanker-fire-statements"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:6d53d1313617ca3b4085cc2f",
-        "reason": "RNZ原文不可访问；已核读1News 12月5日天气预警及局部交通中断，未能对应RNZ所述雷击实况，尚不足确定具体事件与新增全国影响。"
-      },
-      {
-        "lead_id": "lead:6e1437647a9d742e16e13cc1",
-        "reason": "RFI正文访问失败；联合国11月22日声明确认办公场所受损，但不指认来自埃塞俄比亚，不能核实候选核心责任归属。属于较早事件，需补责任说法原文及对方回应范围。"
-      },
-      {
-        "lead_id": "lead:70ad08f619ccb4fae7eaf972",
-        "reason": "PBS正文两次读取失败。已有20261207-gaza-winter-shelter-emergency，无法比较PBS报道具体日期及是否有新增事实，不能仅按标题销账。"
-      }
-    ],
-    "rejected_count": 1
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-10",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 2,
         "older_backfills": 1,
-        "earlier_event_dates": 2,
-        "updated_events": 1,
+        "earlier_event_dates": 3,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "欧洲": {
         "new_publications": 0,
@@ -104,16 +90,16 @@
         "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,
@@ -130,10 +116,13 @@
       "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261208-iran-iraq-fm-visit",
+        "20261209-hormuz-iran-tanker-fire-statements"
+      ],
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 3
     },
     "胡塞沙特战区": {
       "event_ids": [

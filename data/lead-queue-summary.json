@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:51:35+00:00",
+  "generated_at": "2026-12-09T12:56:55+00:00",
   "counts": {
-    "held": 5,
-    "pending": 4846,
-    "processed": 87,
+    "held": 4,
+    "pending": 4845,
+    "processed": 88,
     "recheck_due": 18,
-    "update_candidate": 42
+    "update_candidate": 43
   },
   "items": [
     {
@@ -45,6 +45,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:386a21a426c6cc8f99df7373",
+      "title": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
+      "urls": [
+        "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "697bfaaa180447c791a10125fe01e4989fd32e16e6794bb7c337e7a434db75bc"
+      ],
+      "observations": [
+        {
+          "input_id": "d6c74b2f453fbb3d33493a21d4e02766fca3afda46d41e89dad98c4c3b13726f",
+          "version": "697bfaaa180447c791a10125fe01e4989fd32e16e6794bb7c337e7a434db75bc",
+          "title": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d6c74b2f453fbb3d33493a21d4e02766fca3afda46d41e89dad98c4c3b13726f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261209-uk-summons-iran-ambassador"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-09T11:06:54+00:00",
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
@@ -517,45 +558,6 @@
       "first_seen_at": "2026-12-09T03:05:42+00:00"
     },
     {
-      "lead_id": "lead:f535fe674f5d9a178cde1c9d",
-      "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-missile-launcher-used-in-attack-on-jazan/4152331"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338"
-      ],
-      "observations": [
-        {
-          "input_id": "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230",
-          "version": "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338",
-          "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
       "lead_id": "lead:6b61598b2df753a232e0698c",
       "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
       "urls": [
@@ -793,6 +795,7 @@
   "remaining_actionable": 4886,
   "priority_item_ids": [
     "lead:35f6aad205fbfd21b6952f26",
+    "lead:386a21a426c6cc8f99df7373",
     "lead:3ccd9656a05b5f7d183238b7",
     "lead:457e1fbbdbd7b01843cb25f4",
     "lead:5d5480bb47e4e3834dc95cd5",
@@ -804,8 +807,7 @@
     "lead:45640b784ba5cad527860d25",
     "lead:b0056843bf99b0c0f019b3f8",
     "lead:dbe1dd718fdb079f5339dceb",
-    "lead:3a895e1c149f946e029c86bf",
-    "lead:f535fe674f5d9a178cde1c9d"
+    "lead:3a895e1c149f946e029c86bf"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [

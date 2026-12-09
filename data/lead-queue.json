@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:51:35+00:00",
+  "generated_at": "2026-12-09T12:56:55+00:00",
   "counts": {
-    "held": 5,
-    "pending": 4846,
-    "processed": 87,
+    "held": 4,
+    "pending": 4845,
+    "processed": 88,
     "recheck_due": 18,
-    "update_candidate": 42
+    "update_candidate": 43
   },
   "entries": [
     {
@@ -45,6 +45,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:386a21a426c6cc8f99df7373",
+      "title": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
+      "urls": [
+        "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "697bfaaa180447c791a10125fe01e4989fd32e16e6794bb7c337e7a434db75bc"
+      ],
+      "observations": [
+        {
+          "input_id": "d6c74b2f453fbb3d33493a21d4e02766fca3afda46d41e89dad98c4c3b13726f",
+          "version": "697bfaaa180447c791a10125fe01e4989fd32e16e6794bb7c337e7a434db75bc",
+          "title": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d6c74b2f453fbb3d33493a21d4e02766fca3afda46d41e89dad98c4c3b13726f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261209-uk-summons-iran-ambassador"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-09T11:06:54+00:00",
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
@@ -15485,45 +15526,6 @@
       ],
       "candidate_ids": [
         "290fad3c2925457685d01b5612db367ad82fe614970af98e651c5c4ba3a6b00c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:386a21a426c6cc8f99df7373",
-      "title": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
-      "urls": [
-        "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "697bfaaa180447c791a10125fe01e4989fd32e16e6794bb7c337e7a434db75bc"
-      ],
-      "observations": [
-        {
-          "input_id": "d6c74b2f453fbb3d33493a21d4e02766fca3afda46d41e89dad98c4c3b13726f",
-          "version": "697bfaaa180447c791a10125fe01e4989fd32e16e6794bb7c337e7a434db75bc",
-          "title": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d6c74b2f453fbb3d33493a21d4e02766fca3afda46d41e89dad98c4c3b13726f"
       ],
       "channels": [
         "discovery"
@@ -195634,8 +195636,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "打开具体DW页面失败，搜索也被robots限制；尚无可核读正文，未批准。",
-      "retry_at": "2026-12-10T04:52:23.086000+00:00",
+      "reason": "再次搜索DW原题，仍受robots及正文访问限制，未获得可核读全文，且当前无法证明具有独立重要时事价值。",
+      "retry_at": "2026-12-10T12:56:38.230000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -195673,8 +195675,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "联合国新闻对应正文路径打开失败，搜索受robots限制；日期、具体事件及伤亡主张未核读，不能发布。",
-      "retry_at": "2026-12-10T04:52:23.086000+00:00",
+      "reason": "核读12月1日Reuters及12月2日AFP原文；Reuters报道沉船，AFP引IOM称船抵达毛里塔尼亚，死亡及失踪统计仍在核实，地方人士口径存在差异。尚无法确定该候选具体事故时间及可准确归属的事实，不能把报道日期写成事故日期或合并伤亡。",
+      "retry_at": "2026-12-10T12:56:38.230000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -195751,8 +195753,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "实际检索WFP国家页及11月30日具体公告，确认也门粮食不安全的旧统计和行动，但未取得12月8日联合国简报对应新增原始统计及合规出处；不将11月30日旧发布冒充12月8日新变化，也不将加沙、苏丹与也门合并为单一事件。",
-      "retry_at": "2026-12-10T04:54:13.722000+00:00",
+      "reason": "已核读Global Issues转载UN News的12月7日简报，明确是12月7日而非12月8日；联合国同日原始记者会页面直接打开失败，WFP新评估找到索引但未取得合规具体正文；加沙已有公开条目，不能将三地区混为新事件。也门新增统计待合规原文。",
+      "retry_at": "2026-12-10T12:56:38.230000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -195907,8 +195909,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "检索英国卫生安全局说明和12月美国媒体报道，英国原文为10月发布、12月更新日不明；尚未核准12月7日全球传播统计、各国样本口径及新的公共卫生变化。不将解释性报道包装成重大新发现。",
-      "retry_at": "2026-12-10T04:54:13.722000+00:00",
+      "reason": "复查Perijove新报道和英国卫生安全局说明；12月美国Axios具体页面再次打开失败，尚未获得可核读的近期新增监测与日期口径，不将旧变种说明包装成新公共卫生事件。",
+      "retry_at": "2026-12-10T12:56:38.230000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -196326,7 +196328,7 @@
           "version": "c4a7e6f654402da3c74594f4c8318d9c13db7a3663d946153396fe416cc9e2e9",
           "title": "Interac says AI-assisted 'data security incident' detected, contained",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -196335,9 +196337,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "CBC原链接直接访问失败；实际核读Interac 12月5日原始公司公告，确认11月23日事件及核心支付服务未受影响，但企业域名与可读加拿大媒体未在当前归属报道允许列表；待复查合规来源，不把旧事件算作今日新增。",
-      "retry_at": "2026-12-10T08:51:13.531000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-10T12:56:38.230000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

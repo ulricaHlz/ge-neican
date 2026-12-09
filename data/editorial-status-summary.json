@@ -1,12 +1,76 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T00:47:42+00:00",
+  "generated_at": "2026-12-09T00:48:59+00:00",
   "counts": {
     "open": 6,
-    "due": 0,
+    "due": 3,
     "closed": 53
   },
-  "due_items": [],
+  "due_items": [
+    {
+      "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
+      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+      "reason": "已打开半岛电视台解释性报道，需核对卫生监测原始资料和传播数据，尚未完成具体统计口径核验。",
+      "last_reviewed_at": "2026-12-08T20:48:33.485Z",
+      "retry_at": "2026-12-09T00:48:33+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
+        }
+      ],
+      "lead_versions": [
+        "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
+      ],
+      "candidate_ids": [
+        "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
+      ],
+      "audit_file": "data/editorial-runs/20261209-0448-nimroz-rotation.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:7f275ef4716f3adf3a4ec11d",
+      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+      "reason": "已打开具体报道，尚未完成对司法案件性质、抗议规模及全国影响的核对；需要登记媒体的可读正文。",
+      "last_reviewed_at": "2026-12-08T20:48:33.485Z",
+      "retry_at": "2026-12-09T00:48:33+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
+        }
+      ],
+      "lead_versions": [
+        "1f44db484fc614411cf107348c039459d8eecc10042fcdaf046e6e0587f34f37"
+      ],
+      "candidate_ids": [
+        "796be513c0502fc52aa62d6ceafc0b5d0fe69d74b24a3aa09160d4cdb5e6de41"
+      ],
+      "audit_file": "data/editorial-runs/20261209-0448-nimroz-rotation.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:880f61d6b62820c53758fcb3",
+      "title": "Sudan’s army chief demands RSF disarm and UAE end its support",
+      "reason": "已打开半岛电视台视频页，并取得Sudan Tribune及Radio Tamazuj报道；仍需核对与既有苏丹事件的重叠及适用登记来源，不能将关于阿联酋的指控当作事实。",
+      "last_reviewed_at": "2026-12-08T20:48:33.485Z",
+      "retry_at": "2026-12-09T00:48:33+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support?traffic_source=rss"
+        }
+      ],
+      "lead_versions": [
+        "234f8d57cdd7a3d90fbab1835f652826b82dcd5239c37f7f12330d94a0827cf5"
+      ],
+      "candidate_ids": [
+        "d5f40b7c88a36a371c83d7f258b78892fac195e99d9c9835b5b1bf1cd9c3c3da"
+      ],
+      "audit_file": "data/editorial-runs/20261209-0448-nimroz-rotation.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    }
+  ],
   "remaining_due": 0,
   "model_calls": 0,
   "notice": "Work status only. No source read, factual approval or deployment verification is implied.",
@@ -27,16 +91,16 @@
         "target_gap": 8
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
         "new_publications": 2,
@@ -51,16 +115,16 @@
         "target_gap": 8
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "大洋洲": {
         "new_publications": 2,

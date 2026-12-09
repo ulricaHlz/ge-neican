@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T22:55:27+00:00",
+  "generated_at": "2026-12-09T22:59:16+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,45 +8,42 @@
   "queue": {
     "counts": {
       "held": 8,
-      "pending": 4817,
-      "processed": 102,
+      "pending": 4816,
+      "processed": 103,
       "recheck_due": 27,
       "update_candidate": 44
     },
-    "generated_at": "2026-12-09T22:55:27+00:00",
+    "generated_at": "2026-12-09T22:59:16+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 10,
+      "open": 11,
       "due": 0,
-      "closed": 64
+      "closed": 65
     },
     "due_items": [],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-0650-morning-b-225650.json",
-    "reviewed_at": "2026-12-09T22:55:05.952Z",
+    "audit_file": "data/editorial-runs/20261210-0650-morning-c-225856.json",
+    "reviewed_at": "2026-12-09T22:58:56.823Z",
     "stored_event_ids": [
-      "20261205-wcpfc23-tuna-management",
-      "20261207-tesla-spacex-merger-talks-end",
-      "20261208-us-senate-saudi-nuclear-resolution",
-      "20261209-brazil-copom-selic-hold",
-      "20261209-fiji-parliament-dissolution-date"
+      "20261204-kenya-cbk-reserves-weekly-bulletin",
+      "20261209-ukraine-us-europe-security-guarantee-talks"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:f4dfd9d83881996c939d6454",
-        "reason": "LB.ua具体正文打开失败（网页接口URL不可访问），仅标题不足以判断，尚未获得替代具体原文。"
+        "lead_id": "20261208-turkiye-somalia-baidoa-denial",
+        "reason": "Publication gate: editorial-1894c91786e0c76cc6d4a753.json: display level does not match scores"
       },
       {
-        "lead_id": "20261204-kenya-cbk-reserves-weekly-bulletin",
-        "reason": "Publication gate: editorial-f1e0e0ddd9b24a8dd7ae086f.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
+        "lead_id": "20261209-riyadh-kingdom-tower-damage",
+        "reason": "Publication gate: editorial-ca6e2c262552d0eeccdc5525.json: source attribution must appear in public title or facts"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-10",
@@ -65,16 +62,16 @@
         "target_gap": 7
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
         "new_publications": 6,
@@ -89,10 +86,10 @@
         "target_gap": 5
       },
       "非洲": {
-        "new_publications": 2,
+        "new_publications": 3,
         "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "older_backfills": 1,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -122,11 +119,12 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
-        "20261209-eu-russia-foreign-recruitment-sanctions-paper"
+        "20261209-eu-russia-foreign-recruitment-sanctions-paper",
+        "20261209-ukraine-us-europe-security-guarantee-talks"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     },
     "美以伊战区": {
       "event_ids": [

@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T08:51:02+00:00",
+  "generated_at": "2026-12-09T08:51:29+00:00",
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 4,
-      "pending": 4358,
-      "processed": 75,
+      "held": 5,
+      "pending": 4352,
+      "processed": 80,
       "recheck_due": 13,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-09T08:51:02+00:00",
+    "generated_at": "2026-12-09T08:51:29+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 6,
+      "open": 7,
       "due": 0,
       "closed": 56
     },
@@ -26,12 +26,17 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261209-1650-rotation-085048353.json",
-    "reviewed_at": "2026-12-09T08:50:48.353Z",
+    "audit_file": "data/editorial-runs/20261209-1650-rotation-fix-085113531.json",
+    "reviewed_at": "2026-12-09T08:51:13.531Z",
     "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 1
+    "held": [
+      {
+        "lead_id": "lead:ba06564d9d178318b0c24da0",
+        "reason": "CBC原链接直接访问失败；实际核读Interac 12月5日原始公司公告，确认11月23日事件及核心支付服务未受影响，但企业域名与可读加拿大媒体未在当前归属报道允许列表；待复查合规来源，不把旧事件算作今日新增。"
+      }
+    ],
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-09",

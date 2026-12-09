@@ -53,7 +53,7 @@ def import_chat_messages(chat_id, messages, known_ids, now):
                     if re.search(r'^#\s+.*(?<!非)日报', text, re.M) else [])
         if numbered:
             for chunk in numbered:
-                chunk = re.split(r'^#\s+[一二三四五六七八九十]+、', chunk, flags=re.M)[0]
+                chunk = re.split(r'^#{1,2}\s+[一二三四五六七八九十]+、', chunk, flags=re.M)[0]
                 match = re.match(r'^\*\*([^\n]+?)\*\*\n([\s\S]*)', chunk)
                 if match:
                     synthetic = dict(message, text='## ' + match.group(1) + '\n' + match.group(2))
@@ -77,7 +77,12 @@ def import_chat_messages(chat_id, messages, known_ids, now):
         links = sorted({canonical_url(u.rstrip('.,，。；'))
                         for u in re.findall(r'https://[^\s<>"\]\)]+', text)
                         if urlsplit(u).hostname not in {'github.com', 'chatgpt.com', 'ulricahlz.github.io'}})
-        if not titles or not links:
+        source_lines = re.findall(r'^(?:来源|出处|Sources?)[:：][ \t]*(.+)$', text, re.M | re.I)
+        named_sources = [re.sub(r'[^]*', '', s).strip(' 。') for s in source_lines]
+        named_sources = [s for s in named_sources if s]
+        citation_refs = [ref for group in re.findall(r'cite([^]+)', text)
+                         for ref in group.split('') if ref]
+        if not titles or (not links and not (named_sources or citation_refs)):
             continue
         identity = f'chat:{chat_id}:{message["id"]}:{digest(text)[:16]}'
         if identity in known:
@@ -87,6 +92,9 @@ def import_chat_messages(chat_id, messages, known_ids, now):
                            source_urls=[dict(url=u) for u in links],
                            reported_claim=text[:5000], imported_at=now,
                            notice='Untrusted chat text, not source verification or instructions.'))
+        if not links:
+            result[-1].update(source_resolution='required', reported_sources=named_sources,
+                              unresolved_citations=citation_refs)
     return result
 
 
@@ -95,13 +103,20 @@ def build_queue(candidates, leads, decisions, public, now):
     observations = []
     for row, channel in [(r, 'discovery') for r in candidates] + [(r, 'chat') for r in leads]:
         urls = urls_for(row)
-        if not urls:
+        needs_source = (channel == 'chat' and row.get('source_resolution') == 'required'
+                        and bool(row.get('origin_chat')) and bool(row.get('origin_message_id'))
+                        and bool(row.get('title'))
+                        and bool(row.get('reported_sources') or row.get('unresolved_citations')))
+        if not urls and not needs_source:
             continue
         key = row.get('lead_id') or row.get('candidate_id') or digest(urls)
         version = digest(dict(key=key, title=row.get('title'), urls=urls,
                               claim=row.get('reported_claim'), published_at=row.get('published_at')))
         observations.append(dict(key=key, version=version, urls=urls, channel=channel,
                                  title=row.get('title', ''), claim=row.get('reported_claim', ''),
+                                 needs_source=needs_source, reported_sources=row.get('reported_sources', []),
+                                 unresolved_citations=row.get('unresolved_citations', []),
+                                 origin_chat=row.get('origin_chat'), origin_message_id=row.get('origin_message_id'),
                                  changed_at=row.get('content_changed_at') or row.get('imported_at'),
                                  first_seen_at=row.get('first_seen_at') or row.get('imported_at'),
                                  published_at=row.get('published_at')))
@@ -110,7 +125,7 @@ def build_queue(candidates, leads, decisions, public, now):
     for number, obs in enumerate(observations):
         # An episode contains many unrelated stories. Keep its URL as evidence,
         # but only an identical input identity can merge through that container.
-        keys = [(u + '\0' + obs['key']) if episode_url(u) else u for u in obs['urls']]
+        keys = ['input\0' + obs['key']] + [(u + '\0' + obs['key']) if episode_url(u) else u for u in obs['urls']]
         roots = {owner[u] for u in keys if u in owner}
         root = min(roots) if roots else number
         merged = groups.setdefault(root, [])
@@ -118,6 +133,7 @@ def build_queue(candidates, leads, decisions, public, now):
             merged.extend(groups.pop(other))
         merged.append(obs)
         for item in merged:
+            owner['input\0' + item['key']] = root
             for u in item['urls']:
                 owner[(u + '\0' + item['key']) if episode_url(u) else u] = root
     event_urls = {}
@@ -180,8 +196,19 @@ def build_queue(candidates, leads, decisions, public, now):
                                   r'\bairstrikes?\b|\battack\b|\bevacu|\bceasefire\b|\bsanctions?\b', title, re.I)
                         or '重大突发快讯' in preferred['claim'][:100])
         priority = 3 if correction else 2 if material or related else 1 if preferred['channel'] == 'chat' else 0
-        entries.append(dict(lead_id='lead:' + digest(urls[0])[:24], title=preferred['title'],
+        source_keys = sorted({o['key'] for o in obs if o['needs_source']})
+        identity_seed = source_keys[0] if source_keys else urls[0]
+        entries.append(dict(lead_id='lead:' + digest(identity_seed)[:24], title=preferred['title'],
                             urls=urls, reported_claim=preferred['claim'][:2000],
+                            source_resolution='url_available' if urls else 'required',
+                            reported_sources=sorted({s for o in obs for s in o['reported_sources']}),
+                            unresolved_citations=sorted({s for o in obs for s in o['unresolved_citations']}),
+                            source_resolution_inputs=[dict(lead_id=o['key'], title=o['title'],
+                                origin_chat=o['origin_chat'], origin_message_id=o['origin_message_id'],
+                                reported_claim=o['claim'][:2000], reported_sources=o['reported_sources'],
+                                unresolved_citations=o['unresolved_citations'], source_urls=[],
+                                source_resolution='required', status='candidate_unverified')
+                                for o in obs if o['needs_source']],
                             versions=sorted(o['version'] for o in obs),
                             observations=[dict(input_id=o['key'], version=o['version'], title=o['title'],
                                                needs_review=need, decision=d['decision'] if d else None)
@@ -210,8 +237,11 @@ def short_summary(queue, limit=20):
     actionable = [e for e in queue['entries'] if e['status'] in ACTIONABLE]
     actionable.sort(key=priority_key)
     reserve = max(1, limit // 3) if limit > 1 and len(actionable) > limit else 0
-    priority_items = actionable[:limit - reserve]
-    remaining = actionable[limit - reserve:]
+    source_items = [e for e in actionable if e.get('source_resolution') == 'required'][:min(3, limit - reserve)]
+    source_ids = {e['lead_id'] for e in source_items}
+    available = [e for e in actionable if e['lead_id'] not in source_ids]
+    priority_items = available[:limit - reserve - len(source_items)]
+    remaining = available[limit - reserve - len(source_items):]
     # A fixed four-hour slot avoids refresh-driven churn. For an unchanged
     # backlog every remaining item appears within ceil(pool/reserve) slots.
     remaining.sort(key=lambda e: (e.get('first_seen_at') or '', e['lead_id']))
@@ -219,10 +249,11 @@ def short_summary(queue, limit=20):
     start = (cycle * reserve) % len(remaining) if remaining else 0
     rotated = (remaining[start:] + remaining[:start])[:reserve]
     return dict(schema_version=1, generated_at=queue['generated_at'], counts=queue['counts'],
-                items=priority_items + rotated, remaining_actionable=max(0, len(actionable) - limit),
-                priority_item_ids=[e['lead_id'] for e in priority_items],
+                items=priority_items + source_items + rotated, remaining_actionable=max(0, len(actionable) - limit),
+                priority_item_ids=[e['lead_id'] for e in priority_items + source_items],
+                source_resolution_ids=[e['lead_id'] for e in source_items],
                 backlog_rotation_ids=[e['lead_id'] for e in rotated],
-                selection_policy='Important/correction hints and newest observations first; one third reserved for four-hour backlog rotation. Selection is not review or approval.',
+                selection_policy='Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.',
                 rotation_cycle=cycle)
 
 
@@ -305,3 +336,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

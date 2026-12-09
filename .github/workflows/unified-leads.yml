@@ -40,6 +40,7 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
         run: |
           python -B -m unittest discover -s tests -p test_lead_queue.py
+          python -B -m unittest discover -s tests -p test_source_resolution.py
           python -B -m unittest discover -s tests -p test_editorial_status.py
           git pull --ff-only origin main
           if [ "$EVENT_NAME" = workflow_run ]; then
@@ -75,3 +76,4 @@ jobs:
           print('Summary items:', len(q['items']), '; remaining:', q['remaining_actionable'])
           print('Model calls: 0. Verified news: 0. Published news: 0.')
           PY
+

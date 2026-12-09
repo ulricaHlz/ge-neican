@@ -7,7 +7,7 @@
       "enabled": true,
       "read_only": true,
       "max_turn_pages": 2,
-      "purpose": "Only relay new assistant news with original external links; never change its hourly automation."
+      "purpose": "Read-only assistant news relay: linked stories and provenance-backed citation-only stories enter one unverified queue; missing URLs require source resolution. Never change the original hourly monitor or local source workflow. Do not copy arbitrary chat code or indexes."
     },
     {
       "thread_id": "01a237f4-9a51-7100-b306-b4d28c8b8469",
@@ -15,8 +15,9 @@
       "enabled": true,
       "read_only": true,
       "max_turn_pages": 2,
-      "purpose": "Read linked news summaries as unverified leads; preserve the local daily workflow and the original hourly monitor."
+      "purpose": "Read-only assistant news relay: linked stories and provenance-backed citation-only stories enter one unverified queue; missing URLs require source resolution. Never change the original hourly monitor or local source workflow. Do not copy arbitrary chat code or indexes."
     }
   ],
   "note": "Read-only application chat relay. Chat summaries are leads, not source verification or publishing approval. Never modify either source workflow."
 }
+

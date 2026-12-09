@@ -4,7 +4,7 @@
   "inputs": [
     {
       "chat_id": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-      "last_successful_read_at": "2026-12-09T11:36:52+00:00",
+      "last_successful_read_at": "2026-12-09T12:44:21+00:00",
       "seen_message_ids": [
         "828b7e74-8e0f-42d9-8b12-ee0f8e31c655",
         "5805ad3c-aa99-407b-b82a-74186f84004d",
@@ -28,11 +28,12 @@
         "bba32965-c2f0-4962-b342-edf60ed29843",
         "00e2cd5f-1ff5-48b0-b194-da99b2d0a737",
         "6a188520-466c-4901-8f4e-080880fa363d",
-        "f3b91f6a-3331-4676-bb8c-db019c871d8c"
+        "f3b91f6a-3331-4676-bb8c-db019c871d8c",
+        "fac24456-ddb9-4ef1-afc3-a5b47a01d7d2"
       ],
-      "imported_batch": "data/lead-inbox/chat-relay-59176ecd319219acdc44b3f9.json",
+      "imported_batch": "data/lead-inbox/chat-relay-7453fa13fabd45e7406c99cb.json",
       "gap": false,
-      "coverage": "Bounded source-chat read reached saved assistant message boundary. Three newer news messages durably imported with actual source URLs. Editorial verification is separately recorded, not inherited from chat.",
+      "coverage": "Bounded latest-turn read reached the last seen assistant message. One newer Lebanon news message durably handed off and remotely read back; candidate only, not verification or publication.",
       "imported_lead_ids": [
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:5805ad3c-aa99-407b-b82a-74186f84004d:b39b8722116812e1",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:2096c029-18f0-4282-a2c4-79f8cb0f3dfe:8c8b528730d35fff",
@@ -143,7 +144,8 @@
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bba32965-c2f0-4962-b342-edf60ed29843:eaa104001b9437e6",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:00e2cd5f-1ff5-48b0-b194-da99b2d0a737:ccd566c365286895",
         "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6a188520-466c-4901-8f4e-080880fa363d:53e3822771efb959",
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:f3b91f6a-3331-4676-bb8c-db019c871d8c:745bda20c03326bb"
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:f3b91f6a-3331-4676-bb8c-db019c871d8c:745bda20c03326bb",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fac24456-ddb9-4ef1-afc3-a5b47a01d7d2:3048eafbd0216f33"
       ],
       "imported_batches": [
         "data/lead-inbox/chat-relay-4bfabf0d7bb4eb26e3c184b6.json",
@@ -155,7 +157,7 @@
         "data/lead-inbox/chat-relay-29308098fa6a55a48fd105d1.json",
         "data/lead-inbox/chat-relay-ab0ce84cb73543290bc1e201.json"
       ],
-      "last_checked_at": "2026-12-09T08:28:58Z",
+      "last_checked_at": "2026-12-09T12:46:15+00:00",
       "metadata_unchanged": false,
       "source_link_gap": true,
       "missing_source_urls": [
@@ -510,7 +512,8 @@
           "candidate_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:360b50df635bbef2",
           "imported_batch": "data/lead-inbox/chat-relay-4acdcb4419fa09d2ea3ff775.json"
         }
-      ]
+      ],
+      "observed_updated_at": 1796818260.024792
     },
     {
       "chat_id": "01a237f4-9a51-7100-b306-b4d28c8b8469",
@@ -520,8 +523,8 @@
         "msg_083d025de8f6e388016b1769358e1087d09c9daadec4b4eec3"
       ],
       "gap": false,
-      "coverage": "Actual updatedAt unchanged since last successful bounded body read. No new source message; skipped repeated body read. This check is not a new content read or a missed-news claim.",
-      "last_checked_at": "2026-12-09T08:28:58Z",
+      "coverage": "Actual source updatedAt unchanged; metadata checked, no repeated body read and no new content claimed.",
+      "last_checked_at": "2026-12-09T12:46:15+00:00",
       "metadata_unchanged": true,
       "source_latest_turn_status": "interrupted",
       "no_new_assistant_messages": true

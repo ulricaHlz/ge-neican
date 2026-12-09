@@ -1,14 +1,556 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T03:10:28+00:00",
+  "generated_at": "2026-12-09T03:23:31+00:00",
   "counts": {
     "held": 4,
-    "pending": 4391,
-    "processed": 49,
+    "pending": 4384,
+    "processed": 46,
     "recheck_due": 6,
-    "update_candidate": 42
+    "update_candidate": 47
   },
   "items": [
+    {
+      "lead_id": "lead:4ae7991b114d40eff0be59c5",
+      "title": "06｜沙特能源设施再次受到也门冲突波及",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/4-injured-in-houthi-drone-attack-on-gas-station-in-saudi-arabia/4151862"
+      ],
+      "reported_claim": "## 06｜沙特能源设施再次受到也门冲突波及\n\n沙特阿拉伯、也门｜军事｜12月8日\n\n沙特方面通报，哈米斯穆谢特一处加油站遇袭起火，相关部门实施应急处置，部分服务受到影响。沙特主导联军将袭击归于胡塞武装。\n\n近期冲突持续影响沙特境内民用与能源基础设施，可能提高地区能源供应及基础设施安全风险。具体责任与损失仍以进一步调查为准。\n\n来源：Saudi Gazette、阿联酋《The National》。citeturn337312search12turn337312search0\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "Saudi Gazette、阿联酋《The National》"
+      ],
+      "unresolved_citations": [
+        "turn337312search0",
+        "turn337312search12"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:6d70e70f88a46eec",
+          "title": "06｜沙特能源设施再次受到也门冲突波及",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 06｜沙特能源设施再次受到也门冲突波及\n\n沙特阿拉伯、也门｜军事｜12月8日\n\n沙特方面通报，哈米斯穆谢特一处加油站遇袭起火，相关部门实施应急处置，部分服务受到影响。沙特主导联军将袭击归于胡塞武装。\n\n近期冲突持续影响沙特境内民用与能源基础设施，可能提高地区能源供应及基础设施安全风险。具体责任与损失仍以进一步调查为准。\n\n来源：Saudi Gazette、阿联酋《The National》。citeturn337312search12turn337312search0\n\n",
+          "reported_sources": [
+            "Saudi Gazette、阿联酋《The National》"
+          ],
+          "unresolved_citations": [
+            "turn337312search12",
+            "turn337312search0"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "302df2d3c1379626bc9b3f48143c8ff0f39f7f82b9e2b09a450ecd294caf5897",
+        "58c93ef1f82574d8e8e9aeadde9e267199c83611cd6271172551dbf3c0f1bde4",
+        "f1eb2bcd7331fcd4f7b5e5e68f1bd3511ec0eeeb14cc3d0e70bc5233fbb2d2c8"
+      ],
+      "observations": [
+        {
+          "input_id": "72577520495789a32bc24451e3806700c3ed02a81f348f7d3287545814ddc124",
+          "version": "f1eb2bcd7331fcd4f7b5e5e68f1bd3511ec0eeeb14cc3d0e70bc5233fbb2d2c8",
+          "title": "4 injured in Houthi drone attack on gas station in Saudi Arabia",
+          "needs_review": false,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:6d70e70f88a46eec",
+          "version": "302df2d3c1379626bc9b3f48143c8ff0f39f7f82b9e2b09a450ecd294caf5897",
+          "title": "06｜沙特能源设施再次受到也门冲突波及",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:6d70e70f88a46eec",
+          "version": "58c93ef1f82574d8e8e9aeadde9e267199c83611cd6271172551dbf3c0f1bde4",
+          "title": "06｜沙特能源设施再次受到也门冲突波及",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "72577520495789a32bc24451e3806700c3ed02a81f348f7d3287545814ddc124",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:6d70e70f88a46eec"
+      ],
+      "channels": [
+        "chat",
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261208-khamis-mushait-gas-station-drone"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:20:56+00:00",
+      "first_seen_at": "2026-12-08T12:44:39+00:00"
+    },
+    {
+      "lead_id": "lead:4c3a7daadb82c11e15319ce6",
+      "title": "05｜斐济检方评估是否就前总理采购案无罪裁决提出上诉",
+      "urls": [
+        "https://pina.com.fj/2026/12/07/bainimarama-sayed-khaiyum-and-sharma-acquitted-in-procurement-case/",
+        "https://www.fbcnews.com.fj/news/odpp-weighs-appeal-in-health-tender-case/"
+      ],
+      "reported_claim": "## 05｜斐济检方评估是否就前总理采购案无罪裁决提出上诉\n\n斐济｜政治、司法｜12月7日裁决，8日新增进展\n\n斐济前总理姆拜尼马拉马等人在医疗设备采购案件中获判无罪后，检察长办公室表示正在审查裁决，评估是否具有上诉理由。\n\n目前尚未正式提起上诉，原有裁决仍然有效。该案是观察斐济政权更替后政治司法关系的重要事件。\n\n来源：斐济广播公司FBC。citeturn796820search0\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "斐济广播公司FBC"
+      ],
+      "unresolved_citations": [
+        "turn796820search0"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:360b50df635bbef2",
+          "title": "05｜斐济检方评估是否就前总理采购案无罪裁决提出上诉",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 05｜斐济检方评估是否就前总理采购案无罪裁决提出上诉\n\n斐济｜政治、司法｜12月7日裁决，8日新增进展\n\n斐济前总理姆拜尼马拉马等人在医疗设备采购案件中获判无罪后，检察长办公室表示正在审查裁决，评估是否具有上诉理由。\n\n目前尚未正式提起上诉，原有裁决仍然有效。该案是观察斐济政权更替后政治司法关系的重要事件。\n\n来源：斐济广播公司FBC。citeturn796820search0\n\n",
+          "reported_sources": [
+            "斐济广播公司FBC"
+          ],
+          "unresolved_citations": [
+            "turn796820search0"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "1ce21e94b2cef7f894d12c1486530e9ee62bdbf817cc05e35327ca98897cca1a",
+        "45afa4520485d14f509046d721418590f8b3df98f28ce424abdcbb72ffc0ce3d",
+        "477b96b88463fa1d8a7e6a01992c8e94839c257bde9a9f032217ea57ac8da159",
+        "6e3da8cc97a195946237405c5b71cc7c812bda26db6e02a7e5b0c2f7d2640cba"
+      ],
+      "observations": [
+        {
+          "input_id": "199ca5401d76f1f85a8868af97f198b08665ae7979af301bec7a160d5ccd2d7c",
+          "version": "6e3da8cc97a195946237405c5b71cc7c812bda26db6e02a7e5b0c2f7d2640cba",
+          "title": "News ODPP weighs appeal in health tender case The Office of the Director of Public Prosecutions is reviewing a Suva High Court ruling that acquitted former Prime Minister Voreqe Bainimarama, former Attorney-General Aiyaz Sayed-Khaiyum and former Health Minister Dr Neil Sharma in the health tender case. December 8, 2026 5:41 pm",
+          "needs_review": false,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:360b50df635bbef2",
+          "version": "477b96b88463fa1d8a7e6a01992c8e94839c257bde9a9f032217ea57ac8da159",
+          "title": "05｜斐济检方评估是否就前总理采购案无罪裁决提出上诉",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "d6e67bbdb9753e9018b715fe33131499fda433ad9e162afab99312d9357f3b5b",
+          "version": "45afa4520485d14f509046d721418590f8b3df98f28ce424abdcbb72ffc0ce3d",
+          "title": "Bainimarama, Sayed-Khaiyum and Sharma acquitted in procurement case",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:360b50df635bbef2",
+          "version": "1ce21e94b2cef7f894d12c1486530e9ee62bdbf817cc05e35327ca98897cca1a",
+          "title": "05｜斐济检方评估是否就前总理采购案无罪裁决提出上诉",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "199ca5401d76f1f85a8868af97f198b08665ae7979af301bec7a160d5ccd2d7c",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:360b50df635bbef2",
+        "d6e67bbdb9753e9018b715fe33131499fda433ad9e162afab99312d9357f3b5b"
+      ],
+      "channels": [
+        "chat",
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261207-fiji-procurement-acquittal"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:20:56+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:501b2599aaca7d2cf22d667d",
+      "title": "03｜欧盟拟将KuCoin纳入新一轮对俄制裁",
+      "urls": [
+        "https://www.reuters.com/world/commission-proposes-transaction-ban-kucoin-22nd-package-russia-sanctions-2026-12-08/"
+      ],
+      "reported_claim": "## 03｜欧盟拟将KuCoin纳入新一轮对俄制裁\n\n欧盟、俄罗斯｜经济制裁｜12月8日｜俄乌战区\n\n路透社取得的欧盟第22轮制裁提案显示，欧盟拟限制与加密货币平台KuCoin的交易，并将其他金融及支付企业纳入限制范围。\n\nKuCoin否认协助规避制裁。有关提案仍需欧盟成员国一致批准。\n\n这反映出对俄金融制裁正在进一步延伸至数字资产与跨境支付网络。\n\n来源：路透社取得的制裁提案、KuCoin回应。citeturn563624news45turn563624search0\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "路透社取得的制裁提案、KuCoin回应"
+      ],
+      "unresolved_citations": [
+        "turn563624news45",
+        "turn563624search0"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:dd7a1846ac14613b",
+          "title": "03｜欧盟拟将KuCoin纳入新一轮对俄制裁",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 03｜欧盟拟将KuCoin纳入新一轮对俄制裁\n\n欧盟、俄罗斯｜经济制裁｜12月8日｜俄乌战区\n\n路透社取得的欧盟第22轮制裁提案显示，欧盟拟限制与加密货币平台KuCoin的交易，并将其他金融及支付企业纳入限制范围。\n\nKuCoin否认协助规避制裁。有关提案仍需欧盟成员国一致批准。\n\n这反映出对俄金融制裁正在进一步延伸至数字资产与跨境支付网络。\n\n来源：路透社取得的制裁提案、KuCoin回应。citeturn563624news45turn563624search0\n\n",
+          "reported_sources": [
+            "路透社取得的制裁提案、KuCoin回应"
+          ],
+          "unresolved_citations": [
+            "turn563624news45",
+            "turn563624search0"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "17edfa1b1eecf9d1902647b0c865922a9ff940de780a56052ce8a3814b8c516b",
+        "e1b7aeb9b600dc06beb58e38c348c9b46bdcda404dfeac17b333acd53fd9d358"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:dd7a1846ac14613b",
+          "version": "17edfa1b1eecf9d1902647b0c865922a9ff940de780a56052ce8a3814b8c516b",
+          "title": "03｜欧盟拟将KuCoin纳入新一轮对俄制裁",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:dd7a1846ac14613b",
+          "version": "e1b7aeb9b600dc06beb58e38c348c9b46bdcda404dfeac17b333acd53fd9d358",
+          "title": "03｜欧盟拟将KuCoin纳入新一轮对俄制裁",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:dd7a1846ac14613b"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261208-eu-kucoin-russia-sanctions-proposal"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:20:56+00:00",
+      "first_seen_at": "2026-12-09T02:20:44+00:00"
+    },
+    {
+      "lead_id": "lead:5a074d7316b940f78ccfe824",
+      "title": "01｜澳大利亚央行维持4.85%的现金利率目标",
+      "urls": [
+        "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      ],
+      "reported_claim": "## 01｜澳大利亚央行维持4.85%的现金利率目标\n\n澳大利亚｜经济｜12月8日\n\n澳大利亚央行宣布维持现行利率，指出中东冲突带来的能源价格压力、国内产能限制及技术商品需求仍对通胀形成影响。\n\n央行预计通胀可能到2027年末回到目标区间上沿。能源供给冲击正在限制货币政策的调整空间。\n\n来源：澳大利亚央行原始利率决议。citeturn697875search0\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "澳大利亚央行原始利率决议"
+      ],
+      "unresolved_citations": [
+        "turn697875search0"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:705f22d51a3c238d",
+          "title": "01｜澳大利亚央行维持4.85%的现金利率目标",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 01｜澳大利亚央行维持4.85%的现金利率目标\n\n澳大利亚｜经济｜12月8日\n\n澳大利亚央行宣布维持现行利率，指出中东冲突带来的能源价格压力、国内产能限制及技术商品需求仍对通胀形成影响。\n\n央行预计通胀可能到2027年末回到目标区间上沿。能源供给冲击正在限制货币政策的调整空间。\n\n来源：澳大利亚央行原始利率决议。citeturn697875search0\n\n",
+          "reported_sources": [
+            "澳大利亚央行原始利率决议"
+          ],
+          "unresolved_citations": [
+            "turn697875search0"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "3f6fc0cddc978d29643ad51de063d8a61249d4c15e9417c3c98d13548cbe5d1c",
+        "7f2319206d4dd05a24c2d43ccf9a9054c6a59f55f6bf28e2f477713b618afd45"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:705f22d51a3c238d",
+          "version": "3f6fc0cddc978d29643ad51de063d8a61249d4c15e9417c3c98d13548cbe5d1c",
+          "title": "01｜澳大利亚央行维持4.85%的现金利率目标",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:705f22d51a3c238d",
+          "version": "7f2319206d4dd05a24c2d43ccf9a9054c6a59f55f6bf28e2f477713b618afd45",
+          "title": "01｜澳大利亚央行维持4.85%的现金利率目标",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:705f22d51a3c238d"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261208-australia-rba-cash-rate-hold"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:20:56+00:00",
+      "first_seen_at": "2026-12-09T02:20:44+00:00"
+    },
+    {
+      "lead_id": "lead:935d880ebd28e4741d46f4e3",
+      "title": "02｜美国扩大针对伊朗石油运输网络的制裁",
+      "urls": [
+        "https://home.treasury.gov/news/press-releases/sb0699",
+        "https://home.treasury.gov/news/press-releases/sb0701/",
+        "https://home.treasury.gov/news/press-releases/sb0706/",
+        "https://ofac.treasury.gov/recent-actions/20261208",
+        "https://www.al-monitor.com/originals/2026/12/bessent-vows-reckoning-iran-sanctions-push-enters-new-phase",
+        "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/"
+      ],
+      "reported_claim": "## 02｜美国扩大针对伊朗石油运输网络的制裁\n\n美国、伊朗｜经济制裁｜12月8日｜已发快讯、美以伊战区\n\n美国财政部宣布制裁维克托·巴兰斯基及相关国际运输网络，涉及香港、新加坡、欧洲和中东多地企业。\n\n制裁措施进一步针对船舶所有权、管理企业及跨国贸易中介，而非仅限制伊朗本土石油企业。\n\n相关企业是否实际参与美方指控的活动仍需区分证据状态。\n\n来源：美国财政部、OFAC制裁名单。citeturn982452search2turn982452search0\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "美国财政部、OFAC制裁名单"
+      ],
+      "unresolved_citations": [
+        "turn982452search0",
+        "turn982452search2"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:19e9f46612002920",
+          "title": "02｜美国扩大针对伊朗石油运输网络的制裁",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 02｜美国扩大针对伊朗石油运输网络的制裁\n\n美国、伊朗｜经济制裁｜12月8日｜已发快讯、美以伊战区\n\n美国财政部宣布制裁维克托·巴兰斯基及相关国际运输网络，涉及香港、新加坡、欧洲和中东多地企业。\n\n制裁措施进一步针对船舶所有权、管理企业及跨国贸易中介，而非仅限制伊朗本土石油企业。\n\n相关企业是否实际参与美方指控的活动仍需区分证据状态。\n\n来源：美国财政部、OFAC制裁名单。citeturn982452search2turn982452search0\n\n",
+          "reported_sources": [
+            "美国财政部、OFAC制裁名单"
+          ],
+          "unresolved_citations": [
+            "turn982452search2",
+            "turn982452search0"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "52ad0c6e1f90ce4f430c9ea6e5398e4a550363c6b38e773cf2e65abea69f0ce8",
+        "663e1dd26da42b3cb67c663b4a2cc12249a6e64b6c14e55af868760d8efe26a9",
+        "cf2143e04594c9493c4cb7ee37a215a43788c9ea671356d90ee695077a72ef6e"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:4841234a-f22b-44ce-9fa6-05c88a0c5e79:98502d9922a4711b",
+          "version": "663e1dd26da42b3cb67c663b4a2cc12249a6e64b6c14e55af868760d8efe26a9",
+          "title": "美国扩大对伊朗石油运输网络的制裁，涉及香港、新加坡及欧洲多地企业",
+          "needs_review": false,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:19e9f46612002920",
+          "version": "cf2143e04594c9493c4cb7ee37a215a43788c9ea671356d90ee695077a72ef6e",
+          "title": "02｜美国扩大针对伊朗石油运输网络的制裁",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:19e9f46612002920",
+          "version": "52ad0c6e1f90ce4f430c9ea6e5398e4a550363c6b38e773cf2e65abea69f0ce8",
+          "title": "02｜美国扩大针对伊朗石油运输网络的制裁",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:4841234a-f22b-44ce-9fa6-05c88a0c5e79:98502d9922a4711b",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:19e9f46612002920"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261208-us-iran-baranskyi-shipping-sanctions"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:20:56+00:00",
+      "first_seen_at": "2026-12-08T16:35:19.411722+00:00"
+    },
+    {
+      "lead_id": "lead:9574c39ec1376c4589b8e0ef",
+      "title": "02｜乌克兰民防联盟获得1.15亿欧元新增资金承诺",
+      "urls": [
+        "https://apnews.com/article/russia-ukraine-zelenskyy-finland-allies-putin-62b1e79b0b03b0775d2ca2f34086e1d1"
+      ],
+      "reported_claim": "## 02｜乌克兰民防联盟获得1.15亿欧元新增资金承诺\n\n芬兰、乌克兰｜政治、军事｜12月8日｜俄乌战区\n\n芬兰举行乌克兰民防峰会，参与方承诺提供约1.15亿欧元，用于乌克兰避难设施建设和相关民防能力。\n\n随着冬季能源设施与公共服务面临持续压力，国际援助正进一步覆盖民用基础设施韧性。此次是资金承诺，不代表资金已经全部拨付。\n\n来源：芬兰峰会联合文件、乌克兰政府。citeturn854947search3turn854947search10\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "芬兰峰会联合文件、乌克兰政府"
+      ],
+      "unresolved_citations": [
+        "turn854947search10",
+        "turn854947search3"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:093275a2fb9574ba",
+          "title": "02｜乌克兰民防联盟获得1.15亿欧元新增资金承诺",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 02｜乌克兰民防联盟获得1.15亿欧元新增资金承诺\n\n芬兰、乌克兰｜政治、军事｜12月8日｜俄乌战区\n\n芬兰举行乌克兰民防峰会，参与方承诺提供约1.15亿欧元，用于乌克兰避难设施建设和相关民防能力。\n\n随着冬季能源设施与公共服务面临持续压力，国际援助正进一步覆盖民用基础设施韧性。此次是资金承诺，不代表资金已经全部拨付。\n\n来源：芬兰峰会联合文件、乌克兰政府。citeturn854947search3turn854947search10\n\n",
+          "reported_sources": [
+            "芬兰峰会联合文件、乌克兰政府"
+          ],
+          "unresolved_citations": [
+            "turn854947search3",
+            "turn854947search10"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "ceb1d1242cb28be68cf1affd2ab9282a0a0766bb5a61deec3337682367af363d",
+        "cf8f2c3a9053a66294076dbb35e85be313a0961d71c7e608fdd13f68686363b4"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:093275a2fb9574ba",
+          "version": "cf8f2c3a9053a66294076dbb35e85be313a0961d71c7e608fdd13f68686363b4",
+          "title": "02｜乌克兰民防联盟获得1.15亿欧元新增资金承诺",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:093275a2fb9574ba",
+          "version": "ceb1d1242cb28be68cf1affd2ab9282a0a0766bb5a61deec3337682367af363d",
+          "title": "02｜乌克兰民防联盟获得1.15亿欧元新增资金承诺",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:093275a2fb9574ba"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261208-finland-ukraine-civil-protection-summit"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:20:56+00:00",
+      "first_seen_at": "2026-12-09T02:20:44+00:00"
+    },
+    {
+      "lead_id": "lead:e1bc7c46acd399f7a65ee9e2",
+      "title": "02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函",
+      "urls": [
+        "https://thepeninsulaqatar.com/pdf/20261209_1796766255-969.pdf"
+      ],
+      "reported_claim": "## 02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函\n\n卡塔尔、伊朗｜军事、外交｜12月7日遇袭，8日外交进展｜已发快讯\n\n卡塔尔谴责旗下液化天然气运输船遇袭，并就有关事件向联合国方面提交信函。船企确认船体受损，但没有船员受伤。\n\n这是卡塔尔从公开外交抗议进一步转向国际组织交涉的进展。卡方将责任归于伊朗，但具体攻击责任仍须独立核实。\n\n来源：卡塔尔外交部、联合国相关文件。citeturn697875search2turn697875search7\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "卡塔尔外交部、联合国相关文件"
+      ],
+      "unresolved_citations": [
+        "turn697875search2",
+        "turn697875search7"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:0881f90f6f557126",
+          "title": "02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函\n\n卡塔尔、伊朗｜军事、外交｜12月7日遇袭，8日外交进展｜已发快讯\n\n卡塔尔谴责旗下液化天然气运输船遇袭，并就有关事件向联合国方面提交信函。船企确认船体受损，但没有船员受伤。\n\n这是卡塔尔从公开外交抗议进一步转向国际组织交涉的进展。卡方将责任归于伊朗，但具体攻击责任仍须独立核实。\n\n来源：卡塔尔外交部、联合国相关文件。citeturn697875search2turn697875search7\n\n",
+          "reported_sources": [
+            "卡塔尔外交部、联合国相关文件"
+          ],
+          "unresolved_citations": [
+            "turn697875search2",
+            "turn697875search7"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "40b82f13dc745318b9fb7c208021d14f3e4cc986cbba877901d203afeb1a764e",
+        "b235289a0b38f2aa6934458cc2a3b5dcaaadbb01c4cb42804726e65f34172e5e"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:0881f90f6f557126",
+          "version": "40b82f13dc745318b9fb7c208021d14f3e4cc986cbba877901d203afeb1a764e",
+          "title": "02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:0881f90f6f557126",
+          "version": "b235289a0b38f2aa6934458cc2a3b5dcaaadbb01c4cb42804726e65f34172e5e",
+          "title": "02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:0881f90f6f557126"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:20:56+00:00",
+      "first_seen_at": "2026-12-09T02:20:44+00:00"
+    },
     {
       "lead_id": "lead:3a895e1c149f946e029c86bf",
       "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
@@ -166,304 +708,29 @@
       "first_seen_at": "2026-12-09T03:05:42+00:00"
     },
     {
-      "lead_id": "lead:f535fe674f5d9a178cde1c9d",
-      "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-missile-launcher-used-in-attack-on-jazan/4152331"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338"
-      ],
-      "observations": [
-        {
-          "input_id": "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230",
-          "version": "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338",
-          "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
-      "lead_id": "lead:0112229f110463c25d3ff495",
-      "title": "Plateau attack victims say security forces didn't help",
-      "urls": [
-        "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "52e2c616fb9841329a183f745515dc15efbf6d28d7995704fa10c48012defc33"
-      ],
-      "observations": [
-        {
-          "input_id": "18c5754aa9b93a099ce67e7bd64b1d2f08d9c0dcdc7cb65de16ab48ceec6a6c2",
-          "version": "52e2c616fb9841329a183f745515dc15efbf6d28d7995704fa10c48012defc33",
-          "title": "Plateau attack victims say security forces didn't help",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "18c5754aa9b93a099ce67e7bd64b1d2f08d9c0dcdc7cb65de16ab48ceec6a6c2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:0914e541af8661376ac253dc",
-      "title": "新西兰联储年内第三次加息至3% 暗示2027年初或进一步收紧",
-      "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261209/4506568_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1933ebd7267ac873427ac7c8764efa3e95be6b7c6813e69280f4c434268f5b2a"
-      ],
-      "observations": [
-        {
-          "input_id": "6338fa58b3ff8b5336cb3f83b8a5dcb957279e4bb6909f795f7dce9f035fb425",
-          "version": "1933ebd7267ac873427ac7c8764efa3e95be6b7c6813e69280f4c434268f5b2a",
-          "title": "新西兰联储年内第三次加息至3% 暗示2027年初或进一步收紧",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "6338fa58b3ff8b5336cb3f83b8a5dcb957279e4bb6909f795f7dce9f035fb425"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:36152fb348d74b711ff729d2",
-      "title": "Chinese salon owner hurt in alleged New York attack",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1880840-20261209.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7f441dbf18265f812c95b5a0d28cabad8f859417c9d6127a3f7521073f62f10a"
-      ],
-      "observations": [
-        {
-          "input_id": "98403446c5f665369f5592cbdc73e25b58c2c23166b01c14c1c97c2795a54827",
-          "version": "7f441dbf18265f812c95b5a0d28cabad8f859417c9d6127a3f7521073f62f10a",
-          "title": "Chinese salon owner hurt in alleged New York attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "98403446c5f665369f5592cbdc73e25b58c2c23166b01c14c1c97c2795a54827"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:488eb7a6a1215e5467ef8434",
-      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-      "urls": [
-        "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "62dbf396786f3278f61875d36194b1ab1953ec00ca579d3da511b09a83921afa"
-      ],
-      "observations": [
-        {
-          "input_id": "e25931d094189d02dd87eadcb39ddb4a1f532b3589badf76440bf944da151793",
-          "version": "62dbf396786f3278f61875d36194b1ab1953ec00ca579d3da511b09a83921afa",
-          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e25931d094189d02dd87eadcb39ddb4a1f532b3589badf76440bf944da151793"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:53370b22e1057f9069eb2a7b",
-      "title": "Possible Australia Post victim comes forward after cyber attack",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0fafe186c116462b30bda891746de967f7281345a30d93ae7638183c1583d05d"
-      ],
-      "observations": [
-        {
-          "input_id": "933aa3ddb31238805fd11b43bf1150b4d6c67a115823bf9f0f3a1b7dfb130c26",
-          "version": "0fafe186c116462b30bda891746de967f7281345a30d93ae7638183c1583d05d",
-          "title": "Possible Australia Post victim comes forward after cyber attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "933aa3ddb31238805fd11b43bf1150b4d6c67a115823bf9f0f3a1b7dfb130c26"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:5e7aef47f77ffe931ba95489",
-      "title": "Police rescue five women, four infants after Sokoto bandit attack",
-      "urls": [
-        "https://punchng.com/police-rescue-five-women-four-infants-after-sokoto-bandit-attack-2/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "04657e748ad995feb81cb78a150f839d862ee0e294a47e26023eec18f8d6395d"
-      ],
-      "observations": [
-        {
-          "input_id": "db239e6296e405d8c743e7e0c0fed17b0f53f164cea2b758af3dd112770c08cf",
-          "version": "04657e748ad995feb81cb78a150f839d862ee0e294a47e26023eec18f8d6395d",
-          "title": "Police rescue five women, four infants after Sokoto bandit attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "db239e6296e405d8c743e7e0c0fed17b0f53f164cea2b758af3dd112770c08cf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:501b2599aaca7d2cf22d667d",
-      "title": "03｜欧盟拟将KuCoin纳入新一轮对俄制裁",
+      "lead_id": "lead:2ee64afef30bd4be9d0997d6",
+      "title": "05｜埃及就苏丹局势与联合国及非盟方面加强协调",
       "urls": [],
-      "reported_claim": "## 03｜欧盟拟将KuCoin纳入新一轮对俄制裁\n\n欧盟、俄罗斯｜经济制裁｜12月8日｜俄乌战区\n\n路透社取得的欧盟第22轮制裁提案显示，欧盟拟限制与加密货币平台KuCoin的交易，并将其他金融及支付企业纳入限制范围。\n\nKuCoin否认协助规避制裁。有关提案仍需欧盟成员国一致批准。\n\n这反映出对俄金融制裁正在进一步延伸至数字资产与跨境支付网络。\n\n来源：路透社取得的制裁提案、KuCoin回应。citeturn563624news45turn563624search0\n\n",
+      "reported_claim": "## 05｜埃及就苏丹局势与联合国及非盟方面加强协调\n\n埃及、苏丹｜外交、地区安全｜12月8日\n\n埃及方面就苏丹局势召开相关外交协调会议，涉及联合国安理会成员及非洲联盟代表。\n\n埃及对苏丹国家统一、边境稳定及红海周边安全具有直接利益。此次外交活动说明地区国家正在加强对苏丹危机的协调，但不能据此确认埃及已经决定直接军事介入。\n\n来源：埃及《金字塔报》及外交部门信息。citeturn372724search10\n\n",
       "source_resolution": "required",
       "reported_sources": [
-        "路透社取得的制裁提案、KuCoin回应"
+        "埃及《金字塔报》及外交部门信息"
       ],
       "unresolved_citations": [
-        "turn563624news45",
-        "turn563624search0"
+        "turn372724search10"
       ],
       "source_resolution_inputs": [
         {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:dd7a1846ac14613b",
-          "title": "03｜欧盟拟将KuCoin纳入新一轮对俄制裁",
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:5f06a7af26a2e232",
+          "title": "05｜埃及就苏丹局势与联合国及非盟方面加强协调",
           "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
           "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 03｜欧盟拟将KuCoin纳入新一轮对俄制裁\n\n欧盟、俄罗斯｜经济制裁｜12月8日｜俄乌战区\n\n路透社取得的欧盟第22轮制裁提案显示，欧盟拟限制与加密货币平台KuCoin的交易，并将其他金融及支付企业纳入限制范围。\n\nKuCoin否认协助规避制裁。有关提案仍需欧盟成员国一致批准。\n\n这反映出对俄金融制裁正在进一步延伸至数字资产与跨境支付网络。\n\n来源：路透社取得的制裁提案、KuCoin回应。citeturn563624news45turn563624search0\n\n",
+          "reported_claim": "## 05｜埃及就苏丹局势与联合国及非盟方面加强协调\n\n埃及、苏丹｜外交、地区安全｜12月8日\n\n埃及方面就苏丹局势召开相关外交协调会议，涉及联合国安理会成员及非洲联盟代表。\n\n埃及对苏丹国家统一、边境稳定及红海周边安全具有直接利益。此次外交活动说明地区国家正在加强对苏丹危机的协调，但不能据此确认埃及已经决定直接军事介入。\n\n来源：埃及《金字塔报》及外交部门信息。citeturn372724search10\n\n",
           "reported_sources": [
-            "路透社取得的制裁提案、KuCoin回应"
+            "埃及《金字塔报》及外交部门信息"
           ],
           "unresolved_citations": [
-            "turn563624news45",
-            "turn563624search0"
+            "turn372724search10"
           ],
           "source_urls": [],
           "source_resolution": "required",
@@ -471,19 +738,19 @@
         }
       ],
       "versions": [
-        "17edfa1b1eecf9d1902647b0c865922a9ff940de780a56052ce8a3814b8c516b"
+        "f44fc73c6f2e57acb409548a48d7172a9dca3dc752302d3c5764424bdb137b1b"
       ],
       "observations": [
         {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:dd7a1846ac14613b",
-          "version": "17edfa1b1eecf9d1902647b0c865922a9ff940de780a56052ce8a3814b8c516b",
-          "title": "03｜欧盟拟将KuCoin纳入新一轮对俄制裁",
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:5f06a7af26a2e232",
+          "version": "f44fc73c6f2e57acb409548a48d7172a9dca3dc752302d3c5764424bdb137b1b",
+          "title": "05｜埃及就苏丹局势与联合国及非盟方面加强协调",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:dd7a1846ac14613b"
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:5f06a7af26a2e232"
       ],
       "channels": [
         "chat"
@@ -493,37 +760,35 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
+      "priority_hint": 1,
+      "priority_reason": "chat_lead",
       "latest_observed_at": "2026-12-09T02:20:44+00:00",
       "first_seen_at": "2026-12-09T02:20:44+00:00"
     },
     {
-      "lead_id": "lead:935d880ebd28e4741d46f4e3",
-      "title": "02｜美国扩大针对伊朗石油运输网络的制裁",
+      "lead_id": "lead:51d7030708cab406d1c64a02",
+      "title": "06｜巴西财政调整方案进入国会利益协调阶段",
       "urls": [],
-      "reported_claim": "## 02｜美国扩大针对伊朗石油运输网络的制裁\n\n美国、伊朗｜经济制裁｜12月8日｜已发快讯、美以伊战区\n\n美国财政部宣布制裁维克托·巴兰斯基及相关国际运输网络，涉及香港、新加坡、欧洲和中东多地企业。\n\n制裁措施进一步针对船舶所有权、管理企业及跨国贸易中介，而非仅限制伊朗本土石油企业。\n\n相关企业是否实际参与美方指控的活动仍需区分证据状态。\n\n来源：美国财政部、OFAC制裁名单。citeturn982452search2turn982452search0\n\n",
+      "reported_claim": "## 06｜巴西财政调整方案进入国会利益协调阶段\n\n巴西｜政治、经济｜12月8日\n\n巴西政府财政调整计划继续受到国会谈判影响。据巴西《圣保罗页报》报道，部分涉及议员预算修正案的拟削减金额由约172亿雷亚尔调整为108亿雷亚尔。\n\n这意味着此前提出的财政紧缩计划可能因立法谈判而改变，最终节支规模仍未确定。\n\n来源：巴西《圣保罗页报》。citeturn189138news120\n\n",
       "source_resolution": "required",
       "reported_sources": [
-        "美国财政部、OFAC制裁名单"
+        "巴西《圣保罗页报》"
       ],
       "unresolved_citations": [
-        "turn982452search0",
-        "turn982452search2"
+        "turn189138news120"
       ],
       "source_resolution_inputs": [
         {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:19e9f46612002920",
-          "title": "02｜美国扩大针对伊朗石油运输网络的制裁",
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:9a6768b8b3056ab4",
+          "title": "06｜巴西财政调整方案进入国会利益协调阶段",
           "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
           "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 02｜美国扩大针对伊朗石油运输网络的制裁\n\n美国、伊朗｜经济制裁｜12月8日｜已发快讯、美以伊战区\n\n美国财政部宣布制裁维克托·巴兰斯基及相关国际运输网络，涉及香港、新加坡、欧洲和中东多地企业。\n\n制裁措施进一步针对船舶所有权、管理企业及跨国贸易中介，而非仅限制伊朗本土石油企业。\n\n相关企业是否实际参与美方指控的活动仍需区分证据状态。\n\n来源：美国财政部、OFAC制裁名单。citeturn982452search2turn982452search0\n\n",
+          "reported_claim": "## 06｜巴西财政调整方案进入国会利益协调阶段\n\n巴西｜政治、经济｜12月8日\n\n巴西政府财政调整计划继续受到国会谈判影响。据巴西《圣保罗页报》报道，部分涉及议员预算修正案的拟削减金额由约172亿雷亚尔调整为108亿雷亚尔。\n\n这意味着此前提出的财政紧缩计划可能因立法谈判而改变，最终节支规模仍未确定。\n\n来源：巴西《圣保罗页报》。citeturn189138news120\n\n",
           "reported_sources": [
-            "美国财政部、OFAC制裁名单"
+            "巴西《圣保罗页报》"
           ],
           "unresolved_citations": [
-            "turn982452search2",
-            "turn982452search0"
+            "turn189138news120"
           ],
           "source_urls": [],
           "source_resolution": "required",
@@ -531,19 +796,19 @@
         }
       ],
       "versions": [
-        "cf2143e04594c9493c4cb7ee37a215a43788c9ea671356d90ee695077a72ef6e"
+        "2d8a8dc5b4028daa579c102c23a58c55cfac78abd3437c6a1e6deb481a5f947c"
       ],
       "observations": [
         {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:19e9f46612002920",
-          "version": "cf2143e04594c9493c4cb7ee37a215a43788c9ea671356d90ee695077a72ef6e",
-          "title": "02｜美国扩大针对伊朗石油运输网络的制裁",
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:9a6768b8b3056ab4",
+          "version": "2d8a8dc5b4028daa579c102c23a58c55cfac78abd3437c6a1e6deb481a5f947c",
+          "title": "06｜巴西财政调整方案进入国会利益协调阶段",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:19e9f46612002920"
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:9a6768b8b3056ab4"
       ],
       "channels": [
         "chat"
@@ -553,37 +818,35 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
+      "priority_hint": 1,
+      "priority_reason": "chat_lead",
       "latest_observed_at": "2026-12-09T02:20:44+00:00",
       "first_seen_at": "2026-12-09T02:20:44+00:00"
     },
     {
-      "lead_id": "lead:e1bc7c46acd399f7a65ee9e2",
-      "title": "02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函",
+      "lead_id": "lead:56a5010b5c2390d6bb3c8015",
+      "title": "07｜巴西与玻利维亚推进跨境刑事执法合作",
       "urls": [],
-      "reported_claim": "## 02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函\n\n卡塔尔、伊朗｜军事、外交｜12月7日遇袭，8日外交进展｜已发快讯\n\n卡塔尔谴责旗下液化天然气运输船遇袭，并就有关事件向联合国方面提交信函。船企确认船体受损，但没有船员受伤。\n\n这是卡塔尔从公开外交抗议进一步转向国际组织交涉的进展。卡方将责任归于伊朗，但具体攻击责任仍须独立核实。\n\n来源：卡塔尔外交部、联合国相关文件。citeturn697875search2turn697875search7\n\n",
+      "reported_claim": "## 07｜巴西与玻利维亚推进跨境刑事执法合作\n\n巴西、玻利维亚｜地区安全｜12月8日\n\n巴西警方公布跨境执法合作进展，一名自2017年以来受到追查的人员被移交，相关调查涉及涉嫌跨国毒品运输网络。\n\n此事反映南美国家在跨境有组织犯罪及连接欧洲的非法贸易网络方面继续加强合作。具体犯罪责任仍须司法程序确认。\n\n来源：巴西联邦警察官方公告。citeturn848668search5\n\n",
       "source_resolution": "required",
       "reported_sources": [
-        "卡塔尔外交部、联合国相关文件"
+        "巴西联邦警察官方公告"
       ],
       "unresolved_citations": [
-        "turn697875search2",
-        "turn697875search7"
+        "turn848668search5"
       ],
       "source_resolution_inputs": [
         {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:0881f90f6f557126",
-          "title": "02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函",
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:688d86000af57c43",
+          "title": "07｜巴西与玻利维亚推进跨境刑事执法合作",
           "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
           "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函\n\n卡塔尔、伊朗｜军事、外交｜12月7日遇袭，8日外交进展｜已发快讯\n\n卡塔尔谴责旗下液化天然气运输船遇袭，并就有关事件向联合国方面提交信函。船企确认船体受损，但没有船员受伤。\n\n这是卡塔尔从公开外交抗议进一步转向国际组织交涉的进展。卡方将责任归于伊朗，但具体攻击责任仍须独立核实。\n\n来源：卡塔尔外交部、联合国相关文件。citeturn697875search2turn697875search7\n\n",
+          "reported_claim": "## 07｜巴西与玻利维亚推进跨境刑事执法合作\n\n巴西、玻利维亚｜地区安全｜12月8日\n\n巴西警方公布跨境执法合作进展，一名自2017年以来受到追查的人员被移交，相关调查涉及涉嫌跨国毒品运输网络。\n\n此事反映南美国家在跨境有组织犯罪及连接欧洲的非法贸易网络方面继续加强合作。具体犯罪责任仍须司法程序确认。\n\n来源：巴西联邦警察官方公告。citeturn848668search5\n\n",
           "reported_sources": [
-            "卡塔尔外交部、联合国相关文件"
+            "巴西联邦警察官方公告"
           ],
           "unresolved_citations": [
-            "turn697875search2",
-            "turn697875search7"
+            "turn848668search5"
           ],
           "source_urls": [],
           "source_resolution": "required",
@@ -591,19 +854,19 @@
         }
       ],
       "versions": [
-        "40b82f13dc745318b9fb7c208021d14f3e4cc986cbba877901d203afeb1a764e"
+        "7f51232e6a944f4533eb9b453fe7d95183d1e210b06b684c2118fcb497d54440"
       ],
       "observations": [
         {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:0881f90f6f557126",
-          "version": "40b82f13dc745318b9fb7c208021d14f3e4cc986cbba877901d203afeb1a764e",
-          "title": "02｜卡塔尔就液化天然气运输船遇袭向联合国提交信函",
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:688d86000af57c43",
+          "version": "7f51232e6a944f4533eb9b453fe7d95183d1e210b06b684c2118fcb497d54440",
+          "title": "07｜巴西与玻利维亚推进跨境刑事执法合作",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:0881f90f6f557126"
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:688d86000af57c43"
       ],
       "channels": [
         "chat"
@@ -613,16 +876,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
+      "priority_hint": 1,
+      "priority_reason": "chat_lead",
       "latest_observed_at": "2026-12-09T02:20:44+00:00",
       "first_seen_at": "2026-12-09T02:20:44+00:00"
     },
     {
-      "lead_id": "lead:6f218818e4d374b9c9294ba0",
-      "title": "Missing for 3 days, man's body recovered from Barishal river",
+      "lead_id": "lead:f1c4947ac13f129206522901",
+      "title": "Gov't to begin Pwalugu Dam project next year – President Mahama",
       "urls": [
-        "https://www.thedailystar.net/news/accidents-and-fires/news/missing-3-days-mans-body-recovered-barishal-river-4354121"
+        "https://www.graphic.com.gh/news/general-news/govt-to-begin-pwalugu-dam-project-next-year-mahama.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -630,136 +893,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0ede0471fb7151b57875d9b021434fb8c23236b4bc9b2495f50b1ab02da3a6cc"
+        "fba1d7dad86ed0d29f2425ff47faab1b385471b9f416e17175f77d2f9be1f420"
       ],
       "observations": [
         {
-          "input_id": "ac12f3cc8d076d5367d284c2203dad820f2b0e076e95b9523c96a90709a4034f",
-          "version": "0ede0471fb7151b57875d9b021434fb8c23236b4bc9b2495f50b1ab02da3a6cc",
-          "title": "Missing for 3 days, man's body recovered from Barishal river",
+          "input_id": "9c24d1771f3429d49c2dfc820a6fce13af08b9dced237752bb74ffcf36729256",
+          "version": "fba1d7dad86ed0d29f2425ff47faab1b385471b9f416e17175f77d2f9be1f420",
+          "title": "Gov't to begin Pwalugu Dam project next year – President Mahama",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ac12f3cc8d076d5367d284c2203dad820f2b0e076e95b9523c96a90709a4034f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
-      "lead_id": "lead:6f231176bfca1d678ecce7aa",
-      "title": "Solomon Islands Government Signs Medical Referral Partnership MOU with St Luke’s Medical Center in the Philippines",
-      "urls": [
-        "https://sibconline.com.sb/solomon-islands-government-signs-medical-referral-partnership-mou-with-st-lukes-medical-center-in-the-philippines/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "63bf3cc2d52078240c0150dadae83b0e8b4ebe08e8dd15488a053f866032ccd7"
-      ],
-      "observations": [
-        {
-          "input_id": "e2e26807214aaac5266ff08ec8f79d5064ca2dcb1c7a0205348f50a19b1a9846",
-          "version": "63bf3cc2d52078240c0150dadae83b0e8b4ebe08e8dd15488a053f866032ccd7",
-          "title": "Solomon Islands Government Signs Medical Referral Partnership MOU with St Luke’s Medical Center in the Philippines",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e2e26807214aaac5266ff08ec8f79d5064ca2dcb1c7a0205348f50a19b1a9846"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
-      "lead_id": "lead:6f83bbc3985e77313a969b4c",
-      "title": "From Vermont, Samoan monk sends love home His Samoan mother initially struggled to understand his choice. Still, he continued respecting his family’s Christian traditions, including saying grace when an aunt asked him to pray. “I don’t disrespect the church,” he said. He compares religious differences to preferences at the dinner table. “Some of us like fa'alifu fa‘i and some of us like rice,” he said. “It doesn’t mean that the guy that likes rice is bad.” Samoans abroad By Sulamanaia Manaui Faulalo • 30 October 2026, 10:00PM PREMIUM",
-      "urls": [
-        "https://www.samoaobserver.ws/category/world/122677"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "54d25c318ea38266757f0561a0ecaac3765d32be9e755d41985dd3f4fffcd528"
-      ],
-      "observations": [
-        {
-          "input_id": "a80e00bdf365c25cfba5ff39e441eb33769487eb369078214b5eb3cb9f2bdbfe",
-          "version": "54d25c318ea38266757f0561a0ecaac3765d32be9e755d41985dd3f4fffcd528",
-          "title": "From Vermont, Samoan monk sends love home His Samoan mother initially struggled to understand his choice. Still, he continued respecting his family’s Christian traditions, including saying grace when an aunt asked him to pray. “I don’t disrespect the church,” he said. He compares religious differences to preferences at the dinner table. “Some of us like fa'alifu fa‘i and some of us like rice,” he said. “It doesn’t mean that the guy that likes rice is bad.” Samoans abroad By Sulamanaia Manaui Faulalo • 30 October 2026, 10:00PM PREMIUM",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "a80e00bdf365c25cfba5ff39e441eb33769487eb369078214b5eb3cb9f2bdbfe"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
-      "lead_id": "lead:6fd042ce5ce7ff45240c6b23",
-      "title": "'I do not feel safe': Sarkodie alleges unauthorised intrusion on his property",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/i-do-not-feel-safe-sarkodie-alleges-unauthorised-intrusion-on-his-property.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "aeb63b0e067946c3a31068ccacd8dd35b5ccef931faf3476742040ac0153303e"
-      ],
-      "observations": [
-        {
-          "input_id": "58254455a0ba1adb593e7a9d57d407efc95dfe44a88ba68722f423dc7b363aa8",
-          "version": "aeb63b0e067946c3a31068ccacd8dd35b5ccef931faf3476742040ac0153303e",
-          "title": "'I do not feel safe': Sarkodie alleges unauthorised intrusion on his property",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "58254455a0ba1adb593e7a9d57d407efc95dfe44a88ba68722f423dc7b363aa8"
+        "9c24d1771f3429d49c2dfc820a6fce13af08b9dced237752bb74ffcf36729256"
       ],
       "channels": [
         "discovery"
@@ -775,10 +921,10 @@
       "first_seen_at": "2026-12-07T06:06:30+00:00"
     },
     {
-      "lead_id": "lead:6fe554c9a0205896acf00721",
-      "title": "Alerta aeriană emisă pentru nordul județului Tulcea a încetat în jurul orei 8:00",
+      "lead_id": "lead:f1f1687bfab6e6f9a93b2c27",
+      "title": "The National | Liberals win Brantford riding",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/alerta-aeriana-emisa-pentru-nordul-judetului-tulcea-a-incetat-in-jurul-orei-8-00-id238625.html"
+        "https://www.cbc.ca/player/play/9.4236164?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -786,19 +932,136 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "adbee25ed94f8a5c7422a995bf606a77ed17643adf8982bb51ff98f648bf610d"
+        "dfcc405bf93d3e0ef9695d9af52a162345a49e5d36d1d6fe0c74e811106c166e"
       ],
       "observations": [
         {
-          "input_id": "545393b55e94b4d1b77bb937947772e872f2c6fcb8ae709365218068f683d118",
-          "version": "adbee25ed94f8a5c7422a995bf606a77ed17643adf8982bb51ff98f648bf610d",
-          "title": "Alerta aeriană emisă pentru nordul județului Tulcea a încetat în jurul orei 8:00",
+          "input_id": "3a7c5c37c7628f4bdf1499377100dfd26bad01f13ddc615f637db0bc8fd61045",
+          "version": "dfcc405bf93d3e0ef9695d9af52a162345a49e5d36d1d6fe0c74e811106c166e",
+          "title": "The National | Liberals win Brantford riding",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "545393b55e94b4d1b77bb937947772e872f2c6fcb8ae709365218068f683d118"
+        "3a7c5c37c7628f4bdf1499377100dfd26bad01f13ddc615f637db0bc8fd61045"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T05:41:16+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:f226028374c0d0eeba24769f",
+      "title": "Water and sanitation problems affect girls at Rokera school",
+      "urls": [
+        "https://sibconline.com.sb/water-and-sanitation-problems-affect-girls-at-rokera-school/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5d379947912b7db4d5922be0ec2512c31fbfc62d3e6480389c83107a5af74360"
+      ],
+      "observations": [
+        {
+          "input_id": "15dbd0e0c0fa1072eb9c4a478dfa8570b998c91faf18eb29cd47195e112aba62",
+          "version": "5d379947912b7db4d5922be0ec2512c31fbfc62d3e6480389c83107a5af74360",
+          "title": "Water and sanitation problems affect girls at Rokera school",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "15dbd0e0c0fa1072eb9c4a478dfa8570b998c91faf18eb29cd47195e112aba62"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:f29b4e066e5be37363494c00",
+      "title": "'If you call for unity, you must stop the divisive rhetoric': Jamaat ameer",
+      "urls": [
+        "https://www.thedailystar.net/news/politics/news/if-you-call-unity-you-must-stop-the-divisive-rhetoric-jamaat-ameer-4354076"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3f48f8734f9fabee0c89cf0bf81f33b0744a50faa69a426c99b45a492996d559"
+      ],
+      "observations": [
+        {
+          "input_id": "4c421e020d29dddb00aaab0fabd24b006c432f9784b8341f7aa22d4e3805fed3",
+          "version": "3f48f8734f9fabee0c89cf0bf81f33b0744a50faa69a426c99b45a492996d559",
+          "title": "'If you call for unity, you must stop the divisive rhetoric': Jamaat ameer",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "4c421e020d29dddb00aaab0fabd24b006c432f9784b8341f7aa22d4e3805fed3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:f2a15ee72af647ce83a30fec",
+      "title": "Liga 2: Chindia Târgoviște, a 10-a victorie consecutivă",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/sport/liga-2-chindia-targoviste-a-10-a-victorie-consecutiva-id238636.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c5fc5dc6c911f3976ce17fab16346b5b33d8b6517a9039a77b577a51bfeac41c"
+      ],
+      "observations": [
+        {
+          "input_id": "bc8e4a8d9741c6bb1e42d8606443ed9d5a661e8ec9c7498bee03be0af95e4b14",
+          "version": "c5fc5dc6c911f3976ce17fab16346b5b33d8b6517a9039a77b577a51bfeac41c",
+          "title": "Liga 2: Chindia Târgoviște, a 10-a victorie consecutivă",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "bc8e4a8d9741c6bb1e42d8606443ed9d5a661e8ec9c7498bee03be0af95e4b14"
       ],
       "channels": [
         "discovery"
@@ -814,10 +1077,10 @@
       "first_seen_at": "2026-12-07T06:06:30+00:00"
     },
     {
-      "lead_id": "lead:6ff5e9ae2de5b17f757d6292",
-      "title": "Chaudhry Parvez Elahi flays Reko Diq attack",
+      "lead_id": "lead:f344018cf925fda569d21a70",
+      "title": "PREMIUM Samoa Economy Community Faleata No. 2 worker questions missing pay, $150 constituency payments 07 December 2026, 4:40PM",
       "urls": [
-        "https://www.dawn.com/news/2049464/chaudhry-parvez-elahi-flays-reko-diq-attack"
+        "https://www.samoaobserver.ws/category/samoa/123496"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -825,19 +1088,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cc45ac3f8c7e9c4b65d09a5e9dea252343bff430fb29756728664b6ccda4dd97"
+        "c62478326f62dca39f75219e5b37665a8225480d6802835743dcf798b57e288d"
       ],
       "observations": [
         {
-          "input_id": "81c1f1f30a66cf6c73ddca80cc27b5d85294e0681698c64b084ea8d31b4019fb",
-          "version": "cc45ac3f8c7e9c4b65d09a5e9dea252343bff430fb29756728664b6ccda4dd97",
-          "title": "Chaudhry Parvez Elahi flays Reko Diq attack",
+          "input_id": "9ce448ec7108fa1fbade45c4899851d2ea2feecf5ca5baef6db073e3a70176cf",
+          "version": "c62478326f62dca39f75219e5b37665a8225480d6802835743dcf798b57e288d",
+          "title": "PREMIUM Samoa Economy Community Faleata No. 2 worker questions missing pay, $150 constituency payments 07 December 2026, 4:40PM",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "81c1f1f30a66cf6c73ddca80cc27b5d85294e0681698c64b084ea8d31b4019fb"
+        "9ce448ec7108fa1fbade45c4899851d2ea2feecf5ca5baef6db073e3a70176cf"
       ],
       "channels": [
         "discovery"
@@ -847,41 +1110,41 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-07T06:06:30+00:00"
     }
   ],
-  "remaining_actionable": 4419,
+  "remaining_actionable": 4417,
   "priority_item_ids": [
+    "lead:4ae7991b114d40eff0be59c5",
+    "lead:4c3a7daadb82c11e15319ce6",
+    "lead:501b2599aaca7d2cf22d667d",
+    "lead:5a074d7316b940f78ccfe824",
+    "lead:935d880ebd28e4741d46f4e3",
+    "lead:9574c39ec1376c4589b8e0ef",
+    "lead:e1bc7c46acd399f7a65ee9e2",
     "lead:3a895e1c149f946e029c86bf",
     "lead:81878adf47fd106f7efa0ab8",
     "lead:95743f5033bf6cc15dd14e05",
     "lead:e8f4eda304fa9837abd12595",
-    "lead:f535fe674f5d9a178cde1c9d",
-    "lead:0112229f110463c25d3ff495",
-    "lead:0914e541af8661376ac253dc",
-    "lead:36152fb348d74b711ff729d2",
-    "lead:488eb7a6a1215e5467ef8434",
-    "lead:53370b22e1057f9069eb2a7b",
-    "lead:5e7aef47f77ffe931ba95489",
-    "lead:501b2599aaca7d2cf22d667d",
-    "lead:935d880ebd28e4741d46f4e3",
-    "lead:e1bc7c46acd399f7a65ee9e2"
+    "lead:2ee64afef30bd4be9d0997d6",
+    "lead:51d7030708cab406d1c64a02",
+    "lead:56a5010b5c2390d6bb3c8015"
   ],
   "source_resolution_ids": [
-    "lead:501b2599aaca7d2cf22d667d",
-    "lead:935d880ebd28e4741d46f4e3",
-    "lead:e1bc7c46acd399f7a65ee9e2"
+    "lead:2ee64afef30bd4be9d0997d6",
+    "lead:51d7030708cab406d1c64a02",
+    "lead:56a5010b5c2390d6bb3c8015"
   ],
   "backlog_rotation_ids": [
-    "lead:6f218818e4d374b9c9294ba0",
-    "lead:6f231176bfca1d678ecce7aa",
-    "lead:6f83bbc3985e77313a969b4c",
-    "lead:6fd042ce5ce7ff45240c6b23",
-    "lead:6fe554c9a0205896acf00721",
-    "lead:6ff5e9ae2de5b17f757d6292"
+    "lead:f1c4947ac13f129206522901",
+    "lead:f1f1687bfab6e6f9a93b2c27",
+    "lead:f226028374c0d0eeba24769f",
+    "lead:f29b4e066e5be37363494c00",
+    "lead:f2a15ee72af647ce83a30fec",
+    "lead:f344018cf925fda569d21a70"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124776

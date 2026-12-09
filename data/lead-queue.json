@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T04:54:35+00:00",
+  "generated_at": "2026-12-09T07:31:35+00:00",
   "counts": {
     "held": 5,
-    "pending": 4359,
-    "processed": 77,
-    "recheck_due": 8,
+    "pending": 4361,
+    "processed": 73,
+    "recheck_due": 12,
     "update_candidate": 40
   },
   "entries": [
@@ -3056,6 +3056,47 @@
       "first_seen_at": "2026-12-08T07:06:59+00:00"
     },
     {
+      "lead_id": "lead:502147c17ef377e9646becc4",
+      "title": "Bijdrage van € 350 miljoen voor Oekraïne",
+      "urls": [
+        "https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekraïne"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b49b0d8a3a0945fc64b74d2e0e8a97a0f9b9c376fd6d7325de54764b2910244f"
+      ],
+      "observations": [
+        {
+          "input_id": "dbbef3d98cc4f63416c4dbd94dc6ef4dc00dcc5c21997cc8b522773cb5e06396",
+          "version": "b49b0d8a3a0945fc64b74d2e0e8a97a0f9b9c376fd6d7325de54764b2910244f",
+          "title": "Bijdrage van € 350 miljoen voor Oekraïne",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "dbbef3d98cc4f63416c4dbd94dc6ef4dc00dcc5c21997cc8b522773cb5e06396"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T07:02:26+00:00",
+      "related_event_ids": [
+        "20261207-netherlands-purl-ukraine-aid"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T07:06:59+00:00",
+      "first_seen_at": "2026-12-08T07:06:59+00:00"
+    },
+    {
       "lead_id": "lead:6a6d912015c272bb8306be51",
       "title": "'We are in Shock': British Jews react to fatal terror attack - and fume at the 'lax response' of the UK",
       "urls": [
@@ -3093,6 +3134,119 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T07:06:59+00:00",
       "first_seen_at": "2026-12-06T11:22:53+00:00"
+    },
+    {
+      "lead_id": "lead:0393c198a01d03605611b375",
+      "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
+      "urls": [
+        "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+        "https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/"
+      ],
+      "reported_claim": "# 【重大突发快讯｜非日报】\n\n2026年12月8日\n\n## 美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧\n\n**事件类别：** 科技贸易、国家安全、企业治理\n**实际质询日期：** 12月2日\n**完整证词公布日期：** 美国当地时间12月7日\n**最新媒体更新：** 北京时间12月8日上午\n\n### 一、最新实质进展\n\n美国众议院外交事务委员会及对华特别委员会公布英伟达总法律顾问蒂姆·泰特（Tim Teter）长达183页的闭门宣誓质询记录。\n\n此次披露进一步涉及英伟达对新加坡云计算企业Megaspeed的客户审查、芯片出口合规，以及黄仁勋何时知悉停止供货决定等问题。citeturn806209news0turn429579view0\n\n### 二、四项值得关注的证词\n\n| 调查事项 | 最新披露 |\n|--------|--------|\n| 客户资质审查 | 泰特称，2023年对Megaspeed进行客户审查时，并未发现明显风险信号 |\n| 停止供货 | Megaspeed拒绝英伟达检查其马来西亚设施后，泰特要求将其列入内部禁售名单 |\n| 黄仁勋知情时间 | 泰特称自己立即通知了黄仁勋，与黄仁勋此前关于知情时间的证词存在分歧 |\n| 下游供应商监管 | 英伟达不会自动将内部禁售名单的变化通知所有OEM合作伙伴 |\n\nciteturn956238search12turn429579view0turn806209news5\n\n### 三、为什么OEM监管问题很重要？\n\n**英伟达 NVIDIA**\n\nAI芯片设计及供应商\n\n**OEM服务器制造商**\n\n采购芯片并集成为AI服务器\n\n**云计算企业、数据中心**\n\n采购服务器并提供算力服务\n\n**最终算力使用者**\n\n示意：一般AI硬件产业供应关系，并非对本案实际芯片流向的认定。\n\n美国国会关注的问题，已经从英伟达是否直接向受限制客户销售芯片，扩展至英伟达是否充分了解并监管下游客户。\n\n这可能推动美国未来进一步强化芯片企业、服务器制造商和第三国数据中心的合规责任。但目前尚无相关新法规正式出台。\n\n### 四、事件发展时间线\n\n| 日期 | 实质进展 |\n|--------|--------|\n| 2025年10月 | 据泰特证词，Megaspeed被列入英伟达内部禁售名单 |\n| 2026年11月8日 | 英伟达董事会启动独立调查 |\n| 12月1日 | 黄仁勋接受国会质询 |\n| 12月2日 | 泰特接受国会闭门质询 |\n| 12月4日 | 国会公布黄仁勋完整质询记录 |\n| **12月7日** | **国会公布泰特完整质询记录** |\n| 12月17日 | 美国商务部长卢特尼克预计出席参议院听证会 |\n\n### 五、原始来源\n\n- url美国众议院外交事务委员会：泰特证词及重点摘录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview\n- url美国众议院对华特别委员会：完整证词入口https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview\n- url12月4日公布的黄仁勋质询记录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview\n- url路透社最新交叉核验https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/\n\n**本次新增价值：** 从此前的企业调查、财务内控问题和股东诉讼，进一步获得了关于出口合规机制的具体宣誓证词。\n\n**核验边界：** 已核对国会官方公告、证词摘录及最新媒体报道，尚未逐页审阅183页完整记录。证词分歧不等于已经认定伪证，也不代表英伟",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
+        "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
+        "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
+        "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab"
+      ],
+      "observations": [
+        {
+          "input_id": "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0",
+          "version": "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
+          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
+          "version": "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab",
+          "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
+          "version": "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
+          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
+          "version": "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
+          "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
+        "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
+        "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0"
+      ],
+      "channels": [
+        "chat",
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T07:02:26+00:00",
+      "related_event_ids": [
+        "20261207-nvidia-teter-transcript-release"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T06:58:32+00:00",
+      "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
+    },
+    {
+      "lead_id": "lead:8635d247792209da77f33968",
+      "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
+      "urls": [
+        "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ebf03c05ba9043cdaa3184190e794b9fa23d261076c69a278eac18235ff4c8d3"
+      ],
+      "observations": [
+        {
+          "input_id": "a2e08582bc70ff9f6c191d810d94352100935d48489f9564c996d51cef249b80",
+          "version": "ebf03c05ba9043cdaa3184190e794b9fa23d261076c69a278eac18235ff4c8d3",
+          "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a2e08582bc70ff9f6c191d810d94352100935d48489f9564c996d51cef249b80"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T07:02:26+00:00",
+      "related_event_ids": [
+        "20261207-sipri-top100-arms-revenues"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T06:58:32+00:00",
+      "first_seen_at": "2026-12-08T06:58:32+00:00"
     },
     {
       "lead_id": "lead:a2cd446e83f21ec3277c39ba",
@@ -6344,6 +6498,84 @@
       "first_seen_at": null
     },
     {
+      "lead_id": "lead:88e8630c1bdc57fb375c04fe",
+      "title": "播客线索：Saronic融资、海军合同与无人艇扩产安排",
+      "urls": [
+        "https://www.xiaoyuzhoufm.com/episode/6b160ac21cf81347ed85017b"
+      ],
+      "reported_claim": "节目讨论美国无人艇企业Saronic的融资、估值、海军合同与制造扩张，口述涉及2026年3月融资17.5亿美元、估值92.5亿美元及2025年3.9亿美元海军合同。以上只是机器转录中的主播说法，尚未核对企业、投资方或采购原文。节目发布时间不是这些安排的发生日期，不能当作12月9日新增融资。需先查既有事件，必要时作为产业背景或同事件补充；不得把融资预测或节目产业判断当作已验证事实。",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "692448b05bd33c35c43324263df50e613b36a8d8caec5b9573dfd254d6a61eba"
+      ],
+      "observations": [
+        {
+          "input_id": "audio:6b160ac21cf81347ed85017b:169.96-saronic-industry",
+          "version": "692448b05bd33c35c43324263df50e613b36a8d8caec5b9573dfd254d6a61eba",
+          "title": "播客线索：Saronic融资、海军合同与无人艇扩产安排",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b160ac21cf81347ed85017b:169.96-saronic-industry"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 1,
+      "priority_reason": "chat_lead",
+      "latest_observed_at": "2026-12-09T07:31:10+00:00",
+      "first_seen_at": "2026-12-09T07:31:10+00:00"
+    },
+    {
+      "lead_id": "lead:88e8630c1bdc57fb375c04fe",
+      "title": "播客线索：珠海20米级模块化无人艇发布及应用",
+      "urls": [
+        "https://www.xiaoyuzhoufm.com/episode/6b160ac21cf81347ed85017b"
+      ],
+      "reported_claim": "节目提及12月4日在珠海发布一款20米级模块化无人艇，后段声称已用于水上安保执勤。公司名和艇名在机器转录中存在明显同音误识别，暂不据此确定专名。需追溯厂商正式发布或当地原始报道，核对发布日期、模块能力与是否实际交付。不能把安保执勤表述为已参加海战，也不采用主播关于全球份额和技术领先的未经核实判断；先查既有事件再决定合并或作为较早补录。",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b4c44c04c38550330ddc9617f3a7f1105149ab818fd0063362720e29976c6e2c"
+      ],
+      "observations": [
+        {
+          "input_id": "audio:6b160ac21cf81347ed85017b:226.2-modular-usv",
+          "version": "b4c44c04c38550330ddc9617f3a7f1105149ab818fd0063362720e29976c6e2c",
+          "title": "播客线索：珠海20米级模块化无人艇发布及应用",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b160ac21cf81347ed85017b:226.2-modular-usv"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 1,
+      "priority_reason": "chat_lead",
+      "latest_observed_at": "2026-12-09T07:31:10+00:00",
+      "first_seen_at": "2026-12-09T07:31:10+00:00"
+    },
+    {
       "lead_id": "lead:0a811b81cc396a63f4258625",
       "title": "08｜墨西哥总统重申反对美国直接干预国内安全事务",
       "urls": [
@@ -8138,6 +8370,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 1,
+      "priority_reason": "chat_lead",
+      "latest_observed_at": "2026-12-08T04:28:44.857485+00:00",
+      "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
+    },
+    {
+      "lead_id": "lead:f02f9faa5aa4f4994feca6a5",
+      "title": "04｜北约：拒绝将东翼军事部署纳入对俄和平谈判",
+      "urls": [
+        "https://www.reuters.com/business/aerospace-defense/natos-eastern-positions-not-up-discussion-any-peace-talks-rutte-says-2026-12-07/"
+      ],
+      "reported_claim": "## 04｜北约：拒绝将东翼军事部署纳入对俄和平谈判\n\n12月7日 · 军事／外交 · 俄乌战区\n\n北约秘书长吕特表示，北约东部成员国的军事存在及相关基础设施不属于俄乌和平谈判的议题。\n\n**影响：** 俄方希望讨论战后欧洲安全架构，而北约强调现有成员国安全安排不能成为谈判交换条件。这是双方的重要结构性分歧。\n\n来源：url路透社https://www.reuters.com/business/aerospace-defense/natos-eastern-positions-not-up-discussion-any-peace-talks-rutte-says-2026-12-07/。\n\n---\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d49002b134ae26198ed445be88c40fe30c7b37a2c6ceba8c9a80025cf6ed5d2e"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:39327a5567ec3055",
+          "version": "d49002b134ae26198ed445be88c40fe30c7b37a2c6ceba8c9a80025cf6ed5d2e",
+          "title": "04｜北约：拒绝将东翼军事部署纳入对俄和平谈判",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:39327a5567ec3055"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T05:09:09+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 1,
@@ -175217,119 +175488,6 @@
       "first_seen_at": "2026-12-06T20:22:40+00:00"
     },
     {
-      "lead_id": "lead:502147c17ef377e9646becc4",
-      "title": "Bijdrage van € 350 miljoen voor Oekraïne",
-      "urls": [
-        "https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekraïne"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b49b0d8a3a0945fc64b74d2e0e8a97a0f9b9c376fd6d7325de54764b2910244f"
-      ],
-      "observations": [
-        {
-          "input_id": "dbbef3d98cc4f63416c4dbd94dc6ef4dc00dcc5c21997cc8b522773cb5e06396",
-          "version": "b49b0d8a3a0945fc64b74d2e0e8a97a0f9b9c376fd6d7325de54764b2910244f",
-          "title": "Bijdrage van € 350 miljoen voor Oekraïne",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "dbbef3d98cc4f63416c4dbd94dc6ef4dc00dcc5c21997cc8b522773cb5e06396"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-09T07:02:26+00:00",
-      "related_event_ids": [
-        "20261207-netherlands-purl-ukraine-aid"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T07:06:59+00:00",
-      "first_seen_at": "2026-12-08T07:06:59+00:00"
-    },
-    {
-      "lead_id": "lead:0393c198a01d03605611b375",
-      "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
-      "urls": [
-        "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
-        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
-        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
-        "https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/"
-      ],
-      "reported_claim": "# 【重大突发快讯｜非日报】\n\n2026年12月8日\n\n## 美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧\n\n**事件类别：** 科技贸易、国家安全、企业治理\n**实际质询日期：** 12月2日\n**完整证词公布日期：** 美国当地时间12月7日\n**最新媒体更新：** 北京时间12月8日上午\n\n### 一、最新实质进展\n\n美国众议院外交事务委员会及对华特别委员会公布英伟达总法律顾问蒂姆·泰特（Tim Teter）长达183页的闭门宣誓质询记录。\n\n此次披露进一步涉及英伟达对新加坡云计算企业Megaspeed的客户审查、芯片出口合规，以及黄仁勋何时知悉停止供货决定等问题。citeturn806209news0turn429579view0\n\n### 二、四项值得关注的证词\n\n| 调查事项 | 最新披露 |\n|--------|--------|\n| 客户资质审查 | 泰特称，2023年对Megaspeed进行客户审查时，并未发现明显风险信号 |\n| 停止供货 | Megaspeed拒绝英伟达检查其马来西亚设施后，泰特要求将其列入内部禁售名单 |\n| 黄仁勋知情时间 | 泰特称自己立即通知了黄仁勋，与黄仁勋此前关于知情时间的证词存在分歧 |\n| 下游供应商监管 | 英伟达不会自动将内部禁售名单的变化通知所有OEM合作伙伴 |\n\nciteturn956238search12turn429579view0turn806209news5\n\n### 三、为什么OEM监管问题很重要？\n\n**英伟达 NVIDIA**\n\nAI芯片设计及供应商\n\n**OEM服务器制造商**\n\n采购芯片并集成为AI服务器\n\n**云计算企业、数据中心**\n\n采购服务器并提供算力服务\n\n**最终算力使用者**\n\n示意：一般AI硬件产业供应关系，并非对本案实际芯片流向的认定。\n\n美国国会关注的问题，已经从英伟达是否直接向受限制客户销售芯片，扩展至英伟达是否充分了解并监管下游客户。\n\n这可能推动美国未来进一步强化芯片企业、服务器制造商和第三国数据中心的合规责任。但目前尚无相关新法规正式出台。\n\n### 四、事件发展时间线\n\n| 日期 | 实质进展 |\n|--------|--------|\n| 2025年10月 | 据泰特证词，Megaspeed被列入英伟达内部禁售名单 |\n| 2026年11月8日 | 英伟达董事会启动独立调查 |\n| 12月1日 | 黄仁勋接受国会质询 |\n| 12月2日 | 泰特接受国会闭门质询 |\n| 12月4日 | 国会公布黄仁勋完整质询记录 |\n| **12月7日** | **国会公布泰特完整质询记录** |\n| 12月17日 | 美国商务部长卢特尼克预计出席参议院听证会 |\n\n### 五、原始来源\n\n- url美国众议院外交事务委员会：泰特证词及重点摘录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview\n- url美国众议院对华特别委员会：完整证词入口https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview\n- url12月4日公布的黄仁勋质询记录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview\n- url路透社最新交叉核验https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/\n\n**本次新增价值：** 从此前的企业调查、财务内控问题和股东诉讼，进一步获得了关于出口合规机制的具体宣誓证词。\n\n**核验边界：** 已核对国会官方公告、证词摘录及最新媒体报道，尚未逐页审阅183页完整记录。证词分歧不等于已经认定伪证，也不代表英伟",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
-        "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
-        "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
-        "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab"
-      ],
-      "observations": [
-        {
-          "input_id": "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0",
-          "version": "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
-          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
-          "needs_review": false,
-          "decision": "approved"
-        },
-        {
-          "input_id": "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
-          "version": "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab",
-          "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
-          "needs_review": false,
-          "decision": "approved"
-        },
-        {
-          "input_id": "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
-          "version": "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
-          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
-          "needs_review": false,
-          "decision": "approved"
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
-          "version": "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
-          "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
-        "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
-        "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0"
-      ],
-      "channels": [
-        "chat",
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-09T07:02:26+00:00",
-      "related_event_ids": [
-        "20261207-nvidia-teter-transcript-release"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T06:58:32+00:00",
-      "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
-    },
-    {
       "lead_id": "lead:2ccc5b773e1582299d5e2a4f",
       "title": "Authorities move to close gaps in South Africa’s financial system",
       "urls": [
@@ -175363,47 +175521,6 @@
       "retry_at": "2026-12-09T15:57:56.574000+00:00",
       "related_event_ids": [
         "20261207-south-africa-financial-risk-assessments"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T06:58:32+00:00",
-      "first_seen_at": "2026-12-08T06:58:32+00:00"
-    },
-    {
-      "lead_id": "lead:8635d247792209da77f33968",
-      "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
-      "urls": [
-        "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ebf03c05ba9043cdaa3184190e794b9fa23d261076c69a278eac18235ff4c8d3"
-      ],
-      "observations": [
-        {
-          "input_id": "a2e08582bc70ff9f6c191d810d94352100935d48489f9564c996d51cef249b80",
-          "version": "ebf03c05ba9043cdaa3184190e794b9fa23d261076c69a278eac18235ff4c8d3",
-          "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a2e08582bc70ff9f6c191d810d94352100935d48489f9564c996d51cef249b80"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-09T07:02:26+00:00",
-      "related_event_ids": [
-        "20261207-sipri-top100-arms-revenues"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -175668,45 +175785,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-09T13:15:40.877950+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 1,
-      "priority_reason": "chat_lead",
-      "latest_observed_at": "2026-12-08T04:28:44.857485+00:00",
-      "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
-    },
-    {
-      "lead_id": "lead:f02f9faa5aa4f4994feca6a5",
-      "title": "04｜北约：拒绝将东翼军事部署纳入对俄和平谈判",
-      "urls": [
-        "https://www.reuters.com/business/aerospace-defense/natos-eastern-positions-not-up-discussion-any-peace-talks-rutte-says-2026-12-07/"
-      ],
-      "reported_claim": "## 04｜北约：拒绝将东翼军事部署纳入对俄和平谈判\n\n12月7日 · 军事／外交 · 俄乌战区\n\n北约秘书长吕特表示，北约东部成员国的军事存在及相关基础设施不属于俄乌和平谈判的议题。\n\n**影响：** 俄方希望讨论战后欧洲安全架构，而北约强调现有成员国安全安排不能成为谈判交换条件。这是双方的重要结构性分歧。\n\n来源：url路透社https://www.reuters.com/business/aerospace-defense/natos-eastern-positions-not-up-discussion-any-peace-talks-rutte-says-2026-12-07/。\n\n---\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d49002b134ae26198ed445be88c40fe30c7b37a2c6ceba8c9a80025cf6ed5d2e"
-      ],
-      "observations": [
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:39327a5567ec3055",
-          "version": "d49002b134ae26198ed445be88c40fe30c7b37a2c6ceba8c9a80025cf6ed5d2e",
-          "title": "04｜北约：拒绝将东翼军事部署纳入对俄和平谈判",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:39327a5567ec3055"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-09T05:09:09+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 1,

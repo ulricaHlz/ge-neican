@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T00:48:59+00:00",
+  "generated_at": "2026-12-09T01:58:43+00:00",
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -13,13 +13,13 @@
       "recheck_due": 3,
       "update_candidate": 38
     },
-    "generated_at": "2026-12-09T00:48:59+00:00",
+    "generated_at": "2026-12-09T01:58:43+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 6,
-      "due": 3,
+      "due": 6,
       "closed": 53
     },
     "due_items": [
@@ -84,6 +84,79 @@
           "d5f40b7c88a36a371c83d7f258b78892fac195e99d9c9835b5b1bf1cd9c3c3da"
         ],
         "audit_file": "data/editorial-runs/20261209-0448-nimroz-rotation.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "20261204-png-bougainville-vote-current-conflict",
+        "title": "布干维尔议会表决结果及15年过渡安排",
+        "reason": "ABC报道12月2日25票赞成81票反对，支持12月2日否决口径；仍不能确定与12月4日互相冲突的总理办公室文稿是否为不同轮次。保留此具体冲突待办，不改写已有结论。",
+        "last_reviewed_at": "2026-12-08T20:50:48.459Z",
+        "retry_at": "2026-12-09T00:50:48+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
+          },
+          {
+            "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
+          },
+          {
+            "url": "https://abg.gov.pg/index.php?/news/read/statement-from-president-on-ratification-by-national-parliament"
+          },
+          {
+            "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
+          }
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261209-0451-regions-theaters.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "20261207-mauritius-maac-cable",
+        "title": "毛里求斯公布非洲-亚洲海底电缆项目",
+        "reason": "实际读到TechAfrica News具体报道，支持12月7日公布项目及投资主体；当前未登记该媒体，也未核到可用官方项目原文，暂缓至来源身份登记与复核。",
+        "last_reviewed_at": "2026-12-08T20:50:48.459Z",
+        "retry_at": "2026-12-09T00:50:48+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://platformafrica.com/2026/12/07/mauritius-unveils-the-mauritius-africa-asia-cable-connecting-to-the-america-india-connect-initiative/"
+          },
+          {
+            "url": "https://defimedia.info/us-africa-business-summit-2026-connectivite-mauritius-telecom-et-emtel-sassocient-pour-un-nouveau"
+          },
+          {
+            "url": "https://techafricanews.com/2026/12/08/mauritius-unveils-africa-asia-subsea-cable-google-emtel/"
+          }
+        ],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261209-0451-regions-theaters.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:e6d7dc23431aac5c66668a16",
+        "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+        "reason": "实际查到联合国新闻转载，WFP数据段可读，但联合国原站被robots限制且转载域名未登记；未取得合规具体WFP原文，不直接入库数字。",
+        "last_reviewed_at": "2026-12-08T20:50:48.459Z",
+        "retry_at": "2026-12-09T00:50:48+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
+          },
+          {
+            "url": "https://europeansting.com/2026/12/08/world-news-in-brief-heavy-rains-in-gaza-hunger-worsens-in-yemen-drone-attacks-in-sudan/"
+          }
+        ],
+        "lead_versions": [
+          "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
+        ],
+        "candidate_ids": [
+          "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
+        ],
+        "audit_file": "data/editorial-runs/20261209-0451-regions-theaters.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
@@ -230,7 +303,7 @@
   ],
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-08T23:29:25+00:00",
+    "generated_at": "2026-12-09T01:58:43+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 6,

@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T20:49:22+00:00",
+  "generated_at": "2026-12-10T20:52:23+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 39,
+      "held": 38,
       "pending": 6115,
-      "processed": 133,
-      "recheck_due": 51,
+      "processed": 135,
+      "recheck_due": 50,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-10T20:49:22+00:00",
+    "generated_at": "2026-12-10T20:52:23+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 40,
-      "due": 24,
-      "closed": 73
+      "open": 39,
+      "due": 22,
+      "closed": 74
     },
     "due_items": [
       {
@@ -247,51 +247,6 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
-        "lead_id": "lead:dddf84f43ed2159efcdcc405",
-        "title": "Balochistan CTD registers terrorism case over Reko Diq camp attack",
-        "reason": "重读Dawn 12月9日反恐部门立案报道，警方称已立案但未逮捕；Dawn尚未登记，先保留实际核读证据，待合格来源核对后并入原事件。",
-        "last_reviewed_at": "2026-12-10T04:59:32.006Z",
-        "retry_at": "2026-12-10T08:59:32+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "www.dawn.com",
-            "url": "https://www.dawn.com/news/2050065/balochistan-ctd-registers-terrorism-case-over-reko-diq-camp-attack"
-          }
-        ],
-        "lead_versions": [
-          "cbb83cf2f18853279c6c44088feff6da5518c0c68472331b4c73c5fd3a8c93ad"
-        ],
-        "candidate_ids": [
-          "lead:dddf84f43ed2159efcdcc405",
-          "bc056960cbdb81f7a49bbe60e1b0050fa854c4c934af5c6ce7524f10d590bd8b"
-        ],
-        "audit_file": "data/editorial-runs/20261210-1250-increment-d-045932.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
-        "title": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
-        "reason": "实际核读Dawn 12月9日正文，阿方与巴方说法存在分歧，Dawn未登记且尚未核读Radio Pakistan原文，保留待审。",
-        "last_reviewed_at": "2026-12-10T04:59:32.006Z",
-        "retry_at": "2026-12-10T08:59:32+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki"
-          }
-        ],
-        "lead_versions": [
-          "336eab5be4525e1762682814486c8b64e0f22d440fbdcacf0edb52a8880af934"
-        ],
-        "candidate_ids": [
-          "lead:e06f5ec4218b28f9091ddfbc",
-          "d56ef7f847a5c6ee5cb6c6661f88f736b6643ce8d22b36c17c8e98880b2cf262"
-        ],
-        "audit_file": "data/editorial-runs/20261210-1250-increment-d-045932.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
         "lead_id": "lead:f4dfd9d83881996c939d6454",
         "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
         "reason": "再次访问LB.ua具体原文失败，未获取具体正文。",
@@ -312,66 +267,66 @@
         ],
         "audit_file": "data/editorial-runs/20261210-1250-increment-d-045932.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:cbc14e47407bcef71053acc3",
+        "title": "Flash floods tear through villages in Indonesia’s Aceh",
+        "reason": "去除RSS参数后读到半岛电视台12月6日视频文字简介，非完整转录；替代路透检索返回2025年洪灾而非2026年本次事件，尚无可靠登记来源当次具体原文。",
+        "last_reviewed_at": "2026-12-10T08:49:49.653Z",
+        "retry_at": "2026-12-10T12:49:49+00:00",
+        "due": true,
+        "sources": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss"
+        ],
+        "lead_versions": [
+          "319d5663b59e51c71be067b7c19a61f922e7e89dcfe78397391cf2c69bbf3994"
+        ],
+        "candidate_ids": [
+          "bc160cc63ed3a67d771d105105296af52d783508ccb6b3d473771f98240b7bde"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1650-increment-a-084949653.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:cd43b103bf527b0ee68a4b63",
+        "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+        "reason": "实际核读LB.ua 12月9日正文，原始出处乌克兰国家警察；LB.ua及Ukrinform未列入现行登记媒体，Ukrinform索引不是具体正文，尚无登记来源具体报道；不独立确认战果或责任。",
+        "last_reviewed_at": "2026-12-10T08:49:49.653Z",
+        "retry_at": "2026-12-10T12:49:49+00:00",
+        "due": true,
+        "sources": [
+          "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
+        ],
+        "lead_versions": [
+          "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
+        ],
+        "candidate_ids": [
+          "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1650-increment-a-084949653.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 12
+    "remaining_due": 10
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-0450-increment-b-204901.json",
-    "reviewed_at": "2026-12-10T20:49:01.179Z",
+    "audit_file": "data/editorial-runs/20261211-0450-increment-c-205203.json",
+    "reviewed_at": "2026-12-10T20:52:03.331Z",
     "stored_event_ids": [
-      "20261209-au-bunnings-data-breach",
-      "20261210-bulgaria-russia-sanctions-nuclear-exemptions",
-      "20261210-france-ukraine-air-defence-coalition-meeting"
+      "20261207-lebanon-hezbollah-judicial-protests"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:58659648390cbfaf737b3024",
-        "reason": "核读12月8日AA伊朗海军触雷声明；已存在12月9日油轮火灾记录，船只身份均未公布，无法判断是否为同一船，暂不重复建档。"
+        "lead_id": "lead:dddf84f43ed2159efcdcc405",
+        "reason": "重读Dawn具体12月9日立案全文；警方称尚未逮捕，Dawn仍未登记，未找到已登记原文支持立案增量。"
       },
       {
-        "lead_id": "lead:636db416bca2b9076866f369",
-        "reason": "Kenya News Agency直开及搜索结果打开均失败；摘要涉及地方酒类抗议，无法核读具体正文。"
-      },
-      {
-        "lead_id": "lead:8058860213d456d89172ff99",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
-      },
-      {
-        "lead_id": "lead:11a3b2a67d8d9c57e74b16a1",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
-      },
-      {
-        "lead_id": "lead:1aabfb0127199f3149bba953",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
-      },
-      {
-        "lead_id": "lead:1d4556ee37520729e2a2d814",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
-      },
-      {
-        "lead_id": "lead:8019c5ad8b7570ea3544543b",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
-      },
-      {
-        "lead_id": "lead:8d4e2b08e2d6eaa357a6346d",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
-      },
-      {
-        "lead_id": "lead:cee9fd0079df3ebaa7ca67ea",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
-      },
-      {
-        "lead_id": "lead:dd7efdbc98c8497a7b3d5218",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
-      },
-      {
-        "lead_id": "lead:f02f5f86acae87f70658f8d4",
-        "reason": "本轮实际打开候选具体URL失败（网页工具 not accessible）；未取得可支持该输入版本的全文，不把标题作为审核事实。"
+        "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
+        "reason": "重读Dawn并打开Radio Pakistan 12月9日原文，两者均转述俾路支省当局说法，巴阿各执一词；两域名未登记于当前证据政策，保留原文及归属，不认定任何战果。"
       }
     ],
-    "rejected_count": 4
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-11",
@@ -382,7 +337,7 @@
         "recent_new_events": 0,
         "older_backfills": 0,
         "earlier_event_dates": 0,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

@@ -1,56 +1,348 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T08:57:45+00:00",
+  "generated_at": "2026-12-10T12:54:27+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 26,
-      "pending": 5444,
-      "processed": 115,
-      "recheck_due": 47,
-      "update_candidate": 43
+      "held": 28,
+      "pending": 5437,
+      "processed": 111,
+      "recheck_due": 57,
+      "update_candidate": 42
     },
-    "generated_at": "2026-12-10T08:57:45+00:00",
+    "generated_at": "2026-12-10T12:54:27+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 27,
-      "due": 0,
+      "open": 29,
+      "due": 27,
       "closed": 69
     },
-    "due_items": [],
-    "remaining_due": 0
+    "due_items": [
+      {
+        "lead_id": "20261204-png-bougainville-vote-current-conflict",
+        "title": "布干维尔议会表决结果及15年过渡安排",
+        "reason": "总理府议会声明具体URL再次打不开，仍无法解决票数冲突，保留原事实限定。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
+          },
+          {
+            "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
+          }
+        ],
+        "lead_versions": [],
+        "candidate_ids": [
+          "20261204-png-bougainville-vote-current-conflict"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:0dc1332ee55d1ef036cab20f",
+        "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+        "reason": "Al Jazeera具体报道访问失败；既有苏丹90天停火倡议已入库，但无法确定本条是否包含其他新增事实。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
+          }
+        ],
+        "lead_versions": [
+          "196fad2a907835a2b1a0cb6ff88ac4da5df2374560f86570bbba1d907806cc7e"
+        ],
+        "candidate_ids": [
+          "lead:0dc1332ee55d1ef036cab20f",
+          "9cfc7360f268160a5a1a1ea1d850894fa96fcc90785bacbe90bbf04e946fe1e7"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:2fc7eb775e30e17091975718",
+        "title": "Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway",
+        "reason": "PBS具体报道打开失败；不以标题认定事件及其社会影响。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.pbs.org/newshour/nation/asian-communities-from-u-s-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway"
+          }
+        ],
+        "lead_versions": [
+          "91091be3f9a74f848d17212699bc7286259493587e6a9a305cfdebf6113f4eea"
+        ],
+        "candidate_ids": [
+          "lead:2fc7eb775e30e17091975718",
+          "a38c15d53bf7285156eb31cee3a5008bcf99960d0e3487fbb2c2cc793167d438"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:339fc0a3cbfe73841032a972",
+        "title": "First big rally for centre-left candidate Glucksmann in Paris",
+        "reason": "重开Le Monde正文仍受订阅限制，只能核对集会背景，无法核对具体政策内容。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris"
+          },
+          {
+            "url": "https://www.lemonde.fr/en/politics/article/2026/12/07/french-presidential-election-glucksmann-banks-left-in-bid-to-upset-le-pen-melenchon-duel_6797551_5.html"
+          }
+        ],
+        "lead_versions": [
+          "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f"
+        ],
+        "candidate_ids": [
+          "lead:339fc0a3cbfe73841032a972",
+          "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:52fb8ebea3342565f25eb852",
+        "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
+        "reason": "阿纳多卢具体候选URL打开失败；未取得12月9日该事件可核读的替代具体报道，不混同既有加沙12月8日事件。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://aa.com.tr/en/middle-east/israeli-army-kills-4-palestinians-including-child-in-gaza-in-new-violations-of-ceasefire/4153152"
+          }
+        ],
+        "lead_versions": [
+          "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f"
+        ],
+        "candidate_ids": [
+          "lead:52fb8ebea3342565f25eb852",
+          "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:6ba23528667c3335cd5864c0",
+        "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
+        "reason": "AllAfrica具体报道无法打开；未核读相关财产记录及制裁时间，不能发布指控。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://allafrica.com/stories/202612090319.html"
+          }
+        ],
+        "lead_versions": [
+          "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370"
+        ],
+        "candidate_ids": [
+          "lead:6ba23528667c3335cd5864c0",
+          "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:6d53d1313617ca3b4085cc2f",
+        "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
+        "reason": "重读1News 12月5日报道，仍为预警及短期天气影响，不证明候选所称雷击实况；未获得RNZ具体正文。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "核查链接",
+            "url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
+          },
+          {
+            "name": "核查链接",
+            "url": "https://www.1news.co.nz/2026/12/05/temperatures-soar-for-some-parts-of-nz-as-rain-warnings-issued-for-others/"
+          }
+        ],
+        "lead_versions": [
+          "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
+        ],
+        "candidate_ids": [
+          "lead:6d53d1313617ca3b4085cc2f",
+          "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
+        "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+        "reason": "重读Axios 12月7日，找到CDC 12月4日全国趋势页面；CDC趋势只支持总体增长，不能证明特定变种在全国的传播范围；Axios未登记。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://ukhsa.blog.gov.uk/2026/10/08/should-we-be-worried-about-the-current-covid-19-variants-2/"
+          },
+          {
+            "url": "https://www.axios.com/local/salt-lake-city/2026/12/07/perijove-variant-utah-covid-19-cases-rising-flu-holidays"
+          },
+          {
+            "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/"
+          }
+        ],
+        "lead_versions": [
+          "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
+        ],
+        "candidate_ids": [
+          "lead:6d7ef07e6a2943ef91aa450e",
+          "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:6e1437647a9d742e16e13cc1",
+        "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
+        "reason": "重读联合国苏丹11月22日正式声明，只证实联合国办公场所受损，没有指认埃塞俄比亚，核心归属未解决。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "核查链接",
+            "url": "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
+          },
+          {
+            "name": "核查链接",
+            "url": "https://sudan.un.org/en/326492-statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-drone"
+          }
+        ],
+        "lead_versions": [
+          "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
+        ],
+        "candidate_ids": [
+          "lead:6e1437647a9d742e16e13cc1",
+          "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:70804c257f44c79cb64fc08b",
+        "title": "Police investigating third Alice Springs machete attack this week",
+        "reason": "ABC具体报道打开失败，无法评估是否具有超出地方治安事件的增量。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-10/arrests-alice-springs-teenage-girl-machete-baseball-bat-attacks/107480936"
+          }
+        ],
+        "lead_versions": [
+          "c43a04766452083a8e14d25985cb38eb493b5e976af5e5b4f324ee491daa95ae"
+        ],
+        "candidate_ids": [
+          "lead:70804c257f44c79cb64fc08b",
+          "0385bae2429e18e34de7683ffceb739d65509e282b05309e57085a55808c5ec1"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:a0427d0756514c413ce54c5f",
+        "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
+        "reason": "France24具体视频网页打开失败，PBS同主题原文亦不可访问；不把标题作事实。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack"
+          }
+        ],
+        "lead_versions": [
+          "b5bd5d646271612e379b39e02bb6666e148be0fe6e539358617edadda07c2741"
+        ],
+        "candidate_ids": [
+          "lead:a0427d0756514c413ce54c5f",
+          "dbd82898564a861ed247a4a2ba54fafe38b56ccf78509c96b1c56b886dab9911"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:b4682376756f1d743899fa21",
+        "title": "哥伦比亚东北部无人机袭击致3死15伤",
+        "reason": "新华财经具体原文打开失败，无法验证东北部事件主体、日期及伤亡，不与帕斯托事件合并。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.cnfin.com/hg-lb/detail/20261210/4507092_1.html"
+          }
+        ],
+        "lead_versions": [
+          "d48aa6e009af841c9c4daa69efadfbf3c06075b4c5456ddb5bcf81d3f58ff5dd"
+        ],
+        "candidate_ids": [
+          "lead:b4682376756f1d743899fa21",
+          "5a8b3795edb7939fd8d26c6d027f2711ee934750b784370945b81401307ea585"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      }
+    ],
+    "remaining_due": 15
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-1650-increment-d-085729873.json",
-    "reviewed_at": "2026-12-10T08:57:29.873Z",
+    "audit_file": "data/editorial-runs/20261210-2050-evening-a-125407491.json",
+    "reviewed_at": "2026-12-10T12:54:07.491Z",
     "stored_event_ids": [
-      "20261209-iran-one-day-public-sector-closure",
-      "20261209-us-israel-regional-diplomacy-review"
+      "20261208-saudi-jazan-coalition-response-statement"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:2aca1f131da06905ae5fd828",
+        "reason": "原Daily Star具体URL实际打开失败，未读正文；不能确认是否只是地方案件。"
+      },
+      {
+        "lead_id": "lead:339a1ab7272c1e47612afc81",
+        "reason": "原LB.ua具体URL实际打开失败，未读正文，无法核准市政交通方案争议范围。"
+      }
+    ],
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-10",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 10,
-        "recent_new_events": 8,
+        "new_publications": 11,
+        "recent_new_events": 9,
         "older_backfills": 2,
-        "earlier_event_dates": 10,
+        "earlier_event_dates": 11,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "欧洲": {
         "new_publications": 7,
@@ -135,13 +427,14 @@
     "胡塞沙特战区": {
       "event_ids": [
         "20261208-gaza-ceasefire-medical-reports",
+        "20261208-saudi-jazan-coalition-response-statement",
         "20261209-gaza-un-rights-chief-ceasefire-assessment",
         "20261209-riyadh-kingdom-tower-damage",
         "20261209-yemen-sanaa-government-airstrike-statement"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     }
   },
   "audio": {

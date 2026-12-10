@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T04:58:53+00:00",
+  "generated_at": "2026-12-10T04:59:47+00:00",
   "counts": {
     "held": 20,
-    "pending": 5456,
-    "processed": 98,
+    "pending": 5455,
+    "processed": 99,
     "recheck_due": 59,
     "update_candidate": 42
   },
@@ -34,45 +34,6 @@
       ],
       "candidate_ids": [
         "0fad8238dc7d2803f08682effceae9512b61cc4aa1cfbb4d73c54a8a7eb311ee"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
-      "title": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
-      "urls": [
-        "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "336eab5be4525e1762682814486c8b64e0f22d440fbdcacf0edb52a8880af934"
-      ],
-      "observations": [
-        {
-          "input_id": "d56ef7f847a5c6ee5cb6c6661f88f736b6643ce8d22b36c17c8e98880b2cf262",
-          "version": "336eab5be4525e1762682814486c8b64e0f22d440fbdcacf0edb52a8880af934",
-          "title": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d56ef7f847a5c6ee5cb6c6661f88f736b6643ce8d22b36c17c8e98880b2cf262"
       ],
       "channels": [
         "discovery"
@@ -218619,6 +218580,45 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
+      "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
+      "title": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
+      "urls": [
+        "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "336eab5be4525e1762682814486c8b64e0f22d440fbdcacf0edb52a8880af934"
+      ],
+      "observations": [
+        {
+          "input_id": "d56ef7f847a5c6ee5cb6c6661f88f736b6643ce8d22b36c17c8e98880b2cf262",
+          "version": "336eab5be4525e1762682814486c8b64e0f22d440fbdcacf0edb52a8880af934",
+          "title": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d56ef7f847a5c6ee5cb6c6661f88f736b6643ce8d22b36c17c8e98880b2cf262"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际核读Dawn 12月9日正文，阿方与巴方说法存在分歧，Dawn未登记且尚未核读Radio Pakistan原文，保留待审。",
+      "retry_at": "2026-12-11T04:59:32.006000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
       "lead_id": "lead:e2e5464ab545748ffe684916",
       "title": "IGAD calls for immediate ceasefire and political dialogue in Somalia’s Baidoa",
       "urls": [
@@ -218908,8 +218908,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "本轮再次打开新华财经具体原文失败；找到12月9日SatoABC、群益期货、汇通财经及钜亨网的相近转述，未获得登记可靠媒体或金融时报活动原文对应讲话，路透调查为经济学家预测并非拉加德讲话，不能替代。保留原候选待进一步溯源。",
-      "retry_at": "2026-12-11T00:54:11.925000+00:00",
+      "reason": "新华财经直开仍失败；ECB日程确认12月9日访谈且明确不提供文稿；检索到的路透数字欧元报道不是本次加息表述，继续暂缓。",
+      "retry_at": "2026-12-11T04:59:32.006000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -219265,8 +219265,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "Dawn具体报道无法打开，尚未确认新立案内容与原矿区事件的实质区别。",
-      "retry_at": "2026-12-11T00:50:46.665000+00:00",
+      "reason": "重读Dawn 12月9日反恐部门立案报道，警方称已立案但未逮捕；Dawn尚未登记，先保留实际核读证据，待合格来源核对后并入原事件。",
+      "retry_at": "2026-12-11T04:59:32.006000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -219376,7 +219376,7 @@
           "version": "faf67f2cba7f58aa5541345954ecf0b706c1f7da664c5f28a1b8f98a7eaf1541",
           "title": "U.S. Treasury Sanctions Russian-Led Network Linked To Iranian Oil Sales",
           "needs_review": false,
-          "decision": "held"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
@@ -219385,9 +219385,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "Maritime Executive具体链接访问失败；既有12月8日美国财政部制裁运输网络已入库，不能仅凭本候选标题判定报道是否还有其他新网络或主体。",
-      "retry_at": "2026-12-11T00:50:46.665000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-11T04:59:32.006000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -220323,8 +220323,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "已核读PUNCH军方声明及TheCable、Guardian Nigeria同源报道；三个域名均未在当前可靠媒体列表，未取得已登记来源的具体原文。战果未经独立核实，需换源或实查登记后再审。",
-      "retry_at": "2026-12-11T00:50:46.665000+00:00",
+      "reason": "重读Punch 12月8日全文，明确为军方声明，行动日期12月7日；目前媒体域名未登记，未获得替代已登记具体原文；战果未经独立核实。",
+      "retry_at": "2026-12-11T04:59:32.006000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -221129,8 +221129,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "原LB.ua具体URL无法打开，检索未取得可核读替代正文；题名仅提示文化活动，不能假称已核读并排除。",
-      "retry_at": "2026-12-11T00:50:46.665000+00:00",
+      "reason": "再次尝试LB.ua具体正文，网页访问失败，未找到可核读替代。",
+      "retry_at": "2026-12-11T04:59:32.006000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -221948,8 +221948,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "LB.ua具体正文打开失败（网页接口URL不可访问），仅标题不足以判断，尚未获得替代具体原文。",
-      "retry_at": "2026-12-10T22:55:05.952000+00:00",
+      "reason": "再次访问LB.ua具体原文失败，未获取具体正文。",
+      "retry_at": "2026-12-11T04:59:32.006000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T04:58:53+00:00",
+  "generated_at": "2026-12-10T04:59:47+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,236 +8,55 @@
   "queue": {
     "counts": {
       "held": 20,
-      "pending": 5456,
-      "processed": 98,
+      "pending": 5455,
+      "processed": 99,
       "recheck_due": 59,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-10T04:58:53+00:00",
+    "generated_at": "2026-12-10T04:59:47+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 21,
-      "due": 6,
-      "closed": 67
+      "due": 0,
+      "closed": 68
     },
-    "due_items": [
-      {
-        "lead_id": "lead:f4dfd9d83881996c939d6454",
-        "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
-        "reason": "LB.ua具体正文打开失败（网页接口URL不可访问），仅标题不足以判断，尚未获得替代具体原文。",
-        "last_reviewed_at": "2026-12-09T22:55:05.952Z",
-        "retry_at": "2026-12-10T03:00:00+00:00",
-        "due": true,
-        "sources": [
-          "https://en.lb.ua/news/2026/12/07/53288_destroy_shaheds_before_launch.html"
-        ],
-        "lead_versions": [
-          "f4a916e096da8020e73ad7bf0981b02b0eeb405cf54f9e084c7631b09b00b14e"
-        ],
-        "candidate_ids": [
-          "lead:f4dfd9d83881996c939d6454",
-          "0d9f286a86241b9379d8a86c8372527fe2563e0c430c78a442ac32008e7b8a55"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0650-morning-b-225650.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:35f6aad205fbfd21b6952f26",
-        "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
-        "reason": "本轮再次打开新华财经具体原文失败；找到12月9日SatoABC、群益期货、汇通财经及钜亨网的相近转述，未获得登记可靠媒体或金融时报活动原文对应讲话，路透调查为经济学家预测并非拉加德讲话，不能替代。保留原候选待进一步溯源。",
-        "last_reviewed_at": "2026-12-10T00:54:11.925Z",
-        "retry_at": "2026-12-10T12:50:00+08:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
-          },
-          {
-            "url": "https://www.satoabc.com/zh/flash-news/-5420768771914544"
-          },
-          {
-            "url": "https://news.cnyes.com/news/id/6686377"
-          }
-        ],
-        "lead_versions": [
-          "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
-        ],
-        "candidate_ids": [
-          "lead:35f6aad205fbfd21b6952f26",
-          "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0850-editor-c-005411.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
-        "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
-        "reason": "已核读PUNCH军方声明及TheCable、Guardian Nigeria同源报道；三个域名均未在当前可靠媒体列表，未取得已登记来源的具体原文。战果未经独立核实，需换源或实查登记后再审。",
-        "last_reviewed_at": "2026-12-10T00:50:46.665Z",
-        "retry_at": "2026-12-10T04:50:46+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "punchng.com",
-            "url": "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
-          }
-        ],
-        "lead_versions": [
-          "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
-        ],
-        "candidate_ids": [
-          "lead:c4f8be7dfb9bc66e5a8a8eed",
-          "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:c83896c1183bd9cca90e7f2e",
-        "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
-        "reason": "原LB.ua具体URL无法打开，检索未取得可核读替代正文；题名仅提示文化活动，不能假称已核读并排除。",
-        "last_reviewed_at": "2026-12-10T00:50:46.665Z",
-        "retry_at": "2026-12-10T04:50:46+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "en.lb.ua",
-            "url": "https://en.lb.ua/news/2026/12/08/53434_iryna_shuvalova_gives_lecture.html"
-          }
-        ],
-        "lead_versions": [
-          "2c3b19d76ad9717a30290e7579d5e06163ebf3e0e75184266668e497dda123bc"
-        ],
-        "candidate_ids": [
-          "lead:c83896c1183bd9cca90e7f2e",
-          "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:dbe1dd718fdb079f5339dceb",
-        "title": "U.S. Treasury Sanctions Russian-Led Network Linked To Iranian Oil Sales",
-        "reason": "Maritime Executive具体链接访问失败；既有12月8日美国财政部制裁运输网络已入库，不能仅凭本候选标题判定报道是否还有其他新网络或主体。",
-        "last_reviewed_at": "2026-12-10T00:50:46.665Z",
-        "retry_at": "2026-12-10T04:50:46+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "news.maritime-executive.com",
-            "url": "https://news.maritime-executive.com/article/u-s-treasury-sanctions-russian-led-network-linked-to-iranian-oil-sales"
-          }
-        ],
-        "lead_versions": [
-          "faf67f2cba7f58aa5541345954ecf0b706c1f7da664c5f28a1b8f98a7eaf1541"
-        ],
-        "candidate_ids": [
-          "lead:dbe1dd718fdb079f5339dceb",
-          "defd2057d1f99cf74fc4204c90c351cc73d1ed3db80e55db86d77f606e5cd3fd"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:dddf84f43ed2159efcdcc405",
-        "title": "Balochistan CTD registers terrorism case over Reko Diq camp attack",
-        "reason": "Dawn具体报道无法打开，尚未确认新立案内容与原矿区事件的实质区别。",
-        "last_reviewed_at": "2026-12-10T00:50:46.665Z",
-        "retry_at": "2026-12-10T04:50:46+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "www.dawn.com",
-            "url": "https://www.dawn.com/news/2050065/balochistan-ctd-registers-terrorism-case-over-reko-diq-camp-attack"
-          }
-        ],
-        "lead_versions": [
-          "cbb83cf2f18853279c6c44088feff6da5518c0c68472331b4c73c5fd3a8c93ad"
-        ],
-        "candidate_ids": [
-          "lead:dddf84f43ed2159efcdcc405",
-          "bc056960cbdb81f7a49bbe60e1b0050fa854c4c934af5c6ce7524f10d590bd8b"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      }
-    ],
+    "due_items": [],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
-    "reviewed_at": "2026-12-10T04:58:38.009Z",
-    "stored_event_ids": [
-      "20261209-colombia-president-attack-rubio-response",
-      "20261209-egypt-fuel-price-increase",
-      "20261210-eu-military-mobility-provisional-agreement"
-    ],
+    "audit_file": "data/editorial-runs/20261210-1250-increment-d-045932.json",
+    "reviewed_at": "2026-12-10T04:59:32.006Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:2fc7eb775e30e17091975718",
-        "reason": "PBS具体报道打开失败；不以标题认定事件及其社会影响。"
+        "lead_id": "lead:f4dfd9d83881996c939d6454",
+        "reason": "再次访问LB.ua具体原文失败，未获取具体正文。"
       },
       {
-        "lead_id": "lead:52fb8ebea3342565f25eb852",
-        "reason": "阿纳多卢具体候选URL打开失败；未取得12月9日该事件可核读的替代具体报道，不混同既有加沙12月8日事件。"
+        "lead_id": "lead:35f6aad205fbfd21b6952f26",
+        "reason": "新华财经直开仍失败；ECB日程确认12月9日访谈且明确不提供文稿；检索到的路透数字欧元报道不是本次加息表述，继续暂缓。"
       },
       {
-        "lead_id": "lead:6ba23528667c3335cd5864c0",
-        "reason": "AllAfrica具体报道无法打开；未核读相关财产记录及制裁时间，不能发布指控。"
+        "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
+        "reason": "重读Punch 12月8日全文，明确为军方声明，行动日期12月7日；目前媒体域名未登记，未获得替代已登记具体原文；战果未经独立核实。"
       },
       {
-        "lead_id": "lead:70804c257f44c79cb64fc08b",
-        "reason": "ABC具体报道打开失败，无法评估是否具有超出地方治安事件的增量。"
+        "lead_id": "lead:c83896c1183bd9cca90e7f2e",
+        "reason": "再次尝试LB.ua具体正文，网页访问失败，未找到可核读替代。"
       },
       {
-        "lead_id": "lead:a0427d0756514c413ce54c5f",
-        "reason": "France24具体视频网页打开失败，PBS同主题原文亦不可访问；不把标题作事实。"
+        "lead_id": "lead:dddf84f43ed2159efcdcc405",
+        "reason": "重读Dawn 12月9日反恐部门立案报道，警方称已立案但未逮捕；Dawn尚未登记，先保留实际核读证据，待合格来源核对后并入原事件。"
       },
       {
-        "lead_id": "lead:b4682376756f1d743899fa21",
-        "reason": "新华财经具体原文打开失败，无法验证东北部事件主体、日期及伤亡，不与帕斯托事件合并。"
-      },
-      {
-        "lead_id": "lead:0dc1332ee55d1ef036cab20f",
-        "reason": "Al Jazeera具体报道访问失败；既有苏丹90天停火倡议已入库，但无法确定本条是否包含其他新增事实。"
-      },
-      {
-        "lead_id": "lead:e2e5464ab545748ffe684916",
-        "reason": "Hiiraan具体原文访问失败；已核读IGAD官方声明并另行入库，但不能确认本条是否还有新增。"
-      },
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "reason": "总理府议会声明具体URL再次打不开，仍无法解决票数冲突，保留原事实限定。"
-      },
-      {
-        "lead_id": "lead:339fc0a3cbfe73841032a972",
-        "reason": "重开Le Monde正文仍受订阅限制，只能核对集会背景，无法核对具体政策内容。"
-      },
-      {
-        "lead_id": "lead:6d53d1313617ca3b4085cc2f",
-        "reason": "重读1News 12月5日报道，仍为预警及短期天气影响，不证明候选所称雷击实况；未获得RNZ具体正文。"
-      },
-      {
-        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
-        "reason": "重读Axios 12月7日，找到CDC 12月4日全国趋势页面；CDC趋势只支持总体增长，不能证明特定变种在全国的传播范围；Axios未登记。"
-      },
-      {
-        "lead_id": "lead:6e1437647a9d742e16e13cc1",
-        "reason": "重读联合国苏丹11月22日正式声明，只证实联合国办公场所受损，没有指认埃塞俄比亚，核心归属未解决。"
-      },
-      {
-        "lead_id": "lead:b855dcc718e52a896597a609",
-        "reason": "实际核读12月1日路透具体报道，其中同时提到多起不同沉船，仍未取得联合国12月简报具体原稿以判定候选对应哪次事故；不合并不同事故。"
-      },
-      {
-        "lead_id": "lead:e6d7dc23431aac5c66668a16",
-        "reason": "实际核读Global Issues转载12月7日联合国简报，包含也门10月食品消费及人道准入；点击原始UN News链接再次打不开，尚未核到已登记的原始12月7日报告；不以转载作独立来源。"
+        "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
+        "reason": "实际核读Dawn 12月9日正文，阿方与巴方说法存在分歧，Dawn未登记且尚未核读Radio Pakistan原文，保留待审。"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-10",

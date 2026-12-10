@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:56:44+00:00",
+  "generated_at": "2026-12-10T16:58:46+00:00",
   "counts": {
     "held": 28,
     "pending": 5429,
-    "processed": 124,
-    "recheck_due": 52,
+    "processed": 125,
+    "recheck_due": 51,
     "update_candidate": 42
   },
   "entries": [
@@ -311,45 +311,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-09T11:06:53+00:00",
       "first_seen_at": "2026-12-09T11:06:53+00:00"
-    },
-    {
-      "lead_id": "lead:0914e541af8661376ac253dc",
-      "title": "新西兰联储年内第三次加息至3% 暗示2027年初或进一步收紧",
-      "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261209/4506568_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1933ebd7267ac873427ac7c8764efa3e95be6b7c6813e69280f4c434268f5b2a"
-      ],
-      "observations": [
-        {
-          "input_id": "6338fa58b3ff8b5336cb3f83b8a5dcb957279e4bb6909f795f7dce9f035fb425",
-          "version": "1933ebd7267ac873427ac7c8764efa3e95be6b7c6813e69280f4c434268f5b2a",
-          "title": "新西兰联储年内第三次加息至3% 暗示2027年初或进一步收紧",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "6338fa58b3ff8b5336cb3f83b8a5dcb957279e4bb6909f795f7dce9f035fb425"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-10T04:50:42.340000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
       "lead_id": "lead:36152fb348d74b711ff729d2",
@@ -219453,6 +219414,45 @@
       "status": "held",
       "reason": "France24原文打开失败；检索发现同主题视频及美联社报道，但美联社全文亦打开失败。未核读关键指控原文，不能按搜索摘要发布。",
       "retry_at": "2026-12-11T12:59:34.628000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
+    },
+    {
+      "lead_id": "lead:0914e541af8661376ac253dc",
+      "title": "新西兰联储年内第三次加息至3% 暗示2027年初或进一步收紧",
+      "urls": [
+        "https://www.cnfin.com/yw-lb/detail/20261209/4506568_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1933ebd7267ac873427ac7c8764efa3e95be6b7c6813e69280f4c434268f5b2a"
+      ],
+      "observations": [
+        {
+          "input_id": "6338fa58b3ff8b5336cb3f83b8a5dcb957279e4bb6909f795f7dce9f035fb425",
+          "version": "1933ebd7267ac873427ac7c8764efa3e95be6b7c6813e69280f4c434268f5b2a",
+          "title": "新西兰联储年内第三次加息至3% 暗示2027年初或进一步收紧",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "6338fa58b3ff8b5336cb3f83b8a5dcb957279e4bb6909f795f7dce9f035fb425"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-11T16:58:21.935000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,

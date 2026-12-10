@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T08:54:23+00:00",
+  "generated_at": "2026-12-10T08:55:40+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -13,58 +13,44 @@
       "recheck_due": 47,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-10T08:54:23+00:00",
+    "generated_at": "2026-12-10T08:55:40+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 28,
+      "open": 27,
       "due": 0,
-      "closed": 68
+      "closed": 69
     },
     "due_items": [],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-1650-increment-b-085406695.json",
-    "reviewed_at": "2026-12-10T08:54:06.695Z",
-    "stored_event_ids": [],
-    "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:6206a9724b0c53ba63ad19ec",
-        "reason": "GMA具体正文此次访问失败；先前同URL四国关切事件已收录，但本轮无法排除正文更新，不冒称重读。"
-      },
-      {
-        "lead_id": "lead:a6d7250ffbc10223e518bbf9",
-        "reason": "巴新总理府原始链接此次访问失败；既有迁离调查事件保留，暂不能核实新增正文。"
-      },
-      {
-        "lead_id": "lead:a6dbbb44846df1e2d95ab597",
-        "reason": "美联社原始链接此次访问失败；既有12月8日悉尼案件记录保留，未发现已核读的司法新进展。"
-      },
-      {
-        "lead_id": "20261209-yemen-sanaa-government-airstrike-statement",
-        "reason": "Publication gate: editorial-503b305ac9bc97e27303dd26.json: independent evidence review or eligible attributed report required; unresolved material uncertainty prevents automatic publication; source attribution must appear in public title or facts"
-      }
+    "audit_file": "data/editorial-runs/20261210-1650-increment-c-085526273.json",
+    "reviewed_at": "2026-12-10T08:55:26.273Z",
+    "stored_event_ids": [
+      "20261209-nz-high-court-emissions-plan-unlawful",
+      "20261209-yemen-sanaa-government-airstrike-statement"
     ],
-    "rejected_count": 11
+    "approved_not_stored": [],
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-10",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 8,
-        "recent_new_events": 6,
+        "new_publications": 9,
+        "recent_new_events": 7,
         "older_backfills": 2,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 9,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "欧洲": {
         "new_publications": 7,
@@ -103,16 +89,16 @@
         "target_gap": 4
       },
       "大洋洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       }
     },
     "unknown_first_publication_count": 113,
@@ -148,11 +134,12 @@
       "event_ids": [
         "20261208-gaza-ceasefire-medical-reports",
         "20261209-gaza-un-rights-chief-ceasefire-assessment",
-        "20261209-riyadh-kingdom-tower-damage"
+        "20261209-riyadh-kingdom-tower-damage",
+        "20261209-yemen-sanaa-government-airstrike-statement"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     }
   },
   "audio": {

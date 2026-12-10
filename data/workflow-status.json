@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T12:56:04+00:00",
+  "generated_at": "2026-12-10T12:59:50+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,43 +8,21 @@
   "queue": {
     "counts": {
       "held": 29,
-      "pending": 5436,
-      "processed": 118,
-      "recheck_due": 50,
+      "pending": 5435,
+      "processed": 120,
+      "recheck_due": 49,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-10T12:56:04+00:00",
+    "generated_at": "2026-12-10T12:59:50+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 30,
-      "due": 26,
-      "closed": 70
+      "due": 24,
+      "closed": 71
     },
     "due_items": [
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "title": "布干维尔议会表决结果及15年过渡安排",
-        "reason": "总理府议会声明具体URL再次打不开，仍无法解决票数冲突，保留原事实限定。",
-        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
-        "retry_at": "2026-12-10T08:58:38+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
-          },
-          {
-            "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
-          }
-        ],
-        "lead_versions": [],
-        "candidate_ids": [
-          "20261204-png-bougainville-vote-current-conflict"
-        ],
-        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
       {
         "lead_id": "lead:2fc7eb775e30e17091975718",
         "title": "Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway",
@@ -88,28 +66,6 @@
         "candidate_ids": [
           "lead:339fc0a3cbfe73841032a972",
           "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a"
-        ],
-        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:52fb8ebea3342565f25eb852",
-        "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
-        "reason": "阿纳多卢具体候选URL打开失败；未取得12月9日该事件可核读的替代具体报道，不混同既有加沙12月8日事件。",
-        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
-        "retry_at": "2026-12-10T08:58:38+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://aa.com.tr/en/middle-east/israeli-army-kills-4-palestinians-including-child-in-gaza-in-new-violations-of-ceasefire/4153152"
-          }
-        ],
-        "lead_versions": [
-          "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f"
-        ],
-        "candidate_ids": [
-          "lead:52fb8ebea3342565f25eb852",
-          "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f"
         ],
         "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
@@ -311,49 +267,102 @@
         ],
         "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:e2e5464ab545748ffe684916",
+        "title": "IGAD calls for immediate ceasefire and political dialogue in Somalia’s Baidoa",
+        "reason": "Hiiraan具体原文访问失败；已核读IGAD官方声明并另行入库，但不能确认本条是否还有新增。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.hiiraan.com/news4/2026/Dec/206960/igad_calls_for_immediate_ceasefire_and_political_dialogue_in_somalias_baidoa.aspx"
+          }
+        ],
+        "lead_versions": [
+          "8bb112261318d13b356ffd9c2e3030b74e89d9c738f28d21e9e8187e6a5fa794"
+        ],
+        "candidate_ids": [
+          "lead:e2e5464ab545748ffe684916",
+          "5b86114f2c609821568fdbc04fc9a116e842716fbfceb5ef3e899f8b5beb4e87"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:e6d7dc23431aac5c66668a16",
+        "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+        "reason": "实际核读Global Issues转载12月7日联合国简报，包含也门10月食品消费及人道准入；点击原始UN News链接再次打不开，尚未核到已登记的原始12月7日报告；不以转载作独立来源。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.wfp.org/news/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"
+          },
+          {
+            "url": "https://www.wfp.org/countries/yemen"
+          },
+          {
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
+          },
+          {
+            "url": "https://www.globalissues.org/news/2026/12/07/44788"
+          }
+        ],
+        "lead_versions": [
+          "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
+        ],
+        "candidate_ids": [
+          "lead:e6d7dc23431aac5c66668a16",
+          "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 14
+    "remaining_due": 12
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-2050-evening-b-125544030.json",
-    "reviewed_at": "2026-12-10T12:55:44.030Z",
+    "audit_file": "data/editorial-runs/20261210-2050-evening-c-125934628.json",
+    "reviewed_at": "2026-12-10T12:59:34.628Z",
     "stored_event_ids": [
-      "20261206-lg-energy-solution-cyber-disruption",
-      "20261210-australia-whyalla-steelworks-preferred-bidder"
+      "20261209-gaza-medical-reports-renewed-attacks",
+      "20261210-russia-donetsk-putin-press-conference"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:d5c0d6d00f77f36a19158f50",
-        "reason": "AP具体链接打开失败，替代检索找到不同拨款报道但日期、法案及撤军条件尚未核准，不以摘要确认表决。"
+        "lead_id": "lead:0112229f110463c25d3ff495",
+        "reason": "France24原文打开失败；检索发现同主题视频及美联社报道，但美联社全文亦打开失败。未核读关键指控原文，不能按搜索摘要发布。"
       },
       {
-        "lead_id": "lead:3a895e1c149f946e029c86bf",
-        "reason": "半岛电视台12月9日滚动直播具体URL不可访问，无法确认是否含区别于既有制裁及大厦事件的新增节点。"
+        "lead_id": "20261204-png-bougainville-vote-current-conflict",
+        "reason": "两条总理府原文再度无法打开；另核读ABC及Lowy关于议会投票与15年路径报道，两者数字一致，但未解决前期记录所述官方文本冲突，不据此确认争议数字。"
       }
     ],
-    "rejected_count": 6
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-10",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 11,
-        "recent_new_events": 9,
+        "new_publications": 12,
+        "recent_new_events": 10,
         "older_backfills": 2,
-        "earlier_event_dates": 11,
+        "earlier_event_dates": 12,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
         "earlier_event_dates": 6,
         "updated_events": 0,
@@ -361,7 +370,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "美洲": {
         "new_publications": 8,
@@ -413,21 +422,23 @@
         "20261209-eu-russia-foreign-recruitment-sanctions-paper",
         "20261209-ukraine-russia-oil-depot-claims",
         "20261209-ukraine-us-europe-security-guarantee-talks",
-        "20261210-eu-military-mobility-provisional-agreement"
+        "20261210-eu-military-mobility-provisional-agreement",
+        "20261210-russia-donetsk-putin-press-conference"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [
         "20261208-iran-iraq-fm-visit",
+        "20261209-gaza-medical-reports-renewed-attacks",
         "20261209-gaza-un-rights-chief-ceasefire-assessment",
         "20261209-hormuz-iran-tanker-fire-statements",
         "20261209-iran-one-day-public-sector-closure",
         "20261209-us-israel-regional-diplomacy-review"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
@@ -435,11 +446,12 @@
       "event_ids": [
         "20261208-gaza-ceasefire-medical-reports",
         "20261208-saudi-jazan-coalition-response-statement",
+        "20261209-gaza-medical-reports-renewed-attacks",
         "20261209-gaza-un-rights-chief-ceasefire-assessment",
         "20261209-riyadh-kingdom-tower-damage",
         "20261209-yemen-sanaa-government-airstrike-statement"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

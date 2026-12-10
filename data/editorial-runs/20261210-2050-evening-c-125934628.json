@@ -1,0 +1,109 @@
+{
+  "run_id": "20261210-2050-evening-c-125934628",
+  "input_file": "20261210-2050-evening-c-125934628.json",
+  "input_hash": "efa98ef60e8612fe47d1bb35a91bf3e43b464562bda97ca14e1d78cc1341b17a",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-10T12:59:34.628Z",
+  "processed_at": "2026-12-10T12:59:48+00:00",
+  "coverage_notes": "本轮第三批：原始20项选定摘要均已有真实交接（含轮换6项）；另复核苏丹、加沙、布干维尔到期暂缓。俄乌12月10日路透记者会为新声明；美以伊组阁投票尚无实际结果，另处理加沙新增医疗报告；胡塞沙特核对两条既有事件，不重复计数。20:30中转仍未成功，音频回执滞后；其余到期项未全部核读，保留原待办，不将未读写为已审核。结束前复读队列与中转。",
+  "decisions": [
+    {
+      "lead_id": "lead:0112229f110463c25d3ff495",
+      "title": "Plateau attack victims say security forces didn't help",
+      "candidate_ids": [
+        "lead:0112229f110463c25d3ff495",
+        "18c5754aa9b93a099ce67e7bd64b1d2f08d9c0dcdc7cb65de16ab48ceec6a6c2"
+      ],
+      "lead_versions": [
+        "52e2c616fb9841329a183f745515dc15efbf6d28d7995704fa10c48012defc33"
+      ],
+      "sources": [
+        {
+          "name": "www.france24.com",
+          "url": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
+        },
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/18e1ff685f3924bc11638156f9441345"
+        }
+      ],
+      "reason": "France24原文打开失败；检索发现同主题视频及美联社报道，但美联社全文亦打开失败。未核读关键指控原文，不能按搜索摘要发布。",
+      "retry_at": "2026-12-10T16:59:34.628Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261204-png-bougainville-vote-current-conflict",
+      "title": "布干维尔议会表决结果及15年过渡安排",
+      "candidate_ids": [
+        "20261204-png-bougainville-vote-current-conflict"
+      ],
+      "lead_versions": [],
+      "sources": [
+        {
+          "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
+        },
+        {
+          "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
+        }
+      ],
+      "reason": "两条总理府原文再度无法打开；另核读ABC及Lowy关于议会投票与15年路径报道，两者数字一致，但未解决前期记录所述官方文本冲突，不据此确认争议数字。",
+      "retry_at": "2026-12-10T16:59:34.628Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:81878adf47fd106f7efa0ab8",
+      "title": "Houthi drone attack injures 4, sparks blaze at Saudi gas facility",
+      "candidate_ids": [
+        "lead:81878adf47fd106f7efa0ab8",
+        "e79ad8381c6d0fc1710f0c5746a39f7f65a2fd9d460cbcde19d579ac2d1d0380"
+      ],
+      "lead_versions": [
+        "8d3f080af835460f8f72927fa3fa5e4c10369539b8d7a2c28b17835bce8058d9"
+      ],
+      "sources": [
+        {
+          "name": "aa.com.tr",
+          "url": "https://aa.com.tr/en/middle-east/houthi-drone-attack-injures-4-sparks-blaze-at-saudi-gas-facility/4152164"
+        }
+      ],
+      "related_event_id": "20261208-khamis-mushait-gas-station-drone",
+      "reason": "重新核读阿纳多卢具体报道，已发布同一12月8日事件，无新进展。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:e8f4eda304fa9837abd12595",
+      "title": "13 injured in Houthi attack on tower in Saudi capital",
+      "candidate_ids": [
+        "lead:e8f4eda304fa9837abd12595",
+        "a3f4d7bbfa0cbb0c46555c9569e913a3f9f37ed363fe81ec95ba14a8c23f0a59"
+      ],
+      "lead_versions": [
+        "eea424e7a87ead18d2c798909ddcf49f49915f111679f66c14d6b7bca36b7817"
+      ],
+      "sources": [
+        {
+          "name": "www.aa.com.tr",
+          "url": "https://www.aa.com.tr/en/middle-east/13-injured-in-houthi-attack-on-tower-in-saudi-capital/4152565"
+        }
+      ],
+      "related_event_id": "20261209-riyadh-kingdom-tower-damage",
+      "reason": "重新核读阿纳多卢具体报道，12月9日利雅得大厦事件及伤亡通报已覆盖，无实质更新。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261210-russia-donetsk-putin-press-conference",
+      "title": "路透社：普京在年度记者会上重申对顿涅茨克地区的目标",
+      "decision": "approved",
+      "reason": "新公开表态，反映谈判分歧",
+      "approval_file": "editorial-c7d10b85ab4a9e49e40acef6.json"
+    },
+    {
+      "lead_id": "20261209-gaza-medical-reports-renewed-attacks",
+      "title": "阿纳多卢通讯社：加沙医疗人员再度报告停火期间人员死亡",
+      "decision": "approved",
+      "reason": "12月9日新增医疗报告，保留单方归属及统计范围",
+      "approval_file": "editorial-07db3b7e3114587e32d7c965.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

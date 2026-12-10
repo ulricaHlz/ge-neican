@@ -1,0 +1,52 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-10T20:49:01.179Z",
+  "items": [
+    {
+      "event_id": "20261209-au-bunnings-data-breach",
+      "time": "2026-12-09",
+      "region": "大洋洲",
+      "category": "经济",
+      "title": "澳大利亚SBS：Bunnings约7万条客户及供应商记录遭访问",
+      "facts": "澳大利亚SBS于12月10日报道，母公司Wesfarmers初步调查称约7万条客户及供应商记录遭未经授权访问，主要涉及姓名、邮箱及部分电话号码；目前调查未发现支付卡信息、出生日期、交易记录或密码被访问。企业表示服务未中断，正在通知受影响者。",
+      "uncertainty": "企业调查仍在进行；未确认与其他澳大利亚企业网络事件存在关联。",
+      "verification": "B",
+      "immediate_score": 76,
+      "longitudinal_score": 76,
+      "display_level": "A",
+      "sources": [
+        {
+          "name": "澳大利亚SBS",
+          "url": "https://www.sbs.com.au/news/article/bunnings-hit-by-cyber-attack-with-70-000-customer-and-supplier-details-accessed/5fs3sa7bq"
+        }
+      ],
+      "evidence_notes": "RNZ访问失败，核读SBS正文及企业声明确认12月9日发现、10日公告；记录数包括供应商，不能写作7万客户。",
+      "editorial_review": {
+        "value_rationale": "RNZ访问失败，核读SBS正文及企业声明确认12月9日发现、10日公告；记录数包括供应商，不能写作7万客户。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "corporate_announcement",
+        "attribution": "澳大利亚SBS",
+        "source_checks": [
+          {
+            "url": "https://www.sbs.com.au/news/article/bunnings-hit-by-cyber-attack-with-70-000-customer-and-supplier-details-accessed/5fs3sa7bq",
+            "read_at": "2026-12-10T20:49:01.179Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "Wesfarmers市场公告，经SBS及AAP报道",
+            "source_kind": "news_media"
+          }
+        ]
+      },
+      "candidate_ids": [
+        "lead:2cc9e5b04527ec9d2a1446c7",
+        "f46f96a608255e1e7849378f6807ed33dd9c102f1934278123386a4b70e926be"
+      ],
+      "lead_versions": [
+        "d6040c11b54e79ad8f85ef89bb3bba901bbb8d2f2b96053e8383702128795d0c"
+      ]
+    }
+  ]
+}

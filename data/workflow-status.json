@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T12:54:27+00:00",
+  "generated_at": "2026-12-10T12:56:04+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 28,
-      "pending": 5437,
-      "processed": 111,
-      "recheck_due": 57,
+      "held": 29,
+      "pending": 5436,
+      "processed": 118,
+      "recheck_due": 50,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-10T12:54:27+00:00",
+    "generated_at": "2026-12-10T12:56:04+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 29,
-      "due": 27,
-      "closed": 69
+      "open": 30,
+      "due": 26,
+      "closed": 70
     },
     "due_items": [
       {
@@ -41,28 +41,6 @@
         "lead_versions": [],
         "candidate_ids": [
           "20261204-png-bougainville-vote-current-conflict"
-        ],
-        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:0dc1332ee55d1ef036cab20f",
-        "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-        "reason": "Al Jazeera具体报道访问失败；既有苏丹90天停火倡议已入库，但无法确定本条是否包含其他新增事实。",
-        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
-        "retry_at": "2026-12-10T08:58:38+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
-          }
-        ],
-        "lead_versions": [
-          "196fad2a907835a2b1a0cb6ff88ac4da5df2374560f86570bbba1d907806cc7e"
-        ],
-        "candidate_ids": [
-          "lead:0dc1332ee55d1ef036cab20f",
-          "9cfc7360f268160a5a1a1ea1d850894fa96fcc90785bacbe90bbf04e946fe1e7"
         ],
         "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
@@ -305,25 +283,54 @@
         ],
         "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:b855dcc718e52a896597a609",
+        "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+        "reason": "实际核读12月1日路透具体报道，其中同时提到多起不同沉船，仍未取得联合国12月简报具体原稿以判定候选对应哪次事故；不合并不同事故。",
+        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
+        "retry_at": "2026-12-10T08:58:38+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
+          },
+          {
+            "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/"
+          },
+          {
+            "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
+          }
+        ],
+        "lead_versions": [
+          "dfa15f34ff2f116c514117046da445f36db051c0e6e14cb8e025da921b9bd638"
+        ],
+        "candidate_ids": [
+          "lead:b855dcc718e52a896597a609",
+          "12b63197311348b1063d6366e82c72d649619b4ebb6385372178a04061655ed1"
+        ],
+        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 15
+    "remaining_due": 14
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-2050-evening-a-125407491.json",
-    "reviewed_at": "2026-12-10T12:54:07.491Z",
+    "audit_file": "data/editorial-runs/20261210-2050-evening-b-125544030.json",
+    "reviewed_at": "2026-12-10T12:55:44.030Z",
     "stored_event_ids": [
-      "20261208-saudi-jazan-coalition-response-statement"
+      "20261206-lg-energy-solution-cyber-disruption",
+      "20261210-australia-whyalla-steelworks-preferred-bidder"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:2aca1f131da06905ae5fd828",
-        "reason": "原Daily Star具体URL实际打开失败，未读正文；不能确认是否只是地方案件。"
+        "lead_id": "lead:d5c0d6d00f77f36a19158f50",
+        "reason": "AP具体链接打开失败，替代检索找到不同拨款报道但日期、法案及撤军条件尚未核准，不以摘要确认表决。"
       },
       {
-        "lead_id": "lead:339a1ab7272c1e47612afc81",
-        "reason": "原LB.ua具体URL实际打开失败，未读正文，无法核准市政交通方案争议范围。"
+        "lead_id": "lead:3a895e1c149f946e029c86bf",
+        "reason": "半岛电视台12月9日滚动直播具体URL不可访问，无法确认是否含区别于既有制裁及大厦事件的新增节点。"
       }
     ],
     "rejected_count": 6
@@ -337,7 +344,7 @@
         "recent_new_events": 9,
         "older_backfills": 2,
         "earlier_event_dates": 11,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -381,8 +388,8 @@
         "target_gap": 4
       },
       "大洋洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
         "earlier_event_dates": 6,
         "updated_events": 2,
@@ -390,7 +397,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       }
     },
     "unknown_first_publication_count": 113,

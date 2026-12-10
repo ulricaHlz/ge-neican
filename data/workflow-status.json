@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:54:59+00:00",
+  "generated_at": "2026-12-10T04:55:10+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,18 +8,18 @@
   "queue": {
     "counts": {
       "held": 12,
-      "pending": 5478,
-      "processed": 108,
-      "recheck_due": 34,
+      "pending": 5468,
+      "processed": 93,
+      "recheck_due": 59,
       "update_candidate": 43
     },
-    "generated_at": "2026-12-10T02:54:59+00:00",
+    "generated_at": "2026-12-10T04:55:10+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 13,
-      "due": 7,
+      "due": 13,
       "closed": 67
     },
     "due_items": [
@@ -201,42 +201,154 @@
         ],
         "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      }
-    ],
-    "remaining_due": 0
-  },
-  "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-0850-editor-c-005411.json",
-    "reviewed_at": "2026-12-10T00:54:11.925Z",
-    "stored_event_ids": [
-      "20261207-fiji-eu-third-partnership-dialogue",
-      "20261208-ukraine-two-cities-electricity-outages",
-      "20261209-israel-eisenkot-coalition-agreement"
-    ],
-    "approved_not_stored": [],
-    "held": [
+      },
+      {
+        "lead_id": "lead:f4dfd9d83881996c939d6454",
+        "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
+        "reason": "LB.ua具体正文打开失败（网页接口URL不可访问），仅标题不足以判断，尚未获得替代具体原文。",
+        "last_reviewed_at": "2026-12-09T22:55:05.952Z",
+        "retry_at": "2026-12-10T03:00:00+00:00",
+        "due": true,
+        "sources": [
+          "https://en.lb.ua/news/2026/12/07/53288_destroy_shaheds_before_launch.html"
+        ],
+        "lead_versions": [
+          "f4a916e096da8020e73ad7bf0981b02b0eeb405cf54f9e084c7631b09b00b14e"
+        ],
+        "candidate_ids": [
+          "lead:f4dfd9d83881996c939d6454",
+          "0d9f286a86241b9379d8a86c8372527fe2563e0c430c78a442ac32008e7b8a55"
+        ],
+        "audit_file": "data/editorial-runs/20261210-0650-morning-b-225650.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
       {
         "lead_id": "lead:35f6aad205fbfd21b6952f26",
-        "reason": "本轮再次打开新华财经具体原文失败；找到12月9日SatoABC、群益期货、汇通财经及钜亨网的相近转述，未获得登记可靠媒体或金融时报活动原文对应讲话，路透调查为经济学家预测并非拉加德讲话，不能替代。保留原候选待进一步溯源。"
+        "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+        "reason": "本轮再次打开新华财经具体原文失败；找到12月9日SatoABC、群益期货、汇通财经及钜亨网的相近转述，未获得登记可靠媒体或金融时报活动原文对应讲话，路透调查为经济学家预测并非拉加德讲话，不能替代。保留原候选待进一步溯源。",
+        "last_reviewed_at": "2026-12-10T00:54:11.925Z",
+        "retry_at": "2026-12-10T12:50:00+08:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
+          },
+          {
+            "url": "https://www.satoabc.com/zh/flash-news/-5420768771914544"
+          },
+          {
+            "url": "https://news.cnyes.com/news/id/6686377"
+          }
+        ],
+        "lead_versions": [
+          "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
+        ],
+        "candidate_ids": [
+          "lead:35f6aad205fbfd21b6952f26",
+          "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
+        ],
+        "audit_file": "data/editorial-runs/20261210-0850-editor-c-005411.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
+        "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
+        "reason": "已核读PUNCH军方声明及TheCable、Guardian Nigeria同源报道；三个域名均未在当前可靠媒体列表，未取得已登记来源的具体原文。战果未经独立核实，需换源或实查登记后再审。",
+        "last_reviewed_at": "2026-12-10T00:50:46.665Z",
+        "retry_at": "2026-12-10T04:50:46+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "punchng.com",
+            "url": "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
+          }
+        ],
+        "lead_versions": [
+          "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
+        ],
+        "candidate_ids": [
+          "lead:c4f8be7dfb9bc66e5a8a8eed",
+          "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
+        ],
+        "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:c83896c1183bd9cca90e7f2e",
+        "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
+        "reason": "原LB.ua具体URL无法打开，检索未取得可核读替代正文；题名仅提示文化活动，不能假称已核读并排除。",
+        "last_reviewed_at": "2026-12-10T00:50:46.665Z",
+        "retry_at": "2026-12-10T04:50:46+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "en.lb.ua",
+            "url": "https://en.lb.ua/news/2026/12/08/53434_iryna_shuvalova_gives_lecture.html"
+          }
+        ],
+        "lead_versions": [
+          "2c3b19d76ad9717a30290e7579d5e06163ebf3e0e75184266668e497dda123bc"
+        ],
+        "candidate_ids": [
+          "lead:c83896c1183bd9cca90e7f2e",
+          "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920"
+        ],
+        "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:dbe1dd718fdb079f5339dceb",
+        "title": "U.S. Treasury Sanctions Russian-Led Network Linked To Iranian Oil Sales",
+        "reason": "Maritime Executive具体链接访问失败；既有12月8日美国财政部制裁运输网络已入库，不能仅凭本候选标题判定报道是否还有其他新网络或主体。",
+        "last_reviewed_at": "2026-12-10T00:50:46.665Z",
+        "retry_at": "2026-12-10T04:50:46+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "news.maritime-executive.com",
+            "url": "https://news.maritime-executive.com/article/u-s-treasury-sanctions-russian-led-network-linked-to-iranian-oil-sales"
+          }
+        ],
+        "lead_versions": [
+          "faf67f2cba7f58aa5541345954ecf0b706c1f7da664c5f28a1b8f98a7eaf1541"
+        ],
+        "candidate_ids": [
+          "lead:dbe1dd718fdb079f5339dceb",
+          "defd2057d1f99cf74fc4204c90c351cc73d1ed3db80e55db86d77f606e5cd3fd"
+        ],
+        "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "rejected_count": 0
+    "remaining_due": 1
+  },
+  "latest_editorial": {
+    "audit_file": "data/editorial-runs/20261210-1250-increment-b-045446.json",
+    "reviewed_at": "2026-12-10T04:54:46.327Z",
+    "stored_event_ids": [
+      "20261208-somalia-igad-baidoa-ceasefire-appeal",
+      "20261208-woolworths-second-cyber-incident",
+      "20261209-samoa-adb-grid-support"
+    ],
+    "approved_not_stored": [],
+    "held": [],
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-10",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 6,
         "older_backfills": 1,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "欧洲": {
         "new_publications": 6,
@@ -263,28 +375,28 @@
         "target_gap": 5
       },
       "非洲": {
-        "new_publications": 6,
-        "recent_new_events": 4,
+        "new_publications": 7,
+        "recent_new_events": 5,
         "older_backfills": 2,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
-        "updated_events": 1,
+        "earlier_event_dates": 5,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       }
     },
     "unknown_first_publication_count": 113,
@@ -308,20 +420,22 @@
     "美以伊战区": {
       "event_ids": [
         "20261208-iran-iraq-fm-visit",
+        "20261209-gaza-un-rights-chief-ceasefire-assessment",
         "20261209-hormuz-iran-tanker-fire-statements"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "胡塞沙特战区": {
       "event_ids": [
         "20261208-gaza-ceasefire-medical-reports",
+        "20261209-gaza-un-rights-chief-ceasefire-assessment",
         "20261209-riyadh-kingdom-tower-damage"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     }
   },
   "audio": {

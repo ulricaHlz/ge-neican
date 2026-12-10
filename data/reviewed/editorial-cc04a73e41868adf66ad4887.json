@@ -1,0 +1,107 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-10T04:54:46.327Z",
+  "items": [
+    {
+      "event_id": "20261208-woolworths-second-cyber-incident",
+      "time": "2026-12-08",
+      "region": "大洋洲",
+      "category": "经济",
+      "title": "Woolworths网络攻击后转向人工供应链流程，线上服务恢复仍无时间表",
+      "facts": "据澳大利亚广播公司12月9日报道，Woolworths集团在8日发现进一步潜在未经授权活动后隔离系统，澳新线上购物及会员服务继续受影响，线上订单退款，实体店仍营业。9日网络安全部长伯克召集Woolworths、Coles、Aldi、Metcash及联邦和州有关机构举行紧急协调会议。此前集团披露约1400万客户的资料遭访问。 澳大利亚广播公司12月10日报道，集团内部通知要求员工取消或不再承接部分线上订单，并对部分库存改用纸笔核查；首席执行官表示公司转向人工流程维持供应链运营，暂未给出线上服务恢复时间。ABC亦核读了此前公司披露的网络安全测试及团队调整资料。",
+      "verification": "B",
+      "verification_status": "attributed_report",
+      "immediate_score": 83,
+      "longitudinal_score": 80,
+      "display_level": "A",
+      "sources": [
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+        },
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
+        },
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044"
+        }
+      ],
+      "discovery_channel": "增量队列复核",
+      "primary_source": {
+        "name": "澳大利亚广播公司",
+        "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+      },
+      "original_publisher": "澳大利亚广播公司",
+      "source_type": "公共媒体",
+      "editorial_review": {
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "据澳大利亚广播公司",
+        "value_rationale": "披露人工库存和供应链应急流程以及持续取消订单，属于运营影响实质变化。",
+        "material_uncertainty": false,
+        "source_checks": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC政治记者现场报道",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
+            "read_at": "2026-12-09T08:49:54.513Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC科技记者报道",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044",
+            "read_at": "2026-12-10T04:54:46.327Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC记者Cam Wilson报道、内部通知与首席执行官发言",
+            "source_kind": "news_media"
+          }
+        ]
+      },
+      "uncertainty": "两次事件是否属于同一次入侵、攻击者及是否使用AI仍未确认；不将线上停运写成全国食品短缺。",
+      "impact": "数字服务中断已影响零售交易及内部运营，政府开始跨部门协调。",
+      "entities": [
+        "澳大利亚",
+        "新西兰",
+        "Woolworths"
+      ],
+      "published_at": "2026-12-09T00:47:40+00:00",
+      "updates": [
+        {
+          "at": "2026-12-09T00:47:24.137Z",
+          "kind": "new_record",
+          "note": "来源及关键事实经编辑审核后入库。"
+        },
+        {
+          "at": "2026-12-09T08:49:54.513Z",
+          "kind": "substantive_update",
+          "note": "来源及关键事实经编辑审核后入库。"
+        }
+      ],
+      "topic_ids": [
+        "critical-infrastructure-cybersecurity"
+      ],
+      "independently_verified": false,
+      "evidence_notes": "保留原9日实际来源及审核时点；本轮实际核读ABC 10日具体报道的内部通知及首席执行官发言。团队调整与攻击之间没有已证实的因果关系。",
+      "candidate_ids": [
+        "lead:75ca110d0f5e0560a8663c95",
+        "a93aa3ecde3298c5ce601b7360e998cc9822bbb91367361bd24525333ea03a8d"
+      ],
+      "lead_versions": [
+        "f4ba32f0211a572b67ff7415c1c42a2d814567d96399efe2ade679d45a7be06f"
+      ]
+    }
+  ]
+}

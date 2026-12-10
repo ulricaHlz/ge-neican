@@ -1,0 +1,46 @@
+{
+  "run_id": "20261210-1250-increment-a-045150",
+  "input_file": "20261210-1250-increment-a-045150.json",
+  "input_hash": "f46265073728f4f6261afaf2dd7b0c15b35327f5c9ae4c6093fbc439e9801402",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-10T04:51:50.513Z",
+  "processed_at": "2026-12-10T04:55:08+00:00",
+  "coverage_notes": "本轮首批：实际核读PINA、阿纳多卢和美联储原文，提交2个新事件（大洋洲、亚洲）及1项重复输入；待程序计数。初始台账亚洲5、欧洲6、美洲5、非洲4（含已知重复）、大洋洲3，三个战区4/2/2；中转12:30尚无新回执，音频最近12月9日19:46北京时间。继续复查非洲、大洋洲及战区和轮换旧待办。",
+  "decisions": [
+    {
+      "lead_id": "lead:34f88b90b50c94f63ae8ed30",
+      "title": "Federal Reserve issues FOMC statement",
+      "reason": "重复输入：12月9日美联储原文已核读，与原公开事件20261209-us-fed-december-rate-hike的25基点、4%—4.25%、12:0一致，无新的决定或更正。",
+      "related_event_id": "20261209-us-fed-december-rate-hike",
+      "sources": [
+        {
+          "name": "美联储",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        }
+      ],
+      "candidate_ids": [
+        "lead:34f88b90b50c94f63ae8ed30",
+        "8855bc9babf29b29ce20c7e5e0f1e1142ec6d5921773bb1a23cccfa6b6b0a864"
+      ],
+      "lead_versions": [
+        "109867cb7bdef1388f931914377b620e80b78776dd0eb7bb5bde3190d5982249"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261209-solomon-anti-corruption-asset-recovery",
+      "title": "太平洋岛国新闻协会：所罗门群岛拟加强反腐资产追缴与反洗钱制度",
+      "decision": "approved",
+      "reason": "全国反腐与金融监管制度改革，有持续政策价值。",
+      "approval_file": "editorial-54eb4a36d5f35e4c449921ef.json"
+    },
+    {
+      "lead_id": "20261209-gaza-un-rights-chief-ceasefire-assessment",
+      "title": "阿纳多卢通讯社：联合国人权事务高级专员质疑加沙停火执行情况",
+      "decision": "approved",
+      "reason": "联合国人权机构对停火执行作出新评估，涉及人道准入和国际部队责任。",
+      "approval_file": "editorial-375872f391b651bf2b6bbc86.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T20:52:23+00:00",
+  "generated_at": "2026-12-10T22:55:41+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 38,
-      "pending": 6115,
-      "processed": 135,
-      "recheck_due": 50,
-      "update_candidate": 42
+      "held": 44,
+      "pending": 6108,
+      "processed": 137,
+      "recheck_due": 51,
+      "update_candidate": 40
     },
-    "generated_at": "2026-12-10T20:52:23+00:00",
+    "generated_at": "2026-12-10T22:55:41+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 39,
-      "due": 22,
+      "open": 45,
+      "due": 27,
       "closed": 74
     },
     "due_items": [
@@ -307,26 +307,42 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 10
+    "remaining_due": 15
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-0450-increment-c-205203.json",
-    "reviewed_at": "2026-12-10T20:52:03.331Z",
+    "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
+    "reviewed_at": "2026-12-10T22:55:18.869Z",
     "stored_event_ids": [
-      "20261207-lebanon-hezbollah-judicial-protests"
+      "20261208-nyc-subway-security-expansion"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:dddf84f43ed2159efcdcc405",
-        "reason": "重读Dawn具体12月9日立案全文；警方称尚未逮捕，Dawn仍未登记，未找到已登记原文支持立案增量。"
+        "lead_id": "lead:1996f1d39813b5eade7cf3e8",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
       },
       {
-        "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
-        "reason": "重读Dawn并打开Radio Pakistan 12月9日原文，两者均转述俾路支省当局说法，巴阿各执一词；两域名未登记于当前证据政策，保留原文及归属，不认定任何战果。"
+        "lead_id": "lead:19a0343eb288a771f81105db",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
+      },
+      {
+        "lead_id": "lead:19b141b3725cf52ef08ad8a7",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
+      },
+      {
+        "lead_id": "lead:19d4a4b701dd0c409f30131e",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
+      },
+      {
+        "lead_id": "lead:19e026c7ea3624353f3a0e40",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
+      },
+      {
+        "lead_id": "lead:1a469b3d890e1ddb2e092230",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-11",
@@ -357,16 +373,16 @@
         "target_gap": 6
       },
       "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "非洲": {
         "new_publications": 1,

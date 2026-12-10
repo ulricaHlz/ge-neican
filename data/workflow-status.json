@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:55:41+00:00",
+  "generated_at": "2026-12-10T22:57:13+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,12 +8,12 @@
   "queue": {
     "counts": {
       "held": 44,
-      "pending": 6108,
-      "processed": 137,
+      "pending": 6100,
+      "processed": 145,
       "recheck_due": 51,
       "update_candidate": 40
     },
-    "generated_at": "2026-12-10T22:55:41+00:00",
+    "generated_at": "2026-12-10T22:57:13+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -310,55 +310,37 @@
     "remaining_due": 15
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
-    "reviewed_at": "2026-12-10T22:55:18.869Z",
+    "audit_file": "data/editorial-runs/20261211-0650-morning-b-225653165.json",
+    "reviewed_at": "2026-12-10T22:56:53.165Z",
     "stored_event_ids": [
-      "20261208-nyc-subway-security-expansion"
+      "20261208-fiji-electricity-fuel-surcharge-subsidy",
+      "20261210-canada-foreign-intelligence-service-plan",
+      "20261210-china-france-hormuz-diplomacy",
+      "20261210-lebanon-israel-us-mediated-military-talks",
+      "20261210-rok-us-ncg-readout",
+      "20261210-south-sudan-ipc-hunger-projection",
+      "20261210-us-china-truce-extension-remarks",
+      "20261210-us-november-cpi"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:1996f1d39813b5eade7cf3e8",
-        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
-      },
-      {
-        "lead_id": "lead:19a0343eb288a771f81105db",
-        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
-      },
-      {
-        "lead_id": "lead:19b141b3725cf52ef08ad8a7",
-        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
-      },
-      {
-        "lead_id": "lead:19d4a4b701dd0c409f30131e",
-        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
-      },
-      {
-        "lead_id": "lead:19e026c7ea3624353f3a0e40",
-        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
-      },
-      {
-        "lead_id": "lead:1a469b3d890e1ddb2e092230",
-        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。"
-      }
-    ],
-    "rejected_count": 6
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-11",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 4,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "欧洲": {
         "new_publications": 4,
@@ -373,6 +355,18 @@
         "target_gap": 6
       },
       "美洲": {
+        "new_publications": 4,
+        "recent_new_events": 4,
+        "older_backfills": 0,
+        "earlier_event_dates": 4,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 1,
+        "target_gap": 6
+      },
+      "非洲": {
         "new_publications": 2,
         "recent_new_events": 2,
         "older_backfills": 0,
@@ -384,29 +378,17 @@
         "minimum_gap": 3,
         "target_gap": 8
       },
-      "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
-        "older_backfills": 0,
-        "earlier_event_dates": 1,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
-      },
       "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       }
     },
     "unknown_first_publication_count": 113,
@@ -419,21 +401,24 @@
     "俄乌战区": {
       "event_ids": [
         "20261210-bulgaria-russia-sanctions-nuclear-exemptions",
+        "20261210-china-france-hormuz-diplomacy",
         "20261210-france-ukraine-air-defence-coalition-meeting",
         "20261210-ukraine-kaliningrad-intelligence-warning"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     },
     "美以伊战区": {
       "event_ids": [
         "20261209-eu-iran-retail-cyber-sanctions-agreement",
-        "20261209-israel-eisenkot-coalition-agreement"
+        "20261209-israel-eisenkot-coalition-agreement",
+        "20261210-china-france-hormuz-diplomacy",
+        "20261210-lebanon-israel-us-mediated-military-talks"
       ],
-      "distinct_events": 2,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 1
     },
     "胡塞沙特战区": {
       "event_ids": [],

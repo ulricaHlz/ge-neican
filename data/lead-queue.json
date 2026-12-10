@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:53:35+00:00",
+  "generated_at": "2026-12-10T16:54:36+00:00",
   "counts": {
     "held": 30,
     "pending": 5429,
-    "processed": 121,
-    "recheck_due": 53,
+    "processed": 122,
+    "recheck_due": 52,
     "update_candidate": 42
   },
   "entries": [
@@ -188,45 +188,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-09T11:36:52+00:00",
       "first_seen_at": "2026-12-09T11:36:52+00:00"
-    },
-    {
-      "lead_id": "lead:3e1cc9d548077e5756b23b3f",
-      "title": "Cyber attack behind NAB online banking outage, with services restored",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "07bb2d6f189cd8a81029fb3ec09cb970931745aa7b28b430cd3df5cdca7f81af"
-      ],
-      "observations": [
-        {
-          "input_id": "19f8ee619c408767ff094e2cce603f2d6df133239b12440f1573de9bf5b46a46",
-          "version": "07bb2d6f189cd8a81029fb3ec09cb970931745aa7b28b430cd3df5cdca7f81af",
-          "title": "Cyber attack behind NAB online banking outage, with services restored",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "19f8ee619c408767ff094e2cce603f2d6df133239b12440f1573de9bf5b46a46"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-10T12:49:06.110000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
       "lead_id": "lead:a2446d6d49261c43536f0ce1",
@@ -217018,6 +216979,47 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
+      "lead_id": "lead:3e1cc9d548077e5756b23b3f",
+      "title": "Cyber attack behind NAB online banking outage, with services restored",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "07bb2d6f189cd8a81029fb3ec09cb970931745aa7b28b430cd3df5cdca7f81af"
+      ],
+      "observations": [
+        {
+          "input_id": "19f8ee619c408767ff094e2cce603f2d6df133239b12440f1573de9bf5b46a46",
+          "version": "07bb2d6f189cd8a81029fb3ec09cb970931745aa7b28b430cd3df5cdca7f81af",
+          "title": "Cyber attack behind NAB online banking outage, with services restored",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "19f8ee619c408767ff094e2cce603f2d6df133239b12440f1573de9bf5b46a46"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-11T16:54:14.052000+00:00",
+      "related_event_ids": [
+        "20261209-au-nab-cyber-disruption"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
       "lead_id": "lead:457e1fbbdbd7b01843cb25f4",
       "title": "Türkiye denies claims its fighter jets carried out airstrikes in Somalia’s Baidoa",
       "urls": [
@@ -217450,9 +217452,7 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-11T08:54:06.695000+00:00",
-      "related_event_ids": [
-        "20261209-kr-chief-justice-impeachment-motion"
-      ],
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",

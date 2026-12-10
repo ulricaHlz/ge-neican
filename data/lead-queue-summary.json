@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:53:35+00:00",
+  "generated_at": "2026-12-10T16:54:36+00:00",
   "counts": {
     "held": 30,
     "pending": 5429,
-    "processed": 121,
-    "recheck_due": 53,
+    "processed": 122,
+    "recheck_due": 52,
     "update_candidate": 42
   },
   "items": [
@@ -188,45 +188,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-09T11:36:52+00:00",
       "first_seen_at": "2026-12-09T11:36:52+00:00"
-    },
-    {
-      "lead_id": "lead:3e1cc9d548077e5756b23b3f",
-      "title": "Cyber attack behind NAB online banking outage, with services restored",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "07bb2d6f189cd8a81029fb3ec09cb970931745aa7b28b430cd3df5cdca7f81af"
-      ],
-      "observations": [
-        {
-          "input_id": "19f8ee619c408767ff094e2cce603f2d6df133239b12440f1573de9bf5b46a46",
-          "version": "07bb2d6f189cd8a81029fb3ec09cb970931745aa7b28b430cd3df5cdca7f81af",
-          "title": "Cyber attack behind NAB online banking outage, with services restored",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "19f8ee619c408767ff094e2cce603f2d6df133239b12440f1573de9bf5b46a46"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-10T12:49:06.110000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
       "lead_id": "lead:a2446d6d49261c43536f0ce1",
@@ -603,10 +564,74 @@
       "first_seen_at": "2026-12-08T12:18:15.266000+00:00"
     },
     {
-      "lead_id": "lead:070d81164f2739eb19ec9b54",
-      "title": "From Discarded Coconut Water to Mogu Mogu: Turning Agricultural Waste into Global Value",
+      "lead_id": "lead:65ac2bc9a7fd1401bcd68d93",
+      "title": "03｜中国前11个月贸易顺差达到1.16万亿美元",
       "urls": [
-        "https://en.antaranews.com/news/448943/from-discarded-coconut-water-to-mogu-mogu-turning-agricultural-waste-into-global-value"
+        "https://economy.caixin.com/2026-01-14/102403577.html",
+        "https://finance.people.com.cn/n1/2026/1208/c1004-40847709.html",
+        "https://money.udn.com/money/story/5603/9926993",
+        "https://news.cnyes.com/news/id/6684130",
+        "https://www.cnfin.com/hg-lb/detail/20261208/4506006_1.html"
+      ],
+      "reported_claim": "## 03｜中国前11个月贸易顺差达到1.16万亿美元\n\n中国｜经济｜12月8日｜已发快讯\n\n海关总署公布，前11个月货物贸易进出口总额达到49.8万亿元人民币，同比增长20.8%；美元计价累计贸易顺差达到约1.16万亿美元。\n\n集成电路出口金额同比增长112.1%，数量则增长约3.1%。这一差异表明价格及产品结构变化值得重点研究，不能直接将金额增长等同于先进芯片产量增长。\n\n来源：中央社、中国海关统计及url新华社相关报道https://finance.people.com.cn/n1/2026/1208/c1004-40847709.html。citeturn697875search6\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "40c0485c33232eae6fe1245e23e4b2c0d50f4362545553ceaae3a5f49ce125c8",
+        "cff146d926eab3ca3dc0c2efc49db16868bda6ecceb5a8e6cf39572de3acf9ea",
+        "f263f9d88aeaad24f3069f76ff47104e11eea16d0bbbcfbe352f47fd0722a34a"
+      ],
+      "observations": [
+        {
+          "input_id": "528558152c17729f46afd5bfeaadaa8c9066632f3c556b65b247e1658b0c78eb",
+          "version": "40c0485c33232eae6fe1245e23e4b2c0d50f4362545553ceaae3a5f49ce125c8",
+          "title": "前11个月我国货物贸易进出口增长20.8%",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:b46f477871d3f5a5",
+          "version": "cff146d926eab3ca3dc0c2efc49db16868bda6ecceb5a8e6cf39572de3acf9ea",
+          "title": "03｜中国前11个月贸易顺差达到1.16万亿美元",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e70b4119-46f0-44b9-a90d-5abdb9046cbc:53e6d73dc34d2ff6",
+          "version": "f263f9d88aeaad24f3069f76ff47104e11eea16d0bbbcfbe352f47fd0722a34a",
+          "title": "中国前11个月外贸数据与集成电路出口说法（待逐项核验）",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "528558152c17729f46afd5bfeaadaa8c9066632f3c556b65b247e1658b0c78eb",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:b46f477871d3f5a5",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e70b4119-46f0-44b9-a90d-5abdb9046cbc:53e6d73dc34d2ff6"
+      ],
+      "channels": [
+        "chat",
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261208-china-jan-nov-goods-trade"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T02:22:17.491862+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
+    },
+    {
+      "lead_id": "lead:39255513b079c630b019a215",
+      "title": "Harvested paddy set on fire in Mirsarai, police suspect previous enmity",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/harvested-paddy-set-fire-mirsarai-police-suspect-previous-enmity-4356741"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -614,19 +639,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "00fcf51ab2c5e2b63c5f619c0566fc810dd0c1c59ba682443399ada21e7b9f0f"
+        "20fa5e8d10b49f32f3bb350e526dc150e47bfad8a904d1473aeab6c100c20b37"
       ],
       "observations": [
         {
-          "input_id": "f2a31127a32656b382242a8f080c614fe3020f8c07c997f31bf19b6ef162db40",
-          "version": "00fcf51ab2c5e2b63c5f619c0566fc810dd0c1c59ba682443399ada21e7b9f0f",
-          "title": "From Discarded Coconut Water to Mogu Mogu: Turning Agricultural Waste into Global Value",
+          "input_id": "d5315fb3737d46ad1cd6a4f710571c036336e7c360d3af91ce0ed474bd04b62a",
+          "version": "20fa5e8d10b49f32f3bb350e526dc150e47bfad8a904d1473aeab6c100c20b37",
+          "title": "Harvested paddy set on fire in Mirsarai, police suspect previous enmity",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f2a31127a32656b382242a8f080c614fe3020f8c07c997f31bf19b6ef162db40"
+        "d5315fb3737d46ad1cd6a4f710571c036336e7c360d3af91ce0ed474bd04b62a"
       ],
       "channels": [
         "discovery"
@@ -642,10 +667,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:07303dd970e76546e65f0c64",
-      "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+      "lead_id": "lead:39f9d6ec81dba5905a31e2e5",
+      "title": "Moolenaar Op-ed: House Must Renew Select Committee to Confront Rising Threats from China",
       "urls": [
-        "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf"
+        "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-op-ed-house-must-renew-select-committee-to-confront-rising-threats-from-china"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -653,19 +678,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e7d302d4da4c03bb57805084b2fd97a52f238bde25db6a052011bb95c461bfbb"
+        "41e032736195c2e757ac4c0e83860ee93bdc15b1a291f024ec08ee8c59694eeb"
       ],
       "observations": [
         {
-          "input_id": "1df166b1122cc8c02f7b53119e923c0086c79f3cfdb7ebc256e81901a2a5979e",
-          "version": "e7d302d4da4c03bb57805084b2fd97a52f238bde25db6a052011bb95c461bfbb",
-          "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+          "input_id": "3366468bf59ef29b82a5e06f0c0bfbceca47829494e7f9ec45271d6733db8a69",
+          "version": "41e032736195c2e757ac4c0e83860ee93bdc15b1a291f024ec08ee8c59694eeb",
+          "title": "Moolenaar Op-ed: House Must Renew Select Committee to Confront Rising Threats from China",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1df166b1122cc8c02f7b53119e923c0086c79f3cfdb7ebc256e81901a2a5979e"
+        "3366468bf59ef29b82a5e06f0c0bfbceca47829494e7f9ec45271d6733db8a69"
       ],
       "channels": [
         "discovery"
@@ -681,10 +706,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:0780d2788c32e74a0041b9cb",
-      "title": "\"Nuestros pequeños gestos pueden influir en la vida de los demás y llevarla en una dirección completamente distinta\"",
+      "lead_id": "lead:39fc6cf2b3889960c1b93f82",
+      "title": "Eisenkot’s coalition deals revealed: who gets what in Israel’s incoming government?",
       "urls": [
-        "https://www.bbc.com/mundo/articles/c5j9mwpdwmzzo?at_medium=RSS&at_campaign=rss"
+        "https://www.ynetnews.com/article/rjzmwldlml"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -692,19 +717,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8c4eb5582689803c89a287f1b78ca955c7913f91806bea1c3a0ab1c1d1d32e66"
+        "13b4a98f4cdef3efe28a9d8102bb248cd29efa3ae8c06abc08944b056e655adf"
       ],
       "observations": [
         {
-          "input_id": "97aac1e8a1946b3b29fe72d9441ad2fe50c74671b752976d202e636d1ba5616e",
-          "version": "8c4eb5582689803c89a287f1b78ca955c7913f91806bea1c3a0ab1c1d1d32e66",
-          "title": "\"Nuestros pequeños gestos pueden influir en la vida de los demás y llevarla en una dirección completamente distinta\"",
+          "input_id": "6392878641901f5397e261cd792b3e022ee3b59da30a53c5e707aa87b3ffd952",
+          "version": "13b4a98f4cdef3efe28a9d8102bb248cd29efa3ae8c06abc08944b056e655adf",
+          "title": "Eisenkot’s coalition deals revealed: who gets what in Israel’s incoming government?",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "97aac1e8a1946b3b29fe72d9441ad2fe50c74671b752976d202e636d1ba5616e"
+        "6392878641901f5397e261cd792b3e022ee3b59da30a53c5e707aa87b3ffd952"
       ],
       "channels": [
         "discovery"
@@ -720,10 +745,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:07860e9a8bd7177ebdb1206a",
-      "title": "Muere a los 101 años Ginette Kolinka, una de las últimas supervivientes del Holocausto",
+      "lead_id": "lead:3aa70dbf83a4ef69846e567c",
+      "title": "DIW erwartet weniger Wachstum für Deutschland",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-muere-101-anos-ginette-kolinka-ultimas-supervivientes-holocausto-20261209212412.html"
+        "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -731,19 +756,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "061a69bdac364d148245d0b61baf2c805f84a6d446de8d8a9dbff1d50bf0353d"
+        "54601a9a48e7bc7e0f2069194c29eddadc152f167ccfde932073e943aabfde87"
       ],
       "observations": [
         {
-          "input_id": "10bce3ffce6c976e1ed940224014de6b504116a3ee7781ff1d979ad1bcc4971e",
-          "version": "061a69bdac364d148245d0b61baf2c805f84a6d446de8d8a9dbff1d50bf0353d",
-          "title": "Muere a los 101 años Ginette Kolinka, una de las últimas supervivientes del Holocausto",
+          "input_id": "a5862e24573110cd3c2e83fe62736a543af265153cf919a0a0e66925f94e658f",
+          "version": "54601a9a48e7bc7e0f2069194c29eddadc152f167ccfde932073e943aabfde87",
+          "title": "DIW erwartet weniger Wachstum für Deutschland",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "10bce3ffce6c976e1ed940224014de6b504116a3ee7781ff1d979ad1bcc4971e"
+        "a5862e24573110cd3c2e83fe62736a543af265153cf919a0a0e66925f94e658f"
       ],
       "channels": [
         "discovery"
@@ -759,10 +784,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:07a9fbc1d410442319fb01f0",
-      "title": "TNI chief urges unity for peaceful Christmas in Papua",
+      "lead_id": "lead:3ac2871ff0708c561b694f58",
+      "title": "Maritime stakeholders urged to prioritise execution in 2027",
       "urls": [
-        "https://en.antaranews.com/news/448931/tni-chief-urges-unity-for-peaceful-christmas-in-papua"
+        "https://punchng.com/maritime-stakeholders-urged-to-prioritise-execution-in-2027/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -770,19 +795,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "10c98598b3de4c9c8f75901c2b32fd668cfec2b388b8428f89ff3885c711fcba"
+        "0b95c68cd0ad73f1aea338b4fb5c576dca4b1646a200e9f16777f33aa393ca97"
       ],
       "observations": [
         {
-          "input_id": "c3ab568b6cf5421fb00cfff989ec152935ac1134ac03dd1b7df267a975cabdde",
-          "version": "10c98598b3de4c9c8f75901c2b32fd668cfec2b388b8428f89ff3885c711fcba",
-          "title": "TNI chief urges unity for peaceful Christmas in Papua",
+          "input_id": "bb3a2b84d559aeccb5a102fec810330aac04b37d5a40e203837e5b9b98efb426",
+          "version": "0b95c68cd0ad73f1aea338b4fb5c576dca4b1646a200e9f16777f33aa393ca97",
+          "title": "Maritime stakeholders urged to prioritise execution in 2027",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "c3ab568b6cf5421fb00cfff989ec152935ac1134ac03dd1b7df267a975cabdde"
+        "bb3a2b84d559aeccb5a102fec810330aac04b37d5a40e203837e5b9b98efb426"
       ],
       "channels": [
         "discovery"
@@ -798,10 +823,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:07d0aa2c2d63147ed4ac3818",
-      "title": "How to beat the heat when your body and mind are hot and bothered",
+      "lead_id": "lead:3b38723d898f9c17bb4a98a9",
+      "title": "Who are the foreign military contractors operating in eastern DRC?",
       "urls": [
-        "https://www.rnz.co.nz/life/wellbeing/it-s-too-hot-taking-care-of-your-mind-and-body-when-you-re-hot-and-bothered"
+        "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -809,19 +834,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "de11c1f5764ebea8bdff7ed1ae9af8724cb031ff41977060ffa3558da3b6bb7a"
+        "a063d09decf8ca448fe4012cad9d15f716b293ce5264a4a73bc548178906d005"
       ],
       "observations": [
         {
-          "input_id": "09eaf4ffdac9dd3b59edd49f83ddec53b0fae2b21d8664d8ee56920d223a2eed",
-          "version": "de11c1f5764ebea8bdff7ed1ae9af8724cb031ff41977060ffa3558da3b6bb7a",
-          "title": "How to beat the heat when your body and mind are hot and bothered",
+          "input_id": "06d223c58ec4c45e39e38ad06dbf5633b1446e658e11ea77a72b819caf694421",
+          "version": "a063d09decf8ca448fe4012cad9d15f716b293ce5264a4a73bc548178906d005",
+          "title": "Who are the foreign military contractors operating in eastern DRC?",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "09eaf4ffdac9dd3b59edd49f83ddec53b0fae2b21d8664d8ee56920d223a2eed"
+        "06d223c58ec4c45e39e38ad06dbf5633b1446e658e11ea77a72b819caf694421"
       ],
       "channels": [
         "discovery"
@@ -837,13 +862,12 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     }
   ],
-  "remaining_actionable": 5504,
+  "remaining_actionable": 5503,
   "priority_item_ids": [
     "lead:dd8624b57eb37a7a82048ce3",
     "lead:4d20d1dcaa5e66ceb488e367",
     "lead:9f926d1b4d6d79460470feef",
     "lead:d9a0bda6a9f0772a3008d96b",
-    "lead:3e1cc9d548077e5756b23b3f",
     "lead:a2446d6d49261c43536f0ce1",
     "lead:cc27b74dd5cc063938097779",
     "lead:b0056843bf99b0c0f019b3f8",
@@ -852,16 +876,17 @@
     "lead:5e7aef47f77ffe931ba95489",
     "lead:af348bc93146d9d2c5a8185b",
     "lead:029df16d12364adafac36214",
-    "lead:0eacd90771966f0feb34b0e6"
+    "lead:0eacd90771966f0feb34b0e6",
+    "lead:65ac2bc9a7fd1401bcd68d93"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:070d81164f2739eb19ec9b54",
-    "lead:07303dd970e76546e65f0c64",
-    "lead:0780d2788c32e74a0041b9cb",
-    "lead:07860e9a8bd7177ebdb1206a",
-    "lead:07a9fbc1d410442319fb01f0",
-    "lead:07d0aa2c2d63147ed4ac3818"
+    "lead:39255513b079c630b019a215",
+    "lead:39f9d6ec81dba5905a31e2e5",
+    "lead:39fc6cf2b3889960c1b93f82",
+    "lead:3aa70dbf83a4ef69846e567c",
+    "lead:3ac2871ff0708c561b694f58",
+    "lead:3b38723d898f9c17bb4a98a9"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124786

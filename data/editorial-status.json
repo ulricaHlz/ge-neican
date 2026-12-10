@@ -1,21 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T00:54:32+00:00",
+  "generated_at": "2026-12-10T02:54:59+00:00",
   "counts": {
     "open": 13,
-    "due": 0,
+    "due": 7,
     "closed": 67
   },
-  "due_items": [],
-  "remaining_due": 0,
-  "open_items": [
+  "due_items": [
     {
       "lead_id": "20261204-png-bougainville-vote-current-conflict",
       "title": "布干维尔议会表决结果及15年过渡安排",
       "reason": "重读总理议会声明明确声称达到89票门槛；同日总理府另一文稿搜索仍显示81反对、25赞成但直开失败。未取得议会正式记录，不能裁定原有冲突。",
       "last_reviewed_at": "2026-12-09T20:59:15.949Z",
       "retry_at": "2026-12-10T00:59:15+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
@@ -35,7 +33,7 @@
       "reason": "France24原文无法访问；Le Monde 12月7日报道有付费限制，仅能核对12月6日集会与基本背景，尚不足以评估实质竞选政策增量。",
       "last_reviewed_at": "2026-12-09T20:59:15.949Z",
       "retry_at": "2026-12-10T00:59:15+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris"
@@ -59,7 +57,7 @@
       "reason": "RNZ原文直开仍失败；1News 12月5日正文为地区高温、大雨预警及短期公路中断，没有证明候选所称雷击实况，暂不按新事件发布。",
       "last_reviewed_at": "2026-12-09T20:59:15.949Z",
       "retry_at": "2026-12-10T00:59:15+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "name": "核查链接",
@@ -86,7 +84,7 @@
       "reason": "Axios 12月7日正文现可读，报道犹他州废水检测及12月2日CDC趋势；但Axios未登记，且仍需全国监测原文支持新增价值，暂不按全国重大疫情发布。",
       "last_reviewed_at": "2026-12-09T20:59:15.949Z",
       "retry_at": "2026-12-10T00:59:15+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://ukhsa.blog.gov.uk/2026/10/08/should-we-be-worried-about-the-current-covid-19-variants-2/"
@@ -110,7 +108,7 @@
       "reason": "重新打开RFI失败，联合国苏丹11月22日声明全文只证实办公场所受损，没有指认埃塞俄比亚；未能核实核心指控。",
       "last_reviewed_at": "2026-12-09T20:59:15.949Z",
       "retry_at": "2026-12-10T00:59:15+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "name": "核查链接",
@@ -137,7 +135,7 @@
       "reason": "再次尝试联合国原始稿，直接打开失败；本轮另检索未取得能够解决既有事故范围与时间冲突的原始记录。",
       "last_reviewed_at": "2026-12-09T20:59:15.949Z",
       "retry_at": "2026-12-10T00:59:15+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
@@ -164,7 +162,189 @@
       "reason": "本轮已读WFP具体公告，日期为11月30日，不是12月7日新数据。12月7日EFSA在ReliefWeb索引可见但正文打开失败，不能将旧数据当新进展。",
       "last_reviewed_at": "2026-12-09T20:59:15.949Z",
       "retry_at": "2026-12-10T00:59:15+00:00",
-      "due": false,
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.wfp.org/news/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"
+        },
+        {
+          "url": "https://www.wfp.org/countries/yemen"
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
+        },
+        {
+          "url": "https://www.globalissues.org/news/2026/12/07/44788"
+        }
+      ],
+      "lead_versions": [
+        "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
+      ],
+      "candidate_ids": [
+        "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
+      ],
+      "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    }
+  ],
+  "remaining_due": 0,
+  "open_items": [
+    {
+      "lead_id": "20261204-png-bougainville-vote-current-conflict",
+      "title": "布干维尔议会表决结果及15年过渡安排",
+      "reason": "重读总理议会声明明确声称达到89票门槛；同日总理府另一文稿搜索仍显示81反对、25赞成但直开失败。未取得议会正式记录，不能裁定原有冲突。",
+      "last_reviewed_at": "2026-12-09T20:59:15.949Z",
+      "retry_at": "2026-12-10T00:59:15+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
+        },
+        {
+          "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
+        }
+      ],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:339fc0a3cbfe73841032a972",
+      "title": "First big rally for centre-left candidate Glucksmann in Paris",
+      "reason": "France24原文无法访问；Le Monde 12月7日报道有付费限制，仅能核对12月6日集会与基本背景，尚不足以评估实质竞选政策增量。",
+      "last_reviewed_at": "2026-12-09T20:59:15.949Z",
+      "retry_at": "2026-12-10T00:59:15+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris"
+        },
+        {
+          "url": "https://www.lemonde.fr/en/politics/article/2026/12/07/french-presidential-election-glucksmann-banks-left-in-bid-to-upset-le-pen-melenchon-duel_6797551_5.html"
+        }
+      ],
+      "lead_versions": [
+        "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f"
+      ],
+      "candidate_ids": [
+        "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a"
+      ],
+      "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:6d53d1313617ca3b4085cc2f",
+      "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
+      "reason": "RNZ原文直开仍失败；1News 12月5日正文为地区高温、大雨预警及短期公路中断，没有证明候选所称雷击实况，暂不按新事件发布。",
+      "last_reviewed_at": "2026-12-09T20:59:15.949Z",
+      "retry_at": "2026-12-10T00:59:15+00:00",
+      "due": true,
+      "sources": [
+        {
+          "name": "核查链接",
+          "url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
+        },
+        {
+          "name": "核查链接",
+          "url": "https://www.1news.co.nz/2026/12/05/temperatures-soar-for-some-parts-of-nz-as-rain-warnings-issued-for-others/"
+        }
+      ],
+      "lead_versions": [
+        "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
+      ],
+      "candidate_ids": [
+        "lead:6d53d1313617ca3b4085cc2f",
+        "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
+      ],
+      "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
+      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+      "reason": "Axios 12月7日正文现可读，报道犹他州废水检测及12月2日CDC趋势；但Axios未登记，且仍需全国监测原文支持新增价值，暂不按全国重大疫情发布。",
+      "last_reviewed_at": "2026-12-09T20:59:15.949Z",
+      "retry_at": "2026-12-10T00:59:15+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://ukhsa.blog.gov.uk/2026/10/08/should-we-be-worried-about-the-current-covid-19-variants-2/"
+        },
+        {
+          "url": "https://www.axios.com/local/salt-lake-city/2026/12/07/perijove-variant-utah-covid-19-cases-rising-flu-holidays"
+        }
+      ],
+      "lead_versions": [
+        "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
+      ],
+      "candidate_ids": [
+        "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
+      ],
+      "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:6e1437647a9d742e16e13cc1",
+      "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
+      "reason": "重新打开RFI失败，联合国苏丹11月22日声明全文只证实办公场所受损，没有指认埃塞俄比亚；未能核实核心指控。",
+      "last_reviewed_at": "2026-12-09T20:59:15.949Z",
+      "retry_at": "2026-12-10T00:59:15+00:00",
+      "due": true,
+      "sources": [
+        {
+          "name": "核查链接",
+          "url": "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
+        },
+        {
+          "name": "核查链接",
+          "url": "https://sudan.un.org/en/326492-statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-drone"
+        }
+      ],
+      "lead_versions": [
+        "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
+      ],
+      "candidate_ids": [
+        "lead:6e1437647a9d742e16e13cc1",
+        "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
+      ],
+      "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:b855dcc718e52a896597a609",
+      "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+      "reason": "再次尝试联合国原始稿，直接打开失败；本轮另检索未取得能够解决既有事故范围与时间冲突的原始记录。",
+      "last_reviewed_at": "2026-12-09T20:59:15.949Z",
+      "retry_at": "2026-12-10T00:59:15+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
+        },
+        {
+          "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/"
+        },
+        {
+          "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
+        }
+      ],
+      "lead_versions": [
+        "dfa15f34ff2f116c514117046da445f36db051c0e6e14cb8e025da921b9bd638"
+      ],
+      "candidate_ids": [
+        "12b63197311348b1063d6366e82c72d649619b4ebb6385372178a04061655ed1"
+      ],
+      "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:e6d7dc23431aac5c66668a16",
+      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+      "reason": "本轮已读WFP具体公告，日期为11月30日，不是12月7日新数据。12月7日EFSA在ReliefWeb索引可见但正文打开失败，不能将旧数据当新进展。",
+      "last_reviewed_at": "2026-12-09T20:59:15.949Z",
+      "retry_at": "2026-12-10T00:59:15+00:00",
+      "due": true,
       "sources": [
         {
           "url": "https://www.wfp.org/news/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"

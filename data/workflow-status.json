@@ -1,207 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T04:55:10+00:00",
+  "generated_at": "2026-12-10T04:58:53+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 12,
-      "pending": 5468,
-      "processed": 93,
+      "held": 20,
+      "pending": 5456,
+      "processed": 98,
       "recheck_due": 59,
-      "update_candidate": 43
+      "update_candidate": 42
     },
-    "generated_at": "2026-12-10T04:55:10+00:00",
+    "generated_at": "2026-12-10T04:58:53+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 13,
-      "due": 13,
+      "open": 21,
+      "due": 6,
       "closed": 67
     },
     "due_items": [
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "title": "布干维尔议会表决结果及15年过渡安排",
-        "reason": "重读总理议会声明明确声称达到89票门槛；同日总理府另一文稿搜索仍显示81反对、25赞成但直开失败。未取得议会正式记录，不能裁定原有冲突。",
-        "last_reviewed_at": "2026-12-09T20:59:15.949Z",
-        "retry_at": "2026-12-10T00:59:15+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
-          },
-          {
-            "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
-          }
-        ],
-        "lead_versions": [],
-        "candidate_ids": [],
-        "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:339fc0a3cbfe73841032a972",
-        "title": "First big rally for centre-left candidate Glucksmann in Paris",
-        "reason": "France24原文无法访问；Le Monde 12月7日报道有付费限制，仅能核对12月6日集会与基本背景，尚不足以评估实质竞选政策增量。",
-        "last_reviewed_at": "2026-12-09T20:59:15.949Z",
-        "retry_at": "2026-12-10T00:59:15+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris"
-          },
-          {
-            "url": "https://www.lemonde.fr/en/politics/article/2026/12/07/french-presidential-election-glucksmann-banks-left-in-bid-to-upset-le-pen-melenchon-duel_6797551_5.html"
-          }
-        ],
-        "lead_versions": [
-          "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f"
-        ],
-        "candidate_ids": [
-          "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:6d53d1313617ca3b4085cc2f",
-        "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
-        "reason": "RNZ原文直开仍失败；1News 12月5日正文为地区高温、大雨预警及短期公路中断，没有证明候选所称雷击实况，暂不按新事件发布。",
-        "last_reviewed_at": "2026-12-09T20:59:15.949Z",
-        "retry_at": "2026-12-10T00:59:15+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "核查链接",
-            "url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
-          },
-          {
-            "name": "核查链接",
-            "url": "https://www.1news.co.nz/2026/12/05/temperatures-soar-for-some-parts-of-nz-as-rain-warnings-issued-for-others/"
-          }
-        ],
-        "lead_versions": [
-          "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
-        ],
-        "candidate_ids": [
-          "lead:6d53d1313617ca3b4085cc2f",
-          "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
-        "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-        "reason": "Axios 12月7日正文现可读，报道犹他州废水检测及12月2日CDC趋势；但Axios未登记，且仍需全国监测原文支持新增价值，暂不按全国重大疫情发布。",
-        "last_reviewed_at": "2026-12-09T20:59:15.949Z",
-        "retry_at": "2026-12-10T00:59:15+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://ukhsa.blog.gov.uk/2026/10/08/should-we-be-worried-about-the-current-covid-19-variants-2/"
-          },
-          {
-            "url": "https://www.axios.com/local/salt-lake-city/2026/12/07/perijove-variant-utah-covid-19-cases-rising-flu-holidays"
-          }
-        ],
-        "lead_versions": [
-          "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
-        ],
-        "candidate_ids": [
-          "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:6e1437647a9d742e16e13cc1",
-        "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
-        "reason": "重新打开RFI失败，联合国苏丹11月22日声明全文只证实办公场所受损，没有指认埃塞俄比亚；未能核实核心指控。",
-        "last_reviewed_at": "2026-12-09T20:59:15.949Z",
-        "retry_at": "2026-12-10T00:59:15+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "核查链接",
-            "url": "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
-          },
-          {
-            "name": "核查链接",
-            "url": "https://sudan.un.org/en/326492-statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-drone"
-          }
-        ],
-        "lead_versions": [
-          "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
-        ],
-        "candidate_ids": [
-          "lead:6e1437647a9d742e16e13cc1",
-          "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:b855dcc718e52a896597a609",
-        "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-        "reason": "再次尝试联合国原始稿，直接打开失败；本轮另检索未取得能够解决既有事故范围与时间冲突的原始记录。",
-        "last_reviewed_at": "2026-12-09T20:59:15.949Z",
-        "retry_at": "2026-12-10T00:59:15+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
-          },
-          {
-            "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/"
-          },
-          {
-            "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
-          }
-        ],
-        "lead_versions": [
-          "dfa15f34ff2f116c514117046da445f36db051c0e6e14cb8e025da921b9bd638"
-        ],
-        "candidate_ids": [
-          "12b63197311348b1063d6366e82c72d649619b4ebb6385372178a04061655ed1"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:e6d7dc23431aac5c66668a16",
-        "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-        "reason": "本轮已读WFP具体公告，日期为11月30日，不是12月7日新数据。12月7日EFSA在ReliefWeb索引可见但正文打开失败，不能将旧数据当新进展。",
-        "last_reviewed_at": "2026-12-09T20:59:15.949Z",
-        "retry_at": "2026-12-10T00:59:15+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.wfp.org/news/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"
-          },
-          {
-            "url": "https://www.wfp.org/countries/yemen"
-          },
-          {
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
-          },
-          {
-            "url": "https://www.globalissues.org/news/2026/12/07/44788"
-          }
-        ],
-        "lead_versions": [
-          "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
-        ],
-        "candidate_ids": [
-          "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0450-review-205915949.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
       {
         "lead_id": "lead:f4dfd9d83881996c939d6454",
         "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
@@ -318,21 +139,105 @@
         ],
         "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:dddf84f43ed2159efcdcc405",
+        "title": "Balochistan CTD registers terrorism case over Reko Diq camp attack",
+        "reason": "Dawn具体报道无法打开，尚未确认新立案内容与原矿区事件的实质区别。",
+        "last_reviewed_at": "2026-12-10T00:50:46.665Z",
+        "retry_at": "2026-12-10T04:50:46+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "www.dawn.com",
+            "url": "https://www.dawn.com/news/2050065/balochistan-ctd-registers-terrorism-case-over-reko-diq-camp-attack"
+          }
+        ],
+        "lead_versions": [
+          "cbb83cf2f18853279c6c44088feff6da5518c0c68472331b4c73c5fd3a8c93ad"
+        ],
+        "candidate_ids": [
+          "lead:dddf84f43ed2159efcdcc405",
+          "bc056960cbdb81f7a49bbe60e1b0050fa854c4c934af5c6ce7524f10d590bd8b"
+        ],
+        "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 1
+    "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-1250-increment-b-045446.json",
-    "reviewed_at": "2026-12-10T04:54:46.327Z",
+    "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+    "reviewed_at": "2026-12-10T04:58:38.009Z",
     "stored_event_ids": [
-      "20261208-somalia-igad-baidoa-ceasefire-appeal",
-      "20261208-woolworths-second-cyber-incident",
-      "20261209-samoa-adb-grid-support"
+      "20261209-colombia-president-attack-rubio-response",
+      "20261209-egypt-fuel-price-increase",
+      "20261210-eu-military-mobility-provisional-agreement"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 6
+    "held": [
+      {
+        "lead_id": "lead:2fc7eb775e30e17091975718",
+        "reason": "PBS具体报道打开失败；不以标题认定事件及其社会影响。"
+      },
+      {
+        "lead_id": "lead:52fb8ebea3342565f25eb852",
+        "reason": "阿纳多卢具体候选URL打开失败；未取得12月9日该事件可核读的替代具体报道，不混同既有加沙12月8日事件。"
+      },
+      {
+        "lead_id": "lead:6ba23528667c3335cd5864c0",
+        "reason": "AllAfrica具体报道无法打开；未核读相关财产记录及制裁时间，不能发布指控。"
+      },
+      {
+        "lead_id": "lead:70804c257f44c79cb64fc08b",
+        "reason": "ABC具体报道打开失败，无法评估是否具有超出地方治安事件的增量。"
+      },
+      {
+        "lead_id": "lead:a0427d0756514c413ce54c5f",
+        "reason": "France24具体视频网页打开失败，PBS同主题原文亦不可访问；不把标题作事实。"
+      },
+      {
+        "lead_id": "lead:b4682376756f1d743899fa21",
+        "reason": "新华财经具体原文打开失败，无法验证东北部事件主体、日期及伤亡，不与帕斯托事件合并。"
+      },
+      {
+        "lead_id": "lead:0dc1332ee55d1ef036cab20f",
+        "reason": "Al Jazeera具体报道访问失败；既有苏丹90天停火倡议已入库，但无法确定本条是否包含其他新增事实。"
+      },
+      {
+        "lead_id": "lead:e2e5464ab545748ffe684916",
+        "reason": "Hiiraan具体原文访问失败；已核读IGAD官方声明并另行入库，但不能确认本条是否还有新增。"
+      },
+      {
+        "lead_id": "20261204-png-bougainville-vote-current-conflict",
+        "reason": "总理府议会声明具体URL再次打不开，仍无法解决票数冲突，保留原事实限定。"
+      },
+      {
+        "lead_id": "lead:339fc0a3cbfe73841032a972",
+        "reason": "重开Le Monde正文仍受订阅限制，只能核对集会背景，无法核对具体政策内容。"
+      },
+      {
+        "lead_id": "lead:6d53d1313617ca3b4085cc2f",
+        "reason": "重读1News 12月5日报道，仍为预警及短期天气影响，不证明候选所称雷击实况；未获得RNZ具体正文。"
+      },
+      {
+        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
+        "reason": "重读Axios 12月7日，找到CDC 12月4日全国趋势页面；CDC趋势只支持总体增长，不能证明特定变种在全国的传播范围；Axios未登记。"
+      },
+      {
+        "lead_id": "lead:6e1437647a9d742e16e13cc1",
+        "reason": "重读联合国苏丹11月22日正式声明，只证实联合国办公场所受损，没有指认埃塞俄比亚，核心归属未解决。"
+      },
+      {
+        "lead_id": "lead:b855dcc718e52a896597a609",
+        "reason": "实际核读12月1日路透具体报道，其中同时提到多起不同沉船，仍未取得联合国12月简报具体原稿以判定候选对应哪次事故；不合并不同事故。"
+      },
+      {
+        "lead_id": "lead:e6d7dc23431aac5c66668a16",
+        "reason": "实际核读Global Issues转载12月7日联合国简报，包含也门10月食品消费及人道准入；点击原始UN News链接再次打不开，尚未核到已登记的原始12月7日报告；不以转载作独立来源。"
+      }
+    ],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-10",
@@ -351,8 +256,8 @@
         "target_gap": 4
       },
       "欧洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
         "earlier_event_dates": 6,
         "updated_events": 0,
@@ -360,31 +265,31 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
-        "older_backfills": 1,
-        "earlier_event_dates": 6,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
-      },
-      "非洲": {
         "new_publications": 7,
-        "recent_new_events": 5,
-        "older_backfills": 2,
+        "recent_new_events": 6,
+        "older_backfills": 1,
         "earlier_event_dates": 7,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
+      },
+      "非洲": {
+        "new_publications": 8,
+        "recent_new_events": 6,
+        "older_backfills": 2,
+        "earlier_event_dates": 8,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "大洋洲": {
         "new_publications": 5,
@@ -411,11 +316,12 @@
         "20261208-ukraine-two-cities-electricity-outages",
         "20261209-eu-russia-foreign-recruitment-sanctions-paper",
         "20261209-ukraine-russia-oil-depot-claims",
-        "20261209-ukraine-us-europe-security-guarantee-talks"
+        "20261209-ukraine-us-europe-security-guarantee-talks",
+        "20261210-eu-military-mobility-provisional-agreement"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [

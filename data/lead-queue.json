@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T23:00:06+00:00",
+  "generated_at": "2026-12-10T00:48:25+00:00",
   "counts": {
     "held": 8,
-    "pending": 4814,
-    "processed": 105,
-    "recheck_due": 27,
-    "update_candidate": 44
+    "pending": 4811,
+    "processed": 107,
+    "recheck_due": 29,
+    "update_candidate": 43
   },
   "entries": [
     {
@@ -240,88 +240,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
-      "lead_id": "lead:3ca1869943632ea8712d0ca6",
-      "title": "Nigeria’s president signs constitutional amendment to create state police",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/nigeria-s-president-signs-constitutional-amendment-to-create-state-police/4152536"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d"
-      ],
-      "observations": [
-        {
-          "input_id": "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605",
-          "version": "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d",
-          "title": "Nigeria’s president signs constitutional amendment to create state police",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261209-nigeria-state-police-constitutional-amendment"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
-      "lead_id": "lead:4bc709aa98d3927aa31b932c",
-      "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/us-senate-blocks-bid-to-stop-nuclear-deal-with-saudi-arabia/4152568"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815"
-      ],
-      "observations": [
-        {
-          "input_id": "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1",
-          "version": "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815",
-          "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261208-us-senate-saudi-nuclear-resolution"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-09T03:05:42+00:00",
       "first_seen_at": "2026-12-09T03:05:42+00:00"
     },
@@ -1129,6 +1047,45 @@
       "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
+      "lead_id": "lead:fe5ad3b364fb580aba9d6701",
+      "title": "Live: AI may have played role in Woolworths cyber attack, expert says",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "af8bc27a578fc24b25571197c035aa06b4cc540dc22d50767cc6d47570b8031d"
+      ],
+      "observations": [
+        {
+          "input_id": "1ee20a582764928f0c7aa8742fd87b37c1a165956023b5dd5131076eb19063d8",
+          "version": "af8bc27a578fc24b25571197c035aa06b4cc540dc22d50767cc6d47570b8031d",
+          "title": "Live: AI may have played role in Woolworths cyber attack, expert says",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1ee20a582764928f0c7aa8742fd87b37c1a165956023b5dd5131076eb19063d8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-10T00:47:24.137000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
+    },
+    {
       "lead_id": "lead:26f5b9fd561ab2627edd4b2b",
       "title": "1 Palestinian killed, at least 7 injured in Israeli attacks across Gaza despite ceasefire",
       "urls": [
@@ -1277,6 +1234,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T23:28:36+00:00",
+      "first_seen_at": "2026-12-08T23:28:36+00:00"
+    },
+    {
+      "lead_id": "lead:f1b1c52e6008b5de06efb4e5",
+      "title": "Türkiye condemns attack on Qatari LNG tanker",
+      "urls": [
+        "https://www.aa.com.tr/en/turkiye/turkiye-condemns-attack-on-qatari-lng-tanker/4152505"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e74628bea934d004835fdcafd9ffd7a99ad65ab322e98aeea575ef95dc37d63f"
+      ],
+      "observations": [
+        {
+          "input_id": "53b6a5c6d0becff7876000ab5e5d2558dc9bc2e43dbc1e481184327626d018cc",
+          "version": "e74628bea934d004835fdcafd9ffd7a99ad65ab322e98aeea575ef95dc37d63f",
+          "title": "Türkiye condemns attack on Qatari LNG tanker",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "53b6a5c6d0becff7876000ab5e5d2558dc9bc2e43dbc1e481184327626d018cc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-10T00:47:24.137000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -2700,6 +2696,47 @@
       "retry_at": "2026-12-09T07:42:15+00:00",
       "related_event_ids": [
         "20261205-wcpfc23-tuna-management"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T07:34:12+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
+    },
+    {
+      "lead_id": "lead:4f8065a5adab1cfe08ccd508",
+      "title": "'Ghana is a constitutional democracy, not a theocracy' - Catholic Bishops to third term 'prophets'",
+      "urls": [
+        "https://www.graphic.com.gh/news/politics/ghana-is-a-constitutional-democracy-not-a-theocracy-catholic-bishops-to-third-term-prophets.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "deca22742e8744d6f2a3c30a26e06cf2edae3e78c8d5cc4498a449b01dd4991d"
+      ],
+      "observations": [
+        {
+          "input_id": "f27568541124b1713e91635f9a8e12a8b96ac3f0640dd8d1944d1d349784c62b",
+          "version": "deca22742e8744d6f2a3c30a26e06cf2edae3e78c8d5cc4498a449b01dd4991d",
+          "title": "'Ghana is a constitutional democracy, not a theocracy' - Catholic Bishops to third term 'prophets'",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "f27568541124b1713e91635f9a8e12a8b96ac3f0640dd8d1944d1d349784c62b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261207-ghana-bishops-presidential-term-limit"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -69318,45 +69355,6 @@
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:c21ed8d967bd4ac54f91069e",
-      "title": "Ghana: Catholic Bishops Oppose Calls for Mahama's Third Term",
-      "urls": [
-        "https://allafrica.com/stories/202612080197.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "03d711632533f69c1a41195e9a8e6b97113b4291193d459a9df7f85a1847b45f"
-      ],
-      "observations": [
-        {
-          "input_id": "4d992b32ba888a41992d242657edf691a4988d22be95f679d1bf5824b7beb1c8",
-          "version": "03d711632533f69c1a41195e9a8e6b97113b4291193d459a9df7f85a1847b45f",
-          "title": "Ghana: Catholic Bishops Oppose Calls for Mahama's Third Term",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4d992b32ba888a41992d242657edf691a4988d22be95f679d1bf5824b7beb1c8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
       "lead_id": "lead:c83896c1183bd9cca90e7f2e",
       "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
       "urls": [
@@ -69381,45 +69379,6 @@
       ],
       "candidate_ids": [
         "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:caa31d75062920c2134a4929",
-      "title": "North Maluku distributes Bangkit Scholarships to thousands of students",
-      "urls": [
-        "https://en.antaranews.com/news/448459/north-maluku-distributes-bangkit-scholarships-to-thousands-of-students"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f86796ff4e146323fa10383674dfcf28f0734301d93ad92db6a481e8ebd41ef3"
-      ],
-      "observations": [
-        {
-          "input_id": "b241170be6b326af801db0bfdf49430f185de987ff7c64b7c5d0355c24ef0a1e",
-          "version": "f86796ff4e146323fa10383674dfcf28f0734301d93ad92db6a481e8ebd41ef3",
-          "title": "North Maluku distributes Bangkit Scholarships to thousands of students",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b241170be6b326af801db0bfdf49430f185de987ff7c64b7c5d0355c24ef0a1e"
       ],
       "channels": [
         "discovery"
@@ -87337,45 +87296,6 @@
       ],
       "candidate_ids": [
         "4311d6a359db9ee53012f36c4913b7d708dbe421a7ee9ff8aa2535cc0abc855f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
-    },
-    {
-      "lead_id": "lead:4f8065a5adab1cfe08ccd508",
-      "title": "'Ghana is a constitutional democracy, not a theocracy' - Catholic Bishops to third term 'prophets'",
-      "urls": [
-        "https://www.graphic.com.gh/news/politics/ghana-is-a-constitutional-democracy-not-a-theocracy-catholic-bishops-to-third-term-prophets.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "deca22742e8744d6f2a3c30a26e06cf2edae3e78c8d5cc4498a449b01dd4991d"
-      ],
-      "observations": [
-        {
-          "input_id": "f27568541124b1713e91635f9a8e12a8b96ac3f0640dd8d1944d1d349784c62b",
-          "version": "deca22742e8744d6f2a3c30a26e06cf2edae3e78c8d5cc4498a449b01dd4991d",
-          "title": "'Ghana is a constitutional democracy, not a theocracy' - Catholic Bishops to third term 'prophets'",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f27568541124b1713e91635f9a8e12a8b96ac3f0640dd8d1944d1d349784c62b"
       ],
       "channels": [
         "discovery"
@@ -193574,6 +193494,88 @@
       "first_seen_at": "2026-12-09T02:20:44+00:00"
     },
     {
+      "lead_id": "lead:3ca1869943632ea8712d0ca6",
+      "title": "Nigeria’s president signs constitutional amendment to create state police",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/nigeria-s-president-signs-constitutional-amendment-to-create-state-police/4152536"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d"
+      ],
+      "observations": [
+        {
+          "input_id": "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605",
+          "version": "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d",
+          "title": "Nigeria’s president signs constitutional amendment to create state police",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-11T00:48:05.780000+00:00",
+      "related_event_ids": [
+        "20261209-nigeria-state-police-constitutional-amendment"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:05:42+00:00",
+      "first_seen_at": "2026-12-09T03:05:42+00:00"
+    },
+    {
+      "lead_id": "lead:4bc709aa98d3927aa31b932c",
+      "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/us-senate-blocks-bid-to-stop-nuclear-deal-with-saudi-arabia/4152568"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815"
+      ],
+      "observations": [
+        {
+          "input_id": "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1",
+          "version": "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815",
+          "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-11T00:48:05.780000+00:00",
+      "related_event_ids": [
+        "20261208-us-senate-saudi-nuclear-resolution"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:05:42+00:00",
+      "first_seen_at": "2026-12-09T03:05:42+00:00"
+    },
+    {
       "lead_id": "lead:81878adf47fd106f7efa0ab8",
       "title": "Houthi drone attack injures 4, sparks blaze at Saudi gas facility",
       "urls": [
@@ -193899,45 +193901,6 @@
       "first_seen_at": "2026-12-09T02:22:17.491862+00:00"
     },
     {
-      "lead_id": "lead:fe5ad3b364fb580aba9d6701",
-      "title": "Live: AI may have played role in Woolworths cyber attack, expert says",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "af8bc27a578fc24b25571197c035aa06b4cc540dc22d50767cc6d47570b8031d"
-      ],
-      "observations": [
-        {
-          "input_id": "1ee20a582764928f0c7aa8742fd87b37c1a165956023b5dd5131076eb19063d8",
-          "version": "af8bc27a578fc24b25571197c035aa06b4cc540dc22d50767cc6d47570b8031d",
-          "title": "Live: AI may have played role in Woolworths cyber attack, expert says",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "1ee20a582764928f0c7aa8742fd87b37c1a165956023b5dd5131076eb19063d8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-10T00:47:24.137000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
       "lead_id": "lead:e598a4a9d7a964b7b21be516",
       "title": "US Treasury Removes Old Tankers in Sanctions Modernization Effort",
       "urls": [
@@ -194014,45 +193977,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
-    },
-    {
-      "lead_id": "lead:f1b1c52e6008b5de06efb4e5",
-      "title": "Türkiye condemns attack on Qatari LNG tanker",
-      "urls": [
-        "https://www.aa.com.tr/en/turkiye/turkiye-condemns-attack-on-qatari-lng-tanker/4152505"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e74628bea934d004835fdcafd9ffd7a99ad65ab322e98aeea575ef95dc37d63f"
-      ],
-      "observations": [
-        {
-          "input_id": "53b6a5c6d0becff7876000ab5e5d2558dc9bc2e43dbc1e481184327626d018cc",
-          "version": "e74628bea934d004835fdcafd9ffd7a99ad65ab322e98aeea575ef95dc37d63f",
-          "title": "Türkiye condemns attack on Qatari LNG tanker",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "53b6a5c6d0becff7876000ab5e5d2558dc9bc2e43dbc1e481184327626d018cc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-10T00:47:24.137000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T23:28:36+00:00",
       "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
@@ -194915,6 +194839,84 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T23:28:36+00:00",
       "first_seen_at": "2026-12-08T23:28:36+00:00"
+    },
+    {
+      "lead_id": "lead:c21ed8d967bd4ac54f91069e",
+      "title": "Ghana: Catholic Bishops Oppose Calls for Mahama's Third Term",
+      "urls": [
+        "https://allafrica.com/stories/202612080197.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "03d711632533f69c1a41195e9a8e6b97113b4291193d459a9df7f85a1847b45f"
+      ],
+      "observations": [
+        {
+          "input_id": "4d992b32ba888a41992d242657edf691a4988d22be95f679d1bf5824b7beb1c8",
+          "version": "03d711632533f69c1a41195e9a8e6b97113b4291193d459a9df7f85a1847b45f",
+          "title": "Ghana: Catholic Bishops Oppose Calls for Mahama's Third Term",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4d992b32ba888a41992d242657edf691a4988d22be95f679d1bf5824b7beb1c8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-11T00:48:05.780000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:caa31d75062920c2134a4929",
+      "title": "North Maluku distributes Bangkit Scholarships to thousands of students",
+      "urls": [
+        "https://en.antaranews.com/news/448459/north-maluku-distributes-bangkit-scholarships-to-thousands-of-students"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f86796ff4e146323fa10383674dfcf28f0734301d93ad92db6a481e8ebd41ef3"
+      ],
+      "observations": [
+        {
+          "input_id": "b241170be6b326af801db0bfdf49430f185de987ff7c64b7c5d0355c24ef0a1e",
+          "version": "f86796ff4e146323fa10383674dfcf28f0734301d93ad92db6a481e8ebd41ef3",
+          "title": "North Maluku distributes Bangkit Scholarships to thousands of students",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "b241170be6b326af801db0bfdf49430f185de987ff7c64b7c5d0355c24ef0a1e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-11T00:48:05.780000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
       "lead_id": "lead:6d2aa70dcb5bd95f15bb28a8",

@@ -1,0 +1,85 @@
+{
+  "run_id": "20261210-0850-editor-a-004805",
+  "input_file": "20261210-0850-editor-a-004805.json",
+  "input_hash": "f87120ab350d16f3d16f2003237d9869c854a49fb8063535e3c652c5f6b4ccdf",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-10T00:48:05.780Z",
+  "processed_at": "2026-12-10T00:48:23+00:00",
+  "coverage_notes": "08:50补漏第一小批。relay-state两项最近正文读取12月9日12:44Z及04:32Z，均逾8小时，未收到08:30交接证据；摘要source_resolution_ids为空，due_items为空。程序初始五洲3/3/5/3/2（非洲含已识别重复），三战区各2。俄乌实际读Reuters 12月9日石油设施声明；另读12月8日电力报道待比对；胡塞沙特读12月9日Reuters市场报道待筛选；美以伊候选AA直接访问失败。继续本批旧待办及换源检查，不将未读条目记为审核结果。",
+  "decisions": [
+    {
+      "lead_id": "lead:caa31d75062920c2134a4929",
+      "title": "North Maluku distributes Bangkit Scholarships to thousands of students",
+      "reason": "实际核读ANTARA 12月8日正文：地方奖学金覆盖1088名学生，属一般地方教育资助，未见全国政策或重大制度变化；按偏好排除。",
+      "sources": [
+        {
+          "name": "en.antaranews.com",
+          "url": "https://en.antaranews.com/news/448459/north-maluku-distributes-bangkit-scholarships-to-thousands-of-students"
+        }
+      ],
+      "candidate_ids": [
+        "lead:caa31d75062920c2134a4929",
+        "b241170be6b326af801db0bfdf49430f185de987ff7c64b7c5d0355c24ef0a1e"
+      ],
+      "lead_versions": [
+        "f86796ff4e146323fa10383674dfcf28f0734301d93ad92db6a481e8ebd41ef3"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:3ca1869943632ea8712d0ca6",
+      "title": "Nigeria’s president signs constitutional amendment to create state police",
+      "reason": "本轮复查两条公开记录，原12月8日总统府公告已覆盖签署及联邦警察继续运作，12月9日AA同URL已在重复建档记录中；当前URL直接访问失败，未重读，不将转载视为实质增量。重复卡片需按合并协议另行修复。",
+      "sources": [
+        {
+          "name": "www.aa.com.tr",
+          "url": "https://www.aa.com.tr/en/africa/nigeria-s-president-signs-constitutional-amendment-to-create-state-police/4152536"
+        }
+      ],
+      "candidate_ids": [
+        "lead:3ca1869943632ea8712d0ca6",
+        "e1ba9b77e40bea45a7da4bd7b6fc8950b12b316c8e9444fc00ce498bd7085605"
+      ],
+      "lead_versions": [
+        "25c3f8e50a3c69fdef63a78f26ef513489d1f78c49e8b22c477c71b17a3fc63d"
+      ],
+      "related_event_id": "20261208-nigeria-state-police-law",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:4bc709aa98d3927aa31b932c",
+      "title": "US Senate blocks bid to stop nuclear deal with Saudi Arabia",
+      "reason": "同一具体AA URL已经在12月8日公开记录中核验，表决结果和条件均已覆盖；本轮直接打开失败，仅根据已入库的原核验回执结清相同输入，无新主张。",
+      "sources": [
+        {
+          "name": "www.aa.com.tr",
+          "url": "https://www.aa.com.tr/en/americas/us-senate-blocks-bid-to-stop-nuclear-deal-with-saudi-arabia/4152568"
+        }
+      ],
+      "candidate_ids": [
+        "lead:4bc709aa98d3927aa31b932c",
+        "019e95f01cc8367c724383af7d9b2fdb849d1a46c8abf98f4b091c66f466c8b1"
+      ],
+      "lead_versions": [
+        "88418489719035ae5c6cc0d98e28355d5d0cf74ec954246ac950cff9831c6815"
+      ],
+      "related_event_id": "20261208-us-senate-saudi-nuclear-resolution",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261207-ghana-bishops-presidential-term-limit",
+      "title": "加纳Graphic Online：天主教主教团反对总统第三任期倡议",
+      "decision": "approved",
+      "reason": "核读Graphic 12月7日报道及AllAfrica转载的Ghanaian Times 12月8日报道；两者涉及同一主教团声明，日期按声明日，明确非政府政策。",
+      "approval_file": "editorial-a295b34a6421dd11f4082227.json"
+    },
+    {
+      "lead_id": "20261209-ukraine-russia-oil-depot-claims",
+      "title": "路透社：乌方称袭击俄罗斯南部石油设施",
+      "decision": "approved",
+      "reason": "实际核读路透正文，乌方说法与俄地方通报不能视为独立确认同一具体目标；仅报道归属声明。",
+      "approval_file": "editorial-8850cfd77165cda1b19174ee.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

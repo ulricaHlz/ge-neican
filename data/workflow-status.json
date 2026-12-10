@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T00:51:12+00:00",
+  "generated_at": "2026-12-10T00:54:32+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -13,98 +13,62 @@
       "recheck_due": 29,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-10T00:51:12+00:00",
+    "generated_at": "2026-12-10T00:54:32+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 13,
-      "due": 1,
+      "due": 0,
       "closed": 67
     },
-    "due_items": [
-      {
-        "lead_id": "lead:35f6aad205fbfd21b6952f26",
-        "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
-        "reason": "新华财经具体原文https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html直接访问失败，另检索未取得能对应本条拉加德讲话的实际正文；暂不据标题写入。",
-        "last_reviewed_at": "2026-12-09T21:04:30.432Z",
-        "retry_at": "2026-12-10T08:50:00+08:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
-          }
-        ],
-        "lead_versions": [
-          "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
-        ],
-        "candidate_ids": [
-          "lead:35f6aad205fbfd21b6952f26",
-          "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
-        ],
-        "audit_file": "data/editorial-runs/20261210-0450-policy-fix-210430432.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      }
-    ],
+    "due_items": [],
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-0850-editor-b-005046.json",
-    "reviewed_at": "2026-12-10T00:50:46.665Z",
+    "audit_file": "data/editorial-runs/20261210-0850-editor-c-005411.json",
+    "reviewed_at": "2026-12-10T00:54:11.925Z",
     "stored_event_ids": [
-      "20261203-ghana-local-pharmaceutical-target",
-      "20261208-hong-kong-iomed-forum-host-agreement",
-      "20261208-moldova-defence-minister-resignation",
-      "20261208-papua-wamena-evacuations"
+      "20261207-fiji-eu-third-partnership-dialogue",
+      "20261208-ukraine-two-cities-electricity-outages",
+      "20261209-israel-eisenkot-coalition-agreement"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
-        "reason": "已核读PUNCH军方声明及TheCable、Guardian Nigeria同源报道；三个域名均未在当前可靠媒体列表，未取得已登记来源的具体原文。战果未经独立核实，需换源或实查登记后再审。"
-      },
-      {
-        "lead_id": "lead:c83896c1183bd9cca90e7f2e",
-        "reason": "原LB.ua具体URL无法打开，检索未取得可核读替代正文；题名仅提示文化活动，不能假称已核读并排除。"
-      },
-      {
-        "lead_id": "lead:dddf84f43ed2159efcdcc405",
-        "reason": "Dawn具体报道无法打开，尚未确认新立案内容与原矿区事件的实质区别。"
-      },
-      {
-        "lead_id": "lead:dbe1dd718fdb079f5339dceb",
-        "reason": "Maritime Executive具体链接访问失败；既有12月8日美国财政部制裁运输网络已入库，不能仅凭本候选标题判定报道是否还有其他新网络或主体。"
+        "lead_id": "lead:35f6aad205fbfd21b6952f26",
+        "reason": "本轮再次打开新华财经具体原文失败；找到12月9日SatoABC、群益期货、汇通财经及钜亨网的相近转述，未获得登记可靠媒体或金融时报活动原文对应讲话，路透调查为经济学家预测并非拉加德讲话，不能替代。保留原候选待进一步溯源。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-10",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
-        "older_backfills": 1,
-        "earlier_event_dates": 5,
-        "updated_events": 3,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
-      },
-      "欧洲": {
-        "new_publications": 5,
+        "new_publications": 6,
         "recent_new_events": 5,
-        "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 6,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
         "target_gap": 5
+      },
+      "欧洲": {
+        "new_publications": 6,
+        "recent_new_events": 6,
+        "older_backfills": 0,
+        "earlier_event_dates": 6,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "美洲": {
         "new_publications": 6,
@@ -131,16 +95,16 @@
         "target_gap": 6
       },
       "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       }
     },
     "unknown_first_publication_count": 113,
@@ -152,13 +116,14 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261208-ukraine-two-cities-electricity-outages",
         "20261209-eu-russia-foreign-recruitment-sanctions-paper",
         "20261209-ukraine-russia-oil-depot-claims",
         "20261209-ukraine-us-europe-security-guarantee-talks"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     },
     "美以伊战区": {
       "event_ids": [

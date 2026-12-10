@@ -1,0 +1,58 @@
+{
+  "run_id": "20261210-0850-editor-c-005411",
+  "input_file": "20261210-0850-editor-c-005411.json",
+  "input_hash": "24b7031cf377f8ab5dba35e12fe7f4ec4d146d3258fd1171fe6cd1b656dc6f6d",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-10T00:54:11.925Z",
+  "processed_at": "2026-12-10T00:54:30+00:00",
+  "coverage_notes": "本轮第三批补足重点候选，读取PINA及欧盟对话公告、Reuters以色列组阁与乌克兰公共供电新闻；同时处理刚到期的拉加德候选，具体原文仍无法读取，保留重试。前两批六项已获publication回执，最终实际版本72e8f8eccf19868bca74c4f6910b59a4c27c6d53网站、日档及四RSS已通过线上对照。复读relay-state未取得08:30中转，两个聊天仍滞后；本轮直接检索继续补漏。已处理初始六条轮换及重点进展；新轮换项仍保留，不标成审核完成。尼日利亚州警察修宪重复卡片仍受同日期、共同来源合并门禁阻塞，未修改公开档或程序门禁。",
+  "decisions": [
+    {
+      "lead_id": "lead:35f6aad205fbfd21b6952f26",
+      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+      "reason": "本轮再次打开新华财经具体原文失败；找到12月9日SatoABC、群益期货、汇通财经及钜亨网的相近转述，未获得登记可靠媒体或金融时报活动原文对应讲话，路透调查为经济学家预测并非拉加德讲话，不能替代。保留原候选待进一步溯源。",
+      "sources": [
+        {
+          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
+        },
+        {
+          "url": "https://www.satoabc.com/zh/flash-news/-5420768771914544"
+        },
+        {
+          "url": "https://news.cnyes.com/news/id/6686377"
+        }
+      ],
+      "candidate_ids": [
+        "lead:35f6aad205fbfd21b6952f26",
+        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
+      ],
+      "lead_versions": [
+        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
+      ],
+      "retry_at": "2026-12-10T12:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261207-fiji-eu-third-partnership-dialogue",
+      "title": "PINA：斐济与欧盟举行第三次伙伴关系对话，深化气候及海上安全合作",
+      "decision": "approved",
+      "reason": "核读PINA具体报道及欧盟驻太平洋代表团12月7日联合对话公告：https://www.eeas.europa.eu/delegations/fiji/fiji-and-european-union-hold-third-partnership-dialogue-suva_en 。按会议发生日归档；不把同一公告的报道算作独立双重证实。",
+      "approval_file": "editorial-f9ff8407d88cf318bfc3abbb.json"
+    },
+    {
+      "lead_id": "20261209-israel-eisenkot-coalition-agreement",
+      "title": "路透社：艾森科特与联合妥拉犹太教党达成组阁协议",
+      "decision": "approved",
+      "reason": "核读路透12月9日具体报道；保留待表决阶段，不宣称内塔尼亚胡已卸任；以国内组阁为主不强行归入战区。",
+      "approval_file": "editorial-a2ec9655b1f52ee9ded04955.json"
+    },
+    {
+      "lead_id": "20261208-ukraine-two-cities-electricity-outages",
+      "title": "路透社：乌方称俄方打击导致两座城市大范围停电",
+      "decision": "approved",
+      "reason": "核读路透12月8日全文，区分当地政府、电网与俄方声明，不视为独立核实战果，报道公共服务中断及双方归属。",
+      "approval_file": "editorial-5e27ec6e335d988968983ec3.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

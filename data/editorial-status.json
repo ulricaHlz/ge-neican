@@ -1,59 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T00:51:12+00:00",
+  "generated_at": "2026-12-10T00:54:32+00:00",
   "counts": {
     "open": 13,
-    "due": 1,
+    "due": 0,
     "closed": 67
   },
-  "due_items": [
-    {
-      "lead_id": "lead:35f6aad205fbfd21b6952f26",
-      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
-      "reason": "新华财经具体原文https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html直接访问失败，另检索未取得能对应本条拉加德讲话的实际正文；暂不据标题写入。",
-      "last_reviewed_at": "2026-12-09T21:04:30.432Z",
-      "retry_at": "2026-12-10T08:50:00+08:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
-        }
-      ],
-      "lead_versions": [
-        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
-      ],
-      "candidate_ids": [
-        "lead:35f6aad205fbfd21b6952f26",
-        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
-      ],
-      "audit_file": "data/editorial-runs/20261210-0450-policy-fix-210430432.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    }
-  ],
+  "due_items": [],
   "remaining_due": 0,
   "open_items": [
-    {
-      "lead_id": "lead:35f6aad205fbfd21b6952f26",
-      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
-      "reason": "新华财经具体原文https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html直接访问失败，另检索未取得能对应本条拉加德讲话的实际正文；暂不据标题写入。",
-      "last_reviewed_at": "2026-12-09T21:04:30.432Z",
-      "retry_at": "2026-12-10T08:50:00+08:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
-        }
-      ],
-      "lead_versions": [
-        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
-      ],
-      "candidate_ids": [
-        "lead:35f6aad205fbfd21b6952f26",
-        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
-      ],
-      "audit_file": "data/editorial-runs/20261210-0450-policy-fix-210430432.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
     {
       "lead_id": "20261204-png-bougainville-vote-current-conflict",
       "title": "布干维尔议会表决结果及15年过渡安排",
@@ -251,6 +206,34 @@
         "0d9f286a86241b9379d8a86c8372527fe2563e0c430c78a442ac32008e7b8a55"
       ],
       "audit_file": "data/editorial-runs/20261210-0650-morning-b-225650.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:35f6aad205fbfd21b6952f26",
+      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+      "reason": "本轮再次打开新华财经具体原文失败；找到12月9日SatoABC、群益期货、汇通财经及钜亨网的相近转述，未获得登记可靠媒体或金融时报活动原文对应讲话，路透调查为经济学家预测并非拉加德讲话，不能替代。保留原候选待进一步溯源。",
+      "last_reviewed_at": "2026-12-10T00:54:11.925Z",
+      "retry_at": "2026-12-10T12:50:00+08:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
+        },
+        {
+          "url": "https://www.satoabc.com/zh/flash-news/-5420768771914544"
+        },
+        {
+          "url": "https://news.cnyes.com/news/id/6686377"
+        }
+      ],
+      "lead_versions": [
+        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
+      ],
+      "candidate_ids": [
+        "lead:35f6aad205fbfd21b6952f26",
+        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
+      ],
+      "audit_file": "data/editorial-runs/20261210-0850-editor-c-005411.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -815,28 +798,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
-        "older_backfills": 1,
-        "earlier_event_dates": 5,
-        "updated_events": 3,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
-      },
-      "欧洲": {
-        "new_publications": 5,
+        "new_publications": 6,
         "recent_new_events": 5,
-        "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 6,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
         "target_gap": 5
+      },
+      "欧洲": {
+        "new_publications": 6,
+        "recent_new_events": 6,
+        "older_backfills": 0,
+        "earlier_event_dates": 6,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "美洲": {
         "new_publications": 6,
@@ -863,16 +846,16 @@
         "target_gap": 6
       },
       "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       }
     },
     "unknown_first_publication_count": 113,

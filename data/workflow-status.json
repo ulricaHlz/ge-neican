@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T04:59:47+00:00",
+  "generated_at": "2026-12-10T08:50:09+00:00",
   "date": "2026-12-10",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 20,
-      "pending": 5455,
-      "processed": 99,
-      "recheck_due": 59,
+      "held": 23,
+      "pending": 5445,
+      "processed": 104,
+      "recheck_due": 61,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-10T04:59:47+00:00",
+    "generated_at": "2026-12-10T08:50:09+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 21,
+      "open": 24,
       "due": 0,
       "closed": 68
     },
@@ -26,47 +26,37 @@
     "remaining_due": 0
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261210-1250-increment-d-045932.json",
-    "reviewed_at": "2026-12-10T04:59:32.006Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261210-1650-increment-a-084949653.json",
+    "reviewed_at": "2026-12-10T08:49:49.653Z",
+    "stored_event_ids": [
+      "20261206-qatar-doha-forum-us-iran-mediation"
+    ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:f4dfd9d83881996c939d6454",
-        "reason": "再次访问LB.ua具体原文失败，未获取具体正文。"
+        "lead_id": "lead:cd43b103bf527b0ee68a4b63",
+        "reason": "实际核读LB.ua 12月9日正文，原始出处乌克兰国家警察；LB.ua及Ukrinform未列入现行登记媒体，Ukrinform索引不是具体正文，尚无登记来源具体报道；不独立确认战果或责任。"
       },
       {
-        "lead_id": "lead:35f6aad205fbfd21b6952f26",
-        "reason": "新华财经直开仍失败；ECB日程确认12月9日访谈且明确不提供文稿；检索到的路透数字欧元报道不是本次加息表述，继续暂缓。"
+        "lead_id": "lead:cbc14e47407bcef71053acc3",
+        "reason": "去除RSS参数后读到半岛电视台12月6日视频文字简介，非完整转录；替代路透检索返回2025年洪灾而非2026年本次事件，尚无可靠登记来源当次具体原文。"
       },
       {
-        "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
-        "reason": "重读Punch 12月8日全文，明确为军方声明，行动日期12月7日；目前媒体域名未登记，未获得替代已登记具体原文；战果未经独立核实。"
-      },
-      {
-        "lead_id": "lead:c83896c1183bd9cca90e7f2e",
-        "reason": "再次尝试LB.ua具体正文，网页访问失败，未找到可核读替代。"
-      },
-      {
-        "lead_id": "lead:dddf84f43ed2159efcdcc405",
-        "reason": "重读Dawn 12月9日反恐部门立案报道，警方称已立案但未逮捕；Dawn尚未登记，先保留实际核读证据，待合格来源核对后并入原事件。"
-      },
-      {
-        "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
-        "reason": "实际核读Dawn 12月9日正文，阿方与巴方说法存在分歧，Dawn未登记且尚未核读Radio Pakistan原文，保留待审。"
+        "lead_id": "lead:efa64b4d2ce4422263056e4b",
+        "reason": "Daily Star具体页面访问失败；未核读正文，不以标题判定案件事实。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-10",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 7,
+        "new_publications": 8,
         "recent_new_events": 6,
-        "older_backfills": 1,
-        "earlier_event_dates": 7,
+        "older_backfills": 2,
+        "earlier_event_dates": 8,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,

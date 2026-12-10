@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T08:57:37+00:00",
+  "generated_at": "2026-12-10T08:57:45+00:00",
   "counts": {
     "held": 26,
-    "pending": 5445,
+    "pending": 5444,
     "processed": 115,
     "recheck_due": 47,
-    "update_candidate": 42
+    "update_candidate": 43
   },
   "entries": [
     {
@@ -2256,6 +2256,47 @@
       "retry_at": "2026-12-09T09:09:54+00:00",
       "related_event_ids": [
         "20261207-yemeni-army-multifront-strike-statement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T10:49:26+00:00",
+      "first_seen_at": "2026-12-08T10:49:26+00:00"
+    },
+    {
+      "lead_id": "lead:4cd7c5152a457d81333bf7ea",
+      "title": "Iran says to close government offices Wednesday to curb influenza, conserve fuel",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iran-says-to-close-government-offices-wednesday-to-curb-influenza-conserve-fuel/4151587"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d1ea2dfd03269e6ff47ebf03e46614537c694487080906868fb0be79c46fcacd"
+      ],
+      "observations": [
+        {
+          "input_id": "cb8b8474126338276ba26ab372a8c514f6ee1827f9c711bf38e1805641a313e1",
+          "version": "d1ea2dfd03269e6ff47ebf03e46614537c694487080906868fb0be79c46fcacd",
+          "title": "Iran says to close government offices Wednesday to curb influenza, conserve fuel",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "cb8b8474126338276ba26ab372a8c514f6ee1827f9c711bf38e1805641a313e1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261209-iran-one-day-public-sector-closure"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -96949,45 +96990,6 @@
       ],
       "candidate_ids": [
         "4dc653bcf3cec42909fe5095a45398478d49e23d736f7187f4404c45fd5fee12"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T10:49:26+00:00",
-      "first_seen_at": "2026-12-08T10:49:26+00:00"
-    },
-    {
-      "lead_id": "lead:4cd7c5152a457d81333bf7ea",
-      "title": "Iran says to close government offices Wednesday to curb influenza, conserve fuel",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/iran-says-to-close-government-offices-wednesday-to-curb-influenza-conserve-fuel/4151587"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d1ea2dfd03269e6ff47ebf03e46614537c694487080906868fb0be79c46fcacd"
-      ],
-      "observations": [
-        {
-          "input_id": "cb8b8474126338276ba26ab372a8c514f6ee1827f9c711bf38e1805641a313e1",
-          "version": "d1ea2dfd03269e6ff47ebf03e46614537c694487080906868fb0be79c46fcacd",
-          "title": "Iran says to close government offices Wednesday to curb influenza, conserve fuel",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "cb8b8474126338276ba26ab372a8c514f6ee1827f9c711bf38e1805641a313e1"
       ],
       "channels": [
         "discovery"

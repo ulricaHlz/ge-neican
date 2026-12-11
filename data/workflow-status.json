@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T12:57:12+00:00",
+  "generated_at": "2026-12-11T12:58:16+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 60,
-      "pending": 6745,
-      "processed": 187,
+      "held": 62,
+      "pending": 6740,
+      "processed": 190,
       "recheck_due": 43,
       "retry_due": 7,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-11T12:57:12+00:00",
+    "generated_at": "2026-12-11T12:58:16+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 69,
+      "open": 72,
       "due": 64,
       "closed": 81
     },
@@ -311,36 +311,25 @@
     "remaining_due": 52
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-2050-evening-rotation-125652095.json",
-    "reviewed_at": "2026-12-11T12:56:52.095Z",
-    "stored_event_ids": [
-      "20261208-mozambique-ethiopian-airlines-management",
-      "20261209-iran-leader-national-unity-message"
-    ],
+    "audit_file": "data/editorial-runs/20261211-2050-evening-theater-125749354.json",
+    "reviewed_at": "2026-12-11T12:57:49.354Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:01a9863c276336004b8dccff",
-        "reason": "实际读UNICEF 12月7日公告：5000万欧元新资金；待核查官方来源准入及原事件是否已覆盖，不把9日转载作为新日期。"
+        "lead_id": "lead:29dbef76728591d3f3d3d9dd",
+        "reason": "读AA及华盛顿邮报的报道：为今年3月旧袭击调查材料中新披露的伤情数字，报告尚未公开。需检查完整既有事件索引及适用调查披露归属字段，不把旧袭击当作新袭击。"
       },
       {
-        "lead_id": "lead:00a4bfc75f0c87cfc49aefed",
-        "reason": "Europa Press标题与正文所列人员描述不清，且同日已发布加沙医疗报告，未确定是否同一统计口径。"
+        "lead_id": "lead:113979caf8578bf90e6c5910",
+        "reason": "UN News原链接robots禁止；已核读联合国12月10日记者会也门段及转载，塔伊兹物流与粮食风险明确，需检查un.org来源登记与既有也门人道事件关联。"
       },
       {
-        "lead_id": "lead:021ad2f9e0b36e93f5f9ec8d",
-        "reason": "已读The National和EPIC对12月9日监管禁售声明报道；原Dawn未取得正文，替代媒体未在已读登记列表。"
-      },
-      {
-        "lead_id": "lead:b7b36fa19125818327daaac7",
-        "reason": "已读LB.ua正文，12月10日扎波罗热地方政府伤情更新；待确认与已发布当日跨城市袭击记录的独立事件边界，LB.ua未登记。"
-      },
-      {
-        "lead_id": "lead:b699023c74c6d397f74ec7e9",
-        "reason": "France24具体网页未核读，仅发现视频简介及转载；与已发布12月10日基辅等地基础设施袭击可能为同一轮，待原文确认新增桥梁通行状态。"
+        "lead_id": "20261211-yemen-houthi-fuel-station-strike-statement",
+        "reason": "Publication gate: editorial-9ce38ef0df69892efa01b249.json: military statement must explicitly remain unconfirmed with public uncertainty"
       }
     ],
-    "rejected_count": 4
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-11",

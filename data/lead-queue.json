@@ -1,15 +1,56 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T22:52:02+00:00",
+  "generated_at": "2026-12-11T22:55:19+00:00",
   "counts": {
-    "held": 71,
-    "pending": 6706,
-    "processed": 219,
-    "recheck_due": 39,
-    "retry_due": 13,
-    "update_candidate": 29
+    "held": 65,
+    "pending": 6705,
+    "processed": 218,
+    "recheck_due": 40,
+    "retry_due": 19,
+    "update_candidate": 30
   },
   "entries": [
+    {
+      "lead_id": "lead:0112925dc2ad0eaa2255af0a",
+      "title": "No time to read the mid-year budget's 322 pages? Here's the short version",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "98cdb4f4ccfe1a1f2067b288c3fce52bb511b9287bf1a989fea0951dbc7960c8"
+      ],
+      "observations": [
+        {
+          "input_id": "a623fe4748e0d795d479d175b64e279a28fe4eec9386ca213e2c7c16a480c7b2",
+          "version": "98cdb4f4ccfe1a1f2067b288c3fce52bb511b9287bf1a989fea0951dbc7960c8",
+          "title": "No time to read the mid-year budget's 322 pages? Here's the short version",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "a623fe4748e0d795d479d175b64e279a28fe4eec9386ca213e2c7c16a480c7b2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261210-au-myefo-net-savings-preview"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
     {
       "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
       "title": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
@@ -132,6 +173,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-09T11:06:54+00:00",
       "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:af348bc93146d9d2c5a8185b",
+      "title": "Subway security ramped up in NYC after fatal attack on chef",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-09/nypd-and-national-guard-increase-subway-presence-after-attack/107478294"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ca1ed3db4c1658964c11f2fa2d1707c9c51e9fce894655db87ca70ce61e5b612"
+      ],
+      "observations": [
+        {
+          "input_id": "f01ddd25a6a023e60d57e5451a8eb222bb2b3561d401375901ef89c1be500c4f",
+          "version": "ca1ed3db4c1658964c11f2fa2d1707c9c51e9fce894655db87ca70ce61e5b612",
+          "title": "Subway security ramped up in NYC after fatal attack on chef",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "f01ddd25a6a023e60d57e5451a8eb222bb2b3561d401375901ef89c1be500c4f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T22:55:18.869000+00:00",
+      "related_event_ids": [
+        "20261208-nyc-subway-security-expansion"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
       "lead_id": "lead:f0cff3a79263d3f115966aab",
@@ -11891,45 +11973,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-11T10:09:00+00:00",
       "first_seen_at": "2026-12-11T10:09:00+00:00"
-    },
-    {
-      "lead_id": "lead:0112925dc2ad0eaa2255af0a",
-      "title": "No time to read the mid-year budget's 322 pages? Here's the short version",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "98cdb4f4ccfe1a1f2067b288c3fce52bb511b9287bf1a989fea0951dbc7960c8"
-      ],
-      "observations": [
-        {
-          "input_id": "a623fe4748e0d795d479d175b64e279a28fe4eec9386ca213e2c7c16a480c7b2",
-          "version": "98cdb4f4ccfe1a1f2067b288c3fce52bb511b9287bf1a989fea0951dbc7960c8",
-          "title": "No time to read the mid-year budget's 322 pages? Here's the short version",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "a623fe4748e0d795d479d175b64e279a28fe4eec9386ca213e2c7c16a480c7b2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
       "lead_id": "lead:01ab655cd788b51b77af96d5",
@@ -40589,6 +40632,240 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:1996f1d39813b5eade7cf3e8",
+      "title": "Strategia de apărare a Franţei pentru următorul deceniu",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/in-lume/strategia-de-aparare-a-frantei-pentru-urmatorul-deceniu-id238895.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5640dfdc3d0b8a3ea766181394897914467d0ad5c28f3fda2d854b98be4f431c"
+      ],
+      "observations": [
+        {
+          "input_id": "ae1a3352650eb645fc794cbfb20a2c1941426e282e3b41a05787b671bf75a0eb",
+          "version": "5640dfdc3d0b8a3ea766181394897914467d0ad5c28f3fda2d854b98be4f431c",
+          "title": "Strategia de apărare a Franţei pentru următorul deceniu",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ae1a3352650eb645fc794cbfb20a2c1941426e282e3b41a05787b671bf75a0eb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+      "retry_at": "2026-12-11T22:55:18.869000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:19a0343eb288a771f81105db",
+      "title": "Muere un niño palestino de tres años tiroteado por el Ejército de Israel en el norte de Gaza",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-muere-nino-palestino-tres-anos-tiroteado-ejercito-israel-norte-gaza-20261210143220.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3d3dd1c5ed8ca6a9c2e5f9541b60a97ec611b7c32786c214d18a3cd9dce4f42f"
+      ],
+      "observations": [
+        {
+          "input_id": "ca86c48c7f26e50977fe79ce9350731dfaa6d6966783a2314ddcbe2dd536c8c8",
+          "version": "3d3dd1c5ed8ca6a9c2e5f9541b60a97ec611b7c32786c214d18a3cd9dce4f42f",
+          "title": "Muere un niño palestino de tres años tiroteado por el Ejército de Israel en el norte de Gaza",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ca86c48c7f26e50977fe79ce9350731dfaa6d6966783a2314ddcbe2dd536c8c8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+      "retry_at": "2026-12-11T22:55:18.869000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:19b141b3725cf52ef08ad8a7",
+      "title": "Trailblazing Liberal MP Sharman Stone remembered",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-10/sharman-stone-state-memorial-liberal-party-mp-shepparton/107483664"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "baa639ebb4cc51ebbc5df86d3d2c85717a995ab3807aad2b6c301a30c311db4d"
+      ],
+      "observations": [
+        {
+          "input_id": "7f62c1a91799ae0b0f1326deaac2b567c11359e39776f6ff6b85cd36da10e844",
+          "version": "baa639ebb4cc51ebbc5df86d3d2c85717a995ab3807aad2b6c301a30c311db4d",
+          "title": "Trailblazing Liberal MP Sharman Stone remembered",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7f62c1a91799ae0b0f1326deaac2b567c11359e39776f6ff6b85cd36da10e844"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+      "retry_at": "2026-12-11T22:55:18.869000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:19d4a4b701dd0c409f30131e",
+      "title": "Percheziții domiciliare în București într-un dosar penal privind trafic de minori",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/romania/perchezitii-domiciliare-in-bucuresti-intr-un-dosar-penal-privind-trafic-de-minori-id238885.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7137194e184848f61df45469c87da462948987e6b0a24dddc55573b13288732f"
+      ],
+      "observations": [
+        {
+          "input_id": "2e3c7f8947ac9357918bb8e5c4a51254b52602c42517012b420c009fd549fe1b",
+          "version": "7137194e184848f61df45469c87da462948987e6b0a24dddc55573b13288732f",
+          "title": "Percheziții domiciliare în București într-un dosar penal privind trafic de minori",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2e3c7f8947ac9357918bb8e5c4a51254b52602c42517012b420c009fd549fe1b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+      "retry_at": "2026-12-11T22:55:18.869000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:19e026c7ea3624353f3a0e40",
+      "title": "Best performing money market funds in Nigeria as of November 2026",
+      "urls": [
+        "https://nairametrics.com/2026/12/10/best-performing-money-market-funds-in-nigeria-as-of-november-2026/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f472743bc6ec462365d64911a1dce4acaf73aecdad51785a1dfde61334741187"
+      ],
+      "observations": [
+        {
+          "input_id": "540738d4dbcf326bbe85afd9f4ab1549def05d3f0fc5468441a95a6121626268",
+          "version": "f472743bc6ec462365d64911a1dce4acaf73aecdad51785a1dfde61334741187",
+          "title": "Best performing money market funds in Nigeria as of November 2026",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "540738d4dbcf326bbe85afd9f4ab1549def05d3f0fc5468441a95a6121626268"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+      "retry_at": "2026-12-11T22:55:18.869000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:1a469b3d890e1ddb2e092230",
+      "title": "JL Properties offers flexible payment terms for homebuyers",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/ghana-news-jl-properties-offers-flexible-payment-terms-for-homebuyers.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e5afa4e706a6663b8a9ef919e0cb7ceb21cd9d3dd381f583c58a4c908382f972"
+      ],
+      "observations": [
+        {
+          "input_id": "d3d6e912f643bf6970a023c1dff30d9e13268278ebf3de15ed612d4926c8a1db",
+          "version": "e5afa4e706a6663b8a9ef919e0cb7ceb21cd9d3dd381f583c58a4c908382f972",
+          "title": "JL Properties offers flexible payment terms for homebuyers",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d3d6e912f643bf6970a023c1dff30d9e13268278ebf3de15ed612d4926c8a1db"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+      "retry_at": "2026-12-11T22:55:18.869000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -270297,47 +270574,6 @@
       "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:af348bc93146d9d2c5a8185b",
-      "title": "Subway security ramped up in NYC after fatal attack on chef",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-09/nypd-and-national-guard-increase-subway-presence-after-attack/107478294"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ca1ed3db4c1658964c11f2fa2d1707c9c51e9fce894655db87ca70ce61e5b612"
-      ],
-      "observations": [
-        {
-          "input_id": "f01ddd25a6a023e60d57e5451a8eb222bb2b3561d401375901ef89c1be500c4f",
-          "version": "ca1ed3db4c1658964c11f2fa2d1707c9c51e9fce894655db87ca70ce61e5b612",
-          "title": "Subway security ramped up in NYC after fatal attack on chef",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "f01ddd25a6a023e60d57e5451a8eb222bb2b3561d401375901ef89c1be500c4f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-11T22:55:18.869000+00:00",
-      "related_event_ids": [
-        "20261208-nyc-subway-security-expansion"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
       "lead_id": "lead:029df16d12364adafac36214",
       "title": "07｜新西兰最新排放预测显示长期减排预算面临缺口",
       "urls": [
@@ -274097,240 +274333,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-10T19:32:00+00:00",
       "first_seen_at": "2026-12-10T19:32:00+00:00"
-    },
-    {
-      "lead_id": "lead:1996f1d39813b5eade7cf3e8",
-      "title": "Strategia de apărare a Franţei pentru următorul deceniu",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/in-lume/strategia-de-aparare-a-frantei-pentru-urmatorul-deceniu-id238895.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5640dfdc3d0b8a3ea766181394897914467d0ad5c28f3fda2d854b98be4f431c"
-      ],
-      "observations": [
-        {
-          "input_id": "ae1a3352650eb645fc794cbfb20a2c1941426e282e3b41a05787b671bf75a0eb",
-          "version": "5640dfdc3d0b8a3ea766181394897914467d0ad5c28f3fda2d854b98be4f431c",
-          "title": "Strategia de apărare a Franţei pentru următorul deceniu",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ae1a3352650eb645fc794cbfb20a2c1941426e282e3b41a05787b671bf75a0eb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
-      "retry_at": "2026-12-11T22:55:18.869000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:19a0343eb288a771f81105db",
-      "title": "Muere un niño palestino de tres años tiroteado por el Ejército de Israel en el norte de Gaza",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-muere-nino-palestino-tres-anos-tiroteado-ejercito-israel-norte-gaza-20261210143220.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3d3dd1c5ed8ca6a9c2e5f9541b60a97ec611b7c32786c214d18a3cd9dce4f42f"
-      ],
-      "observations": [
-        {
-          "input_id": "ca86c48c7f26e50977fe79ce9350731dfaa6d6966783a2314ddcbe2dd536c8c8",
-          "version": "3d3dd1c5ed8ca6a9c2e5f9541b60a97ec611b7c32786c214d18a3cd9dce4f42f",
-          "title": "Muere un niño palestino de tres años tiroteado por el Ejército de Israel en el norte de Gaza",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ca86c48c7f26e50977fe79ce9350731dfaa6d6966783a2314ddcbe2dd536c8c8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
-      "retry_at": "2026-12-11T22:55:18.869000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:19b141b3725cf52ef08ad8a7",
-      "title": "Trailblazing Liberal MP Sharman Stone remembered",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-10/sharman-stone-state-memorial-liberal-party-mp-shepparton/107483664"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "baa639ebb4cc51ebbc5df86d3d2c85717a995ab3807aad2b6c301a30c311db4d"
-      ],
-      "observations": [
-        {
-          "input_id": "7f62c1a91799ae0b0f1326deaac2b567c11359e39776f6ff6b85cd36da10e844",
-          "version": "baa639ebb4cc51ebbc5df86d3d2c85717a995ab3807aad2b6c301a30c311db4d",
-          "title": "Trailblazing Liberal MP Sharman Stone remembered",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7f62c1a91799ae0b0f1326deaac2b567c11359e39776f6ff6b85cd36da10e844"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
-      "retry_at": "2026-12-11T22:55:18.869000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:19d4a4b701dd0c409f30131e",
-      "title": "Percheziții domiciliare în București într-un dosar penal privind trafic de minori",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/perchezitii-domiciliare-in-bucuresti-intr-un-dosar-penal-privind-trafic-de-minori-id238885.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7137194e184848f61df45469c87da462948987e6b0a24dddc55573b13288732f"
-      ],
-      "observations": [
-        {
-          "input_id": "2e3c7f8947ac9357918bb8e5c4a51254b52602c42517012b420c009fd549fe1b",
-          "version": "7137194e184848f61df45469c87da462948987e6b0a24dddc55573b13288732f",
-          "title": "Percheziții domiciliare în București într-un dosar penal privind trafic de minori",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2e3c7f8947ac9357918bb8e5c4a51254b52602c42517012b420c009fd549fe1b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
-      "retry_at": "2026-12-11T22:55:18.869000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:19e026c7ea3624353f3a0e40",
-      "title": "Best performing money market funds in Nigeria as of November 2026",
-      "urls": [
-        "https://nairametrics.com/2026/12/10/best-performing-money-market-funds-in-nigeria-as-of-november-2026/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f472743bc6ec462365d64911a1dce4acaf73aecdad51785a1dfde61334741187"
-      ],
-      "observations": [
-        {
-          "input_id": "540738d4dbcf326bbe85afd9f4ab1549def05d3f0fc5468441a95a6121626268",
-          "version": "f472743bc6ec462365d64911a1dce4acaf73aecdad51785a1dfde61334741187",
-          "title": "Best performing money market funds in Nigeria as of November 2026",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "540738d4dbcf326bbe85afd9f4ab1549def05d3f0fc5468441a95a6121626268"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
-      "retry_at": "2026-12-11T22:55:18.869000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:1a469b3d890e1ddb2e092230",
-      "title": "JL Properties offers flexible payment terms for homebuyers",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-news-jl-properties-offers-flexible-payment-terms-for-homebuyers.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e5afa4e706a6663b8a9ef919e0cb7ceb21cd9d3dd381f583c58a4c908382f972"
-      ],
-      "observations": [
-        {
-          "input_id": "d3d6e912f643bf6970a023c1dff30d9e13268278ebf3de15ed612d4926c8a1db",
-          "version": "e5afa4e706a6663b8a9ef919e0cb7ceb21cd9d3dd381f583c58a4c908382f972",
-          "title": "JL Properties offers flexible payment terms for homebuyers",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d3d6e912f643bf6970a023c1dff30d9e13268278ebf3de15ed612d4926c8a1db"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
-      "retry_at": "2026-12-11T22:55:18.869000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
       "lead_id": "lead:00a4bfc75f0c87cfc49aefed",

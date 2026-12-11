@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T22:52:02+00:00",
+  "generated_at": "2026-12-11T22:55:19+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 71,
-      "pending": 6706,
-      "processed": 219,
-      "recheck_due": 39,
-      "retry_due": 13,
-      "update_candidate": 29
+      "held": 65,
+      "pending": 6705,
+      "processed": 218,
+      "recheck_due": 40,
+      "retry_due": 19,
+      "update_candidate": 30
     },
-    "generated_at": "2026-12-11T22:52:02+00:00",
+    "generated_at": "2026-12-11T22:55:19+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -314,97 +314,61 @@
     "remaining_due": 60
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0650-morning-b-225142553.json",
-    "reviewed_at": "2026-12-11T22:51:42.553Z",
+    "audit_file": "data/editorial-runs/20261212-0650-morning-c-225459224.json",
+    "reviewed_at": "2026-12-11T22:54:59.224Z",
     "stored_event_ids": [
-      "20261208-us-russia-prisoner-exchange-talks",
-      "20261209-nz-emissions-plan-high-court",
-      "20261211-somalia-defence-strategy-2036"
+      "20261210-au-myefo-net-savings-preview",
+      "20261210-canada-iran-human-rights-sanctions",
+      "20261210-fiji-drought-water-distribution",
+      "20261210-yemen-sanaa-university-disputed-strike",
+      "20261211-eu-deficit-bulgaria-hungary",
+      "20261211-eu-ukraine-facility-tenth-payment",
+      "20261211-gulf-of-aden-tanker-security-incident",
+      "20261211-us-venezuela-tps-administrative-stay"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:11a3b2a67d8d9c57e74b16a1",
-        "reason": "核读Punch 12月10日，总统办公室副总统发言人宣布次日拟到访，非实际访问结果；未找到已完成访问的登记来源具体公告。待查实际到访及新的安全决策。"
-      },
-      {
-        "lead_id": "lead:1d4556ee37520729e2a2d814",
-        "reason": "Daily Star具体URL返回not accessible，未得到赔偿决定的正文。"
-      },
-      {
-        "lead_id": "lead:2cc9e5b04527ec9d2a1446c7",
-        "reason": "RNZ具体URL返回not accessible，既有Bunnings档案为7万条客户及供应商记录，不能仅凭标题确认不同的受影响人数口径。"
-      },
-      {
-        "lead_id": "lead:8019c5ad8b7570ea3544543b",
-        "reason": "RNZ具体URL返回not accessible，无法判断撤离后续有无实质新事实。"
-      },
-      {
-        "lead_id": "lead:dd7efdbc98c8497a7b3d5218",
-        "reason": "Hiiraan具体评论页返回not accessible，未核实是否有独立于IGAD旧停火倡议的新事实。"
-      },
-      {
-        "lead_id": "lead:f02f5f86acae87f70658f8d4",
-        "reason": "RNZ具体URL返回not accessible，不能仅标题结清与另一撤离报道的重复关系。"
-      },
-      {
-        "lead_id": "lead:82dea3a7843f9ec2c3536853",
-        "reason": "CBC具体URL返回not accessible，不能验证交易阶段与金额。"
-      },
-      {
-        "lead_id": "lead:8331a0ea2870be498856930a",
-        "reason": "CBC具体URL返回not accessible，未取得正文；普通地方动物救助标题暂不列公开。"
-      },
-      {
-        "lead_id": "lead:84b8c01a7c9a494f21b9c128",
-        "reason": "Agência Brasil具体URL返回not accessible，已对照既有12月7日尼日利亚观察期结束报道，但未读取当前版本，不能凭标题销账。"
-      },
-      {
-        "lead_id": "lead:7fcd57c7d464b090f4d86c49",
-        "reason": "核读LB.ua 12月7日伦敦克里米亚平台峰会发言，媒体未登记，所引政治犯统计和严重指控须进一步核读英国政府或已登记媒体具体原文。"
-      }
-    ],
-    "rejected_count": 7
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-12",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 7,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 3
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "美洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "非洲": {
         "new_publications": 3,
@@ -419,16 +383,16 @@
         "target_gap": 7
       },
       "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       }
     },
     "unknown_first_publication_count": 113,
@@ -442,12 +406,13 @@
       "event_ids": [
         "20261208-us-russia-prisoner-exchange-talks",
         "20261210-bulgaria-russia-sanctions-nuclear-exemptions",
+        "20261211-eu-ukraine-facility-tenth-payment",
         "20261211-russia-iea-oil-output-november",
         "20261211-ukraine-kyiv-blast-investigation"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [
@@ -460,11 +425,13 @@
     "胡塞沙特战区": {
       "event_ids": [
         "20261210-turkiye-iom-gaza-aid-appeal",
+        "20261210-yemen-sanaa-university-disputed-strike",
+        "20261211-gulf-of-aden-tanker-security-incident",
         "20261211-saudi-western-air-defense-statement"
       ],
-      "distinct_events": 2,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 1
     }
   },
   "audio": {

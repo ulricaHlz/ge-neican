@@ -11,7 +11,7 @@ def git(repo,*args):
 
 
 def materialize_reviewed(repo):
-    for args in [('-m','unittest','discover','-s','tests'),
+    for args in [('pipeline/run_checks.py','news'),
                  ('pipeline/editorial_intake.py','--apply'),
                  ('pipeline/reviewed_publish.py','--apply'),
                  ('pipeline/event_merge.py','--apply'),

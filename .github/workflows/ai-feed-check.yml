@@ -1,0 +1,44 @@
+name: AI feed integrity
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ai-feed.xml'
+      - 'data/ai/**'
+      - 'assets/ai/**'
+      - 'pipeline/ai_*.py'
+      - 'pipeline/render_ai_math.py'
+      - 'pipeline/run_checks.py'
+      - 'tests/test_ai_*.py'
+      - '.github/workflows/ai-feed-check.yml'
+  pull_request:
+    paths:
+      - 'ai-feed.xml'
+      - 'data/ai/**'
+      - 'assets/ai/**'
+      - 'pipeline/ai_*.py'
+      - 'pipeline/render_ai_math.py'
+      - 'pipeline/run_checks.py'
+      - 'tests/test_ai_*.py'
+      - '.github/workflows/ai-feed-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ai-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check AI subscription source and generated feed
+        run: |
+          python -B pipeline/ai_feed.py --check
+          python -B pipeline/run_checks.py ai
+      - name: Explain an AI-only failure
+        if: failure()
+        run: |
+          echo '## AI subscription checks failed' >> "$GITHUB_STEP_SUMMARY"
+          echo 'AI source, generated XML or AI safety tests need repair. International-news intake and Pages use separate news checks and are not blocked by this workflow. Do not remove existing items or skip AI validation to clear this alert.' >> "$GITHUB_STEP_SUMMARY"

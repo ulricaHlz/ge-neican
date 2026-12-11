@@ -24,7 +24,7 @@ jobs:
           python-version: '3.12'
       - name: Validate approvals and materialize public archives
         run: |
-          python -B -m unittest discover -s tests
+          python -B pipeline/run_checks.py news
           git pull --ff-only origin main
           python -B pipeline/editorial_intake.py --apply
           python -B pipeline/reviewed_publish.py --apply

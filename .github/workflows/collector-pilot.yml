@@ -29,7 +29,7 @@ jobs:
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install 'sentence-transformers>=3,<6'
       - run: python pipeline/semantic_pairs.py
-      - run: python -m unittest discover -s tests
+      - run: python -B pipeline/run_checks.py news
       - run: python -B pipeline/period_evidence.py
       - name: Save archive quality measurements
         run: python -B pipeline/quality_report.py > pilot-output/quality-report.json

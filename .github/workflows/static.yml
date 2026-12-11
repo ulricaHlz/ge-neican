@@ -37,9 +37,9 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Validate topic subscriptions
+      - name: Validate international-news publishing checks
         run: |
-          python -B -m unittest discover -s tests
+          python -B pipeline/run_checks.py news
           echo "SITE_REVISION=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Setup Pages
         uses: actions/configure-pages@v5

@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T11:35:08+00:00",
+  "generated_at": "2026-12-11T12:55:04+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 57,
-      "pending": 6757,
-      "processed": 181,
-      "recheck_due": 41,
-      "retry_due": 5,
+      "held": 55,
+      "pending": 6755,
+      "processed": 182,
+      "recheck_due": 42,
+      "retry_due": 7,
       "update_candidate": 36
     },
-    "generated_at": "2026-12-11T11:35:08+00:00",
+    "generated_at": "2026-12-11T12:55:04+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 64,
-      "due": 53,
+      "due": 64,
       "closed": 81
     },
     "due_items": [
@@ -308,27 +308,18 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 41
+    "remaining_due": 52
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-1650-close-085004388.json",
-    "reviewed_at": "2026-12-11T08:50:04.388Z",
+    "audit_file": "data/editorial-runs/20261211-2050-evening-cyber-125442204.json",
+    "reviewed_at": "2026-12-11T12:54:42.204Z",
     "stored_event_ids": [
-      "20261207-nigeria-adamawa-security-response",
-      "20261208-mcc-tonga-threshold-solomon-compact-selection"
+      "20261211-au-cyber-ai-g20-talks",
+      "20261211-au-family-law-register-breach"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "reason": "重新打开总理府所列15年安排具体原文仍不可访问，未解决原记录中官方文本冲突；不确认争议票数。"
-      },
-      {
-        "lead_id": "lead:6d53d1313617ca3b4085cc2f",
-        "reason": "RNZ具体原文再次打开失败，未确认实际雷击情况，旧天气预警不能充当实况。"
-      }
-    ],
-    "rejected_count": 3
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-11",
@@ -383,8 +374,8 @@
         "target_gap": 4
       },
       "大洋洲": {
-        "new_publications": 8,
-        "recent_new_events": 7,
+        "new_publications": 10,
+        "recent_new_events": 9,
         "older_backfills": 1,
         "earlier_event_dates": 8,
         "updated_events": 1,
@@ -392,7 +383,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 1
       }
     },
     "unknown_first_publication_count": 113,

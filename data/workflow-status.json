@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T06:09:29+00:00",
+  "generated_at": "2026-12-11T06:12:20+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -437,10 +437,10 @@
     "pending_total": 0,
     "completed_total": 14,
     "completed_unique_episodes": 13,
-    "status": "attention",
+    "status": "receipt_current",
     "execution_status": "receipt_current",
     "handoff": {
-      "status": "pending_public_approval",
+      "status": "private_by_user",
       "lead_count": 9
     },
     "ximalaya": "not_required_by_user",
@@ -460,6 +460,14 @@
       "status": "stale"
     }
   ],
+  "relay_execution": {
+    "status": "source_access_limited",
+    "checked_at": "2026-12-11T06:12:19.748823+00:00",
+    "sources_checked": 2,
+    "sources_available": 1,
+    "sources_unavailable": 1,
+    "public_batches_written": 0
+  },
   "source_health": {
     "evidence_file": "data/source-health.json",
     "generated_at": "2026-12-11T06:09:20+00:00",

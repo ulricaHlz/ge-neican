@@ -76,7 +76,7 @@ def build_report(root, now, revision=None, acceptance=None):
     audio['execution_status'] = audio['status']
     handoff = audio_raw.get('lead_handoff', {})
     handoff = handoff if isinstance(handoff, dict) else {}
-    allowed_handoffs = {'unknown', 'not_required', 'handed_off', 'remote_verified',
+    allowed_handoffs = {'unknown', 'not_required', 'handed_off', 'remote_verified', 'private_by_user',
                         'pending', 'prepared_not_remotely_verified', 'pending_public_approval',
                         'blocked_by_public_disclosure_approval', 'blocked_by_github_write_403',
                         'blocked_by_automatic_approval_review'}
@@ -87,7 +87,7 @@ def build_report(root, now, revision=None, acceptance=None):
     if type(count) is int and count >= 0:
         audio['handoff']['lead_count'] = count
     if audio['status'] == 'receipt_current' and handoff_status not in {
-            'unknown', 'not_required', 'handed_off', 'remote_verified'}:
+            'unknown', 'not_required', 'handed_off', 'remote_verified', 'private_by_user'}:
         audio['status'] = 'attention'
     audio_policy = read(root / 'registry/audio-policy.json', {})
     audio['ximalaya'] = ('not_required_by_user' if audio_policy.get('ximalaya', {}).get('enabled') is False
@@ -100,6 +100,19 @@ def build_report(root, now, revision=None, acceptance=None):
         relay.append(dict(chat_id=row['chat_id'], last_successful_read_at=row.get('last_successful_read_at'),
                           gap=row.get('gap'), status='attention' if row.get('gap') else
                           'unknown' if age is None or age < 0 else 'stale' if age > 8 else 'receipt_current'))
+    execution = read(root / 'data/relay-state.json', {}).get('execution', {})
+    execution = execution if isinstance(execution, dict) else {}
+    execution_status = execution.get('status')
+    allowed_execution = {'source_access_limited', 'checked', 'metadata_unchanged', 'unknown'}
+    relay_execution = dict(status=execution_status if isinstance(execution_status, str)
+                           and execution_status in allowed_execution else 'unknown')
+    checked = valid_time(execution.get('checked_at'))
+    if checked and checked <= instant:
+        relay_execution['checked_at'] = execution['checked_at']
+    for key in ('sources_checked', 'sources_available', 'sources_unavailable', 'public_batches_written'):
+        value = execution.get(key)
+        if type(value) is int and value >= 0:
+            relay_execution[key] = value
     deployment = dict(status='not_checked', revision=revision)
     if acceptance:
         required = {'release.json', 'index.html', 'data/index.json', *[f'data/{d}.json' for d in days],
@@ -130,7 +143,7 @@ def build_report(root, now, revision=None, acceptance=None):
                     stored_event_ids=sorted(stored), approved_not_stored=sorted(pending),
                     held=[dict(lead_id=d['lead_id'], reason=d.get('reason')) for d in latest.get('decisions', []) if d['decision']=='held'],
                     rejected_count=sum(d['decision']=='rejected' for d in latest.get('decisions', []))),
-                daily_coverage=status['daily_coverage'], theaters=theaters, audio=audio, relay=relay, source_health=source_summary,
+                daily_coverage=status['daily_coverage'], theaters=theaters, audio=audio, relay=relay, relay_execution=relay_execution, source_health=source_summary,
                 deployment=deployment,
                 notice='Derived view of existing evidence. Receipt current is not full coverage. Stored is not deployed. Theater counts use explicit tags; suspected duplicate event IDs require editorial correction. No factual approval or source read is implied.')
 

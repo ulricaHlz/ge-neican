@@ -75,6 +75,24 @@ class WorkflowReportTests(unittest.TestCase):
         self.assertNotIn('PRIVATE ERROR TEXT', json.dumps(audio))
         self.assertNotIn('C:/private', json.dumps(audio))
 
+    def test_user_private_leads_choice_is_not_reported_as_an_execution_failure(self):
+        self.put('data/audio-runs/latest.json', dict(finished_at=NOW,
+                 lead_handoff=dict(status='private_by_user', lead_count=9)))
+        audio = build_report(self.root, NOW)['audio']
+        self.assertEqual(audio['handoff'], dict(status='private_by_user', lead_count=9))
+        self.assertEqual(audio['status'], 'receipt_current')
+
+    def test_relay_execution_only_copies_statistics_not_private_source_details(self):
+        self.put('data/relay-state.json', dict(inputs=[], execution=dict(
+                 checked_at=NOW, status='source_access_limited', sources_checked=2,
+                 sources_available=1, sources_unavailable=1, source_id='PRIVATE CHAT',
+                 error='PRIVATE ERROR')))
+        report = build_report(self.root, NOW)
+        self.assertEqual(report['relay_execution']['sources_unavailable'], 1)
+        self.assertEqual(report['relay_execution']['status'], 'source_access_limited')
+        self.assertNotIn('PRIVATE CHAT', json.dumps(report))
+        self.assertNotIn('PRIVATE ERROR', json.dumps(report))
+
     def test_untrusted_handoff_status_cannot_leak_private_text(self):
         self.put('data/audio-runs/latest.json', dict(finished_at=NOW,
                  lead_handoff=dict(status='C:/private', lead_count='PRIVATE TEXT')))

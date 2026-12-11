@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T08:46:47+00:00",
+  "generated_at": "2026-12-11T08:48:40+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 53,
-      "pending": 6067,
-      "processed": 172,
-      "recheck_due": 47,
+      "held": 58,
+      "pending": 6063,
+      "processed": 178,
+      "recheck_due": 41,
       "retry_due": 4,
-      "update_candidate": 37
+      "update_candidate": 36
     },
-    "generated_at": "2026-12-11T08:46:47+00:00",
+    "generated_at": "2026-12-11T08:48:40+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 59,
+      "open": 64,
       "due": 50,
       "closed": 81
     },
@@ -308,31 +308,37 @@
     "remaining_due": 38
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
-    "reviewed_at": "2026-12-11T08:46:27.907Z",
+    "audit_file": "data/editorial-runs/20261211-1650-priority-084822144.json",
+    "reviewed_at": "2026-12-11T08:48:22.144Z",
     "stored_event_ids": [
-      "20261209-brazil-rio-tourism-fee-first-vote"
+      "20261205-reko-diq",
+      "20261209-us-mexico-cjng-financial-sanctions",
+      "20261210-uk-eritrea-visitor-visa-suspension"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:354209ce4898e54641cbdc57",
-        "reason": "欧洲理事会具体公告URL打开失败，未读正文，不能确认简报安排。"
+        "lead_id": "lead:04dba765c85b22e6d97d0732",
+        "reason": "AllAfrica具体原文打开失败，已知IGAD原声明已发布，但无法核对该转载是否出现新事实。"
       },
       {
-        "lead_id": "lead:3569b816824a8558743e2499",
-        "reason": "BBC Mundo具体链接打开失败，未读正文，不能判定采访新增事实及价值。"
+        "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
+        "reason": "实际核读半岛电视台12月9日更新正文，与原事件相同；该文的后续人员情况与AA报道口径不同，需要核实后续官方通报，暂不改数字。"
       },
       {
-        "lead_id": "lead:356d61517f2d79ce2bf8a9fb",
-        "reason": "实际核读NASA 12月9日合同公告，潜在合同总值4580万美元，基本期2027年1月4日至9月30日；NASA域名尚未在当前official_hosts登记，需核查来源登记后再审。"
+        "lead_id": "lead:89ea9a120e8642c0ad571d1c",
+        "reason": "实际核读Dawn 12月8日内阁发言，部分归责说法与其他来源存在差异，巴澳通话另以登记AA来源审核更新；其余新增主张待核。"
       },
       {
-        "lead_id": "lead:35d9cf36bd5b4c89a15cc928",
-        "reason": "安纳多卢通讯社具体网页仅返回标题和站点导航，无内阁名单正文，不能据此核准组合分配；既有组阁事件已公开。"
+        "lead_id": "lead:155f2ba6005651cdf7ceb808",
+        "reason": "实际核读Dawn 12月8日跨境行动报道，原事件已存在，尚需对照原事件确切ID及逐项数字；不重复新建。"
+      },
+      {
+        "lead_id": "lead:5a5f313064e986f1f0ab7097",
+        "reason": "Daily Star原始网页打开失败；无法确认是否包含既有巴阿跨境行动之外的增量。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-11",
@@ -343,7 +349,7 @@
         "recent_new_events": 9,
         "older_backfills": 0,
         "earlier_event_dates": 8,
-        "updated_events": 6,
+        "updated_events": 7,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -363,28 +369,28 @@
         "target_gap": 3
       },
       "美洲": {
-        "new_publications": 9,
-        "recent_new_events": 9,
+        "new_publications": 10,
+        "recent_new_events": 10,
         "older_backfills": 0,
-        "earlier_event_dates": 9,
+        "earlier_event_dates": 10,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "大洋洲": {
         "new_publications": 7,

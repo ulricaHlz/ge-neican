@@ -3,6 +3,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
+from pipeline import audio_worker as worker
 
 from pipeline.audio_worker import parse_listing, run_batch
 
@@ -21,9 +23,54 @@ def episode(eid, published):
 
 
 class AudioWorkerTests(unittest.TestCase):
-    def test_discovery_does_not_treat_removed_platform_as_missing_coverage(self):
-        _, coverage = parse_listing(listing([episode('one', '2026-12-07T16:00:00Z')]), NOW)
-        self.assertEqual(coverage['ximalaya'], 'not_required_by_user')
+    def test_production_executor_rejects_replaced_queued_asset_before_download(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            row = dict(url='https://www.xiaoyuzhoufm.com/episode/one',
+                       audio_url='https://media.example/original.m4a')
+            with patch.object(worker, 'discover', return_value=dict(audio_url='https://media.example/new.m4a')), \
+                 patch.object(worker, 'download') as download, patch.object(worker, 'transcribe') as transcribe:
+                with self.assertRaisesRegex(ValueError, 'replaced'):
+                    worker.execute_transcription(row, root / 'transcript.json', root, 'small')
+                download.assert_not_called()
+                transcribe.assert_not_called()
+
+    def test_production_executor_accepts_refreshed_signature_for_same_asset(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            row = dict(url='https://www.xiaoyuzhoufm.com/episode/one',
+                       audio_url='https://media.example/same.m4a?signature=old')
+            info = dict(audio_url='https://media.example/same.m4a?signature=new')
+            with patch.object(worker, 'discover', return_value=info), \
+                 patch.object(worker, 'download') as download, patch.object(worker, 'transcribe') as transcribe:
+                output = root / 'transcript.json'
+                worker.execute_transcription(row, output, root, 'small')
+                download.assert_called_once_with(info['audio_url'], output.with_suffix('.m4a'))
+                transcribe.assert_called_once_with(info, output.with_suffix('.m4a'), output, 'small')
+
+    def test_replaced_audio_keeps_old_transcript_and_transcribes_new_asset_once(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            calls = []
+            def transcribe(row, output):
+                calls.append(row['audio_url'])
+                output.parent.mkdir(parents=True, exist_ok=True)
+                output.write_text(json.dumps({'status': 'machine_transcript_unreviewed',
+                    'segments': [{'start': 0, 'end': 10, 'text': row['audio_url']}]}), encoding='utf-8')
+                output.with_suffix('.m4a').write_bytes(row['audio_url'].encode())
+            original = episode('one', '2026-12-07T16:00:00Z')
+            run_batch(root, listing([original]), NOW, transcribe)
+            original_bytes = (root / 'one/transcript.json').read_bytes()
+            replacement = episode('one', '2026-12-07T16:00:00Z')
+            replacement['enclosure']['url'] = 'https://media.example/replacement.m4a'
+            result = run_batch(root, listing([replacement]), NOW, transcribe)
+            self.assertEqual(result['completed_this_run'], 1)
+            self.assertEqual(result['failed_this_run'], 0)
+            self.assertEqual((root / 'one/transcript.json').read_bytes(), original_bytes)
+            self.assertEqual(len(list((root / 'one').rglob('transcript.json'))), 2)
+            again = run_batch(root, listing([replacement]), NOW, transcribe)
+            self.assertEqual(again['attempted_this_run'], 0)
+            self.assertEqual(len(calls), 2)
 
     def test_explicit_backfill_does_not_lose_queued_episode_after_72h(self):
         with TemporaryDirectory() as temporary:

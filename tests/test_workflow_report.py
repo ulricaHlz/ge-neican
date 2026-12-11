@@ -62,6 +62,27 @@ class WorkflowReportTests(unittest.TestCase):
         self.put('data/audio-runs/latest.json', {'finished_at': NOW, 'discovery': {'ximalaya': 'coverage_unknown'}})
         self.assertEqual(build_report(self.root, NOW)['audio']['ximalaya'], 'not_required_by_user')
 
+    def test_current_audio_execution_does_not_hide_blocked_handoff(self):
+        self.put('data/audio-runs/latest.json', dict(finished_at=NOW, failed_this_run=0,
+                 pending_total=0, completed_total=14, completed_unique_episodes=13,
+                 lead_handoff=dict(status='pending_public_approval', lead_count=9,
+                                   error='PRIVATE ERROR TEXT', private_path='C:/private')))
+        audio = build_report(self.root, NOW)['audio']
+        self.assertEqual(audio['status'], 'attention')
+        self.assertEqual(audio['execution_status'], 'receipt_current')
+        self.assertEqual(audio['completed_unique_episodes'], 13)
+        self.assertEqual(audio['handoff'], dict(status='pending_public_approval', lead_count=9))
+        self.assertNotIn('PRIVATE ERROR TEXT', json.dumps(audio))
+        self.assertNotIn('C:/private', json.dumps(audio))
+
+    def test_untrusted_handoff_status_cannot_leak_private_text(self):
+        self.put('data/audio-runs/latest.json', dict(finished_at=NOW,
+                 lead_handoff=dict(status='C:/private', lead_count='PRIVATE TEXT')))
+        audio = build_report(self.root, NOW)['audio']
+        self.assertEqual(audio['handoff'], dict(status='unknown'))
+        self.assertNotIn('C:/private', json.dumps(audio))
+        self.assertNotIn('PRIVATE TEXT', json.dumps(audio))
+
     def test_missing_stale_and_failed_audio_are_not_healthy(self):
         self.assertEqual(build_report(self.root, NOW)['audio']['status'], 'unknown')
         self.put('data/audio-runs/latest.json', dict(finished_at='2026-12-07T00:00:00Z', failed_this_run=0))

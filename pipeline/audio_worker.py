@@ -13,6 +13,7 @@ import os
 from pathlib import Path
 import shutil
 import urllib.request
+from urllib.parse import urlsplit, urlunsplit
 
 try:
     from .audio_queue import merge_episodes, select_work, mark_failure
@@ -76,16 +77,57 @@ def parse_listing(page, now):
     return rows, coverage
 
 
+def media_identity(url):
+    parsed = urlsplit(url)
+    return urlunsplit((parsed.scheme.lower(), parsed.netloc.lower(), parsed.path, '', ''))
+
+
+def execute_transcription(row, output, root, model):
+    if shutil.disk_usage(root).free < 32 * 1024 * 1024:
+        raise OSError('Insufficient disk space: at least 32 MiB free required before another episode')
+    info = discover(row['url'])
+    queued = row.get('audio_url')
+    if queued and media_identity(queued) != media_identity(info['audio_url']):
+        raise ValueError('Queued audio asset was replaced; refusing to transcribe a different version')
+    audio = output.with_suffix('.m4a')
+    output.parent.mkdir(parents=True, exist_ok=True)
+    if not audio.exists():
+        download(info['audio_url'], audio)
+    transcribe(info, audio, output, model)
+
+
+def assign_transcript_paths(rows):
+    """Keep a replacement media asset separate from its episode's old transcript."""
+    owners = {}
+    for row in rows:
+        episode_id = row['episode_id']
+        identity = media_identity(row.get('audio_url') or row['url'])
+        owner = owners.setdefault(episode_id, identity)
+        if not row.get('transcript_relative_path'):
+            prefix = Path(episode_id)
+            if identity != owner:
+                prefix = prefix / 'revisions' / hashlib.sha256(identity.encode()).hexdigest()[:20]
+            row['transcript_relative_path'] = (prefix / 'transcript.json').as_posix()
+
+
+def private_transcript_path(root, row):
+    path = root / row['transcript_relative_path']
+    if not path.resolve().is_relative_to(root.resolve()):
+        raise ValueError('Private transcript must remain inside the audio work directory')
+    return path
+
+
 def run_batch(root, page, now, transcriber, max_episodes=2, keep_audio=False, episode_ids=None):
     root = Path(root)
     ledger = root / 'audio-state.json'
     state = json.loads(ledger.read_text(encoding='utf-8')) if ledger.exists() else {'items': []}
     rows, coverage = parse_listing(page, now)
     state['items'] = merge_episodes(state['items'], rows)
+    assign_transcript_paths(state['items'])
     # Historical metadata alone is insufficient: verify each claimed private file.
     recovered = []
     for row in state['items']:
-        transcript = root / row['episode_id'] / 'transcript.json'
+        transcript = private_transcript_path(root, row)
         audio = transcript.with_suffix('.m4a')
         if transcript.exists() and audio.exists() and audio.stat().st_size:
             try:
@@ -126,7 +168,7 @@ def run_batch(root, page, now, transcriber, max_episodes=2, keep_audio=False, ep
     work = select_work(selection, now, retry_hours=retry_hours)[:max_episodes]
     for row in work:
         result['attempted_this_run'] += 1
-        output = root / row['episode_id'] / 'transcript.json'
+        output = private_transcript_path(root, row)
         receipt = dict(episode_id=row['episode_id'], url=row['url'], title=row['title'],
                        published_at=row['published_at'])
         try:
@@ -168,6 +210,7 @@ def run_batch(root, page, now, transcriber, max_episodes=2, keep_audio=False, ep
         write_json(root / 'last-run.json', result)
     result['pending_total'] = sum(not x.get('transcript_available') for x in state['items'])
     result['completed_total'] = sum(bool(x.get('transcript_available')) for x in state['items'])
+    result['completed_unique_episodes'] = len({x['episode_id'] for x in state['items'] if x.get('transcript_available')})
     result['finished_at'] = datetime.now(timezone.utc).isoformat(timespec='seconds')
     write_json(root / 'last-run.json', result)
     return result
@@ -199,14 +242,7 @@ def main():
         request = urllib.request.Request(args.show_url, headers={'User-Agent': 'Mozilla/5.0'})
         page = urllib.request.urlopen(request, timeout=30).read().decode('utf-8')
         def execute(row, output):
-            if shutil.disk_usage(args.root).free < 32 * 1024 * 1024:
-                raise OSError('Insufficient disk space: at least 32 MiB free required before another episode')
-            info = discover(row['url'])
-            audio = output.with_suffix('.m4a')
-            output.parent.mkdir(parents=True, exist_ok=True)
-            if not audio.exists():
-                download(info['audio_url'], audio)
-            transcribe(info, audio, output, args.model)
+            execute_transcription(row, output, args.root, args.model)
         result = run_batch(args.root, page, datetime.now(timezone.utc), execute, args.max_episodes, args.keep_audio, args.episode_id)
         print(json.dumps(result, ensure_ascii=False))
         if result['failed_this_run']:

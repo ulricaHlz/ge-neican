@@ -68,11 +68,27 @@ def build_report(root, now, revision=None, acceptance=None):
                                         minimum_goal=minimum, minimum_gap=max(0, minimum-len(eligible)))
     audio_raw = read(root / 'data/audio-runs/latest.json', {})
     audio = {k: audio_raw[k] for k in ('finished_at', 'checked_at', 'attempted_this_run',
-             'completed_this_run', 'failed_this_run', 'pending_total', 'completed_total') if k in audio_raw}
+             'completed_this_run', 'failed_this_run', 'pending_total', 'completed_total', 'completed_unique_episodes') if k in audio_raw}
     audio_time = valid_time(audio.get('finished_at') or audio.get('checked_at'))
     age_hours = (instant-audio_time).total_seconds()/3600 if audio_time else None
     audio['status'] = ('unknown' if age_hours is None or age_hours < 0 else 'stale' if age_hours > 8
                        else 'attention' if audio.get('failed_this_run') or audio.get('pending_total') else 'receipt_current')
+    audio['execution_status'] = audio['status']
+    handoff = audio_raw.get('lead_handoff', {})
+    handoff = handoff if isinstance(handoff, dict) else {}
+    allowed_handoffs = {'unknown', 'not_required', 'handed_off', 'remote_verified',
+                        'pending', 'prepared_not_remotely_verified', 'pending_public_approval',
+                        'blocked_by_public_disclosure_approval', 'blocked_by_github_write_403',
+                        'blocked_by_automatic_approval_review'}
+    handoff_status = handoff.get('status')
+    handoff_status = handoff_status if isinstance(handoff_status, str) and handoff_status in allowed_handoffs else 'unknown'
+    audio['handoff'] = dict(status=handoff_status)
+    count = handoff.get('lead_count')
+    if type(count) is int and count >= 0:
+        audio['handoff']['lead_count'] = count
+    if audio['status'] == 'receipt_current' and handoff_status not in {
+            'unknown', 'not_required', 'handed_off', 'remote_verified'}:
+        audio['status'] = 'attention'
     audio_policy = read(root / 'registry/audio-policy.json', {})
     audio['ximalaya'] = ('not_required_by_user' if audio_policy.get('ximalaya', {}).get('enabled') is False
                          else audio_raw.get('discovery', {}).get('ximalaya', 'coverage_unknown'))

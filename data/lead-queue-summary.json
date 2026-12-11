@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T22:55:19+00:00",
+  "generated_at": "2026-12-11T23:01:10+00:00",
   "counts": {
-    "held": 65,
-    "pending": 6705,
-    "processed": 218,
-    "recheck_due": 40,
-    "retry_due": 19,
-    "update_candidate": 30
+    "held": 66,
+    "pending": 6704,
+    "processed": 211,
+    "recheck_due": 48,
+    "retry_due": 17,
+    "update_candidate": 31
   },
   "items": [
     {
@@ -44,6 +44,47 @@
       "retry_at": null,
       "related_event_ids": [
         "20261210-au-myefo-net-savings-preview"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:7cc501e31202bb70f2b3a74b",
+      "title": "News Power rationing cancelled after $19.6m support The Government has confirmed there will be no power rationing. December 11, 2026 6:23 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/no-power-rationing-electricity-to-continue-as-normal/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7cbab659487ad50d631778706056c382dc0d8630f80b5dd48b6a687d9cf38b7d"
+      ],
+      "observations": [
+        {
+          "input_id": "8072f19fa5dcfffce8c7cdf1ee54db76b74874c6d4b74722c9dc3bd9953df43a",
+          "version": "7cbab659487ad50d631778706056c382dc0d8630f80b5dd48b6a687d9cf38b7d",
+          "title": "News Power rationing cancelled after $19.6m support The Government has confirmed there will be no power rationing. December 11, 2026 6:23 pm",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "8072f19fa5dcfffce8c7cdf1ee54db76b74874c6d4b74722c9dc3bd9953df43a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261205-fiji-power-rationing"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -545,10 +586,10 @@
       "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:57a4e01ab53d287654c1d9bf",
-      "title": "Police arrest 79 over attack on campaign vehicles in Niger",
+      "lead_id": "lead:a99368f948a0033726aff1a7",
+      "title": "Two Cleveland Guardians pitchers convicted in gambling conspiracy",
       "urls": [
-        "https://punchng.com/police-arrest-79-over-attack-on-campaign-vehicles-in-niger-2/"
+        "https://www.pbs.org/newshour/nation/two-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -556,19 +597,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5c84346689f0591af3251eed5ebd742a834a688fb3050479a0618464fe3cf362"
+        "66c8cd40b0de8b2cad9be1535d7385174795aa715127e6dc0213941ce737029e"
       ],
       "observations": [
         {
-          "input_id": "ae4fd45a9f9707ad95d23884a462ef4edfc1b0f5b787f84fb41338a363d214a7",
-          "version": "5c84346689f0591af3251eed5ebd742a834a688fb3050479a0618464fe3cf362",
-          "title": "Police arrest 79 over attack on campaign vehicles in Niger",
+          "input_id": "33f5780a4670fca5f033770bf60afe204441156df99b9f8236b7954a16ca7aeb",
+          "version": "66c8cd40b0de8b2cad9be1535d7385174795aa715127e6dc0213941ce737029e",
+          "title": "Two Cleveland Guardians pitchers convicted in gambling conspiracy",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ae4fd45a9f9707ad95d23884a462ef4edfc1b0f5b787f84fb41338a363d214a7"
+        "33f5780a4670fca5f033770bf60afe204441156df99b9f8236b7954a16ca7aeb"
       ],
       "channels": [
         "discovery"
@@ -578,16 +619,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
+      "priority_hint": 0,
+      "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:f942b1b415a07f971336d804",
-      "title": "Recreation and culture drive growth in household spending",
+      "lead_id": "lead:ac0d7bdad8e650a2fffc2610",
+      "title": "Childhood first: Government raises social media age to 16 from May 2027",
       "urls": [
-        "https://www.abs.gov.au/media-centre/media-releases/recreation-and-culture-drive-growth-household-spending"
+        "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -595,19 +636,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "52f3940398c9132f67e0b0cbaeacaa3bfd83d226eb95aa574ea77461d4e4a0b8"
+        "7d830ff54b3cbee45008132c5afd473b6e9983d65b3f7087248aac466ebe657f"
       ],
       "observations": [
         {
-          "input_id": "be210d22b388aef8075e98f0d528d6af56506441ca7213466fdfc02623e010cf",
-          "version": "52f3940398c9132f67e0b0cbaeacaa3bfd83d226eb95aa574ea77461d4e4a0b8",
-          "title": "Recreation and culture drive growth in household spending",
+          "input_id": "fb5f561a05a84ba200eb0582d0c58b5d841844235ddb3e76989a9a862f23b3da",
+          "version": "7d830ff54b3cbee45008132c5afd473b6e9983d65b3f7087248aac466ebe657f",
+          "title": "Childhood first: Government raises social media age to 16 from May 2027",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "be210d22b388aef8075e98f0d528d6af56506441ca7213466fdfc02623e010cf"
+        "fb5f561a05a84ba200eb0582d0c58b5d841844235ddb3e76989a9a862f23b3da"
       ],
       "channels": [
         "discovery"
@@ -619,14 +660,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:fae2e489e96dca68e032ff91",
-      "title": "430 million face hypertension threat in Western Pacific",
+      "lead_id": "lead:ac119bb74912ff313d393602",
+      "title": "Pix bate recorde e supera 330 milhões de transações em um dia",
       "urls": [
-        "https://pina.com.fj/2026/10/21/430-million-face-hypertension-threat-in-western-pacific/"
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -634,19 +675,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7d3d079d858427922a9bca59c8e2e8aad93fed64872c32414242289870b71326"
+        "eba74d5332bacd41422295d1cc07fd000164f1a09a39abd7518587c724578492"
       ],
       "observations": [
         {
-          "input_id": "1ba051cbe3e25099fb7e19f795a18a0eee5c4253abbabe5617d9b12f4cc28f23",
-          "version": "7d3d079d858427922a9bca59c8e2e8aad93fed64872c32414242289870b71326",
-          "title": "430 million face hypertension threat in Western Pacific",
+          "input_id": "6ebbf8991a79d05c67064b1f5a94ac4e3beeee852e36254344a019b23b14cc8a",
+          "version": "eba74d5332bacd41422295d1cc07fd000164f1a09a39abd7518587c724578492",
+          "title": "Pix bate recorde e supera 330 milhões de transações em um dia",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1ba051cbe3e25099fb7e19f795a18a0eee5c4253abbabe5617d9b12f4cc28f23"
+        "6ebbf8991a79d05c67064b1f5a94ac4e3beeee852e36254344a019b23b14cc8a"
       ],
       "channels": [
         "discovery"
@@ -658,14 +699,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:fd44b5820d7e5eb1575b5fb1",
-      "title": "Presidente da República exige mecanismos de controlo e transparência nas compras do Estado",
+      "lead_id": "lead:ad908a5bec440d3425d3574b",
+      "title": "RDC : l’armée dénonce un projet d’attaque du Burundi depuis le territoire congolais",
       "urls": [
-        "https://presidencia.gov.mz/?p=3512"
+        "https://acp.cd/nation/rdc-larmee-denonce-un-projet-dattaque-du-burundi-depuis-le-territoire-congolais/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -673,19 +714,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6cd8c2aae72c6917cc92e88ca28525d1d76e150dda4309e1509ddb1dad82e8e2"
+        "c9064f4b42ebf8a71738ef1dcfc6b5dbcfae08e2251df56fc1fc978bc974f7bf"
       ],
       "observations": [
         {
-          "input_id": "34994ffd4b805063f1c15ef0dd5e77af66fd1e73a4e26b84a1801d58394dd7b7",
-          "version": "6cd8c2aae72c6917cc92e88ca28525d1d76e150dda4309e1509ddb1dad82e8e2",
-          "title": "Presidente da República exige mecanismos de controlo e transparência nas compras do Estado",
+          "input_id": "b2f4f175bf0f5630ea6815d81201ee9a93483d8c404146f792ace0fe8651a3e5",
+          "version": "c9064f4b42ebf8a71738ef1dcfc6b5dbcfae08e2251df56fc1fc978bc974f7bf",
+          "title": "RDC : l’armée dénonce un projet d’attaque du Burundi depuis le territoire congolais",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "34994ffd4b805063f1c15ef0dd5e77af66fd1e73a4e26b84a1801d58394dd7b7"
+        "b2f4f175bf0f5630ea6815d81201ee9a93483d8c404146f792ace0fe8651a3e5"
       ],
       "channels": [
         "discovery"
@@ -697,14 +738,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:fe91901f6ccfba72344d9843",
-      "title": "在前不久结束的“黑色星期五”促销季，便携电暖器、可披式电热毯等中国制造的取暖小家电在西班牙受到青睐；几个月前的夏天，欧洲大陆气温创历史新高，中国品牌推出的“免安装移动空调”被抢到断货。 一冬一夏，“中国制造”两度走红。",
+      "lead_id": "lead:afd0c0a6ee336a0fd56f1d14",
+      "title": "Gas hikes: Retailers blame imports, Dangote queues",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1208/c1004-40847763.html"
+        "https://punchng.com/gas-hikes-retailers-blame-imports-dangote-queues/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -712,19 +753,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9eb296f5ef52f00efa2136f91834b6f68b689107d793ab04693f7fb2f09c3659"
+        "6eafda32ca0e51fd8798d09f3d8ba918aeedaf808d586e04e8e3be4cab901d87"
       ],
       "observations": [
         {
-          "input_id": "3d250df7d67943d0483792e957cb6e6c6bb0fb7a139b2b6bb4ef0254910a4a05",
-          "version": "9eb296f5ef52f00efa2136f91834b6f68b689107d793ab04693f7fb2f09c3659",
-          "title": "在前不久结束的“黑色星期五”促销季，便携电暖器、可披式电热毯等中国制造的取暖小家电在西班牙受到青睐；几个月前的夏天，欧洲大陆气温创历史新高，中国品牌推出的“免安装移动空调”被抢到断货。 一冬一夏，“中国制造”两度走红。",
+          "input_id": "e0d16f0a1fc4b9f8085c196c00d4684222ba677161690027a8b625c6538274f7",
+          "version": "6eafda32ca0e51fd8798d09f3d8ba918aeedaf808d586e04e8e3be4cab901d87",
+          "title": "Gas hikes: Retailers blame imports, Dangote queues",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "3d250df7d67943d0483792e957cb6e6c6bb0fb7a139b2b6bb4ef0254910a4a05"
+        "e0d16f0a1fc4b9f8085c196c00d4684222ba677161690027a8b625c6538274f7"
       ],
       "channels": [
         "discovery"
@@ -736,14 +777,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T02:35:44+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:39b1910f044d51d60c3dca31",
-      "title": "Eisenkot clears hurdle to forming government with ultra-Orthodox",
+      "lead_id": "lead:b081b11600c7d020b37064f8",
+      "title": "El diario británico 'The Guardian' publica en abierto y gratis el documental 'NAZA' a través de YouTube",
       "urls": [
-        "https://www.ynetnews.com/article/b1uhxehx7g"
+        "https://www.europapress.es/internacional/noticia-diario-britanico-the-guardian-publica-abierto-gratis-documental-naza-traves-youtube-20261207235521.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -751,19 +792,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7bc5f3925c2ebfe0c924937e3288e78ae70fd2a4dbf9eff0e0e209b87f7f0904"
+        "ee5c0dacd4412b66d357dbbc9f075a56ea6c13986bfda2306d283cbe1a95236a"
       ],
       "observations": [
         {
-          "input_id": "fa83a2d3d7668e67eb3c402983d4a214a9f4669946e1802ecfa16f334dd6679b",
-          "version": "7bc5f3925c2ebfe0c924937e3288e78ae70fd2a4dbf9eff0e0e209b87f7f0904",
-          "title": "Eisenkot clears hurdle to forming government with ultra-Orthodox",
+          "input_id": "0aad71f0b16226e804acd52df708af3b713900f9bf2960ed28cda02808356438",
+          "version": "ee5c0dacd4412b66d357dbbc9f075a56ea6c13986bfda2306d283cbe1a95236a",
+          "title": "El diario británico 'The Guardian' publica en abierto y gratis el documental 'NAZA' a través de YouTube",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "fa83a2d3d7668e67eb3c402983d4a214a9f4669946e1802ecfa16f334dd6679b"
+        "0aad71f0b16226e804acd52df708af3b713900f9bf2960ed28cda02808356438"
       ],
       "channels": [
         "discovery"
@@ -775,52 +816,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:39+00:00",
-      "first_seen_at": "2026-12-08T07:50:20+00:00"
-    },
-    {
-      "lead_id": "lead:e4beda57143d3aeab2dfe9dc",
-      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "94fedafd6da65db38c393311de1b99bc2e1cc6a50bc801e2dd97b98b577ca39c"
-      ],
-      "observations": [
-        {
-          "input_id": "9caf208b1b2326b22c59046bd3de1f9d496bbe83e8e71f0d5152ef0d50aaeb08",
-          "version": "94fedafd6da65db38c393311de1b99bc2e1cc6a50bc801e2dd97b98b577ca39c",
-          "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "9caf208b1b2326b22c59046bd3de1f9d496bbe83e8e71f0d5152ef0d50aaeb08"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:50:20+00:00",
-      "first_seen_at": "2026-12-08T07:50:20+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
     }
   ],
-  "remaining_actionable": 6774,
+  "remaining_actionable": 6780,
   "priority_item_ids": [
     "lead:0112925dc2ad0eaa2255af0a",
+    "lead:7cc501e31202bb70f2b3a74b",
     "lead:e06f5ec4218b28f9091ddfbc",
     "lead:dd8624b57eb37a7a82048ce3",
     "lead:dddf84f43ed2159efcdcc405",
@@ -832,17 +835,16 @@
     "lead:251b554ea140ea4e21ad8f26",
     "lead:3a5193eca84f3ac63d919531",
     "lead:4a4520f116374cfccc3960f5",
-    "lead:4b3f6594cb93a167dae5a77c",
-    "lead:57a4e01ab53d287654c1d9bf"
+    "lead:4b3f6594cb93a167dae5a77c"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:f942b1b415a07f971336d804",
-    "lead:fae2e489e96dca68e032ff91",
-    "lead:fd44b5820d7e5eb1575b5fb1",
-    "lead:fe91901f6ccfba72344d9843",
-    "lead:39b1910f044d51d60c3dca31",
-    "lead:e4beda57143d3aeab2dfe9dc"
+    "lead:a99368f948a0033726aff1a7",
+    "lead:ac0d7bdad8e650a2fffc2610",
+    "lead:ac119bb74912ff313d393602",
+    "lead:ad908a5bec440d3425d3574b",
+    "lead:afd0c0a6ee336a0fd56f1d14",
+    "lead:b081b11600c7d020b37064f8"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124793

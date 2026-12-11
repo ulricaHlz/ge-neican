@@ -1,0 +1,50 @@
+{
+  "run_id": "20261212-0650-morning-g-230452661",
+  "input_file": "20261212-0650-morning-g-230452661.json",
+  "input_hash": "02a1a03bfae983fb7fa0cccd460b3e3a6646f937e482a8b76c863627b8d6d687",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-11T23:04:52.661Z",
+  "processed_at": "2026-12-11T23:05:17+00:00",
+  "coverage_notes": "结束前读取最新队列及中转回执：两条已核读且本轮已入库的完全相同来源候选，按实际候选版本销账。中转仍访问受限，待补链接摘要为空，其他未核读候选不虚假销账。",
+  "decisions": [
+    {
+      "lead_id": "lead:0112925dc2ad0eaa2255af0a",
+      "title": "No time to read the mid-year budget's 322 pages? Here's the short version",
+      "reason": "本轮已核读同一ABC原文，已通过第三批合并正式年中财政更新；本候选没有其他实质增量。",
+      "related_event_id": "20261210-au-myefo-net-savings-preview",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432"
+        }
+      ],
+      "candidate_ids": [
+        "lead:0112925dc2ad0eaa2255af0a",
+        "a623fe4748e0d795d479d175b64e279a28fe4eec9386ca213e2c7c16a480c7b2"
+      ],
+      "lead_versions": [
+        "98cdb4f4ccfe1a1f2067b288c3fce52bb511b9287bf1a989fea0951dbc7960c8"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:7cc501e31202bb70f2b3a74b",
+      "title": "News Power rationing cancelled after $19.6m support The Government has confirmed there will be no power rationing. December 11, 2026 6:23 pm",
+      "reason": "本轮已核读同一FBC原文，第四批已合并取消限电的新决定；不复制同一新闻。",
+      "related_event_id": "20261205-fiji-power-rationing",
+      "sources": [
+        {
+          "url": "https://www.fbcnews.com.fj/news/no-power-rationing-electricity-to-continue-as-normal/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:7cc501e31202bb70f2b3a74b",
+        "8072f19fa5dcfffce8c7cdf1ee54db76b74874c6d4b74722c9dc3bd9953df43a"
+      ],
+      "lead_versions": [
+        "7cbab659487ad50d631778706056c382dc0d8630f80b5dd48b6a687d9cf38b7d"
+      ],
+      "decision": "rejected"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T20:49:25+00:00",
+  "generated_at": "2026-12-11T20:51:50+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -14,7 +14,7 @@
       "retry_due": 19,
       "update_candidate": 30
     },
-    "generated_at": "2026-12-11T20:49:25+00:00",
+    "generated_at": "2026-12-11T20:51:50+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -314,34 +314,16 @@
     "remaining_due": 68
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0450-increment-b-20261211204900174.json",
-    "reviewed_at": "2026-12-11T20:49:00.174Z",
+    "audit_file": "data/editorial-runs/20261212-0450-increment-c-20261211205130441.json",
+    "reviewed_at": "2026-12-11T20:51:30.441Z",
     "stored_event_ids": [
-      "20261208-nyc-subway-security-expansion",
-      "20261209-us-congress-stopgap-funding-bill",
-      "20261211-indonesia-new-vice-president",
-      "20261211-russia-iea-oil-output-november"
+      "20261209-adb-pacific-economic-outlook-december",
+      "20261211-ghana-mtn-outage-compensation",
+      "20261211-saudi-western-air-defense-statement"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:6ba23528667c3335cd5864c0",
-        "reason": "AllAfrica原URL不可访问；重读OCCRP原创调查，仍未登记该来源且未核对所涉完整财产记录与制裁现状；不独立确认相关指控。"
-      },
-      {
-        "lead_id": "lead:041039d2bf6408e5c15a2b3b",
-        "reason": "实际核读香港电台AFP转载；涉及跨国嫌疑人、玻方警方行动。域名未登记；既有巴西移交事件可能有关联，尚不能确认当事人为同一人，避免重复或误并。"
-      },
-      {
-        "lead_id": "lead:0d373e960e04bb7110d134e5",
-        "reason": "SIBC具体原文不可访问；已比对12月4日公开雷达事件，聊天候选的项目金额未在当前公开事实中确认，暂缓新金额主张。"
-      },
-      {
-        "lead_id": "lead:9fb43be062eeb446def0323b",
-        "reason": "AOL及已公开事件的Reuters原链接本轮不可访问；实际读海峡时报拨款谈判旧稿及荷兰国防部12月7日援助公告，不能核实美方草案的扩展主张；原草案仍按已公开记录，当前拨款另行跟踪。"
-      }
-    ],
-    "rejected_count": 11
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-12",
@@ -352,7 +334,7 @@
         "recent_new_events": 4,
         "older_backfills": 0,
         "earlier_event_dates": 4,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -384,6 +366,18 @@
         "target_gap": 9
       },
       "非洲": {
+        "new_publications": 2,
+        "recent_new_events": 2,
+        "older_backfills": 0,
+        "earlier_event_dates": 2,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 3,
+        "target_gap": 8
+      },
+      "大洋洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
@@ -394,18 +388,6 @@
         "target_goal": 10,
         "minimum_gap": 4,
         "target_gap": 9
-      },
-      "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,

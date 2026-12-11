@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T00:52:10+00:00",
+  "generated_at": "2026-12-11T00:53:59+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 44,
-      "pending": 6092,
-      "processed": 145,
-      "recheck_due": 59,
-      "update_candidate": 40
+      "held": 51,
+      "pending": 6090,
+      "processed": 151,
+      "recheck_due": 49,
+      "update_candidate": 39
     },
-    "generated_at": "2026-12-11T00:52:10+00:00",
+    "generated_at": "2026-12-11T00:53:59+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 46,
+      "open": 53,
       "due": 22,
       "closed": 78
     },
@@ -290,17 +290,41 @@
     "remaining_due": 10
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-0850-direct-b.json",
-    "reviewed_at": "2026-12-11T00:51:53.366Z",
-    "stored_event_ids": [
-      "20261210-gaza-winter-storm-shelter-crisis",
-      "20261210-saudi-crown-prince-g20-absence",
-      "20261210-saudi-southwest-civil-defence-alerts",
-      "20261210-ukraine-city-infrastructure-attack-reports"
-    ],
+    "audit_file": "data/editorial-runs/20261211-0850-priority-c.json",
+    "reviewed_at": "2026-12-11T00:53:42.892Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:9f926d1b4d6d79460470feef",
+        "reason": "核读众院军委12月8日公布文本的公告及Jewish Insider具体报道。后者涉及新增美以合作条款删除，但该媒体未登记，尚未逐项比对正式法案不同版本；旧公开记录没有此新增结论，不能按重复销账。"
+      },
+      {
+        "lead_id": "lead:d9a0bda6a9f0772a3008d96b",
+        "reason": "SANA 12月9日报道支持既有美国出口管制放宽事实；npasyria原文不可访问，尚无可靠正文支持候选新增的国际科技企业回归安排，保留旧事件，不重复发布。"
+      },
+      {
+        "lead_id": "lead:457e1fbbdbd7b01843cb25f4",
+        "reason": "Hiiraan具体链接访问失败，替代阿纳多卢原文核读显示既有12月8日否认声明；无法排除该候选正文含新的实质内容。"
+      },
+      {
+        "lead_id": "lead:5e7aef47f77ffe931ba95489",
+        "reason": "核读Punch 12月9日警方声明，救援人数有明确归属，伤亡人数未定；未登记该媒体，检索未获已登记媒体的当次具体报道，保留待来源身份核对。"
+      },
+      {
+        "lead_id": "lead:8f4118ebd1ae49a89a1eda59",
+        "reason": "美联社短URL及完整URL均访问失败；司法部11月17日联合声明实际核读，仅为旧调查背景，不能核验12月8日追加起诉书的新说法。"
+      },
+      {
+        "lead_id": "lead:fa9d6bdb58aafc08fed462f1",
+        "reason": "DPPA原讲话及UN Missions镜像具体链接打开失败，检索找到会议与讲话摘要但未取得具体全文；候选所称合成毒品生产分销表述与原记录重点不同，暂不销账。"
+      },
+      {
+        "lead_id": "lead:9bbb8cbae777962709071a03",
+        "reason": "Daily Star具体链接访问失败；原公开记录已含撤离5119人及不同口径，但尚未核读本候选具体报道，不假称全文重复。"
+      }
+    ],
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-11",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T16:48:44+00:00",
+  "generated_at": "2026-12-11T16:50:09+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -14,13 +14,13 @@
       "retry_due": 5,
       "update_candidate": 33
     },
-    "generated_at": "2026-12-11T16:48:44+00:00",
+    "generated_at": "2026-12-11T16:50:09+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 81,
-      "due": 61,
+      "due": 69,
       "closed": 84
     },
     "due_items": [
@@ -314,59 +314,19 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 49
+    "remaining_due": 57
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0050-second-164828354.json",
-    "reviewed_at": "2026-12-11T16:48:28.354Z",
+    "audit_file": "data/editorial-runs/20261212-0050-third-164950593.json",
+    "reviewed_at": "2026-12-11T16:49:50.593Z",
     "stored_event_ids": [
-      "20261211-asia-market-selloff",
-      "20261211-saudi-western-air-defense-statement"
+      "20261210-angola-mpla-presidential-candidate",
+      "20261210-brazil-election-certification-lula-alckmin",
+      "20261211-ukraine-kyiv-blast-investigation"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:5020e9d25dbb4ebda93cce66",
-        "reason": "CNA法新社正文已打开，涉及12月8日阿方空袭指控；已有跨境行动记录，尚未核定对应原事件ID和伤亡口径，不重复建档。"
-      },
-      {
-        "lead_id": "lead:a74ed209c78a8717221615aa",
-        "reason": "具体Daily Star网页不可访问，尚未核读孟加拉外交声明。"
-      },
-      {
-        "lead_id": "lead:dfc1a9e90f81d7667ef26a3e",
-        "reason": "实际核读阿纳多卢12月8日转述华尔街日报调查，涉及严重企业指控；尚未核读原始调查及公司完整回应，不将转述当独立证实。"
-      },
-      {
-        "lead_id": "lead:d8f968e0a41c0c126ed9fcbd",
-        "reason": "UKMTO具体链接跳转至动态警报总览，未加载个案；已对照卡塔尔船舶现有记录，尚未能独立核对该输入的完整事故主张。"
-      },
-      {
-        "lead_id": "lead:b7bef7fbf116ed1acef8e881",
-        "reason": "罗马尼亚公共广播具体链接不可访问；检索未取得对应延长补贴正文。"
-      },
-      {
-        "lead_id": "lead:bb15696abbcc0693a3803672",
-        "reason": "秘鲁官方报刊具体链接不可访问，不能确认报道内容。"
-      },
-      {
-        "lead_id": "lead:bba211aa85c9fa5ba84cd87e",
-        "reason": "Dawn具体链接不可访问，未取得正文。"
-      },
-      {
-        "lead_id": "lead:bbb4ed3c8bb82d62a1b92620",
-        "reason": "AllAfrica具体链接不可访问；另核读ABC News原档同一六个月停火倡议，原事件已收录；仍未核对RFI转载是否有新数据。"
-      },
-      {
-        "lead_id": "lead:bcd2650df08bd69d09f93990",
-        "reason": "人民网具体链接不可访问，未取得正文。"
-      },
-      {
-        "lead_id": "lead:bd16c8ced98f4c2b7d23fe91",
-        "reason": "香港电台具体链接不可访问，未取得预测的主体与上下文。"
-      }
-    ],
-    "rejected_count": 4
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-12",
@@ -385,40 +345,40 @@
         "target_gap": 8
       },
       "欧洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "大洋洲": {
         "new_publications": 0,
@@ -441,10 +401,12 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261211-ukraine-kyiv-blast-investigation"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     },
     "美以伊战区": {
       "event_ids": [],

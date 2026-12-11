@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T04:53:01+00:00",
+  "generated_at": "2026-12-11T04:56:00+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 52,
-      "pending": 6084,
-      "processed": 156,
-      "recheck_due": 50,
+      "held": 54,
+      "pending": 6074,
+      "processed": 166,
+      "recheck_due": 48,
       "update_candidate": 38
     },
-    "generated_at": "2026-12-11T04:53:01+00:00",
+    "generated_at": "2026-12-11T04:56:00+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 54,
-      "due": 43,
+      "open": 57,
+      "due": 50,
       "closed": 79
     },
     "due_items": [
@@ -297,18 +297,32 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 31
+    "remaining_due": 38
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-1250-midday-a-045102206.json",
-    "reviewed_at": "2026-12-11T04:51:02.206Z",
+    "audit_file": "data/editorial-runs/20261211-1250-midday-b-045542133.json",
+    "reviewed_at": "2026-12-11T04:55:42.133Z",
     "stored_event_ids": [
-      "20261204-drc-bundibugyo-vaccine-trial",
-      "20261210-venezuela-fifth-dialogue-round"
+      "20261123-var-energi-conocophillips-norway-acquisition",
+      "20261208-qatar-umm-salal-condemnation",
+      "20261210-pacific-rarotonga-treaty-states-meeting"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 5
+    "held": [
+      {
+        "lead_id": "lead:84516bd38323924953a56c64",
+        "reason": "实际打开LB.ua具体正文，属地方军事部门通报；该域名尚无可靠媒体登记，另查Ukrinform具体网页未成功获取正文；未完成来源适格性核验。"
+      },
+      {
+        "lead_id": "lead:fa7d4bab13b1e7631e30767d",
+        "reason": "RNZ具体报道打开失败，未取得原研究及样本设计正文，无法核定30年预测的限定条件。"
+      },
+      {
+        "lead_id": "20261125-us-pacific-deepsea-mining-court",
+        "reason": "Publication gate: editorial-ab559b82be2106df53e9bf92.json: independent evidence review or eligible attributed report required; attributed report requires B evidence and an eligible claim type"
+      }
+    ],
+    "rejected_count": 10
   },
   "daily_coverage": {
     "date": "2026-12-11",
@@ -319,7 +333,7 @@
         "recent_new_events": 9,
         "older_backfills": 0,
         "earlier_event_dates": 8,
-        "updated_events": 5,
+        "updated_events": 6,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -327,10 +341,10 @@
         "target_gap": 1
       },
       "欧洲": {
-        "new_publications": 7,
+        "new_publications": 8,
         "recent_new_events": 7,
-        "older_backfills": 0,
-        "earlier_event_dates": 7,
+        "older_backfills": 1,
+        "earlier_event_dates": 8,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -363,16 +377,16 @@
         "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       }
     },
     "unknown_first_publication_count": 113,
@@ -397,6 +411,7 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20261208-qatar-umm-salal-condemnation",
         "20261209-eu-iran-retail-cyber-sanctions-agreement",
         "20261209-israel-eisenkot-coalition-agreement",
         "20261210-china-france-hormuz-diplomacy",
@@ -405,7 +420,7 @@
         "20261210-us-house-iran-war-resolution",
         "20261211-hamas-ceasefire-guarantors-appeal"
       ],
-      "distinct_events": 7,
+      "distinct_events": 8,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

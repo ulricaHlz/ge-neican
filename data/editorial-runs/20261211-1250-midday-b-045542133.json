@@ -1,0 +1,279 @@
+{
+  "run_id": "20261211-1250-midday-b-045542133",
+  "input_file": "20261211-1250-midday-b-045542133.json",
+  "input_hash": "384aa306ac627fcdb48d30de26732829c621c6e53ffcc116e10aa6561fc5dc12",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-11T04:55:42.133Z",
+  "processed_at": "2026-12-11T04:55:57+00:00",
+  "coverage_notes": "午间第二批：完成首批之外的全部15项选定线索（3项批准、10项排除、2项暂缓）以及另1项直接检索的苏瓦会议。首批发布测试发现AI RSS生成源与既有Feed差10项，已按原XML逐项保全并同步生成源，不改测试。两项旧日期补录与近期独立新增分开。音频回执仍过期。未将未核读的其余到期队列标为暂缓。",
+  "decisions": [
+    {
+      "lead_id": "lead:84516bd38323924953a56c64",
+      "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
+      "sources": [
+        {
+          "name": "en.lb.ua",
+          "url": "https://en.lb.ua/news/2026/12/08/53492_russians_attack_kyivchop_highway.html"
+        }
+      ],
+      "candidate_ids": [
+        "lead:84516bd38323924953a56c64",
+        "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861"
+      ],
+      "lead_versions": [
+        "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed"
+      ],
+      "reason": "实际打开LB.ua具体正文，属地方军事部门通报；该域名尚无可靠媒体登记，另查Ukrinform具体网页未成功获取正文；未完成来源适格性核验。",
+      "retry_at": "2026-12-11T08:55:42.134Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:fa7d4bab13b1e7631e30767d",
+      "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
+      "sources": [
+        {
+          "name": "www.rnz.co.nz",
+          "url": "https://www.rnz.co.nz/life/wellbeing/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-study-finds"
+        }
+      ],
+      "candidate_ids": [
+        "lead:fa7d4bab13b1e7631e30767d",
+        "aa8a27f70bb644396ff340dbe94d2c3a66bfb3ba4e80c1ce42acedc53616d1ce"
+      ],
+      "lead_versions": [
+        "715f7eab353349facb9cc6b3518b68140264f5cfd5cced0be14bcad7e7342fef"
+      ],
+      "reason": "RNZ具体报道打开失败，未取得原研究及样本设计正文，无法核定30年预测的限定条件。",
+      "retry_at": "2026-12-11T08:55:42.134Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:783e1186a8dc9ad5a532b89b",
+      "title": "Live: Accused spy had 'broad range' of targets, attorney-general says",
+      "sources": [
+        {
+          "name": "www.abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+        }
+      ],
+      "candidate_ids": [
+        "lead:783e1186a8dc9ad5a532b89b",
+        "86b35c77daa90c8c524a0a306300be1be5eadc3acd5084137f881c23451607f7"
+      ],
+      "lead_versions": [
+        "ee04a7b393a39058c3019931bf600df9e619d2aaba8e1585961042b3edc1f4c2"
+      ],
+      "reason": "核读ABC直播中司法部长相关段落；目标范围说明属原悉尼外部干涉案件，未见新司法决定。",
+      "related_event_id": "20261208-australia-sydney-foreign-interference-charges",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:7d43fb37860ee0fb2f6fcbeb",
+      "title": "Brother of South African killed in Reko Diq attack says terrorists sent hostage video",
+      "sources": [
+        {
+          "name": "www.dawn.com",
+          "url": "https://www.dawn.com/news/2049904/brother-of-south-african-killed-in-reko-diq-attack-says-terrorists-sent-hostage-video"
+        }
+      ],
+      "candidate_ids": [
+        "lead:7d43fb37860ee0fb2f6fcbeb",
+        "91124948ff0876ac29f438e348b95de49ef18a6f85c4f48afedb3bd29d24c17b"
+      ],
+      "lead_versions": [
+        "2d1707686becfb2e28802bb3e79bd5645e9599bbc3f677134d2eab6c185c1e72"
+      ],
+      "reason": "核读Dawn所载路透报道，为原雷科迪克事件受害者家属回忆，未见新的调查或政策结果。",
+      "related_event_id": "20261205-reko-diq",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:a3387ab20f73520a588c1856",
+      "title": "NYPD and National Guard increase subway presence after fatal attack on Chinese chef",
+      "sources": [
+        {
+          "name": "www.pbs.org",
+          "url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef"
+        }
+      ],
+      "candidate_ids": [
+        "lead:a3387ab20f73520a588c1856",
+        "11fe721da36c0f589e238893803a663a382ca171deb9f29820e2fc4eebc5a14e"
+      ],
+      "lead_versions": [
+        "ea9f5cb92e082dfaf3df7448e221a3e0ea1c216a3f96b91adbbddb1c83df3298"
+      ],
+      "reason": "PBS原页访问失败；改核ABC转载美联社具体报道，增派警员与车站覆盖与既有记录相同，无新增部署。",
+      "related_event_id": "20261208-nyc-subway-security-expansion",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:fe5ad3b364fb580aba9d6701",
+      "title": "Live: AI may have played role in Woolworths cyber attack, expert says",
+      "sources": [
+        {
+          "name": "www.abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+        }
+      ],
+      "candidate_ids": [
+        "lead:fe5ad3b364fb580aba9d6701",
+        "1ee20a582764928f0c7aa8742fd87b37c1a165956023b5dd5131076eb19063d8"
+      ],
+      "lead_versions": [
+        "af8bc27a578fc24b25571197c035aa06b4cc540dc22d50767cc6d47570b8031d"
+      ],
+      "reason": "核读ABC直播具体段落，AI角色是专家推测而非调查结论，既有Woolworths事件已涵盖网络攻击背景。",
+      "related_event_id": "20261208-woolworths-second-cyber-incident",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:26f5b9fd561ab2627edd4b2b",
+      "title": "1 Palestinian killed, at least 7 injured in Israeli attacks across Gaza despite ceasefire",
+      "sources": [
+        {
+          "name": "www.aa.com.tr",
+          "url": "https://www.aa.com.tr/en/middle-east/1-palestinian-killed-at-least-7-injured-in-israeli-attacks-across-gaza-despite-ceasefire/4152419"
+        }
+      ],
+      "candidate_ids": [
+        "lead:26f5b9fd561ab2627edd4b2b",
+        "9e21a7803c4307814f1547a0fe6ae2cc203e8e20d249c5edb5cae2451d04a32b"
+      ],
+      "lead_versions": [
+        "edc2a44f2f91fdf55869361005fe14116ee78ac2dfdbe5409d58bb6e9fffb190"
+      ],
+      "reason": "核读阿纳多卢通讯社具体报道，与原记录为同一报道，无独立新事件。",
+      "related_event_id": "20261208-gaza-ceasefire-medical-reports",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:68547835e810c484159ec093",
+      "title": "Israel faces US sanctions and military aid cuts if Netanyahu remains in power, officials warn",
+      "sources": [
+        {
+          "name": "www.ynetnews.com",
+          "url": "https://www.ynetnews.com/article/rkqoz2rxxx"
+        }
+      ],
+      "candidate_ids": [
+        "lead:68547835e810c484159ec093",
+        "6ebe29e3f76b65bd8a2e184eeb7cd3cc9a58c455dca348ddc49f575960e18d7a"
+      ],
+      "lead_versions": [
+        "0ebb29478e5666ed8aac0241778489144ee938b4e5a7c983343619c8e7f58467"
+      ],
+      "reason": "核读Ynet正文，内容为条件性制裁及援助削减预警，未形成新制裁决定，且原政治前提已随政府更替改变。",
+      "related_event_id": "20261209-israel-eisenkot-coalition-agreement",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:7f2075c0bef5bf03245ea5c9",
+      "title": "4 injured in Houthi drone attack on gas station in Saudi Arabia",
+      "sources": [
+        {
+          "name": "aa.com.tr",
+          "url": "https://aa.com.tr/en/middle-east/4-injured-in-houthi-drone-attack-on-gas-station-in-saudi-arabia/4151862"
+        }
+      ],
+      "candidate_ids": [
+        "lead:7f2075c0bef5bf03245ea5c9",
+        "17d2cb2a15a64500eca9205b4c4fce80bf7dc3f05a1ca1f9d5735e336e741d15"
+      ],
+      "lead_versions": [
+        "6c828b65c88da32ca2ad86bf12ca2e0b9ea1aca32065752c6ac44b12778b852f"
+      ],
+      "reason": "核读阿纳多卢具体正文，原加油站事件已有相同来源及归属，不重复。",
+      "related_event_id": "20261208-khamis-mushait-gas-station-drone",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:decb9eba246d6249e7b1f6ef",
+      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+      "sources": [
+        {
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
+        }
+      ],
+      "candidate_ids": [
+        "lead:decb9eba246d6249e7b1f6ef",
+        "6bcf93d2edccfb2b0e21ee9aa605a7a80cef0367ebe0e4a9cc8c963a6274069e"
+      ],
+      "lead_versions": [
+        "f13c2a1745647b97d68cd0e58548cdf2b6d868cf73d8fa793fb1ca2e189c9fe5"
+      ],
+      "reason": "核读半岛电视台视频页文字说明，为既有LNG船事件斡旋前景评论，不是新外交决定；未获得完整视频转录，不把解读当事实。",
+      "related_event_id": "20261208-qatar-umm-salal-condemnation",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:e5cada0914472e3b533a658d",
+      "title": "Nearly 4M Syrians return home in 2 years as humanitarian needs persist",
+      "sources": [
+        {
+          "name": "aa.com.tr",
+          "url": "https://aa.com.tr/en/middle-east/nearly-4m-syrians-return-home-in-2-years-as-humanitarian-needs-persist/4151945"
+        }
+      ],
+      "candidate_ids": [
+        "lead:e5cada0914472e3b533a658d",
+        "bbc8660a6dd3f28098c0883879bbd21e09ba45aa22c1009284f4ab588db7a317"
+      ],
+      "lead_versions": [
+        "c0e79b05d4bab9e35db062e641ef43c099c574598ab7484d22be7df568b54577"
+      ],
+      "reason": "核读阿纳多卢通讯社正文，同一UNHCR统计口径及时间，未出现新的统计期。",
+      "related_event_id": "20261208-syria-unhcr-returnees-two-years",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:d7281a29d683419407cad49f",
+      "title": "播客后续线索：巴基斯坦部长通报尼姆鲁兹空袭说法",
+      "sources": [
+        {
+          "name": "www.xiaoyuzhoufm.com",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b1804dc8b841ef58e5b2f04"
+        }
+      ],
+      "candidate_ids": [
+        "lead:d7281a29d683419407cad49f",
+        "audio:6b1804dc8b841ef58e5b2f04:167.5-182.66-nimroz"
+      ],
+      "lead_versions": [
+        "71edaabda11ef0d525c0367082a73fb8ae426ac0b91cbda0140152eca711eb93"
+      ],
+      "reason": "对照节目线索与已有尼姆鲁兹事件，核读路透经Al-Monitor转载报道；部长通报已在原事件归属记录中，无新的可核实实质节点，不追加未经独立核实的数字。",
+      "related_event_id": "20261208-nimroz-airstrike-statements",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261208-qatar-umm-salal-condemnation",
+      "title": "阿纳多卢通讯社：土耳其谴责卡塔尔LNG船遇袭，卡塔尔已致函联合国",
+      "decision": "approved",
+      "reason": "土耳其外交部公开回应是同一事件的新外交节点；不将其作为袭击责任独立核实。",
+      "approval_file": "editorial-20914ae4354f3750d79a8949.json"
+    },
+    {
+      "lead_id": "20261123-var-energi-conocophillips-norway-acquisition",
+      "title": "《海事执行官》：挪威Vår Energi拟以约44亿美元收购康菲挪威海上油气资产",
+      "decision": "approved",
+      "reason": "实际核读11月23日报道，北海能源资产所有权重组具有区域产业影响；按原日期补录，不计今日近期新增。",
+      "approval_file": "editorial-b2c698b54007e6994423fc32.json"
+    },
+    {
+      "lead_id": "20261125-us-pacific-deepsea-mining-court",
+      "title": "《海事执行官》：美国法院裁定太平洋深海采矿审批未充分评估后续影响",
+      "decision": "held",
+      "reason": "Publication gate: editorial-ab559b82be2106df53e9bf92.json: independent evidence review or eligible attributed report required; attributed report requires B evidence and an eligible claim type"
+    },
+    {
+      "lead_id": "20261210-pacific-rarotonga-treaty-states-meeting",
+      "title": "太平洋岛国通讯社：拉罗汤加条约缔约方在苏瓦开会，重申无核区合作",
+      "decision": "approved",
+      "reason": "实际核读PINA 12月10日正文，地区核安全与多边制度进展；区分两项条约。",
+      "approval_file": "editorial-41f95e963181b5b2003836fc.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

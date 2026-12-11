@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T20:47:15+00:00",
+  "generated_at": "2026-12-11T20:49:25+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 69,
-      "pending": 6723,
-      "processed": 202,
-      "recheck_due": 40,
-      "retry_due": 10,
-      "update_candidate": 33
+      "held": 63,
+      "pending": 6713,
+      "processed": 210,
+      "recheck_due": 42,
+      "retry_due": 19,
+      "update_candidate": 30
     },
-    "generated_at": "2026-12-11T20:47:15+00:00",
+    "generated_at": "2026-12-11T20:49:25+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 81,
-      "due": 71,
-      "closed": 84
+      "open": 84,
+      "due": 80,
+      "closed": 82
     },
     "due_items": [
       {
@@ -187,31 +187,6 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
-        "lead_id": "lead:6ba23528667c3335cd5864c0",
-        "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
-        "reason": "找到并实际核读OCCRP 12月8日原创调查，披露购房时间早于妻子2022年被制裁；当事人未回复，未直接核读完整房产记录或当前制裁法律状态，OCCRP尚未登记，暂不公开指控。",
-        "last_reviewed_at": "2026-12-10T16:56:22.939Z",
-        "retry_at": "2026-12-10T20:56:22+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://allafrica.com/stories/202612090319.html"
-          },
-          {
-            "url": "https://www.occrp.org/en/news/sanctioned-zimbabwean-tycoons-wife-bought-22-dubai-apartments-months-before-the-us-sanctioned-her-too"
-          }
-        ],
-        "lead_versions": [
-          "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370"
-        ],
-        "candidate_ids": [
-          "lead:6ba23528667c3335cd5864c0",
-          "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5"
-        ],
-        "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
         "lead_id": "lead:6e1437647a9d742e16e13cc1",
         "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
         "reason": "实际重读联合国苏丹11月22日声明，证明联合国办公场所受损，未指认埃塞俄比亚；尚未获得可核实的归属证据，不能将疑似责任作结论。",
@@ -312,54 +287,96 @@
         ],
         "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:19b141b3725cf52ef08ad8a7",
+        "title": "Trailblazing Liberal MP Sharman Stone remembered",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+        "last_reviewed_at": "2026-12-10T22:55:18.869Z",
+        "retry_at": "2026-12-11T02:55:18+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-10/sharman-stone-state-memorial-liberal-party-mp-shepparton/107483664"
+          }
+        ],
+        "lead_versions": [
+          "baa639ebb4cc51ebbc5df86d3d2c85717a995ab3807aad2b6c301a30c311db4d"
+        ],
+        "candidate_ids": [
+          "lead:19b141b3725cf52ef08ad8a7",
+          "7f62c1a91799ae0b0f1326deaac2b567c11359e39776f6ff6b85cd36da10e844"
+        ],
+        "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 59
+    "remaining_due": 68
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0450-increment-a-20261211204655625.json",
-    "reviewed_at": "2026-12-11T20:46:55.625Z",
+    "audit_file": "data/editorial-runs/20261212-0450-increment-b-20261211204900174.json",
+    "reviewed_at": "2026-12-11T20:49:00.174Z",
     "stored_event_ids": [
-      "20261211-thailand-government-confidence-vote"
+      "20261208-nyc-subway-security-expansion",
+      "20261209-us-congress-stopgap-funding-bill",
+      "20261211-indonesia-new-vice-president",
+      "20261211-russia-iea-oil-output-november"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 4
+    "held": [
+      {
+        "lead_id": "lead:6ba23528667c3335cd5864c0",
+        "reason": "AllAfrica原URL不可访问；重读OCCRP原创调查，仍未登记该来源且未核对所涉完整财产记录与制裁现状；不独立确认相关指控。"
+      },
+      {
+        "lead_id": "lead:041039d2bf6408e5c15a2b3b",
+        "reason": "实际核读香港电台AFP转载；涉及跨国嫌疑人、玻方警方行动。域名未登记；既有巴西移交事件可能有关联，尚不能确认当事人为同一人，避免重复或误并。"
+      },
+      {
+        "lead_id": "lead:0d373e960e04bb7110d134e5",
+        "reason": "SIBC具体原文不可访问；已比对12月4日公开雷达事件，聊天候选的项目金额未在当前公开事实中确认，暂缓新金额主张。"
+      },
+      {
+        "lead_id": "lead:9fb43be062eeb446def0323b",
+        "reason": "AOL及已公开事件的Reuters原链接本轮不可访问；实际读海峡时报拨款谈判旧稿及荷兰国防部12月7日援助公告，不能核实美方草案的扩展主张；原草案仍按已公开记录，当前拨款另行跟踪。"
+      }
+    ],
+    "rejected_count": 11
   },
   "daily_coverage": {
     "date": "2026-12-12",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "欧洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "美洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -400,11 +417,12 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261211-russia-iea-oil-output-november",
         "20261211-ukraine-kyiv-blast-investigation"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     },
     "美以伊战区": {
       "event_ids": [],

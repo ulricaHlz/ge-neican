@@ -1,55 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T04:57:38+00:00",
+  "generated_at": "2026-12-11T04:59:00+00:00",
   "counts": {
-    "held": 53,
+    "held": 51,
     "pending": 6073,
-    "processed": 169,
+    "processed": 170,
     "recheck_due": 47,
-    "update_candidate": 38
+    "retry_due": 2,
+    "update_candidate": 37
   },
   "items": [
-    {
-      "lead_id": "lead:6e517f8f6a72c969ca34ed61",
-      "title": "Pacific marks 40 years of nuclear- free treaty, renews call for regional unity",
-      "urls": [
-        "https://pina.com.fj/2026/12/10/pacific-marks-40-years-of-nuclear-free-treaty-renews-call-for-regional-unity/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ad982f3befcedb7741562478593401797588bef75a994705761ba69fd4859c5d"
-      ],
-      "observations": [
-        {
-          "input_id": "aa13937e47a624dabee8e136c5856f497950353cc21837bdb493c84b95cf4f74",
-          "version": "ad982f3befcedb7741562478593401797588bef75a994705761ba69fd4859c5d",
-          "title": "Pacific marks 40 years of nuclear- free treaty, renews call for regional unity",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "aa13937e47a624dabee8e136c5856f497950353cc21837bdb493c84b95cf4f74"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261210-pacific-rarotonga-treaty-states-meeting"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
     {
       "lead_id": "lead:04dba765c85b22e6d97d0732",
       "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
@@ -90,10 +50,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:75ca110d0f5e0560a8663c95",
-      "title": "Cyber team turnover and reform preceded Woolworths attack",
+      "lead_id": "lead:426b45722836c3e04874d168",
+      "title": "US expresses deep concern over 'attempted terrorist attack' targeting Colombian president",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044"
+        "https://www.aa.com.tr/en/americas/us-expresses-deep-concern-over-attempted-terrorist-attack-targeting-colombian-president/4153799"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -101,28 +61,28 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f4ba32f0211a572b67ff7415c1c42a2d814567d96399efe2ade679d45a7be06f"
+        "e8e872e6e5529ab49d16081e1c9f1b413e5a9bcf141dc7ed771cab0e569fa915"
       ],
       "observations": [
         {
-          "input_id": "a93aa3ecde3298c5ce601b7360e998cc9822bbb91367361bd24525333ea03a8d",
-          "version": "f4ba32f0211a572b67ff7415c1c42a2d814567d96399efe2ade679d45a7be06f",
-          "title": "Cyber team turnover and reform preceded Woolworths attack",
+          "input_id": "7d9768a755af2f5c7e9d3497accc4d29c41bc681102d9f8cf38da6b820175b04",
+          "version": "e8e872e6e5529ab49d16081e1c9f1b413e5a9bcf141dc7ed771cab0e569fa915",
+          "title": "US expresses deep concern over 'attempted terrorist attack' targeting Colombian president",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "a93aa3ecde3298c5ce601b7360e998cc9822bbb91367361bd24525333ea03a8d"
+        "7d9768a755af2f5c7e9d3497accc4d29c41bc681102d9f8cf38da6b820175b04"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T04:54:46.327000+00:00",
+      "retry_at": "2026-12-11T04:58:38.009000+00:00",
       "related_event_ids": [
-        "20261208-woolworths-second-cyber-incident"
+        "20261209-colombia-president-attack-rubio-response"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -131,47 +91,43 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:223d84c6ec45345a7a8b2a4a",
-      "title": "德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化",
+      "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
+      "title": "One killed in drone attack that Colombian president says targeted him",
       "urls": [
-        "https://correctiv.org/aktuelles/afd/2026/12/07/ueberlaeufer-wahlgaenge-neuwahlen-die-szenarien-fuer-die-wahl-in-sachsen-anhalt/",
-        "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
-        "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
-        "https://www.mdr.de/nachrichten/sachsen-anhalt/video-ulrich-siegmund-ministerpraesident-100.html",
-        "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
+        "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
       ],
-      "reported_claim": "# 【重大突发快讯｜非日报】德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化\n\n2026年12月8日\n\n**涉及国家：** 德国\n**事件类别：** 政治、欧洲地缘政治\n**实际发生时间：** 北京时间12月8日19:30左右\n**核验状态：** 德国萨克森-安哈尔特州议会官方确认\n\n## 一、最新实质进展\n\n德国选择党（AfD）候选人乌尔里希·西格蒙德（Ulrich Siegmund）在萨克森-安哈尔特州议会第二轮投票中获得44票，成功当选州总理，并已完成宣誓就职。\n\n这是德国选择党成立以来首次取得州政府领导权，也是二战结束后德国首次由被广泛归类为极右翼的政党领导州政府。citeturn878035view0turn369832news12\n\n第一轮投票\n\n# 41 / 83\n\n未达到绝对多数\n\n第二轮投票\n\n# 44 / 83\n\n成功当选\n\n## 二、德国选择党的崛起\n\nimage_group{\"image_refs\":[\"turn126951image0\"],\"aspect_ratio\":\"3:4\",\"layout\":\"carousel\",\"num_per_query\":1}\n\n**entity[\"politician\",\"乌尔里希·西格蒙德\",\"Ulrich Siegmund 德国选择党政治人物\"]**\n\n36岁，德国选择党萨克森-安哈尔特州政治人物，主张收紧移民政策、调整教育及文化政策。\n\n萨克森-安哈尔特州议会选举得票率变化\n\ngenui{\"charts_widget_v2\":{\"content\":{\"chartType\":\"bar\",\"xKey\":\"party\",\"series\":[{\"dataKey\":\"2021\",\"label\":\"2021\\u5e74\",\"valueSuffix\":\"%\"},{\"dataKey\":\"2026\",\"label\":\"2026\\u5e74\",\"valueSuffix\":\"%\"}],\"data\":[{\"party\":\"\\u9009\\u62e9\\u515a\",\"2021\":20.8,\"2026\":43.8},{\"party\":\"\\u57fa\\u6c11\\u76df\",\"2021\":37.1,\"2026\":17.2},{\"party\":\"\\u793e\\u6c11\\u515a\",\"2021\":8.4,\"2026\":9.3},{\"party\":\"\\u7eff\\u515a\",\"2021\":5.9,\"2026\":8.9},{\"party\":\"\\u5de6\\u7ffc\\u515a\",\"2021\":11,\"2026\":8.6}]}}}\n\n德国选择党的得票率在五年间增加了23个百分点，而传统中右翼政党基民盟下降了19.9个百分点。citeturn878035search1turn878035search0\n\n## 三、目前的州议会权力结构\n\n绝对多数需要42席。数据来源：德国联邦选举主管机关。\n\n值得注意的是，德国选择党本身只有39个议席，但西格蒙德最终获得44票，意味着至少有5名其他政党的议员投票支持他。由于采用秘密投票，目前无法确定这些议员的具体身份。citeturn878035search3turn878035view0\n\n## 四、萨克森-安哈尔特州在哪里？\ngenui{\"map_widget_v2\":{\"points\":[{\"address\":\"Magdeburg, Saxony-Anhalt, Germany\",\"name\":\"萨克森-安哈尔特州首府马格德堡\",\"icon\":\"📍\",\"id\":\"1\"},{\"address\":\"Berlin, Germany\",\"name\":\"柏林\",\"icon\":\"🏛️\",\"id\":\"2\"}],\"carousel\":{\"visibility\":\"hidden\"}}}\n\n该州位于德国东部，冷战时期属于德意志民主共和国（东德）。德国选择党近年来在德国东部多个州取得较高支持率。\n\n## 五、为什么这件事具有重大意义？\n\n**01｜传统政党的政治隔离策略受到冲击**\n\n德国主流政党长期采取所谓的“防火墙”（Brandmauer）策略，即拒绝与德国选择党建立执政合作关系。此次选举说明，这一政治隔离策略已无法完全阻止选择党取得地方行政权力。\n\n但秘密投票中的跨党派支持，并不等于其他政党已经正式与选择党建立执政联盟。\n\n**02｜德国选择党从反对党进入实际治理阶段**\n\n此前选择党的影响主要体现在议会、舆论和选举竞争。现在其将能够直接影响州级警务、教育、文化、行政管理及部分移民政策的执行。\n\n这也意味着该党的实际治理能力将首次受到州政府执政实践的检验。\n\n**03｜可能影响德国对俄政策的国内政治环境**\n\n德国",
+      "reported_claim": "",
       "source_resolution": "url_available",
       "reported_sources": [],
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b86359c66d58e464f2880e0f6ecf5d08f95b1fe3aed922653dbc934490c99d6c"
+        "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58"
       ],
       "observations": [
         {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e83d5a12-d8be-4536-9fa8-bdf8f7668e8f:38d60bd1e34bd93f",
-          "version": "b86359c66d58e464f2880e0f6ecf5d08f95b1fe3aed922653dbc934490c99d6c",
-          "title": "德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化",
+          "input_id": "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a",
+          "version": "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58",
+          "title": "One killed in drone attack that Colombian president says targeted him",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e83d5a12-d8be-4536-9fa8-bdf8f7668e8f:38d60bd1e34bd93f"
+        "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a"
       ],
       "channels": [
-        "chat"
+        "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-09T18:06:54.729264+00:00",
+      "retry_at": "2026-12-11T04:58:38.009000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T16:35:19.411722+00:00",
-      "first_seen_at": "2026-12-08T16:35:19.411722+00:00"
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:89ea9a120e8642c0ad571d1c",
@@ -574,10 +530,10 @@
       "first_seen_at": "2026-12-08T10:49:26+00:00"
     },
     {
-      "lead_id": "lead:cabc20772d9b8acc80595e94",
-      "title": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+      "lead_id": "lead:0c36bf3b1b6874db7cd55cd6",
+      "title": "Pakistani premier offers condolences to Australia's Albanese over citizen's death in attack on mining site",
       "urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom"
+        "https://www.aa.com.tr/en/asia-pacific/pakistani-premier-offers-condolences-to-australias-albanese-over-citizens-death-in-attack-on-mining-site/4151415"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -585,19 +541,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5b9b8ab0f15e0880b95f621dd87f8867b7f7fdd299df5ce077075de680accce5"
+        "f560297add128197e7a3549341942f401b56d061ab2b805516841cac77bd73ce"
       ],
       "observations": [
         {
-          "input_id": "964d404146908a470297c20c8e0162fa8c1bbef297432ad71197385e7b405c81",
-          "version": "5b9b8ab0f15e0880b95f621dd87f8867b7f7fdd299df5ce077075de680accce5",
-          "title": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+          "input_id": "b669a730fd11f8df65c37f5c1e158fd05723bb9bc480938002c3ec2dc0850172",
+          "version": "f560297add128197e7a3549341942f401b56d061ab2b805516841cac77bd73ce",
+          "title": "Pakistani premier offers condolences to Australia's Albanese over citizen's death in attack on mining site",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "964d404146908a470297c20c8e0162fa8c1bbef297432ad71197385e7b405c81"
+        "b669a730fd11f8df65c37f5c1e158fd05723bb9bc480938002c3ec2dc0850172"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:9946d86d72c68f0974522b3b",
+      "title": "Lomami : lancement des travaux de deux mini-réseaux d’adduction d’eau potable",
+      "urls": [
+        "https://acp.cd/economie/lomami-lancement-des-travaux-de-deux-mini-reseaux-dadduction-deau-potable/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5e1b89976f9190ccbc13919aeec6e0b15fa01a61881f0fd2dd8d219bcd2c58c9"
+      ],
+      "observations": [
+        {
+          "input_id": "9cce69fd6cc3ca072d28fdf0a5047cea2b7ace664088ad849c10b79fab048b19",
+          "version": "5e1b89976f9190ccbc13919aeec6e0b15fa01a61881f0fd2dd8d219bcd2c58c9",
+          "title": "Lomami : lancement des travaux de deux mini-réseaux d’adduction d’eau potable",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "9cce69fd6cc3ca072d28fdf0a5047cea2b7ace664088ad849c10b79fab048b19"
       ],
       "channels": [
         "discovery"
@@ -613,10 +608,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:cb3e587553c37a8d72486d93",
-      "title": "Daring squirrel leap wins funniest wildlife photo of the year",
+      "lead_id": "lead:996c9d14653b835cceb4aad4",
+      "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818"
+        "https://news.un.org/feed/view/en/story/2026/12/1168967"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -624,19 +619,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bc4398076326e08c3c99ed143fd05d6a1385e825103b33df2c22e4978565736b"
+        "4a104e55609564d3b5a73a8f4ff230bc1b261fbbeb7f2460bbdda12740802b40"
       ],
       "observations": [
         {
-          "input_id": "1cf92bb62dfeeb06fd9ef96307d486b6d7f970e9a10fd76890b6cbdcccfdbe70",
-          "version": "bc4398076326e08c3c99ed143fd05d6a1385e825103b33df2c22e4978565736b",
-          "title": "Daring squirrel leap wins funniest wildlife photo of the year",
+          "input_id": "0f927599073e80bc0202d6eae3640f243a215d256b1f0cc75823657bb2e34caa",
+          "version": "4a104e55609564d3b5a73a8f4ff230bc1b261fbbeb7f2460bbdda12740802b40",
+          "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1cf92bb62dfeeb06fd9ef96307d486b6d7f970e9a10fd76890b6cbdcccfdbe70"
+        "0f927599073e80bc0202d6eae3640f243a215d256b1f0cc75823657bb2e34caa"
       ],
       "channels": [
         "discovery"
@@ -652,10 +647,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:cb494a00284d8e44ccfee273",
-      "title": "Australia Fines TikTok for Breaching Social Media Law",
+      "lead_id": "lead:9989024c903f3d1820c2518d",
+      "title": "Returns on T-bills increase as govt raises Rs998 billion in auction",
       "urls": [
-        "https://en.lb.ua/news/2026/12/10/53748_australia_fines_tiktok_breaching.html"
+        "https://www.dawn.com/news/2050226"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -663,19 +658,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0dc643a263ed6f0dde527191028e6b25bc738f162b8d22b72796771bc8953251"
+        "70d2495e104183d81e810072d846d6157aef90fbf4601cfa624cbf6507623f8c"
       ],
       "observations": [
         {
-          "input_id": "b5956480cc9668fd73534df7faa411b575d81d52d8a0be9679c786fccac7a5f2",
-          "version": "0dc643a263ed6f0dde527191028e6b25bc738f162b8d22b72796771bc8953251",
-          "title": "Australia Fines TikTok for Breaching Social Media Law",
+          "input_id": "3355f44dbbff2e0e17204d92f3c1b747c347fe7893508fe0f76cc097f7f61c82",
+          "version": "70d2495e104183d81e810072d846d6157aef90fbf4601cfa624cbf6507623f8c",
+          "title": "Returns on T-bills increase as govt raises Rs998 billion in auction",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b5956480cc9668fd73534df7faa411b575d81d52d8a0be9679c786fccac7a5f2"
+        "3355f44dbbff2e0e17204d92f3c1b747c347fe7893508fe0f76cc097f7f61c82"
       ],
       "channels": [
         "discovery"
@@ -691,10 +686,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:cbaca900cffcf7a23ce83257",
-      "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+      "lead_id": "lead:9996bfdfe58e7146356b650b",
+      "title": "Fact check: Can you trust this scientific study?",
       "urls": [
-        "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
+        "https://www.cbc.ca/player/play/9.7454975?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -702,19 +697,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f6477d1cb60205a35687d95e95562cb00168a2d1f5fed42594a4338b320ef6e2"
+        "8a4b0c78b556049e8e8058b276ff363aed58a7b27084fe8cc18ba8b81076d201"
       ],
       "observations": [
         {
-          "input_id": "0a1e2a6e0e0d4c0cd32507eeb342b52d389e3ca280fc12c354fe248c90b4cb91",
-          "version": "f6477d1cb60205a35687d95e95562cb00168a2d1f5fed42594a4338b320ef6e2",
-          "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+          "input_id": "69d4bab10a4e59de81e2b4c92c60071b565933d8f9c7a485ab4d3c35634ed572",
+          "version": "8a4b0c78b556049e8e8058b276ff363aed58a7b27084fe8cc18ba8b81076d201",
+          "title": "Fact check: Can you trust this scientific study?",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0a1e2a6e0e0d4c0cd32507eeb342b52d389e3ca280fc12c354fe248c90b4cb91"
+        "69d4bab10a4e59de81e2b4c92c60071b565933d8f9c7a485ab4d3c35634ed572"
       ],
       "channels": [
         "discovery"
@@ -730,10 +725,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:cbdbc7c92968a44f9e2832e8",
-      "title": "Health, Finance ministers urged to help complete abandoned Agenda 111 hospital project at Kpassa",
+      "lead_id": "lead:99f747f995718eca8354fd0d",
+      "title": "Committee Chairperson Welcomes Strong Market Response to Telkom Towers RFI, but Says Interest Must Now Translate Into Delivery",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/complete-abandoned-agenda-111-hospital-project-at-kpassa.html"
+        "https://www.parliament.gov.za/press-releases/committee-chairperson-welcomes-strong-market-response-telkom-towers-rfi-says-interest-must-now-translate-delivery"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -741,19 +736,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c1f900eaddf5cfc78a6ddf93a4665c09d6988abb170e8e87e13bcdc318ca4aa1"
+        "5f22772d30a171290c3233fd00d3bc7c1f672d26f460960b462ce6e4116f6537"
       ],
       "observations": [
         {
-          "input_id": "72263ae29271082a7333e0fb438e5c15bdcd77aa196d89031da0c16af73e75f3",
-          "version": "c1f900eaddf5cfc78a6ddf93a4665c09d6988abb170e8e87e13bcdc318ca4aa1",
-          "title": "Health, Finance ministers urged to help complete abandoned Agenda 111 hospital project at Kpassa",
+          "input_id": "437b236dbcc6bbb0d1225285ae34fd94f76b8369b259347337f5915357978859",
+          "version": "5f22772d30a171290c3233fd00d3bc7c1f672d26f460960b462ce6e4116f6537",
+          "title": "Committee Chairperson Welcomes Strong Market Response to Telkom Towers RFI, but Says Interest Must Now Translate Into Delivery",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "72263ae29271082a7333e0fb438e5c15bdcd77aa196d89031da0c16af73e75f3"
+        "437b236dbcc6bbb0d1225285ae34fd94f76b8369b259347337f5915357978859"
       ],
       "channels": [
         "discovery"
@@ -769,10 +764,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:cc342afd74bc493f6d5a80ce",
-      "title": "Firearms used in Tumbler Ridge mass shooting were legally purchased, RCMP say",
+      "lead_id": "lead:9a3091c604a80848cb62dea9",
+      "title": "Fiji PM confirms 24 December dissolution of Parliament",
       "urls": [
-        "https://www.cbc.ca/news/canada/british-columbia/which-firearms-were-used-by-tumbler-ridge-shooter-9.7455087?cmp=rss"
+        "https://pina.com.fj/2026/12/10/fiji-pm-confirms-24-december-dissolution-of-parliament/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -780,19 +775,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b75b235e5c32943ab668a605cad9812913369088e3b90ed1f8223ddfd64d3903"
+        "9773471b16086e5f57ab4fde0576c0209b70e78871766f07a8e7a6367b00992b"
       ],
       "observations": [
         {
-          "input_id": "ba2c958fd512f69ed95d90e4bdefe35b0c3fd215d948a103f0f563f0b131f324",
-          "version": "b75b235e5c32943ab668a605cad9812913369088e3b90ed1f8223ddfd64d3903",
-          "title": "Firearms used in Tumbler Ridge mass shooting were legally purchased, RCMP say",
+          "input_id": "04a3b2bb000f522120eed3ab8b86d14cce97f96a1c51bae1ab0971a32d18f8f2",
+          "version": "9773471b16086e5f57ab4fde0576c0209b70e78871766f07a8e7a6367b00992b",
+          "title": "Fiji PM confirms 24 December dissolution of Parliament",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ba2c958fd512f69ed95d90e4bdefe35b0c3fd215d948a103f0f563f0b131f324"
+        "04a3b2bb000f522120eed3ab8b86d14cce97f96a1c51bae1ab0971a32d18f8f2"
       ],
       "channels": [
         "discovery"
@@ -808,12 +803,11 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     }
   ],
-  "remaining_actionable": 6138,
+  "remaining_actionable": 6139,
   "priority_item_ids": [
-    "lead:6e517f8f6a72c969ca34ed61",
     "lead:04dba765c85b22e6d97d0732",
-    "lead:75ca110d0f5e0560a8663c95",
-    "lead:223d84c6ec45345a7a8b2a4a",
+    "lead:426b45722836c3e04874d168",
+    "lead:79fc1ebe89f5b6c1b923e7ba",
     "lead:89ea9a120e8642c0ad571d1c",
     "lead:c5465cec84a69a2982292ffc",
     "lead:d07a58d5653d38bd44339cb3",
@@ -823,16 +817,17 @@
     "lead:c047e7df3a23bdd3dea866a5",
     "lead:4086133fb1f70714748f28fa",
     "lead:4cd7c5152a457d81333bf7ea",
-    "lead:9c2745f9951bc6d2c4a67fe2"
+    "lead:9c2745f9951bc6d2c4a67fe2",
+    "lead:0c36bf3b1b6874db7cd55cd6"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:cabc20772d9b8acc80595e94",
-    "lead:cb3e587553c37a8d72486d93",
-    "lead:cb494a00284d8e44ccfee273",
-    "lead:cbaca900cffcf7a23ce83257",
-    "lead:cbdbc7c92968a44f9e2832e8",
-    "lead:cc342afd74bc493f6d5a80ce"
+    "lead:9946d86d72c68f0974522b3b",
+    "lead:996c9d14653b835cceb4aad4",
+    "lead:9989024c903f3d1820c2518d",
+    "lead:9996bfdfe58e7146356b650b",
+    "lead:99f747f995718eca8354fd0d",
+    "lead:9a3091c604a80848cb62dea9"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124789

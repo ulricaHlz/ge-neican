@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T04:57:38+00:00",
+  "generated_at": "2026-12-11T04:59:00+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 53,
+      "held": 51,
       "pending": 6073,
-      "processed": 169,
+      "processed": 170,
       "recheck_due": 47,
-      "update_candidate": 38
+      "retry_due": 2,
+      "update_candidate": 37
     },
-    "generated_at": "2026-12-11T04:57:38+00:00",
+    "generated_at": "2026-12-11T04:59:00+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -307,28 +308,12 @@
     "remaining_due": 38
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-1250-midday-c-045721479.json",
-    "reviewed_at": "2026-12-11T04:57:21.479Z",
-    "stored_event_ids": [
-      "20261125-us-pacific-deepsea-mining-court",
-      "20261209-us-congress-stopgap-funding-bill"
-    ],
+    "audit_file": "data/editorial-runs/20261211-1250-midday-d-045845362.json",
+    "reviewed_at": "2026-12-11T04:58:45.362Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
-        "reason": "重新核读Punch 12月8日正文，找到Voice of Nigeria及Guardian同日军方通报，均源自同一发言人；这些域名未在现有证据政策登记，本轮没有完成身份登记；仅军方说法，不确认战果。"
-      },
-      {
-        "lead_id": "lead:cd43b103bf527b0ee68a4b63",
-        "reason": "重新核读LB.ua正文，原始出处为乌克兰国家警察社交媒体通报；LB.ua未登记，检索已登记媒体未获得具体可读的同一通报；责任和伤亡未独立核实。"
-      },
-      {
-        "lead_id": "lead:3a895e1c149f946e029c86bf",
-        "reason": "去除RSS参数后重新打开半岛电视台12月9日滚动页，正文抽取只得到已关闭页面及末条文化新闻，未能读取候选具体军事条目，不能据标题追加。"
-      }
-    ],
-    "rejected_count": 1
+    "held": [],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-11",

@@ -1,55 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T04:57:38+00:00",
+  "generated_at": "2026-12-11T04:59:00+00:00",
   "counts": {
-    "held": 53,
+    "held": 51,
     "pending": 6073,
-    "processed": 169,
+    "processed": 170,
     "recheck_due": 47,
-    "update_candidate": 38
+    "retry_due": 2,
+    "update_candidate": 37
   },
   "entries": [
-    {
-      "lead_id": "lead:6e517f8f6a72c969ca34ed61",
-      "title": "Pacific marks 40 years of nuclear- free treaty, renews call for regional unity",
-      "urls": [
-        "https://pina.com.fj/2026/12/10/pacific-marks-40-years-of-nuclear-free-treaty-renews-call-for-regional-unity/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ad982f3befcedb7741562478593401797588bef75a994705761ba69fd4859c5d"
-      ],
-      "observations": [
-        {
-          "input_id": "aa13937e47a624dabee8e136c5856f497950353cc21837bdb493c84b95cf4f74",
-          "version": "ad982f3befcedb7741562478593401797588bef75a994705761ba69fd4859c5d",
-          "title": "Pacific marks 40 years of nuclear- free treaty, renews call for regional unity",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "aa13937e47a624dabee8e136c5856f497950353cc21837bdb493c84b95cf4f74"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261210-pacific-rarotonga-treaty-states-meeting"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
     {
       "lead_id": "lead:04dba765c85b22e6d97d0732",
       "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
@@ -90,10 +50,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:75ca110d0f5e0560a8663c95",
-      "title": "Cyber team turnover and reform preceded Woolworths attack",
+      "lead_id": "lead:426b45722836c3e04874d168",
+      "title": "US expresses deep concern over 'attempted terrorist attack' targeting Colombian president",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044"
+        "https://www.aa.com.tr/en/americas/us-expresses-deep-concern-over-attempted-terrorist-attack-targeting-colombian-president/4153799"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -101,28 +61,28 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f4ba32f0211a572b67ff7415c1c42a2d814567d96399efe2ade679d45a7be06f"
+        "e8e872e6e5529ab49d16081e1c9f1b413e5a9bcf141dc7ed771cab0e569fa915"
       ],
       "observations": [
         {
-          "input_id": "a93aa3ecde3298c5ce601b7360e998cc9822bbb91367361bd24525333ea03a8d",
-          "version": "f4ba32f0211a572b67ff7415c1c42a2d814567d96399efe2ade679d45a7be06f",
-          "title": "Cyber team turnover and reform preceded Woolworths attack",
+          "input_id": "7d9768a755af2f5c7e9d3497accc4d29c41bc681102d9f8cf38da6b820175b04",
+          "version": "e8e872e6e5529ab49d16081e1c9f1b413e5a9bcf141dc7ed771cab0e569fa915",
+          "title": "US expresses deep concern over 'attempted terrorist attack' targeting Colombian president",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "a93aa3ecde3298c5ce601b7360e998cc9822bbb91367361bd24525333ea03a8d"
+        "7d9768a755af2f5c7e9d3497accc4d29c41bc681102d9f8cf38da6b820175b04"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T04:54:46.327000+00:00",
+      "retry_at": "2026-12-11T04:58:38.009000+00:00",
       "related_event_ids": [
-        "20261208-woolworths-second-cyber-incident"
+        "20261209-colombia-president-attack-rubio-response"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -131,47 +91,43 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:223d84c6ec45345a7a8b2a4a",
-      "title": "德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化",
+      "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
+      "title": "One killed in drone attack that Colombian president says targeted him",
       "urls": [
-        "https://correctiv.org/aktuelles/afd/2026/12/07/ueberlaeufer-wahlgaenge-neuwahlen-die-szenarien-fuer-die-wahl-in-sachsen-anhalt/",
-        "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
-        "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
-        "https://www.mdr.de/nachrichten/sachsen-anhalt/video-ulrich-siegmund-ministerpraesident-100.html",
-        "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
+        "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
       ],
-      "reported_claim": "# 【重大突发快讯｜非日报】德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化\n\n2026年12月8日\n\n**涉及国家：** 德国\n**事件类别：** 政治、欧洲地缘政治\n**实际发生时间：** 北京时间12月8日19:30左右\n**核验状态：** 德国萨克森-安哈尔特州议会官方确认\n\n## 一、最新实质进展\n\n德国选择党（AfD）候选人乌尔里希·西格蒙德（Ulrich Siegmund）在萨克森-安哈尔特州议会第二轮投票中获得44票，成功当选州总理，并已完成宣誓就职。\n\n这是德国选择党成立以来首次取得州政府领导权，也是二战结束后德国首次由被广泛归类为极右翼的政党领导州政府。citeturn878035view0turn369832news12\n\n第一轮投票\n\n# 41 / 83\n\n未达到绝对多数\n\n第二轮投票\n\n# 44 / 83\n\n成功当选\n\n## 二、德国选择党的崛起\n\nimage_group{\"image_refs\":[\"turn126951image0\"],\"aspect_ratio\":\"3:4\",\"layout\":\"carousel\",\"num_per_query\":1}\n\n**entity[\"politician\",\"乌尔里希·西格蒙德\",\"Ulrich Siegmund 德国选择党政治人物\"]**\n\n36岁，德国选择党萨克森-安哈尔特州政治人物，主张收紧移民政策、调整教育及文化政策。\n\n萨克森-安哈尔特州议会选举得票率变化\n\ngenui{\"charts_widget_v2\":{\"content\":{\"chartType\":\"bar\",\"xKey\":\"party\",\"series\":[{\"dataKey\":\"2021\",\"label\":\"2021\\u5e74\",\"valueSuffix\":\"%\"},{\"dataKey\":\"2026\",\"label\":\"2026\\u5e74\",\"valueSuffix\":\"%\"}],\"data\":[{\"party\":\"\\u9009\\u62e9\\u515a\",\"2021\":20.8,\"2026\":43.8},{\"party\":\"\\u57fa\\u6c11\\u76df\",\"2021\":37.1,\"2026\":17.2},{\"party\":\"\\u793e\\u6c11\\u515a\",\"2021\":8.4,\"2026\":9.3},{\"party\":\"\\u7eff\\u515a\",\"2021\":5.9,\"2026\":8.9},{\"party\":\"\\u5de6\\u7ffc\\u515a\",\"2021\":11,\"2026\":8.6}]}}}\n\n德国选择党的得票率在五年间增加了23个百分点，而传统中右翼政党基民盟下降了19.9个百分点。citeturn878035search1turn878035search0\n\n## 三、目前的州议会权力结构\n\n绝对多数需要42席。数据来源：德国联邦选举主管机关。\n\n值得注意的是，德国选择党本身只有39个议席，但西格蒙德最终获得44票，意味着至少有5名其他政党的议员投票支持他。由于采用秘密投票，目前无法确定这些议员的具体身份。citeturn878035search3turn878035view0\n\n## 四、萨克森-安哈尔特州在哪里？\ngenui{\"map_widget_v2\":{\"points\":[{\"address\":\"Magdeburg, Saxony-Anhalt, Germany\",\"name\":\"萨克森-安哈尔特州首府马格德堡\",\"icon\":\"📍\",\"id\":\"1\"},{\"address\":\"Berlin, Germany\",\"name\":\"柏林\",\"icon\":\"🏛️\",\"id\":\"2\"}],\"carousel\":{\"visibility\":\"hidden\"}}}\n\n该州位于德国东部，冷战时期属于德意志民主共和国（东德）。德国选择党近年来在德国东部多个州取得较高支持率。\n\n## 五、为什么这件事具有重大意义？\n\n**01｜传统政党的政治隔离策略受到冲击**\n\n德国主流政党长期采取所谓的“防火墙”（Brandmauer）策略，即拒绝与德国选择党建立执政合作关系。此次选举说明，这一政治隔离策略已无法完全阻止选择党取得地方行政权力。\n\n但秘密投票中的跨党派支持，并不等于其他政党已经正式与选择党建立执政联盟。\n\n**02｜德国选择党从反对党进入实际治理阶段**\n\n此前选择党的影响主要体现在议会、舆论和选举竞争。现在其将能够直接影响州级警务、教育、文化、行政管理及部分移民政策的执行。\n\n这也意味着该党的实际治理能力将首次受到州政府执政实践的检验。\n\n**03｜可能影响德国对俄政策的国内政治环境**\n\n德国",
+      "reported_claim": "",
       "source_resolution": "url_available",
       "reported_sources": [],
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b86359c66d58e464f2880e0f6ecf5d08f95b1fe3aed922653dbc934490c99d6c"
+        "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58"
       ],
       "observations": [
         {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e83d5a12-d8be-4536-9fa8-bdf8f7668e8f:38d60bd1e34bd93f",
-          "version": "b86359c66d58e464f2880e0f6ecf5d08f95b1fe3aed922653dbc934490c99d6c",
-          "title": "德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化",
+          "input_id": "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a",
+          "version": "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58",
+          "title": "One killed in drone attack that Colombian president says targeted him",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e83d5a12-d8be-4536-9fa8-bdf8f7668e8f:38d60bd1e34bd93f"
+        "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a"
       ],
       "channels": [
-        "chat"
+        "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-09T18:06:54.729264+00:00",
+      "retry_at": "2026-12-11T04:58:38.009000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T16:35:19.411722+00:00",
-      "first_seen_at": "2026-12-08T16:35:19.411722+00:00"
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:89ea9a120e8642c0ad571d1c",
@@ -191831,6 +191787,45 @@
       "first_seen_at": "2026-12-07T21:47:20+00:00"
     },
     {
+      "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
+      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
+      ],
+      "observations": [
+        {
+          "input_id": "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d",
+          "version": "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29",
+          "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "重读Axios 12月7日，找到CDC 12月4日全国趋势页面；CDC趋势只支持总体增长，不能证明特定变种在全国的传播范围；Axios未登记。",
+      "retry_at": "2026-12-11T04:58:38.009000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T21:47:20+00:00",
+      "first_seen_at": "2026-12-07T21:47:20+00:00"
+    },
+    {
       "lead_id": "lead:7f275ef4716f3adf3a4ec11d",
       "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
       "urls": [
@@ -235082,6 +235077,45 @@
       "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
+      "lead_id": "lead:6d53d1313617ca3b4085cc2f",
+      "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
+      "urls": [
+        "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
+      ],
+      "observations": [
+        {
+          "input_id": "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a",
+          "version": "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382",
+          "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "重读1News 12月5日报道，仍为预警及短期天气影响，不证明候选所称雷击实况；未获得RNZ具体正文。",
+      "retry_at": "2026-12-11T04:58:38.009000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
+    },
+    {
       "lead_id": "lead:6d99471d982d50bc3b61fa2b",
       "title": "Search resumes for missing MH370 plane, families say",
       "urls": [
@@ -241052,6 +241086,47 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
+      "lead_id": "lead:6e517f8f6a72c969ca34ed61",
+      "title": "Pacific marks 40 years of nuclear- free treaty, renews call for regional unity",
+      "urls": [
+        "https://pina.com.fj/2026/12/10/pacific-marks-40-years-of-nuclear-free-treaty-renews-call-for-regional-unity/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ad982f3befcedb7741562478593401797588bef75a994705761ba69fd4859c5d"
+      ],
+      "observations": [
+        {
+          "input_id": "aa13937e47a624dabee8e136c5856f497950353cc21837bdb493c84b95cf4f74",
+          "version": "ad982f3befcedb7741562478593401797588bef75a994705761ba69fd4859c5d",
+          "title": "Pacific marks 40 years of nuclear- free treaty, renews call for regional unity",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "aa13937e47a624dabee8e136c5856f497950353cc21837bdb493c84b95cf4f74"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T04:58:45.362000+00:00",
+      "related_event_ids": [
+        "20261210-pacific-rarotonga-treaty-states-meeting"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
       "lead_id": "lead:8019c5ad8b7570ea3544543b",
       "title": "Swannanoa fire evacuee describes residents' efforts to rescue animals",
       "urls": [
@@ -241448,47 +241523,6 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:426b45722836c3e04874d168",
-      "title": "US expresses deep concern over 'attempted terrorist attack' targeting Colombian president",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/us-expresses-deep-concern-over-attempted-terrorist-attack-targeting-colombian-president/4153799"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e8e872e6e5529ab49d16081e1c9f1b413e5a9bcf141dc7ed771cab0e569fa915"
-      ],
-      "observations": [
-        {
-          "input_id": "7d9768a755af2f5c7e9d3497accc4d29c41bc681102d9f8cf38da6b820175b04",
-          "version": "e8e872e6e5529ab49d16081e1c9f1b413e5a9bcf141dc7ed771cab0e569fa915",
-          "title": "US expresses deep concern over 'attempted terrorist attack' targeting Colombian president",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "7d9768a755af2f5c7e9d3497accc4d29c41bc681102d9f8cf38da6b820175b04"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-11T04:58:38.009000+00:00",
-      "related_event_ids": [
-        "20261209-colombia-president-attack-rubio-response"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
       "lead_id": "lead:49b8267ca62e56400f0e564b",
       "title": "BGN uses MBG food supplies to help Nabire evacuees",
       "urls": [
@@ -241686,10 +241720,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
-      "title": "One killed in drone attack that Colombian president says targeted him",
+      "lead_id": "lead:75ca110d0f5e0560a8663c95",
+      "title": "Cyber team turnover and reform preceded Woolworths attack",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+        "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -241697,27 +241731,29 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58"
+        "f4ba32f0211a572b67ff7415c1c42a2d814567d96399efe2ade679d45a7be06f"
       ],
       "observations": [
         {
-          "input_id": "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a",
-          "version": "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58",
-          "title": "One killed in drone attack that Colombian president says targeted him",
+          "input_id": "a93aa3ecde3298c5ce601b7360e998cc9822bbb91367361bd24525333ea03a8d",
+          "version": "f4ba32f0211a572b67ff7415c1c42a2d814567d96399efe2ade679d45a7be06f",
+          "title": "Cyber team turnover and reform preceded Woolworths attack",
           "needs_review": false,
-          "decision": "approved"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
-        "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a"
+        "a93aa3ecde3298c5ce601b7360e998cc9822bbb91367361bd24525333ea03a8d"
       ],
       "channels": [
         "discovery"
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-11T04:58:38.009000+00:00",
-      "related_event_ids": [],
+      "retry_at": "2026-12-12T04:58:45.362000+00:00",
+      "related_event_ids": [
+        "20261208-woolworths-second-cyber-incident"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -246151,6 +246187,49 @@
       "first_seen_at": "2026-12-08T19:43:11.170114+00:00"
     },
     {
+      "lead_id": "lead:223d84c6ec45345a7a8b2a4a",
+      "title": "德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化",
+      "urls": [
+        "https://correctiv.org/aktuelles/afd/2026/12/07/ueberlaeufer-wahlgaenge-neuwahlen-die-szenarien-fuer-die-wahl-in-sachsen-anhalt/",
+        "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
+        "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+        "https://www.mdr.de/nachrichten/sachsen-anhalt/video-ulrich-siegmund-ministerpraesident-100.html",
+        "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
+      ],
+      "reported_claim": "# 【重大突发快讯｜非日报】德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化\n\n2026年12月8日\n\n**涉及国家：** 德国\n**事件类别：** 政治、欧洲地缘政治\n**实际发生时间：** 北京时间12月8日19:30左右\n**核验状态：** 德国萨克森-安哈尔特州议会官方确认\n\n## 一、最新实质进展\n\n德国选择党（AfD）候选人乌尔里希·西格蒙德（Ulrich Siegmund）在萨克森-安哈尔特州议会第二轮投票中获得44票，成功当选州总理，并已完成宣誓就职。\n\n这是德国选择党成立以来首次取得州政府领导权，也是二战结束后德国首次由被广泛归类为极右翼的政党领导州政府。citeturn878035view0turn369832news12\n\n第一轮投票\n\n# 41 / 83\n\n未达到绝对多数\n\n第二轮投票\n\n# 44 / 83\n\n成功当选\n\n## 二、德国选择党的崛起\n\nimage_group{\"image_refs\":[\"turn126951image0\"],\"aspect_ratio\":\"3:4\",\"layout\":\"carousel\",\"num_per_query\":1}\n\n**entity[\"politician\",\"乌尔里希·西格蒙德\",\"Ulrich Siegmund 德国选择党政治人物\"]**\n\n36岁，德国选择党萨克森-安哈尔特州政治人物，主张收紧移民政策、调整教育及文化政策。\n\n萨克森-安哈尔特州议会选举得票率变化\n\ngenui{\"charts_widget_v2\":{\"content\":{\"chartType\":\"bar\",\"xKey\":\"party\",\"series\":[{\"dataKey\":\"2021\",\"label\":\"2021\\u5e74\",\"valueSuffix\":\"%\"},{\"dataKey\":\"2026\",\"label\":\"2026\\u5e74\",\"valueSuffix\":\"%\"}],\"data\":[{\"party\":\"\\u9009\\u62e9\\u515a\",\"2021\":20.8,\"2026\":43.8},{\"party\":\"\\u57fa\\u6c11\\u76df\",\"2021\":37.1,\"2026\":17.2},{\"party\":\"\\u793e\\u6c11\\u515a\",\"2021\":8.4,\"2026\":9.3},{\"party\":\"\\u7eff\\u515a\",\"2021\":5.9,\"2026\":8.9},{\"party\":\"\\u5de6\\u7ffc\\u515a\",\"2021\":11,\"2026\":8.6}]}}}\n\n德国选择党的得票率在五年间增加了23个百分点，而传统中右翼政党基民盟下降了19.9个百分点。citeturn878035search1turn878035search0\n\n## 三、目前的州议会权力结构\n\n绝对多数需要42席。数据来源：德国联邦选举主管机关。\n\n值得注意的是，德国选择党本身只有39个议席，但西格蒙德最终获得44票，意味着至少有5名其他政党的议员投票支持他。由于采用秘密投票，目前无法确定这些议员的具体身份。citeturn878035search3turn878035view0\n\n## 四、萨克森-安哈尔特州在哪里？\ngenui{\"map_widget_v2\":{\"points\":[{\"address\":\"Magdeburg, Saxony-Anhalt, Germany\",\"name\":\"萨克森-安哈尔特州首府马格德堡\",\"icon\":\"📍\",\"id\":\"1\"},{\"address\":\"Berlin, Germany\",\"name\":\"柏林\",\"icon\":\"🏛️\",\"id\":\"2\"}],\"carousel\":{\"visibility\":\"hidden\"}}}\n\n该州位于德国东部，冷战时期属于德意志民主共和国（东德）。德国选择党近年来在德国东部多个州取得较高支持率。\n\n## 五、为什么这件事具有重大意义？\n\n**01｜传统政党的政治隔离策略受到冲击**\n\n德国主流政党长期采取所谓的“防火墙”（Brandmauer）策略，即拒绝与德国选择党建立执政合作关系。此次选举说明，这一政治隔离策略已无法完全阻止选择党取得地方行政权力。\n\n但秘密投票中的跨党派支持，并不等于其他政党已经正式与选择党建立执政联盟。\n\n**02｜德国选择党从反对党进入实际治理阶段**\n\n此前选择党的影响主要体现在议会、舆论和选举竞争。现在其将能够直接影响州级警务、教育、文化、行政管理及部分移民政策的执行。\n\n这也意味着该党的实际治理能力将首次受到州政府执政实践的检验。\n\n**03｜可能影响德国对俄政策的国内政治环境**\n\n德国",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b86359c66d58e464f2880e0f6ecf5d08f95b1fe3aed922653dbc934490c99d6c"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e83d5a12-d8be-4536-9fa8-bdf8f7668e8f:38d60bd1e34bd93f",
+          "version": "b86359c66d58e464f2880e0f6ecf5d08f95b1fe3aed922653dbc934490c99d6c",
+          "title": "德国选择党首次取得州政府执政权，战后德国政治格局出现重大变化",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:e83d5a12-d8be-4536-9fa8-bdf8f7668e8f:38d60bd1e34bd93f"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T04:58:45.362000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T16:35:19.411722+00:00",
+      "first_seen_at": "2026-12-08T16:35:19.411722+00:00"
+    },
+    {
       "lead_id": "lead:935d880ebd28e4741d46f4e3",
       "title": "美国扩大对伊朗石油运输网络的制裁，涉及香港、新加坡及欧洲多地企业",
       "urls": [
@@ -248925,45 +249004,6 @@
       "first_seen_at": "2026-12-08T06:58:32+00:00"
     },
     {
-      "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
-      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
-      ],
-      "observations": [
-        {
-          "input_id": "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d",
-          "version": "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29",
-          "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "重读Axios 12月7日，找到CDC 12月4日全国趋势页面；CDC趋势只支持总体增长，不能证明特定变种在全国的传播范围；Axios未登记。",
-      "retry_at": "2026-12-11T04:58:38.009000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T21:47:20+00:00",
-      "first_seen_at": "2026-12-07T21:47:20+00:00"
-    },
-    {
       "lead_id": "lead:86129d6b15e18ee6308d8392",
       "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
       "urls": [
@@ -250282,45 +250322,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-10T16:46:51.170000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-06T11:22:53+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
-    },
-    {
-      "lead_id": "lead:6d53d1313617ca3b4085cc2f",
-      "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
-      "urls": [
-        "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
-      ],
-      "observations": [
-        {
-          "input_id": "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a",
-          "version": "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382",
-          "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "重读1News 12月5日报道，仍为预警及短期天气影响，不证明候选所称雷击实况；未获得RNZ具体正文。",
-      "retry_at": "2026-12-11T04:58:38.009000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

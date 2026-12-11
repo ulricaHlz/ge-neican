@@ -1,39 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T08:48:40+00:00",
+  "generated_at": "2026-12-11T08:50:21+00:00",
   "counts": {
     "open": 64,
-    "due": 50,
+    "due": 48,
     "closed": 81
   },
   "due_items": [
-    {
-      "lead_id": "lead:6d53d1313617ca3b4085cc2f",
-      "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
-      "reason": "重读1News 12月5日报道，仍为预警及短期天气影响，不证明候选所称雷击实况；未获得RNZ具体正文。",
-      "last_reviewed_at": "2026-12-10T04:58:38.009Z",
-      "retry_at": "2026-12-10T08:58:38+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "核查链接",
-          "url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
-        },
-        {
-          "name": "核查链接",
-          "url": "https://www.1news.co.nz/2026/12/05/temperatures-soar-for-some-parts-of-nz-as-rain-warnings-issued-for-others/"
-        }
-      ],
-      "lead_versions": [
-        "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
-      ],
-      "candidate_ids": [
-        "lead:6d53d1313617ca3b4085cc2f",
-        "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
-      ],
-      "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
     {
       "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
       "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
@@ -189,28 +162,6 @@
         "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
       ],
       "audit_file": "data/editorial-runs/20261210-2050-evening-a-125407491.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "20261204-png-bougainville-vote-current-conflict",
-      "title": "布干维尔议会表决结果及15年过渡安排",
-      "reason": "两条总理府原文再度无法打开；另核读ABC及Lowy关于议会投票与15年路径报道，两者数字一致，但未解决前期记录所述官方文本冲突，不据此确认争议数字。",
-      "last_reviewed_at": "2026-12-10T12:59:34.628Z",
-      "retry_at": "2026-12-10T16:59:34+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
-        },
-        {
-          "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
-        }
-      ],
-      "lead_versions": [],
-      "candidate_ids": [
-        "20261204-png-bougainville-vote-current-conflict"
-      ],
-      "audit_file": "data/editorial-runs/20261210-2050-evening-c-125934628.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -286,37 +237,62 @@
       ],
       "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    }
-  ],
-  "remaining_due": 38,
-  "open_items": [
+    },
     {
-      "lead_id": "lead:6d53d1313617ca3b4085cc2f",
-      "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
-      "reason": "重读1News 12月5日报道，仍为预警及短期天气影响，不证明候选所称雷击实况；未获得RNZ具体正文。",
-      "last_reviewed_at": "2026-12-10T04:58:38.009Z",
-      "retry_at": "2026-12-10T08:58:38+00:00",
+      "lead_id": "lead:6ba23528667c3335cd5864c0",
+      "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
+      "reason": "找到并实际核读OCCRP 12月8日原创调查，披露购房时间早于妻子2022年被制裁；当事人未回复，未直接核读完整房产记录或当前制裁法律状态，OCCRP尚未登记，暂不公开指控。",
+      "last_reviewed_at": "2026-12-10T16:56:22.939Z",
+      "retry_at": "2026-12-10T20:56:22+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://allafrica.com/stories/202612090319.html"
+        },
+        {
+          "url": "https://www.occrp.org/en/news/sanctioned-zimbabwean-tycoons-wife-bought-22-dubai-apartments-months-before-the-us-sanctioned-her-too"
+        }
+      ],
+      "lead_versions": [
+        "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370"
+      ],
+      "candidate_ids": [
+        "lead:6ba23528667c3335cd5864c0",
+        "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5"
+      ],
+      "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:6e1437647a9d742e16e13cc1",
+      "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
+      "reason": "实际重读联合国苏丹11月22日声明，证明联合国办公场所受损，未指认埃塞俄比亚；尚未获得可核实的归属证据，不能将疑似责任作结论。",
+      "last_reviewed_at": "2026-12-10T16:56:22.939Z",
+      "retry_at": "2026-12-10T20:56:22+00:00",
       "due": true,
       "sources": [
         {
           "name": "核查链接",
-          "url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
+          "url": "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
         },
         {
           "name": "核查链接",
-          "url": "https://www.1news.co.nz/2026/12/05/temperatures-soar-for-some-parts-of-nz-as-rain-warnings-issued-for-others/"
+          "url": "https://sudan.un.org/en/326492-statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-drone"
         }
       ],
       "lead_versions": [
-        "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
+        "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
       ],
       "candidate_ids": [
-        "lead:6d53d1313617ca3b4085cc2f",
-        "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
+        "lead:6e1437647a9d742e16e13cc1",
+        "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
       ],
-      "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
+      "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
+    }
+  ],
+  "remaining_due": 36,
+  "open_items": [
     {
       "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
       "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
@@ -472,28 +448,6 @@
         "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
       ],
       "audit_file": "data/editorial-runs/20261210-2050-evening-a-125407491.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "20261204-png-bougainville-vote-current-conflict",
-      "title": "布干维尔议会表决结果及15年过渡安排",
-      "reason": "两条总理府原文再度无法打开；另核读ABC及Lowy关于议会投票与15年路径报道，两者数字一致，但未解决前期记录所述官方文本冲突，不据此确认争议数字。",
-      "last_reviewed_at": "2026-12-10T12:59:34.628Z",
-      "retry_at": "2026-12-10T16:59:34+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
-        },
-        {
-          "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
-        }
-      ],
-      "lead_versions": [],
-      "candidate_ids": [
-        "20261204-png-bougainville-vote-current-conflict"
-      ],
-      "audit_file": "data/editorial-runs/20261210-2050-evening-c-125934628.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -1788,6 +1742,55 @@
       ],
       "audit_file": "data/editorial-runs/20261211-1650-priority-084822144.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "20261204-png-bougainville-vote-current-conflict",
+      "title": "布干维尔议会表决结果及15年过渡安排",
+      "reason": "重新打开总理府所列15年安排具体原文仍不可访问，未解决原记录中官方文本冲突；不确认争议票数。",
+      "last_reviewed_at": "2026-12-11T08:50:04.388Z",
+      "retry_at": "2026-12-11T12:50:04+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
+        },
+        {
+          "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
+        }
+      ],
+      "lead_versions": [],
+      "candidate_ids": [
+        "20261204-png-bougainville-vote-current-conflict"
+      ],
+      "audit_file": "data/editorial-runs/20261211-1650-close-085004388.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:6d53d1313617ca3b4085cc2f",
+      "title": "Temperatures soar, lightning strikes amid NZ weather extremes",
+      "reason": "RNZ具体原文再次打开失败，未确认实际雷击情况，旧天气预警不能充当实况。",
+      "last_reviewed_at": "2026-12-11T08:50:04.388Z",
+      "retry_at": "2026-12-11T12:50:04+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "核查链接",
+          "url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
+        },
+        {
+          "name": "核查链接",
+          "url": "https://www.1news.co.nz/2026/12/05/temperatures-soar-for-some-parts-of-nz-as-rain-warnings-issued-for-others/"
+        }
+      ],
+      "lead_versions": [
+        "3b676c1c219e5131d30cb34704dc0b5d46fb04eb64584cd34d2cd825ac89c382"
+      ],
+      "candidate_ids": [
+        "lead:6d53d1313617ca3b4085cc2f",
+        "6ccf96ef43b706d7701d8f6d5b8a10d5a878109541ea80486ef2cdce2bf2bc0a"
+      ],
+      "audit_file": "data/editorial-runs/20261211-1650-close-085004388.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "closed_items": [
@@ -2389,18 +2392,6 @@
         "target_gap": 0
       },
       "非洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
-        "older_backfills": 0,
-        "earlier_event_dates": 6,
-        "updated_events": 1,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 4
-      },
-      "大洋洲": {
         "new_publications": 7,
         "recent_new_events": 6,
         "older_backfills": 1,
@@ -2411,6 +2402,18 @@
         "target_goal": 10,
         "minimum_gap": 0,
         "target_gap": 4
+      },
+      "大洋洲": {
+        "new_publications": 8,
+        "recent_new_events": 7,
+        "older_backfills": 1,
+        "earlier_event_dates": 8,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 3
       }
     },
     "unknown_first_publication_count": 113,

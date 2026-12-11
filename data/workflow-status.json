@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:01:57+00:00",
+  "generated_at": "2026-12-11T23:04:25+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 66,
+      "held": 61,
       "pending": 6704,
       "processed": 209,
       "recheck_due": 50,
-      "retry_due": 17,
+      "retry_due": 22,
       "update_candidate": 31
     },
-    "generated_at": "2026-12-11T23:01:57+00:00",
+    "generated_at": "2026-12-11T23:04:25+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -314,11 +314,13 @@
     "remaining_due": 58
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0650-morning-e-230141343.json",
-    "reviewed_at": "2026-12-11T23:01:41.343Z",
+    "audit_file": "data/editorial-runs/20261212-0650-morning-f-230407508.json",
+    "reviewed_at": "2026-12-11T23:04:07.508Z",
     "stored_event_ids": [
-      "20261211-six-country-immigration-data-vulnerability",
-      "20261211-yemen-saada-detention-center-claim"
+      "20261209-us-israel-regional-diplomacy-review",
+      "20261211-global-oil-price-decline",
+      "20261211-israel-settler-administrative-detention-policy",
+      "20261212-fiji-five-year-housing-target"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -329,16 +331,16 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 8,
-        "recent_new_events": 8,
+        "new_publications": 9,
+        "recent_new_events": 9,
         "older_backfills": 0,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 9,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "欧洲": {
         "new_publications": 6,
@@ -353,16 +355,16 @@
         "target_gap": 4
       },
       "美洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 2,
+        "earlier_event_dates": 6,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "非洲": {
         "new_publications": 5,
@@ -377,16 +379,16 @@
         "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
         "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       }
     },
     "unknown_first_publication_count": 113,
@@ -411,11 +413,14 @@
     "美以伊战区": {
       "event_ids": [
         "20261209-iran-one-day-public-sector-closure",
-        "20261210-turkiye-iom-gaza-aid-appeal"
+        "20261209-us-israel-regional-diplomacy-review",
+        "20261210-turkiye-iom-gaza-aid-appeal",
+        "20261211-global-oil-price-decline",
+        "20261211-israel-settler-administrative-detention-policy"
       ],
-      "distinct_events": 2,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [

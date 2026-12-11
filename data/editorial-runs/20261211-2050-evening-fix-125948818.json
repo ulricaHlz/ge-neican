@@ -1,0 +1,74 @@
+{
+  "run_id": "20261211-2050-evening-fix-125948818",
+  "input_file": "20261211-2050-evening-fix-125948818.json",
+  "input_hash": "0a56925bcfa385b377ed03396393dfb561d1afe54467d908b8f88e27e367d560",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-11T12:59:48.818Z",
+  "processed_at": "2026-12-11T13:00:04+00:00",
+  "coverage_notes": "纠正第三批军方声明门禁要求：补顶层independently_verified=false，保留原读时及不确定性，不修改门禁。另核读苏丹后续及AP转载，合并两个原事件；核读诗歌交流并排除，PBS访问失败保留暂缓。原选20项已有真实审核结果。结束前复读中转与队列，仍未取得本轮20:30回执。",
+  "decisions": [
+    {
+      "lead_id": "lead:22a8831d16fb4788ab86d366",
+      "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
+      "reason": "实际打开PBS页面失败；已读参议院委员会12月10日听证会页面及PBS视频简介，听证存在，但原视频问答未完整核读，且提名表决尚待核实，不能把假设性提问写成攻击预警。",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack"
+        },
+        {
+          "url": "https://www.hsgac.senate.gov/hearings/nomination-3/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:22a8831d16fb4788ab86d366",
+        "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418"
+      ],
+      "lead_versions": [
+        "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02"
+      ],
+      "retry_at": "2026-12-11T16:50:00+00:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:c83896c1183bd9cca90e7f2e",
+      "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
+      "reason": "实际读LB.ua全文，活动为11月下旬韩国大邱诗歌交流，非12月新政策或具有全国性政治经济军事影响事件，公开价值不足。",
+      "sources": [
+        {
+          "name": "en.lb.ua",
+          "url": "https://en.lb.ua/news/2026/12/08/53434_iryna_shuvalova_gives_lecture.html"
+        }
+      ],
+      "candidate_ids": [
+        "lead:c83896c1183bd9cca90e7f2e",
+        "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920"
+      ],
+      "lead_versions": [
+        "2c3b19d76ad9717a30290e7579d5e06163ebf3e0e75184266668e497dda123bc"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261211-yemen-houthi-fuel-station-strike-statement",
+      "title": "新华社：胡塞武装称沙特空袭也门加油站",
+      "decision": "approved",
+      "reason": "胡塞沙特冲突新的具体声明，涉及民用能源设施。",
+      "approval_file": "editorial-906c401b09460e384d340b8f.json"
+    },
+    {
+      "lead_id": "20261209-sudan-us-humanitarian-ceasefire-proposal",
+      "title": "苏丹90天人道停火倡议遇阻：布尔汉称不接受外部强加的停火",
+      "decision": "approved",
+      "reason": "回应使停火谈判的条件分歧更明确。",
+      "approval_file": "editorial-d4c198f435f1052a652ee709.json"
+    },
+    {
+      "lead_id": "20261205-nigeria-plateau-violence",
+      "title": "尼日利亚高原州袭击：当地组织与官方统计有差异，幸存者向美联社反映救援不足",
+      "decision": "approved",
+      "reason": "旧到期暂缓换用已登记媒体刊载的AP全文，补充安保问责层面的实质进展。",
+      "approval_file": "editorial-1ea682eb8cac6ec12d23ac03.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

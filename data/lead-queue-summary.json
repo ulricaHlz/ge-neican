@@ -1,93 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T12:58:16+00:00",
+  "generated_at": "2026-12-11T13:00:07+00:00",
   "counts": {
     "held": 62,
-    "pending": 6740,
-    "processed": 190,
-    "recheck_due": 43,
-    "retry_due": 7,
+    "pending": 6738,
+    "processed": 192,
+    "recheck_due": 44,
+    "retry_due": 6,
     "update_candidate": 35
   },
   "items": [
-    {
-      "lead_id": "lead:22a8831d16fb4788ab86d366",
-      "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
-      "urls": [
-        "https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02"
-      ],
-      "observations": [
-        {
-          "input_id": "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418",
-          "version": "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02",
-          "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:4cb475c231cb2e102f41c4ac",
-      "title": "也门胡塞武装说沙特空袭加油站致1死9伤",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261211/4507928_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a9ff5be08388f14a6a4e8b1df3c33ef6fbfeb2ba21e47fa7299a82f3f81fecb4"
-      ],
-      "observations": [
-        {
-          "input_id": "81f6e02b73dceac3bacc43ba795834d06b064b582746ef37f14c07f9ba8d016b",
-          "version": "a9ff5be08388f14a6a4e8b1df3c33ef6fbfeb2ba21e47fa7299a82f3f81fecb4",
-          "title": "也门胡塞武装说沙特空袭加油站致1死9伤",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "81f6e02b73dceac3bacc43ba795834d06b064b582746ef37f14c07f9ba8d016b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
     {
       "lead_id": "lead:fd3464b62eb5812698021e6c",
       "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
@@ -126,6 +48,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:52fb8ebea3342565f25eb852",
+      "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/israeli-army-kills-4-palestinians-including-child-in-gaza-in-new-violations-of-ceasefire/4153152"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f"
+      ],
+      "observations": [
+        {
+          "input_id": "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f",
+          "version": "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f",
+          "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T12:59:34.628000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:efa64b4d2ce4422263056e4b",
@@ -606,10 +567,49 @@
       "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
-      "lead_id": "lead:5a93ff14d5c0d59c29f43920",
-      "title": "Megahit Grand Theft Auto VI wins Game of the Year at Game Awards",
+      "lead_id": "lead:d8f968e0a41c0c126ed9fcbd",
+      "title": "卡塔尔液化天然气运输船遇袭及外交回应（待核验）",
       "urls": [
-        "https://www.channelnewsasia.com/lifestyle/living/grand-theft-auto-6-gta-game-year-winner-6709701"
+        "https://www.ukmto.org/recent-incidents?gsid=688435d9-c865-4fa3-b51e-b0618561bd5c"
+      ],
+      "reported_claim": "# 【重大突发快讯｜非日报】卡塔尔液化天然气运输船遇袭，卡塔尔政府公开谴责伊朗\n\n2026年12月8日\n\n**涉及国家：** 卡塔尔、伊朗、阿曼\n**事件类别：** 军事、能源安全、国际航运\n**所属战区：** 美以伊\n**实际发生日期：** 12月7日\n**最新外交进展：** 12月8日\n\n## 一、最新实质进展\n\n卡塔尔政府12月8日谴责伊朗对该国液化天然气运输船 **Umm Slal** 的袭击，认为此类事件威胁全球能源供应稳定。\n\n卡塔尔天然气运输公司（Nakilat）此前确认，该船航行期间被不明物体击中，船体受损，但没有船员受伤。\n\n英国海上贸易行动办公室（UKMTO）也确认，12月7日霍尔木兹海峡发生液化天然气运输船遇袭起火事件。citeturn326123view0turn681198search5\n\n## 二、霍尔木兹海峡近期安全事件\n\n| 日期 | 事件 | 证据状态 |\n|--------|--------|--------|\n| 11月1日 | 卡塔尔谴责旗下Al Mayeda液化天然气运输船遇袭 | 卡塔尔外交部确认 |\n| 12月2日 | 一艘液化天然气运输船遭不明物体击中 | UKMTO确认 |\n| 12月7日 | 两起不同的商业运输船遇袭事件 | UKMTO通报 |\n| 12月7日 | 伊朗革命卫队声称三艘油轮触雷起火 | 伊方单方面声明，未独立证实 |\n| **12月8日** | **卡塔尔公开谴责伊朗袭击其液化天然气运输船** | 企业声明及媒体报道支持，政府原文待取得 |\n\nciteturn681198view1turn681198search5turn809620search3turn178649search26turn326123view0\n\n伊朗声称的三艘触雷油轮与UKMTO通报的船舶是否存在重合，目前无法确定，不能简单相加计算遇袭船只数量。\n\n## 三、为什么值得关注？\n\n- **能源供应：** 卡塔尔是全球主要液化天然气出口国，运输安全恶化可能影响中国、日本、韩国及欧洲的天然气供应。\n- **外交关系：** 卡塔尔长期在伊朗与西方国家之间发挥外交沟通和斡旋作用。此次直接谴责伊朗，值得关注其后续外交政策是否出现变化。\n- **航运风险：** 近期袭击持续涉及液化天然气运输船和原油运输船，可能进一步推高战争风险保险及运输成本。\n\n目前尚无证据表明卡塔尔因此全面停止液化天然气出口，也不能认定卡塔尔将直接参与对伊朗的军事行动。\n\n## 四、信息来源\n\n- url英国海上贸易行动办公室（UKMTO）原始事件通报https://www.ukmto.org/recent-incidents?gsid=688435d9-c865-4fa3-b51e-b0618561bd5c\n- 中东地区媒体 The National 最新报道\n- 国际航运专业媒体 Splash247\n- 新华社：伊朗革命卫队声明\n- 路透社：卡塔尔最新外交回应（Arab News转载）\n- 卡塔尔外交部11月1日同类事件历史声明\n\n**核验边界：** 船舶遇袭获得企业声明及海事安全机构报告支持；具体攻击责任仍须进一步核实。本次尚未取得卡塔尔外交部12月8日声明原文，也未直接写入网站新闻库。",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c63ec56ee849f748ed31fb9d77fdcf3f3e27a7ab86013b8b2ff1c14cbfdcca11"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bd40f1c0-5544-466e-8ae5-6d23c7fcd54f:327f97716f964d13",
+          "version": "c63ec56ee849f748ed31fb9d77fdcf3f3e27a7ab86013b8b2ff1c14cbfdcca11",
+          "title": "卡塔尔液化天然气运输船遇袭及外交回应（待核验）",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bd40f1c0-5544-466e-8ae5-6d23c7fcd54f:327f97716f964d13"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T12:42:04+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T08:29:42+00:00",
+      "first_seen_at": "2026-12-08T08:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:b7bef7fbf116ed1acef8e881",
+      "title": "Ajutorul pentru plata energiei electrice acordat celor cu venituri mici va continua până la finalul anului viitor",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/romania/ajutorul-pentru-plata-energiei-electrice-acordat-celor-cu-venituri-mici-va-continua-pana-la-finalul-anului-viitor-id238916.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -617,19 +617,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "637484b19209460d6cef1991a598014282b9620db525db2d6507fa3cb7e6adb8"
+        "c792db11af8e585212e072fe8e9481935fce012651fe0b04af2658475ad081f9"
       ],
       "observations": [
         {
-          "input_id": "cbdd3033d0c25635738f1c04c420681466f2b7c841249fca4c49c9bedb1b3469",
-          "version": "637484b19209460d6cef1991a598014282b9620db525db2d6507fa3cb7e6adb8",
-          "title": "Megahit Grand Theft Auto VI wins Game of the Year at Game Awards",
+          "input_id": "7d7e4302ca7f3e5a6228d03ab84ea96a494d6b711edb20ff75da06e0e5888b65",
+          "version": "c792db11af8e585212e072fe8e9481935fce012651fe0b04af2658475ad081f9",
+          "title": "Ajutorul pentru plata energiei electrice acordat celor cu venituri mici va continua până la finalul anului viitor",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "cbdd3033d0c25635738f1c04c420681466f2b7c841249fca4c49c9bedb1b3469"
+        "7d7e4302ca7f3e5a6228d03ab84ea96a494d6b711edb20ff75da06e0e5888b65"
       ],
       "channels": [
         "discovery"
@@ -645,10 +645,10 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
-      "lead_id": "lead:5b45f57d3e79c073cbaf2b96",
-      "title": "Titi Aur: Legea pentru șoferii începători riscă să blocheze accesul tinerilor la mașinile electrice",
+      "lead_id": "lead:bb15696abbcc0693a3803672",
+      "title": "La obra de teatro quechua “Yahuarhuaccac o El espectro indio”, con textos de José Félix Silva (1891-1956) y música de Roberto Ojeda Campana, se estrenó en el Teatro San Juan de Dios, de la ciudad del Cusco, el 11 de octubre de 1919 y, al año siguiente, en los teatros municipales de Lima y el Callao. Al estreno en la capital asistió el presidente Augusto B. Leguía.",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/titi-aur-legea-pentru-soferii-incepatori-risca-sa-blocheze-accesul-tinerilor-la-masinile-electrice-id238918.html"
+        "https://elperuano.pe/noticia/310753-rescate-literario-presentan-textos-de-yahuarhuaccac-obra-dramatica-estrenada-en-1919"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -656,19 +656,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "86177e4f617095438de1854fa412533e0dbbaa593c4dc88994981d8fbca1f55e"
+        "243dfb1d22c3757c35bc6d78830364e09673f089c919cff666782868cc43ba10"
       ],
       "observations": [
         {
-          "input_id": "1c849e263a4f93e544965d883eda28aad169e0901c856d5126bb9297e1267e26",
-          "version": "86177e4f617095438de1854fa412533e0dbbaa593c4dc88994981d8fbca1f55e",
-          "title": "Titi Aur: Legea pentru șoferii începători riscă să blocheze accesul tinerilor la mașinile electrice",
+          "input_id": "834c41d4ac265adc37e6c4d02e331ac5fbd67667b7cf7056f96f5e10e5067415",
+          "version": "243dfb1d22c3757c35bc6d78830364e09673f089c919cff666782868cc43ba10",
+          "title": "La obra de teatro quechua “Yahuarhuaccac o El espectro indio”, con textos de José Félix Silva (1891-1956) y música de Roberto Ojeda Campana, se estrenó en el Teatro San Juan de Dios, de la ciudad del Cusco, el 11 de octubre de 1919 y, al año siguiente, en los teatros municipales de Lima y el Callao. Al estreno en la capital asistió el presidente Augusto B. Leguía.",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1c849e263a4f93e544965d883eda28aad169e0901c856d5126bb9297e1267e26"
+        "834c41d4ac265adc37e6c4d02e331ac5fbd67667b7cf7056f96f5e10e5067415"
       ],
       "channels": [
         "discovery"
@@ -684,10 +684,10 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
-      "lead_id": "lead:5b56d9638388d3a92e612934",
-      "title": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe",
+      "lead_id": "lead:bba211aa85c9fa5ba84cd87e",
+      "title": "Kundi for joint efforts to eradicate polio in KP",
       "urls": [
-        "https://www.thedailystar.net/news/world/news/netanyahu-may-face-october-7-reckoning-eisenkot-lines-state-probe-4358296"
+        "https://www.dawn.com/news/2050387/kundi-for-joint-efforts-to-eradicate-polio-in-kp"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -695,19 +695,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3f6e16e831e270c0d30cb7bafc53b33e259d164ed55280fcfba25a6ea2f14ee9"
+        "e2f752e2d9269d55eca1289afa1d41d28a428935b3f9edb159a66a9fb70483ee"
       ],
       "observations": [
         {
-          "input_id": "7cbfd2d887dbc2ffa8c5683fefccaaa86f876d6b3078b6f375ad66978337a71a",
-          "version": "3f6e16e831e270c0d30cb7bafc53b33e259d164ed55280fcfba25a6ea2f14ee9",
-          "title": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe",
+          "input_id": "51a6927b9361efa480b00a7270eec5034b4027e7d96faab6c15b4871e74bed2e",
+          "version": "e2f752e2d9269d55eca1289afa1d41d28a428935b3f9edb159a66a9fb70483ee",
+          "title": "Kundi for joint efforts to eradicate polio in KP",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7cbfd2d887dbc2ffa8c5683fefccaaa86f876d6b3078b6f375ad66978337a71a"
+        "51a6927b9361efa480b00a7270eec5034b4027e7d96faab6c15b4871e74bed2e"
       ],
       "channels": [
         "discovery"
@@ -723,10 +723,10 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
-      "lead_id": "lead:5bc45bd37c78ec3005cad675",
-      "title": "El brote de ébola en RDC supera los 13.000 casos y roza el umbral de los 6.500 muertos en menos de siete meses",
+      "lead_id": "lead:bbb4ed3c8bb82d62a1b92620",
+      "title": "Congo-Kinshasa: WHO Urges Six-Month Truce in DR Congo to Protect Ebola Health Workers",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-brote-ebola-rdc-supera-13000-casos-roza-umbral-6500-muertos-menos-siete-meses-20261211081615.html"
+        "https://allafrica.com/stories/202612110032.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -734,19 +734,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1c542257c0182673b73b4db47488a98271a12fad602407d4824d1267ae9b50ac"
+        "0daa64441e488cd04c6039d4ddcd49c05ddda392c984879fe0371eb796f41bfa"
       ],
       "observations": [
         {
-          "input_id": "a8da61351c43eb211ebf7cc4cc771323e9d21c6ef662c2d0b035731a02a3af52",
-          "version": "1c542257c0182673b73b4db47488a98271a12fad602407d4824d1267ae9b50ac",
-          "title": "El brote de ébola en RDC supera los 13.000 casos y roza el umbral de los 6.500 muertos en menos de siete meses",
+          "input_id": "60639e33f40e6a81be4d14410b5fee039b7e8be27db505d996a90b58e7ec5883",
+          "version": "0daa64441e488cd04c6039d4ddcd49c05ddda392c984879fe0371eb796f41bfa",
+          "title": "Congo-Kinshasa: WHO Urges Six-Month Truce in DR Congo to Protect Ebola Health Workers",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a8da61351c43eb211ebf7cc4cc771323e9d21c6ef662c2d0b035731a02a3af52"
+        "60639e33f40e6a81be4d14410b5fee039b7e8be27db505d996a90b58e7ec5883"
       ],
       "channels": [
         "discovery"
@@ -762,10 +762,10 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
-      "lead_id": "lead:5c3f4a5f34ee1483c27f68df",
-      "title": "Construction Of Protective Structures Over Kyiv Region Energy Facilities: Kalashnyk And Oliinyk Report To Parliament",
+      "lead_id": "lead:bcd2650df08bd69d09f93990",
+      "title": "超1000万说明我们跑得够快，服务好千万用户才能走得更远",
       "urls": [
-        "https://en.lb.ua/news/2026/12/10/53819_construction_protective.html"
+        "https://finance.people.com.cn/n1/2026/1211/c1004-40849799.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -773,19 +773,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "de5b1718202d14421a8756ce446c066b6c3208585a7b949c4f3da0b0cad0a36f"
+        "caf4c992852e28b7f8fe020e4e549d31edcbf616545aa0b7ee013dfd00fa658e"
       ],
       "observations": [
         {
-          "input_id": "3b69848ec8f04db62f9f19e29643a0803c3ef83ff43fd1e1981e2f797cbfe47f",
-          "version": "de5b1718202d14421a8756ce446c066b6c3208585a7b949c4f3da0b0cad0a36f",
-          "title": "Construction Of Protective Structures Over Kyiv Region Energy Facilities: Kalashnyk And Oliinyk Report To Parliament",
+          "input_id": "83da1c4e726e11525099a6b0a1a360228e1e35183b0463bc541bcb6aab6b4889",
+          "version": "caf4c992852e28b7f8fe020e4e549d31edcbf616545aa0b7ee013dfd00fa658e",
+          "title": "超1000万说明我们跑得够快，服务好千万用户才能走得更远",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "3b69848ec8f04db62f9f19e29643a0803c3ef83ff43fd1e1981e2f797cbfe47f"
+        "83da1c4e726e11525099a6b0a1a360228e1e35183b0463bc541bcb6aab6b4889"
       ],
       "channels": [
         "discovery"
@@ -801,10 +801,10 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
-      "lead_id": "lead:5c945e0124945ee8fa740437",
-      "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+      "lead_id": "lead:bd16c8ced98f4c2b7d23fe91",
+      "title": "'AI to vastly outstrip most capable humans by 2028'",
       "urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
+        "https://news.rthk.hk/rthk/en/component/k2/1881141-20261211.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -812,19 +812,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cf23607c134ba1d4d36dba8f47f2891e1dce030709ae5f1d6f474cfecacb4f59"
+        "f23c1a85442bc2979a9f98c1c83a5c15d763ca296760100db62f2e53b2d2d062"
       ],
       "observations": [
         {
-          "input_id": "d7675f4beb583c22bf6a6e24cdc6839b26949ffdc221847584f36a1733190f02",
-          "version": "cf23607c134ba1d4d36dba8f47f2891e1dce030709ae5f1d6f474cfecacb4f59",
-          "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+          "input_id": "889786e801684b0ddbc183a548797c48c5581a72b6819dcd7599bdfa6d77adc3",
+          "version": "f23c1a85442bc2979a9f98c1c83a5c15d763ca296760100db62f2e53b2d2d062",
+          "title": "'AI to vastly outstrip most capable humans by 2028'",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d7675f4beb583c22bf6a6e24cdc6839b26949ffdc221847584f36a1733190f02"
+        "889786e801684b0ddbc183a548797c48c5581a72b6819dcd7599bdfa6d77adc3"
       ],
       "channels": [
         "discovery"
@@ -840,11 +840,10 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     }
   ],
-  "remaining_actionable": 6805,
+  "remaining_actionable": 6803,
   "priority_item_ids": [
-    "lead:22a8831d16fb4788ab86d366",
-    "lead:4cb475c231cb2e102f41c4ac",
     "lead:fd3464b62eb5812698021e6c",
+    "lead:52fb8ebea3342565f25eb852",
     "lead:efa64b4d2ce4422263056e4b",
     "lead:57983e44a3f0f4d26c4d9099",
     "lead:f535fe674f5d9a178cde1c9d",
@@ -855,16 +854,17 @@
     "lead:8a3684a5c79ca3eec2ee5b5c",
     "lead:9d7c594e59ebde6332fb3845",
     "lead:a74ed209c78a8717221615aa",
-    "lead:dfc1a9e90f81d7667ef26a3e"
+    "lead:dfc1a9e90f81d7667ef26a3e",
+    "lead:d8f968e0a41c0c126ed9fcbd"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:5a93ff14d5c0d59c29f43920",
-    "lead:5b45f57d3e79c073cbaf2b96",
-    "lead:5b56d9638388d3a92e612934",
-    "lead:5bc45bd37c78ec3005cad675",
-    "lead:5c3f4a5f34ee1483c27f68df",
-    "lead:5c945e0124945ee8fa740437"
+    "lead:b7bef7fbf116ed1acef8e881",
+    "lead:bb15696abbcc0693a3803672",
+    "lead:bba211aa85c9fa5ba84cd87e",
+    "lead:bbb4ed3c8bb82d62a1b92620",
+    "lead:bcd2650df08bd69d09f93990",
+    "lead:bd16c8ced98f4c2b7d23fe91"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124791

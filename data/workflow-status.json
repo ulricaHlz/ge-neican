@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T12:58:16+00:00",
+  "generated_at": "2026-12-11T13:00:07+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,20 +8,20 @@
   "queue": {
     "counts": {
       "held": 62,
-      "pending": 6740,
-      "processed": 190,
-      "recheck_due": 43,
-      "retry_due": 7,
+      "pending": 6738,
+      "processed": 192,
+      "recheck_due": 44,
+      "retry_due": 6,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-11T12:58:16+00:00",
+    "generated_at": "2026-12-11T13:00:07+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 72,
-      "due": 64,
-      "closed": 81
+      "open": 70,
+      "due": 62,
+      "closed": 84
     },
     "due_items": [
       {
@@ -50,29 +50,6 @@
           "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
         ],
         "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:c83896c1183bd9cca90e7f2e",
-        "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
-        "reason": "再次尝试LB.ua具体正文，网页访问失败，未找到可核读替代。",
-        "last_reviewed_at": "2026-12-10T04:59:32.006Z",
-        "retry_at": "2026-12-10T08:59:32+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "en.lb.ua",
-            "url": "https://en.lb.ua/news/2026/12/08/53434_iryna_shuvalova_gives_lecture.html"
-          }
-        ],
-        "lead_versions": [
-          "2c3b19d76ad9717a30290e7579d5e06163ebf3e0e75184266668e497dda123bc"
-        ],
-        "candidate_ids": [
-          "lead:c83896c1183bd9cca90e7f2e",
-          "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920"
-        ],
-        "audit_file": "data/editorial-runs/20261210-1250-increment-d-045932.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
@@ -182,33 +159,6 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
-        "lead_id": "lead:0112229f110463c25d3ff495",
-        "title": "Plateau attack victims say security forces didn't help",
-        "reason": "France24原文打开失败；检索发现同主题视频及美联社报道，但美联社全文亦打开失败。未核读关键指控原文，不能按搜索摘要发布。",
-        "last_reviewed_at": "2026-12-10T12:59:34.628Z",
-        "retry_at": "2026-12-10T16:59:34+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "www.france24.com",
-            "url": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
-          },
-          {
-            "name": "美联社",
-            "url": "https://apnews.com/article/18e1ff685f3924bc11638156f9441345"
-          }
-        ],
-        "lead_versions": [
-          "52e2c616fb9841329a183f745515dc15efbf6d28d7995704fa10c48012defc33"
-        ],
-        "candidate_ids": [
-          "lead:0112229f110463c25d3ff495",
-          "18c5754aa9b93a099ce67e7bd64b1d2f08d9c0dcdc7cb65de16ab48ceec6a6c2"
-        ],
-        "audit_file": "data/editorial-runs/20261210-2050-evening-c-125934628.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
         "lead_id": "lead:57746217abbb1afea074d9df",
         "title": "Man dies in workplace incident on North Shore property",
         "reason": "RNZ具体链接打开返回不可访问；尚不能核实事故正文及是否有全国性公共影响。",
@@ -306,38 +256,87 @@
         ],
         "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:e6d7dc23431aac5c66668a16",
+        "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+        "reason": "实际打开Global Issues转载的12月7日UN News简报，联合国原链接不可访问，WFP具体原文日期为11月30日，不能证明12月7日新统计口径；转载域名尚未登记。保留三地不同事件，不合成一条。",
+        "last_reviewed_at": "2026-12-10T16:56:22.939Z",
+        "retry_at": "2026-12-10T20:56:22+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.wfp.org/news/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"
+          },
+          {
+            "url": "https://www.wfp.org/countries/yemen"
+          },
+          {
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
+          },
+          {
+            "url": "https://www.globalissues.org/news/2026/12/07/44788"
+          }
+        ],
+        "lead_versions": [
+          "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
+        ],
+        "candidate_ids": [
+          "lead:e6d7dc23431aac5c66668a16",
+          "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
+        ],
+        "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:1996f1d39813b5eade7cf3e8",
+        "title": "Strategia de apărare a Franţei pentru următorul deceniu",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+        "last_reviewed_at": "2026-12-10T22:55:18.869Z",
+        "retry_at": "2026-12-11T02:55:18+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.romania-actualitati.ro/stiri/in-lume/strategia-de-aparare-a-frantei-pentru-urmatorul-deceniu-id238895.html"
+          }
+        ],
+        "lead_versions": [
+          "5640dfdc3d0b8a3ea766181394897914467d0ad5c28f3fda2d854b98be4f431c"
+        ],
+        "candidate_ids": [
+          "lead:1996f1d39813b5eade7cf3e8",
+          "ae1a3352650eb645fc794cbfb20a2c1941426e282e3b41a05787b671bf75a0eb"
+        ],
+        "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 52
+    "remaining_due": 50
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-2050-evening-theater-125749354.json",
-    "reviewed_at": "2026-12-11T12:57:49.354Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261211-2050-evening-fix-125948818.json",
+    "reviewed_at": "2026-12-11T12:59:48.818Z",
+    "stored_event_ids": [
+      "20261205-nigeria-plateau-violence",
+      "20261209-sudan-us-humanitarian-ceasefire-proposal",
+      "20261211-yemen-houthi-fuel-station-strike-statement"
+    ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:29dbef76728591d3f3d3d9dd",
-        "reason": "读AA及华盛顿邮报的报道：为今年3月旧袭击调查材料中新披露的伤情数字，报告尚未公开。需检查完整既有事件索引及适用调查披露归属字段，不把旧袭击当作新袭击。"
-      },
-      {
-        "lead_id": "lead:113979caf8578bf90e6c5910",
-        "reason": "UN News原链接robots禁止；已核读联合国12月10日记者会也门段及转载，塔伊兹物流与粮食风险明确，需检查un.org来源登记与既有也门人道事件关联。"
-      },
-      {
-        "lead_id": "20261211-yemen-houthi-fuel-station-strike-statement",
-        "reason": "Publication gate: editorial-9ce38ef0df69892efa01b249.json: military statement must explicitly remain unconfirmed with public uncertainty"
+        "lead_id": "lead:22a8831d16fb4788ab86d366",
+        "reason": "实际打开PBS页面失败；已读参议院委员会12月10日听证会页面及PBS视频简介，听证存在，但原视频问答未完整核读，且提名表决尚待核实，不能把假设性提问写成攻击预警。"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-11",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 10,
-        "recent_new_events": 10,
+        "new_publications": 11,
+        "recent_new_events": 11,
         "older_backfills": 0,
         "earlier_event_dates": 9,
         "updated_events": 7,
@@ -376,7 +375,7 @@
         "recent_new_events": 7,
         "older_backfills": 1,
         "earlier_event_dates": 8,
-        "updated_events": 1,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -438,9 +437,10 @@
         "20261210-saudi-crown-prince-g20-absence",
         "20261210-saudi-southwest-civil-defence-alerts",
         "20261210-yemen-government-fighting-statement",
-        "20261211-hamas-ceasefire-guarantors-appeal"
+        "20261211-hamas-ceasefire-guarantors-appeal",
+        "20261211-yemen-houthi-fuel-station-strike-statement"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

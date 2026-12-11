@@ -1,93 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T12:58:16+00:00",
+  "generated_at": "2026-12-11T13:00:07+00:00",
   "counts": {
     "held": 62,
-    "pending": 6740,
-    "processed": 190,
-    "recheck_due": 43,
-    "retry_due": 7,
+    "pending": 6738,
+    "processed": 192,
+    "recheck_due": 44,
+    "retry_due": 6,
     "update_candidate": 35
   },
   "entries": [
-    {
-      "lead_id": "lead:22a8831d16fb4788ab86d366",
-      "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
-      "urls": [
-        "https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02"
-      ],
-      "observations": [
-        {
-          "input_id": "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418",
-          "version": "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02",
-          "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:4cb475c231cb2e102f41c4ac",
-      "title": "也门胡塞武装说沙特空袭加油站致1死9伤",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261211/4507928_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a9ff5be08388f14a6a4e8b1df3c33ef6fbfeb2ba21e47fa7299a82f3f81fecb4"
-      ],
-      "observations": [
-        {
-          "input_id": "81f6e02b73dceac3bacc43ba795834d06b064b582746ef37f14c07f9ba8d016b",
-          "version": "a9ff5be08388f14a6a4e8b1df3c33ef6fbfeb2ba21e47fa7299a82f3f81fecb4",
-          "title": "也门胡塞武装说沙特空袭加油站致1死9伤",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "81f6e02b73dceac3bacc43ba795834d06b064b582746ef37f14c07f9ba8d016b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
     {
       "lead_id": "lead:fd3464b62eb5812698021e6c",
       "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
@@ -126,6 +48,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:52fb8ebea3342565f25eb852",
+      "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/israeli-army-kills-4-palestinians-including-child-in-gaza-in-new-violations-of-ceasefire/4153152"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f"
+      ],
+      "observations": [
+        {
+          "input_id": "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f",
+          "version": "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f",
+          "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T12:59:34.628000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:efa64b4d2ce4422263056e4b",
@@ -145785,45 +145746,6 @@
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:c83896c1183bd9cca90e7f2e",
-      "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/08/53434_iryna_shuvalova_gives_lecture.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2c3b19d76ad9717a30290e7579d5e06163ebf3e0e75184266668e497dda123bc"
-      ],
-      "observations": [
-        {
-          "input_id": "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920",
-          "version": "2c3b19d76ad9717a30290e7579d5e06163ebf3e0e75184266668e497dda123bc",
-          "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "再次尝试LB.ua具体正文，网页访问失败，未找到可核读替代。",
-      "retry_at": "2026-12-11T04:59:32.006000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
       "lead_id": "lead:cb33ded0fe77f5a1cb279b3f",
       "title": "First home need not be dream house - Deputy Minister to prospective homeowners",
       "urls": [
@@ -266995,6 +266917,45 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
+      "lead_id": "lead:22a8831d16fb4788ab86d366",
+      "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
+      "urls": [
+        "https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02"
+      ],
+      "observations": [
+        {
+          "input_id": "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418",
+          "version": "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02",
+          "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开PBS页面失败；已读参议院委员会12月10日听证会页面及PBS视频简介，听证存在，但原视频问答未完整核读，且提名表决尚待核实，不能把假设性提问写成攻击预警。",
+      "retry_at": "2026-12-12T12:59:48.818000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
       "lead_id": "lead:49aa3053fc76a517fc9c20ca",
       "title": "Third-term agenda attack on Ghana’s development - Clergy",
       "urls": [
@@ -267027,6 +266988,47 @@
       "reason": "",
       "retry_at": "2026-12-12T12:56:52.095000+00:00",
       "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:4cb475c231cb2e102f41c4ac",
+      "title": "也门胡塞武装说沙特空袭加油站致1死9伤",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261211/4507928_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a9ff5be08388f14a6a4e8b1df3c33ef6fbfeb2ba21e47fa7299a82f3f81fecb4"
+      ],
+      "observations": [
+        {
+          "input_id": "81f6e02b73dceac3bacc43ba795834d06b064b582746ef37f14c07f9ba8d016b",
+          "version": "a9ff5be08388f14a6a4e8b1df3c33ef6fbfeb2ba21e47fa7299a82f3f81fecb4",
+          "title": "也门胡塞武装说沙特空袭加油站致1死9伤",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "81f6e02b73dceac3bacc43ba795834d06b064b582746ef37f14c07f9ba8d016b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T12:59:48.818000+00:00",
+      "related_event_ids": [
+        "20261211-yemen-houthi-fuel-station-strike-statement"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -268181,45 +268183,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:52fb8ebea3342565f25eb852",
-      "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-army-kills-4-palestinians-including-child-in-gaza-in-new-violations-of-ceasefire/4153152"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f"
-      ],
-      "observations": [
-        {
-          "input_id": "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f",
-          "version": "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f",
-          "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-11T12:59:34.628000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-10T02:54:18+00:00",
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
@@ -271440,7 +271403,7 @@
           "version": "52e2c616fb9841329a183f745515dc15efbf6d28d7995704fa10c48012defc33",
           "title": "Plateau attack victims say security forces didn't help",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -271449,9 +271412,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "France24原文打开失败；检索发现同主题视频及美联社报道，但美联社全文亦打开失败。未核读关键指控原文，不能按搜索摘要发布。",
-      "retry_at": "2026-12-11T12:59:34.628000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T12:59:48.818000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -275419,6 +275382,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T12:44:51+00:00",
       "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
+      "lead_id": "lead:c83896c1183bd9cca90e7f2e",
+      "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/08/53434_iryna_shuvalova_gives_lecture.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2c3b19d76ad9717a30290e7579d5e06163ebf3e0e75184266668e497dda123bc"
+      ],
+      "observations": [
+        {
+          "input_id": "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920",
+          "version": "2c3b19d76ad9717a30290e7579d5e06163ebf3e0e75184266668e497dda123bc",
+          "title": "Iryna Shuvalova Gives Lecture and Poetry Evening in South Korea",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "7fb9e5dc52ecde634b2839e167d268f3153f9f20ea0a8815bd027d3859a55920"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T12:59:48.818000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
       "lead_id": "lead:caa31d75062920c2134a4929",

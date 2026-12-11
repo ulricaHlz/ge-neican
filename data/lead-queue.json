@@ -1,284 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:29:40+00:00",
+  "generated_at": "2026-12-11T16:47:15+00:00",
   "counts": {
-    "held": 62,
-    "pending": 6738,
-    "processed": 192,
-    "recheck_due": 44,
-    "retry_due": 6,
+    "held": 64,
+    "pending": 6736,
+    "processed": 196,
+    "recheck_due": 41,
+    "retry_due": 5,
     "update_candidate": 35
   },
   "entries": [
-    {
-      "lead_id": "lead:fd3464b62eb5812698021e6c",
-      "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
-      "urls": [
-        "https://www.rnz.co.nz/news/science-and-technology/3163504/pace-is-just-escalating-national-cyber-security-centre-dealing-with-one-ai-cyber-attack-daily"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf"
-      ],
-      "observations": [
-        {
-          "input_id": "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8",
-          "version": "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf",
-          "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:52fb8ebea3342565f25eb852",
-      "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-army-kills-4-palestinians-including-child-in-gaza-in-new-violations-of-ceasefire/4153152"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f"
-      ],
-      "observations": [
-        {
-          "input_id": "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f",
-          "version": "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f",
-          "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T12:59:34.628000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:efa64b4d2ce4422263056e4b",
-      "title": "Man arrested over acid attack on former mother-in-law in Jashore",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-acid-attack-former-mother-law-jashore-4356366"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97"
-      ],
-      "observations": [
-        {
-          "input_id": "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf",
-          "version": "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97",
-          "title": "Man arrested over acid attack on former mother-in-law in Jashore",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体页面访问失败；未核读正文，不以标题判定案件事实。",
-      "retry_at": "2026-12-11T08:49:49.653000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:57983e44a3f0f4d26c4d9099",
-      "title": "04｜韩国政府介入LG新能源网络攻击调查",
-      "urls": [
-        "https://imnews.imbc.com/replay/2026/nw1400/article/6871820_36974.html"
-      ],
-      "reported_claim": "## 04｜韩国政府介入LG新能源网络攻击调查\n\n韩国｜经济、网络安全｜12月8日｜已发快讯，有新增进展\n\n韩国政府有关部门与韩国互联网振兴院参与现场调查。LG新能源此前确认全球15处生产设施已有13处恢复生产，剩余设施仍在进行安全检查。\n\n目前关注重点已经转向攻击原因、潜在资料泄露和工业生产系统安全，而不仅是复产数量。全面复产仍须等待企业确认。\n\n来源：韩国SBS电视台、韩联社。citeturn854947search15turn854947search0\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [
-        "韩国SBS电视台、韩联社"
-      ],
-      "unresolved_citations": [
-        "turn854947search0",
-        "turn854947search15"
-      ],
-      "source_resolution_inputs": [
-        {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
-          "title": "04｜韩国政府介入LG新能源网络攻击调查",
-          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 04｜韩国政府介入LG新能源网络攻击调查\n\n韩国｜经济、网络安全｜12月8日｜已发快讯，有新增进展\n\n韩国政府有关部门与韩国互联网振兴院参与现场调查。LG新能源此前确认全球15处生产设施已有13处恢复生产，剩余设施仍在进行安全检查。\n\n目前关注重点已经转向攻击原因、潜在资料泄露和工业生产系统安全，而不仅是复产数量。全面复产仍须等待企业确认。\n\n来源：韩国SBS电视台、韩联社。citeturn854947search15turn854947search0\n\n",
-          "reported_sources": [
-            "韩国SBS电视台、韩联社"
-          ],
-          "unresolved_citations": [
-            "turn854947search15",
-            "turn854947search0"
-          ],
-          "source_urls": [],
-          "source_resolution": "required",
-          "status": "candidate_unverified"
-        }
-      ],
-      "versions": [
-        "27adf1e293d7af941124dde5df93de5710e0ed0f0189438bc96a6e65ff850076",
-        "8751eaf06faa1d4fe4448e131da4c0fb35a8d6c2be4762c5b175d302a558bcba"
-      ],
-      "observations": [
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
-          "version": "27adf1e293d7af941124dde5df93de5710e0ed0f0189438bc96a6e65ff850076",
-          "title": "04｜韩国政府介入LG新能源网络攻击调查",
-          "needs_review": true,
-          "decision": "approved"
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
-          "version": "8751eaf06faa1d4fe4448e131da4c0fb35a8d6c2be4762c5b175d302a558bcba",
-          "title": "04｜韩国政府介入LG新能源网络攻击调查",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T12:55:44.030000+00:00",
-      "related_event_ids": [
-        "20261206-lg-energy-solution-cyber-disruption"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T03:20:56+00:00",
-      "first_seen_at": "2026-12-09T02:20:44+00:00"
-    },
-    {
-      "lead_id": "lead:f535fe674f5d9a178cde1c9d",
-      "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-missile-launcher-used-in-attack-on-jazan/4152331"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338"
-      ],
-      "observations": [
-        {
-          "input_id": "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230",
-          "version": "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338",
-          "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T12:54:07.491000+00:00",
-      "related_event_ids": [
-        "20261208-saudi-jazan-coalition-response-statement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
-      "lead_id": "lead:0dcdc7660c1dacef5cc47ed1",
-      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a3ca5b7de5be9038b27b701e26d475d2031a661c9aff204d823661062f89de5f"
-      ],
-      "observations": [
-        {
-          "input_id": "b348f79d059b6fcb035500bb955501c9271747ead90b905b7b30916a5a8da7a4",
-          "version": "a3ca5b7de5be9038b27b701e26d475d2031a661c9aff204d823661062f89de5f",
-          "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b348f79d059b6fcb035500bb955501c9271747ead90b905b7b30916a5a8da7a4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
     {
       "lead_id": "lead:43fbdc2bee6889fbc05740df",
       "title": "Trump demands 'retribution,' calls juvenile suspect 'animal' after fatal US subway attack",
@@ -267233,6 +266964,45 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
+      "lead_id": "lead:fd3464b62eb5812698021e6c",
+      "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
+      "urls": [
+        "https://www.rnz.co.nz/news/science-and-technology/3163504/pace-is-just-escalating-national-cyber-security-centre-dealing-with-one-ai-cyber-attack-daily"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf"
+      ],
+      "observations": [
+        {
+          "input_id": "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8",
+          "version": "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf",
+          "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开具体来源网页，网页工具返回URL not accessible；未获得正文，不能根据标题完成事实审核。",
+      "retry_at": "2026-12-12T16:46:57.171000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
       "lead_id": "lead:755cf52862d5980ffcd51936",
       "title": "Bulgaria cites nuclear plant concerns over new EU sanctions on Russia",
       "urls": [
@@ -268183,6 +267953,45 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:52fb8ebea3342565f25eb852",
+      "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/israeli-army-kills-4-palestinians-including-child-in-gaza-in-new-violations-of-ceasefire/4153152"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f"
+      ],
+      "observations": [
+        {
+          "input_id": "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f",
+          "version": "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f",
+          "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T16:46:57.171000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-10T02:54:18+00:00",
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
@@ -269190,6 +268999,45 @@
       "status": "held",
       "reason": "重读Dawn具体12月9日立案全文；警方称尚未逮捕，Dawn仍未登记，未找到已登记原文支持立案增量。",
       "retry_at": "2026-12-11T20:52:03.331000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:efa64b4d2ce4422263056e4b",
+      "title": "Man arrested over acid attack on former mother-in-law in Jashore",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-acid-attack-former-mother-law-jashore-4356366"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97"
+      ],
+      "observations": [
+        {
+          "input_id": "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf",
+          "version": "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97",
+          "title": "Man arrested over acid attack on former mother-in-law in Jashore",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开具体来源网页，网页工具返回URL not accessible；未获得正文，不能根据标题完成事实审核。",
+      "retry_at": "2026-12-12T16:46:57.171000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -270566,6 +270414,78 @@
       "first_seen_at": "2026-12-09T02:20:44+00:00"
     },
     {
+      "lead_id": "lead:57983e44a3f0f4d26c4d9099",
+      "title": "04｜韩国政府介入LG新能源网络攻击调查",
+      "urls": [
+        "https://imnews.imbc.com/replay/2026/nw1400/article/6871820_36974.html"
+      ],
+      "reported_claim": "## 04｜韩国政府介入LG新能源网络攻击调查\n\n韩国｜经济、网络安全｜12月8日｜已发快讯，有新增进展\n\n韩国政府有关部门与韩国互联网振兴院参与现场调查。LG新能源此前确认全球15处生产设施已有13处恢复生产，剩余设施仍在进行安全检查。\n\n目前关注重点已经转向攻击原因、潜在资料泄露和工业生产系统安全，而不仅是复产数量。全面复产仍须等待企业确认。\n\n来源：韩国SBS电视台、韩联社。citeturn854947search15turn854947search0\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "韩国SBS电视台、韩联社"
+      ],
+      "unresolved_citations": [
+        "turn854947search0",
+        "turn854947search15"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
+          "title": "04｜韩国政府介入LG新能源网络攻击调查",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 04｜韩国政府介入LG新能源网络攻击调查\n\n韩国｜经济、网络安全｜12月8日｜已发快讯，有新增进展\n\n韩国政府有关部门与韩国互联网振兴院参与现场调查。LG新能源此前确认全球15处生产设施已有13处恢复生产，剩余设施仍在进行安全检查。\n\n目前关注重点已经转向攻击原因、潜在资料泄露和工业生产系统安全，而不仅是复产数量。全面复产仍须等待企业确认。\n\n来源：韩国SBS电视台、韩联社。citeturn854947search15turn854947search0\n\n",
+          "reported_sources": [
+            "韩国SBS电视台、韩联社"
+          ],
+          "unresolved_citations": [
+            "turn854947search15",
+            "turn854947search0"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "27adf1e293d7af941124dde5df93de5710e0ed0f0189438bc96a6e65ff850076",
+        "8751eaf06faa1d4fe4448e131da4c0fb35a8d6c2be4762c5b175d302a558bcba"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
+          "version": "27adf1e293d7af941124dde5df93de5710e0ed0f0189438bc96a6e65ff850076",
+          "title": "04｜韩国政府介入LG新能源网络攻击调查",
+          "needs_review": false,
+          "decision": "rejected"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
+          "version": "8751eaf06faa1d4fe4448e131da4c0fb35a8d6c2be4762c5b175d302a558bcba",
+          "title": "04｜韩国政府介入LG新能源网络攻击调查",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T16:46:57.171000+00:00",
+      "related_event_ids": [
+        "20261206-lg-energy-solution-cyber-disruption"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:20:56+00:00",
+      "first_seen_at": "2026-12-09T02:20:44+00:00"
+    },
+    {
       "lead_id": "lead:5a074d7316b940f78ccfe824",
       "title": "01｜澳大利亚央行维持4.85%的现金利率目标",
       "urls": [
@@ -271376,6 +271296,47 @@
       "retry_at": "2026-12-11T12:59:34.628000+00:00",
       "related_event_ids": [
         "20261209-riyadh-kingdom-tower-damage"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:05:42+00:00",
+      "first_seen_at": "2026-12-09T03:05:42+00:00"
+    },
+    {
+      "lead_id": "lead:f535fe674f5d9a178cde1c9d",
+      "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-missile-launcher-used-in-attack-on-jazan/4152331"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338"
+      ],
+      "observations": [
+        {
+          "input_id": "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230",
+          "version": "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338",
+          "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T16:46:57.171000+00:00",
+      "related_event_ids": [
+        "20261208-saudi-jazan-coalition-response-statement"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -273555,6 +273516,45 @@
       "related_event_ids": [
         "20261205-reko-diq"
       ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:0dcdc7660c1dacef5cc47ed1",
+      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a3ca5b7de5be9038b27b701e26d475d2031a661c9aff204d823661062f89de5f"
+      ],
+      "observations": [
+        {
+          "input_id": "b348f79d059b6fcb035500bb955501c9271747ead90b905b7b30916a5a8da7a4",
+          "version": "a3ca5b7de5be9038b27b701e26d475d2031a661c9aff204d823661062f89de5f",
+          "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "b348f79d059b6fcb035500bb955501c9271747ead90b905b7b30916a5a8da7a4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T16:46:57.171000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",

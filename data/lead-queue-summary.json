@@ -1,284 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:29:40+00:00",
+  "generated_at": "2026-12-11T16:47:15+00:00",
   "counts": {
-    "held": 62,
-    "pending": 6738,
-    "processed": 192,
-    "recheck_due": 44,
-    "retry_due": 6,
+    "held": 64,
+    "pending": 6736,
+    "processed": 196,
+    "recheck_due": 41,
+    "retry_due": 5,
     "update_candidate": 35
   },
   "items": [
-    {
-      "lead_id": "lead:fd3464b62eb5812698021e6c",
-      "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
-      "urls": [
-        "https://www.rnz.co.nz/news/science-and-technology/3163504/pace-is-just-escalating-national-cyber-security-centre-dealing-with-one-ai-cyber-attack-daily"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf"
-      ],
-      "observations": [
-        {
-          "input_id": "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8",
-          "version": "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf",
-          "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:52fb8ebea3342565f25eb852",
-      "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-army-kills-4-palestinians-including-child-in-gaza-in-new-violations-of-ceasefire/4153152"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f"
-      ],
-      "observations": [
-        {
-          "input_id": "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f",
-          "version": "44311390ec4e42d18179626d1d754454de3600f8f27f550a82b8185319f2c25f",
-          "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "7ac2742a64d7b6afe5bd4d248890e7c091ea19bf3870a2ae943d54075e19a12f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T12:59:34.628000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:efa64b4d2ce4422263056e4b",
-      "title": "Man arrested over acid attack on former mother-in-law in Jashore",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-acid-attack-former-mother-law-jashore-4356366"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97"
-      ],
-      "observations": [
-        {
-          "input_id": "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf",
-          "version": "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97",
-          "title": "Man arrested over acid attack on former mother-in-law in Jashore",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体页面访问失败；未核读正文，不以标题判定案件事实。",
-      "retry_at": "2026-12-11T08:49:49.653000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:57983e44a3f0f4d26c4d9099",
-      "title": "04｜韩国政府介入LG新能源网络攻击调查",
-      "urls": [
-        "https://imnews.imbc.com/replay/2026/nw1400/article/6871820_36974.html"
-      ],
-      "reported_claim": "## 04｜韩国政府介入LG新能源网络攻击调查\n\n韩国｜经济、网络安全｜12月8日｜已发快讯，有新增进展\n\n韩国政府有关部门与韩国互联网振兴院参与现场调查。LG新能源此前确认全球15处生产设施已有13处恢复生产，剩余设施仍在进行安全检查。\n\n目前关注重点已经转向攻击原因、潜在资料泄露和工业生产系统安全，而不仅是复产数量。全面复产仍须等待企业确认。\n\n来源：韩国SBS电视台、韩联社。citeturn854947search15turn854947search0\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [
-        "韩国SBS电视台、韩联社"
-      ],
-      "unresolved_citations": [
-        "turn854947search0",
-        "turn854947search15"
-      ],
-      "source_resolution_inputs": [
-        {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
-          "title": "04｜韩国政府介入LG新能源网络攻击调查",
-          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 04｜韩国政府介入LG新能源网络攻击调查\n\n韩国｜经济、网络安全｜12月8日｜已发快讯，有新增进展\n\n韩国政府有关部门与韩国互联网振兴院参与现场调查。LG新能源此前确认全球15处生产设施已有13处恢复生产，剩余设施仍在进行安全检查。\n\n目前关注重点已经转向攻击原因、潜在资料泄露和工业生产系统安全，而不仅是复产数量。全面复产仍须等待企业确认。\n\n来源：韩国SBS电视台、韩联社。citeturn854947search15turn854947search0\n\n",
-          "reported_sources": [
-            "韩国SBS电视台、韩联社"
-          ],
-          "unresolved_citations": [
-            "turn854947search15",
-            "turn854947search0"
-          ],
-          "source_urls": [],
-          "source_resolution": "required",
-          "status": "candidate_unverified"
-        }
-      ],
-      "versions": [
-        "27adf1e293d7af941124dde5df93de5710e0ed0f0189438bc96a6e65ff850076",
-        "8751eaf06faa1d4fe4448e131da4c0fb35a8d6c2be4762c5b175d302a558bcba"
-      ],
-      "observations": [
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
-          "version": "27adf1e293d7af941124dde5df93de5710e0ed0f0189438bc96a6e65ff850076",
-          "title": "04｜韩国政府介入LG新能源网络攻击调查",
-          "needs_review": true,
-          "decision": "approved"
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5",
-          "version": "8751eaf06faa1d4fe4448e131da4c0fb35a8d6c2be4762c5b175d302a558bcba",
-          "title": "04｜韩国政府介入LG新能源网络攻击调查",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:766fd5bd7b8602c5"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T12:55:44.030000+00:00",
-      "related_event_ids": [
-        "20261206-lg-energy-solution-cyber-disruption"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T03:20:56+00:00",
-      "first_seen_at": "2026-12-09T02:20:44+00:00"
-    },
-    {
-      "lead_id": "lead:f535fe674f5d9a178cde1c9d",
-      "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-missile-launcher-used-in-attack-on-jazan/4152331"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338"
-      ],
-      "observations": [
-        {
-          "input_id": "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230",
-          "version": "3501ceba8b4f6027416d3cb9e72a5fd428564d9fc8673816d2b8b6421501a338",
-          "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "e98aeb1eed88148f09cc062e19821d76bcced8db880c9effb5eb85d0ca4e6230"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T12:54:07.491000+00:00",
-      "related_event_ids": [
-        "20261208-saudi-jazan-coalition-response-statement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
-      "lead_id": "lead:0dcdc7660c1dacef5cc47ed1",
-      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a3ca5b7de5be9038b27b701e26d475d2031a661c9aff204d823661062f89de5f"
-      ],
-      "observations": [
-        {
-          "input_id": "b348f79d059b6fcb035500bb955501c9271747ead90b905b7b30916a5a8da7a4",
-          "version": "a3ca5b7de5be9038b27b701e26d475d2031a661c9aff204d823661062f89de5f",
-          "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b348f79d059b6fcb035500bb955501c9271747ead90b905b7b30916a5a8da7a4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
     {
       "lead_id": "lead:43fbdc2bee6889fbc05740df",
       "title": "Trump demands 'retribution,' calls juvenile suspect 'animal' after fatal US subway attack",
@@ -606,10 +337,10 @@
       "first_seen_at": "2026-12-08T08:29:42+00:00"
     },
     {
-      "lead_id": "lead:b7bef7fbf116ed1acef8e881",
-      "title": "Ajutorul pentru plata energiei electrice acordat celor cu venituri mici va continua până la finalul anului viitor",
+      "lead_id": "lead:041039d2bf6408e5c15a2b3b",
+      "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/ajutorul-pentru-plata-energiei-electrice-acordat-celor-cu-venituri-mici-va-continua-pana-la-finalul-anului-viitor-id238916.html"
+        "https://news.rthk.hk/rthk/en/component/k2/1880662-20261208.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -617,19 +348,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c792db11af8e585212e072fe8e9481935fce012651fe0b04af2658475ad081f9"
+        "b2f4420879d3919c704290cb2b58750aa47e5ff1da7bfbc63a42768c52abcc6e"
       ],
       "observations": [
         {
-          "input_id": "7d7e4302ca7f3e5a6228d03ab84ea96a494d6b711edb20ff75da06e0e5888b65",
-          "version": "c792db11af8e585212e072fe8e9481935fce012651fe0b04af2658475ad081f9",
-          "title": "Ajutorul pentru plata energiei electrice acordat celor cu venituri mici va continua până la finalul anului viitor",
+          "input_id": "62f8aac5f4dcfb2031172b65ba24884d334cf1da29ee723a772e6e4c70beaa43",
+          "version": "b2f4420879d3919c704290cb2b58750aa47e5ff1da7bfbc63a42768c52abcc6e",
+          "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7d7e4302ca7f3e5a6228d03ab84ea96a494d6b711edb20ff75da06e0e5888b65"
+        "62f8aac5f4dcfb2031172b65ba24884d334cf1da29ee723a772e6e4c70beaa43"
       ],
       "channels": [
         "discovery"
@@ -639,55 +370,67 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:bb15696abbcc0693a3803672",
-      "title": "La obra de teatro quechua “Yahuarhuaccac o El espectro indio”, con textos de José Félix Silva (1891-1956) y música de Roberto Ojeda Campana, se estrenó en el Teatro San Juan de Dios, de la ciudad del Cusco, el 11 de octubre de 1919 y, al año siguiente, en los teatros municipales de Lima y el Callao. Al estreno en la capital asistió el presidente Augusto B. Leguía.",
+      "lead_id": "lead:0d373e960e04bb7110d134e5",
+      "title": "所罗门群岛、新西兰：首套气象雷达正式启用",
       "urls": [
-        "https://elperuano.pe/noticia/310753-rescate-literario-presentan-textos-de-yahuarhuaccac-obra-dramatica-estrenada-en-1919"
+        "https://www.sibconline.com.sb/solomon-islands-commissions-first-ever-weather-radar/"
       ],
-      "reported_claim": "",
+      "reported_claim": "**07｜所罗门群岛、新西兰：首套气象雷达正式启用**\n\n12月4日 · 经济、区域合作 · 近72小时补充\n\n所罗门群岛启用首套气象雷达系统，由新西兰政府通过太平洋区域气象合作计划提供资金支持。\n\n项目金额约2000万所罗门群岛元，主要服务于灾害预警、航空安全及气象监测。\n\n来源：。\n\n",
       "source_resolution": "url_available",
       "reported_sources": [],
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "243dfb1d22c3757c35bc6d78830364e09673f089c919cff666782868cc43ba10"
+        "09c4eb23df2633dd4480fc35cd64bcfadaa6e4cadd7afc7510381bfa506dc4fa",
+        "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a"
       ],
       "observations": [
         {
-          "input_id": "834c41d4ac265adc37e6c4d02e331ac5fbd67667b7cf7056f96f5e10e5067415",
-          "version": "243dfb1d22c3757c35bc6d78830364e09673f089c919cff666782868cc43ba10",
-          "title": "La obra de teatro quechua “Yahuarhuaccac o El espectro indio”, con textos de José Félix Silva (1891-1956) y música de Roberto Ojeda Campana, se estrenó en el Teatro San Juan de Dios, de la ciudad del Cusco, el 11 de octubre de 1919 y, al año siguiente, en los teatros municipales de Lima y el Callao. Al estreno en la capital asistió el presidente Augusto B. Leguía.",
+          "input_id": "149ecd3fe7a0248a53a907dd7d1587e26d7f4d5aa824b51d9797f02a3b0d8cba",
+          "version": "09c4eb23df2633dd4480fc35cd64bcfadaa6e4cadd7afc7510381bfa506dc4fa",
+          "title": "Solomon Islands commissions first-ever weather radar",
           "needs_review": true,
           "decision": null
+        },
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46",
+          "version": "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a",
+          "title": "所罗门群岛、新西兰：首套气象雷达正式启用",
+          "needs_review": true,
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "834c41d4ac265adc37e6c4d02e331ac5fbd67667b7cf7056f96f5e10e5067415"
+        "149ecd3fe7a0248a53a907dd7d1587e26d7f4d5aa824b51d9797f02a3b0d8cba",
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46"
       ],
       "channels": [
+        "chat",
         "discovery"
       ],
-      "status": "pending",
+      "status": "update_candidate",
       "reason": "",
       "retry_at": null,
-      "related_event_ids": [],
+      "related_event_ids": [
+        "20261204-solomon-first-weather-radar"
+      ],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:bba211aa85c9fa5ba84cd87e",
-      "title": "Kundi for joint efforts to eradicate polio in KP",
+      "lead_id": "lead:139d399a2bee6061b8533caa",
+      "title": "Two teenagers charged with murder of Chinese chef in New York subway attack",
       "urls": [
-        "https://www.dawn.com/news/2050387/kundi-for-joint-efforts-to-eradicate-polio-in-kp"
+        "https://punchng.com/two-teenagers-charged-with-murder-of-chinese-chef-in-new-york-subway-attack/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -695,19 +438,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e2f752e2d9269d55eca1289afa1d41d28a428935b3f9edb159a66a9fb70483ee"
+        "0d27b79cc16a0cdbc510b915175f7d0431ec4153c6432ded7bef7550a12017e4"
       ],
       "observations": [
         {
-          "input_id": "51a6927b9361efa480b00a7270eec5034b4027e7d96faab6c15b4871e74bed2e",
-          "version": "e2f752e2d9269d55eca1289afa1d41d28a428935b3f9edb159a66a9fb70483ee",
-          "title": "Kundi for joint efforts to eradicate polio in KP",
+          "input_id": "23f9b9bdf55d0b7c7b3f5402c9633c11a40c1dc4326778ce44429fafdf862c65",
+          "version": "0d27b79cc16a0cdbc510b915175f7d0431ec4153c6432ded7bef7550a12017e4",
+          "title": "Two teenagers charged with murder of Chinese chef in New York subway attack",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "51a6927b9361efa480b00a7270eec5034b4027e7d96faab6c15b4871e74bed2e"
+        "23f9b9bdf55d0b7c7b3f5402c9633c11a40c1dc4326778ce44429fafdf862c65"
       ],
       "channels": [
         "discovery"
@@ -717,16 +460,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:bbb4ed3c8bb82d62a1b92620",
-      "title": "Congo-Kinshasa: WHO Urges Six-Month Truce in DR Congo to Protect Ebola Health Workers",
+      "lead_id": "lead:4e0fcb6396470e2131c55e37",
+      "title": "Riyadh skyscraper struck by drone in Houthi attack",
       "urls": [
-        "https://allafrica.com/stories/202612110032.html"
+        "https://news.rthk.hk/rthk/en/component/k2/1880534-20261207.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -734,19 +477,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0daa64441e488cd04c6039d4ddcd49c05ddda392c984879fe0371eb796f41bfa"
+        "ad6ad785a3c45f4a309f725289914e574db7b16d60de5dba4fee2e41f234c21d"
       ],
       "observations": [
         {
-          "input_id": "60639e33f40e6a81be4d14410b5fee039b7e8be27db505d996a90b58e7ec5883",
-          "version": "0daa64441e488cd04c6039d4ddcd49c05ddda392c984879fe0371eb796f41bfa",
-          "title": "Congo-Kinshasa: WHO Urges Six-Month Truce in DR Congo to Protect Ebola Health Workers",
+          "input_id": "5f677eb19c2e2e2aefec30b0f8cfc8c0213e2e86c7a2924dff6506ab7ba694db",
+          "version": "ad6ad785a3c45f4a309f725289914e574db7b16d60de5dba4fee2e41f234c21d",
+          "title": "Riyadh skyscraper struck by drone in Houthi attack",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "60639e33f40e6a81be4d14410b5fee039b7e8be27db505d996a90b58e7ec5883"
+        "5f677eb19c2e2e2aefec30b0f8cfc8c0213e2e86c7a2924dff6506ab7ba694db"
       ],
       "channels": [
         "discovery"
@@ -756,16 +499,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:bcd2650df08bd69d09f93990",
-      "title": "超1000万说明我们跑得够快，服务好千万用户才能走得更远",
+      "lead_id": "lead:cb38b7360a896bda0f5b7712",
+      "title": "Pakistan accuses India of orchestrating mine attack",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1211/c1004-40849799.html"
+        "https://news.rthk.hk/rthk/en/component/k2/1880536-20261207.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -773,19 +516,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "caf4c992852e28b7f8fe020e4e549d31edcbf616545aa0b7ee013dfd00fa658e"
+        "6ce20157cdf081e0b882dbe5c2fb868d0bcd3137e1236e18ca2ed17e05d42fd5"
       ],
       "observations": [
         {
-          "input_id": "83da1c4e726e11525099a6b0a1a360228e1e35183b0463bc541bcb6aab6b4889",
-          "version": "caf4c992852e28b7f8fe020e4e549d31edcbf616545aa0b7ee013dfd00fa658e",
-          "title": "超1000万说明我们跑得够快，服务好千万用户才能走得更远",
+          "input_id": "b1005834a45ee599433b6dc6593b4cef214f2da9f62bbedd47072f3271addf19",
+          "version": "6ce20157cdf081e0b882dbe5c2fb868d0bcd3137e1236e18ca2ed17e05d42fd5",
+          "title": "Pakistan accuses India of orchestrating mine attack",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "83da1c4e726e11525099a6b0a1a360228e1e35183b0463bc541bcb6aab6b4889"
+        "b1005834a45ee599433b6dc6593b4cef214f2da9f62bbedd47072f3271addf19"
       ],
       "channels": [
         "discovery"
@@ -795,16 +538,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:bd16c8ced98f4c2b7d23fe91",
-      "title": "'AI to vastly outstrip most capable humans by 2028'",
+      "lead_id": "lead:f0f576da5a945a12e6f31845",
+      "title": "Niger police arrest 79 over attack on campaign vehicles",
       "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1881141-20261211.htm"
+        "https://punchng.com/niger-police-arrest-79-over-attack-on-campaign-vehicles/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -812,19 +555,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f23c1a85442bc2979a9f98c1c83a5c15d763ca296760100db62f2e53b2d2d062"
+        "052c28ff8241014336f80671493ad4acc48f1b290342f6a4c463b3e41bbfd257"
       ],
       "observations": [
         {
-          "input_id": "889786e801684b0ddbc183a548797c48c5581a72b6819dcd7599bdfa6d77adc3",
-          "version": "f23c1a85442bc2979a9f98c1c83a5c15d763ca296760100db62f2e53b2d2d062",
-          "title": "'AI to vastly outstrip most capable humans by 2028'",
+          "input_id": "3d7aedfd4db1d2f976df8647695dfc232ef6ff195e9209c729ac27557279166e",
+          "version": "052c28ff8241014336f80671493ad4acc48f1b290342f6a4c463b3e41bbfd257",
+          "title": "Niger police arrest 79 over attack on campaign vehicles",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "889786e801684b0ddbc183a548797c48c5581a72b6819dcd7599bdfa6d77adc3"
+        "3d7aedfd4db1d2f976df8647695dfc232ef6ff195e9209c729ac27557279166e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
+    },
+    {
+      "lead_id": "lead:0ca9ca060cdea7c18a33f27f",
+      "title": "Former CNMI governor returns to office after runoff victory",
+      "urls": [
+        "https://www.rnz.co.nz/news/pacific/3057994/former-cnmi-governor-returns-to-office-after-runoff-victory"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cd2d7532a1ecaf106647c282b05932d49784f26cf919cb8bc5a0658703f45a79"
+      ],
+      "observations": [
+        {
+          "input_id": "2bcb39145abb04ebdde3f830122c99b1a8069e0bc4fd77472052057125091012",
+          "version": "cd2d7532a1ecaf106647c282b05932d49784f26cf919cb8bc5a0658703f45a79",
+          "title": "Former CNMI governor returns to office after runoff victory",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2bcb39145abb04ebdde3f830122c99b1a8069e0bc4fd77472052057125091012"
       ],
       "channels": [
         "discovery"
@@ -836,18 +618,207 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "latest_observed_at": "2026-12-06T20:22:40+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
+    },
+    {
+      "lead_id": "lead:0ce2b1899459c6abb84b43ce",
+      "title": "Familiar problem returns seven months after baby's tragic death",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-07/homeless-people-return-wagga-after-infant-death/107450572"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f152ad90dd2549a039235cf3d41cc51dc4ed47afe54521c87482db44c2afa90e"
+      ],
+      "observations": [
+        {
+          "input_id": "f52434c4376943d3f435f257f5c52435130d0fb7c5c3675dfbd5041965f36289",
+          "version": "f152ad90dd2549a039235cf3d41cc51dc4ed47afe54521c87482db44c2afa90e",
+          "title": "Familiar problem returns seven months after baby's tragic death",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "f52434c4376943d3f435f257f5c52435130d0fb7c5c3675dfbd5041965f36289"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-06T20:22:40+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
+    },
+    {
+      "lead_id": "lead:0da0b1e6364c9f098317a48f",
+      "title": "Mauritius: Making State Companies Earn Their Keep",
+      "urls": [
+        "https://allafrica.com/stories/202612060162.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4140eaae8a6d0a4dbb31b21682b0cded188a4d4d83027aeba4140216b0c9ac15"
+      ],
+      "observations": [
+        {
+          "input_id": "d90ba74e823a5da761edd2bd27590e5b7327e2aff68b7ba90a527b836b16b7b3",
+          "version": "4140eaae8a6d0a4dbb31b21682b0cded188a4d4d83027aeba4140216b0c9ac15",
+          "title": "Mauritius: Making State Companies Earn Their Keep",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d90ba74e823a5da761edd2bd27590e5b7327e2aff68b7ba90a527b836b16b7b3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-06T20:22:40+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
+    },
+    {
+      "lead_id": "lead:0e246ad7a514b74d35fe1998",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168940"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0f1f891e71666fabaf06a4816bd424bb4ea1f2170c676e7029107ee383943d16"
+      ],
+      "observations": [
+        {
+          "input_id": "d7de5ed037a4a39a2a093232276d1f294080ab9157080606cdef0dc8e38fc587",
+          "version": "0f1f891e71666fabaf06a4816bd424bb4ea1f2170c676e7029107ee383943d16",
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d7de5ed037a4a39a2a093232276d1f294080ab9157080606cdef0dc8e38fc587"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
+    },
+    {
+      "lead_id": "lead:0fcbe548694f9c5bcc719f0e",
+      "title": "What's it like to be unemployed right now?",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-07/unemployment-call-out/107452976"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8be2f31b2a2ac8eb37ca14ebbdd5c2b14a495eaf53795c639bf18d873b10ddec"
+      ],
+      "observations": [
+        {
+          "input_id": "5f01a442d7284984981f58763c9a2121f7ebf65ff9c256cd8b168e621643ca32",
+          "version": "8be2f31b2a2ac8eb37ca14ebbdd5c2b14a495eaf53795c639bf18d873b10ddec",
+          "title": "What's it like to be unemployed right now?",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "5f01a442d7284984981f58763c9a2121f7ebf65ff9c256cd8b168e621643ca32"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-06T20:22:40+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
+    },
+    {
+      "lead_id": "lead:10be6af01dfd7d2044070bd4",
+      "title": "Man City appeal ruling set for next year as Premier League releases judgement",
+      "urls": [
+        "https://www.channelnewsasia.com/world/man-city-appeal-ruling-set-next-year-premier-league-releases-judgement-6608101"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ff46503e3cdd05d8b6d9793919a7ab3e2aa4518f6ac707d36d9218ac2f3f79d7"
+      ],
+      "observations": [
+        {
+          "input_id": "189f1eb98c70c4710a4b57ee9698645e8026b30a5b0b5d8cab0ff4f18b416e03",
+          "version": "ff46503e3cdd05d8b6d9793919a7ab3e2aa4518f6ac707d36d9218ac2f3f79d7",
+          "title": "Man City appeal ruling set for next year as Premier League releases judgement",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "189f1eb98c70c4710a4b57ee9698645e8026b30a5b0b5d8cab0ff4f18b416e03"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-06T20:22:40+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
     }
   ],
-  "remaining_actionable": 6803,
+  "remaining_actionable": 6797,
   "priority_item_ids": [
-    "lead:fd3464b62eb5812698021e6c",
-    "lead:52fb8ebea3342565f25eb852",
-    "lead:efa64b4d2ce4422263056e4b",
-    "lead:57983e44a3f0f4d26c4d9099",
-    "lead:f535fe674f5d9a178cde1c9d",
-    "lead:0dcdc7660c1dacef5cc47ed1",
     "lead:43fbdc2bee6889fbc05740df",
     "lead:5020e9d25dbb4ebda93cce66",
     "lead:7ec2408df9cb4a9920f3a096",
@@ -855,17 +826,23 @@
     "lead:9d7c594e59ebde6332fb3845",
     "lead:a74ed209c78a8717221615aa",
     "lead:dfc1a9e90f81d7667ef26a3e",
-    "lead:d8f968e0a41c0c126ed9fcbd"
+    "lead:d8f968e0a41c0c126ed9fcbd",
+    "lead:041039d2bf6408e5c15a2b3b",
+    "lead:0d373e960e04bb7110d134e5",
+    "lead:139d399a2bee6061b8533caa",
+    "lead:4e0fcb6396470e2131c55e37",
+    "lead:cb38b7360a896bda0f5b7712",
+    "lead:f0f576da5a945a12e6f31845"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:b7bef7fbf116ed1acef8e881",
-    "lead:bb15696abbcc0693a3803672",
-    "lead:bba211aa85c9fa5ba84cd87e",
-    "lead:bbb4ed3c8bb82d62a1b92620",
-    "lead:bcd2650df08bd69d09f93990",
-    "lead:bd16c8ced98f4c2b7d23fe91"
+    "lead:0ca9ca060cdea7c18a33f27f",
+    "lead:0ce2b1899459c6abb84b43ce",
+    "lead:0da0b1e6364c9f098317a48f",
+    "lead:0e246ad7a514b74d35fe1998",
+    "lead:0fcbe548694f9c5bcc719f0e",
+    "lead:10be6af01dfd7d2044070bd4"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124791
+  "rotation_cycle": 124792
 }

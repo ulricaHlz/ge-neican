@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:29:40+00:00",
+  "generated_at": "2026-12-11T16:47:15+00:00",
   "counts": {
-    "open": 70,
-    "due": 62,
+    "open": 71,
+    "due": 61,
     "closed": 84
   },
   "due_items": [
@@ -72,25 +72,6 @@
       ],
       "candidate_ids": [
         "bc160cc63ed3a67d771d105105296af52d783508ccb6b3d473771f98240b7bde"
-      ],
-      "audit_file": "data/editorial-runs/20261210-1650-increment-a-084949653.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:efa64b4d2ce4422263056e4b",
-      "title": "Man arrested over acid attack on former mother-in-law in Jashore",
-      "reason": "Daily Star具体页面访问失败；未核读正文，不以标题判定案件事实。",
-      "last_reviewed_at": "2026-12-10T08:49:49.653Z",
-      "retry_at": "2026-12-10T12:49:49+00:00",
-      "due": true,
-      "sources": [
-        "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-acid-attack-former-mother-law-jashore-4356366"
-      ],
-      "lead_versions": [
-        "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97"
-      ],
-      "candidate_ids": [
-        "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf"
       ],
       "audit_file": "data/editorial-runs/20261210-1650-increment-a-084949653.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
@@ -292,74 +273,96 @@
       ],
       "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:19a0343eb288a771f81105db",
+      "title": "Muere un niño palestino de tres años tiroteado por el Ejército de Israel en el norte de Gaza",
+      "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+      "last_reviewed_at": "2026-12-10T22:55:18.869Z",
+      "retry_at": "2026-12-11T02:55:18+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.europapress.es/internacional/noticia-muere-nino-palestino-tres-anos-tiroteado-ejercito-israel-norte-gaza-20261210143220.html"
+        }
+      ],
+      "lead_versions": [
+        "3d3dd1c5ed8ca6a9c2e5f9541b60a97ec611b7c32786c214d18a3cd9dce4f42f"
+      ],
+      "candidate_ids": [
+        "lead:19a0343eb288a771f81105db",
+        "ca86c48c7f26e50977fe79ce9350731dfaa6d6966783a2314ddcbe2dd536c8c8"
+      ],
+      "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 50,
+  "remaining_due": 49,
   "model_calls": 0,
   "notice": "Work status only. No source read, factual approval or deployment verification is implied.",
   "daily_coverage": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 11,
-        "recent_new_events": 11,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 9,
-        "updated_events": 7,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
-      },
-      "欧洲": {
-        "new_publications": 8,
-        "recent_new_events": 7,
-        "older_backfills": 1,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 0,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "minimum_gap": 5,
+        "target_gap": 10
+      },
+      "欧洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "美洲": {
-        "new_publications": 10,
-        "recent_new_events": 10,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 10,
-        "updated_events": 2,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "非洲": {
-        "new_publications": 8,
-        "recent_new_events": 7,
-        "older_backfills": 1,
-        "earlier_event_dates": 8,
-        "updated_events": 3,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 10,
-        "recent_new_events": 9,
-        "older_backfills": 1,
-        "earlier_event_dates": 8,
-        "updated_events": 1,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 1
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T04:56:00+00:00",
+  "generated_at": "2026-12-11T04:57:38+00:00",
   "counts": {
-    "held": 54,
-    "pending": 6074,
-    "processed": 166,
-    "recheck_due": 48,
+    "held": 53,
+    "pending": 6073,
+    "processed": 169,
+    "recheck_due": 47,
     "update_candidate": 38
   },
   "entries": [
@@ -83,47 +83,6 @@
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
       "retry_at": "2026-12-11T04:54:46.327000+00:00",
       "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:3e361333545bd920bc6e440e",
-      "title": "Gaza ceasefire 'in name only' amid daily strikes, repeated displacement: UN rights chief",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/gaza-ceasefire-in-name-only-amid-daily-strikes-repeated-displacement-un-rights-chief/4153081"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f7a701228c22fc6cd72e0120395a9612754da6b198b0197686c9c2a70f2dace1"
-      ],
-      "observations": [
-        {
-          "input_id": "d1093df58ab08bd4060109f05a51238b9a2b0d89a177b8546a665e673679e2e2",
-          "version": "f7a701228c22fc6cd72e0120395a9612754da6b198b0197686c9c2a70f2dace1",
-          "title": "Gaza ceasefire 'in name only' amid daily strikes, repeated displacement: UN rights chief",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "d1093df58ab08bd4060109f05a51238b9a2b0d89a177b8546a665e673679e2e2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-11T04:51:50.513000+00:00",
-      "related_event_ids": [
-        "20261209-gaza-un-rights-chief-ceasefire-assessment"
-      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -124253,45 +124212,6 @@
       "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:35ea00583e2dc67a868ed0ae",
-      "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-      "urls": [
-        "https://news.maritime-executive.com/article/us-court-rules-deep-sea-mining-approvals-violated-endangered-species-act"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a"
-      ],
-      "observations": [
-        {
-          "input_id": "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c",
-          "version": "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a",
-          "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
       "lead_id": "lead:37316a2a299868db843a40d0",
       "title": "WhatsApp rolls out 'Scam Alert' tool to flag suspicious messages from unknown contacts",
       "urls": [
@@ -241487,6 +241407,47 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
+      "lead_id": "lead:3e361333545bd920bc6e440e",
+      "title": "Gaza ceasefire 'in name only' amid daily strikes, repeated displacement: UN rights chief",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/gaza-ceasefire-in-name-only-amid-daily-strikes-repeated-displacement-un-rights-chief/4153081"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f7a701228c22fc6cd72e0120395a9612754da6b198b0197686c9c2a70f2dace1"
+      ],
+      "observations": [
+        {
+          "input_id": "d1093df58ab08bd4060109f05a51238b9a2b0d89a177b8546a665e673679e2e2",
+          "version": "f7a701228c22fc6cd72e0120395a9612754da6b198b0197686c9c2a70f2dace1",
+          "title": "Gaza ceasefire 'in name only' amid daily strikes, repeated displacement: UN rights chief",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "d1093df58ab08bd4060109f05a51238b9a2b0d89a177b8546a665e673679e2e2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [
+        "20261209-gaza-un-rights-chief-ceasefire-assessment"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
       "lead_id": "lead:426b45722836c3e04874d168",
       "title": "US expresses deep concern over 'attempted terrorist attack' targeting Colombian president",
       "urls": [
@@ -242568,8 +242529,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "实际核读LB.ua 12月9日正文，原始出处乌克兰国家警察；LB.ua及Ukrinform未列入现行登记媒体，Ukrinform索引不是具体正文，尚无登记来源具体报道；不独立确认战果或责任。",
-      "retry_at": "2026-12-11T08:49:49.653000+00:00",
+      "reason": "重新核读LB.ua正文，原始出处为乌克兰国家警察社交媒体通报；LB.ua未登记，检索已登记媒体未获得具体可读的同一通报；责任和伤亡未独立核实。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -243763,14 +243724,14 @@
           "version": "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519",
           "title": "03｜美国政府拨款危机进入国会表决阶段",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         },
         {
           "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
           "version": "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
           "title": "03｜美国政府拨款危机进入国会表决阶段",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -243779,9 +243740,9 @@
       "channels": [
         "chat"
       ],
-      "status": "held",
-      "reason": "AP具体链接打开失败，替代检索找到不同拨款报道但日期、法案及撤军条件尚未核准，不以摘要确认表决。",
-      "retry_at": "2026-12-11T12:55:44.030000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
       "related_event_ids": [
         "20261205-us-budget-deadline"
       ],
@@ -244611,8 +244572,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "半岛电视台12月9日滚动直播具体URL不可访问，无法确认是否含区别于既有制裁及大厦事件的新增节点。",
-      "retry_at": "2026-12-11T12:55:44.030000+00:00",
+      "reason": "去除RSS参数后重新打开半岛电视台12月9日滚动页，正文抽取只得到已关闭页面及末条文化新闻，未能读取候选具体军事条目，不能据标题追加。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -246469,8 +246430,8 @@
         "discovery"
       ],
       "status": "held",
-      "reason": "重读Punch 12月8日全文，明确为军方声明，行动日期12月7日；目前媒体域名未登记，未获得替代已登记具体原文；战果未经独立核实。",
-      "retry_at": "2026-12-11T04:59:32.006000+00:00",
+      "reason": "重新核读Punch 12月8日正文，找到Voice of Nigeria及Guardian同日军方通报，均源自同一发言人；这些域名未在现有证据政策登记，本轮没有完成身份登记；仅军方说法，不确认战果。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -246590,6 +246551,47 @@
       "retry_at": "2026-12-12T04:55:42.133000+00:00",
       "related_event_ids": [
         "20261123-var-energi-conocophillips-norway-acquisition"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:35ea00583e2dc67a868ed0ae",
+      "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
+      "urls": [
+        "https://news.maritime-executive.com/article/us-court-rules-deep-sea-mining-approvals-violated-endangered-species-act"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a"
+      ],
+      "observations": [
+        {
+          "input_id": "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c",
+          "version": "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a",
+          "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [
+        "20261125-us-pacific-deepsea-mining-court"
       ],
       "verification": "pending",
       "priority_hint": 2,

@@ -1,0 +1,106 @@
+{
+  "run_id": "20261211-1250-midday-c-045721479",
+  "input_file": "20261211-1250-midday-c-045721479.json",
+  "input_hash": "5e3226162fd76e6f7534c3faf8c018d0a8ed0533e6e17bd81becbe69b9497c2e",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-11T04:57:21.479Z",
+  "processed_at": "2026-12-11T04:57:36+00:00",
+  "coverage_notes": "第三批：按第二批真实程序报错修正法院裁决类型；到期暂缓重新核查4项（1项获可用替代原文并批准、3项仍存在具体证据阻塞）。第一批后再读队列并核读图尔克重复项；若已不在摘要则保留给原队列，不虚构状态。其余到期暂缓未逐项核读，仍保留原状态。",
+  "decisions": [
+    {
+      "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
+      "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
+      "lead_versions": [
+        "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
+      ],
+      "candidate_ids": [
+        "lead:c4f8be7dfb9bc66e5a8a8eed",
+        "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
+      ],
+      "sources": [
+        {
+          "name": "punchng.com",
+          "url": "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
+        }
+      ],
+      "reason": "重新核读Punch 12月8日正文，找到Voice of Nigeria及Guardian同日军方通报，均源自同一发言人；这些域名未在现有证据政策登记，本轮没有完成身份登记；仅军方说法，不确认战果。",
+      "retry_at": "2026-12-11T08:57:21.479Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:cd43b103bf527b0ee68a4b63",
+      "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+      "lead_versions": [
+        "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
+      ],
+      "candidate_ids": [
+        "lead:cd43b103bf527b0ee68a4b63",
+        "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
+      ],
+      "sources": [
+        {
+          "name": "en.lb.ua",
+          "url": "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
+        }
+      ],
+      "reason": "重新核读LB.ua正文，原始出处为乌克兰国家警察社交媒体通报；LB.ua未登记，检索已登记媒体未获得具体可读的同一通报；责任和伤亡未独立核实。",
+      "retry_at": "2026-12-11T08:57:21.479Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:3a895e1c149f946e029c86bf",
+      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "lead_versions": [
+        "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d"
+      ],
+      "candidate_ids": [
+        "lead:3a895e1c149f946e029c86bf",
+        "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823"
+      ],
+      "sources": [
+        {
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        }
+      ],
+      "reason": "去除RSS参数后重新打开半岛电视台12月9日滚动页，正文抽取只得到已关闭页面及末条文化新闻，未能读取候选具体军事条目，不能据标题追加。",
+      "retry_at": "2026-12-11T08:57:21.479Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:3e361333545bd920bc6e440e",
+      "title": "Gaza ceasefire 'in name only' amid daily strikes, repeated displacement: UN rights chief",
+      "lead_versions": [
+        "f7a701228c22fc6cd72e0120395a9612754da6b198b0197686c9c2a70f2dace1"
+      ],
+      "candidate_ids": [
+        "lead:3e361333545bd920bc6e440e",
+        "d1093df58ab08bd4060109f05a51238b9a2b0d89a177b8546a665e673679e2e2"
+      ],
+      "sources": [
+        {
+          "name": "阿纳多卢通讯社",
+          "url": "https://aa.com.tr/en/middle-east/gaza-ceasefire-in-name-only-amid-daily-strikes-repeated-displacement-un-rights-chief/4153081"
+        }
+      ],
+      "reason": "本轮结束前增量复读发现；核读12月9日图尔克记者会报道，正文与原事件同一记者会及同一来源，无更新版本事实。",
+      "related_event_id": "20261209-gaza-un-rights-chief-ceasefire-assessment",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261125-us-pacific-deepsea-mining-court",
+      "title": "《海事执行官》：美国法院裁定太平洋深海采矿审批未充分评估后续影响",
+      "decision": "approved",
+      "reason": "核读12月1日正文，报道明确区分两次裁决日期及审查范围；涉及太平洋关键矿产政策与环境法律。",
+      "approval_file": "editorial-d5ccd6a5a1ee2cc60b0446b7.json"
+    },
+    {
+      "lead_id": "20261209-us-congress-stopgap-funding-bill",
+      "title": "美国众议院以344票对74票通过临时拨款案，参议院尚待表决",
+      "decision": "approved",
+      "reason": "联邦政府拨款风险的明确国会表决进展。",
+      "approval_file": "editorial-96ac33cd9255244acdf76491.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T16:50:09+00:00",
+  "generated_at": "2026-12-11T19:36:58+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 74,
+      "held": 69,
       "pending": 6725,
-      "processed": 200,
-      "recheck_due": 40,
-      "retry_due": 5,
+      "processed": 198,
+      "recheck_due": 42,
+      "retry_due": 10,
       "update_candidate": 33
     },
-    "generated_at": "2026-12-11T16:50:09+00:00",
+    "generated_at": "2026-12-11T19:36:58+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -424,19 +424,19 @@
     }
   },
   "audio": {
-    "finished_at": "2026-12-11T15:28:46+00:00",
-    "checked_at": "2026-12-11T15:28:46+00:00",
-    "attempted_this_run": 0,
-    "completed_this_run": 0,
+    "finished_at": "2026-12-11T19:35:08+00:00",
+    "checked_at": "2026-12-11T19:28:51+00:00",
+    "attempted_this_run": 1,
+    "completed_this_run": 1,
     "failed_this_run": 0,
     "pending_total": 0,
-    "completed_total": 14,
-    "completed_unique_episodes": 13,
+    "completed_total": 15,
+    "completed_unique_episodes": 14,
     "status": "receipt_current",
     "execution_status": "receipt_current",
     "handoff": {
       "status": "private_by_user",
-      "lead_count": 9
+      "lead_count": 15
     },
     "ximalaya": "not_required_by_user",
     "evidence_file": "data/audio-runs/latest.json"
@@ -465,7 +465,7 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-11T15:29:40+00:00",
+    "generated_at": "2026-12-11T19:36:58+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 5,

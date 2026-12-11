@@ -1,0 +1,58 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-11T23:01:41.343Z",
+  "items": [
+    {
+      "event_id": "20261211-six-country-immigration-data-vulnerability",
+      "time": "2026-12-11",
+      "region": "大洋洲",
+      "category": "政治",
+      "title": "澳大利亚广播公司：六国移民信息系统漏洞引发英国调查",
+      "facts": "澳大利亚广播公司刊载路透社报道，一名安全研究人员披露斐济、斯里兰卡及四个非洲国家的移民系统存在数据安全漏洞，可能涉及大量旅行者证件及签证信息。英国表示正调查英国公民信息可能泄露的情况；斐济广播公司随后跟进报道。",
+      "uncertainty": "研究人员称漏洞已修复；实际外泄范围尚不明确，不能把各国所有记录视为已被窃取。尼日利亚政府称其所涉问题在2025年已经处理。",
+      "verification": "B",
+      "immediate_score": 79,
+      "longitudinal_score": 80,
+      "display_level": "A",
+      "sources": [
+        {
+          "name": "澳大利亚广播公司",
+          "url": "https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686"
+        },
+        {
+          "name": "斐济广播公司",
+          "url": "https://www.fbcnews.com.fj/news/fiji-immigration-database-allegedly-hacked/"
+        }
+      ],
+      "evidence_notes": "跨区域同一漏洞披露只计一次，主要归入斐济所在大洋洲；不公开个人证件内容或攻击方法；本轮按程序回执将归属字段与公开标题逐字对齐，原有证据和不确定性不变。",
+      "editorial_review": {
+        "value_rationale": "跨区域同一漏洞披露只计一次，主要归入斐济所在大洋洲；不公开个人证件内容或攻击方法",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "澳大利亚广播公司",
+        "source_checks": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686",
+            "read_at": "2026-12-11T23:00:48.086Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "路透社报道及有关政府回应",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.fbcnews.com.fj/news/fiji-immigration-database-allegedly-hacked/",
+            "read_at": "2026-12-11T23:00:48.086Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "斐济广播公司援引BBC并联系当地政府",
+            "source_kind": "news_media"
+          }
+        ]
+      },
+      "theaters": []
+    }
+  ]
+}

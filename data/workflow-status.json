@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:01:10+00:00",
+  "generated_at": "2026-12-11T23:01:57+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,19 +9,19 @@
     "counts": {
       "held": 66,
       "pending": 6704,
-      "processed": 211,
-      "recheck_due": 48,
+      "processed": 209,
+      "recheck_due": 50,
       "retry_due": 17,
       "update_candidate": 31
     },
-    "generated_at": "2026-12-11T23:01:10+00:00",
+    "generated_at": "2026-12-11T23:01:57+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 87,
+      "open": 85,
       "due": 70,
-      "closed": 86
+      "closed": 88
     },
     "due_items": [
       {
@@ -314,33 +314,14 @@
     "remaining_due": 58
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0650-morning-d-230048086.json",
-    "reviewed_at": "2026-12-11T23:00:48.086Z",
+    "audit_file": "data/editorial-runs/20261212-0650-morning-e-230141343.json",
+    "reviewed_at": "2026-12-11T23:01:41.343Z",
     "stored_event_ids": [
-      "20261204-drc-bundibugyo-vaccine-trial",
-      "20261205-fiji-power-rationing",
-      "20261209-iran-one-day-public-sector-closure",
-      "20261210-algeria-tebboune-colonial-legacy-message",
-      "20261210-france-decade-defence-strategy",
-      "20261210-nigeria-election-violence-amnesty-report",
-      "20261211-brazil-ipca-november",
-      "20261211-france-lecornu-no-confidence-votes"
+      "20261211-six-country-immigration-data-vulnerability",
+      "20261211-yemen-saada-detention-center-claim"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:f4dfd9d83881996c939d6454",
-        "reason": "本轮再次实际打开原始链接，网页工具明确返回URL不可访问，未取得正文，仍不依据标题发布。"
-      },
-      {
-        "lead_id": "20261211-yemen-saada-detention-center-claim",
-        "reason": "Publication gate: editorial-6890b3bbf27ff4ad40bd0202.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts"
-      },
-      {
-        "lead_id": "20261211-six-country-immigration-data-vulnerability",
-        "reason": "Publication gate: editorial-cc3d44cbc7a4aa0acdf0e0a1.json: source attribution must appear in public title or facts"
-      }
-    ],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -348,16 +329,16 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
-        "earlier_event_dates": 7,
+        "earlier_event_dates": 8,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "欧洲": {
         "new_publications": 6,
@@ -396,16 +377,16 @@
         "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
       }
     },
     "unknown_first_publication_count": 113,
@@ -441,11 +422,12 @@
         "20261210-turkiye-iom-gaza-aid-appeal",
         "20261210-yemen-sanaa-university-disputed-strike",
         "20261211-gulf-of-aden-tanker-security-incident",
-        "20261211-saudi-western-air-defense-statement"
+        "20261211-saudi-western-air-defense-statement",
+        "20261211-yemen-saada-detention-center-claim"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     }
   },
   "audio": {

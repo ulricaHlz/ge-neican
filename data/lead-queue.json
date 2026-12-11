@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T23:06:05+00:00",
+  "generated_at": "2026-12-11T00:51:06+00:00",
   "counts": {
     "held": 44,
-    "pending": 6098,
-    "processed": 144,
-    "recheck_due": 54,
+    "pending": 6092,
+    "processed": 145,
+    "recheck_due": 59,
     "update_candidate": 40
   },
   "entries": [
@@ -334,6 +334,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
+    },
+    {
+      "lead_id": "lead:9bbb8cbae777962709071a03",
+      "title": "Indonesia says has evacuated more than 5,100 from riot-hit Papua town",
+      "urls": [
+        "https://www.thedailystar.net/news/world/news/indonesia-says-has-evacuated-more-5100-riot-hit-papua-town-4356316"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6b92e05a82a1be9d7ccbe5ac06badeaa6c91e6c7a567a57d0fa4ef897410bdd8"
+      ],
+      "observations": [
+        {
+          "input_id": "8f3021b3e5fe6276add7ff4c3f24f5ac8583326aec15d05f1aad04ca5cee778b",
+          "version": "6b92e05a82a1be9d7ccbe5ac06badeaa6c91e6c7a567a57d0fa4ef897410bdd8",
+          "title": "Indonesia says has evacuated more than 5,100 from riot-hit Papua town",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "8f3021b3e5fe6276add7ff4c3f24f5ac8583326aec15d05f1aad04ca5cee778b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T00:50:46.665000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1440,6 +1479,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:c047e7df3a23bdd3dea866a5",
+      "title": "Local pharmaceutical production key to health security - Akandoh",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/ghana-news-local-pharmaceutical-production-key-to-health-security-akandoh.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bd8b56e975f332b29687425825edb810c89a156c086d87653f0f226949f46916"
+      ],
+      "observations": [
+        {
+          "input_id": "1594c933a8c8a9f37fbeb00be021909a729994f9a0c248c07261d056bab05b4e",
+          "version": "bd8b56e975f332b29687425825edb810c89a156c086d87653f0f226949f46916",
+          "title": "Local pharmaceutical production key to health security - Akandoh",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1594c933a8c8a9f37fbeb00be021909a729994f9a0c248c07261d056bab05b4e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T00:50:46.665000+00:00",
+      "related_event_ids": [
+        "20261203-ghana-local-pharmaceutical-target"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T10:49:28+00:00",
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
@@ -5098,45 +5178,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-07T07:53:53+00:00",
       "first_seen_at": "2026-12-07T07:53:53+00:00"
-    },
-    {
-      "lead_id": "lead:4b1a206b9f7736b5edcb7252",
-      "title": "Pakistan says huge car bomb used in mine attack, blames India",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2ee98097d71f9b7d7727745e18ea4dc56692ab3f01a419cd5374a8ba33b606fc"
-      ],
-      "observations": [
-        {
-          "input_id": "566ffa60e1a502d83b8de31b8de43bcf6400975b9078c6e86be3989de1f61f63",
-          "version": "2ee98097d71f9b7d7727745e18ea4dc56692ab3f01a419cd5374a8ba33b606fc",
-          "title": "Pakistan says huge car bomb used in mine attack, blames India",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "566ffa60e1a502d83b8de31b8de43bcf6400975b9078c6e86be3989de1f61f63"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-07T06:06:31+00:00",
-      "first_seen_at": "2026-12-07T06:06:31+00:00"
     },
     {
       "lead_id": "lead:1ae674a07115ae157f824877",
@@ -92466,6 +92507,45 @@
       "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
+      "lead_id": "lead:0f7fd9d4525e273e79944e1c",
+      "title": "Moldova’s Defence Minister Resigns After Corruption Scandal",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/09/53526_moldovas_defence_minister.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e2766aca6013d7f4159275fd0e5ec0c2a7ad944d972fb83259a0b0786cd5dbf0"
+      ],
+      "observations": [
+        {
+          "input_id": "30158a07cdf7691cf5b7fa2919a7e0abd7d370bfa4e3238b962f6f6d0d5955d8",
+          "version": "e2766aca6013d7f4159275fd0e5ec0c2a7ad944d972fb83259a0b0786cd5dbf0",
+          "title": "Moldova’s Defence Minister Resigns After Corruption Scandal",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "30158a07cdf7691cf5b7fa2919a7e0abd7d370bfa4e3238b962f6f6d0d5955d8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T00:50:46.665000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
+    },
+    {
       "lead_id": "lead:0f91112908c6a2bc15e98d4d",
       "title": "Business New chair, big plans for rice Fiji Rice Limited is working towards becoming financially self-sufficient while increasing domestic rice production. December 9, 2026 6:04 am",
       "urls": [
@@ -120905,6 +120985,84 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:bede2634968288dfe2e3a45f",
+      "title": "HK wants to be 'global capital of mediation': CE",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1880757-20261208.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9e4cf8fb4ef6ac2c63d0501d2ad3e4f907aa82b758306c74d31b69fed5a623e0"
+      ],
+      "observations": [
+        {
+          "input_id": "a6cfd8da495ca25c4491ccbbed8770fadd76788bd5e5a87128decda0f748f6a5",
+          "version": "9e4cf8fb4ef6ac2c63d0501d2ad3e4f907aa82b758306c74d31b69fed5a623e0",
+          "title": "HK wants to be 'global capital of mediation': CE",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a6cfd8da495ca25c4491ccbbed8770fadd76788bd5e5a87128decda0f748f6a5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T00:50:46.665000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:c21ed8d967bd4ac54f91069e",
+      "title": "Ghana: Catholic Bishops Oppose Calls for Mahama's Third Term",
+      "urls": [
+        "https://allafrica.com/stories/202612080197.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "03d711632533f69c1a41195e9a8e6b97113b4291193d459a9df7f85a1847b45f"
+      ],
+      "observations": [
+        {
+          "input_id": "4d992b32ba888a41992d242657edf691a4988d22be95f679d1bf5824b7beb1c8",
+          "version": "03d711632533f69c1a41195e9a8e6b97113b4291193d459a9df7f85a1847b45f",
+          "title": "Ghana: Catholic Bishops Oppose Calls for Mahama's Third Term",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4d992b32ba888a41992d242657edf691a4988d22be95f679d1bf5824b7beb1c8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T00:48:05.780000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -208422,45 +208580,6 @@
       "first_seen_at": "2026-12-07T07:53:53+00:00"
     },
     {
-      "lead_id": "lead:59ddbcb2aad17e63b17741b1",
-      "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a487365d63da7cc39da1f9382f9d04341e41f2b94cb43dd846d5d0f6ba31f7eb"
-      ],
-      "observations": [
-        {
-          "input_id": "78b1e45069e3920d9edb2822bda0772d6dbe7fbc0065eb2d8bcb0d9ad4f9b939",
-          "version": "a487365d63da7cc39da1f9382f9d04341e41f2b94cb43dd846d5d0f6ba31f7eb",
-          "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "78b1e45069e3920d9edb2822bda0772d6dbe7fbc0065eb2d8bcb0d9ad4f9b939"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T07:53:53+00:00",
-      "first_seen_at": "2026-12-07T06:06:31+00:00"
-    },
-    {
       "lead_id": "lead:5d806e73fa4d46246796093f",
       "title": "Officer shot in alleged ambush thanks community for 'kindness'",
       "urls": [
@@ -211776,84 +211895,6 @@
       "first_seen_at": "2026-12-07T06:06:31+00:00"
     },
     {
-      "lead_id": "lead:2f4301444758718126539159",
-      "title": "Qatar PM says Middle East security must come from within the region",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e8ca093e20226f07350bf8453b6afea5a0154685ff6bae2d4ac18262eac300af"
-      ],
-      "observations": [
-        {
-          "input_id": "cf1fa5df0cefe4199c4f6ba496f12a4c4bdc33e11374aa01300bae3200fff419",
-          "version": "e8ca093e20226f07350bf8453b6afea5a0154685ff6bae2d4ac18262eac300af",
-          "title": "Qatar PM says Middle East security must come from within the region",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "cf1fa5df0cefe4199c4f6ba496f12a4c4bdc33e11374aa01300bae3200fff419"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:31+00:00",
-      "first_seen_at": "2026-12-07T06:06:31+00:00"
-    },
-    {
-      "lead_id": "lead:315dc50cecfe69fc17f210b0",
-      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a2d6d64cea23cd2b934a763e9de0f8b4683adad021cf4a1c619d62bb2921e9a9"
-      ],
-      "observations": [
-        {
-          "input_id": "9de50b7eba3d7ab482a2747cb8c66ec4f47f93c5411d01e362d570646e5e15ed",
-          "version": "a2d6d64cea23cd2b934a763e9de0f8b4683adad021cf4a1c619d62bb2921e9a9",
-          "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "9de50b7eba3d7ab482a2747cb8c66ec4f47f93c5411d01e362d570646e5e15ed"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:31+00:00",
-      "first_seen_at": "2026-12-07T06:06:31+00:00"
-    },
-    {
       "lead_id": "lead:5104e9dad72dce71f9615729",
       "title": "Gadi Eisenkot tells Herzog he has formed a government, paving way to replace Netanyahu",
       "urls": [
@@ -211891,84 +211932,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-07T06:06:31+00:00",
       "first_seen_at": "2026-12-06T20:22:42+00:00"
-    },
-    {
-      "lead_id": "lead:5df76e84883cb7cb3ff78a17",
-      "title": "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft",
-      "urls": [
-        "https://www.ynetnews.com/article/h1l3nrqemg"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "890b0be1f1bda5bb56160bd8657aa1157a40c34a0340c5b390718615fc9efb5e"
-      ],
-      "observations": [
-        {
-          "input_id": "1f387e36e54e96a58dd94aa4a1e995a14a5f3f12d665f6a10a5a6b35974c3697",
-          "version": "890b0be1f1bda5bb56160bd8657aa1157a40c34a0340c5b390718615fc9efb5e",
-          "title": "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1f387e36e54e96a58dd94aa4a1e995a14a5f3f12d665f6a10a5a6b35974c3697"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:31+00:00",
-      "first_seen_at": "2026-12-07T06:06:31+00:00"
-    },
-    {
-      "lead_id": "lead:787d583367550f0c305e7748",
-      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4b948b18e8ce876e06e0e594d25ab2dddf7c2b7e60c4e69ad0d946789f59db1b"
-      ],
-      "observations": [
-        {
-          "input_id": "1fe5a1ee1d4aaef2e7f458fa3cddf75954a909a0f4844f937fd183455569af4e",
-          "version": "4b948b18e8ce876e06e0e594d25ab2dddf7c2b7e60c4e69ad0d946789f59db1b",
-          "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1fe5a1ee1d4aaef2e7f458fa3cddf75954a909a0f4844f937fd183455569af4e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:31+00:00",
-      "first_seen_at": "2026-12-07T06:06:31+00:00"
     },
     {
       "lead_id": "lead:84d3c3f3244317e90aae152e",
@@ -246191,45 +246154,6 @@
       "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:9bbb8cbae777962709071a03",
-      "title": "Indonesia says has evacuated more than 5,100 from riot-hit Papua town",
-      "urls": [
-        "https://www.thedailystar.net/news/world/news/indonesia-says-has-evacuated-more-5100-riot-hit-papua-town-4356316"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6b92e05a82a1be9d7ccbe5ac06badeaa6c91e6c7a567a57d0fa4ef897410bdd8"
-      ],
-      "observations": [
-        {
-          "input_id": "8f3021b3e5fe6276add7ff4c3f24f5ac8583326aec15d05f1aad04ca5cee778b",
-          "version": "6b92e05a82a1be9d7ccbe5ac06badeaa6c91e6c7a567a57d0fa4ef897410bdd8",
-          "title": "Indonesia says has evacuated more than 5,100 from riot-hit Papua town",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "8f3021b3e5fe6276add7ff4c3f24f5ac8583326aec15d05f1aad04ca5cee778b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-11T00:50:46.665000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
       "lead_id": "lead:af348bc93146d9d2c5a8185b",
       "title": "Subway security ramped up in NYC after fatal attack on chef",
       "urls": [
@@ -246746,47 +246670,6 @@
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:c047e7df3a23bdd3dea866a5",
-      "title": "Local pharmaceutical production key to health security - Akandoh",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-news-local-pharmaceutical-production-key-to-health-security-akandoh.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bd8b56e975f332b29687425825edb810c89a156c086d87653f0f226949f46916"
-      ],
-      "observations": [
-        {
-          "input_id": "1594c933a8c8a9f37fbeb00be021909a729994f9a0c248c07261d056bab05b4e",
-          "version": "bd8b56e975f332b29687425825edb810c89a156c086d87653f0f226949f46916",
-          "title": "Local pharmaceutical production key to health security - Akandoh",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "1594c933a8c8a9f37fbeb00be021909a729994f9a0c248c07261d056bab05b4e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-11T00:50:46.665000+00:00",
-      "related_event_ids": [
-        "20261203-ghana-local-pharmaceutical-target"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
       "lead_id": "lead:61c351fe04382a909adc53f7",
       "title": "Qatar condemns Iranian attack on its tanker as 'hostile act'",
       "urls": [
@@ -246863,6 +246746,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T10:49:26+00:00",
       "first_seen_at": "2026-12-08T10:49:26+00:00"
+    },
+    {
+      "lead_id": "lead:4b1a206b9f7736b5edcb7252",
+      "title": "Pakistan says huge car bomb used in mine attack, blames India",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2ee98097d71f9b7d7727745e18ea4dc56692ab3f01a419cd5374a8ba33b606fc"
+      ],
+      "observations": [
+        {
+          "input_id": "566ffa60e1a502d83b8de31b8de43bcf6400975b9078c6e86be3989de1f61f63",
+          "version": "2ee98097d71f9b7d7727745e18ea4dc56692ab3f01a419cd5374a8ba33b606fc",
+          "title": "Pakistan says huge car bomb used in mine attack, blames India",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "566ffa60e1a502d83b8de31b8de43bcf6400975b9078c6e86be3989de1f61f63"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T00:50:51.097000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-07T06:06:31+00:00",
+      "first_seen_at": "2026-12-07T06:06:31+00:00"
     },
     {
       "lead_id": "lead:35cd57546403c6e1a0fb42d7",
@@ -248020,45 +247942,6 @@
       "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:0f7fd9d4525e273e79944e1c",
-      "title": "Moldova’s Defence Minister Resigns After Corruption Scandal",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/09/53526_moldovas_defence_minister.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e2766aca6013d7f4159275fd0e5ec0c2a7ad944d972fb83259a0b0786cd5dbf0"
-      ],
-      "observations": [
-        {
-          "input_id": "30158a07cdf7691cf5b7fa2919a7e0abd7d370bfa4e3238b962f6f6d0d5955d8",
-          "version": "e2766aca6013d7f4159275fd0e5ec0c2a7ad944d972fb83259a0b0786cd5dbf0",
-          "title": "Moldova’s Defence Minister Resigns After Corruption Scandal",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "30158a07cdf7691cf5b7fa2919a7e0abd7d370bfa4e3238b962f6f6d0d5955d8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-11T00:50:46.665000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
       "lead_id": "lead:2aca1f131da06905ae5fd828",
       "title": "Newlywed found dead at father's house in Habiganj, husband absconding",
       "urls": [
@@ -248291,84 +248174,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T12:44:51+00:00",
       "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
-      "lead_id": "lead:bede2634968288dfe2e3a45f",
-      "title": "HK wants to be 'global capital of mediation': CE",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1880757-20261208.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9e4cf8fb4ef6ac2c63d0501d2ad3e4f907aa82b758306c74d31b69fed5a623e0"
-      ],
-      "observations": [
-        {
-          "input_id": "a6cfd8da495ca25c4491ccbbed8770fadd76788bd5e5a87128decda0f748f6a5",
-          "version": "9e4cf8fb4ef6ac2c63d0501d2ad3e4f907aa82b758306c74d31b69fed5a623e0",
-          "title": "HK wants to be 'global capital of mediation': CE",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a6cfd8da495ca25c4491ccbbed8770fadd76788bd5e5a87128decda0f748f6a5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-11T00:50:46.665000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:c21ed8d967bd4ac54f91069e",
-      "title": "Ghana: Catholic Bishops Oppose Calls for Mahama's Third Term",
-      "urls": [
-        "https://allafrica.com/stories/202612080197.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "03d711632533f69c1a41195e9a8e6b97113b4291193d459a9df7f85a1847b45f"
-      ],
-      "observations": [
-        {
-          "input_id": "4d992b32ba888a41992d242657edf691a4988d22be95f679d1bf5824b7beb1c8",
-          "version": "03d711632533f69c1a41195e9a8e6b97113b4291193d459a9df7f85a1847b45f",
-          "title": "Ghana: Catholic Bishops Oppose Calls for Mahama's Third Term",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "4d992b32ba888a41992d242657edf691a4988d22be95f679d1bf5824b7beb1c8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-11T00:48:05.780000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
       "lead_id": "lead:c83896c1183bd9cca90e7f2e",
@@ -249383,6 +249188,201 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-07T07:53:53+00:00",
       "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:59ddbcb2aad17e63b17741b1",
+      "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a487365d63da7cc39da1f9382f9d04341e41f2b94cb43dd846d5d0f6ba31f7eb"
+      ],
+      "observations": [
+        {
+          "input_id": "78b1e45069e3920d9edb2822bda0772d6dbe7fbc0065eb2d8bcb0d9ad4f9b939",
+          "version": "a487365d63da7cc39da1f9382f9d04341e41f2b94cb43dd846d5d0f6ba31f7eb",
+          "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "78b1e45069e3920d9edb2822bda0772d6dbe7fbc0065eb2d8bcb0d9ad4f9b939"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T00:50:51.097000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T07:53:53+00:00",
+      "first_seen_at": "2026-12-07T06:06:31+00:00"
+    },
+    {
+      "lead_id": "lead:2f4301444758718126539159",
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e8ca093e20226f07350bf8453b6afea5a0154685ff6bae2d4ac18262eac300af"
+      ],
+      "observations": [
+        {
+          "input_id": "cf1fa5df0cefe4199c4f6ba496f12a4c4bdc33e11374aa01300bae3200fff419",
+          "version": "e8ca093e20226f07350bf8453b6afea5a0154685ff6bae2d4ac18262eac300af",
+          "title": "Qatar PM says Middle East security must come from within the region",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "cf1fa5df0cefe4199c4f6ba496f12a4c4bdc33e11374aa01300bae3200fff419"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T00:50:51.097000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:31+00:00",
+      "first_seen_at": "2026-12-07T06:06:31+00:00"
+    },
+    {
+      "lead_id": "lead:315dc50cecfe69fc17f210b0",
+      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a2d6d64cea23cd2b934a763e9de0f8b4683adad021cf4a1c619d62bb2921e9a9"
+      ],
+      "observations": [
+        {
+          "input_id": "9de50b7eba3d7ab482a2747cb8c66ec4f47f93c5411d01e362d570646e5e15ed",
+          "version": "a2d6d64cea23cd2b934a763e9de0f8b4683adad021cf4a1c619d62bb2921e9a9",
+          "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "9de50b7eba3d7ab482a2747cb8c66ec4f47f93c5411d01e362d570646e5e15ed"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T00:50:51.097000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:31+00:00",
+      "first_seen_at": "2026-12-07T06:06:31+00:00"
+    },
+    {
+      "lead_id": "lead:5df76e84883cb7cb3ff78a17",
+      "title": "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft",
+      "urls": [
+        "https://www.ynetnews.com/article/h1l3nrqemg"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "890b0be1f1bda5bb56160bd8657aa1157a40c34a0340c5b390718615fc9efb5e"
+      ],
+      "observations": [
+        {
+          "input_id": "1f387e36e54e96a58dd94aa4a1e995a14a5f3f12d665f6a10a5a6b35974c3697",
+          "version": "890b0be1f1bda5bb56160bd8657aa1157a40c34a0340c5b390718615fc9efb5e",
+          "title": "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "1f387e36e54e96a58dd94aa4a1e995a14a5f3f12d665f6a10a5a6b35974c3697"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T00:50:51.097000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:31+00:00",
+      "first_seen_at": "2026-12-07T06:06:31+00:00"
+    },
+    {
+      "lead_id": "lead:787d583367550f0c305e7748",
+      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4b948b18e8ce876e06e0e594d25ab2dddf7c2b7e60c4e69ad0d946789f59db1b"
+      ],
+      "observations": [
+        {
+          "input_id": "1fe5a1ee1d4aaef2e7f458fa3cddf75954a909a0f4844f937fd183455569af4e",
+          "version": "4b948b18e8ce876e06e0e594d25ab2dddf7c2b7e60c4e69ad0d946789f59db1b",
+          "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "1fe5a1ee1d4aaef2e7f458fa3cddf75954a909a0f4844f937fd183455569af4e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-12T00:50:51.097000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:31+00:00",
+      "first_seen_at": "2026-12-07T06:06:31+00:00"
     },
     {
       "lead_id": "lead:30b33298b89059cf7020a8a6",

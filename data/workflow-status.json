@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T00:51:06+00:00",
+  "generated_at": "2026-12-11T00:52:10+00:00",
   "date": "2026-12-11",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -13,7 +13,7 @@
       "recheck_due": 59,
       "update_candidate": 40
     },
-    "generated_at": "2026-12-11T00:51:06+00:00",
+    "generated_at": "2026-12-11T00:52:10+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -290,40 +290,45 @@
     "remaining_due": 10
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261211-0850-rotation-a.json",
-    "reviewed_at": "2026-12-11T00:50:51.097Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261211-0850-direct-b.json",
+    "reviewed_at": "2026-12-11T00:51:53.366Z",
+    "stored_event_ids": [
+      "20261210-gaza-winter-storm-shelter-crisis",
+      "20261210-saudi-crown-prince-g20-absence",
+      "20261210-saudi-southwest-civil-defence-alerts",
+      "20261210-ukraine-city-infrastructure-attack-reports"
+    ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 6
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-11",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 9,
+        "recent_new_events": 9,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 8,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 1
       },
       "欧洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
         "new_publications": 5,
@@ -375,9 +380,10 @@
         "20261210-china-france-hormuz-diplomacy",
         "20261210-eu-budget-ukraine-loan-postponed",
         "20261210-france-ukraine-air-defence-coalition-meeting",
+        "20261210-ukraine-city-infrastructure-attack-reports",
         "20261210-ukraine-kaliningrad-intelligence-warning"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
@@ -386,22 +392,26 @@
         "20261209-eu-iran-retail-cyber-sanctions-agreement",
         "20261209-israel-eisenkot-coalition-agreement",
         "20261210-china-france-hormuz-diplomacy",
+        "20261210-gaza-winter-storm-shelter-crisis",
         "20261210-lebanon-israel-us-mediated-military-talks",
         "20261210-us-house-iran-war-resolution",
         "20261211-hamas-ceasefire-guarantors-appeal"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261210-gaza-winter-storm-shelter-crisis",
+        "20261210-saudi-crown-prince-g20-absence",
+        "20261210-saudi-southwest-civil-defence-alerts",
         "20261210-yemen-government-fighting-statement",
         "20261211-hamas-ceasefire-guarantors-appeal"
       ],
-      "distinct_events": 2,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 0
     }
   },
   "audio": {

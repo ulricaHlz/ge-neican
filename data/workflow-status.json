@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T22:50:39+00:00",
+  "generated_at": "2026-12-12T22:52:20+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 70,
-      "pending": 7769,
-      "processed": 301,
+      "held": 59,
+      "pending": 7767,
+      "processed": 304,
       "recheck_due": 50,
-      "retry_due": 34,
+      "retry_due": 44,
       "update_candidate": 25
     },
-    "generated_at": "2026-12-12T22:50:39+00:00",
+    "generated_at": "2026-12-12T22:52:20+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 105,
+      "open": 104,
       "due": 84,
-      "closed": 100
+      "closed": 101
     },
     "due_items": [
       {
@@ -291,67 +291,61 @@
     "remaining_due": 72
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0650-morning-a-225018037.json",
-    "reviewed_at": "2026-12-12T22:50:18.037Z",
+    "audit_file": "data/editorial-runs/20261213-0650-morning-b-225155146.json",
+    "reviewed_at": "2026-12-12T22:51:55.146Z",
     "stored_event_ids": [
-      "20261212-australia-tasmania-government-cyber-incident"
+      "20261206-pacific-wcpfc23-tuna-management",
+      "20261211-brazil-china-meat-export-approvals",
+      "20261211-iraq-west-qurna-chevron-lukoil-dispute",
+      "20261212-belgium-government-resignation",
+      "20261212-canada-india-trade-negotiations-concluded",
+      "20261212-north-korea-japan-military-warning",
+      "20261212-peru-reinfo-mining-senate-vote",
+      "20261212-yemen-houthi-saudi-infrastructure-claim"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:d74e0b4e83c6c47e319675d1",
-        "reason": "Hiiraan具体URL访问失败，公开档已收录同一宗教场所事件，但候选伤亡更新未核读，不能结清新主张。"
-      },
-      {
-        "lead_id": "lead:fc496147cc3f919c258f2881",
-        "reason": "Hiiraan具体原文访问失败；与拜多阿冲突相关，抗议发生日期及具体范围待核。"
-      },
-      {
-        "lead_id": "lead:f363289373c8669caa2247a7",
-        "reason": "已核读FFA 12月6日机构原文，渔业管理决定有价值但FFA域名未列现有官方来源政策；需登记身份或取得已登记地区媒体报道后补录。"
-      }
-    ],
-    "rejected_count": 4
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-13",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
+        "new_publications": 10,
+        "recent_new_events": 9,
         "older_backfills": 1,
-        "earlier_event_dates": 7,
+        "earlier_event_dates": 10,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 1
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 5,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "非洲": {
         "new_publications": 3,
@@ -366,10 +360,10 @@
         "target_gap": 8
       },
       "大洋洲": {
-        "new_publications": 3,
+        "new_publications": 4,
         "recent_new_events": 2,
-        "older_backfills": 1,
-        "earlier_event_dates": 3,
+        "older_backfills": 2,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -387,11 +381,12 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261211-iraq-west-qurna-chevron-lukoil-dispute",
         "20261212-ukraine-imf-commercial-debt-warning"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     },
     "美以伊战区": {
       "event_ids": [
@@ -407,9 +402,10 @@
         "20261210-yemen-government-fighting-statement",
         "20261211-gaza-medical-reports-displaced-shelters",
         "20261211-yemen-saada-detention-center-claim",
-        "20261212-yemen-aden-coastguard-headquarters-attack"
+        "20261212-yemen-aden-coastguard-headquarters-attack",
+        "20261212-yemen-houthi-saudi-infrastructure-claim"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

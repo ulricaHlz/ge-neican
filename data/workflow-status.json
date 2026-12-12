@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T20:48:31+00:00",
+  "generated_at": "2026-12-12T20:50:33+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 58,
-      "pending": 7801,
-      "processed": 283,
-      "recheck_due": 47,
-      "retry_due": 33,
-      "update_candidate": 27
+      "held": 62,
+      "pending": 7789,
+      "processed": 287,
+      "recheck_due": 48,
+      "retry_due": 37,
+      "update_candidate": 26
     },
-    "generated_at": "2026-12-12T20:48:31+00:00",
+    "generated_at": "2026-12-12T20:50:33+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 92,
+      "open": 100,
       "due": 79,
       "closed": 99
     },
@@ -306,49 +306,85 @@
     "remaining_due": 67
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0450-increment-a-204815199.json",
-    "reviewed_at": "2026-12-12T20:48:15.199Z",
+    "audit_file": "data/editorial-runs/20261213-0450-increment-b-205014535.json",
+    "reviewed_at": "2026-12-12T20:50:14.535Z",
     "stored_event_ids": [
-      "20261211-iran-irgc-us-drone-interception-claim"
+      "20261209-us-congress-stopgap-funding-bill",
+      "20261211-uk-typhoon-maintenance-contract",
+      "20261212-pakistan-polio-campaign-security-attack",
+      "20261212-serbia-defense-factory-explosion"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:aed1202af71e2817aca6a30d",
+        "reason": "候选原URL及去参数URL均返回not accessible；未能核对少年司法新阶段，不能仅凭标题认定重复或新进展。"
+      },
+      {
+        "lead_id": "lead:1e612fbf1b0fd6646dd5c35a",
+        "reason": "France24具体URL不可访问；原节日停火事件已覆盖初步安排，但未核读此条是否出现新确认。"
+      },
+      {
+        "lead_id": "lead:323744d86611bb4e9d5a59fd",
+        "reason": "LB.ua原URL无法访问；找到乌克兰地区媒体报道，但尚需核查替代媒体来源准入及发电设施事件是否已有原档；不编造独立证实。"
+      },
+      {
+        "lead_id": "lead:4c3dc1ac13271285594ca618",
+        "reason": "France24原文不可访问；已有第22轮制裁事件，但未取得本候选新版本正文，不能仅凭标题销账。"
+      },
+      {
+        "lead_id": "lead:62cb42d9b1b8e60aea66d94c",
+        "reason": "Hiiraan具体原文不可访问，未取得警方声明的内容、日期及范围。"
+      },
+      {
+        "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
+        "reason": "France24具体URL不可访问；已有密尔沃基袭击调查原档，尚未读取本条是否新增警方结论。"
+      },
+      {
+        "lead_id": "lead:97c5a69b54066a5b1b89eff1",
+        "reason": "Al Jazeera具体URL不可访问；无法核实与已发布停火提议的差异。"
+      },
+      {
+        "lead_id": "lead:9bca99bd59484db726d2f886",
+        "reason": "AA具体URL不可访问；无法核对报道是否包含密尔沃基事件以外的新事实。"
+      }
+    ],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-13",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 4,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 4,
         "older_backfills": 1,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "欧洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
-        "updated_events": 1,
+        "earlier_event_dates": 2,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "美洲": {
         "new_publications": 2,
         "recent_new_events": 2,
         "older_backfills": 0,
         "earlier_event_dates": 2,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

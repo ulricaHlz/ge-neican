@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:53:33+00:00",
+  "generated_at": "2026-12-12T08:55:37+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 49,
-      "pending": 7399,
-      "processed": 238,
+      "held": 54,
+      "pending": 7381,
+      "processed": 250,
       "recheck_due": 54,
       "retry_due": 31,
-      "update_candidate": 28
+      "update_candidate": 29
     },
-    "generated_at": "2026-12-12T08:53:33+00:00",
+    "generated_at": "2026-12-12T08:55:37+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 82,
+      "open": 87,
       "due": 75,
       "closed": 95
     },
@@ -314,31 +314,54 @@
     "remaining_due": 63
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-1652-regional-followup-a.json",
-    "reviewed_at": "2026-12-12T08:53:13.604Z",
+    "audit_file": "data/editorial-runs/20261212-1654-priority-rotation-b.json",
+    "reviewed_at": "2026-12-12T08:55:14.898Z",
     "stored_event_ids": [
-      "20261208-us-russia-prisoner-exchange-talks",
-      "20261210-bulgaria-russia-sanctions-nuclear-exemptions"
+      "20261211-hormuz-tanker-late-report",
+      "20261211-saudi-western-air-defense-statement",
+      "20261211-us-milwaukee-mosque-attack-investigation",
+      "20261212-nz-managemyhealth-morocco-arrest"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 1
+    "held": [
+      {
+        "lead_id": "lead:596edf03f41f24b18998db87",
+        "reason": "ABC具体原文打开失败，未核读正文，无法确认相关主张是否转为全国性政策。"
+      },
+      {
+        "lead_id": "lead:717561ca3d31a12a1d0f6849",
+        "reason": "Daily Star具体原文打开失败，无法核实该案司法阶段和公共影响。"
+      },
+      {
+        "lead_id": "lead:b3fa62f9189edab7cdfaa201",
+        "reason": "Daily Star原文打开失败，检索仅有摘录，沙特伤亡与责任口径无法从可读正文核实。"
+      },
+      {
+        "lead_id": "lead:aeaacc750bbd540ca9e4c0e0",
+        "reason": "AA具体原文及DPPA两个对应原始链接打开均失败，未完成核读，不将搜索摘录当作正文。"
+      },
+      {
+        "lead_id": "lead:beef48cec364c76dc224c934",
+        "reason": "半岛电视台视频具体页无法打开；标题疑似同已覆盖停火，但无法核对视频是否有额外主张。"
+      }
+    ],
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-12",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 9,
-        "recent_new_events": 9,
+        "new_publications": 10,
+        "recent_new_events": 10,
         "older_backfills": 0,
-        "earlier_event_dates": 9,
+        "earlier_event_dates": 10,
         "updated_events": 6,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "欧洲": {
         "new_publications": 8,
@@ -353,16 +376,16 @@
         "target_gap": 2
       },
       "美洲": {
-        "new_publications": 9,
-        "recent_new_events": 9,
+        "new_publications": 10,
+        "recent_new_events": 10,
         "older_backfills": 0,
-        "earlier_event_dates": 9,
+        "earlier_event_dates": 10,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "非洲": {
         "new_publications": 7,
@@ -377,8 +400,8 @@
         "target_gap": 3
       },
       "大洋洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
+        "new_publications": 8,
+        "recent_new_events": 7,
         "older_backfills": 1,
         "earlier_event_dates": 6,
         "updated_events": 2,
@@ -386,7 +409,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       }
     },
     "unknown_first_publication_count": 113,
@@ -415,9 +438,10 @@
         "20261210-gaza-winter-storm-shelter-crisis",
         "20261210-turkiye-iom-gaza-aid-appeal",
         "20261211-global-oil-price-decline",
+        "20261211-hormuz-tanker-late-report",
         "20261211-israel-settler-administrative-detention-policy"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

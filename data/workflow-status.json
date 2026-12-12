@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T04:53:28+00:00",
+  "generated_at": "2026-12-12T04:56:45+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 58,
-      "pending": 6687,
-      "processed": 232,
-      "recheck_due": 48,
-      "retry_due": 27,
+      "held": 62,
+      "pending": 6686,
+      "processed": 237,
+      "recheck_due": 49,
+      "retry_due": 18,
       "update_candidate": 26
     },
-    "generated_at": "2026-12-12T04:53:28+00:00",
+    "generated_at": "2026-12-12T04:56:45+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 87,
-      "due": 85,
-      "closed": 89
+      "open": 83,
+      "due": 74,
+      "closed": 94
     },
     "due_items": [
       {
@@ -311,19 +311,48 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 73
+    "remaining_due": 62
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-1250-rotation-a.json",
-    "reviewed_at": "2026-12-12T04:53:13.686Z",
+    "audit_file": "data/editorial-runs/20261212-1250-priority-b.json",
+    "reviewed_at": "2026-12-12T04:56:25.051Z",
     "stored_event_ids": [
-      "20261208-pna-glen-joseph-leadership"
+      "20261208-us-fy27-ndaa-negotiated-text",
+      "20261208-us-syria-export-controls",
+      "20261209-riyadh-kingdom-tower-damage",
+      "20261210-gaza-winter-storm-shelter-crisis",
+      "20261210-melanesia-drought-attribution-study",
+      "20261211-us-house-five-year-farm-bill"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:8a00229d54abbc93f8fda15c",
-        "reason": "实际打开Hiiraan具体报道返回URL not accessible；尚不能核读正文或核对冲突口径，不采用标题中的伤亡数字。"
+        "lead_id": "lead:457e1fbbdbd7b01843cb25f4",
+        "reason": "Hiiraan原文再次访问失败；旧公开土方否认已存在，但无法判断此候选是否有新增。"
+      },
+      {
+        "lead_id": "lead:9bbb8cbae777962709071a03",
+        "reason": "Daily Star链接无法访问；旧记录包含5119及另一官员4900口径，候选是否有新口径尚未核读。"
+      },
+      {
+        "lead_id": "lead:0eacd90771966f0feb34b0e6",
+        "reason": "印尼警方具体公告可读，但总数与分项存在差异；Bisnis 3489链接仍无法访问，保留统计待核。"
+      },
+      {
+        "lead_id": "lead:8f4118ebd1ae49a89a1eda59",
+        "reason": "美联社具体原文再次无法访问，旧记录已含追加被告及转运指控；候选扩展数字及说法尚不能核读。"
+      },
+      {
+        "lead_id": "lead:fa9d6bdb58aafc08fed462f1",
+        "reason": "DPPA讲话链接仍不可访问，原公开记录为本地毒品生产加工消费；候选合成毒品跨洲分销的具体表述未能核对。"
+      },
+      {
+        "lead_id": "lead:204f7dec0b86cbc546eaab46",
+        "reason": "DW去RSS参数具体链接仍无法访问；检索发现其他报道，但候选是否有新增事实无法确定。"
+      },
+      {
+        "lead_id": "20261208-us-russia-prisoner-exchange-talks",
+        "reason": "Publication gate: editorial-0004e437806c1d88a0d42e9b.json: attributed report requires an actually-read registered newsroom, research report or official document"
       }
     ],
     "rejected_count": 5
@@ -337,7 +366,7 @@
         "recent_new_events": 9,
         "older_backfills": 0,
         "earlier_event_dates": 9,
-        "updated_events": 2,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -357,16 +386,16 @@
         "target_gap": 3
       },
       "美洲": {
-        "new_publications": 8,
-        "recent_new_events": 8,
+        "new_publications": 9,
+        "recent_new_events": 9,
         "older_backfills": 0,
-        "earlier_event_dates": 8,
-        "updated_events": 3,
+        "earlier_event_dates": 9,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "非洲": {
         "new_publications": 7,
@@ -381,16 +410,16 @@
         "target_gap": 3
       },
       "大洋洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 6,
         "older_backfills": 1,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       }
     },
     "unknown_first_publication_count": 113,
@@ -416,23 +445,26 @@
       "event_ids": [
         "20261209-iran-one-day-public-sector-closure",
         "20261209-us-israel-regional-diplomacy-review",
+        "20261210-gaza-winter-storm-shelter-crisis",
         "20261210-turkiye-iom-gaza-aid-appeal",
         "20261211-global-oil-price-decline",
         "20261211-israel-settler-administrative-detention-policy"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261209-riyadh-kingdom-tower-damage",
+        "20261210-gaza-winter-storm-shelter-crisis",
         "20261210-turkiye-iom-gaza-aid-appeal",
         "20261210-yemen-sanaa-university-disputed-strike",
         "20261211-gulf-of-aden-tanker-security-incident",
         "20261211-saudi-western-air-defense-statement",
         "20261211-yemen-saada-detention-center-claim"
       ],
-      "distinct_events": 5,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T04:45:17+00:00",
+  "generated_at": "2026-12-12T04:53:28+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 57,
-      "pending": 6693,
-      "processed": 226,
+      "held": 58,
+      "pending": 6687,
+      "processed": 232,
       "recheck_due": 48,
       "retry_due": 27,
-      "update_candidate": 27
+      "update_candidate": 26
     },
-    "generated_at": "2026-12-12T04:45:17+00:00",
+    "generated_at": "2026-12-12T04:53:28+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 86,
-      "due": 74,
+      "open": 87,
+      "due": 85,
       "closed": 89
     },
     "due_items": [
@@ -311,15 +311,22 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 62
+    "remaining_due": 73
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0850-review-d-005627378.json",
-    "reviewed_at": "2026-12-12T00:56:27.378Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261212-1250-rotation-a.json",
+    "reviewed_at": "2026-12-12T04:53:13.686Z",
+    "stored_event_ids": [
+      "20261208-pna-glen-joseph-leadership"
+    ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 3
+    "held": [
+      {
+        "lead_id": "lead:8a00229d54abbc93f8fda15c",
+        "reason": "实际打开Hiiraan具体报道返回URL not accessible；尚不能核读正文或核对冲突口径，不采用标题中的伤亡数字。"
+      }
+    ],
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-12",
@@ -374,10 +381,10 @@
         "target_gap": 3
       },
       "大洋洲": {
-        "new_publications": 5,
+        "new_publications": 6,
         "recent_new_events": 5,
-        "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "older_backfills": 1,
+        "earlier_event_dates": 5,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,

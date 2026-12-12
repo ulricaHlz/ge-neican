@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T00:53:46+00:00",
+  "generated_at": "2026-12-12T00:54:44+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 61,
-      "pending": 6694,
+      "pending": 6693,
       "processed": 224,
       "recheck_due": 48,
       "retry_due": 23,
-      "update_candidate": 27
+      "update_candidate": 28
     },
-    "generated_at": "2026-12-12T00:53:46+00:00",
+    "generated_at": "2026-12-12T00:54:44+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -314,17 +314,18 @@
     "remaining_due": 52
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0850-review-b-005326861.json",
-    "reviewed_at": "2026-12-12T00:53:26.861Z",
-    "stored_event_ids": [],
-    "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:33b3f043a86d59623f7ece1d",
-        "reason": "实际核读半岛电视台12月7日加沙袭击报道；事件已超近期日期范围，需与既有停火期间袭击报道和同日具体行动进一步区分；伤亡为医疗机构及民防说法，不直接确认。"
-      }
+    "audit_file": "data/editorial-runs/20261212-0850-review-c-005423736.json",
+    "reviewed_at": "2026-12-12T00:54:23.736Z",
+    "stored_event_ids": [
+      "20261209-us-connected-vehicle-security-act",
+      "20261210-cyprus-crossing-points-agreement",
+      "20261211-chile-sme-tax-reform-proposal",
+      "20261211-egypt-imf-final-loan-reviews",
+      "20261211-ghana-northern-investment-pipeline"
     ],
-    "rejected_count": 7
+    "approved_not_stored": [],
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-12",
@@ -343,40 +344,40 @@
         "target_gap": 1
       },
       "欧洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 8,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 2
       },
       "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 7,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 3
       },
       "大洋洲": {
         "new_publications": 5,

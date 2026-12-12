@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:29:21+00:00",
+  "generated_at": "2026-12-12T00:53:05+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 61,
-      "pending": 6704,
-      "processed": 211,
-      "recheck_due": 50,
-      "retry_due": 22,
-      "update_candidate": 29
+      "held": 67,
+      "pending": 6701,
+      "processed": 217,
+      "recheck_due": 48,
+      "retry_due": 16,
+      "update_candidate": 28
     },
-    "generated_at": "2026-12-11T23:29:21+00:00",
+    "generated_at": "2026-12-12T00:53:05+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 85,
-      "due": 70,
-      "closed": 88
+      "due": 64,
+      "closed": 89
     },
     "due_items": [
       {
@@ -311,15 +311,40 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 58
+    "remaining_due": 52
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-0650-morning-g-230452661.json",
-    "reviewed_at": "2026-12-11T23:04:52.661Z",
+    "audit_file": "data/editorial-runs/20261212-0850-review-a-005238896.json",
+    "reviewed_at": "2026-12-12T00:52:38.896Z",
     "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 2
+    "held": [
+      {
+        "lead_id": "lead:2fc7eb775e30e17091975718",
+        "reason": "PBS具体文章打开失败；未读正文，不能确认是否有区别于既有纽约地铁事件的实质信息。"
+      },
+      {
+        "lead_id": "lead:a0427d0756514c413ce54c5f",
+        "reason": "France24视频页打开失败，未取得正文或转录，不能判断是否新增事实。"
+      },
+      {
+        "lead_id": "lead:35f6aad205fbfd21b6952f26",
+        "reason": "新华财经具体URL打开失败，尚未核对欧洲央行行长讲话原文及准确时间。"
+      },
+      {
+        "lead_id": "lead:e06f5ec4218b28f9091ddfbc",
+        "reason": "已读Dawn 12月9日具体报道，巴方与阿方陈述有分歧；Dawn未登记于当前可靠媒体名单，需复核来源准入及既有跨境事件归并后才能交接。"
+      },
+      {
+        "lead_id": "lead:dddf84f43ed2159efcdcc405",
+        "reason": "已读Dawn 12月9日具体报道，警方立案为实质变化；Dawn未登记，需补可靠来源或依法登记，再沿用原矿区事件更新。"
+      },
+      {
+        "lead_id": "lead:0f693589b1b3f2bdca745bc4",
+        "reason": "已读Dawn 12月8日报道，银行数字业务暂停但ATM仍可用；Dawn未登记且事件较早，需确认是否有最新恢复进展及全国性影响。"
+      }
+    ],
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-12",

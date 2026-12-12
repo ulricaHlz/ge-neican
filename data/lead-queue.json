@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:55:12+00:00",
+  "generated_at": "2026-12-12T16:56:17+00:00",
   "counts": {
     "held": 58,
-    "pending": 7357,
-    "processed": 279,
+    "pending": 7356,
+    "processed": 280,
     "recheck_due": 47,
     "retry_due": 33,
     "update_candidate": 25
@@ -170143,45 +170143,6 @@
       "first_seen_at": "2026-12-07T17:24:59+00:00"
     },
     {
-      "lead_id": "lead:75aef46bccfeff40ca77f6e1",
-      "title": "Federal cabinet approves KP governor's rule extension",
-      "urls": [
-        "https://www.dawn.com/news/2049855/federal-cabinet-approves-kp-governors-rule-extension"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b0b5975a6482c2e94c40f89f2510691bf1522a37cfdc92118d7ef7b6f6aa8653"
-      ],
-      "observations": [
-        {
-          "input_id": "c3767cccb707e3f43aa3f8c5cca596b21a550e042565f564e7eccb1ed6ff7df6",
-          "version": "b0b5975a6482c2e94c40f89f2510691bf1522a37cfdc92118d7ef7b6f6aa8653",
-          "title": "Federal cabinet approves KP governor's rule extension",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "c3767cccb707e3f43aa3f8c5cca596b21a550e042565f564e7eccb1ed6ff7df6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
       "lead_id": "lead:7b7790f521b6f40a575e4d35",
       "title": "I’m still king of Fuji music, others are chiefs – Saheed Osupa",
       "urls": [
@@ -299258,6 +299219,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:75aef46bccfeff40ca77f6e1",
+      "title": "Federal cabinet approves KP governor's rule extension",
+      "urls": [
+        "https://www.dawn.com/news/2049855/federal-cabinet-approves-kp-governors-rule-extension"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b0b5975a6482c2e94c40f89f2510691bf1522a37cfdc92118d7ef7b6f6aa8653"
+      ],
+      "observations": [
+        {
+          "input_id": "c3767cccb707e3f43aa3f8c5cca596b21a550e042565f564e7eccb1ed6ff7df6",
+          "version": "b0b5975a6482c2e94c40f89f2510691bf1522a37cfdc92118d7ef7b6f6aa8653",
+          "title": "Federal cabinet approves KP governor's rule extension",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "c3767cccb707e3f43aa3f8c5cca596b21a550e042565f564e7eccb1ed6ff7df6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-13T16:55:53.379000+00:00",
+      "related_event_ids": [
+        "20261208-pakistan-kp-governors-rule-extension"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T10:49:28+00:00",
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },

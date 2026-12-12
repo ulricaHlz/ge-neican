@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:55:12+00:00",
+  "generated_at": "2026-12-12T16:56:17+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 58,
-      "pending": 7357,
-      "processed": 279,
+      "pending": 7356,
+      "processed": 280,
       "recheck_due": 47,
       "retry_due": 33,
       "update_candidate": 25
     },
-    "generated_at": "2026-12-12T16:55:12+00:00",
+    "generated_at": "2026-12-12T16:56:17+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -297,55 +297,24 @@
     "remaining_due": 66
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0054-queue-a.json",
-    "reviewed_at": "2026-12-12T16:54:45.962Z",
-    "stored_event_ids": [],
-    "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:22a8831d16fb4788ab86d366",
-        "reason": "PBS具体页面再次返回不可访问；未取得问答逐字原文或新的提名决定，不将假设性问题当作实际安全预警。"
-      },
-      {
-        "lead_id": "lead:0112229f110463c25d3ff495",
-        "reason": "France24原视频不可访问，找到AP同一报道索引，但尚未完成与公开事件的具体来源及增量对照。"
-      },
-      {
-        "lead_id": "lead:64b1ebc7ca0aa3690f94f323",
-        "reason": "联合国新闻原链接无法访问，替代搜索遭robots阻止；未取得讲话具体内容及日期。"
-      },
-      {
-        "lead_id": "lead:b34601217f70ee9260dd39c4",
-        "reason": "CBC具体报道返回不可访问，尚不能确认是否存在独立于原地铁案件及安保措施的新进展。"
-      },
-      {
-        "lead_id": "lead:c9c5f08e6bf97d5be0034ce1",
-        "reason": "France24视频页面不可访问，无法核读该具体军事声明的日期、主体及归属。"
-      },
-      {
-        "lead_id": "lead:00bcbfcbfc2753e54c6c37ec",
-        "reason": "半岛电视台具体视频不可访问，不能确认是否有原地铁事件之外的政策决定。"
-      },
-      {
-        "lead_id": "lead:8e1a6cfce7ccec4eff66da48",
-        "reason": "LB.ua原文已读，为12月7日扎波罗热居民区袭击，区别于12月11日公共交通事件；该来源未在登记媒体清单，需核对其他已登记来源及旧档。"
-      },
-      {
-        "lead_id": "lead:7a3e1e4ba375f89022678a61",
-        "reason": "LB.ua原文已读，为12月8日乌方关于11州能源等设施受袭的通报；尚未找到登记来源及确认是否已并入既有事件。"
-      }
+    "audit_file": "data/editorial-runs/20261213-0056-pakistan-b.json",
+    "reviewed_at": "2026-12-12T16:55:53.379Z",
+    "stored_event_ids": [
+      "20261208-pakistan-kp-governors-rule-extension"
     ],
-    "rejected_count": 11
+    "approved_not_stored": [],
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-13",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
+        "new_publications": 1,
         "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,

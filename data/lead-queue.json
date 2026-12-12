@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T19:55:51+00:00",
+  "generated_at": "2026-12-12T20:48:31+00:00",
   "counts": {
     "held": 58,
-    "pending": 7802,
-    "processed": 282,
+    "pending": 7801,
+    "processed": 283,
     "recheck_due": 47,
     "retry_due": 33,
     "update_candidate": 27
@@ -388,45 +388,6 @@
       ],
       "candidate_ids": [
         "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:91d4c35a848390464d7ba4b8",
-      "title": "Iran’s Revolutionary Guard says it brought down 3 US attack drones",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-it-brought-down-3-us-attack-drones/4156276"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ccf8238003b8c5d4fb2bdc305de6700baf6d7be9ae5b1a14279b16641e1d9de1"
-      ],
-      "observations": [
-        {
-          "input_id": "f9fe77420b67616c8663da9191650816b721bf276d920ef1b9c9ca790fe172ab",
-          "version": "ccf8238003b8c5d4fb2bdc305de6700baf6d7be9ae5b1a14279b16641e1d9de1",
-          "title": "Iran’s Revolutionary Guard says it brought down 3 US attack drones",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f9fe77420b67616c8663da9191650816b721bf276d920ef1b9c9ca790fe172ab"
       ],
       "channels": [
         "discovery"
@@ -308940,6 +308901,47 @@
       "priority_reason": "correction_hint",
       "latest_observed_at": null,
       "first_seen_at": null
+    },
+    {
+      "lead_id": "lead:91d4c35a848390464d7ba4b8",
+      "title": "Iran’s Revolutionary Guard says it brought down 3 US attack drones",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-it-brought-down-3-us-attack-drones/4156276"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ccf8238003b8c5d4fb2bdc305de6700baf6d7be9ae5b1a14279b16641e1d9de1"
+      ],
+      "observations": [
+        {
+          "input_id": "f9fe77420b67616c8663da9191650816b721bf276d920ef1b9c9ca790fe172ab",
+          "version": "ccf8238003b8c5d4fb2bdc305de6700baf6d7be9ae5b1a14279b16641e1d9de1",
+          "title": "Iran’s Revolutionary Guard says it brought down 3 US attack drones",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "f9fe77420b67616c8663da9191650816b721bf276d920ef1b9c9ca790fe172ab"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-13T20:48:15.199000+00:00",
+      "related_event_ids": [
+        "20261211-iran-irgc-us-drone-interception-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
       "lead_id": "lead:0e9a36c77e0e5e1fa4ed459f",

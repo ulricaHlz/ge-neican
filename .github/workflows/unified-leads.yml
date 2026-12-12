@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: '25 0,4,8,12,16,20 * * *'
   workflow_dispatch:
+    inputs:
+      discovery_run_id:
+        description: Completed source-discovery run to import (optional)
+        type: string
+        default: ''
 permissions:
   contents: write
   actions: read
@@ -38,7 +43,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python -B pipeline/discovery_watchdog.py --dispatch
   queue:
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request' && contains(fromJSON('["success","failure"]'), github.event.workflow_run.conclusion))
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == 'main' && !contains(fromJSON('["pull_request","workflow_dispatch"]'), github.event.workflow_run.event) && contains(fromJSON('["success","failure"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -48,23 +53,42 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate explicit discovery handoff
+        if: inputs.discovery_run_id != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DISCOVERY_RUN_ID: ${{ inputs.discovery_run_id }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          rid = os.environ['DISCOVERY_RUN_ID']
+          assert rid.isdecimal(), 'Discovery run ID must be numeric'
+          repo = os.environ['GITHUB_REPOSITORY']
+          run = json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/{rid}']))
+          assert run['path'] == '.github/workflows/news-monitor.yml'
+          assert run['head_branch'] == 'main' and run['event'] != 'pull_request'
+          jobs = json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/{rid}/jobs?per_page=100']))['jobs']
+          lanes = [j for j in jobs if j['name'] in ('discover (urgent)','discover (routine)')]
+          assert len(lanes) == 2 and all(j['status'] == 'completed' and j['conclusion'] in ('success','failure') for j in lanes)
+          PY
       - name: Read both discovery lanes from this completed run
-        if: github.event_name == 'workflow_run'
+        if: github.event_name == 'workflow_run' || inputs.discovery_run_id != ''
         uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: ${{ github.event.workflow_run.id }}
+          run-id: ${{ github.event.workflow_run.id || inputs.discovery_run_id }}
           pattern: news-monitor-*
           path: discovery-input
       - name: Retain discovery snapshots and generate bounded editorial queue
         env:
           EVENT_NAME: ${{ github.event_name }}
+          DISCOVERY_RUN_ID: ${{ inputs.discovery_run_id }}
         run: |
           python -B -m unittest discover -s tests -p test_lead_queue.py
           python -B -m unittest discover -s tests -p test_source_resolution.py
           python -B -m unittest discover -s tests -p test_editorial_status.py
           git pull --ff-only origin main
-          if [ "$EVENT_NAME" = workflow_run ]; then
+          if [ "$EVENT_NAME" = workflow_run ] || [ -n "$DISCOVERY_RUN_ID" ]; then
             mkdir -p data/discovery data/discovery-health
             found=0
             for lane in urgent routine; do

@@ -68,3 +68,22 @@ jobs:
               for s in r['health']:
                   print(f"|{s['source_id']}|{s['status']}|{s.get('count', 0)}|")
           PY
+
+  handoff-recovered-discovery:
+    # A GITHUB_TOKEN-dispatched run may not emit the downstream workflow_run.
+    # Explicit workflow_dispatch is permitted and retains the same queue owner.
+    if: always() && github.event_name == 'workflow_dispatch' && needs.discover.result != 'cancelled'
+    needs: discover
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Hand actual artifacts to the existing unified queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DISCOVERY_RUN_ID: ${{ github.run_id }}
+        run: |
+          # Both lane jobs have finished; the queue verifies their actual status.
+          gh workflow run unified-leads.yml --ref main -f discovery_run_id="$DISCOVERY_RUN_ID"

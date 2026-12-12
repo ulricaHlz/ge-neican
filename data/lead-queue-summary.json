@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T05:01:56+00:00",
+  "generated_at": "2026-12-12T05:47:11+00:00",
   "counts": {
     "held": 59,
-    "pending": 6683,
+    "pending": 7401,
     "processed": 238,
     "recheck_due": 51,
     "retry_due": 21,
-    "update_candidate": 26
+    "update_candidate": 29
   },
   "items": [
     {
-      "lead_id": "lead:cd43b103bf527b0ee68a4b63",
-      "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+      "lead_id": "lead:2ec04bb1ae54c6e2bb4bd33c",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
       "urls": [
-        "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
+        "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,112 +22,118 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
+        "42114ebabd88d38d7b02eb95e81599e884fa140cc1929c1be9961deb8f956716"
       ],
       "observations": [
         {
-          "input_id": "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6",
-          "version": "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85",
-          "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+          "input_id": "bdc567bd746ac2b0766818bd8f6b81533829352b4781aafa3cd26df2b7fb36cb",
+          "version": "42114ebabd88d38d7b02eb95e81599e884fa140cc1929c1be9961deb8f956716",
+          "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
           "needs_review": true,
-          "decision": "held"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
+        "bdc567bd746ac2b0766818bd8f6b81533829352b4781aafa3cd26df2b7fb36cb"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "重新核读LB.ua正文，原始出处为乌克兰国家警察社交媒体通报；LB.ua未登记，检索已登记媒体未获得具体可读的同一通报；责任和伤亡未独立核实。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:d5c0d6d00f77f36a19158f50",
-      "title": "03｜美国政府拨款危机进入国会表决阶段",
+      "lead_id": "lead:60a9803c79e99e1c6753c6e2",
+      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
       "urls": [
-        "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
       ],
-      "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
+      "reported_claim": "",
       "source_resolution": "url_available",
-      "reported_sources": [
-        "路透社、美国国会相关表态"
-      ],
-      "unresolved_citations": [
-        "turn796820news120",
-        "turn907659news48",
-        "turn907659news49"
-      ],
-      "source_resolution_inputs": [
-        {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
-          "reported_sources": [
-            "路透社、美国国会相关表态"
-          ],
-          "unresolved_citations": [
-            "turn796820news120",
-            "turn907659news48",
-            "turn907659news49"
-          ],
-          "source_urls": [],
-          "source_resolution": "required",
-          "status": "candidate_unverified"
-        }
-      ],
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
       "versions": [
-        "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
-        "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519"
+        "fd56e081af106fd795006af96d4c7e59419d7876f54c88e64424d73da2fb2e76"
       ],
       "observations": [
         {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "version": "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "input_id": "b6262b59cfef217f255ed1f56a2b1a53ae8491011a7cf5efc922691364f0125e",
+          "version": "fd56e081af106fd795006af96d4c7e59419d7876f54c88e64424d73da2fb2e76",
+          "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
           "needs_review": true,
-          "decision": "approved"
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "version": "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "needs_review": true,
-          "decision": "approved"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c"
+        "b6262b59cfef217f255ed1f56a2b1a53ae8491011a7cf5efc922691364f0125e"
       ],
       "channels": [
-        "chat"
+        "discovery"
       ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
+    },
+    {
+      "lead_id": "lead:859e02acf76e079f280ecf4d",
+      "title": "Humanitarian Situation Report | 10 December 2026",
+      "urls": [
+        "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "04bad59ef40a41dea4a4f883c37c7045dc9fd75a6d5caf7f2187a504bf695d3c"
+      ],
+      "observations": [
+        {
+          "input_id": "a2346ea2c1bce7aef4ac01bd664cca3f6a7e2b1eca3fea3c411403f6d331b8ea",
+          "version": "04bad59ef40a41dea4a4f883c37c7045dc9fd75a6d5caf7f2187a504bf695d3c",
+          "title": "Humanitarian Situation Report | 10 December 2026",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "a2346ea2c1bce7aef4ac01bd664cca3f6a7e2b1eca3fea3c411403f6d331b8ea"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
       "related_event_ids": [
-        "20261205-us-budget-deadline"
+        "20261210-gaza-winter-storm-shelter-crisis"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T03:50:29+00:00",
-      "first_seen_at": "2026-12-09T02:20:44+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:3a895e1c149f946e029c86bf",
-      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "lead_id": "lead:d43c6dc1ba0ba58a7df5e843",
+      "title": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
       "urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        "https://www.aa.com.tr/en/world/2-dead-including-gunman-in-targeted-attack-on-muslim-community-in-us-state-of-wisconsin/4156372"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -135,298 +141,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d"
+        "ad3c6ff9dda4c11425e91890bc06627d35067fcdb53f9f53852fbeb6ef923d71"
       ],
       "observations": [
         {
-          "input_id": "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823",
-          "version": "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d",
-          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "去除RSS参数后重新打开半岛电视台12月9日滚动页，正文抽取只得到已关闭页面及末条文化新闻，未能读取候选具体军事条目，不能据标题追加。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
-    },
-    {
-      "lead_id": "lead:84516bd38323924953a56c64",
-      "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/08/53492_russians_attack_kyivchop_highway.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed"
-      ],
-      "observations": [
-        {
-          "input_id": "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861",
-          "version": "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed",
-          "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开LB.ua具体正文，属地方军事部门通报；该域名尚无可靠媒体登记，另查Ukrinform具体网页未成功获取正文；未完成来源适格性核验。",
-      "retry_at": "2026-12-12T04:55:42.133000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
-      "lead_id": "lead:fa7d4bab13b1e7631e30767d",
-      "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
-      "urls": [
-        "https://www.rnz.co.nz/life/wellbeing/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-study-finds"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "715f7eab353349facb9cc6b3518b68140264f5cfd5cced0be14bcad7e7342fef"
-      ],
-      "observations": [
-        {
-          "input_id": "aa8a27f70bb644396ff340dbe94d2c3a66bfb3ba4e80c1ce42acedc53616d1ce",
-          "version": "715f7eab353349facb9cc6b3518b68140264f5cfd5cced0be14bcad7e7342fef",
-          "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "aa8a27f70bb644396ff340dbe94d2c3a66bfb3ba4e80c1ce42acedc53616d1ce"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "RNZ具体报道打开失败，未取得原研究及样本设计正文，无法核定30年预测的限定条件。",
-      "retry_at": "2026-12-12T04:55:42.133000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
-      "lead_id": "lead:f1b1c52e6008b5de06efb4e5",
-      "title": "Türkiye condemns attack on Qatari LNG tanker",
-      "urls": [
-        "https://www.aa.com.tr/en/turkiye/turkiye-condemns-attack-on-qatari-lng-tanker/4152505"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e74628bea934d004835fdcafd9ffd7a99ad65ab322e98aeea575ef95dc37d63f"
-      ],
-      "observations": [
-        {
-          "input_id": "53b6a5c6d0becff7876000ab5e5d2558dc9bc2e43dbc1e481184327626d018cc",
-          "version": "e74628bea934d004835fdcafd9ffd7a99ad65ab322e98aeea575ef95dc37d63f",
-          "title": "Türkiye condemns attack on Qatari LNG tanker",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "53b6a5c6d0becff7876000ab5e5d2558dc9bc2e43dbc1e481184327626d018cc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T04:55:42.133000+00:00",
-      "related_event_ids": [
-        "20261208-qatar-umm-salal-condemnation"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
-    },
-    {
-      "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
-      "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
-      "urls": [
-        "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
-      ],
-      "observations": [
-        {
-          "input_id": "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69",
-          "version": "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1",
-          "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "重新核读Punch 12月8日正文，找到Voice of Nigeria及Guardian同日军方通报，均源自同一发言人；这些域名未在现有证据政策登记，本轮没有完成身份登记；仅军方说法，不确认战果。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T11:08:51+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:3459c0ca0bc77aa0b7123d9a",
-      "title": "Var Energi Buys ConocoPhillips' Norwegian Offshore Business",
-      "urls": [
-        "https://news.maritime-executive.com/article/var-energi-buys-conocophillips-norwegian-offshore-business"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "87801d3553f147c0b7d8cb94bd27a1973e551c19f51ed9d416c53481dc30dfd2"
-      ],
-      "observations": [
-        {
-          "input_id": "39beca67ffe5a70a6baddeb637a7bf5efb94066a80f3d224cf66acdc1b4d99bc",
-          "version": "87801d3553f147c0b7d8cb94bd27a1973e551c19f51ed9d416c53481dc30dfd2",
-          "title": "Var Energi Buys ConocoPhillips' Norwegian Offshore Business",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "39beca67ffe5a70a6baddeb637a7bf5efb94066a80f3d224cf66acdc1b4d99bc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T04:55:42.133000+00:00",
-      "related_event_ids": [
-        "20261123-var-energi-conocophillips-norway-acquisition"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:35ea00583e2dc67a868ed0ae",
-      "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-      "urls": [
-        "https://news.maritime-executive.com/article/us-court-rules-deep-sea-mining-approvals-violated-endangered-species-act"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a"
-      ],
-      "observations": [
-        {
-          "input_id": "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c",
-          "version": "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a",
-          "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [
-        "20261125-us-pacific-deepsea-mining-court"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:64b1ebc7ca0aa3690f94f323",
-      "title": "Guterres: International humanitarian law under serious attack worldwide",
-      "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168944"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8ca58c8d05b1b41cd3bae851e5647540511fb0a0ab0848ca447446f5275549e0"
-      ],
-      "observations": [
-        {
-          "input_id": "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1",
-          "version": "8ca58c8d05b1b41cd3bae851e5647540511fb0a0ab0848ca447446f5275549e0",
-          "title": "Guterres: International humanitarian law under serious attack worldwide",
+          "input_id": "176ed85e4ee017e3ec800a64b4c3940dbd7c4ead13452707f3e62adbc8e21cf9",
+          "version": "ad3c6ff9dda4c11425e91890bc06627d35067fcdb53f9f53852fbeb6ef923d71",
+          "title": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1"
+        "176ed85e4ee017e3ec800a64b4c3940dbd7c4ead13452707f3e62adbc8e21cf9"
       ],
       "channels": [
         "discovery"
@@ -438,14 +165,14 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:85ffa3c7b1957f6158240339",
-      "title": "Didmus Barasa’s brother shot in night attack in Kimilili",
+      "lead_id": "lead:1450f20163efc07fecb537fa",
+      "title": "EU targets Russian athletes in new sanctions",
       "urls": [
-        "https://www.kenyanews.go.ke/didmus-barasas-brother-shot-in-night-attack-in-kimilili/"
+        "https://www.channelnewsasia.com/world/eu-targets-russian-athletes-in-new-sanctions-6711406"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -453,19 +180,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2ae3d2e292dc00d62f7ead91acd72a3ab8e0d2415e42abd14b7e67a03468d484"
+        "abab8b8d377fa95d60c99bdf42b2c0e88d10c886346dd21d86d37cf7139ca2de"
       ],
       "observations": [
         {
-          "input_id": "81101731a5669783f22f73e2dcddfe420a2f83d8af4a525bde782a1b9d2efbd4",
-          "version": "2ae3d2e292dc00d62f7ead91acd72a3ab8e0d2415e42abd14b7e67a03468d484",
-          "title": "Didmus Barasa’s brother shot in night attack in Kimilili",
+          "input_id": "524401292d10d4695268bfdc40055dc8932502c4304fe5288d73dcbf2137c6a3",
+          "version": "abab8b8d377fa95d60c99bdf42b2c0e88d10c886346dd21d86d37cf7139ca2de",
+          "title": "EU targets Russian athletes in new sanctions",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "81101731a5669783f22f73e2dcddfe420a2f83d8af4a525bde782a1b9d2efbd4"
+        "524401292d10d4695268bfdc40055dc8932502c4304fe5288d73dcbf2137c6a3"
       ],
       "channels": [
         "discovery"
@@ -477,14 +204,14 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:8e1a6cfce7ccec4eff66da48",
-      "title": "Russians Attack Zaporizhzhia, Leaving People Injured",
+      "lead_id": "lead:34a3827d0dec812bf2e6ff30",
+      "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
       "urls": [
-        "https://en.lb.ua/news/2026/12/07/53388_russians_attack_zaporizhzhia.html"
+        "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -492,19 +219,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "aa1790d87b959c83e821e6ece684f63bda41dad504f3aac50b1b23f544770a7d"
+        "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708"
       ],
       "observations": [
         {
-          "input_id": "520a93c2a9c2be4e305d3f00d9593c3c6eefb3767811b7c95ae6c39593837710",
-          "version": "aa1790d87b959c83e821e6ece684f63bda41dad504f3aac50b1b23f544770a7d",
-          "title": "Russians Attack Zaporizhzhia, Leaving People Injured",
+          "input_id": "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f",
+          "version": "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708",
+          "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "520a93c2a9c2be4e305d3f00d9593c3c6eefb3767811b7c95ae6c39593837710"
+        "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f"
       ],
       "channels": [
         "discovery"
@@ -516,14 +243,14 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T02:35:44+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:9344d6f8afefbdd8fa96f933",
-      "title": "Perth Bears announce sanction for Mal Meninga",
+      "lead_id": "lead:452daac392b1075a7e343224",
+      "title": "Man held over suspected Cologne Christmas market attack plot",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-08/perth-bears-mal-meninga-coach-drink-driving/107475584"
+        "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -531,19 +258,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cb1a02522df1489982198dcc8d91b1c96141b302bac398a2be6ab4634f6ad914"
+        "92ec1623afde3c080acbd376d3a1301ac46466cbf38dd956e2ea4de6a6b71d10"
       ],
       "observations": [
         {
-          "input_id": "200ebd43d356616493a703b9cfb4e2c5607124e3f2b29a056b3a98a6e1cee57f",
-          "version": "cb1a02522df1489982198dcc8d91b1c96141b302bac398a2be6ab4634f6ad914",
-          "title": "Perth Bears announce sanction for Mal Meninga",
+          "input_id": "80b43c60d96c9b66b47af45efdcdc4e1070107dc3908d089efee0dd623000bc6",
+          "version": "92ec1623afde3c080acbd376d3a1301ac46466cbf38dd956e2ea4de6a6b71d10",
+          "title": "Man held over suspected Cologne Christmas market attack plot",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "200ebd43d356616493a703b9cfb4e2c5607124e3f2b29a056b3a98a6e1cee57f"
+        "80b43c60d96c9b66b47af45efdcdc4e1070107dc3908d089efee0dd623000bc6"
       ],
       "channels": [
         "discovery"
@@ -555,14 +282,14 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:b34601217f70ee9260dd39c4",
-      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+      "lead_id": "lead:596edf03f41f24b18998db87",
+      "title": "Crocodile attack survivor calls for controlled culling as population 'explodes'",
       "urls": [
-        "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
+        "https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -570,19 +297,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855"
+        "9d5a94f355a8a8d767855d55c30dc9e24a7d9cc50ce2b47afb8aa5be914f83c2"
       ],
       "observations": [
         {
-          "input_id": "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae",
-          "version": "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855",
-          "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+          "input_id": "c9214c90eb7d84a1bb21c1eb723a0e47cc24b37e45f700aafe8afeb06230cd33",
+          "version": "9d5a94f355a8a8d767855d55c30dc9e24a7d9cc50ce2b47afb8aa5be914f83c2",
+          "title": "Crocodile attack survivor calls for controlled culling as population 'explodes'",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae"
+        "c9214c90eb7d84a1bb21c1eb723a0e47cc24b37e45f700aafe8afeb06230cd33"
       ],
       "channels": [
         "discovery"
@@ -594,14 +321,14 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T21:47:22+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:1b03174d5defe1f1c37f1d02",
-      "title": "2026国民消费大会体验区好物云集 看新供给如何走进新场景",
+      "lead_id": "lead:717561ca3d31a12a1d0f6849",
+      "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1209/c1004-40848476.html"
+        "https://www.thedailystar.net/news/crime-justice/news/chhatra-league-leader-sent-jail-over-arson-attack-madanis-house-4358366"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -609,19 +336,253 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5d1bfdf8a06c80f0e31278558d869da039aa8f2c9753ed5827c7bace584e4c2c"
+        "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11"
       ],
       "observations": [
         {
-          "input_id": "08b206108bebe6d18532d4977643ad086f829eea36d1e5cd09c4674397f8d0ba",
-          "version": "5d1bfdf8a06c80f0e31278558d869da039aa8f2c9753ed5827c7bace584e4c2c",
-          "title": "2026国民消费大会体验区好物云集 看新供给如何走进新场景",
+          "input_id": "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871",
+          "version": "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11",
+          "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "08b206108bebe6d18532d4977643ad086f829eea36d1e5cd09c4674397f8d0ba"
+        "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:748e9f4feef189c68ce3b3ba",
+      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
+      "urls": [
+        "https://www.dawn.com/news/2050591/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7f01f8da2fbac686ea48ff864b3e7eef657bb266e67eb0f22a33c1db8d8965e5"
+      ],
+      "observations": [
+        {
+          "input_id": "7b85bf6a1b6c84097517778fb5e05d4c56471e91f1881cdc88437484686ff3d4",
+          "version": "7f01f8da2fbac686ea48ff864b3e7eef657bb266e67eb0f22a33c1db8d8965e5",
+          "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "7b85bf6a1b6c84097517778fb5e05d4c56471e91f1881cdc88437484686ff3d4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:91d6fda6d281e9f36a131d31",
+      "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+      "urls": [
+        "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de"
+      ],
+      "observations": [
+        {
+          "input_id": "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00",
+          "version": "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de",
+          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:9332ee34529caea727b35d28",
+      "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
+      "urls": [
+        "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be"
+      ],
+      "observations": [
+        {
+          "input_id": "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff",
+          "version": "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be",
+          "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:9c9add9b830ad70f41472f8f",
+      "title": "Two die in 'targeted' gun attack at Milwaukee mosque",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1881247-20261212.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5b103e306cb7e5c22d5514904b868cfd2e5912c7fc0c9f6f2fa09cb953d16e2b"
+      ],
+      "observations": [
+        {
+          "input_id": "0a8c87236658c2ce0bfdfcb88d5d3664794fe67b9dc77ba5ef30783dadb087c9",
+          "version": "5b103e306cb7e5c22d5514904b868cfd2e5912c7fc0c9f6f2fa09cb953d16e2b",
+          "title": "Two die in 'targeted' gun attack at Milwaukee mosque",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "0a8c87236658c2ce0bfdfcb88d5d3664794fe67b9dc77ba5ef30783dadb087c9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:b3fa62f9189edab7cdfaa201",
+      "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/houthi-attack-2-bangladeshis-killed-ksa-families-say-4358606"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66"
+      ],
+      "observations": [
+        {
+          "input_id": "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210",
+          "version": "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66",
+          "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:aeaacc750bbd540ca9e4c0e0",
+      "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/un-warns-syria-s-transition-needs-greater-inclusion-accountability-and-economic-recovery/4156433"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846"
+      ],
+      "observations": [
+        {
+          "input_id": "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01",
+          "version": "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846",
+          "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01"
       ],
       "channels": [
         "discovery"
@@ -633,14 +594,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:1b4adb1d1f4d7b64a337f886",
-      "title": "Fani-Kayode visits Jonathan, hails ex-president’s humility, leadership",
+      "lead_id": "lead:bae8e35315b6ac2435334525",
+      "title": "Coalition spokesperson says air defenses destroyed drones, provides no details on launch sites or possible damage",
       "urls": [
-        "https://punchng.com/fani-kayode-visits-jonathan-hails-ex-presidents-humility-leadership/"
+        "https://aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-riyadh-western-saudi-arabia/4156445"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -648,19 +609,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "780ae6721d2fb6e26d50d7355e309260a8ba1c5847b4cc19dc479245d9ea92c0"
+        "994d6a8d3e3be0e93b5f89b51f60ddf89a5512ffc4bdcc4de32e328e0d8ecce6"
       ],
       "observations": [
         {
-          "input_id": "effc9a3ae72b15487c330c67df732a0ff084db4e6a73dced6a7d4101bd8fe5a8",
-          "version": "780ae6721d2fb6e26d50d7355e309260a8ba1c5847b4cc19dc479245d9ea92c0",
-          "title": "Fani-Kayode visits Jonathan, hails ex-president’s humility, leadership",
+          "input_id": "2e9853e120a3c32b3f13d0060c04c4f711e92d3a203837d6821c3d1b0680afbe",
+          "version": "994d6a8d3e3be0e93b5f89b51f60ddf89a5512ffc4bdcc4de32e328e0d8ecce6",
+          "title": "Coalition spokesperson says air defenses destroyed drones, provides no details on launch sites or possible damage",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "effc9a3ae72b15487c330c67df732a0ff084db4e6a73dced6a7d4101bd8fe5a8"
+        "2e9853e120a3c32b3f13d0060c04c4f711e92d3a203837d6821c3d1b0680afbe"
       ],
       "channels": [
         "discovery"
@@ -672,14 +633,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:1b7c7e9e115ff2d492d1b734",
-      "title": "Health Minister meets with pharmaceutical industry",
+      "lead_id": "lead:bcd855190063c00f1fe23f89",
+      "title": "Israel’s police after Ben-Gvir: The challenges facing new minister",
       "urls": [
-        "https://www.sanews.gov.za/south-africa/health-minister-meets-pharmaceutical-industry"
+        "https://www.ynetnews.com/article/syxm2ntlml"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -687,19 +648,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "526c9b0d2cff21c50b13f6ea824509d9b85c02d40509817cbf820f3b6e2ac24d"
+        "5917c3b7d7b1735dc7bed922df67d7104c3aeb2ab30c2771cc4095c73bec9958"
       ],
       "observations": [
         {
-          "input_id": "19201ef5a5d312dfb8fa47e60a3b6ec32a1a6911dfbf4b7db010efb997116bb8",
-          "version": "526c9b0d2cff21c50b13f6ea824509d9b85c02d40509817cbf820f3b6e2ac24d",
-          "title": "Health Minister meets with pharmaceutical industry",
+          "input_id": "450167ed281d4faf7df0332527037c4a6873182f1a91aed1f2957713381a5372",
+          "version": "5917c3b7d7b1735dc7bed922df67d7104c3aeb2ab30c2771cc4095c73bec9958",
+          "title": "Israel’s police after Ben-Gvir: The challenges facing new minister",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "19201ef5a5d312dfb8fa47e60a3b6ec32a1a6911dfbf4b7db010efb997116bb8"
+        "450167ed281d4faf7df0332527037c4a6873182f1a91aed1f2957713381a5372"
       ],
       "channels": [
         "discovery"
@@ -711,14 +672,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T12:00:00+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:1bc6c0e8de7da5e93847b903",
-      "title": "Correctional Services searches for convicted fraudster who escaped from Atteridgeville Correctional Centre",
+      "lead_id": "lead:beef48cec364c76dc224c934",
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
       "urls": [
-        "https://www.sanews.gov.za/south-africa/correctional-services-searches-convicted-fraudster-who-escaped-atteridgeville"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -726,19 +687,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "622ab1d1a2dba26a08d7a5a42b653d85fcd0415c8956b66fe565b9e4d3690892"
+        "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0"
       ],
       "observations": [
         {
-          "input_id": "42db7a1e4424130ca0173c8b1a1e94399b08b335cb6e3fcffeab41172f68697e",
-          "version": "622ab1d1a2dba26a08d7a5a42b653d85fcd0415c8956b66fe565b9e4d3690892",
-          "title": "Correctional Services searches for convicted fraudster who escaped from Atteridgeville Correctional Centre",
+          "input_id": "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6",
+          "version": "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0",
+          "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "42db7a1e4424130ca0173c8b1a1e94399b08b335cb6e3fcffeab41172f68697e"
+        "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6"
       ],
       "channels": [
         "discovery"
@@ -750,14 +711,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T12:00:00+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:1c350e837b9cf0e22798dfa3",
-      "title": "Lyttelton Tunnel closed by fatal crash",
+      "lead_id": "lead:c329d01d54c138f5de769b91",
+      "title": "USCG Details Removal Plan for River Cruise Ship American Heritage",
       "urls": [
-        "https://www.rnz.co.nz/news/emergencies_local/3125022/lyttelton-tunnel-closed-by-fatal-crash"
+        "https://news.maritime-executive.com/article/uscg-details-removal-plan-for-river-cruise-ship-american-heritage"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -765,19 +726,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "436a01a9d83a07f08c1b68c64107cc3fb771dd26f92f40434be2861f56b2f0e9"
+        "23d03e6a0d9082bb3635f16373f3e3874bcedf694db900644dea009e9db43d21"
       ],
       "observations": [
         {
-          "input_id": "b327332c0e928825efb23ec96865d1d045515f1461359b98c4b4584940834200",
-          "version": "436a01a9d83a07f08c1b68c64107cc3fb771dd26f92f40434be2861f56b2f0e9",
-          "title": "Lyttelton Tunnel closed by fatal crash",
+          "input_id": "207ff30108a59bc11258d238afbbd6afccb34dadb82d7f6e4dce30f7fb6a3e18",
+          "version": "23d03e6a0d9082bb3635f16373f3e3874bcedf694db900644dea009e9db43d21",
+          "title": "USCG Details Removal Plan for River Cruise Ship American Heritage",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b327332c0e928825efb23ec96865d1d045515f1461359b98c4b4584940834200"
+        "207ff30108a59bc11258d238afbbd6afccb34dadb82d7f6e4dce30f7fb6a3e18"
       ],
       "channels": [
         "discovery"
@@ -789,14 +750,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:1d3cda47f28d6596764f4b9f",
-      "title": "Corea del Sur aprueba el uso de su primera píldora abortiva",
+      "lead_id": "lead:c491527d1f24b82712b39e87",
+      "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-corea-sur-aprueba-uso-primera-pildora-abortiva-20261209114056.html"
+        "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -804,19 +765,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4c1226061f21b53f9386200b5ff5dad752e810cca1364f3bd0ce57ecc1c1af69"
+        "23c8f87755f2bc04b3693692ec1a4e526df681d1ffff3d2da4e23cf14f357728"
       ],
       "observations": [
         {
-          "input_id": "6bd0e3a664fe61fd51c74a102dfa6825a1559da554e29927f3e1a21955a97a7d",
-          "version": "4c1226061f21b53f9386200b5ff5dad752e810cca1364f3bd0ce57ecc1c1af69",
-          "title": "Corea del Sur aprueba el uso de su primera píldora abortiva",
+          "input_id": "81c90bfd7021c9968da623b15136d8b78dba885663a4dc776c04876957b0f661",
+          "version": "23c8f87755f2bc04b3693692ec1a4e526df681d1ffff3d2da4e23cf14f357728",
+          "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "6bd0e3a664fe61fd51c74a102dfa6825a1559da554e29927f3e1a21955a97a7d"
+        "81c90bfd7021c9968da623b15136d8b78dba885663a4dc776c04876957b0f661"
       ],
       "channels": [
         "discovery"
@@ -828,35 +789,35 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     }
   ],
-  "remaining_actionable": 6761,
+  "remaining_actionable": 7482,
   "priority_item_ids": [
-    "lead:cd43b103bf527b0ee68a4b63",
-    "lead:d5c0d6d00f77f36a19158f50",
-    "lead:3a895e1c149f946e029c86bf",
-    "lead:84516bd38323924953a56c64",
-    "lead:fa7d4bab13b1e7631e30767d",
-    "lead:f1b1c52e6008b5de06efb4e5",
-    "lead:c4f8be7dfb9bc66e5a8a8eed",
-    "lead:3459c0ca0bc77aa0b7123d9a",
-    "lead:35ea00583e2dc67a868ed0ae",
-    "lead:64b1ebc7ca0aa3690f94f323",
-    "lead:85ffa3c7b1957f6158240339",
-    "lead:8e1a6cfce7ccec4eff66da48",
-    "lead:9344d6f8afefbdd8fa96f933",
-    "lead:b34601217f70ee9260dd39c4"
+    "lead:2ec04bb1ae54c6e2bb4bd33c",
+    "lead:60a9803c79e99e1c6753c6e2",
+    "lead:859e02acf76e079f280ecf4d",
+    "lead:d43c6dc1ba0ba58a7df5e843",
+    "lead:1450f20163efc07fecb537fa",
+    "lead:34a3827d0dec812bf2e6ff30",
+    "lead:452daac392b1075a7e343224",
+    "lead:596edf03f41f24b18998db87",
+    "lead:717561ca3d31a12a1d0f6849",
+    "lead:748e9f4feef189c68ce3b3ba",
+    "lead:91d6fda6d281e9f36a131d31",
+    "lead:9332ee34529caea727b35d28",
+    "lead:9c9add9b830ad70f41472f8f",
+    "lead:b3fa62f9189edab7cdfaa201"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:1b03174d5defe1f1c37f1d02",
-    "lead:1b4adb1d1f4d7b64a337f886",
-    "lead:1b7c7e9e115ff2d492d1b734",
-    "lead:1bc6c0e8de7da5e93847b903",
-    "lead:1c350e837b9cf0e22798dfa3",
-    "lead:1d3cda47f28d6596764f4b9f"
+    "lead:aeaacc750bbd540ca9e4c0e0",
+    "lead:bae8e35315b6ac2435334525",
+    "lead:bcd855190063c00f1fe23f89",
+    "lead:beef48cec364c76dc224c934",
+    "lead:c329d01d54c138f5de769b91",
+    "lead:c491527d1f24b82712b39e87"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124795

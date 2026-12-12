@@ -1,0 +1,82 @@
+{
+  "run_id": "20261213-0450-due-205449325",
+  "input_file": "20261213-0450-due-205449325.json",
+  "input_hash": "ae5da63768c7ab4d26c557e33f16d29a141c36ac0dac8fc3b0d5ee896ce4d751",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-12T20:54:49.325Z",
+  "processed_at": "2026-12-12T20:55:05+00:00",
+  "coverage_notes": "实查三项到期旧暂缓；一项替代可靠来源解决并批准，两项仍有具体来源/统计/事件归属差异；苏丹独立旧日期分项补录，不重复计数。没有把未读其他到期项标为审核结果。",
+  "decisions": [
+    {
+      "lead_id": "lead:e6d7dc23431aac5c66668a16",
+      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+      "reason": "重新打开UN News原文失败。WFP 11月30日原文已读，其700000人与12月7日简报635000人口径并不相同；苏丹分项已由12月8日AA原文单独补录，加沙雨灾已有原事件，仍不合并三地；也门12月7日统计需具体来源。",
+      "retry_at": "2026-12-13T00:54:49.325Z",
+      "sources": [
+        {
+          "url": "https://news.un.org/en/story/2026/12/1168951"
+        },
+        {
+          "url": "https://www.wfp.org/news/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/drone-strikes-kill-wound-dozens-of-civilians-in-sudans-west-kordofan-un-says/4151745"
+        }
+      ],
+      "candidate_ids": [
+        "lead:e6d7dc23431aac5c66668a16",
+        "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
+      ],
+      "lead_versions": [
+        "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:b855dcc718e52a896597a609",
+      "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+      "reason": "UN具体原文及UN转载页仍无法打开；已实际核读12月1日路透社原文，明确船从塞内加尔Bargny出发，而待核UN标题简报指从毛里塔尼亚出发。可能不是同一船，不能合并。",
+      "retry_at": "2026-12-13T00:54:49.325Z",
+      "sources": [
+        {
+          "url": "https://www.un.org/en/new-west-africa-sea-tragedy-believed-leave-more-100-dead"
+        },
+        {
+          "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/"
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
+        },
+        {
+          "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/"
+        },
+        {
+          "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
+        }
+      ],
+      "candidate_ids": [
+        "lead:b855dcc718e52a896597a609",
+        "12b63197311348b1063d6366e82c72d649619b4ebb6385372178a04061655ed1"
+      ],
+      "lead_versions": [
+        "dfa15f34ff2f116c514117046da445f36db051c0e6e14cb8e025da921b9bd638"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261210-gaza-beit-lahiya-child-medical-report",
+      "title": "阿纳多卢通讯社：加沙北部医疗人员报告一名儿童在停火期间遇害",
+      "decision": "approved",
+      "reason": "补核到期的停火期间平民保护个案，不作战果认定。",
+      "approval_file": "editorial-850af6fb8df76d1b92ed55ef.json"
+    },
+    {
+      "lead_id": "20261208-sudan-ocha-displacement-funding-update",
+      "title": "阿纳多卢通讯社：联合国警告苏丹平民安全与人道资金缺口",
+      "decision": "approved",
+      "reason": "补录苏丹具体人道数据及资金缺口，区别于全球2027年募资计划。",
+      "approval_file": "editorial-61f99ef47c9567f90fda8728.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

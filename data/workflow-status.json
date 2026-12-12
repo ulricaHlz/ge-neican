@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T20:52:06+00:00",
+  "generated_at": "2026-12-12T20:55:09+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 65,
-      "pending": 7776,
-      "processed": 297,
+      "held": 67,
+      "pending": 7775,
+      "processed": 298,
       "recheck_due": 48,
-      "retry_due": 37,
-      "update_candidate": 26
+      "retry_due": 34,
+      "update_candidate": 27
     },
-    "generated_at": "2026-12-12T20:52:06+00:00",
+    "generated_at": "2026-12-12T20:55:09+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 103,
-      "due": 79,
-      "closed": 99
+      "open": 102,
+      "due": 84,
+      "closed": 100
     },
     "due_items": [
       {
@@ -109,59 +109,6 @@
           "84fa91d57128caadf8927ffa88e9761ca4ff2495d6b37bdb6adbcf8bbe99e2e4"
         ],
         "audit_file": "data/editorial-runs/20261211-0050-rotation-10165312621.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:e6d7dc23431aac5c66668a16",
-        "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-        "reason": "实际打开Global Issues转载的12月7日UN News简报，联合国原链接不可访问，WFP具体原文日期为11月30日，不能证明12月7日新统计口径；转载域名尚未登记。保留三地不同事件，不合成一条。",
-        "last_reviewed_at": "2026-12-10T16:56:22.939Z",
-        "retry_at": "2026-12-10T20:56:22+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.wfp.org/news/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"
-          },
-          {
-            "url": "https://www.wfp.org/countries/yemen"
-          },
-          {
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
-          },
-          {
-            "url": "https://www.globalissues.org/news/2026/12/07/44788"
-          }
-        ],
-        "lead_versions": [
-          "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
-        ],
-        "candidate_ids": [
-          "lead:e6d7dc23431aac5c66668a16",
-          "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
-        ],
-        "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:19a0343eb288a771f81105db",
-        "title": "Muere un niño palestino de tres años tiroteado por el Ejército de Israel en el norte de Gaza",
-        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
-        "last_reviewed_at": "2026-12-10T22:55:18.869Z",
-        "retry_at": "2026-12-11T02:55:18+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.europapress.es/internacional/noticia-muere-nino-palestino-tres-anos-tiroteado-ejercito-israel-norte-gaza-20261210143220.html"
-          }
-        ],
-        "lead_versions": [
-          "3d3dd1c5ed8ca6a9c2e5f9541b60a97ec611b7c32786c214d18a3cd9dce4f42f"
-        ],
-        "candidate_ids": [
-          "lead:19a0343eb288a771f81105db",
-          "ca86c48c7f26e50977fe79ce9350731dfaa6d6966783a2314ddcbe2dd536c8c8"
-        ],
-        "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
@@ -253,34 +200,6 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
-        "lead_id": "lead:b855dcc718e52a896597a609",
-        "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-        "reason": "本轮再次打开首个具体原文URL，网页工具明确返回URL not accessible；联合国原文仍未读到，不能把不同沉船合并。",
-        "last_reviewed_at": "2026-12-10T23:03:41.920Z",
-        "retry_at": "2026-12-11T03:03:41+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
-          },
-          {
-            "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/"
-          },
-          {
-            "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
-          }
-        ],
-        "lead_versions": [
-          "dfa15f34ff2f116c514117046da445f36db051c0e6e14cb8e025da921b9bd638"
-        ],
-        "candidate_ids": [
-          "lead:b855dcc718e52a896597a609",
-          "12b63197311348b1063d6366e82c72d649619b4ebb6385372178a04061655ed1"
-        ],
-        "audit_file": "data/editorial-runs/20261211-0650-morning-e-230341920.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
         "lead_id": "lead:58659648390cbfaf737b3024",
         "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
         "reason": "核读12月8日AA伊朗海军触雷声明；已存在12月9日油轮火灾记录，船只身份均未公布，无法判断是否为同一船，暂不重复建档。",
@@ -301,49 +220,111 @@
         ],
         "audit_file": "data/editorial-runs/20261211-0450-increment-b-204901.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:636db416bca2b9076866f369",
+        "title": "Residents protest continued sale of illicit brew after death of 3",
+        "reason": "Kenya News Agency直开及搜索结果打开均失败；摘要涉及地方酒类抗议，无法核读具体正文。",
+        "last_reviewed_at": "2026-12-10T20:49:01.179Z",
+        "retry_at": "2026-12-11T04:49:01+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.kenyanews.go.ke/residents-protest-continued-sale-of-illicit-brew-after-death-of-3/"
+          }
+        ],
+        "lead_versions": [
+          "a0253f85835bd564cdc5aef67aa31cbf78bf6bd4923a8f39b32da8c8403e2c84"
+        ],
+        "candidate_ids": [
+          "lead:636db416bca2b9076866f369",
+          "a63c33669e3320baede7c8d9ed6ee79b5ba9608a0de185938b2e99f2c98453e7"
+        ],
+        "audit_file": "data/editorial-runs/20261211-0450-increment-b-204901.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:354209ce4898e54641cbdc57",
+        "title": "Press briefing - European Council meeting of 17-18 December 2026",
+        "reason": "欧洲理事会具体公告URL打开失败，未读正文，不能确认简报安排。",
+        "last_reviewed_at": "2026-12-11T08:46:27.907Z",
+        "retry_at": "2026-12-11T12:46:27+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/press-briefing-european-council-meeting-of-17-18-december-2026/"
+          }
+        ],
+        "lead_versions": [
+          "4bb1eda0d8a72a349b33f053bd51d55888d741d3ec95ffd58bc30e8cc722e757"
+        ],
+        "candidate_ids": [
+          "lead:354209ce4898e54641cbdc57",
+          "9399f36687605d297ae2cfc01ba33c484f7a4667ff5bb7dddec0d9be00b9e5ba"
+        ],
+        "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:3569b816824a8558743e2499",
+        "title": "\"Nunca les dije que mamá había fallecido\": habla por primera vez la niña colombiana que sobrevivió 40 días en la selva junto a sus tres hermanos menores",
+        "reason": "BBC Mundo具体链接打开失败，未读正文，不能判定采访新增事实及价值。",
+        "last_reviewed_at": "2026-12-11T08:46:27.907Z",
+        "retry_at": "2026-12-11T12:46:27+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "lead_versions": [
+          "784ab27972aab8df35287cd77a8bfc62aa5c795a528c8a694389f9c10f8a1804"
+        ],
+        "candidate_ids": [
+          "lead:3569b816824a8558743e2499",
+          "6c45b4efffbeafc7b82c79d1cc15b612fccaac189c5aa3277b49363a5cd37a45"
+        ],
+        "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 67
+    "remaining_due": 72
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0450-increment-c-205144871.json",
-    "reviewed_at": "2026-12-12T20:51:44.871Z",
+    "audit_file": "data/editorial-runs/20261213-0450-due-205449325.json",
+    "reviewed_at": "2026-12-12T20:54:49.325Z",
     "stored_event_ids": [
-      "20261211-gaza-medical-reports-displaced-shelters",
-      "20261211-six-country-immigration-data-vulnerability"
+      "20261208-sudan-ocha-displacement-funding-update",
+      "20261210-gaza-beit-lahiya-child-medical-report"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:f7e8e1e3064875ced4a2b348",
-        "reason": "UN News原URL返回not accessible，未获得顾问讲话正文。"
+        "lead_id": "lead:e6d7dc23431aac5c66668a16",
+        "reason": "重新打开UN News原文失败。WFP 11月30日原文已读，其700000人与12月7日简报635000人口径并不相同；苏丹分项已由12月8日AA原文单独补录，加沙雨灾已有原事件，仍不合并三地；也门12月7日统计需具体来源。"
       },
       {
-        "lead_id": "lead:f8831a0ae307c5298af7e8b5",
-        "reason": "实际核读Ynet首次内阁会议及安全内阁组成，存在实质新信息，但Ynet尚未登记来源；未完成身份准入及同类官方公告核验，不以未知来源绕过门禁。"
-      },
-      {
-        "lead_id": "lead:fbe9af43e9f28a0f452398a8",
-        "reason": "Al Jazeera具体URL不可访问，未取得实际访谈及其技术判断的限定条件。"
+        "lead_id": "lead:b855dcc718e52a896597a609",
+        "reason": "UN具体原文及UN转载页仍无法打开；已实际核读12月1日路透社原文，明确船从塞内加尔Bargny出发，而待核UN标题简报指从毛里塔尼亚出发。可能不是同一船，不能合并。"
       }
     ],
-    "rejected_count": 8
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-13",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 6,
         "older_backfills": 1,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "欧洲": {
         "new_publications": 2,
@@ -370,10 +351,10 @@
         "target_gap": 8
       },
       "非洲": {
-        "new_publications": 2,
+        "new_publications": 3,
         "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "older_backfills": 1,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -419,14 +400,15 @@
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261210-gaza-beit-lahiya-child-medical-report",
         "20261210-yemen-government-fighting-statement",
         "20261211-gaza-medical-reports-displaced-shelters",
         "20261211-yemen-saada-detention-center-claim",
         "20261212-yemen-aden-coastguard-headquarters-attack"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     }
   },
   "audio": {

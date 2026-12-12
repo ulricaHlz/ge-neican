@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T11:29:12+00:00",
+  "generated_at": "2026-12-12T12:55:06+00:00",
   "counts": {
-    "held": 58,
-    "pending": 7379,
-    "processed": 257,
-    "recheck_due": 53,
-    "retry_due": 26,
+    "held": 68,
+    "pending": 7373,
+    "processed": 265,
+    "recheck_due": 49,
+    "retry_due": 18,
     "update_candidate": 26
   },
   "items": [
     {
-      "lead_id": "lead:cd43b103bf527b0ee68a4b63",
-      "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+      "lead_id": "lead:1bc8128fcc5c2a6613bf52f8",
+      "title": "PM to take up cyber attack surge fight with AI bosses",
       "urls": [
-        "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
+        "https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,112 +22,395 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
+        "f6bece6e1a8c3232c86c495e703e1b106810aa4f05d8da9282849006eaeb0547"
       ],
       "observations": [
         {
-          "input_id": "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6",
-          "version": "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85",
-          "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+          "input_id": "924fc8b2ba4f3ce4db7e96feb2cdb69e4d6b6f7ecb93e021efcfdc0205cbeb80",
+          "version": "f6bece6e1a8c3232c86c495e703e1b106810aa4f05d8da9282849006eaeb0547",
+          "title": "PM to take up cyber attack surge fight with AI bosses",
           "needs_review": true,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
+        "924fc8b2ba4f3ce4db7e96feb2cdb69e4d6b6f7ecb93e021efcfdc0205cbeb80"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "重新核读LB.ua正文，原始出处为乌克兰国家警察社交媒体通报；LB.ua未登记，检索已登记媒体未获得具体可读的同一通报；责任和伤亡未独立核实。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-12T12:54:42.204000+00:00",
+      "related_event_ids": [
+        "20261211-au-cyber-ai-g20-talks"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
-      "lead_id": "lead:d5c0d6d00f77f36a19158f50",
-      "title": "03｜美国政府拨款危机进入国会表决阶段",
+      "lead_id": "lead:57d1908c9e4ea7fb27e47f16",
+      "title": "Attorney-general's department apologises for family law cyber attack",
       "urls": [
-        "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c"
+        "https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054"
       ],
-      "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
+      "reported_claim": "",
       "source_resolution": "url_available",
-      "reported_sources": [
-        "路透社、美国国会相关表态"
-      ],
-      "unresolved_citations": [
-        "turn796820news120",
-        "turn907659news48",
-        "turn907659news49"
-      ],
-      "source_resolution_inputs": [
-        {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
-          "reported_sources": [
-            "路透社、美国国会相关表态"
-          ],
-          "unresolved_citations": [
-            "turn796820news120",
-            "turn907659news48",
-            "turn907659news49"
-          ],
-          "source_urls": [],
-          "source_resolution": "required",
-          "status": "candidate_unverified"
-        }
-      ],
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
       "versions": [
-        "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
-        "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519"
+        "456ffd26beea189966817634f8214e2204f6679a859d0ccac49b8b1e2a2663a9"
       ],
       "observations": [
         {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "version": "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "needs_review": true,
-          "decision": "approved"
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "version": "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "input_id": "6215886064ba3b7774452962ed8e6a78e426f57feea85d88d9e48e7463fa1aad",
+          "version": "456ffd26beea189966817634f8214e2204f6679a859d0ccac49b8b1e2a2663a9",
+          "title": "Attorney-general's department apologises for family law cyber attack",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c"
+        "6215886064ba3b7774452962ed8e6a78e426f57feea85d88d9e48e7463fa1aad"
       ],
       "channels": [
-        "chat"
+        "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "retry_at": "2026-12-12T12:54:42.204000+00:00",
       "related_event_ids": [
-        "20261205-us-budget-deadline"
+        "20261211-au-family-law-register-breach"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:64b1ebc7ca0aa3690f94f323",
+      "title": "Guterres: International humanitarian law under serious attack worldwide",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168944"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8ca58c8d05b1b41cd3bae851e5647540511fb0a0ab0848ca447446f5275549e0"
+      ],
+      "observations": [
+        {
+          "input_id": "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1",
+          "version": "8ca58c8d05b1b41cd3bae851e5647540511fb0a0ab0848ca447446f5275549e0",
+          "title": "Guterres: International humanitarian law under serious attack worldwide",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:85ffa3c7b1957f6158240339",
+      "title": "Didmus Barasa’s brother shot in night attack in Kimilili",
+      "urls": [
+        "https://www.kenyanews.go.ke/didmus-barasas-brother-shot-in-night-attack-in-kimilili/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2ae3d2e292dc00d62f7ead91acd72a3ab8e0d2415e42abd14b7e67a03468d484"
+      ],
+      "observations": [
+        {
+          "input_id": "81101731a5669783f22f73e2dcddfe420a2f83d8af4a525bde782a1b9d2efbd4",
+          "version": "2ae3d2e292dc00d62f7ead91acd72a3ab8e0d2415e42abd14b7e67a03468d484",
+          "title": "Didmus Barasa’s brother shot in night attack in Kimilili",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "81101731a5669783f22f73e2dcddfe420a2f83d8af4a525bde782a1b9d2efbd4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T17:24:59+00:00"
+    },
+    {
+      "lead_id": "lead:8e1a6cfce7ccec4eff66da48",
+      "title": "Russians Attack Zaporizhzhia, Leaving People Injured",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/07/53388_russians_attack_zaporizhzhia.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "aa1790d87b959c83e821e6ece684f63bda41dad504f3aac50b1b23f544770a7d"
+      ],
+      "observations": [
+        {
+          "input_id": "520a93c2a9c2be4e305d3f00d9593c3c6eefb3767811b7c95ae6c39593837710",
+          "version": "aa1790d87b959c83e821e6ece684f63bda41dad504f3aac50b1b23f544770a7d",
+          "title": "Russians Attack Zaporizhzhia, Leaving People Injured",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "520a93c2a9c2be4e305d3f00d9593c3c6eefb3767811b7c95ae6c39593837710"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
+    },
+    {
+      "lead_id": "lead:9344d6f8afefbdd8fa96f933",
+      "title": "Perth Bears announce sanction for Mal Meninga",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-08/perth-bears-mal-meninga-coach-drink-driving/107475584"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cb1a02522df1489982198dcc8d91b1c96141b302bac398a2be6ab4634f6ad914"
+      ],
+      "observations": [
+        {
+          "input_id": "200ebd43d356616493a703b9cfb4e2c5607124e3f2b29a056b3a98a6e1cee57f",
+          "version": "cb1a02522df1489982198dcc8d91b1c96141b302bac398a2be6ab4634f6ad914",
+          "title": "Perth Bears announce sanction for Mal Meninga",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "200ebd43d356616493a703b9cfb4e2c5607124e3f2b29a056b3a98a6e1cee57f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T05:41:16+00:00"
+    },
+    {
+      "lead_id": "lead:b34601217f70ee9260dd39c4",
+      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+      "urls": [
+        "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855"
+      ],
+      "observations": [
+        {
+          "input_id": "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae",
+          "version": "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855",
+          "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T21:47:22+00:00"
+    },
+    {
+      "lead_id": "lead:c9c5f08e6bf97d5be0034ce1",
+      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
+      "urls": [
+        "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cfb45e1da0759370d402b8286004f2020d2c7ffcc5d547bc8ed8146911be9f7d"
+      ],
+      "observations": [
+        {
+          "input_id": "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069",
+          "version": "cfb45e1da0759370d402b8286004f2020d2c7ffcc5d547bc8ed8146911be9f7d",
+          "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T17:24:59+00:00"
+    },
+    {
+      "lead_id": "lead:daa8d9b15c969057e018fb34",
+      "title": "Woolworths shuts down website and rewards program after cyber attack",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7aefbe5b39003790971514da4a510954dc77768f0081ddfbbed710fcae4512bf"
+      ],
+      "observations": [
+        {
+          "input_id": "2fd3f035821766afb8196868c5e629099a044ea57d67f56e2aeb9c72975ce556",
+          "version": "7aefbe5b39003790971514da4a510954dc77768f0081ddfbbed710fcae4512bf",
+          "title": "Woolworths shuts down website and rewards program after cyber attack",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2fd3f035821766afb8196868c5e629099a044ea57d67f56e2aeb9c72975ce556"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T04:35:35+00:00"
+    },
+    {
+      "lead_id": "lead:e357792d4420a6230be02d97",
+      "title": "ESSPASS: Council backs digital social security documents to facilitate free movement in the EU",
+      "urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/esspass-council-backs-digital-social-security-documents-to-facilitate-free-movement-in-the-eu/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "415a1ea3b84ec67cbf7b70a2539b1fc23b5791df3607557f2921271c0c93e5d7"
+      ],
+      "observations": [
+        {
+          "input_id": "813c10ef5df2d35dab85661489287c94bce4da45fe6770f824f1de6844b7af3e",
+          "version": "415a1ea3b84ec67cbf7b70a2539b1fc23b5791df3607557f2921271c0c93e5d7",
+          "title": "ESSPASS: Council backs digital social security documents to facilitate free movement in the EU",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "813c10ef5df2d35dab85661489287c94bce4da45fe6770f824f1de6844b7af3e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261207-eu-esspass-council-position"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T03:50:29+00:00",
-      "first_seen_at": "2026-12-09T02:20:44+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:3a895e1c149f946e029c86bf",
-      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "lead_id": "lead:fed431c36b8e64dc91cee4c3",
+      "title": "Military deploys three aircraft to evacuate residents from Wamena",
       "urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        "https://en.antaranews.com/news/447683/military-deploys-three-aircraft-to-evacuate-residents-from-wamena"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -135,38 +418,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d"
+        "ccbdac49bd15269d28e3df1e9d9fd98bc08d1b12dbb873c8c27397e394f76b69"
       ],
       "observations": [
         {
-          "input_id": "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823",
-          "version": "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d",
-          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "input_id": "09fcda5fd9ae5e7720c1a0dde24fce8d358d2ff4ce4b28e620f6d44ed1aa6f0b",
+          "version": "ccbdac49bd15269d28e3df1e9d9fd98bc08d1b12dbb873c8c27397e394f76b69",
+          "title": "Military deploys three aircraft to evacuate residents from Wamena",
           "needs_review": true,
-          "decision": "held"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823"
+        "09fcda5fd9ae5e7720c1a0dde24fce8d358d2ff4ce4b28e620f6d44ed1aa6f0b"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "去除RSS参数后重新打开半岛电视台12月9日滚动页，正文抽取只得到已关闭页面及末条文化新闻，未能读取候选具体军事条目，不能据标题追加。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:84516bd38323924953a56c64",
-      "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
+      "lead_id": "lead:00bcbfcbfc2753e54c6c37ec",
+      "title": "Trump demands ‘retribution’ over fatal subway attack",
       "urls": [
-        "https://en.lb.ua/news/2026/12/08/53492_russians_attack_kyivchop_highway.html"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -174,38 +457,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed"
+        "b6a5ffb06827a4441334458ed5499d146c26c7cded310ac2eb52e28ae9143e1f"
       ],
       "observations": [
         {
-          "input_id": "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861",
-          "version": "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed",
-          "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
+          "input_id": "46fef6d4a3e10246659dd8300667e7312b1a3319db1ce4a2bdf6ff0e23ca4e33",
+          "version": "b6a5ffb06827a4441334458ed5499d146c26c7cded310ac2eb52e28ae9143e1f",
+          "title": "Trump demands ‘retribution’ over fatal subway attack",
           "needs_review": true,
-          "decision": "held"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861"
+        "46fef6d4a3e10246659dd8300667e7312b1a3319db1ce4a2bdf6ff0e23ca4e33"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "实际打开LB.ua具体正文，属地方军事部门通报；该域名尚无可靠媒体登记，另查Ukrinform具体网页未成功获取正文；未完成来源适格性核验。",
-      "retry_at": "2026-12-12T04:55:42.133000+00:00",
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
+      "latest_observed_at": "2026-12-08T07:06:59+00:00",
+      "first_seen_at": "2026-12-08T07:06:59+00:00"
     },
     {
-      "lead_id": "lead:fa7d4bab13b1e7631e30767d",
-      "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
+      "lead_id": "lead:502147c17ef377e9646becc4",
+      "title": "Bijdrage van € 350 miljoen voor Oekraïne",
       "urls": [
-        "https://www.rnz.co.nz/life/wellbeing/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-study-finds"
+        "https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekraïne"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -213,79 +496,118 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "715f7eab353349facb9cc6b3518b68140264f5cfd5cced0be14bcad7e7342fef"
+        "b49b0d8a3a0945fc64b74d2e0e8a97a0f9b9c376fd6d7325de54764b2910244f"
       ],
       "observations": [
         {
-          "input_id": "aa8a27f70bb644396ff340dbe94d2c3a66bfb3ba4e80c1ce42acedc53616d1ce",
-          "version": "715f7eab353349facb9cc6b3518b68140264f5cfd5cced0be14bcad7e7342fef",
-          "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "aa8a27f70bb644396ff340dbe94d2c3a66bfb3ba4e80c1ce42acedc53616d1ce"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "RNZ具体报道打开失败，未取得原研究及样本设计正文，无法核定30年预测的限定条件。",
-      "retry_at": "2026-12-12T04:55:42.133000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
-      "lead_id": "lead:f1b1c52e6008b5de06efb4e5",
-      "title": "Türkiye condemns attack on Qatari LNG tanker",
-      "urls": [
-        "https://www.aa.com.tr/en/turkiye/turkiye-condemns-attack-on-qatari-lng-tanker/4152505"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e74628bea934d004835fdcafd9ffd7a99ad65ab322e98aeea575ef95dc37d63f"
-      ],
-      "observations": [
-        {
-          "input_id": "53b6a5c6d0becff7876000ab5e5d2558dc9bc2e43dbc1e481184327626d018cc",
-          "version": "e74628bea934d004835fdcafd9ffd7a99ad65ab322e98aeea575ef95dc37d63f",
-          "title": "Türkiye condemns attack on Qatari LNG tanker",
+          "input_id": "dbbef3d98cc4f63416c4dbd94dc6ef4dc00dcc5c21997cc8b522773cb5e06396",
+          "version": "b49b0d8a3a0945fc64b74d2e0e8a97a0f9b9c376fd6d7325de54764b2910244f",
+          "title": "Bijdrage van € 350 miljoen voor Oekraïne",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "53b6a5c6d0becff7876000ab5e5d2558dc9bc2e43dbc1e481184327626d018cc"
+        "dbbef3d98cc4f63416c4dbd94dc6ef4dc00dcc5c21997cc8b522773cb5e06396"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T04:55:42.133000+00:00",
+      "retry_at": "2026-12-09T07:02:26+00:00",
       "related_event_ids": [
-        "20261208-qatar-umm-salal-condemnation"
+        "20261207-netherlands-purl-ukraine-aid"
       ],
       "verification": "pending",
       "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T07:06:59+00:00",
+      "first_seen_at": "2026-12-08T07:06:59+00:00"
+    },
+    {
+      "lead_id": "lead:6a6d912015c272bb8306be51",
+      "title": "'We are in Shock': British Jews react to fatal terror attack - and fume at the 'lax response' of the UK",
+      "urls": [
+        "https://www.ynetnews.com/article/bkyzzo1g2"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0231a5602ff7e10d50b7fb3ef92da914ce73fc531c93ec83de99671a834dae0b"
+      ],
+      "observations": [
+        {
+          "input_id": "5cdd69d0b6bc084ae66b8364824fd496342e808bd39f8a39cb5c51257d9ae79b",
+          "version": "0231a5602ff7e10d50b7fb3ef92da914ce73fc531c93ec83de99671a834dae0b",
+          "title": "'We are in Shock': British Jews react to fatal terror attack - and fume at the 'lax response' of the UK",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "5cdd69d0b6bc084ae66b8364824fd496342e808bd39f8a39cb5c51257d9ae79b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:06:59+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
+    },
+    {
+      "lead_id": "lead:c161924675bf6ff8ef55d6fd",
+      "title": "Israeli man, 61, found dead in Buenos Aires hotel",
+      "urls": [
+        "https://www.ynetnews.com/article/sjqzp2heql"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7ff1c95fe24e99d30539e49f97568e20a651fa17ed088b0acf6d1f2948a202cb"
+      ],
+      "observations": [
+        {
+          "input_id": "92fac0fdb9d3e62612d0ab1770c2dd8463048ee4347d5f0ba6e242096d27d615",
+          "version": "7ff1c95fe24e99d30539e49f97568e20a651fa17ed088b0acf6d1f2948a202cb",
+          "title": "Israeli man, 61, found dead in Buenos Aires hotel",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "92fac0fdb9d3e62612d0ab1770c2dd8463048ee4347d5f0ba6e242096d27d615"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T23:28:36+00:00",
       "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
     {
-      "lead_id": "lead:89ea9a120e8642c0ad571d1c",
-      "title": "Pakistan expects world support in fight against terrorism, PM tells federal cabinet after Reko Diq attack",
+      "lead_id": "lead:c1ce2f7408fa10bd1bc5c2e1",
+      "title": "Cuba warns airspace violation will not go unpunished, urges US to prevent further incursions",
       "urls": [
-        "https://www.dawn.com/news/2049859/pakistan-expects-world-support-in-fight-against-terrorism-pm-tells-federal-cabinet-after-reko-diq-attack"
+        "https://www.aa.com.tr/en/americas/cuba-warns-airspace-violation-will-not-go-unpunished-urges-us-to-prevent-further-incursions/4152436"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -293,339 +615,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "15a40e30423c97085f1ceae5efe05d6d9aea0c24be299f3c4825d719e738a834"
+        "76a1310deda4f888d9e5b77467d6895cd455c0472176f89c0bdcc2dc140d115e"
       ],
       "observations": [
         {
-          "input_id": "58483742beeaf50485d996c56e4c9e609e0b4cc57c6ccdeb315a7733a5667732",
-          "version": "15a40e30423c97085f1ceae5efe05d6d9aea0c24be299f3c4825d719e738a834",
-          "title": "Pakistan expects world support in fight against terrorism, PM tells federal cabinet after Reko Diq attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "58483742beeaf50485d996c56e4c9e609e0b4cc57c6ccdeb315a7733a5667732"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际核读Dawn 12月8日内阁发言，部分归责说法与其他来源存在差异，巴澳通话另以登记AA来源审核更新；其余新增主张待核。",
-      "retry_at": "2026-12-12T08:48:22.144000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
-      "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
-      "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
-      "urls": [
-        "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
-      ],
-      "observations": [
-        {
-          "input_id": "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69",
-          "version": "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1",
-          "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "重新核读Punch 12月8日正文，找到Voice of Nigeria及Guardian同日军方通报，均源自同一发言人；这些域名未在现有证据政策登记，本轮没有完成身份登记；仅军方说法，不确认战果。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T11:08:51+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:155f2ba6005651cdf7ceb808",
-      "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
-      "urls": [
-        "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3d03971c156d38a72ee3740d2f93412694c2b909911d7feae1ac51bffbbde94a"
-      ],
-      "observations": [
-        {
-          "input_id": "b79a869d62508309737df3df8f2f4b232a9b1c57cd57a3edea835c0dfeb35116",
-          "version": "3d03971c156d38a72ee3740d2f93412694c2b909911d7feae1ac51bffbbde94a",
-          "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b79a869d62508309737df3df8f2f4b232a9b1c57cd57a3edea835c0dfeb35116"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际核读Dawn 12月8日跨境行动报道，原事件已存在，尚需对照原事件确切ID及逐项数字；不重复新建。",
-      "retry_at": "2026-12-12T08:48:22.144000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:5a5f313064e986f1f0ab7097",
-      "title": "Pakistan says more than three dozen 'terrorists' killed after Barrick mine attack",
-      "urls": [
-        "https://www.thedailystar.net/news/world/news/pakistan-says-more-three-dozen-terrorists-killed-after-barrick-mine-attack-4355686"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4b8bd37d360624ab25d90c42d767cc966c53765c3d8868988f0b16387e2541de"
-      ],
-      "observations": [
-        {
-          "input_id": "e2dd52771bade0df8fddb642c2fdc33f383caeda7a7f5394ba96ee7f17c5b739",
-          "version": "4b8bd37d360624ab25d90c42d767cc966c53765c3d8868988f0b16387e2541de",
-          "title": "Pakistan says more than three dozen 'terrorists' killed after Barrick mine attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e2dd52771bade0df8fddb642c2fdc33f383caeda7a7f5394ba96ee7f17c5b739"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star原始网页打开失败；无法确认是否包含既有巴阿跨境行动之外的增量。",
-      "retry_at": "2026-12-12T08:48:22.144000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:9c2745f9951bc6d2c4a67fe2",
-      "title": "Boko Haram attack kills 7, abducts 6 in northeastern Nigeria",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "546e02de74da44f6f53083acad01afc367f71461324fb21bc0c057b69a6928e0"
-      ],
-      "observations": [
-        {
-          "input_id": "59ea9ca640f45fb22e18ccd64e927f34477e6fdf7149868de2b8275792cb69d2",
-          "version": "546e02de74da44f6f53083acad01afc367f71461324fb21bc0c057b69a6928e0",
-          "title": "Boko Haram attack kills 7, abducts 6 in northeastern Nigeria",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "59ea9ca640f45fb22e18ccd64e927f34477e6fdf7149868de2b8275792cb69d2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T08:50:04.388000+00:00",
-      "related_event_ids": [
-        "20261207-nigeria-adamawa-security-response"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T10:49:26+00:00",
-      "first_seen_at": "2026-12-08T10:49:26+00:00"
-    },
-    {
-      "lead_id": "lead:0c36bf3b1b6874db7cd55cd6",
-      "title": "Pakistani premier offers condolences to Australia's Albanese over citizen's death in attack on mining site",
-      "urls": [
-        "https://www.aa.com.tr/en/asia-pacific/pakistani-premier-offers-condolences-to-australias-albanese-over-citizens-death-in-attack-on-mining-site/4151415"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f560297add128197e7a3549341942f401b56d061ab2b805516841cac77bd73ce"
-      ],
-      "observations": [
-        {
-          "input_id": "b669a730fd11f8df65c37f5c1e158fd05723bb9bc480938002c3ec2dc0850172",
-          "version": "f560297add128197e7a3549341942f401b56d061ab2b805516841cac77bd73ce",
-          "title": "Pakistani premier offers condolences to Australia's Albanese over citizen's death in attack on mining site",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "b669a730fd11f8df65c37f5c1e158fd05723bb9bc480938002c3ec2dc0850172"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T08:48:22.144000+00:00",
-      "related_event_ids": [
-        "20261205-reko-diq"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:3459c0ca0bc77aa0b7123d9a",
-      "title": "Var Energi Buys ConocoPhillips' Norwegian Offshore Business",
-      "urls": [
-        "https://news.maritime-executive.com/article/var-energi-buys-conocophillips-norwegian-offshore-business"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "87801d3553f147c0b7d8cb94bd27a1973e551c19f51ed9d416c53481dc30dfd2"
-      ],
-      "observations": [
-        {
-          "input_id": "39beca67ffe5a70a6baddeb637a7bf5efb94066a80f3d224cf66acdc1b4d99bc",
-          "version": "87801d3553f147c0b7d8cb94bd27a1973e551c19f51ed9d416c53481dc30dfd2",
-          "title": "Var Energi Buys ConocoPhillips' Norwegian Offshore Business",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "39beca67ffe5a70a6baddeb637a7bf5efb94066a80f3d224cf66acdc1b4d99bc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T04:55:42.133000+00:00",
-      "related_event_ids": [
-        "20261123-var-energi-conocophillips-norway-acquisition"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:35ea00583e2dc67a868ed0ae",
-      "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-      "urls": [
-        "https://news.maritime-executive.com/article/us-court-rules-deep-sea-mining-approvals-violated-endangered-species-act"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a"
-      ],
-      "observations": [
-        {
-          "input_id": "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c",
-          "version": "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a",
-          "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [
-        "20261125-us-pacific-deepsea-mining-court"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:198a8ff45129ef6c41ff2509",
-      "title": "‘Hasina's Bangladesh died a long time ago’",
-      "urls": [
-        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/hasinas-bangladesh-died-long-time-ago-4355026"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4da6bc67eca200e62bc8b13420ac519dd3eeca74dcd2cf43f02a41c4732bee70"
-      ],
-      "observations": [
-        {
-          "input_id": "ea5e95b67476a4da5440cc0b05d0d9a24b04c596ccfa39851e208a50fc593237",
-          "version": "4da6bc67eca200e62bc8b13420ac519dd3eeca74dcd2cf43f02a41c4732bee70",
-          "title": "‘Hasina's Bangladesh died a long time ago’",
+          "input_id": "85a1806f0f5f6e5dd39565a3eaadc566d170eb5e3d3093a3623965c57346353b",
+          "version": "76a1310deda4f888d9e5b77467d6895cd455c0472176f89c0bdcc2dc140d115e",
+          "title": "Cuba warns airspace violation will not go unpunished, urges US to prevent further incursions",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ea5e95b67476a4da5440cc0b05d0d9a24b04c596ccfa39851e208a50fc593237"
+        "85a1806f0f5f6e5dd39565a3eaadc566d170eb5e3d3093a3623965c57346353b"
       ],
       "channels": [
         "discovery"
@@ -637,14 +639,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T17:24:59+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
+      "latest_observed_at": "2026-12-08T23:28:36+00:00",
+      "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
     {
-      "lead_id": "lead:19bca03d5b8ba843dbf03676",
-      "title": "Edit Published Article",
+      "lead_id": "lead:c37034018e2336090e78a0de",
+      "title": "Saudi investors explore Manchester United takeover worth up to $10B: Report",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-bono-regional-airport-at-nsuatre.html?task=article.edit&a_id=255110&return=aHR0cHM6Ly93d3cuZ3JhcGhpYy5jb20uZ2gvbmV3cy5odG1s"
+        "https://www.aa.com.tr/en/sports/saudi-investors-explore-manchester-united-takeover-worth-up-to-10b-report/4152509"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +654,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f10c7522e455674207c14897766dc6fcd271f54c4e78d705d2dc340b6a47211f"
+        "6aebe4d8b581e56f3890d394ab2bc6d5c1c831e8e2b84a26738ff4d7f4dcbbbc"
       ],
       "observations": [
         {
-          "input_id": "22f81a6bde492b2c10258b4932ab0cb0d6d95cfa033957dbd4bcf0d9d95bfd50",
-          "version": "f10c7522e455674207c14897766dc6fcd271f54c4e78d705d2dc340b6a47211f",
-          "title": "Edit Published Article",
+          "input_id": "3517c6969b6892ea96c4c0a5853a6a9123cba43c44e0a612f2de720562329080",
+          "version": "6aebe4d8b581e56f3890d394ab2bc6d5c1c831e8e2b84a26738ff4d7f4dcbbbc",
+          "title": "Saudi investors explore Manchester United takeover worth up to $10B: Report",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "22f81a6bde492b2c10258b4932ab0cb0d6d95cfa033957dbd4bcf0d9d95bfd50"
+        "3517c6969b6892ea96c4c0a5853a6a9123cba43c44e0a612f2de720562329080"
       ],
       "channels": [
         "discovery"
@@ -676,14 +678,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T17:24:59+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
+      "latest_observed_at": "2026-12-08T23:28:36+00:00",
+      "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
     {
-      "lead_id": "lead:1aa71dcfcb069eca752925c7",
-      "title": "Mueren cerca de diez civiles en RDC en un nuevo ataque achacado a un grupo vinculado a Estado Islámico",
+      "lead_id": "lead:c3d8d692396704dabad6e73d",
+      "title": "Hezbollah calls for nationwide shutdown, protests in Lebanon",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-mueren-cerca-diez-civiles-rdc-nuevo-ataque-achacado-grupo-vinculado-estado-islamico-20261207142101.html"
+        "https://www.aa.com.tr/en/middle-east/hezbollah-calls-for-nationwide-shutdown-protests-in-lebanon/4152414"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +693,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9028d052076f0756c206effaf82321060a565f745a14905d933c837a4af05c78"
+        "dfe78edd441ec0c1aaa00e6ca7d3bfb2ed9357220646c64a58ced4689000024e"
       ],
       "observations": [
         {
-          "input_id": "7e6e65d17aac012e29ff9734ac4392c4d2e75805300b693e9f4e154a5bd3add2",
-          "version": "9028d052076f0756c206effaf82321060a565f745a14905d933c837a4af05c78",
-          "title": "Mueren cerca de diez civiles en RDC en un nuevo ataque achacado a un grupo vinculado a Estado Islámico",
+          "input_id": "71f2fad12bc3fdd71b571d2f490d39477ace0b72cbc218c18cac45cdcc171458",
+          "version": "dfe78edd441ec0c1aaa00e6ca7d3bfb2ed9357220646c64a58ced4689000024e",
+          "title": "Hezbollah calls for nationwide shutdown, protests in Lebanon",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7e6e65d17aac012e29ff9734ac4392c4d2e75805300b693e9f4e154a5bd3add2"
+        "71f2fad12bc3fdd71b571d2f490d39477ace0b72cbc218c18cac45cdcc171458"
       ],
       "channels": [
         "discovery"
@@ -715,14 +717,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
+      "latest_observed_at": "2026-12-08T23:28:36+00:00",
+      "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
     {
-      "lead_id": "lead:1c8593164963972fb1611dae",
-      "title": "RI discusses 4 areas of cooperation with Australia, Papua New Guinea",
+      "lead_id": "lead:c3fb4e23537b44b53b011bcf",
+      "title": "Lebanese president refers Hezbollah explosives case to Judicial Council",
       "urls": [
-        "https://en.antaranews.com/news/448215/ri-discusses-4-areas-of-cooperation-with-australia-papua-new-guinea"
+        "https://aa.com.tr/en/middle-east/lebanese-president-refers-hezbollah-explosives-case-to-judicial-council/4151740"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +732,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "96e2d7a2ba0b4dfc9b4823b03dc6e17c55d892840ef5f735887436b064b4c065"
+        "5673688f60700bfe3561fe784ba9a6b4ab1dd0cd58d543c0529887e307619445"
       ],
       "observations": [
         {
-          "input_id": "8b5bb684583cad830fa93726095762589167b9087a4cbb4c78e09403a386b427",
-          "version": "96e2d7a2ba0b4dfc9b4823b03dc6e17c55d892840ef5f735887436b064b4c065",
-          "title": "RI discusses 4 areas of cooperation with Australia, Papua New Guinea",
+          "input_id": "4c4ba0bfe69ddd5582364c26cc01a85452c2ab8e8e67978397699a748372bff6",
+          "version": "5673688f60700bfe3561fe784ba9a6b4ab1dd0cd58d543c0529887e307619445",
+          "title": "Lebanese president refers Hezbollah explosives case to Judicial Council",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "8b5bb684583cad830fa93726095762589167b9087a4cbb4c78e09403a386b427"
+        "4c4ba0bfe69ddd5582364c26cc01a85452c2ab8e8e67978397699a748372bff6"
       ],
       "channels": [
         "discovery"
@@ -754,14 +756,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T17:24:59+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
+      "latest_observed_at": "2026-12-08T23:28:36+00:00",
+      "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
     {
-      "lead_id": "lead:1f63e864bf1d52ca59e7f92e",
-      "title": "Loyal workforce powers Julius Berger’s success – Lubasch",
+      "lead_id": "lead:d31bed96994cfa5cb5f50961",
+      "title": "Armed Guards on Bulker Exchange Gunfire with Pirates off Yemen",
       "urls": [
-        "https://nairametrics.com/2026/12/07/loyal-workforce-powers-julius-bergers-success-lubasch/"
+        "https://news.maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +771,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f84f9d9aa334646b7d1de3b490bc55faea8639f9f79a7f61cf270a67dd746895"
+        "46288234f6f17fa30fd18697848937f55ac8cfca337504e3f39fc958b5d1bb19"
       ],
       "observations": [
         {
-          "input_id": "46eeb6bba4c7237c71b31d379ebe3a7538f4235e13d16489fb6c2cb56972ef06",
-          "version": "f84f9d9aa334646b7d1de3b490bc55faea8639f9f79a7f61cf270a67dd746895",
-          "title": "Loyal workforce powers Julius Berger’s success – Lubasch",
+          "input_id": "8fbdc769bf5021763bb17c0a55539c72e0bd246208fef6e37c0eeda58dd7674d",
+          "version": "46288234f6f17fa30fd18697848937f55ac8cfca337504e3f39fc958b5d1bb19",
+          "title": "Armed Guards on Bulker Exchange Gunfire with Pirates off Yemen",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "46eeb6bba4c7237c71b31d379ebe3a7538f4235e13d16489fb6c2cb56972ef06"
+        "8fbdc769bf5021763bb17c0a55539c72e0bd246208fef6e37c0eeda58dd7674d"
       ],
       "channels": [
         "discovery"
@@ -793,75 +795,36 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
-    },
-    {
-      "lead_id": "lead:21e70a00d52e9de2928d438c",
-      "title": "Sachsen-Anhalt: Einigen sich CDU, SPD, Grüne und Linke noch?",
-      "urls": [
-        "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6ac9947b5ec7b7f1510e0cb90b07e98388fc201031f5fee606fc6002a9d6fb49"
-      ],
-      "observations": [
-        {
-          "input_id": "a8fdf2459165a518f69375c1a633ee654914dd5deb5e7e599f167737c55dbde6",
-          "version": "6ac9947b5ec7b7f1510e0cb90b07e98388fc201031f5fee606fc6002a9d6fb49",
-          "title": "Sachsen-Anhalt: Einigen sich CDU, SPD, Grüne und Linke noch?",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "a8fdf2459165a518f69375c1a633ee654914dd5deb5e7e599f167737c55dbde6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
+      "latest_observed_at": "2026-12-08T23:28:36+00:00",
+      "first_seen_at": "2026-12-08T23:28:36+00:00"
     }
   ],
-  "remaining_actionable": 7464,
+  "remaining_actionable": 7446,
   "priority_item_ids": [
-    "lead:cd43b103bf527b0ee68a4b63",
-    "lead:d5c0d6d00f77f36a19158f50",
-    "lead:3a895e1c149f946e029c86bf",
-    "lead:84516bd38323924953a56c64",
-    "lead:fa7d4bab13b1e7631e30767d",
-    "lead:f1b1c52e6008b5de06efb4e5",
-    "lead:89ea9a120e8642c0ad571d1c",
-    "lead:c4f8be7dfb9bc66e5a8a8eed",
-    "lead:155f2ba6005651cdf7ceb808",
-    "lead:5a5f313064e986f1f0ab7097",
-    "lead:9c2745f9951bc6d2c4a67fe2",
-    "lead:0c36bf3b1b6874db7cd55cd6",
-    "lead:3459c0ca0bc77aa0b7123d9a",
-    "lead:35ea00583e2dc67a868ed0ae"
+    "lead:1bc8128fcc5c2a6613bf52f8",
+    "lead:57d1908c9e4ea7fb27e47f16",
+    "lead:64b1ebc7ca0aa3690f94f323",
+    "lead:85ffa3c7b1957f6158240339",
+    "lead:8e1a6cfce7ccec4eff66da48",
+    "lead:9344d6f8afefbdd8fa96f933",
+    "lead:b34601217f70ee9260dd39c4",
+    "lead:c9c5f08e6bf97d5be0034ce1",
+    "lead:daa8d9b15c969057e018fb34",
+    "lead:e357792d4420a6230be02d97",
+    "lead:fed431c36b8e64dc91cee4c3",
+    "lead:00bcbfcbfc2753e54c6c37ec",
+    "lead:502147c17ef377e9646becc4",
+    "lead:6a6d912015c272bb8306be51"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:198a8ff45129ef6c41ff2509",
-    "lead:19bca03d5b8ba843dbf03676",
-    "lead:1aa71dcfcb069eca752925c7",
-    "lead:1c8593164963972fb1611dae",
-    "lead:1f63e864bf1d52ca59e7f92e",
-    "lead:21e70a00d52e9de2928d438c"
+    "lead:c161924675bf6ff8ef55d6fd",
+    "lead:c1ce2f7408fa10bd1bc5c2e1",
+    "lead:c37034018e2336090e78a0de",
+    "lead:c3d8d692396704dabad6e73d",
+    "lead:c3fb4e23537b44b53b011bcf",
+    "lead:d31bed96994cfa5cb5f50961"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124796
+  "rotation_cycle": 124797
 }

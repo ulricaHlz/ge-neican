@@ -23,7 +23,7 @@ def materialize_reviewed(repo):
                         git(repo,'rev-parse','HEAD')],cwd=repo,check=True)
 
 
-def publish_with_retry(repo,retry_root,materialize=materialize_reviewed,max_attempts=3):
+def publish_with_retry(repo,retry_root,materialize=materialize_reviewed,max_attempts=3,commit_message='Publish explicitly reviewed news records'):
     repo=repo.resolve();retry_root=retry_root.resolve()
     current=repo
     for attempt in range(max_attempts):
@@ -32,7 +32,7 @@ def publish_with_retry(repo,retry_root,materialize=materialize_reviewed,max_atte
         git(current,'add','--','data')
         if not git(current,'diff','--cached','--name-only'):
             return base
-        git(current,'commit','-m','Publish explicitly reviewed news records')
+        git(current,'commit','-m',commit_message)
         revision=git(current,'rev-parse','HEAD')
         try:
             git(current,'push','origin','HEAD:main')

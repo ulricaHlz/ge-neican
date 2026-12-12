@@ -5,7 +5,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'pipeline/source_health.py', 'pipeline/discovery_watchdog.py', 'registry/sources.json', 'registry/theater-watch.json', 'registry/audio-policy.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
+    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'pipeline/source_health.py', 'pipeline/discovery_watchdog.py', 'pipeline/queue_retry.py', 'registry/sources.json', 'registry/theater-watch.json', 'registry/audio-policy.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
   schedule:
     - cron: '25 0,4,8,12,16,20 * * *'
   workflow_dispatch:
@@ -79,46 +79,22 @@ jobs:
           run-id: ${{ github.event.workflow_run.id || inputs.discovery_run_id }}
           pattern: news-monitor-*
           path: discovery-input
-      - name: Retain discovery snapshots and generate bounded editorial queue
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          DISCOVERY_RUN_ID: ${{ inputs.discovery_run_id }}
+      - name: Validate queue processing
         run: |
           python -B -m unittest discover -s tests -p test_lead_queue.py
           python -B -m unittest discover -s tests -p test_source_resolution.py
           python -B -m unittest discover -s tests -p test_editorial_status.py
+          python -B -m unittest discover -s tests -p test_queue_retry.py
           git pull --ff-only origin main
-          if [ "$EVENT_NAME" = workflow_run ] || [ -n "$DISCOVERY_RUN_ID" ]; then
-            mkdir -p data/discovery data/discovery-health
-            found=0
-            for lane in urgent routine; do
-              if [ -s "discovery-input/news-monitor-$lane/candidates.json" ] && [ -s "discovery-input/news-monitor-$lane/health.json" ]; then
-                cp "discovery-input/news-monitor-$lane/candidates.json" "data/discovery/$lane.json"
-                cp "discovery-input/news-monitor-$lane/health.json" "data/discovery-health/$lane.json"
-                found=1
-              fi
-            done
-            test "$found" = 1
-          fi
-          python -B pipeline/source_health.py
-          python -B pipeline/lead_queue.py
-      - name: Persist queue without calling a model or publishing candidates
+      - name: Persist queue with bounded concurrent-publication recovery
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          DISCOVERY_RUN_ID: ${{ inputs.discovery_run_id }}
         run: |
-          git add -- data/lead-queue.json data/lead-queue-summary.json data/editorial-status.json data/editorial-status-summary.json data/workflow-status.json data/source-health.json
-          if [ -d data/discovery ]; then git add -- data/discovery; fi
-          if [ -d data/discovery-health ]; then git add -- data/discovery-health; fi
-          if ! git diff --cached --quiet; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Refresh unified unverified lead queue'
-            git pull --rebase origin main
-            git push origin HEAD:main
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ "$EVENT_NAME" = workflow_run ] || [ -n "$DISCOVERY_RUN_ID" ]; then
+            python -B pipeline/queue_retry.py --retry-root "$RUNNER_TEMP/queue-retries" --discovery-input discovery-input
+          else
+            python -B pipeline/queue_retry.py --retry-root "$RUNNER_TEMP/queue-retries"
           fi
-          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import json
-          q = json.load(open('data/lead-queue-summary.json'))
-          print('Queue states:', q['counts'])
-          print('Summary items:', len(q['items']), '; remaining:', q['remaining_actionable'])
-          print('Model calls: 0. Verified news: 0. Published news: 0.')
-          PY
-

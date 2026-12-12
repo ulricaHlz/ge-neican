@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T03:37:47+00:00",
+  "generated_at": "2026-12-12T04:45:17+00:00",
   "counts": {
     "held": 57,
-    "pending": 6692,
+    "pending": 6693,
     "processed": 226,
     "recheck_due": 48,
     "retry_due": 27,
@@ -7656,6 +7656,46 @@
       ],
       "candidate_ids": [
         "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:26"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 1,
+      "priority_reason": "chat_lead",
+      "latest_observed_at": null,
+      "first_seen_at": null
+    },
+    {
+      "lead_id": "lead:a5fe835d52b83c2d019f463f",
+      "title": "印尼国务秘书处公布苏莱曼宣誓就任副总统",
+      "urls": [
+        "https://setneg.go.id/baca/index/presiden_prabowo_hadiri_pelantikan_andi_amran_sulaiman_sebagai_wapres_sisa_masa_jabatan_2024_2029",
+        "https://www.antaranews.com/berita/5915087/gibran-hadiri-pelantikan-amran-sulaiman-sebagai-wakil-presiden"
+      ],
+      "reported_claim": "印尼国务秘书处载，12月11日（雅加达当地日期）印尼人民协商会议全会上宣读第5/MPR/2026号决议后，安迪·阿姆兰·苏莱曼宣誓并签署就职记录，任2024–2029届剩余任期；原文未给宣誓时刻。安塔拉另报道经协商一致选出，不据此给出票数。已公开条目正文提及就职，本线索补一手来源，不计新事件。",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5582cef0ae073d9cd66287382ca8d59ccb2072538e718ffb7542fd44eb8bd1e1"
+      ],
+      "observations": [
+        {
+          "input_id": "20261212-indonesia-oath-primary",
+          "version": "5582cef0ae073d9cd66287382ca8d59ccb2072538e718ffb7542fd44eb8bd1e1",
+          "title": "印尼国务秘书处公布苏莱曼宣誓就任副总统",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "20261212-indonesia-oath-primary"
       ],
       "channels": [
         "chat"

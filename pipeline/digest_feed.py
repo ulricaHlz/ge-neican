@@ -211,6 +211,8 @@ def topic_body(report, event):
     if event.get('current_status'):
         result.append('<p style="' + paragraph + '">当前状态：' + escape(str(event['current_status'])) + '</p>')
     result.append(paragraphs(event.get('facts') or ''))
+    if event.get('background'):
+        result.append('<h4>背景与此前进展</h4>' + paragraphs(event['background']))
     result.append(render_supplements(event))
     if event.get('timeline'):
         result.append('<div class="timeline" style="border-left:2px solid #888;margin:16px 0 16px 6px;padding-left:18px">')
@@ -273,13 +275,13 @@ def build_topic_feed(report, kind):
     return ET.tostring(root, encoding='utf-8', xml_declaration=True)
 
 
-def stage_subscriptions(data_root, destination):
+def stage_subscriptions(data_root, destination, rolling=None):
     reports = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((data_root / 'digests').glob('*.json'))]
     (destination / 'reports').mkdir(exist_ok=True)
     (destination / 'feeds').mkdir(exist_ok=True)
     links = []
     for (kind, name), days in zip(KINDS.items(), (7, 30, 365)):
-        report = json.loads((data_root / 'periods' / f'{days}.json').read_text(encoding='utf-8'))
+        report = rolling[days] if rolling is not None else json.loads((data_root / 'periods' / f'{days}.json').read_text(encoding='utf-8'))
         feed = build_topic_feed(report, kind)
         (destination / f'feed-{kind}.xml').write_bytes(feed)
         (destination / 'feeds' / f'{kind}.xml').write_bytes(isolate_feed(feed, f'feeds/{kind}.xml'))
@@ -287,6 +289,16 @@ def stage_subscriptions(data_root, destination):
             if event.get('display_level') not in {'C', 'exclude'}:
                 (destination / 'reports' / topic_filename(kind, event['event_id'])).write_text(
                     page(event['title'], topic_body(report, event)), encoding='utf-8')
+        aliases_path = data_root / 'period-topic-aliases.json'
+        aliases = json.loads(aliases_path.read_text(encoding='utf-8')) if aliases_path.exists() else {}
+        for old, canonical in aliases.get(kind, {}).items():
+            target = BASE + 'reports/' + topic_filename(kind, canonical)
+            redirect = page('专题已合并', '<p>此专题已并入同一议题，<a href="' +
+                            escape(target, quote=True) + '">查看持续更新的专题</a>。</p>')
+            redirect = redirect.replace('<meta charset="utf-8">',
+                '<meta charset="utf-8"><meta http-equiv="refresh" content="0;url=' +
+                escape(target, quote=True) + '">', 1)
+            (destination / 'reports' / topic_filename(kind, old)).write_text(redirect, encoding='utf-8')
         links.append(f'<li><a href="feed-{kind}.xml">{name}订阅链接</a></li>')
     for report in reports:
         (destination / 'reports' / (report['id'] + '.html')).write_text(render_report(report), encoding='utf-8')

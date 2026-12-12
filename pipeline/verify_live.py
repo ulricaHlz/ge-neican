@@ -28,7 +28,8 @@ def verify(stage, revision, fetch):
         raise ValueError('Live release does not match the deployed commit')
     checked = ['release.json']
     public_index = json.loads((stage / 'data/index.json').read_text(encoding='utf-8'))
-    for path in ['index.html', 'data/index.json', *[f'data/{day}.json' for day in public_index]]:
+    periods = [f'data/periods/{days}.json' for days in (7, 30, 365) if (stage / f'data/periods/{days}.json').exists()]
+    for path in ['index.html', 'data/index.json', *[f'data/{day}.json' for day in public_index], *periods]:
         if text_digest(fetch(path)) != text_digest((stage / path).read_bytes()):
             raise ValueError('Live public content differs: ' + path)
         checked.append(path)

@@ -29,7 +29,7 @@ class TheaterFilterTests(unittest.TestCase):
         selected = [n for n in items if n.get('event_id') in ids]
         self.assertEqual(len(selected), 3)
         self.assertEqual(matches(selected), [True] * 3)
-        weekly = json.loads((ROOT / 'data/periods/7.json').read_text(encoding='utf-8'))['items']
+        weekly = json.loads((ROOT / 'data/period-seeds/7.json').read_text(encoding='utf-8'))['items']
         topic = next(n for n in weekly if n['event_id'] == '20261203-riyadh-houthi-missile')
         self.assertEqual(matches([topic]), [True])
 

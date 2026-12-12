@@ -10,6 +10,7 @@ from pathlib import Path
 from rss_feed import build_feed, isolate_feed
 from digest_feed import stage_subscriptions, page
 from news_history import news_filename
+from rolling_periods import build_reports
 
 
 def alias_page(canonical):
@@ -28,20 +29,23 @@ def stage(root: Path, destination: Path, revision: str) -> int:
     ):
         raise ValueError("News index must contain a nonempty list of dates")
     reports = [Path(f"data/{day}.json") for day in dict.fromkeys(days)]
-    periods = [Path(f"data/periods/{days}.json") for days in (7, 30, 365)]
-    for report in [*reports, *periods]:
+    rolling = build_reports(root / "data")
+    for report in reports:
         payload = json.loads((root / report).read_text(encoding="utf-8"))
         if not isinstance(payload, dict) or not isinstance(payload.get("items"), list):
             raise ValueError(f"{report} must contain an items array")
 
-    for relative in [Path("index.html"), index, *reports, *periods]:
+    for relative in [Path("index.html"), index, *reports]:
         target = destination / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(root / relative, target)
+    (destination / "data/periods").mkdir(parents=True, exist_ok=True)
+    for days, report in rolling.items():
+        (destination / f"data/periods/{days}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     feed = build_feed(root / "data")
     (destination / "feed.xml").write_bytes(feed)
     (destination / "feed-mobile.xml").write_bytes(build_feed(root / "data", "feed-mobile.xml"))
-    stage_subscriptions(root / "data", destination)
+    stage_subscriptions(root / "data", destination, rolling)
     (destination / "news").mkdir(exist_ok=True)
     for item in ET.fromstring(feed).findall('channel/item'):
         filename = item.findtext('link', '').rsplit('/', 1)[-1]

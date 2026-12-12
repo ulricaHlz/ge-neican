@@ -11,6 +11,9 @@ class VerifyLiveTests(unittest.TestCase):
             stage = Path(directory)
             (stage / 'data').mkdir()
             (stage / 'feeds').mkdir()
+            (stage / 'data/periods').mkdir()
+            for days in (7, 30, 365):
+                (stage / f'data/periods/{days}.json').write_text('{"to":"2026-12-06","items":[]}')
             (stage / 'data/index.json').write_text('["2026-12-06"]')
             (stage / 'data/2026-12-06.json').write_text('{"items":[{"event_id":"new"}]}')
             (stage / 'index.html').write_text('Homepage\n')
@@ -30,3 +33,24 @@ class VerifyLiveTests(unittest.TestCase):
             remote['release.json'] = b'{"commit":"new"}'
             remote['data/2026-12-06.json'] = b'{"items":[]}'
             with self.assertRaises(ValueError): verify(stage, 'new', remote.__getitem__)
+
+    def test_stale_period_cannot_pass_while_news_and_feeds_match(self):
+        with TemporaryDirectory() as directory:
+            stage = Path(directory)
+            (stage/'data/periods').mkdir(parents=True)
+            (stage/'feeds').mkdir()
+            (stage/'index.html').write_text('home')
+            (stage/'data/index.json').write_text('[]')
+            for days in (7,30,365):
+                (stage/f'data/periods/{days}.json').write_text('{"to":"2026-12-12","items":[]}')
+            for kind in ('latest','weekly','monthly','yearly'):
+                (stage/f'feeds/{kind}.xml').write_text('<rss><channel/></rss>')
+            remote = {p.relative_to(stage).as_posix():p.read_bytes() for p in stage.rglob('*') if p.is_file()}
+            remote['release.json'] = b'{"commit":"new"}'
+            self.assertEqual(verify(stage,'new',remote.__getitem__)['status'],'verified')
+            for days in (7,30,365):
+                key=f'data/periods/{days}.json'
+                before=remote[key];remote[key]=b'{"to":"2026-12-06","items":[]}'
+                with self.assertRaisesRegex(ValueError,'Live public content differs'):
+                    verify(stage,'new',remote.__getitem__)
+                remote[key]=before

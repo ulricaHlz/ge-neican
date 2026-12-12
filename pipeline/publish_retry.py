@@ -15,7 +15,8 @@ def materialize_reviewed(repo):
                  ('pipeline/editorial_intake.py','--apply'),
                  ('pipeline/reviewed_publish.py','--apply'),
                  ('pipeline/event_merge.py','--apply'),
-                 ('pipeline/lead_queue.py',)]:
+                 ('pipeline/lead_queue.py',),
+                 ('pipeline/rolling_periods.py',)]:
         subprocess.run([sys.executable,'-B',*args],cwd=repo,check=True)
     with TemporaryDirectory(prefix='reviewed-stage-check-') as temporary:
         subprocess.run([sys.executable,'-B','pipeline/stage_pages.py',temporary,

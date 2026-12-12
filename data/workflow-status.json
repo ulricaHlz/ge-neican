@@ -1,57 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:55:37+00:00",
+  "generated_at": "2026-12-12T09:00:08+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 54,
-      "pending": 7381,
-      "processed": 250,
+      "held": 57,
+      "pending": 7379,
+      "processed": 254,
       "recheck_due": 54,
-      "retry_due": 31,
-      "update_candidate": 29
+      "retry_due": 28,
+      "update_candidate": 27
     },
-    "generated_at": "2026-12-12T08:55:37+00:00",
+    "generated_at": "2026-12-12T09:00:08+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 87,
-      "due": 75,
-      "closed": 95
+      "due": 78,
+      "closed": 96
     },
     "due_items": [
-      {
-        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
-        "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-        "reason": "重读Axios 12月7日，找到CDC 12月4日全国趋势页面；CDC趋势只支持总体增长，不能证明特定变种在全国的传播范围；Axios未登记。",
-        "last_reviewed_at": "2026-12-10T04:58:38.009Z",
-        "retry_at": "2026-12-10T08:58:38+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://ukhsa.blog.gov.uk/2026/10/08/should-we-be-worried-about-the-current-covid-19-variants-2/"
-          },
-          {
-            "url": "https://www.axios.com/local/salt-lake-city/2026/12/07/perijove-variant-utah-covid-19-cases-rising-flu-holidays"
-          },
-          {
-            "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/"
-          }
-        ],
-        "lead_versions": [
-          "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
-        ],
-        "candidate_ids": [
-          "lead:6d7ef07e6a2943ef91aa450e",
-          "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
-        ],
-        "audit_file": "data/editorial-runs/20261210-1250-increment-c-045838.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
       {
         "lead_id": "lead:cbc14e47407bcef71053acc3",
         "title": "Flash floods tear through villages in Indonesia’s Aceh",
@@ -137,58 +109,6 @@
           "84fa91d57128caadf8927ffa88e9761ca4ff2495d6b37bdb6adbcf8bbe99e2e4"
         ],
         "audit_file": "data/editorial-runs/20261211-0050-rotation-10165312621.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:339fc0a3cbfe73841032a972",
-        "title": "First big rally for centre-left candidate Glucksmann in Paris",
-        "reason": "实际重读Le Monde具体页面，正文可见首场集会及部分政策主张，但当前未登记该来源；未确认候选提出的集会政策完整范围，尚未完成其他来源核读。",
-        "last_reviewed_at": "2026-12-10T16:56:22.939Z",
-        "retry_at": "2026-12-10T20:56:22+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris"
-          },
-          {
-            "url": "https://www.lemonde.fr/en/politics/article/2026/12/07/french-presidential-election-glucksmann-banks-left-in-bid-to-upset-le-pen-melenchon-duel_6797551_5.html"
-          }
-        ],
-        "lead_versions": [
-          "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f"
-        ],
-        "candidate_ids": [
-          "lead:339fc0a3cbfe73841032a972",
-          "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a"
-        ],
-        "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:6e1437647a9d742e16e13cc1",
-        "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
-        "reason": "实际重读联合国苏丹11月22日声明，证明联合国办公场所受损，未指认埃塞俄比亚；尚未获得可核实的归属证据，不能将疑似责任作结论。",
-        "last_reviewed_at": "2026-12-10T16:56:22.939Z",
-        "retry_at": "2026-12-10T20:56:22+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "核查链接",
-            "url": "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
-          },
-          {
-            "name": "核查链接",
-            "url": "https://sudan.un.org/en/326492-statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-drone"
-          }
-        ],
-        "lead_versions": [
-          "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
-        ],
-        "candidate_ids": [
-          "lead:6e1437647a9d742e16e13cc1",
-          "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
-        ],
-        "audit_file": "data/editorial-runs/20261211-0050-due-10165622939.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
@@ -309,43 +229,97 @@
         ],
         "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:1a469b3d890e1ddb2e092230",
+        "title": "JL Properties offers flexible payment terms for homebuyers",
+        "reason": "实际直接打开候选具体原文URL，网页工具返回URL not accessible；没有获得正文，不以标题认定事实或重要性。",
+        "last_reviewed_at": "2026-12-10T22:55:18.869Z",
+        "retry_at": "2026-12-11T02:55:18+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.graphic.com.gh/news/general-news/ghana-news-jl-properties-offers-flexible-payment-terms-for-homebuyers.html"
+          }
+        ],
+        "lead_versions": [
+          "e5afa4e706a6663b8a9ef919e0cb7ceb21cd9d3dd381f583c58a4c908382f972"
+        ],
+        "candidate_ids": [
+          "lead:1a469b3d890e1ddb2e092230",
+          "d3d6e912f643bf6970a023c1dff30d9e13268278ebf3de15ed612d4926c8a1db"
+        ],
+        "audit_file": "data/editorial-runs/20261211-0650-morning-a-225518869.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "20261208-fiji-australia-palm-mou-approval",
+        "title": "斐济内阁批准签署新版澳大利亚劳工流动计划备忘录",
+        "reason": "Publication gate: editorial-6026ed8660b3882b57c34043.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts; attributed report requires an actually-read registered newsroom, research report or official document",
+        "last_reviewed_at": "2026-12-10T23:00:07.902Z",
+        "retry_at": "2026-12-11T03:00:07+00:00",
+        "due": true,
+        "sources": [],
+        "lead_versions": [],
+        "candidate_ids": [],
+        "audit_file": "data/editorial-runs/20261211-0650-morning-c-230007902.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:b855dcc718e52a896597a609",
+        "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+        "reason": "本轮再次打开首个具体原文URL，网页工具明确返回URL not accessible；联合国原文仍未读到，不能把不同沉船合并。",
+        "last_reviewed_at": "2026-12-10T23:03:41.920Z",
+        "retry_at": "2026-12-11T03:03:41+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
+          },
+          {
+            "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/"
+          },
+          {
+            "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
+          }
+        ],
+        "lead_versions": [
+          "dfa15f34ff2f116c514117046da445f36db051c0e6e14cb8e025da921b9bd638"
+        ],
+        "candidate_ids": [
+          "lead:b855dcc718e52a896597a609",
+          "12b63197311348b1063d6366e82c72d649619b4ebb6385372178a04061655ed1"
+        ],
+        "audit_file": "data/editorial-runs/20261211-0650-morning-e-230341920.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 63
+    "remaining_due": 66
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-1654-priority-rotation-b.json",
-    "reviewed_at": "2026-12-12T08:55:14.898Z",
+    "audit_file": "data/editorial-runs/20261212-1659-regional-due-c.json",
+    "reviewed_at": "2026-12-12T08:59:51.195Z",
     "stored_event_ids": [
-      "20261211-hormuz-tanker-late-report",
-      "20261211-saudi-western-air-defense-statement",
-      "20261211-us-milwaukee-mosque-attack-investigation",
-      "20261212-nz-managemyhealth-morocco-arrest"
+      "20261206-france-glucksmann-election-rally",
+      "20261209-ghana-q3-gdp-growth",
+      "20261212-fiji-sugar-corporation-import-orders"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:596edf03f41f24b18998db87",
-        "reason": "ABC具体原文打开失败，未核读正文，无法确认相关主张是否转为全国性政策。"
+        "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
+        "reason": "复读Axios 12月7日文章，犹他州污水监测与全美感染上升不能直接证明该变种全国分布；暂缺足以核定该核心主张的证据。"
       },
       {
-        "lead_id": "lead:717561ca3d31a12a1d0f6849",
-        "reason": "Daily Star具体原文打开失败，无法核实该案司法阶段和公共影响。"
+        "lead_id": "lead:6e1437647a9d742e16e13cc1",
+        "reason": "复核联合国苏丹11月22日声明，仅能证实办公场所受损，未指认埃塞俄比亚；原RFI归属主张仍缺可读证据。"
       },
       {
-        "lead_id": "lead:b3fa62f9189edab7cdfaa201",
-        "reason": "Daily Star原文打开失败，检索仅有摘录，沙特伤亡与责任口径无法从可读正文核实。"
-      },
-      {
-        "lead_id": "lead:aeaacc750bbd540ca9e4c0e0",
-        "reason": "AA具体原文及DPPA两个对应原始链接打开均失败，未完成核读，不将搜索摘录当作正文。"
-      },
-      {
-        "lead_id": "lead:beef48cec364c76dc224c934",
-        "reason": "半岛电视台视频具体页无法打开；标题疑似同已覆盖停火，但无法核对视频是否有额外主张。"
+        "lead_id": "lead:e60184d6ff2051eef1a5b4a0",
+        "reason": "PBS具体原文打开失败；同一事件已由本轮路透报道入库，但该来源可能有新细节，未读取不冒称完全重复。"
       }
     ],
-    "rejected_count": 4
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-12",
@@ -364,10 +338,10 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 8,
+        "new_publications": 9,
         "recent_new_events": 8,
-        "older_backfills": 0,
-        "earlier_event_dates": 8,
+        "older_backfills": 1,
+        "earlier_event_dates": 9,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -388,20 +362,20 @@
         "target_gap": 0
       },
       "非洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
-        "earlier_event_dates": 7,
+        "earlier_event_dates": 8,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "大洋洲": {
-        "new_publications": 8,
-        "recent_new_events": 7,
+        "new_publications": 9,
+        "recent_new_events": 8,
         "older_backfills": 1,
         "earlier_event_dates": 6,
         "updated_events": 2,
@@ -409,7 +383,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       }
     },
     "unknown_first_publication_count": 113,

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T22:56:02+00:00",
+  "generated_at": "2026-12-12T22:58:02+00:00",
   "counts": {
-    "held": 66,
-    "pending": 7756,
-    "processed": 311,
+    "held": 65,
+    "pending": 7755,
+    "processed": 312,
     "recheck_due": 50,
     "retry_due": 39,
-    "update_candidate": 27
+    "update_candidate": 28
   },
   "items": [
     {
@@ -85,6 +85,47 @@
       "retry_at": null,
       "related_event_ids": [
         "20261212-fiji-pm-tax-records-leak-party-response"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:e547a646cf2bef05079c525e",
+      "title": "One Nation lands second seat in Victorian Parliament with win in Eureka",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-12/victorian-election-one-nation-wins-second-seat/107492744"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1079e670fbbe061410dabfb30e5fb9a5c17c0e135abe706fa287c4255aaceba4"
+      ],
+      "observations": [
+        {
+          "input_id": "5486220e034f1d56bafae68c32dadbef9ab7dccd9f1cefb7fdffe76f3d68e1f7",
+          "version": "1079e670fbbe061410dabfb30e5fb9a5c17c0e135abe706fa287c4255aaceba4",
+          "title": "One Nation lands second seat in Victorian Parliament with win in Eureka",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "5486220e034f1d56bafae68c32dadbef9ab7dccd9f1cefb7fdffe76f3d68e1f7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261212-australia-victoria-one-nation-second-seat"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -526,57 +567,6 @@
       "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:0d373e960e04bb7110d134e5",
-      "title": "所罗门群岛、新西兰：首套气象雷达正式启用",
-      "urls": [
-        "https://www.sibconline.com.sb/solomon-islands-commissions-first-ever-weather-radar/"
-      ],
-      "reported_claim": "**07｜所罗门群岛、新西兰：首套气象雷达正式启用**\n\n12月4日 · 经济、区域合作 · 近72小时补充\n\n所罗门群岛启用首套气象雷达系统，由新西兰政府通过太平洋区域气象合作计划提供资金支持。\n\n项目金额约2000万所罗门群岛元，主要服务于灾害预警、航空安全及气象监测。\n\n来源：。\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "09c4eb23df2633dd4480fc35cd64bcfadaa6e4cadd7afc7510381bfa506dc4fa",
-        "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a"
-      ],
-      "observations": [
-        {
-          "input_id": "149ecd3fe7a0248a53a907dd7d1587e26d7f4d5aa824b51d9797f02a3b0d8cba",
-          "version": "09c4eb23df2633dd4480fc35cd64bcfadaa6e4cadd7afc7510381bfa506dc4fa",
-          "title": "Solomon Islands commissions first-ever weather radar",
-          "needs_review": true,
-          "decision": "held"
-        },
-        {
-          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46",
-          "version": "ed17bd266fe7adf765cbf375945049bfc35bc98900496f89344e5688ca6eb21a",
-          "title": "所罗门群岛、新西兰：首套气象雷达正式启用",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "149ecd3fe7a0248a53a907dd7d1587e26d7f4d5aa824b51d9797f02a3b0d8cba",
-        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:46"
-      ],
-      "channels": [
-        "chat",
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "SIBC具体原文不可访问；已比对12月4日公开雷达事件，聊天候选的项目金额未在当前公开事实中确认，暂缓新金额主张。",
-      "retry_at": "2026-12-12T20:49:00.174000+00:00",
-      "related_event_ids": [
-        "20261204-solomon-first-weather-radar"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T07:50:28+00:00",
-      "first_seen_at": "2026-12-08T07:50:28+00:00"
-    },
-    {
       "lead_id": "lead:bcdf44497117009484171a54",
       "title": "Community fights cost of living with subsidised groceries and cheap coffee",
       "urls": [
@@ -815,6 +805,7 @@
   "priority_item_ids": [
     "lead:9e451b3cd8fef3c74e621830",
     "lead:de47a771170120633ff000ef",
+    "lead:e547a646cf2bef05079c525e",
     "lead:755cf52862d5980ffcd51936",
     "lead:8058860213d456d89172ff99",
     "lead:11a3b2a67d8d9c57e74b16a1",
@@ -825,8 +816,7 @@
     "lead:f02f5f86acae87f70658f8d4",
     "lead:dfc1a9e90f81d7667ef26a3e",
     "lead:d8f968e0a41c0c126ed9fcbd",
-    "lead:041039d2bf6408e5c15a2b3b",
-    "lead:0d373e960e04bb7110d134e5"
+    "lead:041039d2bf6408e5c15a2b3b"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [

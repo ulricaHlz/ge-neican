@@ -1,0 +1,83 @@
+{
+  "input_file": "editorial-407d20d26cd8e03e78780318.json",
+  "input_hash": "e8ba9c956f00b925311e5765d45c2329cb7e308d0700af87cf1c810e130a461a",
+  "reviewed_by": "自动模型编辑",
+  "stored_at": "2026-12-12T20:52:01+00:00",
+  "events": [
+    {
+      "event_id": "20261211-six-country-immigration-data-vulnerability",
+      "archive_date": "2026-12-11",
+      "previous_record": {
+        "event_id": "20261211-six-country-immigration-data-vulnerability",
+        "time": "2026-12-11",
+        "region": "大洋洲",
+        "category": "政治",
+        "title": "澳大利亚广播公司：六国移民信息系统漏洞引发英国调查",
+        "facts": "澳大利亚广播公司刊载路透社报道，一名安全研究人员披露斐济、斯里兰卡及四个非洲国家的移民系统存在数据安全漏洞，可能涉及大量旅行者证件及签证信息。英国表示正调查英国公民信息可能泄露的情况；斐济广播公司随后跟进报道。",
+        "uncertainty": "研究人员称漏洞已修复；实际外泄范围尚不明确，不能把各国所有记录视为已被窃取。尼日利亚政府称其所涉问题在2025年已经处理。",
+        "verification": "B",
+        "immediate_score": 79,
+        "longitudinal_score": 80,
+        "display_level": "A",
+        "sources": [
+          {
+            "name": "澳大利亚广播公司",
+            "url": "https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686"
+          },
+          {
+            "name": "斐济广播公司",
+            "url": "https://www.fbcnews.com.fj/news/fiji-immigration-database-allegedly-hacked/"
+          }
+        ],
+        "editorial_review": {
+          "value_rationale": "跨区域同一漏洞披露只计一次，主要归入斐济所在大洋洲；不公开个人证件内容或攻击方法",
+          "material_uncertainty": false,
+          "claim_status": "attributed_report",
+          "claim_type": "reported_event",
+          "attribution": "澳大利亚广播公司",
+          "source_checks": [
+            {
+              "url": "https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686",
+              "read_at": "2026-12-11T23:00:48.086Z",
+              "read_status": "read",
+              "supports_claim": true,
+              "original_origin": "路透社报道及有关政府回应",
+              "source_kind": "news_media"
+            },
+            {
+              "url": "https://www.fbcnews.com.fj/news/fiji-immigration-database-allegedly-hacked/",
+              "read_at": "2026-12-11T23:00:48.086Z",
+              "read_status": "read",
+              "supports_claim": true,
+              "original_origin": "斐济广播公司援引BBC并联系当地政府",
+              "source_kind": "news_media"
+            }
+          ]
+        },
+        "theaters": [],
+        "published_at": "2026-12-11T23:01:54+00:00",
+        "updates": [
+          {
+            "at": "2026-12-11T23:01:41.343Z",
+            "kind": "new_record",
+            "note": "来源及关键事实经编辑审核后入库。"
+          }
+        ]
+      },
+      "change_kind": "substantive_update",
+      "source_published_at": null,
+      "first_discovered_at": null,
+      "reviewed_at": "2026-12-12T20:51:44.871Z",
+      "stored_at": "2026-12-12T20:52:01+00:00",
+      "review_to_store_seconds": 16.129,
+      "source_to_store_seconds": null,
+      "discovery_to_review_seconds": null,
+      "candidate_ids": [
+        "lead:f8db5f73da1c2c8b66be92e4",
+        "15474188e3f5d2b825c77e623ec98a55f5fd1bf8ccb56d06abe213da559e6268"
+      ],
+      "evidence_notes": "AllAfrica旧链接不能访问；实际核读Premium Times 12月11日原调查报道及12日政府回应，主体与六国事件匹配，政府表态有新增；保持原ID、地区及日期。"
+    }
+  ],
+  "deployment": "not_yet_verified"
+}

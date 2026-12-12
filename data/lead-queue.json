@@ -1,15 +1,167 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T04:56:45+00:00",
+  "generated_at": "2026-12-12T04:57:46+00:00",
   "counts": {
-    "held": 62,
+    "held": 59,
     "pending": 6686,
-    "processed": 237,
-    "recheck_due": 49,
-    "retry_due": 18,
+    "processed": 235,
+    "recheck_due": 51,
+    "retry_due": 21,
     "update_candidate": 26
   },
   "entries": [
+    {
+      "lead_id": "lead:cd43b103bf527b0ee68a4b63",
+      "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
+      ],
+      "observations": [
+        {
+          "input_id": "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6",
+          "version": "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85",
+          "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "重新核读LB.ua正文，原始出处为乌克兰国家警察社交媒体通报；LB.ua未登记，检索已登记媒体未获得具体可读的同一通报；责任和伤亡未独立核实。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:d5c0d6d00f77f36a19158f50",
+      "title": "03｜美国政府拨款危机进入国会表决阶段",
+      "urls": [
+        "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c"
+      ],
+      "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "路透社、美国国会相关表态"
+      ],
+      "unresolved_citations": [
+        "turn796820news120",
+        "turn907659news48",
+        "turn907659news49"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
+          "reported_sources": [
+            "路透社、美国国会相关表态"
+          ],
+          "unresolved_citations": [
+            "turn796820news120",
+            "turn907659news48",
+            "turn907659news49"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
+        "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "version": "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "version": "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [
+        "20261205-us-budget-deadline"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:50:29+00:00",
+      "first_seen_at": "2026-12-09T02:20:44+00:00"
+    },
+    {
+      "lead_id": "lead:3a895e1c149f946e029c86bf",
+      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d"
+      ],
+      "observations": [
+        {
+          "input_id": "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823",
+          "version": "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d",
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "去除RSS参数后重新打开半岛电视台12月9日滚动页，正文抽取只得到已关闭页面及末条文化新闻，未能读取候选具体军事条目，不能据标题追加。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:05:42+00:00",
+      "first_seen_at": "2026-12-09T03:05:42+00:00"
+    },
     {
       "lead_id": "lead:84516bd38323924953a56c64",
       "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
@@ -130,6 +282,45 @@
       "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
     {
+      "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
+      "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
+      "urls": [
+        "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
+      ],
+      "observations": [
+        {
+          "input_id": "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69",
+          "version": "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1",
+          "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "重新核读Punch 12月8日正文，找到Voice of Nigeria及Guardian同日军方通报，均源自同一发言人；这些域名未在现有证据政策登记，本轮没有完成身份登记；仅军方说法，不确认战果。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T11:08:51+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
       "lead_id": "lead:3459c0ca0bc77aa0b7123d9a",
       "title": "Var Energi Buys ConocoPhillips' Norwegian Offshore Business",
       "urls": [
@@ -163,6 +354,47 @@
       "retry_at": "2026-12-12T04:55:42.133000+00:00",
       "related_event_ids": [
         "20261123-var-energi-conocophillips-norway-acquisition"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:35ea00583e2dc67a868ed0ae",
+      "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
+      "urls": [
+        "https://news.maritime-executive.com/article/us-court-rules-deep-sea-mining-approvals-violated-endangered-species-act"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a"
+      ],
+      "observations": [
+        {
+          "input_id": "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c",
+          "version": "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a",
+          "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [
+        "20261125-us-pacific-deepsea-mining-court"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -267561,45 +267793,6 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:cd43b103bf527b0ee68a4b63",
-      "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
-      ],
-      "observations": [
-        {
-          "input_id": "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6",
-          "version": "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85",
-          "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "重新核读LB.ua正文，原始出处为乌克兰国家警察社交媒体通报；LB.ua未登记，检索已登记媒体未获得具体可读的同一通报；责任和伤亡未独立核实。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
       "lead_id": "lead:dddf84f43ed2159efcdcc405",
       "title": "Balochistan CTD registers terrorism case over Reko Diq camp attack",
       "urls": [
@@ -268740,80 +268933,6 @@
       "first_seen_at": "2026-12-09T02:20:44+00:00"
     },
     {
-      "lead_id": "lead:d5c0d6d00f77f36a19158f50",
-      "title": "03｜美国政府拨款危机进入国会表决阶段",
-      "urls": [
-        "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c"
-      ],
-      "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [
-        "路透社、美国国会相关表态"
-      ],
-      "unresolved_citations": [
-        "turn796820news120",
-        "turn907659news48",
-        "turn907659news49"
-      ],
-      "source_resolution_inputs": [
-        {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
-          "reported_sources": [
-            "路透社、美国国会相关表态"
-          ],
-          "unresolved_citations": [
-            "turn796820news120",
-            "turn907659news48",
-            "turn907659news49"
-          ],
-          "source_urls": [],
-          "source_resolution": "required",
-          "status": "candidate_unverified"
-        }
-      ],
-      "versions": [
-        "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
-        "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519"
-      ],
-      "observations": [
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "version": "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "needs_review": false,
-          "decision": "approved"
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "version": "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [
-        "20261205-us-budget-deadline"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T03:50:29+00:00",
-      "first_seen_at": "2026-12-09T02:20:44+00:00"
-    },
-    {
       "lead_id": "lead:1702bab9a26dd0e216653154",
       "title": "04｜法国与波罗的海三国发表涉乌联合声明",
       "urls": [
@@ -269692,45 +269811,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-09T03:07:21+00:00",
       "first_seen_at": "2026-12-09T02:20:44+00:00"
-    },
-    {
-      "lead_id": "lead:3a895e1c149f946e029c86bf",
-      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-      "urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d"
-      ],
-      "observations": [
-        {
-          "input_id": "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823",
-          "version": "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d",
-          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "去除RSS参数后重新打开半岛电视台12月9日滚动页，正文抽取只得到已关闭页面及末条文化新闻，未能读取候选具体军事条目，不能据标题追加。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T03:05:42+00:00",
-      "first_seen_at": "2026-12-09T03:05:42+00:00"
     },
     {
       "lead_id": "lead:3ca1869943632ea8712d0ca6",
@@ -271597,45 +271677,6 @@
       "first_seen_at": "2026-12-08T12:18:15.266000+00:00"
     },
     {
-      "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
-      "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
-      "urls": [
-        "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
-      ],
-      "observations": [
-        {
-          "input_id": "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69",
-          "version": "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1",
-          "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "重新核读Punch 12月8日正文，找到Voice of Nigeria及Guardian同日军方通报，均源自同一发言人；这些域名未在现有证据政策登记，本轮没有完成身份登记；仅军方说法，不确认战果。",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T11:08:51+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
       "lead_id": "lead:155f2ba6005651cdf7ceb808",
       "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
       "urls": [
@@ -272071,47 +272112,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:35ea00583e2dc67a868ed0ae",
-      "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-      "urls": [
-        "https://news.maritime-executive.com/article/us-court-rules-deep-sea-mining-approvals-violated-endangered-species-act"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a"
-      ],
-      "observations": [
-        {
-          "input_id": "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c",
-          "version": "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a",
-          "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-12T04:57:21.479000+00:00",
-      "related_event_ids": [
-        "20261125-us-pacific-deepsea-mining-court"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T09:13:28+00:00",
       "first_seen_at": "2026-12-08T09:13:28+00:00"
     },

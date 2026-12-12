@@ -1,15 +1,167 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T04:56:45+00:00",
+  "generated_at": "2026-12-12T04:57:46+00:00",
   "counts": {
-    "held": 62,
+    "held": 59,
     "pending": 6686,
-    "processed": 237,
-    "recheck_due": 49,
-    "retry_due": 18,
+    "processed": 235,
+    "recheck_due": 51,
+    "retry_due": 21,
     "update_candidate": 26
   },
   "items": [
+    {
+      "lead_id": "lead:cd43b103bf527b0ee68a4b63",
+      "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
+      ],
+      "observations": [
+        {
+          "input_id": "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6",
+          "version": "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85",
+          "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "重新核读LB.ua正文，原始出处为乌克兰国家警察社交媒体通报；LB.ua未登记，检索已登记媒体未获得具体可读的同一通报；责任和伤亡未独立核实。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:d5c0d6d00f77f36a19158f50",
+      "title": "03｜美国政府拨款危机进入国会表决阶段",
+      "urls": [
+        "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c"
+      ],
+      "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "路透社、美国国会相关表态"
+      ],
+      "unresolved_citations": [
+        "turn796820news120",
+        "turn907659news48",
+        "turn907659news49"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
+          "reported_sources": [
+            "路透社、美国国会相关表态"
+          ],
+          "unresolved_citations": [
+            "turn796820news120",
+            "turn907659news48",
+            "turn907659news49"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
+        "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "version": "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "version": "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [
+        "20261205-us-budget-deadline"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:50:29+00:00",
+      "first_seen_at": "2026-12-09T02:20:44+00:00"
+    },
+    {
+      "lead_id": "lead:3a895e1c149f946e029c86bf",
+      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d"
+      ],
+      "observations": [
+        {
+          "input_id": "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823",
+          "version": "08f00ec6051a30afba5bc761825332b504b75423c127c1e08bb3f447b96ec19d",
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "953e469b41eaefa013cc907087043d7081d950ec1c888037c847a20e417ed823"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "去除RSS参数后重新打开半岛电视台12月9日滚动页，正文抽取只得到已关闭页面及末条文化新闻，未能读取候选具体军事条目，不能据标题追加。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:05:42+00:00",
+      "first_seen_at": "2026-12-09T03:05:42+00:00"
+    },
     {
       "lead_id": "lead:84516bd38323924953a56c64",
       "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
@@ -130,6 +282,45 @@
       "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
     {
+      "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
+      "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
+      "urls": [
+        "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
+      ],
+      "observations": [
+        {
+          "input_id": "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69",
+          "version": "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1",
+          "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "重新核读Punch 12月8日正文，找到Voice of Nigeria及Guardian同日军方通报，均源自同一发言人；这些域名未在现有证据政策登记，本轮没有完成身份登记；仅军方说法，不确认战果。",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T11:08:51+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
       "lead_id": "lead:3459c0ca0bc77aa0b7123d9a",
       "title": "Var Energi Buys ConocoPhillips' Norwegian Offshore Business",
       "urls": [
@@ -163,6 +354,47 @@
       "retry_at": "2026-12-12T04:55:42.133000+00:00",
       "related_event_ids": [
         "20261123-var-energi-conocophillips-norway-acquisition"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:35ea00583e2dc67a868ed0ae",
+      "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
+      "urls": [
+        "https://news.maritime-executive.com/article/us-court-rules-deep-sea-mining-approvals-violated-endangered-species-act"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a"
+      ],
+      "observations": [
+        {
+          "input_id": "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c",
+          "version": "9c8d8af009ca9efc811cc0e8299478b2a53a5cb625bc770d82f7d144cc05769a",
+          "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4432794d7cbeaa258fde15a7c3275d6a96eddf96a1321d24f321e5e78b03111c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-12T04:57:21.479000+00:00",
+      "related_event_ids": [
+        "20261125-us-pacific-deepsea-mining-court"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -366,10 +598,10 @@
       "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:9344d6f8afefbdd8fa96f933",
-      "title": "Perth Bears announce sanction for Mal Meninga",
+      "lead_id": "lead:126ea5606b9070ba6c0e2cad",
+      "title": "Cafe worker who asked for her correct pay got fired instead",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-08/perth-bears-mal-meninga-coach-drink-driving/107475584"
+        "https://www.abc.net.au/news/2026-12-09/sydney-bare-witness-migrant-cafe-worker-fired-after-querying-pay/107454792"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -377,19 +609,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cb1a02522df1489982198dcc8d91b1c96141b302bac398a2be6ab4634f6ad914"
+        "1269538af44dfd88c09399be871ce8dcc038124abb4125cd899485ee9904dcd9"
       ],
       "observations": [
         {
-          "input_id": "200ebd43d356616493a703b9cfb4e2c5607124e3f2b29a056b3a98a6e1cee57f",
-          "version": "cb1a02522df1489982198dcc8d91b1c96141b302bac398a2be6ab4634f6ad914",
-          "title": "Perth Bears announce sanction for Mal Meninga",
+          "input_id": "e6f6127877f2fe8f5a09053d6ec6111735d49fe8d89a30782bcdf58db5d6efaf",
+          "version": "1269538af44dfd88c09399be871ce8dcc038124abb4125cd899485ee9904dcd9",
+          "title": "Cafe worker who asked for her correct pay got fired instead",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "200ebd43d356616493a703b9cfb4e2c5607124e3f2b29a056b3a98a6e1cee57f"
+        "e6f6127877f2fe8f5a09053d6ec6111735d49fe8d89a30782bcdf58db5d6efaf"
       ],
       "channels": [
         "discovery"
@@ -399,16 +631,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:b34601217f70ee9260dd39c4",
-      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+      "lead_id": "lead:129ab4070321362973d66686",
+      "title": "福建宁德福鼎市的茶农老陈，如今在家门口的村级邮政服务点，就能把刚炒制好的白茶发往全国各地，还能顺便取快递、缴水电费。这个集寄递、电商、便民服务于一体的小小站点，早已不再是单纯的快递收发点，而是被纳入当地邮政业发展规划的乡村流通核心节点。",
       "urls": [
-        "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
+        "https://finance.people.com.cn/n1/2026/1209/c1004-40848184.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -416,19 +648,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855"
+        "5ff3f84d2713e4c02d9e4c696a00706ba54d6a18e2b36b612563f19cdd05f7b6"
       ],
       "observations": [
         {
-          "input_id": "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae",
-          "version": "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855",
-          "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+          "input_id": "4f7d25c6a1f8a042d4bfac067f22f9265f51fbb5e2774fd87b4c1b173ecb1e41",
+          "version": "5ff3f84d2713e4c02d9e4c696a00706ba54d6a18e2b36b612563f19cdd05f7b6",
+          "title": "福建宁德福鼎市的茶农老陈，如今在家门口的村级邮政服务点，就能把刚炒制好的白茶发往全国各地，还能顺便取快递、缴水电费。这个集寄递、电商、便民服务于一体的小小站点，早已不再是单纯的快递收发点，而是被纳入当地邮政业发展规划的乡村流通核心节点。",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae"
+        "4f7d25c6a1f8a042d4bfac067f22f9265f51fbb5e2774fd87b4c1b173ecb1e41"
       ],
       "channels": [
         "discovery"
@@ -438,16 +670,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T21:47:22+00:00"
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:c9c5f08e6bf97d5be0034ce1",
-      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
+      "lead_id": "lead:12d4d8cfc0ab58d41641dde3",
+      "title": "Syria faces multiple crises and slow progress two years after Assad's regime ended",
       "urls": [
-        "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria"
+        "https://www.pbs.org/newshour/world/syria-faces-multiple-crises-and-slow-progress-two-years-after-assads-regime-ended"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -455,19 +687,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cfb45e1da0759370d402b8286004f2020d2c7ffcc5d547bc8ed8146911be9f7d"
+        "c8af4dd6d02c330b959d45581373424535348bddb9bee367e990e82e06983ba8"
       ],
       "observations": [
         {
-          "input_id": "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069",
-          "version": "cfb45e1da0759370d402b8286004f2020d2c7ffcc5d547bc8ed8146911be9f7d",
-          "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
+          "input_id": "d95740ca57ff97f7471c171c43d7c640c0a7be3728ff5c44cba319393cc8072e",
+          "version": "c8af4dd6d02c330b959d45581373424535348bddb9bee367e990e82e06983ba8",
+          "title": "Syria faces multiple crises and slow progress two years after Assad's regime ended",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069"
+        "d95740ca57ff97f7471c171c43d7c640c0a7be3728ff5c44cba319393cc8072e"
       ],
       "channels": [
         "discovery"
@@ -477,16 +709,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:daa8d9b15c969057e018fb34",
-      "title": "Woolworths shuts down website and rewards program after cyber attack",
+      "lead_id": "lead:13760e829e4635f3d5ae4131",
+      "title": "Group moves to tackle prolonged detention of inmates",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
+        "https://punchng.com/group-moves-to-tackle-prolonged-detention-of-inmates/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -494,19 +726,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7aefbe5b39003790971514da4a510954dc77768f0081ddfbbed710fcae4512bf"
+        "770978fa9cfb096a4ee04ee923ab74842a872518285d5de5b5379149563ab897"
       ],
       "observations": [
         {
-          "input_id": "2fd3f035821766afb8196868c5e629099a044ea57d67f56e2aeb9c72975ce556",
-          "version": "7aefbe5b39003790971514da4a510954dc77768f0081ddfbbed710fcae4512bf",
-          "title": "Woolworths shuts down website and rewards program after cyber attack",
+          "input_id": "b1fa05d6fdbac03fc9a17f0801811d3992725fa015cc7cfbee66f2bda7a463f5",
+          "version": "770978fa9cfb096a4ee04ee923ab74842a872518285d5de5b5379149563ab897",
+          "title": "Group moves to tackle prolonged detention of inmates",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "2fd3f035821766afb8196868c5e629099a044ea57d67f56e2aeb9c72975ce556"
+        "b1fa05d6fdbac03fc9a17f0801811d3992725fa015cc7cfbee66f2bda7a463f5"
       ],
       "channels": [
         "discovery"
@@ -516,16 +748,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T04:35:35+00:00"
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:e357792d4420a6230be02d97",
-      "title": "ESSPASS: Council backs digital social security documents to facilitate free movement in the EU",
+      "lead_id": "lead:1651d7a312559aaf7e23a5db",
+      "title": "Second commissioner to be appointed to Big Build royal commission",
       "urls": [
-        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/esspass-council-backs-digital-social-security-documents-to-facilitate-free-movement-in-the-eu/"
+        "https://www.abc.net.au/news/2026-12-09/victorian-government-royal-commission-changes/107478270"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -533,40 +765,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "415a1ea3b84ec67cbf7b70a2539b1fc23b5791df3607557f2921271c0c93e5d7"
+        "87f999a223edb74079117532070d608734f69a46ed0de4b494f85616620bbb9e"
       ],
       "observations": [
         {
-          "input_id": "813c10ef5df2d35dab85661489287c94bce4da45fe6770f824f1de6844b7af3e",
-          "version": "415a1ea3b84ec67cbf7b70a2539b1fc23b5791df3607557f2921271c0c93e5d7",
-          "title": "ESSPASS: Council backs digital social security documents to facilitate free movement in the EU",
+          "input_id": "96f72393f81e85205534d0c5688386e9155e6f16bba10c5b1e5a2dfebb9807fe",
+          "version": "87f999a223edb74079117532070d608734f69a46ed0de4b494f85616620bbb9e",
+          "title": "Second commissioner to be appointed to Big Build royal commission",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "813c10ef5df2d35dab85661489287c94bce4da45fe6770f824f1de6844b7af3e"
+        "96f72393f81e85205534d0c5688386e9155e6f16bba10c5b1e5a2dfebb9807fe"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
+      "status": "pending",
       "reason": "",
       "retry_at": null,
-      "related_event_ids": [
-        "20261207-eu-esspass-council-position"
-      ],
+      "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:a8c295b9d9bbcbd5e0a35b5d",
-      "title": "El brote de ébola en RDC supera la barrera de los 12.800 casos y roza el umbral de los 6.400 muertos",
+      "lead_id": "lead:1da32f7971687345c2e5713e",
+      "title": "AI测量液滴表面张力比传统方法快百倍",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-brote-ebola-rdc-supera-barrera-12800-casos-roza-umbral-6400-muertos-20261209114059.html"
+        "https://finance.people.com.cn/n1/2026/1209/c1004-40848020.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -574,19 +804,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "002f6cb4c47ab93fb4b916c2182aa7bc506d751d482ff0a3f8dbd79b37a907c7"
+        "fe1ccf14e215a36b31d6a75ac01f771cc8a715da4204c06be8034a92e32fb8f1"
       ],
       "observations": [
         {
-          "input_id": "f24d421218764f1a4d4fede7b21cc9796b88924d17e6c3b7b3cc9db7af8a7ddc",
-          "version": "002f6cb4c47ab93fb4b916c2182aa7bc506d751d482ff0a3f8dbd79b37a907c7",
-          "title": "El brote de ébola en RDC supera la barrera de los 12.800 casos y roza el umbral de los 6.400 muertos",
+          "input_id": "7077d43bf452872eee488719710d572f955093ac946520aa4d6233bf541eab06",
+          "version": "fe1ccf14e215a36b31d6a75ac01f771cc8a715da4204c06be8034a92e32fb8f1",
+          "title": "AI测量液滴表面张力比传统方法快百倍",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f24d421218764f1a4d4fede7b21cc9796b88924d17e6c3b7b3cc9db7af8a7ddc"
+        "7077d43bf452872eee488719710d572f955093ac946520aa4d6233bf541eab06"
       ],
       "channels": [
         "discovery"
@@ -599,229 +829,34 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:a8c717157f2a78091aad4dfd",
-      "title": "France's Macron asks for 'consultations' regarding presidential election dates",
-      "urls": [
-        "https://www.france24.com/en/france/20261209-macron-asks-for-consultations-regarding-french-presidential-election-dates"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "812f944fc8f0bc6f35c3abbb99ce2fcff6873744ad041bf448fc5903b3445b92"
-      ],
-      "observations": [
-        {
-          "input_id": "5c0139818fe92711f6169c2a18feed318fbebd244fd8e093f936104ad1470330",
-          "version": "812f944fc8f0bc6f35c3abbb99ce2fcff6873744ad041bf448fc5903b3445b92",
-          "title": "France's Macron asks for 'consultations' regarding presidential election dates",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "5c0139818fe92711f6169c2a18feed318fbebd244fd8e093f936104ad1470330"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:a926b6fadbc3a7841fb44438",
-      "title": "Remove barriers to skills training for persons with disabilities - Prof. Naami to stakeholders",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-news-remove-barriers-to-skills-training-for-persons-with-disabilities-prof-naami-to-stakeholders.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e6b01f64fa2b970969a8f368d1a25b21e159cc1b5bcd6c46cde8ca64b01ff1c4"
-      ],
-      "observations": [
-        {
-          "input_id": "f2f535beb19b0aec762bca286140d01712d4447e97c5b4b310d8ab2d15eccf37",
-          "version": "e6b01f64fa2b970969a8f368d1a25b21e159cc1b5bcd6c46cde8ca64b01ff1c4",
-          "title": "Remove barriers to skills training for persons with disabilities - Prof. Naami to stakeholders",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f2f535beb19b0aec762bca286140d01712d4447e97c5b4b310d8ab2d15eccf37"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:a957eab7b0457652f97fcfda",
-      "title": "Lagos introduces online applications for building completion certificates",
-      "urls": [
-        "https://punchng.com/lagos-introduces-online-applications-for-building-completion-certificates/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e7f5969839905ae34f7384d73dac713546e59a1bea98bdfa3e59b09380158b8a"
-      ],
-      "observations": [
-        {
-          "input_id": "211f6f896bdf62063c8071fdf01f87daf697e507dceb09afa5bf96dc4455dc6b",
-          "version": "e7f5969839905ae34f7384d73dac713546e59a1bea98bdfa3e59b09380158b8a",
-          "title": "Lagos introduces online applications for building completion certificates",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "211f6f896bdf62063c8071fdf01f87daf697e507dceb09afa5bf96dc4455dc6b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:a9824e3bd63fa2ef570c7cd7",
-      "title": "KiwiRail's proposed hikes for Metlink could mean higher tickets costs",
-      "urls": [
-        "https://www.rnz.co.nz/news/regional/3125560/kiwirail-s-proposed-hikes-for-metlink-could-mean-higher-tickets-costs"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7542992abcfd3a9727f0ac7e2b10f8c11487ef4e7bcd096e97b01a1d50fd1c31"
-      ],
-      "observations": [
-        {
-          "input_id": "96ed8ac884d59e9889adc973c0227830a045539a9bd84b0d5e08133631ef25a2",
-          "version": "7542992abcfd3a9727f0ac7e2b10f8c11487ef4e7bcd096e97b01a1d50fd1c31",
-          "title": "KiwiRail's proposed hikes for Metlink could mean higher tickets costs",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "96ed8ac884d59e9889adc973c0227830a045539a9bd84b0d5e08133631ef25a2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:a9e441a3cc754fbf3696cb57",
-      "title": "Clayton's vigil just the tonic after Australian cricket's month of drama",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-09/australia-new-zealand-first-test-day-one-analysis-jack-clayton/107481446"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "99df181c61d3da916e425c60b5388ecb6f4453c14a57a6ca3c2d9ccc2676bd52"
-      ],
-      "observations": [
-        {
-          "input_id": "a15bfefb532f08098bc33d8f343e07058ed0e5166bd5a4c3464d36f4a252eef4",
-          "version": "99df181c61d3da916e425c60b5388ecb6f4453c14a57a6ca3c2d9ccc2676bd52",
-          "title": "Clayton's vigil just the tonic after Australian cricket's month of drama",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "a15bfefb532f08098bc33d8f343e07058ed0e5166bd5a4c3464d36f4a252eef4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
     }
   ],
-  "remaining_actionable": 6759,
+  "remaining_actionable": 6764,
   "priority_item_ids": [
+    "lead:cd43b103bf527b0ee68a4b63",
+    "lead:d5c0d6d00f77f36a19158f50",
+    "lead:3a895e1c149f946e029c86bf",
     "lead:84516bd38323924953a56c64",
     "lead:fa7d4bab13b1e7631e30767d",
     "lead:f1b1c52e6008b5de06efb4e5",
+    "lead:c4f8be7dfb9bc66e5a8a8eed",
     "lead:3459c0ca0bc77aa0b7123d9a",
+    "lead:35ea00583e2dc67a868ed0ae",
     "lead:64b1ebc7ca0aa3690f94f323",
     "lead:7264ab68a1c649a6dd277edc",
     "lead:7f142b3e23abb47c1ea1ddc6",
     "lead:85ffa3c7b1957f6158240339",
-    "lead:8e1a6cfce7ccec4eff66da48",
-    "lead:9344d6f8afefbdd8fa96f933",
-    "lead:b34601217f70ee9260dd39c4",
-    "lead:c9c5f08e6bf97d5be0034ce1",
-    "lead:daa8d9b15c969057e018fb34",
-    "lead:e357792d4420a6230be02d97"
+    "lead:8e1a6cfce7ccec4eff66da48"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:a8c295b9d9bbcbd5e0a35b5d",
-    "lead:a8c717157f2a78091aad4dfd",
-    "lead:a926b6fadbc3a7841fb44438",
-    "lead:a957eab7b0457652f97fcfda",
-    "lead:a9824e3bd63fa2ef570c7cd7",
-    "lead:a9e441a3cc754fbf3696cb57"
+    "lead:126ea5606b9070ba6c0e2cad",
+    "lead:129ab4070321362973d66686",
+    "lead:12d4d8cfc0ab58d41641dde3",
+    "lead:13760e829e4635f3d5ae4131",
+    "lead:1651d7a312559aaf7e23a5db",
+    "lead:1da32f7971687345c2e5713e"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124795

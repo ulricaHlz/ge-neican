@@ -5,7 +5,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'pipeline/source_health.py', 'registry/sources.json', 'registry/theater-watch.json', 'registry/audio-policy.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
+    paths: ['data/lead-inbox/**.json', 'registry/lead-inbox.json', 'registry/editorial-links.json', 'registry/editorial_preferences.json', 'pipeline/lead_queue.py', 'pipeline/editorial_status.py', 'pipeline/workflow_report.py', 'pipeline/source_health.py', 'pipeline/discovery_watchdog.py', 'registry/sources.json', 'registry/theater-watch.json', 'registry/audio-policy.json', 'data/audio-runs/latest.json', 'data/relay-state.json', '.github/workflows/unified-leads.yml']
   schedule:
     - cron: '25 0,4,8,12,16,20 * * *'
   workflow_dispatch:
@@ -16,6 +16,27 @@ concurrency:
   group: unified-news-leads
   cancel-in-progress: false
 jobs:
+  recover-discovery:
+    # Reuse existing triggers, including audio receipt pushes. No new schedule.
+    if: github.event_name != 'workflow_run'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: write
+    concurrency:
+      group: discovery-freshness-recovery
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover overdue collection without approving news
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -B pipeline/discovery_watchdog.py --dispatch
   queue:
     if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request' && contains(fromJSON('["success","failure"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-latest

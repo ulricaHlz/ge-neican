@@ -1,175 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:00:08+00:00",
+  "generated_at": "2026-12-12T09:01:57+00:00",
   "counts": {
-    "held": 57,
+    "held": 58,
     "pending": 7379,
-    "processed": 254,
-    "recheck_due": 54,
-    "retry_due": 28,
-    "update_candidate": 27
+    "processed": 257,
+    "recheck_due": 53,
+    "retry_due": 26,
+    "update_candidate": 26
   },
   "entries": [
-    {
-      "lead_id": "lead:190a91ea54bbc82461d85003",
-      "title": "Economy expands 6.9% in 3rd quarter",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-news-economy-expands-6-9-in-3rd-quarter.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "64985571f5e3bc766bbddfe9b87c5b4a595276a1851c99aa197bcf43f7c3ca7c"
-      ],
-      "observations": [
-        {
-          "input_id": "d603a0ada23278bbb5d7ed42573e4347e0fabc6b4af1ac51a1c6326b1dffe615",
-          "version": "64985571f5e3bc766bbddfe9b87c5b4a595276a1851c99aa197bcf43f7c3ca7c",
-          "title": "Economy expands 6.9% in 3rd quarter",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d603a0ada23278bbb5d7ed42573e4347e0fabc6b4af1ac51a1c6326b1dffe615"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261209-ghana-q3-gdp-growth"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:04dba765c85b22e6d97d0732",
-      "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
-      "urls": [
-        "https://allafrica.com/stories/202612090322.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2"
-      ],
-      "observations": [
-        {
-          "input_id": "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4",
-          "version": "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2",
-          "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "AllAfrica具体原文打开失败，已知IGAD原声明已发布，但无法核对该转载是否出现新事实。",
-      "retry_at": "2026-12-12T08:48:22.144000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:3481b52a71fae01cfee3ba9d",
-      "title": "【环球财经】巴西里约热内卢市拟按人收取旅游费",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261210/4507137_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0ddeee4b0fe33006699f14693c6f358b86a5d2f365bad7c7d03da59c5a436e33"
-      ],
-      "observations": [
-        {
-          "input_id": "a17ea2876b9958b2349b0403dac5ea08eb46e3ee0d1105743e3cef2a8cf9306c",
-          "version": "0ddeee4b0fe33006699f14693c6f358b86a5d2f365bad7c7d03da59c5a436e33",
-          "title": "【环球财经】巴西里约热内卢市拟按人收取旅游费",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a17ea2876b9958b2349b0403dac5ea08eb46e3ee0d1105743e3cef2a8cf9306c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-12T08:46:27.907000+00:00",
-      "related_event_ids": [
-        "20261209-brazil-rio-tourism-fee-first-vote"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
-      "title": "One killed in drone attack that Colombian president says targeted him",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58"
-      ],
-      "observations": [
-        {
-          "input_id": "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a",
-          "version": "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58",
-          "title": "One killed in drone attack that Colombian president says targeted him",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际核读半岛电视台12月9日更新正文，与原事件相同；该文的后续人员情况与AA报道口径不同，需要核实后续官方通报，暂不改数字。",
-      "retry_at": "2026-12-12T08:48:22.144000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
     {
       "lead_id": "lead:cd43b103bf527b0ee68a4b63",
       "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
@@ -294201,6 +294041,47 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
+      "lead_id": "lead:190a91ea54bbc82461d85003",
+      "title": "Economy expands 6.9% in 3rd quarter",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/ghana-news-economy-expands-6-9-in-3rd-quarter.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "64985571f5e3bc766bbddfe9b87c5b4a595276a1851c99aa197bcf43f7c3ca7c"
+      ],
+      "observations": [
+        {
+          "input_id": "d603a0ada23278bbb5d7ed42573e4347e0fabc6b4af1ac51a1c6326b1dffe615",
+          "version": "64985571f5e3bc766bbddfe9b87c5b4a595276a1851c99aa197bcf43f7c3ca7c",
+          "title": "Economy expands 6.9% in 3rd quarter",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "d603a0ada23278bbb5d7ed42573e4347e0fabc6b4af1ac51a1c6326b1dffe615"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-13T09:01:37.086000+00:00",
+      "related_event_ids": [
+        "20261209-ghana-q3-gdp-growth"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
       "lead_id": "lead:1996f1d39813b5eade7cf3e8",
       "title": "Strategia de apărare a Franţei pentru următorul deceniu",
       "urls": [
@@ -294677,6 +294558,45 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
+      "lead_id": "lead:04dba765c85b22e6d97d0732",
+      "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
+      "urls": [
+        "https://allafrica.com/stories/202612090322.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2"
+      ],
+      "observations": [
+        {
+          "input_id": "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4",
+          "version": "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2",
+          "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "AllAfrica具体原文访问失败；现有IGAD直接声明事件已收录，但无法核对这份转载是否存在新内容，不冒称已核读。",
+      "retry_at": "2026-12-13T09:01:37.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
       "lead_id": "lead:0dc1332ee55d1ef036cab20f",
       "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
       "urls": [
@@ -294751,6 +294671,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:3481b52a71fae01cfee3ba9d",
+      "title": "【环球财经】巴西里约热内卢市拟按人收取旅游费",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261210/4507137_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0ddeee4b0fe33006699f14693c6f358b86a5d2f365bad7c7d03da59c5a436e33"
+      ],
+      "observations": [
+        {
+          "input_id": "a17ea2876b9958b2349b0403dac5ea08eb46e3ee0d1105743e3cef2a8cf9306c",
+          "version": "0ddeee4b0fe33006699f14693c6f358b86a5d2f365bad7c7d03da59c5a436e33",
+          "title": "【环球财经】巴西里约热内卢市拟按人收取旅游费",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "a17ea2876b9958b2349b0403dac5ea08eb46e3ee0d1105743e3cef2a8cf9306c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-13T09:01:37.086000+00:00",
+      "related_event_ids": [
+        "20261209-brazil-rio-tourism-fee-first-vote"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-10T02:54:18+00:00",
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
@@ -295109,6 +295070,45 @@
       "related_event_ids": [
         "20261208-woolworths-second-cyber-incident"
       ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
+      "title": "One killed in drone attack that Colombian president says targeted him",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58"
+      ],
+      "observations": [
+        {
+          "input_id": "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a",
+          "version": "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58",
+          "title": "One killed in drone attack that Colombian president says targeted him",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-13T09:01:37.086000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",

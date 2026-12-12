@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T17:00:49+00:00",
+  "generated_at": "2026-12-12T17:01:25+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -14,14 +14,14 @@
       "retry_due": 33,
       "update_candidate": 27
     },
-    "generated_at": "2026-12-12T17:00:49+00:00",
+    "generated_at": "2026-12-12T17:01:25+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 94,
-      "due": 77,
-      "closed": 97
+      "open": 92,
+      "due": 79,
+      "closed": 99
     },
     "due_items": [
       {
@@ -303,25 +303,17 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 65
+    "remaining_due": 67
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0100-followup-d.json",
-    "reviewed_at": "2026-12-12T17:00:21.801Z",
+    "audit_file": "data/editorial-runs/20261213-0102-yemen-retry-e.json",
+    "reviewed_at": "2026-12-12T17:01:05.975Z",
     "stored_event_ids": [
-      "20261208-fiji-australia-palm-mou-approval"
+      "20261210-yemen-government-fighting-statement",
+      "20261211-yemen-saada-detention-center-claim"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "20261211-yemen-saada-detention-center-claim",
-        "reason": "Publication gate: Unsupported editorial change kind"
-      },
-      {
-        "lead_id": "20261210-yemen-government-fighting-statement",
-        "reason": "Publication gate: Unsupported editorial change kind"
-      }
-    ],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -333,7 +325,7 @@
         "recent_new_events": 0,
         "older_backfills": 1,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -411,10 +403,13 @@
       "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261210-yemen-government-fighting-statement",
+        "20261211-yemen-saada-detention-center-claim"
+      ],
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 3
     }
   },
   "audio": {

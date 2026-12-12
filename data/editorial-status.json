@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T17:00:49+00:00",
+  "generated_at": "2026-12-12T17:01:25+00:00",
   "counts": {
-    "open": 94,
-    "due": 77,
-    "closed": 97
+    "open": 92,
+    "due": 79,
+    "closed": 99
   },
   "due_items": [
     {
@@ -286,7 +286,7 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 65,
+  "remaining_due": 67,
   "open_items": [
     {
       "lead_id": "lead:cbc14e47407bcef71053acc3",
@@ -2064,7 +2064,7 @@
       "reason": "联合国具体新闻链接返回不可访问；替代检索得到12月7日不同简报、WFP国家页和较早粮食展望，不能确认12月11日新简报统计及分项事实。",
       "last_reviewed_at": "2026-12-12T13:01:18.710Z",
       "retry_at": "2026-12-12T17:01:18+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "name": "news.un.org",
@@ -2087,7 +2087,7 @@
       "reason": "实际核读LB.ua 12月10日当地军政部门通报，但尚未登记该域名；另读路透社同日多城市袭击及不同时间的扎波罗热伤情报道，无法确认是否同一住宅事件；不合并12月11日公共交通事件。",
       "last_reviewed_at": "2026-12-12T13:01:18.710Z",
       "retry_at": "2026-12-12T17:01:18+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "name": "en.lb.ua",
@@ -2286,32 +2286,6 @@
         "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069"
       ],
       "audit_file": "data/editorial-runs/20261213-0054-queue-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "20261210-yemen-government-fighting-statement",
-      "title": "半岛电视台：也门政府称塔伊兹通信服务遭胡塞方面切断",
-      "reason": "Publication gate: Unsupported editorial change kind",
-      "last_reviewed_at": "2026-12-12T17:00:21.801Z",
-      "retry_at": "2026-12-12T21:00:21+00:00",
-      "due": false,
-      "sources": [],
-      "lead_versions": [],
-      "candidate_ids": [],
-      "audit_file": "data/editorial-runs/20261213-0100-followup-d.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "20261211-yemen-saada-detention-center-claim",
-      "title": "路透社：胡塞方面更新也门北部拘押设施遭袭的伤亡通报",
-      "reason": "Publication gate: Unsupported editorial change kind",
-      "last_reviewed_at": "2026-12-12T17:00:21.801Z",
-      "retry_at": "2026-12-12T21:00:21+00:00",
-      "due": false,
-      "sources": [],
-      "lead_versions": [],
-      "candidate_ids": [],
-      "audit_file": "data/editorial-runs/20261213-0100-followup-d.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -3012,6 +2986,13 @@
       "reason": "Matching approved input actually stored; public record exists."
     },
     {
+      "lead_id": "20261210-yemen-government-fighting-statement",
+      "title": "半岛电视台：也门政府称塔伊兹通信服务遭胡塞方面切断",
+      "status": "published",
+      "event_id": "20261210-yemen-government-fighting-statement",
+      "reason": "Matching approved input actually stored; public record exists."
+    },
+    {
       "lead_id": "20261208-fiji-australia-palm-mou-approval",
       "title": "斐济内阁批准签署新版澳大利亚劳工流动计划备忘录",
       "status": "published",
@@ -3087,6 +3068,13 @@
       "reason": "Matching approved input actually stored; public record exists."
     },
     {
+      "lead_id": "20261211-yemen-saada-detention-center-claim",
+      "title": "路透社：胡塞方面更新也门北部拘押设施遭袭的伤亡通报",
+      "status": "published",
+      "event_id": "20261211-yemen-saada-detention-center-claim",
+      "reason": "Matching approved input actually stored; public record exists."
+    },
+    {
       "lead_id": "20261211-six-country-immigration-data-vulnerability",
       "title": "澳大利亚广播公司：六国移民信息系统漏洞引发英国调查",
       "status": "published",
@@ -3105,7 +3093,7 @@
         "recent_new_events": 0,
         "older_backfills": 1,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

@@ -1,0 +1,69 @@
+{
+  "run_id": "20261212-0850-review-d-005627378",
+  "input_file": "20261212-0850-review-d-005627378.json",
+  "input_hash": "407f70aac80bddc7bd614f7d57fac84c48638f111ce8a8d81e473795915b92ff",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-12T00:56:27.378Z",
+  "processed_at": "2026-12-12T00:56:44+00:00",
+  "coverage_notes": "首两批后复读队列，三项进一步核读并关联旧事件，无source_resolution_ids。其余新展示待办未开始全文核读，保留队列；未取得08:30聊天交接新回执。",
+  "decisions": [
+    {
+      "lead_id": "lead:4a4520f116374cfccc3960f5",
+      "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+      "reason": "核读CNA转载路透社12月7日报道；企业称疑似客户资料样本上网，未确认样本内容。属于12月8日再次隔离系统前的较早阶段，现有12月8日记录已包含约1400万客户受影响及12月10日供应链后续；不另发为今日增量。",
+      "sources": [
+        {
+          "url": "https://www.channelnewsasia.com/business/australia-woolworths-customer-data-published-online-cyber-attack-6608581"
+        }
+      ],
+      "candidate_ids": [
+        "lead:4a4520f116374cfccc3960f5",
+        "87c5b32d556af2fa835d6a2e2110dc60f5d3ec940825180cdb83511da9313f0f"
+      ],
+      "lead_versions": [
+        "66f9190a53fb6072f023f9b17da66505423ec61a7ea1685b5c6ddacdcd075c32"
+      ],
+      "related_event_id": "20261208-woolworths-second-cyber-incident",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:4b3f6594cb93a167dae5a77c",
+      "title": "PCRIC and WFP put pre-arranged Cyclone finance in place for five Pacific Island countries as El Niño strengthens",
+      "reason": "实际核读PINA 12月5日报道；五国、三年、每年390万美元上限及参数触发赔付均已收录，原事件亦已有粮食署12月7日官方通报，无新进展。",
+      "sources": [
+        {
+          "url": "https://pina.com.fj/2026/12/05/pcric-and-wfp-put-pre-arranged-cyclone-finance-in-place-for-five-pacific-island-countries-as-el-nino-strengthens/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:4b3f6594cb93a167dae5a77c",
+        "29f955b540627ce7f49418a55a3a4cfb631509c4cf211e259df94a963ab6389b"
+      ],
+      "lead_versions": [
+        "12808be0c5d0dcd0b14b42d8276cb42bec21c872d428c143cd6382195eeaa3b9"
+      ],
+      "related_event_id": "20261205-pacific-wfp-cyclone-insurance",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:7d7d2be10929f54e3ac836d3",
+      "title": "Houthis strike skyscraper in centre of Saudi capital",
+      "reason": "实际核读CNA转载AFP 12月6日报道；与原事件同一URL、日期及双方声明，无实质更新。",
+      "sources": [
+        {
+          "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086"
+        }
+      ],
+      "candidate_ids": [
+        "lead:7d7d2be10929f54e3ac836d3",
+        "2066262c70e42d604fc1762b46bf560ba2c0102a3e30cdedc5d4a73d317ee34e"
+      ],
+      "lead_versions": [
+        "d6f7f49c741f0b3f5d5603302a1da0ec9c093ca1ffd25d75e40af432d1dbdd4a"
+      ],
+      "related_event_id": "20261206-riyadh-faisaliah-drone-strike",
+      "decision": "rejected"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

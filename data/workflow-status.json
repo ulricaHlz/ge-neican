@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:58:42+00:00",
+  "generated_at": "2026-12-12T13:01:46+00:00",
   "date": "2026-12-12",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 61,
+      "held": 62,
       "pending": 7371,
-      "processed": 265,
-      "recheck_due": 51,
-      "retry_due": 25,
+      "processed": 268,
+      "recheck_due": 50,
+      "retry_due": 22,
       "update_candidate": 26
     },
-    "generated_at": "2026-12-12T12:58:42+00:00",
+    "generated_at": "2026-12-12T13:01:46+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 88,
-      "due": 73,
-      "closed": 97
+      "open": 86,
+      "due": 69,
+      "closed": 99
     },
     "due_items": [
       {
@@ -294,21 +294,26 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 61
+    "remaining_due": 57
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261212-2050-evening-b-125815.json",
-    "reviewed_at": "2026-12-12T12:58:15.658Z",
+    "audit_file": "data/editorial-runs/20261212-2050-evening-c-130118.json",
+    "reviewed_at": "2026-12-12T13:01:18.710Z",
     "stored_event_ids": [
-      "20261209-fiji-parliament-dissolution-date",
-      "20261211-sudan-un-sanctions-renewal",
-      "20261211-ukraine-zaporizhzhia-civilian-transport-strikes",
-      "20261212-serbia-defense-factory-explosion",
-      "20261212-spain-puigdemont-return"
+      "20261210-us-senate-kuwait-investigation-hearing"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:113979caf8578bf90e6c5910",
+        "reason": "联合国具体新闻链接返回不可访问；替代检索得到12月7日不同简报、WFP国家页和较早粮食展望，不能确认12月11日新简报统计及分项事实。"
+      },
+      {
+        "lead_id": "lead:b7b36fa19125818327daaac7",
+        "reason": "实际核读LB.ua 12月10日当地军政部门通报，但尚未登记该域名；另读路透社同日多城市袭击及不同时间的扎波罗热伤情报道，无法确认是否同一住宅事件；不合并12月11日公共交通事件。"
+      }
+    ],
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-12",
@@ -339,10 +344,10 @@
         "target_gap": 0
       },
       "美洲": {
-        "new_publications": 10,
-        "recent_new_events": 10,
+        "new_publications": 11,
+        "recent_new_events": 11,
         "older_backfills": 0,
-        "earlier_event_dates": 10,
+        "earlier_event_dates": 11,
         "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -401,11 +406,12 @@
         "20261209-us-israel-regional-diplomacy-review",
         "20261210-gaza-winter-storm-shelter-crisis",
         "20261210-turkiye-iom-gaza-aid-appeal",
+        "20261210-us-senate-kuwait-investigation-hearing",
         "20261211-global-oil-price-decline",
         "20261211-hormuz-tanker-late-report",
         "20261211-israel-settler-administrative-detention-policy"
       ],
-      "distinct_events": 7,
+      "distinct_events": 8,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

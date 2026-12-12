@@ -1,15 +1,93 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:55:06+00:00",
+  "generated_at": "2026-12-12T12:58:42+00:00",
   "counts": {
-    "held": 68,
-    "pending": 7373,
+    "held": 61,
+    "pending": 7371,
     "processed": 265,
-    "recheck_due": 49,
-    "retry_due": 18,
+    "recheck_due": 51,
+    "retry_due": 25,
     "update_candidate": 26
   },
   "items": [
+    {
+      "lead_id": "lead:29dbef76728591d3f3d3d9dd",
+      "title": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/43-us-troops-wounded-in-iran-attack-in-kuwait-more-than-previously-reported-report/4155283"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ed85ed4f2e4035bb645123db2bc9450cc7e972c34462edb0270540e7bde6d3d7"
+      ],
+      "observations": [
+        {
+          "input_id": "c789d0e7c229eb04a7eaae298e7fc1aa468c5343a3511952b9ce0a9256b48b6c",
+          "version": "ed85ed4f2e4035bb645123db2bc9450cc7e972c34462edb0270540e7bde6d3d7",
+          "title": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c789d0e7c229eb04a7eaae298e7fc1aa468c5343a3511952b9ce0a9256b48b6c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "读AA及华盛顿邮报的报道：为今年3月旧袭击调查材料中新披露的伤情数字，报告尚未公开。需检查完整既有事件索引及适用调查披露归属字段，不把旧袭击当作新袭击。",
+      "retry_at": "2026-12-12T12:57:49.354000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:09:00+00:00",
+      "first_seen_at": "2026-12-11T10:09:00+00:00"
+    },
+    {
+      "lead_id": "lead:113979caf8578bf90e6c5910",
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168981"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bf5e8816025e31b2244033908cae062be73df3579d0b36d1e20070984f92d48a"
+      ],
+      "observations": [
+        {
+          "input_id": "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
+          "version": "bf5e8816025e31b2244033908cae062be73df3579d0b36d1e20070984f92d48a",
+          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "UN News原链接robots禁止；已核读联合国12月10日记者会也门段及转载，塔伊兹物流与粮食风险明确，需检查un.org来源登记与既有也门人道事件关联。",
+      "retry_at": "2026-12-12T12:57:49.354000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
     {
       "lead_id": "lead:1bc8128fcc5c2a6613bf52f8",
       "title": "PM to take up cyber attack surge fight with AI bosses",
@@ -91,6 +169,125 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:b699023c74c6d397f74ec7e9",
+      "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+      "urls": [
+        "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bbbc5b467c8e01ac212f2d992e8488e90c4df8100424f6f83744224b15445e95"
+      ],
+      "observations": [
+        {
+          "input_id": "f09d27b949f6bfa7b28207ea6fd65f2c89d281c1ecaf393118cb6429b17b0b82",
+          "version": "bbbc5b467c8e01ac212f2d992e8488e90c4df8100424f6f83744224b15445e95",
+          "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f09d27b949f6bfa7b28207ea6fd65f2c89d281c1ecaf393118cb6429b17b0b82"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24具体网页未核读，仅发现视频简介及转载；与已发布12月10日基辅等地基础设施袭击可能为同一轮，待原文确认新增桥梁通行状态。",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:b7b36fa19125818327daaac7",
+      "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/10/53807_high-rise_building_catches_fire.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c"
+      ],
+      "observations": [
+        {
+          "input_id": "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47",
+          "version": "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c",
+          "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已读LB.ua正文，12月10日扎波罗热地方政府伤情更新；待确认与已发布当日跨城市袭击记录的独立事件边界，LB.ua未登记。",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:00d5b59a293ab289ef1adaa4",
+      "title": "Ethiopian Airlines to manage Mozambique’s national carrier for next 10 years",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/ethiopian-airlines-to-manage-mozambique-s-national-carrier-for-next-10-years/4153745"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7eac6736620bdb1dbca3af414f1f255e7f45d63aba176d76761594727c498eb5"
+      ],
+      "observations": [
+        {
+          "input_id": "d35ebb2e80a13d51dcb311880e4fd18f41987b00fadf8ae261735e3c90cfaeae",
+          "version": "7eac6736620bdb1dbca3af414f1f255e7f45d63aba176d76761594727c498eb5",
+          "title": "Ethiopian Airlines to manage Mozambique’s national carrier for next 10 years",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d35ebb2e80a13d51dcb311880e4fd18f41987b00fadf8ae261735e3c90cfaeae"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [
+        "20261208-mozambique-ethiopian-airlines-management"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:64b1ebc7ca0aa3690f94f323",
@@ -366,10 +563,10 @@
       "first_seen_at": "2026-12-08T04:35:35+00:00"
     },
     {
-      "lead_id": "lead:e357792d4420a6230be02d97",
-      "title": "ESSPASS: Council backs digital social security documents to facilitate free movement in the EU",
+      "lead_id": "lead:c62a796e7f46a04b8cb3abed",
+      "title": "Bangladesh acusa a India de violar su espacio aéreo tras detectar la entrada de nueve drones",
       "urls": [
-        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/esspass-council-backs-digital-social-security-documents-to-facilitate-free-movement-in-the-eu/"
+        "https://www.europapress.es/internacional/noticia-bangladesh-acusa-india-violar-espacio-aereo-detectar-entrada-nueve-drones-20261208005033.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -377,218 +574,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "415a1ea3b84ec67cbf7b70a2539b1fc23b5791df3607557f2921271c0c93e5d7"
+        "67074d539050132d70615fa80e21719067338fbce5588b02776de60658d603b8"
       ],
       "observations": [
         {
-          "input_id": "813c10ef5df2d35dab85661489287c94bce4da45fe6770f824f1de6844b7af3e",
-          "version": "415a1ea3b84ec67cbf7b70a2539b1fc23b5791df3607557f2921271c0c93e5d7",
-          "title": "ESSPASS: Council backs digital social security documents to facilitate free movement in the EU",
+          "input_id": "a231fdc347d9e426ef3308bdf5db18786aa7e3661720cb3c0ec45aaf5b765bef",
+          "version": "67074d539050132d70615fa80e21719067338fbce5588b02776de60658d603b8",
+          "title": "Bangladesh acusa a India de violar su espacio aéreo tras detectar la entrada de nueve drones",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "813c10ef5df2d35dab85661489287c94bce4da45fe6770f824f1de6844b7af3e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261207-eu-esspass-council-position"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:fed431c36b8e64dc91cee4c3",
-      "title": "Military deploys three aircraft to evacuate residents from Wamena",
-      "urls": [
-        "https://en.antaranews.com/news/447683/military-deploys-three-aircraft-to-evacuate-residents-from-wamena"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ccbdac49bd15269d28e3df1e9d9fd98bc08d1b12dbb873c8c27397e394f76b69"
-      ],
-      "observations": [
-        {
-          "input_id": "09fcda5fd9ae5e7720c1a0dde24fce8d358d2ff4ce4b28e620f6d44ed1aa6f0b",
-          "version": "ccbdac49bd15269d28e3df1e9d9fd98bc08d1b12dbb873c8c27397e394f76b69",
-          "title": "Military deploys three aircraft to evacuate residents from Wamena",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "09fcda5fd9ae5e7720c1a0dde24fce8d358d2ff4ce4b28e620f6d44ed1aa6f0b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:00bcbfcbfc2753e54c6c37ec",
-      "title": "Trump demands ‘retribution’ over fatal subway attack",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b6a5ffb06827a4441334458ed5499d146c26c7cded310ac2eb52e28ae9143e1f"
-      ],
-      "observations": [
-        {
-          "input_id": "46fef6d4a3e10246659dd8300667e7312b1a3319db1ce4a2bdf6ff0e23ca4e33",
-          "version": "b6a5ffb06827a4441334458ed5499d146c26c7cded310ac2eb52e28ae9143e1f",
-          "title": "Trump demands ‘retribution’ over fatal subway attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "46fef6d4a3e10246659dd8300667e7312b1a3319db1ce4a2bdf6ff0e23ca4e33"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:06:59+00:00",
-      "first_seen_at": "2026-12-08T07:06:59+00:00"
-    },
-    {
-      "lead_id": "lead:502147c17ef377e9646becc4",
-      "title": "Bijdrage van € 350 miljoen voor Oekraïne",
-      "urls": [
-        "https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekraïne"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b49b0d8a3a0945fc64b74d2e0e8a97a0f9b9c376fd6d7325de54764b2910244f"
-      ],
-      "observations": [
-        {
-          "input_id": "dbbef3d98cc4f63416c4dbd94dc6ef4dc00dcc5c21997cc8b522773cb5e06396",
-          "version": "b49b0d8a3a0945fc64b74d2e0e8a97a0f9b9c376fd6d7325de54764b2910244f",
-          "title": "Bijdrage van € 350 miljoen voor Oekraïne",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "dbbef3d98cc4f63416c4dbd94dc6ef4dc00dcc5c21997cc8b522773cb5e06396"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-09T07:02:26+00:00",
-      "related_event_ids": [
-        "20261207-netherlands-purl-ukraine-aid"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T07:06:59+00:00",
-      "first_seen_at": "2026-12-08T07:06:59+00:00"
-    },
-    {
-      "lead_id": "lead:6a6d912015c272bb8306be51",
-      "title": "'We are in Shock': British Jews react to fatal terror attack - and fume at the 'lax response' of the UK",
-      "urls": [
-        "https://www.ynetnews.com/article/bkyzzo1g2"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0231a5602ff7e10d50b7fb3ef92da914ce73fc531c93ec83de99671a834dae0b"
-      ],
-      "observations": [
-        {
-          "input_id": "5cdd69d0b6bc084ae66b8364824fd496342e808bd39f8a39cb5c51257d9ae79b",
-          "version": "0231a5602ff7e10d50b7fb3ef92da914ce73fc531c93ec83de99671a834dae0b",
-          "title": "'We are in Shock': British Jews react to fatal terror attack - and fume at the 'lax response' of the UK",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "5cdd69d0b6bc084ae66b8364824fd496342e808bd39f8a39cb5c51257d9ae79b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:06:59+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
-    },
-    {
-      "lead_id": "lead:c161924675bf6ff8ef55d6fd",
-      "title": "Israeli man, 61, found dead in Buenos Aires hotel",
-      "urls": [
-        "https://www.ynetnews.com/article/sjqzp2heql"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7ff1c95fe24e99d30539e49f97568e20a651fa17ed088b0acf6d1f2948a202cb"
-      ],
-      "observations": [
-        {
-          "input_id": "92fac0fdb9d3e62612d0ab1770c2dd8463048ee4347d5f0ba6e242096d27d615",
-          "version": "7ff1c95fe24e99d30539e49f97568e20a651fa17ed088b0acf6d1f2948a202cb",
-          "title": "Israeli man, 61, found dead in Buenos Aires hotel",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "92fac0fdb9d3e62612d0ab1770c2dd8463048ee4347d5f0ba6e242096d27d615"
+        "a231fdc347d9e426ef3308bdf5db18786aa7e3661720cb3c0ec45aaf5b765bef"
       ],
       "channels": [
         "discovery"
@@ -600,14 +598,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
+      "latest_observed_at": "2026-12-08T07:34:12+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:c1ce2f7408fa10bd1bc5c2e1",
-      "title": "Cuba warns airspace violation will not go unpunished, urges US to prevent further incursions",
+      "lead_id": "lead:c6a14fffcabcb50c176166ed",
+      "title": "探“班”新国企 | 三峡踏浪千帆过，黄金水道护航人",
       "urls": [
-        "https://www.aa.com.tr/en/americas/cuba-warns-airspace-violation-will-not-go-unpunished-urges-us-to-prevent-further-incursions/4152436"
+        "https://finance.people.com.cn/n1/2026/1208/c1004-40847649.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -615,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "76a1310deda4f888d9e5b77467d6895cd455c0472176f89c0bdcc2dc140d115e"
+        "b193764b61f919b51a50725705464a6f845b4200c1acff0a29e06a94bf0cfc26"
       ],
       "observations": [
         {
-          "input_id": "85a1806f0f5f6e5dd39565a3eaadc566d170eb5e3d3093a3623965c57346353b",
-          "version": "76a1310deda4f888d9e5b77467d6895cd455c0472176f89c0bdcc2dc140d115e",
-          "title": "Cuba warns airspace violation will not go unpunished, urges US to prevent further incursions",
+          "input_id": "86e3f5e04ed8574c330c3d7988bbbf4a7bd8062d9c5672e443a068827424865c",
+          "version": "b193764b61f919b51a50725705464a6f845b4200c1acff0a29e06a94bf0cfc26",
+          "title": "探“班”新国企 | 三峡踏浪千帆过，黄金水道护航人",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "85a1806f0f5f6e5dd39565a3eaadc566d170eb5e3d3093a3623965c57346353b"
+        "86e3f5e04ed8574c330c3d7988bbbf4a7bd8062d9c5672e443a068827424865c"
       ],
       "channels": [
         "discovery"
@@ -639,14 +637,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
+      "latest_observed_at": "2026-12-08T07:34:12+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:c37034018e2336090e78a0de",
-      "title": "Saudi investors explore Manchester United takeover worth up to $10B: Report",
+      "lead_id": "lead:c9c6eff3548f0ca0ef7e425c",
+      "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa",
       "urls": [
-        "https://www.aa.com.tr/en/sports/saudi-investors-explore-manchester-united-takeover-worth-up-to-10b-report/4152509"
+        "https://www.hiiraan.com/news4/2026/Dec/206936/hospital_hit_during_heavy_fighting_in_southern_somali_city_of_baidoa.aspx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -654,19 +652,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6aebe4d8b581e56f3890d394ab2bc6d5c1c831e8e2b84a26738ff4d7f4dcbbbc"
+        "99c81903c76cdac136567e04c624cb4b1e909f5f2c09d5338ffbce730a73ba3a"
       ],
       "observations": [
         {
-          "input_id": "3517c6969b6892ea96c4c0a5853a6a9123cba43c44e0a612f2de720562329080",
-          "version": "6aebe4d8b581e56f3890d394ab2bc6d5c1c831e8e2b84a26738ff4d7f4dcbbbc",
-          "title": "Saudi investors explore Manchester United takeover worth up to $10B: Report",
+          "input_id": "5f0e76c060d40b8fca7d9b495bb40a039636e9d4aa01412665146977874131b5",
+          "version": "99c81903c76cdac136567e04c624cb4b1e909f5f2c09d5338ffbce730a73ba3a",
+          "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "3517c6969b6892ea96c4c0a5853a6a9123cba43c44e0a612f2de720562329080"
+        "5f0e76c060d40b8fca7d9b495bb40a039636e9d4aa01412665146977874131b5"
       ],
       "channels": [
         "discovery"
@@ -678,14 +676,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
+      "latest_observed_at": "2026-12-08T07:34:12+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:c3d8d692396704dabad6e73d",
-      "title": "Hezbollah calls for nationwide shutdown, protests in Lebanon",
+      "lead_id": "lead:c9fc44574d9ecb414ccfd2a6",
+      "title": "Somali prime minister dismisses state minister over alleged gun controversy",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/hezbollah-calls-for-nationwide-shutdown-protests-in-lebanon/4152414"
+        "https://www.hiiraan.com/news4/2026/Dec/206946/somali_prime_minister_dismisses_state_minister_over_alleged_gun_controversy.aspx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -693,19 +691,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "dfe78edd441ec0c1aaa00e6ca7d3bfb2ed9357220646c64a58ced4689000024e"
+        "534ae3bb39835080f03ba936baebb2d36d36380c7d4c70e277586edb8249817a"
       ],
       "observations": [
         {
-          "input_id": "71f2fad12bc3fdd71b571d2f490d39477ace0b72cbc218c18cac45cdcc171458",
-          "version": "dfe78edd441ec0c1aaa00e6ca7d3bfb2ed9357220646c64a58ced4689000024e",
-          "title": "Hezbollah calls for nationwide shutdown, protests in Lebanon",
+          "input_id": "d87226b21156e228417bc7f21cc0f9a9a8e942ef5f93b2f13bab4424cea83cb1",
+          "version": "534ae3bb39835080f03ba936baebb2d36d36380c7d4c70e277586edb8249817a",
+          "title": "Somali prime minister dismisses state minister over alleged gun controversy",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "71f2fad12bc3fdd71b571d2f490d39477ace0b72cbc218c18cac45cdcc171458"
+        "d87226b21156e228417bc7f21cc0f9a9a8e942ef5f93b2f13bab4424cea83cb1"
       ],
       "channels": [
         "discovery"
@@ -717,14 +715,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
+      "latest_observed_at": "2026-12-08T07:34:12+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:c3fb4e23537b44b53b011bcf",
-      "title": "Lebanese president refers Hezbollah explosives case to Judicial Council",
+      "lead_id": "lead:cafb1589b87b76ed8fbdeeac",
+      "title": "央地协同，可以把央企资本、技术、产业优势同地方区位、资源、场景优势结合。对老工业城市而言，底盘厚是基础，链条强才是关键，既要接上断点，也要做强优势环节，把短链条向两头延伸。",
       "urls": [
-        "https://aa.com.tr/en/middle-east/lebanese-president-refers-hezbollah-explosives-case-to-judicial-council/4151740"
+        "https://finance.people.com.cn/n1/2026/1205/c1004-40846245.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -732,19 +730,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5673688f60700bfe3561fe784ba9a6b4ab1dd0cd58d543c0529887e307619445"
+        "01a6718ed4f3addb2a06e552266f11ea5d7e9ca7bbc9e33b96130d20efece042"
       ],
       "observations": [
         {
-          "input_id": "4c4ba0bfe69ddd5582364c26cc01a85452c2ab8e8e67978397699a748372bff6",
-          "version": "5673688f60700bfe3561fe784ba9a6b4ab1dd0cd58d543c0529887e307619445",
-          "title": "Lebanese president refers Hezbollah explosives case to Judicial Council",
+          "input_id": "aafc3a7f610a54400ed149a04ccacafb5fdf5200533b444c7aec01576f74800d",
+          "version": "01a6718ed4f3addb2a06e552266f11ea5d7e9ca7bbc9e33b96130d20efece042",
+          "title": "央地协同，可以把央企资本、技术、产业优势同地方区位、资源、场景优势结合。对老工业城市而言，底盘厚是基础，链条强才是关键，既要接上断点，也要做强优势环节，把短链条向两头延伸。",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4c4ba0bfe69ddd5582364c26cc01a85452c2ab8e8e67978397699a748372bff6"
+        "aafc3a7f610a54400ed149a04ccacafb5fdf5200533b444c7aec01576f74800d"
       ],
       "channels": [
         "discovery"
@@ -756,14 +754,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
+      "latest_observed_at": "2026-12-08T07:34:12+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:d31bed96994cfa5cb5f50961",
-      "title": "Armed Guards on Bulker Exchange Gunfire with Pirates off Yemen",
+      "lead_id": "lead:cafe2e4d1bbbc01358ef611d",
+      "title": "本报北京12月7日电（记者王海磬）中国消费者协会7日发布2026年“提升消费品质”消费维权年主题调查结果。调查显示，我国消费环境总体稳中向好，消费市场由规模扩张加快转向品质提升，消费者消费信心稳步回升，以旧换新政策得到广大消费者高度认可。",
       "urls": [
-        "https://news.maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen"
+        "https://finance.people.com.cn/n1/2026/1208/c1004-40847404.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -771,19 +769,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "46288234f6f17fa30fd18697848937f55ac8cfca337504e3f39fc958b5d1bb19"
+        "4e7182ed079a01d3c71c6777e6fcf69eabde042c46b766a728e2df3cd219cb2b"
       ],
       "observations": [
         {
-          "input_id": "8fbdc769bf5021763bb17c0a55539c72e0bd246208fef6e37c0eeda58dd7674d",
-          "version": "46288234f6f17fa30fd18697848937f55ac8cfca337504e3f39fc958b5d1bb19",
-          "title": "Armed Guards on Bulker Exchange Gunfire with Pirates off Yemen",
+          "input_id": "c9a030b7f73128dd106ad87b6cd7f732b56878a1e0d2093060a423f7f138fdc9",
+          "version": "4e7182ed079a01d3c71c6777e6fcf69eabde042c46b766a728e2df3cd219cb2b",
+          "title": "本报北京12月7日电（记者王海磬）中国消费者协会7日发布2026年“提升消费品质”消费维权年主题调查结果。调查显示，我国消费环境总体稳中向好，消费市场由规模扩张加快转向品质提升，消费者消费信心稳步回升，以旧换新政策得到广大消费者高度认可。",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "8fbdc769bf5021763bb17c0a55539c72e0bd246208fef6e37c0eeda58dd7674d"
+        "c9a030b7f73128dd106ad87b6cd7f732b56878a1e0d2093060a423f7f138fdc9"
       ],
       "channels": [
         "discovery"
@@ -795,35 +793,35 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
+      "latest_observed_at": "2026-12-08T07:34:12+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
     }
   ],
-  "remaining_actionable": 7446,
+  "remaining_actionable": 7453,
   "priority_item_ids": [
+    "lead:29dbef76728591d3f3d3d9dd",
+    "lead:113979caf8578bf90e6c5910",
     "lead:1bc8128fcc5c2a6613bf52f8",
     "lead:57d1908c9e4ea7fb27e47f16",
+    "lead:b699023c74c6d397f74ec7e9",
+    "lead:b7b36fa19125818327daaac7",
+    "lead:00d5b59a293ab289ef1adaa4",
     "lead:64b1ebc7ca0aa3690f94f323",
     "lead:85ffa3c7b1957f6158240339",
     "lead:8e1a6cfce7ccec4eff66da48",
     "lead:9344d6f8afefbdd8fa96f933",
     "lead:b34601217f70ee9260dd39c4",
     "lead:c9c5f08e6bf97d5be0034ce1",
-    "lead:daa8d9b15c969057e018fb34",
-    "lead:e357792d4420a6230be02d97",
-    "lead:fed431c36b8e64dc91cee4c3",
-    "lead:00bcbfcbfc2753e54c6c37ec",
-    "lead:502147c17ef377e9646becc4",
-    "lead:6a6d912015c272bb8306be51"
+    "lead:daa8d9b15c969057e018fb34"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:c161924675bf6ff8ef55d6fd",
-    "lead:c1ce2f7408fa10bd1bc5c2e1",
-    "lead:c37034018e2336090e78a0de",
-    "lead:c3d8d692396704dabad6e73d",
-    "lead:c3fb4e23537b44b53b011bcf",
-    "lead:d31bed96994cfa5cb5f50961"
+    "lead:c62a796e7f46a04b8cb3abed",
+    "lead:c6a14fffcabcb50c176166ed",
+    "lead:c9c6eff3548f0ca0ef7e425c",
+    "lead:c9fc44574d9ecb414ccfd2a6",
+    "lead:cafb1589b87b76ed8fbdeeac",
+    "lead:cafe2e4d1bbbc01358ef611d"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124797

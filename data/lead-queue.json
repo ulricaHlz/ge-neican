@@ -1,15 +1,93 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:55:06+00:00",
+  "generated_at": "2026-12-12T12:58:42+00:00",
   "counts": {
-    "held": 68,
-    "pending": 7373,
+    "held": 61,
+    "pending": 7371,
     "processed": 265,
-    "recheck_due": 49,
-    "retry_due": 18,
+    "recheck_due": 51,
+    "retry_due": 25,
     "update_candidate": 26
   },
   "entries": [
+    {
+      "lead_id": "lead:29dbef76728591d3f3d3d9dd",
+      "title": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/43-us-troops-wounded-in-iran-attack-in-kuwait-more-than-previously-reported-report/4155283"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ed85ed4f2e4035bb645123db2bc9450cc7e972c34462edb0270540e7bde6d3d7"
+      ],
+      "observations": [
+        {
+          "input_id": "c789d0e7c229eb04a7eaae298e7fc1aa468c5343a3511952b9ce0a9256b48b6c",
+          "version": "ed85ed4f2e4035bb645123db2bc9450cc7e972c34462edb0270540e7bde6d3d7",
+          "title": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c789d0e7c229eb04a7eaae298e7fc1aa468c5343a3511952b9ce0a9256b48b6c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "读AA及华盛顿邮报的报道：为今年3月旧袭击调查材料中新披露的伤情数字，报告尚未公开。需检查完整既有事件索引及适用调查披露归属字段，不把旧袭击当作新袭击。",
+      "retry_at": "2026-12-12T12:57:49.354000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:09:00+00:00",
+      "first_seen_at": "2026-12-11T10:09:00+00:00"
+    },
+    {
+      "lead_id": "lead:113979caf8578bf90e6c5910",
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168981"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bf5e8816025e31b2244033908cae062be73df3579d0b36d1e20070984f92d48a"
+      ],
+      "observations": [
+        {
+          "input_id": "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
+          "version": "bf5e8816025e31b2244033908cae062be73df3579d0b36d1e20070984f92d48a",
+          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "UN News原链接robots禁止；已核读联合国12月10日记者会也门段及转载，塔伊兹物流与粮食风险明确，需检查un.org来源登记与既有也门人道事件关联。",
+      "retry_at": "2026-12-12T12:57:49.354000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
     {
       "lead_id": "lead:1bc8128fcc5c2a6613bf52f8",
       "title": "PM to take up cyber attack surge fight with AI bosses",
@@ -91,6 +169,125 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:b699023c74c6d397f74ec7e9",
+      "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+      "urls": [
+        "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bbbc5b467c8e01ac212f2d992e8488e90c4df8100424f6f83744224b15445e95"
+      ],
+      "observations": [
+        {
+          "input_id": "f09d27b949f6bfa7b28207ea6fd65f2c89d281c1ecaf393118cb6429b17b0b82",
+          "version": "bbbc5b467c8e01ac212f2d992e8488e90c4df8100424f6f83744224b15445e95",
+          "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f09d27b949f6bfa7b28207ea6fd65f2c89d281c1ecaf393118cb6429b17b0b82"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24具体网页未核读，仅发现视频简介及转载；与已发布12月10日基辅等地基础设施袭击可能为同一轮，待原文确认新增桥梁通行状态。",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:b7b36fa19125818327daaac7",
+      "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/10/53807_high-rise_building_catches_fire.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c"
+      ],
+      "observations": [
+        {
+          "input_id": "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47",
+          "version": "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c",
+          "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已读LB.ua正文，12月10日扎波罗热地方政府伤情更新；待确认与已发布当日跨城市袭击记录的独立事件边界，LB.ua未登记。",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:00d5b59a293ab289ef1adaa4",
+      "title": "Ethiopian Airlines to manage Mozambique’s national carrier for next 10 years",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/ethiopian-airlines-to-manage-mozambique-s-national-carrier-for-next-10-years/4153745"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7eac6736620bdb1dbca3af414f1f255e7f45d63aba176d76761594727c498eb5"
+      ],
+      "observations": [
+        {
+          "input_id": "d35ebb2e80a13d51dcb311880e4fd18f41987b00fadf8ae261735e3c90cfaeae",
+          "version": "7eac6736620bdb1dbca3af414f1f255e7f45d63aba176d76761594727c498eb5",
+          "title": "Ethiopian Airlines to manage Mozambique’s national carrier for next 10 years",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d35ebb2e80a13d51dcb311880e4fd18f41987b00fadf8ae261735e3c90cfaeae"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [
+        "20261208-mozambique-ethiopian-airlines-management"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:64b1ebc7ca0aa3690f94f323",
@@ -20765,45 +20962,6 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:6d868d676b32b948795c5c3e",
-      "title": "News Fijians to decide constitution's future: PAP The People’s Alliance says Fijians must be given the final say on the country’s supreme law, insisting that the Constitution Amendment Bill 2026, also known as Bill 32, will allow people to decide the future of the Constitution through Fiji’s first national referendum. December 12, 2026 2:43 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/fijians-to-decide-constitutions-future-pap/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "167301b31b9413186136f236544f1f8e415f19f08f94979c4ed14b4fdc3b755c"
-      ],
-      "observations": [
-        {
-          "input_id": "1ac7a2c2b24122cbd4c813488df4c0227affa96eec66cc0d8afca97fdad6e614",
-          "version": "167301b31b9413186136f236544f1f8e415f19f08f94979c4ed14b4fdc3b755c",
-          "title": "News Fijians to decide constitution's future: PAP The People’s Alliance says Fijians must be given the final say on the country’s supreme law, insisting that the Constitution Amendment Bill 2026, also known as Bill 32, will allow people to decide the future of the Constitution through Fiji’s first national referendum. December 12, 2026 2:43 pm",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1ac7a2c2b24122cbd4c813488df4c0227affa96eec66cc0d8afca97fdad6e614"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
       "lead_id": "lead:6d876a907a6e4da4f7f0f071",
       "title": "La Corte Suprema establece que el depósito unilateral y tardío de la indemnización por despido arbitrario no implica que el trabajador acepte la tutela resarcitoria.",
       "urls": [
@@ -37676,45 +37834,6 @@
       ],
       "candidate_ids": [
         "a9e3a3a716b9bcef78b180bae3bf32b95854d42eee2f7f4f9b28810934182b2c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:09:00+00:00",
-      "first_seen_at": "2026-12-11T10:09:00+00:00"
-    },
-    {
-      "lead_id": "lead:89d99cd52b753cfb0ec63bf5",
-      "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0b64e5fe6cfa1c314d26e8ea2273cf52e3b5489edce43a52ca09a99c7bb7dc94"
-      ],
-      "observations": [
-        {
-          "input_id": "730b53ed5864b19122b99e219349a7ad6a8483a5aff6ec20109b72056deef3a7",
-          "version": "0b64e5fe6cfa1c314d26e8ea2273cf52e3b5489edce43a52ca09a99c7bb7dc94",
-          "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "730b53ed5864b19122b99e219349a7ad6a8483a5aff6ec20109b72056deef3a7"
       ],
       "channels": [
         "discovery"
@@ -89132,6 +89251,84 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
+      "lead_id": "lead:00a4bfc75f0c87cfc49aefed",
+      "title": "Al menos tres muertos, incluida una niña de seis años, por ataques de Israel en Gaza",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluida-nina-seis-anos-ataques-israel-gaza-20261209183308.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0d4c5158b799ad1aea7d5e050085449fa698b40f14f31f567dd24cb6c70d33fb"
+      ],
+      "observations": [
+        {
+          "input_id": "0add0550f537125507fa9abc6076ecf3dd9fe80bf8cacdbfa9fb9a0d9a018b32",
+          "version": "0d4c5158b799ad1aea7d5e050085449fa698b40f14f31f567dd24cb6c70d33fb",
+          "title": "Al menos tres muertos, incluida una niña de seis años, por ataques de Israel en Gaza",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0add0550f537125507fa9abc6076ecf3dd9fe80bf8cacdbfa9fb9a0d9a018b32"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Europa Press标题与正文所列人员描述不清，且同日已发布加沙医疗报告，未确定是否同一统计口径。",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:00d0f026a2b9a0aa7974cb7b",
+      "title": "Iran’s supreme leader warns of US-Israeli attempts to sow discord among Iranians",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/iran-s-supreme-leader-warns-of-us-israeli-attempts-to-sow-discord-among-iranians/4153049"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6631502332e514bc08450dfbe3212effffcf976add4cc19a91416adf8156224c"
+      ],
+      "observations": [
+        {
+          "input_id": "49ec698ec846d4d15956c667b8ea2bde93db2dd9f5e98d85b30f027c82158bdc",
+          "version": "6631502332e514bc08450dfbe3212effffcf976add4cc19a91416adf8156224c",
+          "title": "Iran’s supreme leader warns of US-Israeli attempts to sow discord among Iranians",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "49ec698ec846d4d15956c667b8ea2bde93db2dd9f5e98d85b30f027c82158bdc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
       "lead_id": "lead:01a53bd533b625cb345a57d8",
       "title": "PREMIUM Samoa Police & Crime Search continues for young woman in Nofoali’i 09 December 2026, 4:35PM",
       "urls": [
@@ -89169,6 +89366,84 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-10T02:54:18+00:00",
       "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:01a9863c276336004b8dccff",
+      "title": "Germany Grants UNICEF New €50m Winter Aid Package for Ukraine",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/09/53740_germany_grants_unicef_new_50m.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c8735975f1f0a9c0d1a3cee8703b90af8c1332eabefeeeeb52f68a0dc512dd26"
+      ],
+      "observations": [
+        {
+          "input_id": "69bd2d2b07ee5054a90a2128493bb47ee413761acee4a1022581a7741d95bb66",
+          "version": "c8735975f1f0a9c0d1a3cee8703b90af8c1332eabefeeeeb52f68a0dc512dd26",
+          "title": "Germany Grants UNICEF New €50m Winter Aid Package for Ukraine",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "69bd2d2b07ee5054a90a2128493bb47ee413761acee4a1022581a7741d95bb66"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际读UNICEF 12月7日公告：5000万欧元新资金；待核查官方来源准入及原事件是否已覆盖，不把9日转载作为新日期。",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:021ad2f9e0b36e93f5f9ec8d",
+      "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
+      "urls": [
+        "https://www.dawn.com/news/2050111/iraq-bans-smash-hit-grand-theft-auto-vi-over-harmful-content"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "622c277e81f01033237e28a212194a09f0c33a03b990692003fea6c79716057f"
+      ],
+      "observations": [
+        {
+          "input_id": "18aa41bbe7a80d279d114c9a760d71867d0a7e4253026be9e493c9d97bd4092b",
+          "version": "622c277e81f01033237e28a212194a09f0c33a03b990692003fea6c79716057f",
+          "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "18aa41bbe7a80d279d114c9a760d71867d0a7e4253026be9e493c9d97bd4092b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已读The National和EPIC对12月9日监管禁售声明报道；原Dawn未取得正文，替代媒体未在已读登记列表。",
+      "retry_at": "2026-12-12T12:56:52.095000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:03a408fcde0874c92c9588c5",
@@ -292067,6 +292342,47 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
+      "lead_id": "lead:6d868d676b32b948795c5c3e",
+      "title": "News Fijians to decide constitution's future: PAP The People’s Alliance says Fijians must be given the final say on the country’s supreme law, insisting that the Constitution Amendment Bill 2026, also known as Bill 32, will allow people to decide the future of the Constitution through Fiji’s first national referendum. December 12, 2026 2:43 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/fijians-to-decide-constitutions-future-pap/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "167301b31b9413186136f236544f1f8e415f19f08f94979c4ed14b4fdc3b755c"
+      ],
+      "observations": [
+        {
+          "input_id": "1ac7a2c2b24122cbd4c813488df4c0227affa96eec66cc0d8afca97fdad6e614",
+          "version": "167301b31b9413186136f236544f1f8e415f19f08f94979c4ed14b4fdc3b755c",
+          "title": "News Fijians to decide constitution's future: PAP The People’s Alliance says Fijians must be given the final say on the country’s supreme law, insisting that the Constitution Amendment Bill 2026, also known as Bill 32, will allow people to decide the future of the Constitution through Fiji’s first national referendum. December 12, 2026 2:43 pm",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1ac7a2c2b24122cbd4c813488df4c0227affa96eec66cc0d8afca97fdad6e614"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-13T12:58:15.658000+00:00",
+      "related_event_ids": [
+        "20261209-fiji-parliament-dissolution-date"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
       "lead_id": "lead:717561ca3d31a12a1d0f6849",
       "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
       "urls": [
@@ -292422,45 +292738,6 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:29dbef76728591d3f3d3d9dd",
-      "title": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/43-us-troops-wounded-in-iran-attack-in-kuwait-more-than-previously-reported-report/4155283"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ed85ed4f2e4035bb645123db2bc9450cc7e972c34462edb0270540e7bde6d3d7"
-      ],
-      "observations": [
-        {
-          "input_id": "c789d0e7c229eb04a7eaae298e7fc1aa468c5343a3511952b9ce0a9256b48b6c",
-          "version": "ed85ed4f2e4035bb645123db2bc9450cc7e972c34462edb0270540e7bde6d3d7",
-          "title": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c789d0e7c229eb04a7eaae298e7fc1aa468c5343a3511952b9ce0a9256b48b6c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "读AA及华盛顿邮报的报道：为今年3月旧袭击调查材料中新披露的伤情数字，报告尚未公开。需检查完整既有事件索引及适用调查披露归属字段，不把旧袭击当作新袭击。",
-      "retry_at": "2026-12-12T12:57:49.354000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:09:00+00:00",
-      "first_seen_at": "2026-12-11T10:09:00+00:00"
-    },
-    {
       "lead_id": "lead:4444e2d8be21fb7582cb4c30",
       "title": "Hamas calls for pressure on Israel’s new government to implement Gaza ceasefire",
       "urls": [
@@ -292573,45 +292850,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-12T12:57:49.354000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:113979caf8578bf90e6c5910",
-      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-      "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168981"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bf5e8816025e31b2244033908cae062be73df3579d0b36d1e20070984f92d48a"
-      ],
-      "observations": [
-        {
-          "input_id": "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
-          "version": "bf5e8816025e31b2244033908cae062be73df3579d0b36d1e20070984f92d48a",
-          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "UN News原链接robots禁止；已核读联合国12月10日记者会也门段及转载，塔伊兹物流与粮食风险明确，需检查un.org来源登记与既有也门人道事件关联。",
       "retry_at": "2026-12-12T12:57:49.354000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -292935,84 +293173,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:b699023c74c6d397f74ec7e9",
-      "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
-      "urls": [
-        "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bbbc5b467c8e01ac212f2d992e8488e90c4df8100424f6f83744224b15445e95"
-      ],
-      "observations": [
-        {
-          "input_id": "f09d27b949f6bfa7b28207ea6fd65f2c89d281c1ecaf393118cb6429b17b0b82",
-          "version": "bbbc5b467c8e01ac212f2d992e8488e90c4df8100424f6f83744224b15445e95",
-          "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f09d27b949f6bfa7b28207ea6fd65f2c89d281c1ecaf393118cb6429b17b0b82"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "France24具体网页未核读，仅发现视频简介及转载；与已发布12月10日基辅等地基础设施袭击可能为同一轮，待原文确认新增桥梁通行状态。",
-      "retry_at": "2026-12-12T12:56:52.095000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:b7b36fa19125818327daaac7",
-      "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/10/53807_high-rise_building_catches_fire.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c"
-      ],
-      "observations": [
-        {
-          "input_id": "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47",
-          "version": "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c",
-          "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已读LB.ua正文，12月10日扎波罗热地方政府伤情更新；待确认与已发布当日跨城市袭击记录的独立事件边界，LB.ua未登记。",
-      "retry_at": "2026-12-12T12:56:52.095000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
@@ -293690,47 +293850,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-10T19:31:59+00:00",
       "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:00d5b59a293ab289ef1adaa4",
-      "title": "Ethiopian Airlines to manage Mozambique’s national carrier for next 10 years",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/ethiopian-airlines-to-manage-mozambique-s-national-carrier-for-next-10-years/4153745"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7eac6736620bdb1dbca3af414f1f255e7f45d63aba176d76761594727c498eb5"
-      ],
-      "observations": [
-        {
-          "input_id": "d35ebb2e80a13d51dcb311880e4fd18f41987b00fadf8ae261735e3c90cfaeae",
-          "version": "7eac6736620bdb1dbca3af414f1f255e7f45d63aba176d76761594727c498eb5",
-          "title": "Ethiopian Airlines to manage Mozambique’s national carrier for next 10 years",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "d35ebb2e80a13d51dcb311880e4fd18f41987b00fadf8ae261735e3c90cfaeae"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-12T12:56:52.095000+00:00",
-      "related_event_ids": [
-        "20261208-mozambique-ethiopian-airlines-management"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:04dba765c85b22e6d97d0732",
@@ -301699,6 +301818,45 @@
       "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
+      "lead_id": "lead:89d99cd52b753cfb0ec63bf5",
+      "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0b64e5fe6cfa1c314d26e8ea2273cf52e3b5489edce43a52ca09a99c7bb7dc94"
+      ],
+      "observations": [
+        {
+          "input_id": "730b53ed5864b19122b99e219349a7ad6a8483a5aff6ec20109b72056deef3a7",
+          "version": "0b64e5fe6cfa1c314d26e8ea2273cf52e3b5489edce43a52ca09a99c7bb7dc94",
+          "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "730b53ed5864b19122b99e219349a7ad6a8483a5aff6ec20109b72056deef3a7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-13T12:58:15.658000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-11T10:09:00+00:00",
+      "first_seen_at": "2026-12-11T10:09:00+00:00"
+    },
+    {
       "lead_id": "lead:b7bef7fbf116ed1acef8e881",
       "title": "Ajutorul pentru plata energiei electrice acordat celor cu venituri mici va continua până la finalul anului viitor",
       "urls": [
@@ -301931,162 +302089,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:00a4bfc75f0c87cfc49aefed",
-      "title": "Al menos tres muertos, incluida una niña de seis años, por ataques de Israel en Gaza",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluida-nina-seis-anos-ataques-israel-gaza-20261209183308.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0d4c5158b799ad1aea7d5e050085449fa698b40f14f31f567dd24cb6c70d33fb"
-      ],
-      "observations": [
-        {
-          "input_id": "0add0550f537125507fa9abc6076ecf3dd9fe80bf8cacdbfa9fb9a0d9a018b32",
-          "version": "0d4c5158b799ad1aea7d5e050085449fa698b40f14f31f567dd24cb6c70d33fb",
-          "title": "Al menos tres muertos, incluida una niña de seis años, por ataques de Israel en Gaza",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0add0550f537125507fa9abc6076ecf3dd9fe80bf8cacdbfa9fb9a0d9a018b32"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Europa Press标题与正文所列人员描述不清，且同日已发布加沙医疗报告，未确定是否同一统计口径。",
-      "retry_at": "2026-12-12T12:56:52.095000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:00d0f026a2b9a0aa7974cb7b",
-      "title": "Iran’s supreme leader warns of US-Israeli attempts to sow discord among Iranians",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/iran-s-supreme-leader-warns-of-us-israeli-attempts-to-sow-discord-among-iranians/4153049"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6631502332e514bc08450dfbe3212effffcf976add4cc19a91416adf8156224c"
-      ],
-      "observations": [
-        {
-          "input_id": "49ec698ec846d4d15956c667b8ea2bde93db2dd9f5e98d85b30f027c82158bdc",
-          "version": "6631502332e514bc08450dfbe3212effffcf976add4cc19a91416adf8156224c",
-          "title": "Iran’s supreme leader warns of US-Israeli attempts to sow discord among Iranians",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "49ec698ec846d4d15956c667b8ea2bde93db2dd9f5e98d85b30f027c82158bdc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-12T12:56:52.095000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:01a9863c276336004b8dccff",
-      "title": "Germany Grants UNICEF New €50m Winter Aid Package for Ukraine",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/09/53740_germany_grants_unicef_new_50m.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c8735975f1f0a9c0d1a3cee8703b90af8c1332eabefeeeeb52f68a0dc512dd26"
-      ],
-      "observations": [
-        {
-          "input_id": "69bd2d2b07ee5054a90a2128493bb47ee413761acee4a1022581a7741d95bb66",
-          "version": "c8735975f1f0a9c0d1a3cee8703b90af8c1332eabefeeeeb52f68a0dc512dd26",
-          "title": "Germany Grants UNICEF New €50m Winter Aid Package for Ukraine",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "69bd2d2b07ee5054a90a2128493bb47ee413761acee4a1022581a7741d95bb66"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际读UNICEF 12月7日公告：5000万欧元新资金；待核查官方来源准入及原事件是否已覆盖，不把9日转载作为新日期。",
-      "retry_at": "2026-12-12T12:56:52.095000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:021ad2f9e0b36e93f5f9ec8d",
-      "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
-      "urls": [
-        "https://www.dawn.com/news/2050111/iraq-bans-smash-hit-grand-theft-auto-vi-over-harmful-content"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "622c277e81f01033237e28a212194a09f0c33a03b990692003fea6c79716057f"
-      ],
-      "observations": [
-        {
-          "input_id": "18aa41bbe7a80d279d114c9a760d71867d0a7e4253026be9e493c9d97bd4092b",
-          "version": "622c277e81f01033237e28a212194a09f0c33a03b990692003fea6c79716057f",
-          "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "18aa41bbe7a80d279d114c9a760d71867d0a7e4253026be9e493c9d97bd4092b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已读The National和EPIC对12月9日监管禁售声明报道；原Dawn未取得正文，替代媒体未在已读登记列表。",
-      "retry_at": "2026-12-12T12:56:52.095000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:028d937bfd13829bbe0b3b61",

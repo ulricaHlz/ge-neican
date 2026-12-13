@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T08:54:59+00:00",
+  "generated_at": "2026-12-13T08:55:23+00:00",
   "counts": {
-    "held": 86,
+    "held": 81,
     "pending": 8195,
-    "processed": 343,
-    "recheck_due": 51,
-    "retry_due": 32,
+    "processed": 336,
+    "recheck_due": 58,
+    "retry_due": 37,
     "update_candidate": 26
   },
   "entries": [
@@ -91,6 +91,125 @@
       "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
+      "lead_id": "lead:60a9803c79e99e1c6753c6e2",
+      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fd56e081af106fd795006af96d4c7e59419d7876f54c88e64424d73da2fb2e76"
+      ],
+      "observations": [
+        {
+          "input_id": "b6262b59cfef217f255ed1f56a2b1a53ae8491011a7cf5efc922691364f0125e",
+          "version": "fd56e081af106fd795006af96d4c7e59419d7876f54c88e64424d73da2fb2e76",
+          "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "b6262b59cfef217f255ed1f56a2b1a53ae8491011a7cf5efc922691364f0125e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
+    },
+    {
+      "lead_id": "lead:c491527d1f24b82712b39e87",
+      "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "23c8f87755f2bc04b3693692ec1a4e526df681d1ffff3d2da4e23cf14f357728"
+      ],
+      "observations": [
+        {
+          "input_id": "81c90bfd7021c9968da623b15136d8b78dba885663a4dc776c04876957b0f661",
+          "version": "23c8f87755f2bc04b3693692ec1a4e526df681d1ffff3d2da4e23cf14f357728",
+          "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "81c90bfd7021c9968da623b15136d8b78dba885663a4dc776c04876957b0f661"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [
+        "20261211-hormuz-tanker-late-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
+    },
+    {
+      "lead_id": "lead:d43c6dc1ba0ba58a7df5e843",
+      "title": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
+      "urls": [
+        "https://www.aa.com.tr/en/world/2-dead-including-gunman-in-targeted-attack-on-muslim-community-in-us-state-of-wisconsin/4156372"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ad3c6ff9dda4c11425e91890bc06627d35067fcdb53f9f53852fbeb6ef923d71"
+      ],
+      "observations": [
+        {
+          "input_id": "176ed85e4ee017e3ec800a64b4c3940dbd7c4ead13452707f3e62adbc8e21cf9",
+          "version": "ad3c6ff9dda4c11425e91890bc06627d35067fcdb53f9f53852fbeb6ef923d71",
+          "title": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "176ed85e4ee017e3ec800a64b4c3940dbd7c4ead13452707f3e62adbc8e21cf9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
+    },
+    {
       "lead_id": "lead:1450f20163efc07fecb537fa",
       "title": "EU targets Russian athletes in new sanctions",
       "urls": [
@@ -125,6 +244,279 @@
       "related_event_ids": [
         "20261210-bulgaria-russia-sanctions-nuclear-exemptions"
       ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:34a3827d0dec812bf2e6ff30",
+      "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+      "urls": [
+        "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708"
+      ],
+      "observations": [
+        {
+          "input_id": "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f",
+          "version": "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708",
+          "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:596edf03f41f24b18998db87",
+      "title": "Crocodile attack survivor calls for controlled culling as population 'explodes'",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9d5a94f355a8a8d767855d55c30dc9e24a7d9cc50ce2b47afb8aa5be914f83c2"
+      ],
+      "observations": [
+        {
+          "input_id": "c9214c90eb7d84a1bb21c1eb723a0e47cc24b37e45f700aafe8afeb06230cd33",
+          "version": "9d5a94f355a8a8d767855d55c30dc9e24a7d9cc50ce2b47afb8aa5be914f83c2",
+          "title": "Crocodile attack survivor calls for controlled culling as population 'explodes'",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c9214c90eb7d84a1bb21c1eb723a0e47cc24b37e45f700aafe8afeb06230cd33"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "ABC具体原文打开失败，未核读正文，无法确认相关主张是否转为全国性政策。",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:717561ca3d31a12a1d0f6849",
+      "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/chhatra-league-leader-sent-jail-over-arson-attack-madanis-house-4358366"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11"
+      ],
+      "observations": [
+        {
+          "input_id": "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871",
+          "version": "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11",
+          "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star具体原文打开失败，无法核实该案司法阶段和公共影响。",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:91d6fda6d281e9f36a131d31",
+      "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+      "urls": [
+        "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de"
+      ],
+      "observations": [
+        {
+          "input_id": "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00",
+          "version": "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de",
+          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:9332ee34529caea727b35d28",
+      "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
+      "urls": [
+        "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be"
+      ],
+      "observations": [
+        {
+          "input_id": "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff",
+          "version": "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be",
+          "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:9c9add9b830ad70f41472f8f",
+      "title": "Two die in 'targeted' gun attack at Milwaukee mosque",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1881247-20261212.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5b103e306cb7e5c22d5514904b868cfd2e5912c7fc0c9f6f2fa09cb953d16e2b"
+      ],
+      "observations": [
+        {
+          "input_id": "0a8c87236658c2ce0bfdfcb88d5d3664794fe67b9dc77ba5ef30783dadb087c9",
+          "version": "5b103e306cb7e5c22d5514904b868cfd2e5912c7fc0c9f6f2fa09cb953d16e2b",
+          "title": "Two die in 'targeted' gun attack at Milwaukee mosque",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "0a8c87236658c2ce0bfdfcb88d5d3664794fe67b9dc77ba5ef30783dadb087c9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:b3fa62f9189edab7cdfaa201",
+      "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/houthi-attack-2-bangladeshis-killed-ksa-families-say-4358606"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66"
+      ],
+      "observations": [
+        {
+          "input_id": "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210",
+          "version": "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66",
+          "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star原文打开失败，检索仅有摘录，沙特伤亡与责任口径无法从可读正文核实。",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -44179,6 +44571,84 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
+    },
+    {
+      "lead_id": "lead:aeaacc750bbd540ca9e4c0e0",
+      "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/un-warns-syria-s-transition-needs-greater-inclusion-accountability-and-economic-recovery/4156433"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846"
+      ],
+      "observations": [
+        {
+          "input_id": "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01",
+          "version": "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846",
+          "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AA具体原文及DPPA两个对应原始链接打开均失败，未完成核读，不将搜索摘录当作正文。",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
+    },
+    {
+      "lead_id": "lead:beef48cec364c76dc224c934",
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0"
+      ],
+      "observations": [
+        {
+          "input_id": "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6",
+          "version": "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0",
+          "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频具体页无法打开；标题疑似同已覆盖停火，但无法核对视频是否有额外主张。",
+      "retry_at": "2026-12-13T08:55:14.898000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -326277,45 +326747,6 @@
       "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:60a9803c79e99e1c6753c6e2",
-      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fd56e081af106fd795006af96d4c7e59419d7876f54c88e64424d73da2fb2e76"
-      ],
-      "observations": [
-        {
-          "input_id": "b6262b59cfef217f255ed1f56a2b1a53ae8491011a7cf5efc922691364f0125e",
-          "version": "fd56e081af106fd795006af96d4c7e59419d7876f54c88e64424d73da2fb2e76",
-          "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "b6262b59cfef217f255ed1f56a2b1a53ae8491011a7cf5efc922691364f0125e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:31+00:00",
-      "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
       "lead_id": "lead:859e02acf76e079f280ecf4d",
       "title": "Humanitarian Situation Report | 10 December 2026",
       "urls": [
@@ -326355,125 +326786,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-12T05:46:31+00:00",
       "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
-      "lead_id": "lead:c491527d1f24b82712b39e87",
-      "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "23c8f87755f2bc04b3693692ec1a4e526df681d1ffff3d2da4e23cf14f357728"
-      ],
-      "observations": [
-        {
-          "input_id": "81c90bfd7021c9968da623b15136d8b78dba885663a4dc776c04876957b0f661",
-          "version": "23c8f87755f2bc04b3693692ec1a4e526df681d1ffff3d2da4e23cf14f357728",
-          "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "81c90bfd7021c9968da623b15136d8b78dba885663a4dc776c04876957b0f661"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [
-        "20261211-hormuz-tanker-late-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-12T05:46:31+00:00",
-      "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
-      "lead_id": "lead:d43c6dc1ba0ba58a7df5e843",
-      "title": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
-      "urls": [
-        "https://www.aa.com.tr/en/world/2-dead-including-gunman-in-targeted-attack-on-muslim-community-in-us-state-of-wisconsin/4156372"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ad3c6ff9dda4c11425e91890bc06627d35067fcdb53f9f53852fbeb6ef923d71"
-      ],
-      "observations": [
-        {
-          "input_id": "176ed85e4ee017e3ec800a64b4c3940dbd7c4ead13452707f3e62adbc8e21cf9",
-          "version": "ad3c6ff9dda4c11425e91890bc06627d35067fcdb53f9f53852fbeb6ef923d71",
-          "title": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "176ed85e4ee017e3ec800a64b4c3940dbd7c4ead13452707f3e62adbc8e21cf9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:31+00:00",
-      "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
-      "lead_id": "lead:34a3827d0dec812bf2e6ff30",
-      "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
-      "urls": [
-        "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708"
-      ],
-      "observations": [
-        {
-          "input_id": "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f",
-          "version": "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708",
-          "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
       "lead_id": "lead:452daac392b1075a7e343224",
@@ -326556,45 +326868,6 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:596edf03f41f24b18998db87",
-      "title": "Crocodile attack survivor calls for controlled culling as population 'explodes'",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9d5a94f355a8a8d767855d55c30dc9e24a7d9cc50ce2b47afb8aa5be914f83c2"
-      ],
-      "observations": [
-        {
-          "input_id": "c9214c90eb7d84a1bb21c1eb723a0e47cc24b37e45f700aafe8afeb06230cd33",
-          "version": "9d5a94f355a8a8d767855d55c30dc9e24a7d9cc50ce2b47afb8aa5be914f83c2",
-          "title": "Crocodile attack survivor calls for controlled culling as population 'explodes'",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c9214c90eb7d84a1bb21c1eb723a0e47cc24b37e45f700aafe8afeb06230cd33"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "ABC具体原文打开失败，未核读正文，无法确认相关主张是否转为全国性政策。",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
       "lead_id": "lead:6d868d676b32b948795c5c3e",
       "title": "News Fijians to decide constitution's future: PAP The People’s Alliance says Fijians must be given the final say on the country’s supreme law, insisting that the Constitution Amendment Bill 2026, also known as Bill 32, will allow people to decide the future of the Constitution through Fiji’s first national referendum. December 12, 2026 2:43 pm",
       "urls": [
@@ -326636,45 +326909,6 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:717561ca3d31a12a1d0f6849",
-      "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/chhatra-league-leader-sent-jail-over-arson-attack-madanis-house-4358366"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11"
-      ],
-      "observations": [
-        {
-          "input_id": "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871",
-          "version": "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11",
-          "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Daily Star具体原文打开失败，无法核实该案司法阶段和公共影响。",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
       "lead_id": "lead:748e9f4feef189c68ce3b3ba",
       "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
       "urls": [
@@ -326705,162 +326939,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:91d6fda6d281e9f36a131d31",
-      "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
-      "urls": [
-        "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de"
-      ],
-      "observations": [
-        {
-          "input_id": "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00",
-          "version": "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de",
-          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:9332ee34529caea727b35d28",
-      "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
-      "urls": [
-        "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be"
-      ],
-      "observations": [
-        {
-          "input_id": "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff",
-          "version": "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be",
-          "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:9c9add9b830ad70f41472f8f",
-      "title": "Two die in 'targeted' gun attack at Milwaukee mosque",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1881247-20261212.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5b103e306cb7e5c22d5514904b868cfd2e5912c7fc0c9f6f2fa09cb953d16e2b"
-      ],
-      "observations": [
-        {
-          "input_id": "0a8c87236658c2ce0bfdfcb88d5d3664794fe67b9dc77ba5ef30783dadb087c9",
-          "version": "5b103e306cb7e5c22d5514904b868cfd2e5912c7fc0c9f6f2fa09cb953d16e2b",
-          "title": "Two die in 'targeted' gun attack at Milwaukee mosque",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "0a8c87236658c2ce0bfdfcb88d5d3664794fe67b9dc77ba5ef30783dadb087c9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:b3fa62f9189edab7cdfaa201",
-      "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/houthi-attack-2-bangladeshis-killed-ksa-families-say-4358606"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66"
-      ],
-      "observations": [
-        {
-          "input_id": "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210",
-          "version": "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66",
-          "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Daily Star原文打开失败，检索仅有摘录，沙特伤亡与责任口径无法从可读正文核实。",
       "retry_at": "2026-12-13T08:55:14.898000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -336929,45 +337007,6 @@
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:aeaacc750bbd540ca9e4c0e0",
-      "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/un-warns-syria-s-transition-needs-greater-inclusion-accountability-and-economic-recovery/4156433"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846"
-      ],
-      "observations": [
-        {
-          "input_id": "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01",
-          "version": "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846",
-          "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "AA具体原文及DPPA两个对应原始链接打开均失败，未完成核读，不将搜索摘录当作正文。",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T05:46:31+00:00",
-      "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
       "lead_id": "lead:bcd855190063c00f1fe23f89",
       "title": "Israel’s police after Ben-Gvir: The challenges facing new minister",
       "urls": [
@@ -336998,45 +337037,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T05:46:31+00:00",
-      "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
-      "lead_id": "lead:beef48cec364c76dc224c934",
-      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0"
-      ],
-      "observations": [
-        {
-          "input_id": "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6",
-          "version": "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0",
-          "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台视频具体页无法打开；标题疑似同已覆盖停火，但无法核对视频是否有额外主张。",
       "retry_at": "2026-12-13T08:55:14.898000+00:00",
       "related_event_ids": [],
       "verification": "pending",

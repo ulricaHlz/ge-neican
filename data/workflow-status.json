@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T22:49:05+00:00",
+  "generated_at": "2026-12-13T22:51:14+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 84,
-      "pending": 8701,
-      "processed": 372,
-      "recheck_due": 55,
-      "retry_due": 63,
+      "held": 94,
+      "pending": 8694,
+      "processed": 379,
+      "recheck_due": 53,
+      "retry_due": 55,
       "update_candidate": 22
     },
-    "generated_at": "2026-12-13T22:49:05+00:00",
+    "generated_at": "2026-12-13T22:51:14+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 148,
-      "due": 129,
-      "closed": 121
+      "open": 150,
+      "due": 119,
+      "closed": 124
     },
     "due_items": [
       {
@@ -295,69 +295,101 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 117
+    "remaining_due": 107
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-0650-morning-a-064810.json",
-    "reviewed_at": "2026-12-14T06:48:10+08:00",
+    "audit_file": "data/editorial-runs/20261214-0650-morning-b-064937.json",
+    "reviewed_at": "2026-12-14T06:49:37+08:00",
     "stored_event_ids": [
-      "20261211-shanghai-international-financial-centre-plan"
+      "20261208-nyc-subway-security-expansion",
+      "20261208-us-russia-prisoner-exchange-talks",
+      "20261210-fiji-drought-water-distribution",
+      "20261210-yemen-government-fighting-statement",
+      "20261213-brazil-lula-g20-meeting-plans",
+      "20261213-ecowas-aes-abuja-summit",
+      "20261213-ghana-forest-carbon-credit-leaf",
+      "20261213-iran-hormuz-three-tanker-fire-claim",
+      "20261213-kazakhstan-us-artemis-accords"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:8442740b984894ee18e628cf",
-        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+        "lead_id": "lead:1e612fbf1b0fd6646dd5c35a",
+        "reason": "France24具体原文不可访问；已从半岛电视台核读同一谈判进展并更新原事件，尚未确认该视频是否有独立增量。"
       },
       {
-        "lead_id": "lead:fe12749e668a6437114d586c",
-        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+        "lead_id": "lead:62cb42d9b1b8e60aea66d94c",
+        "reason": "Hiiraan具体原文不可访问，尚未核读索马里警方声明。"
       },
       {
-        "lead_id": "lead:c53d1beeb5d90d2cb65b0888",
-        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+        "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
+        "reason": "France24具体原文不可访问，尚不能判断是否有调查新进展。"
+      },
+      {
+        "lead_id": "lead:22a8831d16fb4788ab86d366",
+        "reason": "PBS具体原文不可访问，尚不能核实听证会内容。"
+      },
+      {
+        "lead_id": "lead:b7b36fa19125818327daaac7",
+        "reason": "核读LB.ua 12月10日地方军事行政当局通报；域名未登记，且需对照该日乌能源及城市袭击原档，不能确定独立事件。"
+      },
+      {
+        "lead_id": "lead:cd43b103bf527b0ee68a4b63",
+        "reason": "核读LB.ua 12月9日援引乌国家警察通报，域名未登记，需替代已登记来源核对。"
+      },
+      {
+        "lead_id": "lead:d5c0d6d00f77f36a19158f50",
+        "reason": "AP原文当前不可访问；此前拨款已获总统签署并有正式记录，需比较旧线索的实际版本内容后结清。"
+      },
+      {
+        "lead_id": "lead:efd526f443b7ef36e01935df",
+        "reason": "RNZ具体图片报道无法访问，未能核定灾害影响。"
+      },
+      {
+        "lead_id": "lead:f019278697762c5c6a47a73f",
+        "reason": "PBS具体原文无法访问，未核读访谈。"
+      },
+      {
+        "lead_id": "lead:f0326603dc434f10ea0b68f7",
+        "reason": "核读Punch 12月11日报道，安全组织律师声明反驳州长定性；Punch域名尚未登记，且未取得登记证明，需其他可靠来源。"
+      },
+      {
+        "lead_id": "lead:f137b91fd8cb42bea293a8f1",
+        "reason": "RNZ具体报道无法访问，未确认是否超出地方治安。"
+      },
+      {
+        "lead_id": "lead:5950b64ec10378aa5b006c39",
+        "reason": "半岛电视台12月13日加沙具体URL打开失败，需另查当地医疗通报。"
       },
       {
         "lead_id": "lead:2a41e87c0be1d4af8ecf3707",
-        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
-      },
-      {
-        "lead_id": "lead:13da47234acb991dc16a3b65",
-        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
-      },
-      {
-        "lead_id": "lead:99224ac9b9197da0b21614ef",
-        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
-      },
-      {
-        "lead_id": "lead:4523636da75e643396ee44aa",
-        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+        "reason": "换搜索结果打开后实际核读Punch总统讲话，域名未在登记名单；同峰会加纳报道已核读，尼方反恐承诺需官方或已登记替代来源。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-14",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 4,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 4,
         "older_backfills": 1,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "欧洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -365,35 +397,35 @@
         "target_gap": 9
       },
       "美洲": {
-        "new_publications": 2,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 2,
         "older_backfills": 1,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
-      },
-      "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
-        "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
+      },
+      "非洲": {
+        "new_publications": 3,
+        "recent_new_events": 3,
+        "older_backfills": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "大洋洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 0,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -410,11 +442,12 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261208-us-russia-prisoner-exchange-talks",
         "20261212-trump-putin-g20-attendance"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     },
     "美以伊战区": {
       "event_ids": [

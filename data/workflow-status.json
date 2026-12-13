@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T04:48:58+00:00",
+  "generated_at": "2026-12-13T04:50:00+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 70,
-      "pending": 7975,
-      "processed": 327,
-      "recheck_due": 48,
-      "retry_due": 39,
+      "held": 81,
+      "pending": 7969,
+      "processed": 334,
+      "recheck_due": 46,
+      "retry_due": 29,
       "update_candidate": 26
     },
-    "generated_at": "2026-12-13T04:48:58+00:00",
+    "generated_at": "2026-12-13T04:50:00+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 110,
-      "due": 93,
-      "closed": 108
+      "open": 111,
+      "due": 83,
+      "closed": 111
     },
     "due_items": [
       {
@@ -287,21 +287,60 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 81
+    "remaining_due": 71
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-1250-increment-044840420.json",
-    "reviewed_at": "2026-12-13T04:48:40.420Z",
-    "stored_event_ids": [
-      "20261205-reko-diq",
-      "20261207-lebanon-hezbollah-judicial-protests",
-      "20261212-haiti-carrefour-evacuation",
-      "20261212-israel-rival-government-rallies",
-      "20261212-uganda-somalia-bilateral-aircrew-withdrawal"
-    ],
+    "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
+    "reviewed_at": "2026-12-13T04:49:39.932Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:dd7efdbc98c8497a7b3d5218",
+        "reason": "Hiiraan .com原文及.net镜像打开均失败；镜像检索结果显示专家评论而非新官方行动，但未核读全文，暂不能据摘要结清；现有IGAD停火倡议已收录。"
+      },
+      {
+        "lead_id": "lead:2fc7eb775e30e17091975718",
+        "reason": "PBS原文及同标题AP替代原文均返回不可访问；检索摘要疑似已有地铁案社会反响，不能确认是否有新实质数据，保留未解决。"
+      },
+      {
+        "lead_id": "lead:a0427d0756514c413ce54c5f",
+        "reason": "France24视频原页不可访问；同题事件已有纽约地铁安保和司法更新，未取得此次视频转录，不能确认是否有新事实。"
+      },
+      {
+        "lead_id": "lead:dfc1a9e90f81d7667ef26a3e",
+        "reason": "实际再次核读AA转述WSJ调查及公司回应段落；本轮搜索未取得WSJ调查具体原文或可独立核对的完整企业回应。涉及严重责任指控，现有转述不足以核清具体责任，保留。"
+      },
+      {
+        "lead_id": "lead:041039d2bf6408e5c15a2b3b",
+        "reason": "实际核读RTHK的AFP报道，嫌疑人与2017逃亡、2026年10月在玻被捕的原巴西移交记录高度吻合，但原政府公告未明确姓名；需确认医院事件和移交的关联及时间，不重复建档。"
+      },
+      {
+        "lead_id": "lead:0d373e960e04bb7110d134e5",
+        "reason": "SIBC原文仍打不开；替代所罗门政府前期公告已核读，明确项目估值2000万所元，但为启用前公告、官方域名尚不在登记名单。本轮不将前期估值写为最终成本，待核准登记及启用后来源。"
+      },
+      {
+        "lead_id": "lead:9fb43be062eeb446def0323b",
+        "reason": "AOL具体链接、原档路透社具体链接均返回不可访问；原停摆条件草案已发布，后续拨款法已签署，但需区分该草案是否正式撤回，不以拨款通过自动认定撤军计划取消。"
+      },
+      {
+        "lead_id": "lead:0393c198a01d03605611b375",
+        "reason": "核读众院外交委员会12月7日公开摘要，与原事件一致；对华特别委员会及路透社链接打不开，未核读完整证词或新差异，暂不将整组版本结清。"
+      },
+      {
+        "lead_id": "lead:b7f7f53e67bf716f8e2bd61f",
+        "reason": "核读Europa Press 12月10日正文，涉及多起袭击统计及总统事件；现有原档涵盖总统事件及El Tarra事件。全国13次的统计口径需核对具体出处，且媒体域名未登记；不将聚合数字重复发布。"
+      },
+      {
+        "lead_id": "lead:b955650eb8ecf346fc6369a2",
+        "reason": "RNZ原文、日本时报替代文章均返回不可访问；检索结果指体育俱乐部调查个人冲突，尚未读全文，不将标题当核读结果。"
+      },
+      {
+        "lead_id": "lead:ba65c2a55238c7f7410c5fd9",
+        "reason": "Daily Star原页与孟加拉国家通讯社替代页均无法打开，只有搜索结果；待核读部长声明全文并区分防范呼吁与实际破坏事件。"
+      }
+    ],
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2026-12-13",

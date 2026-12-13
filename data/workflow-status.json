@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T19:37:45+00:00",
+  "generated_at": "2026-12-13T20:51:13+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 78,
-      "pending": 8733,
-      "processed": 358,
-      "recheck_due": 50,
-      "retry_due": 55,
+      "held": 70,
+      "pending": 8732,
+      "processed": 357,
+      "recheck_due": 52,
+      "retry_due": 63,
       "update_candidate": 23
     },
-    "generated_at": "2026-12-13T19:37:45+00:00",
+    "generated_at": "2026-12-13T20:51:13+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 134,
-      "due": 122,
+      "open": 135,
+      "due": 130,
       "closed": 117
     },
     "due_items": [
@@ -287,48 +287,38 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 110
+    "remaining_due": 118
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-0050-rotation-165240851.json",
-    "reviewed_at": "2026-12-13T16:52:40.851Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261214-0450-increment-a-205049337.json",
+    "reviewed_at": "2026-12-13T20:50:49.337Z",
+    "stored_event_ids": [
+      "20261213-israel-state-inquiry-announcement"
+    ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:ca5730a6abd521288f719986",
-        "reason": "Daily Star实际打开失败，未读正文及案件法律阶段。"
-      },
-      {
-        "lead_id": "lead:cafd518648ff1f26a8da1be3",
-        "reason": "DW移除RSS参数后实际访问失败；未得到捷克访问具体议程及成果。"
-      },
-      {
-        "lead_id": "lead:cc488395689b054568751265",
-        "reason": "实际核读Europa Press 12月10日正文，为加沙卫生部门通报。该域未登记，且须比对原暴雨庇护事件死亡统计是否包含此例，不能重复计数。"
-      },
-      {
-        "lead_id": "lead:5cbac963a0ee46bea2deea7c",
-        "reason": "替代检索后实际打开ANTARA最新军方事故通报，事故伤亡已更新，原因仍调查；ANTARA域名尚未登记，暂不通过来源门禁。"
+        "lead_id": "20261213-colombia-abrego-military-attack",
+        "reason": "Publication gate: editorial-bc228e295ecc6770420793b8.json: independent evidence review or eligible attributed report required; military statement must explicitly remain unconfirmed with public uncertainty"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-14",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "欧洲": {
         "new_publications": 0,
@@ -396,11 +386,12 @@
     },
     "美以伊战区": {
       "event_ids": [
-        "20261213-iran-hormuz-three-tanker-fire-claim"
+        "20261213-iran-hormuz-three-tanker-fire-claim",
+        "20261213-israel-state-inquiry-announcement"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     },
     "胡塞沙特战区": {
       "event_ids": [

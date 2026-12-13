@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:55:48+00:00",
+  "generated_at": "2026-12-13T22:49:05+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 77,
-      "pending": 8710,
-      "processed": 370,
+      "held": 84,
+      "pending": 8701,
+      "processed": 372,
       "recheck_due": 55,
       "retry_due": 63,
       "update_candidate": 22
     },
-    "generated_at": "2026-12-13T20:55:48+00:00",
+    "generated_at": "2026-12-13T22:49:05+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 141,
+      "open": 148,
       "due": 129,
       "closed": 121
     },
@@ -298,39 +298,59 @@
     "remaining_due": 117
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-0450-increment-c-205531088.json",
-    "reviewed_at": "2026-12-13T20:55:31.088Z",
+    "audit_file": "data/editorial-runs/20261214-0650-morning-a-064810.json",
+    "reviewed_at": "2026-12-14T06:48:10+08:00",
     "stored_event_ids": [
-      "20261213-eight-countries-gaza-ceasefire-joint-statement"
+      "20261211-shanghai-international-financial-centre-plan"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:323744d86611bb4e9d5a59fd",
-        "reason": "LB.ua正文已核读，地方政府称热电厂今冬不能恢复；替代来源报道亦引用同一地方官员，来源未登记且与现有乌能源设施事件可能重合，需确认原event_id及登记来源。"
+        "lead_id": "lead:8442740b984894ee18e628cf",
+        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
       },
       {
-        "lead_id": "lead:cbc14e47407bcef71053acc3",
-        "reason": "核读印尼灾害管理局12月7日更新，能确认亚齐省12月6日洪灾发生，但原视频具体地点与该县是否一致仍未确认；该官方域名登记未核定，不冒充已核验同一事件。"
+        "lead_id": "lead:fe12749e668a6437114d586c",
+        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+      },
+      {
+        "lead_id": "lead:c53d1beeb5d90d2cb65b0888",
+        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+      },
+      {
+        "lead_id": "lead:2a41e87c0be1d4af8ecf3707",
+        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+      },
+      {
+        "lead_id": "lead:13da47234acb991dc16a3b65",
+        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+      },
+      {
+        "lead_id": "lead:99224ac9b9197da0b21614ef",
+        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
+      },
+      {
+        "lead_id": "lead:4523636da75e643396ee44aa",
+        "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。"
       }
     ],
-    "rejected_count": 6
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-14",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 3,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 3,
         "older_backfills": 1,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "欧洲": {
         "new_publications": 1,

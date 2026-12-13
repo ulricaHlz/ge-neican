@@ -1,0 +1,64 @@
+{
+  "run_id": "20261213-1250-late-045233868",
+  "input_file": "20261213-1250-late-045233868.json",
+  "input_hash": "5f611f3b7900e8a214a38cfbecb0668d181a712e4c234e240351c56aab0ce2c4",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-13T04:52:33.868Z",
+  "processed_at": "2026-12-13T04:52:49+00:00",
+  "coverage_notes": "初始20项均已交接；发布后再次读取04:50 UTC队列，新出现数字欧元同一官方来源、G20晚宴、加沙政策、乌克兰防护工程，实际核读并交接上述4项。俄乌另核读AP谈判动态，美以伊核读半岛电视台12月12日伊朗能源报道（两次停办公已收录，外交表态非独立新政策），FT付费墙未读正文；胡塞沙特核读OCHA 12月10日人道报告（已收录暴雨事件），以及上述加沙政策。source_resolution_ids为空。中转仍停留12月9日，音频03:30 UTC回执16期不同节目、待处理0、21条私有线索无正文交接。新队列其他候选尚未核读，保留原状态。",
+  "decisions": [
+    {
+      "lead_id": "lead:9c6eaf2a45c82c6f3265e2c4",
+      "title": "Shmyhal: 300 Critical Infrastructure Sites to Receive Second-Tier Protection by Year-End",
+      "reason": "实际核读LB.ua 12月11日全文，能源部长披露年末保护工程计划；另检索到乌克兰国家通讯社相同表述，但这些域名尚未列入登记可靠来源，尚未找到登记来源或原始公告，不将计划写成已完成。",
+      "sources": [
+        {
+          "url": "https://en.lb.ua/news/2026/12/11/53997_shmyhal_300_critical.html"
+        }
+      ],
+      "retry_at": "2026-12-13T08:52:33.868Z",
+      "candidate_ids": [
+        "lead:9c6eaf2a45c82c6f3265e2c4",
+        "fd7beededc3b83055c294e4442122690c03bfe91643796873b7cfe56f87929a1"
+      ],
+      "lead_versions": [
+        "a23232a51a3c0725c6a138864c8a4828466f373709506f0f0b3d68b4755b158d"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:744935119b2fd9d66abef3eb",
+      "title": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards",
+      "reason": "本轮已实际核读相同欧盟理事会原文，已作为20261210-eu-digital-euro-cash-agreement正式来源入库；无新增实质变化，重复线索销账。",
+      "related_event_id": "20261210-eu-digital-euro-cash-agreement",
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:744935119b2fd9d66abef3eb",
+        "475c0ea9020fc1de9d011942f92c8ae4babaaf0e2870437909a85afee3fb5ed5"
+      ],
+      "lead_versions": [
+        "ca2864c4a615cad6263acd227ca07bc555c70a93773f09ca85da3e2497ef20b9"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261212-us-china-g20-dinner-plan",
+      "title": "白宫称特朗普拟于G20峰会期间与习近平举行双边晚宴",
+      "decision": "approved",
+      "reason": "高层外交与贸易政策预期出现具体安排。",
+      "approval_file": "editorial-b1bf3d0ae0044667a1546497.json"
+    },
+    {
+      "lead_id": "20261212-israel-gaza-targeted-strike-policy-report",
+      "title": "阿纳多卢通讯社引述以军电台：以色列新政府据报继续前政府在加沙的定点打击政策",
+      "decision": "approved",
+      "reason": "新政府对加沙政策的可能延续具有实质新闻价值。",
+      "approval_file": "editorial-7f9bb8bd5dcbeaa77786a159.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

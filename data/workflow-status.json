@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:51:13+00:00",
+  "generated_at": "2026-12-13T20:52:58+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 70,
-      "pending": 8732,
-      "processed": 357,
-      "recheck_due": 52,
-      "retry_due": 63,
+      "held": 77,
+      "pending": 8713,
+      "processed": 364,
+      "recheck_due": 54,
+      "retry_due": 66,
       "update_candidate": 23
     },
-    "generated_at": "2026-12-13T20:51:13+00:00",
+    "generated_at": "2026-12-13T20:52:58+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 135,
-      "due": 130,
-      "closed": 117
+      "open": 144,
+      "due": 134,
+      "closed": 118
     },
     "due_items": [
       {
@@ -287,33 +287,75 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 118
+    "remaining_due": 122
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-0450-increment-a-205049337.json",
-    "reviewed_at": "2026-12-13T20:50:49.337Z",
+    "audit_file": "data/editorial-runs/20261214-0450-increment-b-205235037.json",
+    "reviewed_at": "2026-12-13T20:52:35.037Z",
     "stored_event_ids": [
-      "20261213-israel-state-inquiry-announcement"
+      "20261210-nvidia-chip-ownership-anti-diversion-plan",
+      "20261210-pakistan-senate-political-dialogue",
+      "20261210-saudi-crown-prince-g20-absence",
+      "20261213-colombia-abrego-military-attack",
+      "20261213-france-greens-melenchon-endorsement",
+      "20261213-somalia-national-airline-relaunch",
+      "20261214-australia-antisemitism-inquiry-response"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "20261213-colombia-abrego-military-attack",
-        "reason": "Publication gate: editorial-bc228e295ecc6770420793b8.json: independent evidence review or eligible attributed report required; military statement must explicitly remain unconfirmed with public uncertainty"
+        "lead_id": "lead:af71af840c3e9cb40132425b",
+        "reason": "Punch原文及AMP版打开失败，搜索返回部分正文指向州级常规环境执法，未完成核读。"
+      },
+      {
+        "lead_id": "lead:001cd890c3af2a280bcd501a",
+        "reason": "CBC原文及阅读镜像实际打开失败；未完成全文核读。"
+      },
+      {
+        "lead_id": "lead:07117dddbddb37a93e8f4b3c",
+        "reason": "Daily Star及BSS原文实际打开失败，搜索返回部长声明但无法完成核读，域名亦未登记。"
+      },
+      {
+        "lead_id": "lead:33fd9d9734a730e72db535c8",
+        "reason": "DW原文及具体阅读镜像打开失败；搜索所示主张与20261213-nigeria-atiku-campaign-attack-disputed相近，但未完成原文核读。"
+      },
+      {
+        "lead_id": "lead:7878b2a2ce4cbed76fbec9ca",
+        "reason": "LB原文打不开；替代乌通社12月13日具体报道也打不开，且未确认是否同一事件。"
+      },
+      {
+        "lead_id": "lead:976186d57b8228e7e5d9007b",
+        "reason": "RNZ原文访问失败，域名robots限制，未核读正文。"
+      },
+      {
+        "lead_id": "lead:ad3841cabfcfe390fd0fb300",
+        "reason": "ABC周年人物采访具体URL访问失败；另篇周年直播不能替代该报道的核读。"
+      },
+      {
+        "lead_id": "lead:f7bada6e0713783a646759f2",
+        "reason": "Daily Star原文和AFP转载Eastern Newsline具体网页均打开失败；不能核实军方伤亡与责任。"
+      },
+      {
+        "lead_id": "lead:7fe137baf72cbe2c6c785eb6",
+        "reason": "BBC Mundo原文实际打开失败，仅找到娱乐类转载与非官方镜像，未完成核读。"
+      },
+      {
+        "lead_id": "lead:7ffe717173d080a7f7aef87a",
+        "reason": "实际核读Punch 12月10日报道，前参议院副议长要求调查地方事件；来源尚未登记，未见独立调查已启动，暂缓核对是否存在全国选举安全增量。"
       }
     ],
-    "rejected_count": 0
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-14",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 1,
+        "new_publications": 2,
         "recent_new_events": 1,
-        "older_backfills": 0,
-        "earlier_event_dates": 1,
-        "updated_events": 2,
+        "older_backfills": 1,
+        "earlier_event_dates": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -321,52 +363,52 @@
         "target_gap": 9
       },
       "欧洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "new_publications": 2,
+        "recent_new_events": 1,
+        "older_backfills": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 0,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,
@@ -386,20 +428,22 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20261210-saudi-crown-prince-g20-absence",
         "20261213-iran-hormuz-three-tanker-fire-claim",
         "20261213-israel-state-inquiry-announcement"
+      ],
+      "distinct_events": 3,
+      "minimum_goal": 5,
+      "minimum_gap": 2
+    },
+    "胡塞沙特战区": {
+      "event_ids": [
+        "20261210-saudi-crown-prince-g20-absence",
+        "20261210-yemen-government-fighting-statement"
       ],
       "distinct_events": 2,
       "minimum_goal": 5,
       "minimum_gap": 3
-    },
-    "胡塞沙特战区": {
-      "event_ids": [
-        "20261210-yemen-government-fighting-statement"
-      ],
-      "distinct_events": 1,
-      "minimum_goal": 5,
-      "minimum_gap": 4
     }
   },
   "audio": {

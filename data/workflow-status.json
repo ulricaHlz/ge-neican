@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:54:20+00:00",
+  "generated_at": "2026-12-13T00:55:22+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 64,
-      "pending": 7985,
-      "processed": 314,
-      "recheck_due": 49,
-      "retry_due": 47,
-      "update_candidate": 26
+      "held": 69,
+      "pending": 7978,
+      "processed": 320,
+      "recheck_due": 48,
+      "retry_due": 45,
+      "update_candidate": 25
     },
-    "generated_at": "2026-12-13T00:54:20+00:00",
+    "generated_at": "2026-12-13T00:55:22+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 112,
+      "open": 115,
       "due": 91,
       "closed": 103
     },
@@ -291,41 +291,33 @@
     "remaining_due": 79
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0850-review-a-005401633.json",
-    "reviewed_at": "2026-12-13T00:54:01.633Z",
+    "audit_file": "data/editorial-runs/20261213-0850-review-b-005459822.json",
+    "reviewed_at": "2026-12-13T00:54:59.822Z",
     "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:24df288de1f7539258d96580",
-        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+        "lead_id": "lead:1d4556ee37520729e2a2d814",
+        "reason": "本轮具体Daily Star链接不可访问，尚不能核定赔偿安排及与既有事件关系。"
       },
       {
-        "lead_id": "lead:916cfe0fb3cc4d3732377065",
-        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+        "lead_id": "lead:24375f1e9bd4d46d974dc324",
+        "reason": "本轮具体SIBC链接不可访问，无法核定是否有实质反腐政策。"
       },
       {
-        "lead_id": "lead:9febcd52fbe684e81bb3e64a",
-        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+        "lead_id": "lead:11a3b2a67d8d9c57e74b16a1",
+        "reason": "已读Punch 12月10日及政府12月10日预告，均只证实拟访问；未确认访问结果。"
       },
       {
-        "lead_id": "lead:b09fc53b5111f86d3d35b8a6",
-        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+        "lead_id": "lead:20cdabf327d53494f38bfecf",
+        "reason": "已读RTHK 12月9日报道及美国财政部12月8日公告检索结果；需核对旧日期制裁原档与实际公告后再作归属报道，不将经济崩溃说法作为确认事实。"
       },
       {
-        "lead_id": "lead:ddc16e3b8b22d80b525fd917",
-        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
-      },
-      {
-        "lead_id": "lead:e1c66414426139d4d5f45a35",
-        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
-      },
-      {
-        "lead_id": "lead:2a86573bf4fd5515fe8ebb2f",
-        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+        "lead_id": "lead:8b93d82403443273d7648465",
+        "reason": "已读AA 12月12日汇总，涉及多个不同事件及此前伤者死亡，与已发布新生儿救治事件重合，不能将累计数当作单次独立事件；需按各事件去重并厘清新变化。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-13",

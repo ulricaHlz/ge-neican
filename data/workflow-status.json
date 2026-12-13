@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T23:59:35+00:00",
+  "generated_at": "2026-12-13T00:54:20+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,19 +8,19 @@
   "queue": {
     "counts": {
       "held": 64,
-      "pending": 7991,
-      "processed": 312,
+      "pending": 7985,
+      "processed": 314,
       "recheck_due": 49,
-      "retry_due": 40,
-      "update_candidate": 29
+      "retry_due": 47,
+      "update_candidate": 26
     },
-    "generated_at": "2026-12-12T23:59:35+00:00",
+    "generated_at": "2026-12-13T00:54:20+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 105,
-      "due": 80,
+      "open": 112,
+      "due": 91,
       "closed": 103
     },
     "due_items": [
@@ -288,19 +288,44 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 68
+    "remaining_due": 79
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0650-morning-e-230315922.json",
-    "reviewed_at": "2026-12-12T23:03:15.922Z",
-    "stored_event_ids": [
-      "20261211-hormuz-tanker-late-report",
-      "20261212-iran-irgc-us-drone-downing-claim",
-      "20261212-israel-prosor-us-ambassador-appointment"
-    ],
+    "audit_file": "data/editorial-runs/20261213-0850-review-a-005401633.json",
+    "reviewed_at": "2026-12-13T00:54:01.633Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 5
+    "held": [
+      {
+        "lead_id": "lead:24df288de1f7539258d96580",
+        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+      },
+      {
+        "lead_id": "lead:916cfe0fb3cc4d3732377065",
+        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+      },
+      {
+        "lead_id": "lead:9febcd52fbe684e81bb3e64a",
+        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+      },
+      {
+        "lead_id": "lead:b09fc53b5111f86d3d35b8a6",
+        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+      },
+      {
+        "lead_id": "lead:ddc16e3b8b22d80b525fd917",
+        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+      },
+      {
+        "lead_id": "lead:e1c66414426139d4d5f45a35",
+        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+      },
+      {
+        "lead_id": "lead:2a86573bf4fd5515fe8ebb2f",
+        "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。"
+      }
+    ],
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-13",

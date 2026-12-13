@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T23:00:48+00:00",
+  "generated_at": "2026-12-13T23:01:37+00:00",
   "counts": {
     "held": 92,
-    "pending": 8682,
-    "processed": 379,
+    "pending": 8681,
+    "processed": 380,
     "recheck_due": 60,
     "retry_due": 61,
     "update_candidate": 23
@@ -214499,45 +214499,6 @@
       "first_seen_at": "2026-12-08T23:28:36+00:00"
     },
     {
-      "lead_id": "lead:e348385d7af977e60033a48f",
-      "title": "Escalating fighting hampers Ebola response in DR Congo as cases near 13,000: WHO",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/escalating-fighting-hampers-ebola-response-in-dr-congo-as-cases-near-13-000-who/4152508"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "adce2073393f30808b618d780bc1ab66d6d5ade98eb8655d4b1b9169e11017e4"
-      ],
-      "observations": [
-        {
-          "input_id": "1c67a3f80f2fca49ec1744e311526245ad859d83f3f405e9d06c4fae11145cf0",
-          "version": "adce2073393f30808b618d780bc1ab66d6d5ade98eb8655d4b1b9169e11017e4",
-          "title": "Escalating fighting hampers Ebola response in DR Congo as cases near 13,000: WHO",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1c67a3f80f2fca49ec1744e311526245ad859d83f3f405e9d06c4fae11145cf0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:36+00:00",
-      "first_seen_at": "2026-12-08T23:28:36+00:00"
-    },
-    {
       "lead_id": "lead:e4d9683f17f31c097cb1f258",
       "title": "Eisenkot will inherit a country 'in intensive care,' ex-Israeli national security chief warns",
       "urls": [
@@ -354775,6 +354736,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T23:28:36+00:00",
+      "first_seen_at": "2026-12-08T23:28:36+00:00"
+    },
+    {
+      "lead_id": "lead:e348385d7af977e60033a48f",
+      "title": "Escalating fighting hampers Ebola response in DR Congo as cases near 13,000: WHO",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/escalating-fighting-hampers-ebola-response-in-dr-congo-as-cases-near-13-000-who/4152508"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "adce2073393f30808b618d780bc1ab66d6d5ade98eb8655d4b1b9169e11017e4"
+      ],
+      "observations": [
+        {
+          "input_id": "1c67a3f80f2fca49ec1744e311526245ad859d83f3f405e9d06c4fae11145cf0",
+          "version": "adce2073393f30808b618d780bc1ab66d6d5ade98eb8655d4b1b9169e11017e4",
+          "title": "Escalating fighting hampers Ebola response in DR Congo as cases near 13,000: WHO",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1c67a3f80f2fca49ec1744e311526245ad859d83f3f405e9d06c4fae11145cf0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T07:01:05+08:00",
+      "related_event_ids": [
+        "20261206-drc-who-ebola-conflict-warning"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T23:28:36+00:00",
       "first_seen_at": "2026-12-08T23:28:36+00:00"
     },

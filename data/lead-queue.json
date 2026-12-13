@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T08:56:06+00:00",
+  "generated_at": "2026-12-13T11:29:55+00:00",
   "counts": {
-    "held": 81,
+    "held": 77,
     "pending": 8195,
-    "processed": 337,
-    "recheck_due": 58,
-    "retry_due": 37,
+    "processed": 335,
+    "recheck_due": 60,
+    "retry_due": 41,
     "update_candidate": 25
   },
   "entries": [
@@ -481,6 +481,123 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-12T05:46:29+00:00",
       "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:e60184d6ff2051eef1a5b4a0",
+      "title": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
+      "urls": [
+        "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d681dd3f5ee84f6654a031c2f343af13f759037fdf9cb5cb4e922ccafeb4883e"
+      ],
+      "observations": [
+        {
+          "input_id": "452710a7ef2f5fdc6936534ad8844c5b79582e2bffca7d4c0b828e586842b738",
+          "version": "d681dd3f5ee84f6654a031c2f343af13f759037fdf9cb5cb4e922ccafeb4883e",
+          "title": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "452710a7ef2f5fdc6936534ad8844c5b79582e2bffca7d4c0b828e586842b738"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS具体原文打开失败；同一事件已由本轮路透报道入库，但该来源可能有新细节，未读取不冒称完全重复。",
+      "retry_at": "2026-12-13T08:59:51.195000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:04dba765c85b22e6d97d0732",
+      "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
+      "urls": [
+        "https://allafrica.com/stories/202612090322.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2"
+      ],
+      "observations": [
+        {
+          "input_id": "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4",
+          "version": "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2",
+          "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AllAfrica具体原文访问失败；现有IGAD直接声明事件已收录，但无法核对这份转载是否存在新内容，不冒称已核读。",
+      "retry_at": "2026-12-13T09:01:37.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
+      "title": "One killed in drone attack that Colombian president says targeted him",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58"
+      ],
+      "observations": [
+        {
+          "input_id": "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a",
+          "version": "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58",
+          "title": "One killed in drone attack that Colombian president says targeted him",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T09:01:37.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:8f4118ebd1ae49a89a1eda59",
@@ -243018,6 +243135,45 @@
       "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
+      "lead_id": "lead:6e1437647a9d742e16e13cc1",
+      "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
+      "urls": [
+        "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
+      ],
+      "observations": [
+        {
+          "input_id": "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd",
+          "version": "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df",
+          "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "复核联合国苏丹11月22日声明，仅能证实办公场所受损，未指认埃塞俄比亚；原RFI归属主张仍缺可读证据。",
+      "retry_at": "2026-12-13T08:59:51.195000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
+    },
+    {
       "lead_id": "lead:6e2c6429a567b9fb582321f1",
       "title": "Simplification: Council and Parliament strike deal to streamline environmental rules on spatial data",
       "urls": [
@@ -276441,6 +276597,45 @@
       "first_seen_at": "2026-12-07T21:47:20+00:00"
     },
     {
+      "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
+      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
+      ],
+      "observations": [
+        {
+          "input_id": "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d",
+          "version": "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29",
+          "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "复读Axios 12月7日文章，犹他州污水监测与全美感染上升不能直接证明该变种全国分布；暂缺足以核定该核心主张的证据。",
+      "retry_at": "2026-12-13T08:59:51.195000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T21:47:20+00:00",
+      "first_seen_at": "2026-12-07T21:47:20+00:00"
+    },
+    {
       "lead_id": "lead:7f275ef4716f3adf3a4ec11d",
       "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
       "urls": [
@@ -298468,6 +298663,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:339fc0a3cbfe73841032a972",
+      "title": "First big rally for centre-left candidate Glucksmann in Paris",
+      "urls": [
+        "https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f"
+      ],
+      "observations": [
+        {
+          "input_id": "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a",
+          "version": "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f",
+          "title": "First big rally for centre-left candidate Glucksmann in Paris",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T08:59:51.195000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -327071,45 +327305,6 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:e60184d6ff2051eef1a5b4a0",
-      "title": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
-      "urls": [
-        "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d681dd3f5ee84f6654a031c2f343af13f759037fdf9cb5cb4e922ccafeb4883e"
-      ],
-      "observations": [
-        {
-          "input_id": "452710a7ef2f5fdc6936534ad8844c5b79582e2bffca7d4c0b828e586842b738",
-          "version": "d681dd3f5ee84f6654a031c2f343af13f759037fdf9cb5cb4e922ccafeb4883e",
-          "title": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "452710a7ef2f5fdc6936534ad8844c5b79582e2bffca7d4c0b828e586842b738"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "PBS具体原文打开失败；同一事件已由本轮路透报道入库，但该来源可能有新细节，未读取不冒称完全重复。",
-      "retry_at": "2026-12-13T08:59:51.195000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
       "lead_id": "lead:29dbef76728591d3f3d3d9dd",
       "title": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report",
       "urls": [
@@ -328587,45 +328782,6 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:04dba765c85b22e6d97d0732",
-      "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
-      "urls": [
-        "https://allafrica.com/stories/202612090322.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2"
-      ],
-      "observations": [
-        {
-          "input_id": "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4",
-          "version": "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2",
-          "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "AllAfrica具体原文访问失败；现有IGAD直接声明事件已收录，但无法核对这份转载是否存在新内容，不冒称已核读。",
-      "retry_at": "2026-12-13T09:01:37.086000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
       "lead_id": "lead:0dc1332ee55d1ef036cab20f",
       "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
       "urls": [
@@ -329140,45 +329296,6 @@
       "related_event_ids": [
         "20261208-woolworths-second-cyber-incident"
       ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
-      "title": "One killed in drone attack that Colombian president says targeted him",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58"
-      ],
-      "observations": [
-        {
-          "input_id": "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a",
-          "version": "10be4b057f95336986b68e5c2330cf6bcae85e7737d579da325da66cef77ba58",
-          "title": "One killed in drone attack that Colombian president says targeted him",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "d63951be665e0f7955d938680f77f48169dcab7bd7b4eb1be4f7a8f8a48c851a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T09:01:37.086000+00:00",
-      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -339542,45 +339659,6 @@
       "first_seen_at": "2026-12-07T06:06:30+00:00"
     },
     {
-      "lead_id": "lead:6e1437647a9d742e16e13cc1",
-      "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
-      "urls": [
-        "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
-      ],
-      "observations": [
-        {
-          "input_id": "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd",
-          "version": "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df",
-          "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "复核联合国苏丹11月22日声明，仅能证实办公场所受损，未指认埃塞俄比亚；原RFI归属主张仍缺可读证据。",
-      "retry_at": "2026-12-13T08:59:51.195000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
-    },
-    {
       "lead_id": "lead:80ff5a262cb29f14e8e926fc",
       "title": "Sito Miñanco",
       "urls": [
@@ -340164,45 +340242,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T06:58:32+00:00",
       "first_seen_at": "2026-12-08T06:58:32+00:00"
-    },
-    {
-      "lead_id": "lead:6d7ef07e6a2943ef91aa450e",
-      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29"
-      ],
-      "observations": [
-        {
-          "input_id": "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d",
-          "version": "945ec76ddd060d2548a784cbebec7fd2e919e00d347716437ab1efbfea8bfa29",
-          "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "复读Axios 12月7日文章，犹他州污水监测与全美感染上升不能直接证明该变种全国分布；暂缺足以核定该核心主张的证据。",
-      "retry_at": "2026-12-13T08:59:51.195000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T21:47:20+00:00",
-      "first_seen_at": "2026-12-07T21:47:20+00:00"
     },
     {
       "lead_id": "lead:86129d6b15e18ee6308d8392",
@@ -341406,45 +341445,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-10T20:59:15.949000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
-      "lead_id": "lead:339fc0a3cbfe73841032a972",
-      "title": "First big rally for centre-left candidate Glucksmann in Paris",
-      "urls": [
-        "https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f"
-      ],
-      "observations": [
-        {
-          "input_id": "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a",
-          "version": "0ed262b63562a0b2577779eaa13f9106cb24de56b11a503d286a7ececa4c1b8f",
-          "title": "First big rally for centre-left candidate Glucksmann in Paris",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T08:59:51.195000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

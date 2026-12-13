@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T22:54:40+00:00",
+  "generated_at": "2026-12-13T22:55:27+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,20 +8,20 @@
   "queue": {
     "counts": {
       "held": 95,
-      "pending": 8690,
+      "pending": 8689,
       "processed": 377,
       "recheck_due": 56,
       "retry_due": 55,
-      "update_candidate": 24
+      "update_candidate": 25
     },
-    "generated_at": "2026-12-13T22:54:40+00:00",
+    "generated_at": "2026-12-13T22:55:27+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 152,
+      "open": 151,
       "due": 119,
-      "closed": 124
+      "closed": 125
     },
     "due_items": [
       {
@@ -298,25 +298,13 @@
     "remaining_due": 107
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-0650-morning-c-065343.json",
-    "reviewed_at": "2026-12-14T06:53:43+08:00",
+    "audit_file": "data/editorial-runs/20261214-0650-morning-d-display-fix.json",
+    "reviewed_at": "2026-12-14T06:55:00+08:00",
     "stored_event_ids": [
-      "20261210-fiji-drought-water-distribution",
-      "20261213-indonesia-army-helicopter-crash",
-      "20261213-israel-lapid-foreign-policy-speech",
-      "20261213-uk-g20-ai-governance-proposal"
+      "20261214-australia-anupoll-trust-financial-stress"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:2d2775bebc28b7e03af981c9",
-        "reason": "DW和美联社具体URL均不可访问，已核读德国公共广播报道但域名未登记，待登记替代正文。"
-      },
-      {
-        "lead_id": "20261214-australia-anupoll-trust-financial-stress",
-        "reason": "Publication gate: editorial-a947a15c7e68ed9a2d3fe610.json: display level does not match scores"
-      }
-    ],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -372,16 +360,16 @@
         "target_gap": 7
       },
       "大洋洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
         "earlier_event_dates": 0,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       }
     },
     "unknown_first_publication_count": 113,

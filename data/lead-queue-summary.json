@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T04:47:48+00:00",
+  "generated_at": "2026-12-13T04:48:58+00:00",
   "counts": {
     "held": 70,
     "pending": 7975,
-    "processed": 326,
+    "processed": 327,
     "recheck_due": 48,
-    "retry_due": 40,
+    "retry_due": 39,
     "update_candidate": 26
   },
   "items": [
@@ -245,45 +245,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-10T02:54:18+00:00",
       "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:dddf84f43ed2159efcdcc405",
-      "title": "Balochistan CTD registers terrorism case over Reko Diq camp attack",
-      "urls": [
-        "https://www.dawn.com/news/2050065/balochistan-ctd-registers-terrorism-case-over-reko-diq-camp-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cbb83cf2f18853279c6c44088feff6da5518c0c68472331b4c73c5fd3a8c93ad"
-      ],
-      "observations": [
-        {
-          "input_id": "bc056960cbdb81f7a49bbe60e1b0050fa854c4c934af5c6ce7524f10d590bd8b",
-          "version": "cbb83cf2f18853279c6c44088feff6da5518c0c68472331b4c73c5fd3a8c93ad",
-          "title": "Balochistan CTD registers terrorism case over Reko Diq camp attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bc056960cbdb81f7a49bbe60e1b0050fa854c4c934af5c6ce7524f10d590bd8b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "已读Dawn 12月9日具体报道，警方立案为实质变化；Dawn未登记，需补可靠来源或依法登记，再沿用原矿区事件更新。",
-      "retry_at": "2026-12-13T00:52:38.896000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
       "lead_id": "lead:dfc1a9e90f81d7667ef26a3e",
@@ -575,49 +536,82 @@
       "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:dfd55a5d9179937928d6c054",
-      "title": "Indonesia seeks Belarusian expertise to boost military healthcare",
+      "lead_id": "lead:0393c198a01d03605611b375",
+      "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
       "urls": [
-        "https://en.antaranews.com/news/449107/indonesia-seeks-belarusian-expertise-to-boost-military-healthcare"
+        "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+        "https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/"
       ],
-      "reported_claim": "",
+      "reported_claim": "# 【重大突发快讯｜非日报】\n\n2026年12月8日\n\n## 美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧\n\n**事件类别：** 科技贸易、国家安全、企业治理\n**实际质询日期：** 12月2日\n**完整证词公布日期：** 美国当地时间12月7日\n**最新媒体更新：** 北京时间12月8日上午\n\n### 一、最新实质进展\n\n美国众议院外交事务委员会及对华特别委员会公布英伟达总法律顾问蒂姆·泰特（Tim Teter）长达183页的闭门宣誓质询记录。\n\n此次披露进一步涉及英伟达对新加坡云计算企业Megaspeed的客户审查、芯片出口合规，以及黄仁勋何时知悉停止供货决定等问题。citeturn806209news0turn429579view0\n\n### 二、四项值得关注的证词\n\n| 调查事项 | 最新披露 |\n|--------|--------|\n| 客户资质审查 | 泰特称，2023年对Megaspeed进行客户审查时，并未发现明显风险信号 |\n| 停止供货 | Megaspeed拒绝英伟达检查其马来西亚设施后，泰特要求将其列入内部禁售名单 |\n| 黄仁勋知情时间 | 泰特称自己立即通知了黄仁勋，与黄仁勋此前关于知情时间的证词存在分歧 |\n| 下游供应商监管 | 英伟达不会自动将内部禁售名单的变化通知所有OEM合作伙伴 |\n\nciteturn956238search12turn429579view0turn806209news5\n\n### 三、为什么OEM监管问题很重要？\n\n**英伟达 NVIDIA**\n\nAI芯片设计及供应商\n\n**OEM服务器制造商**\n\n采购芯片并集成为AI服务器\n\n**云计算企业、数据中心**\n\n采购服务器并提供算力服务\n\n**最终算力使用者**\n\n示意：一般AI硬件产业供应关系，并非对本案实际芯片流向的认定。\n\n美国国会关注的问题，已经从英伟达是否直接向受限制客户销售芯片，扩展至英伟达是否充分了解并监管下游客户。\n\n这可能推动美国未来进一步强化芯片企业、服务器制造商和第三国数据中心的合规责任。但目前尚无相关新法规正式出台。\n\n### 四、事件发展时间线\n\n| 日期 | 实质进展 |\n|--------|--------|\n| 2025年10月 | 据泰特证词，Megaspeed被列入英伟达内部禁售名单 |\n| 2026年11月8日 | 英伟达董事会启动独立调查 |\n| 12月1日 | 黄仁勋接受国会质询 |\n| 12月2日 | 泰特接受国会闭门质询 |\n| 12月4日 | 国会公布黄仁勋完整质询记录 |\n| **12月7日** | **国会公布泰特完整质询记录** |\n| 12月17日 | 美国商务部长卢特尼克预计出席参议院听证会 |\n\n### 五、原始来源\n\n- url美国众议院外交事务委员会：泰特证词及重点摘录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview\n- url美国众议院对华特别委员会：完整证词入口https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview\n- url12月4日公布的黄仁勋质询记录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview\n- url路透社最新交叉核验https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/\n\n**本次新增价值：** 从此前的企业调查、财务内控问题和股东诉讼，进一步获得了关于出口合规机制的具体宣誓证词。\n\n**核验边界：** 已核对国会官方公告、证词摘录及最新媒体报道，尚未逐页审阅183页完整记录。证词分歧不等于已经认定伪证，也不代表英伟",
       "source_resolution": "url_available",
       "reported_sources": [],
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f6285ab048cb8522c86c7695cccd3f33db8095e86630e8f9e5374294411dba90"
+        "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
+        "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
+        "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
+        "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab"
       ],
       "observations": [
         {
-          "input_id": "09fbfbf0f4ad07226fe0de24607141a2cffcf317e45c686cda2ea3300ad95855",
-          "version": "f6285ab048cb8522c86c7695cccd3f33db8095e86630e8f9e5374294411dba90",
-          "title": "Indonesia seeks Belarusian expertise to boost military healthcare",
+          "input_id": "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0",
+          "version": "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
+          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
+        },
+        {
+          "input_id": "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
+          "version": "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab",
+          "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
+          "version": "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
+          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
+          "version": "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
+          "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
+          "needs_review": true,
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "09fbfbf0f4ad07226fe0de24607141a2cffcf317e45c686cda2ea3300ad95855"
+        "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
+        "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
+        "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0"
       ],
       "channels": [
+        "chat",
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T07:02:26+00:00",
+      "related_event_ids": [
+        "20261207-nvidia-teter-transcript-release"
+      ],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T06:58:32+00:00",
+      "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
     },
     {
-      "lead_id": "lead:dfdea760edf453659bd7cb81",
-      "title": "Governing the Intersection of Artificial Intelligence and Quantum Computing: Applying Export Controls and Research and Innovation Security Measures",
+      "lead_id": "lead:218a20de564ba54bf8057a08",
+      "title": "Netanyahu attacks Eisenkot’s incoming government in Knesset speech ahead of confidence vote",
       "urls": [
-        "https://www.sipri.org/publications/2026/other-publications/governing-intersection-artificial-intelligence-and-quantum-computing-applying-export-controls-and"
+        "https://www.aa.com.tr/en/middle-east/netanyahu-attacks-eisenkot-s-incoming-government-in-knesset-speech-ahead-of-confidence-vote/4154953"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -625,19 +619,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8ebc0d22d6c635f62c1c5fc6836cfa3c8d6542bdb68ec0323d99b791b01f83fc"
+        "16ee338a7f0bd0281692d6b3e97194861b45e60da4f5ececeffe928f980d07dd"
       ],
       "observations": [
         {
-          "input_id": "d4ee678e2571bb338d16541da355388241bea67b22ea915f269d43913f428090",
-          "version": "8ebc0d22d6c635f62c1c5fc6836cfa3c8d6542bdb68ec0323d99b791b01f83fc",
-          "title": "Governing the Intersection of Artificial Intelligence and Quantum Computing: Applying Export Controls and Research and Innovation Security Measures",
+          "input_id": "64875c0a0afd193886002394560297b93d56cf6ebee6c08135a3a0f054a43708",
+          "version": "16ee338a7f0bd0281692d6b3e97194861b45e60da4f5ececeffe928f980d07dd",
+          "title": "Netanyahu attacks Eisenkot’s incoming government in Knesset speech ahead of confidence vote",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d4ee678e2571bb338d16541da355388241bea67b22ea915f269d43913f428090"
+        "64875c0a0afd193886002394560297b93d56cf6ebee6c08135a3a0f054a43708"
       ],
       "channels": [
         "discovery"
@@ -649,14 +643,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-10T19:32:00+00:00",
+      "first_seen_at": "2026-12-10T19:32:00+00:00"
     },
     {
-      "lead_id": "lead:e075d8e19310974940e8683e",
-      "title": "Man dies in crash after attempting to flee police on e-bike",
+      "lead_id": "lead:2fba7fb2a0680cc0cab81a9a",
+      "title": "France, China call for 'swift, unconditional' reopening of Strait of Hormuz",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-10/man-dies-fleeing-police-e-bike-second-incident/107486604"
+        "https://www.aa.com.tr/en/us-israel-iran-war/france-china-call-for-swift-unconditional-reopening-of-strait-of-hormuz/4154992"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -664,38 +658,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2a80550647620fb66f3840749d7b743aa83362557f1ac0654f8baebcab70c202"
+        "4f7997c1393c1698f3a1537cb5d72e234f1fb3bdcf1889b9bd3e47e9cdb79f2f"
       ],
       "observations": [
         {
-          "input_id": "f9d5501424e9ef394d4edd031ba05a314796375e58e8b52ae304a4e130998aa2",
-          "version": "2a80550647620fb66f3840749d7b743aa83362557f1ac0654f8baebcab70c202",
-          "title": "Man dies in crash after attempting to flee police on e-bike",
+          "input_id": "aa8695fc379592cefab3dbf0bc719e5f07bd2b64d295f2777e0cb616152f2e61",
+          "version": "4f7997c1393c1698f3a1537cb5d72e234f1fb3bdcf1889b9bd3e47e9cdb79f2f",
+          "title": "France, China call for 'swift, unconditional' reopening of Strait of Hormuz",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "f9d5501424e9ef394d4edd031ba05a314796375e58e8b52ae304a4e130998aa2"
+        "aa8695fc379592cefab3dbf0bc719e5f07bd2b64d295f2777e0cb616152f2e61"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-11T22:56:53.165000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-10T19:32:00+00:00",
+      "first_seen_at": "2026-12-10T19:32:00+00:00"
     },
     {
-      "lead_id": "lead:e08ac8d35e4d332853f840a7",
-      "title": "Liberia: LACC Boss Urges Swift Passage of Anti-Corruption Court Bill As Liberia Marks Anti-Corruption Day",
+      "lead_id": "lead:305f02af2b80299bc016e484",
+      "title": "US military nominees face Senate scrutiny over homeland, space defense priorities",
       "urls": [
-        "https://allafrica.com/stories/202612100391.html"
+        "https://www.aa.com.tr/en/americas/us-military-nominees-face-senate-scrutiny-over-homeland-space-defense-priorities/4154959"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -703,19 +697,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "185cdb9e4fad3b60b99127972a9ebfe0f9bb7b37713e86086fa0f9caadf55b47"
+        "48539e4c420093a45c993f5d0ec068e9fcb0051c4ce43038bc24f2abde6b5a4b"
       ],
       "observations": [
         {
-          "input_id": "d6bf56b8ebe391ce25f97a714855415892f4eefb06f705acb50a888e5589d5e8",
-          "version": "185cdb9e4fad3b60b99127972a9ebfe0f9bb7b37713e86086fa0f9caadf55b47",
-          "title": "Liberia: LACC Boss Urges Swift Passage of Anti-Corruption Court Bill As Liberia Marks Anti-Corruption Day",
+          "input_id": "04c73dbe401d05408ff2e05971dbd01be2db2a10a87c4f13cab418f64bfc8c5a",
+          "version": "48539e4c420093a45c993f5d0ec068e9fcb0051c4ce43038bc24f2abde6b5a4b",
+          "title": "US military nominees face Senate scrutiny over homeland, space defense priorities",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d6bf56b8ebe391ce25f97a714855415892f4eefb06f705acb50a888e5589d5e8"
+        "04c73dbe401d05408ff2e05971dbd01be2db2a10a87c4f13cab418f64bfc8c5a"
       ],
       "channels": [
         "discovery"
@@ -727,14 +721,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-10T19:32:00+00:00",
+      "first_seen_at": "2026-12-10T19:32:00+00:00"
     },
     {
-      "lead_id": "lead:e10055eacb6716308913f0e7",
-      "title": "Indonesia tourism promotions project Rp7.06 trillion in revenue",
+      "lead_id": "lead:30e5739c0e9b1053c5748574",
+      "title": "Iran claims capture of 3rd US underwater drone",
       "urls": [
-        "https://en.antaranews.com/news/449103/indonesia-tourism-promotions-project-rp706-trillion-in-revenue"
+        "https://www.aa.com.tr/en/middle-east/iran-claims-capture-of-3rd-us-underwater-drone/4155019"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -742,19 +736,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "598d8371ddcded64de1afcf0b4bf5dfe2ad66ea5ebe05498394fd8b43616087b"
+        "5bad77e49dc0a4461bbae8cabcfc3f61bb3e90a0d3e951149ec4852237100192"
       ],
       "observations": [
         {
-          "input_id": "0b87b426c8614ac6637e1934c5d4c5322b2a6c06bb1e445b78a4ef6312f04ffc",
-          "version": "598d8371ddcded64de1afcf0b4bf5dfe2ad66ea5ebe05498394fd8b43616087b",
-          "title": "Indonesia tourism promotions project Rp7.06 trillion in revenue",
+          "input_id": "6c1029753e6f593b6c6b7afe7be072ae500e80c33b28bd233361fd5881fada20",
+          "version": "5bad77e49dc0a4461bbae8cabcfc3f61bb3e90a0d3e951149ec4852237100192",
+          "title": "Iran claims capture of 3rd US underwater drone",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0b87b426c8614ac6637e1934c5d4c5322b2a6c06bb1e445b78a4ef6312f04ffc"
+        "6c1029753e6f593b6c6b7afe7be072ae500e80c33b28bd233361fd5881fada20"
       ],
       "channels": [
         "discovery"
@@ -766,14 +760,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-10T19:32:00+00:00",
+      "first_seen_at": "2026-12-10T19:32:00+00:00"
     },
     {
-      "lead_id": "lead:e1a6361f599b175d72f2c1af",
-      "title": "788 audio clips involving Quader, Anisul, Salman collected over July crackdown: Investigator",
+      "lead_id": "lead:343f0bd171bcd360da1e0984",
+      "title": "Putin warns NATO, flubs Russian national anthem",
       "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/788-audio-clips-involving-quader-anisul-salman-collected-over-july-crackdown-investigator-4357821"
+        "https://www.ynetnews.com/article/rklwzboe7g"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -781,19 +775,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d7727ff18d8bc869454cd953428d783539dc52c6dcbaaf2f010e78b1236ccadd"
+        "ff961319abde69e82fa83af6efbba5b0667e83972d1d54f20c36ce5250ca5152"
       ],
       "observations": [
         {
-          "input_id": "1cec812de39d2d1a54c33fd3efdeeca4bf3979994c5e9c08421220695a58dea1",
-          "version": "d7727ff18d8bc869454cd953428d783539dc52c6dcbaaf2f010e78b1236ccadd",
-          "title": "788 audio clips involving Quader, Anisul, Salman collected over July crackdown: Investigator",
+          "input_id": "bf13f8350422f833491812273cc693c887ccd28ac9485c1aba1445f9256acb93",
+          "version": "ff961319abde69e82fa83af6efbba5b0667e83972d1d54f20c36ce5250ca5152",
+          "title": "Putin warns NATO, flubs Russian national anthem",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1cec812de39d2d1a54c33fd3efdeeca4bf3979994c5e9c08421220695a58dea1"
+        "bf13f8350422f833491812273cc693c887ccd28ac9485c1aba1445f9256acb93"
       ],
       "channels": [
         "discovery"
@@ -805,11 +799,50 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-10T19:32:00+00:00",
+      "first_seen_at": "2026-12-10T19:32:00+00:00"
+    },
+    {
+      "lead_id": "lead:3598a615868b4081df612f96",
+      "title": "Egypt raises fuel prices by nearly 10% amid rising global energy costs",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/egypt-raises-fuel-prices-by-nearly-10-amid-rising-global-energy-costs/4153804"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0fab40a6c2bc66fa08ad7ac474b97c965396d8af24ff5889daa89eb0fc92900e"
+      ],
+      "observations": [
+        {
+          "input_id": "ddd1f92f08625db9e8001a83e9260345b6387fc1a42737ba9555897cf7e9cc86",
+          "version": "0fab40a6c2bc66fa08ad7ac474b97c965396d8af24ff5889daa89eb0fc92900e",
+          "title": "Egypt raises fuel prices by nearly 10% amid rising global energy costs",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ddd1f92f08625db9e8001a83e9260345b6387fc1a42737ba9555897cf7e9cc86"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:32:00+00:00",
+      "first_seen_at": "2026-12-10T19:32:00+00:00"
     }
   ],
-  "remaining_actionable": 8069,
+  "remaining_actionable": 8068,
   "priority_item_ids": [
     "lead:8019c5ad8b7570ea3544543b",
     "lead:dd7efdbc98c8497a7b3d5218",
@@ -817,23 +850,23 @@
     "lead:2fc7eb775e30e17091975718",
     "lead:744935119b2fd9d66abef3eb",
     "lead:a0427d0756514c413ce54c5f",
-    "lead:dddf84f43ed2159efcdcc405",
     "lead:dfc1a9e90f81d7667ef26a3e",
     "lead:041039d2bf6408e5c15a2b3b",
     "lead:0d373e960e04bb7110d134e5",
     "lead:139d399a2bee6061b8533caa",
     "lead:9fb43be062eeb446def0323b",
     "lead:0f693589b1b3f2bdca745bc4",
-    "lead:6a6d912015c272bb8306be51"
+    "lead:6a6d912015c272bb8306be51",
+    "lead:0393c198a01d03605611b375"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:dfd55a5d9179937928d6c054",
-    "lead:dfdea760edf453659bd7cb81",
-    "lead:e075d8e19310974940e8683e",
-    "lead:e08ac8d35e4d332853f840a7",
-    "lead:e10055eacb6716308913f0e7",
-    "lead:e1a6361f599b175d72f2c1af"
+    "lead:218a20de564ba54bf8057a08",
+    "lead:2fba7fb2a0680cc0cab81a9a",
+    "lead:305f02af2b80299bc016e484",
+    "lead:30e5739c0e9b1053c5748574",
+    "lead:343f0bd171bcd360da1e0984",
+    "lead:3598a615868b4081df612f96"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124801

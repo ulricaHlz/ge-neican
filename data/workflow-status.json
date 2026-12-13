@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T04:47:48+00:00",
+  "generated_at": "2026-12-13T04:48:58+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,19 +9,19 @@
     "counts": {
       "held": 70,
       "pending": 7975,
-      "processed": 326,
+      "processed": 327,
       "recheck_due": 48,
-      "retry_due": 40,
+      "retry_due": 39,
       "update_candidate": 26
     },
-    "generated_at": "2026-12-13T04:47:48+00:00",
+    "generated_at": "2026-12-13T04:48:58+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 111,
-      "due": 94,
-      "closed": 107
+      "open": 110,
+      "due": 93,
+      "closed": 108
     },
     "due_items": [
       {
@@ -287,13 +287,17 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 82
+    "remaining_due": 81
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-1250-euro-044721895.json",
-    "reviewed_at": "2026-12-13T04:47:21.895Z",
+    "audit_file": "data/editorial-runs/20261213-1250-increment-044840420.json",
+    "reviewed_at": "2026-12-13T04:48:40.420Z",
     "stored_event_ids": [
-      "20261210-eu-digital-euro-cash-agreement"
+      "20261205-reko-diq",
+      "20261207-lebanon-hezbollah-judicial-protests",
+      "20261212-haiti-carrefour-evacuation",
+      "20261212-israel-rival-government-rallies",
+      "20261212-uganda-somalia-bilateral-aircrew-withdrawal"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -304,11 +308,11 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 16,
-        "recent_new_events": 14,
+        "new_publications": 17,
+        "recent_new_events": 15,
         "older_backfills": 2,
-        "earlier_event_dates": 16,
-        "updated_events": 3,
+        "earlier_event_dates": 17,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -328,23 +332,23 @@
         "target_gap": 4
       },
       "美洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "非洲": {
         "new_publications": 7,
         "recent_new_events": 5,
         "older_backfills": 2,
         "earlier_event_dates": 7,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

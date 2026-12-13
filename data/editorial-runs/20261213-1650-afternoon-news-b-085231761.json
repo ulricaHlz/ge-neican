@@ -1,0 +1,151 @@
+{
+  "run_id": "20261213-1650-afternoon-news-b-085231761",
+  "input_file": "20261213-1650-afternoon-news-b-085231761.json",
+  "input_hash": "c96a7e29940f6b026fc6b92023ffea53956363f75fa303437047c1ab19172492",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-13T08:52:31.761Z",
+  "processed_at": "2026-12-13T08:52:49+00:00",
+  "coverage_notes": "下午增量：核读AA古巴、FBC两篇、半岛电视台万斯讲话，按B级归属报道；未将古巴的防卫声明写成军事行动。俄乌检索官方新闻列表和路透既有节日停火/制裁，未见可独立增量；美以伊检索既有政府政策报道，无本批新增；胡塞沙特AA移动版具体URL仍访问失败。欧洲、非洲检索多为旧事件及待核资料，不凑数。初始轮换另有一项刚果WHO转载待补证据。",
+  "decisions": [
+    {
+      "lead_id": "lead:a599a1e587000501108894ff",
+      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+      "reason": "半岛电视台视频具体页实际访问失败，未取得文字或转录，不能核实内容。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
+        }
+      ],
+      "candidate_ids": [
+        "lead:a599a1e587000501108894ff",
+        "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac"
+      ],
+      "lead_versions": [
+        "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176"
+      ],
+      "retry_at": "2026-12-13T12:52:31.761Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:9f926d1b4d6d79460470feef",
+      "title": "美国公布1.141万亿美元国防授权法案协商文本，删除深化美以军事合作条款",
+      "reason": "核读参议院军事委员会12月8日公布协商文本公告，并对照原档已收录同日文本、美以条款和授权金额；本输入无独立新增主张。",
+      "sources": [
+        {
+          "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6792"
+        },
+        {
+          "url": "https://democrats-armedservices.house.gov/news/press-releases/ranking-member-smith-statement-on-house-armed-services-committee-release-of-fy27-ndaa-text"
+        },
+        {
+          "url": "https://jewishinsider.com/2026/12/u-s-israel-cooperation-provision-removed-from-ndaa/"
+        },
+        {
+          "url": "https://thedefensepost.com/2026/12/09/us-defense-bill-iran-limits/"
+        },
+        {
+          "url": "https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text"
+        }
+      ],
+      "candidate_ids": [
+        "lead:9f926d1b4d6d79460470feef",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:f3b91f6a-3331-4676-bb8c-db019c871d8c:745bda20c03326bb"
+      ],
+      "lead_versions": [
+        "673e836c92f12bbda68dfa9abbc159cb8a0e5c49c6a28d6f6113b1051b688b6e"
+      ],
+      "related_event_id": "20261208-us-fy27-ndaa-negotiated-text",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:d9a0bda6a9f0772a3008d96b",
+      "title": "美国正式大幅放宽对叙利亚出口管制，叙利亚政府宣布推进国际科技企业回归",
+      "reason": "核读SANA 12月9日全文，原档已包含出口管制规则生效、数字服务协调和金融科技与民航预期，重复。",
+      "sources": [
+        {
+          "url": "https://casrai.org/news/bis-rule-moves-syria-country-group-b-eases-export-controls-2026"
+        },
+        {
+          "url": "https://npasyria.com/en/144490/"
+        },
+        {
+          "url": "https://public-inspection.federalregister.gov/2026-25027.pdf"
+        },
+        {
+          "url": "https://sana.sy/en/economic/2366539/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:d9a0bda6a9f0772a3008d96b",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:00e2cd5f-1ff5-48b0-b194-da99b2d0a737:ccd566c365286895"
+      ],
+      "lead_versions": [
+        "78694b47339071cc693351559cdb98b0bfc66cdb56a66509d265f207b9461c31"
+      ],
+      "related_event_id": "20261208-us-syria-export-controls",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:0eacd90771966f0feb34b0e6",
+      "title": "印度尼西亚巴布亚骚乱持续发酵，军方已撤离约3500名居民",
+      "reason": "原档已覆盖约3500/3664人撤离及5119人更新；本轮打开印尼警方17名嫌疑人公告，分项统计口径有歧义，不追加该数字；本输入的撤离主张已覆盖。",
+      "sources": [
+        {
+          "url": "https://inp.polri.go.id/artikel/police-name-17-suspects-over-unrest-across-papua-southeast-sulawesi"
+        },
+        {
+          "url": "https://kabar24.bisnis.com/read/20261208/15/2027791/tni-au-evakuasi-3489-orang-dari-wamena-usai-kerusuhan"
+        },
+        {
+          "url": "https://tni-au.mil.id/berita/detail/tni-au-evakuasi-172-warga-terdampak-kerusuhan-wamena-diberangkatkan-menuju-jayapura"
+        },
+        {
+          "url": "https://tribratanews.polri.go.id/article/polri-tetapkan-8-tersangka-penyebar-hoaks-yang-diduga-picu-kerusuhan-di-papua"
+        },
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/indonesia-evacuates-more-than-3600-riot-hit-city-papua-military-says-2026-12-08/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:0eacd90771966f0feb34b0e6",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:1078725ada0f6408",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:abf5a93f-7c10-466f-9057-66e2a7c0e2bd:65b7adcd7aa6d4a6"
+      ],
+      "lead_versions": [
+        "0bd57ebdf3cd2fa7d8c62b65198da8a81a84e1e8f3d346de6153b05ae337eb79",
+        "4d276a36a19f26d20c85db1fd5e7a376ff9aa57dbbedfd4386ed198eb010ac8e"
+      ],
+      "related_event_id": "20261208-papua-wamena-evacuations",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261212-cuba-national-defense-priority",
+      "title": "阿纳多卢通讯社：古巴总统重申国防为首要任务",
+      "decision": "approved",
+      "reason": "实际核读AA记者正文及古巴党报具体报道；仅报道古方公开政策表态，不将媒体披露的美方内部计划当事实。CNA原链接不可访问，采用AA替代。",
+      "approval_file": "editorial-0d2f9aa67d23f654920f2b73.json"
+    },
+    {
+      "lead_id": "20261213-fiji-one-nation-leadership",
+      "title": "斐济广播公司：前财政部长赛义德-凯尤姆出任One Nation党领导人",
+      "decision": "approved",
+      "reason": "核读FBC当日记者报道；不加入尚未打开的联盟安排后续。",
+      "approval_file": "editorial-d041dab3fe0a8ab4ce3fdf8b.json"
+    },
+    {
+      "lead_id": "20261213-fiji-renewable-investment-plan",
+      "title": "斐济广播公司：斐济拟投入约20亿发展可再生能源，降低水电依赖",
+      "decision": "approved",
+      "reason": "实际核读FBC正文，属于独立能源投资计划，区别于已经公开的应急供水及电费补贴；原文仅写$，不擅自补币种。",
+      "approval_file": "editorial-ef8084011bc7da08a1fff538.json"
+    },
+    {
+      "lead_id": "20261212-us-vance-g20-business-policy-remarks",
+      "title": "半岛电视台：万斯在G20商业领袖会议强调制造业与收入分配",
+      "decision": "approved",
+      "reason": "实际核读媒体具体正文及署名，保留演说属性、日期和报道归属。",
+      "approval_file": "editorial-e346b2210187c8a41b21ff07.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T22:55:27+00:00",
+  "generated_at": "2026-12-13T22:56:50+00:00",
   "counts": {
-    "held": 95,
-    "pending": 8689,
-    "processed": 377,
-    "recheck_due": 56,
-    "retry_due": 55,
+    "held": 92,
+    "pending": 8682,
+    "processed": 378,
+    "recheck_due": 59,
+    "retry_due": 61,
     "update_candidate": 25
   },
   "items": [
@@ -134,6 +134,84 @@
       "first_seen_at": "2026-12-12T18:05:26+00:00"
     },
     {
+      "lead_id": "lead:b17693a2ff192bf53f281d3e",
+      "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+      "urls": [
+        "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b"
+      ],
+      "observations": [
+        {
+          "input_id": "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f",
+          "version": "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b",
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:b80d986e4f72ccde9beb9875",
+      "title": "Medical Forces Command to Standardise Requirements for Unmanned Evacuation",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/11/53989_medical_forces_command.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "14ff2598c2f2799060a61328f980c5661278128c86640dd6cb7030202aa615eb"
+      ],
+      "observations": [
+        {
+          "input_id": "c81794bbe1a33a28a30b3187cb525163f9edf1ca4d5efda9a677cd17a86a63af",
+          "version": "14ff2598c2f2799060a61328f980c5661278128c86640dd6cb7030202aa615eb",
+          "title": "Medical Forces Command to Standardise Requirements for Unmanned Evacuation",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c81794bbe1a33a28a30b3187cb525163f9edf1ca4d5efda9a677cd17a86a63af"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua原文访问失败，未取得可核读的替代全文。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
       "lead_id": "lead:b8f0bf1c1f8277b7729ab5d9",
       "title": "'Personal data not compromised' in Tasmanian government cyber attack",
       "urls": [
@@ -251,6 +329,123 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-12T17:56:18+00:00",
       "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:fd3464b62eb5812698021e6c",
+      "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
+      "urls": [
+        "https://www.rnz.co.nz/news/science-and-technology/3163504/pace-is-just-escalating-national-cyber-security-centre-dealing-with-one-ai-cyber-attack-daily"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf"
+      ],
+      "observations": [
+        {
+          "input_id": "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8",
+          "version": "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf",
+          "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "RNZ具体URL访问失败，替代检索未找到可核验完整报道；每日AI攻击统计口径待核。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:6ba23528667c3335cd5864c0",
+      "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
+      "urls": [
+        "https://allafrica.com/stories/202612090319.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370"
+      ],
+      "observations": [
+        {
+          "input_id": "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5",
+          "version": "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370",
+          "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AllAfrica原文访问失败；找到OCCRP调查线索，但原始财产记录及当前制裁状态未核对，来源未登记，不公开指控。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:efa64b4d2ce4422263056e4b",
+      "title": "Man arrested over acid attack on former mother-in-law in Jashore",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-acid-attack-former-mother-law-jashore-4356366"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97"
+      ],
+      "observations": [
+        {
+          "input_id": "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf",
+          "version": "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97",
+          "title": "Man arrested over acid attack on former mother-in-law in Jashore",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star原文访问失败，未核准事实或公共影响。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
       "lead_id": "lead:3a895e1c149f946e029c86bf",
@@ -386,51 +581,10 @@
       "first_seen_at": "2026-12-08T16:35:19.411722+00:00"
     },
     {
-      "lead_id": "lead:fa9d6bdb58aafc08fed462f1",
-      "title": "08｜联合国警告非洲正在成为全球合成毒品生产及分销的重要节点",
+      "lead_id": "lead:2c82b5e0b043d4501b551122",
+      "title": "Insecurity displaces 360 people in Sudan’s Gedaref state, UN migration agency says",
       "urls": [
-        "https://dppa.un.org/en/speeches-and-statements/remarks-by-special-representative-for-west-africa-to-the-security-council-on-drug-trafficking-in-africa-as-a-threat-to-peace-and-security-as-delivered"
-      ],
-      "reported_claim": "## 08｜联合国警告非洲正在成为全球合成毒品生产及分销的重要节点\n\n非洲多国｜国际安全｜12月8日\n\n联合国安理会举行有关非洲毒品贸易与地区和平安全的会议。联合国方面指出，非洲部分地区正在由传统毒品中转地转变为生产及分销节点。\n\n拉丁美洲犯罪网络与非洲部分国家之间的联系正在加强。非法贸易所得还可能为武装组织、腐败网络提供资金，进一步削弱地区治理能力。\n\n来源：url联合国西非事务特别代表安理会讲话https://dppa.un.org/en/speeches-and-statements/remarks-by-special-representative-for-west-africa-to-the-security-council-on-drug-trafficking-in-africa-as-a-threat-to-peace-and-security-as-delivered?utm_source=chatgpt.com、美联社。citeturn779347search6turn779347news72\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b0c58c4165d128a7961a5a88a184b70772f7300a88a6b590f2c6f56c8ea56cf8"
-      ],
-      "observations": [
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:8eaf17a94f479965",
-          "version": "b0c58c4165d128a7961a5a88a184b70772f7300a88a6b590f2c6f56c8ea56cf8",
-          "title": "08｜联合国警告非洲正在成为全球合成毒品生产及分销的重要节点",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:8eaf17a94f479965"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "retry_due",
-      "reason": "DPPA讲话链接仍不可访问，原公开记录为本地毒品生产加工消费；候选合成毒品跨洲分销的具体表述未能核对。",
-      "retry_at": "2026-12-13T04:56:25.051000+00:00",
-      "related_event_ids": [
-        "20261208-unowas-west-africa-drug-security-briefing"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T02:22:17.491862+00:00",
-      "first_seen_at": "2026-12-09T02:22:17.491862+00:00"
-    },
-    {
-      "lead_id": "lead:204f7dec0b86cbc546eaab46",
-      "title": "Pakistan attacks Afghan site after terror attack on mine project",
-      "urls": [
-        "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf"
+        "https://www.aa.com.tr/en/africa/insecurity-displaces-360-people-in-sudan-s-gedaref-state-un-migration-agency-says/4157567"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -438,175 +592,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c2fb9a1f799f065846ee70186f5dd14d0144d5382a95e54ba56cca9f20e619aa"
+        "486a884ebb33e38e27edbcb7f3e7106b91e56d9d3dda08da4b8d1db7a0407583"
       ],
       "observations": [
         {
-          "input_id": "eb7cf08287af681f1eb475bee54a5c8bbe2cf771ff60ada89df0015ad3948736",
-          "version": "c2fb9a1f799f065846ee70186f5dd14d0144d5382a95e54ba56cca9f20e619aa",
-          "title": "Pakistan attacks Afghan site after terror attack on mine project",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "eb7cf08287af681f1eb475bee54a5c8bbe2cf771ff60ada89df0015ad3948736"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "DW去RSS参数具体链接仍无法访问；检索发现其他报道，但候选是否有新增事实无法确定。",
-      "retry_at": "2026-12-13T04:56:25.051000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
-      "lead_id": "lead:84516bd38323924953a56c64",
-      "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/08/53492_russians_attack_kyivchop_highway.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed"
-      ],
-      "observations": [
-        {
-          "input_id": "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861",
-          "version": "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed",
-          "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "已重读LB.ua 12月8日地方军政部门通报，媒体域名尚未登记；伤亡、归责未独立核实，需合格具体来源。",
-      "retry_at": "2026-12-13T12:54:44.413000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
-      "lead_id": "lead:fa7d4bab13b1e7631e30767d",
-      "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
-      "urls": [
-        "https://www.rnz.co.nz/life/wellbeing/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-study-finds"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "715f7eab353349facb9cc6b3518b68140264f5cfd5cced0be14bcad7e7342fef"
-      ],
-      "observations": [
-        {
-          "input_id": "aa8a27f70bb644396ff340dbe94d2c3a66bfb3ba4e80c1ce42acedc53616d1ce",
-          "version": "715f7eab353349facb9cc6b3518b68140264f5cfd5cced0be14bcad7e7342fef",
-          "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "aa8a27f70bb644396ff340dbe94d2c3a66bfb3ba4e80c1ce42acedc53616d1ce"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "RNZ具体原文返回URL not accessible，未取得研究设计或预测限定条件。",
-      "retry_at": "2026-12-13T12:54:44.413000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
-      "lead_id": "lead:89ea9a120e8642c0ad571d1c",
-      "title": "Pakistan expects world support in fight against terrorism, PM tells federal cabinet after Reko Diq attack",
-      "urls": [
-        "https://www.dawn.com/news/2049859/pakistan-expects-world-support-in-fight-against-terrorism-pm-tells-federal-cabinet-after-reko-diq-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "15a40e30423c97085f1ceae5efe05d6d9aea0c24be299f3c4825d719e738a834"
-      ],
-      "observations": [
-        {
-          "input_id": "58483742beeaf50485d996c56e4c9e609e0b4cc57c6ccdeb315a7733a5667732",
-          "version": "15a40e30423c97085f1ceae5efe05d6d9aea0c24be299f3c4825d719e738a834",
-          "title": "Pakistan expects world support in fight against terrorism, PM tells federal cabinet after Reko Diq attack",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "58483742beeaf50485d996c56e4c9e609e0b4cc57c6ccdeb315a7733a5667732"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-13T12:54:44.413000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
-      "lead_id": "lead:7ecf730b671964f248137f2d",
-      "title": "13 die in Abia road crash",
-      "urls": [
-        "https://punchng.com/13-die-in-abia-road-crash-as-frsc-warns-against-speeding/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "28ae3544d7c6bda7a18874bb3460d690d2e0eace084e8db1669e22f5c4ed47bf"
-      ],
-      "observations": [
-        {
-          "input_id": "ce1d0ceaa492be8b0a3891e8e520d12b2af8555e62370132b77db0c6467e3bcb",
-          "version": "28ae3544d7c6bda7a18874bb3460d690d2e0eace084e8db1669e22f5c4ed47bf",
-          "title": "13 die in Abia road crash",
+          "input_id": "976800523cc12458865903be895f22de062e5d6b4f13520b64aee3d32e5e2492",
+          "version": "486a884ebb33e38e27edbcb7f3e7106b91e56d9d3dda08da4b8d1db7a0407583",
+          "title": "Insecurity displaces 360 people in Sudan’s Gedaref state, UN migration agency says",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ce1d0ceaa492be8b0a3891e8e520d12b2af8555e62370132b77db0c6467e3bcb"
+        "976800523cc12458865903be895f22de062e5d6b4f13520b64aee3d32e5e2492"
       ],
       "channels": [
         "discovery"
@@ -618,14 +616,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:7f5cffff99ef5f62f125c77b",
-      "title": "'The money is still sitting in your fund': Mahama expresses disappointment over undisbursed film fund",
+      "lead_id": "lead:2d2c2d5472afa87a8e07346f",
+      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/the-money-is-still-sitting-in-your-fund-mahama-expresses-disappointment-over-undisbursed-film-fund.html"
+        "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -633,19 +631,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "340991383313c811fad41ba135e6d8117d53e6d179c108eb0f0c10a1836c19e4"
+        "7cbd0f82b4047bd2c26524728697dd36c8c3f8c1a0b329f14bbab9a3a7f5648c"
       ],
       "observations": [
         {
-          "input_id": "0e05ef7ac9ce1caff8360d5c540ce15ed4b5c7444d7093bc52dfa56c1fa78b13",
-          "version": "340991383313c811fad41ba135e6d8117d53e6d179c108eb0f0c10a1836c19e4",
-          "title": "'The money is still sitting in your fund': Mahama expresses disappointment over undisbursed film fund",
+          "input_id": "999a47ae07a3e38803cd18d0d143ecb6a79eae4db21b8b1b87b5634237ba9755",
+          "version": "7cbd0f82b4047bd2c26524728697dd36c8c3f8c1a0b329f14bbab9a3a7f5648c",
+          "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0e05ef7ac9ce1caff8360d5c540ce15ed4b5c7444d7093bc52dfa56c1fa78b13"
+        "999a47ae07a3e38803cd18d0d143ecb6a79eae4db21b8b1b87b5634237ba9755"
       ],
       "channels": [
         "discovery"
@@ -657,14 +655,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:80800d37dbadb8f93a01fb43",
-      "title": "RDC : l’allocation stratégique des ressources recommandée pour améliorer la performance des assurances",
+      "lead_id": "lead:364a6e87002cf6474187f588",
+      "title": "Eisenkot taps former IDF hostage czar Nitzan Alon as national security chief",
       "urls": [
-        "https://acp.cd/nation/rdc-lallocation-strategique-des-ressources-recommandee-pour-ameliorer-la-performance-des-assurances/"
+        "https://www.ynetnews.com/article/sypax8nxxx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -672,19 +670,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c6941eaef7ad81d25f43cca071b4d8dd4e7fe79d3aac59e05039d04484068e07"
+        "dc20174b0cc61cfca1ac61467d9aa9b4e8f23be81a1d949bb60da7e955b86fcf"
       ],
       "observations": [
         {
-          "input_id": "b06a57e1d0caccc02fa1e504064a2b34c7d8d0f505485ed246818c79b772953f",
-          "version": "c6941eaef7ad81d25f43cca071b4d8dd4e7fe79d3aac59e05039d04484068e07",
-          "title": "RDC : l’allocation stratégique des ressources recommandée pour améliorer la performance des assurances",
+          "input_id": "6664ec364d6081ce284c5e018f690019192248e091ec6b588c9c73842e919a3a",
+          "version": "dc20174b0cc61cfca1ac61467d9aa9b4e8f23be81a1d949bb60da7e955b86fcf",
+          "title": "Eisenkot taps former IDF hostage czar Nitzan Alon as national security chief",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b06a57e1d0caccc02fa1e504064a2b34c7d8d0f505485ed246818c79b772953f"
+        "6664ec364d6081ce284c5e018f690019192248e091ec6b588c9c73842e919a3a"
       ],
       "channels": [
         "discovery"
@@ -696,14 +694,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:8225200e2ff911585e266f40",
-      "title": "Govt withdraws suspension of former Gazipur police commissioner Nazmul Karim",
+      "lead_id": "lead:39c0821f6c28b8d48e10527d",
+      "title": "The Six Million Dollar Man star Lee Majors dies at 87",
       "urls": [
-        "https://www.thedailystar.net/news/governance/news/govt-withdraws-suspension-former-gazipur-police-commissioner-nazmul-karim-4359861"
+        "https://www.aa.com.tr/en/life/the-six-million-dollar-man-star-lee-majors-dies-at-87/4157509"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -711,19 +709,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a9bfcb1fff7d3b75bdddb54a6220e0a8ed0eae622abf398c370a6046b7e582d4"
+        "c519597f185609195915f10be22cc8877a1f02c49119eed8fe90ecf66f0bf837"
       ],
       "observations": [
         {
-          "input_id": "7dd24be28aa9e612282a20915994ec931eaec7255bf7075d57127a6ae999f09a",
-          "version": "a9bfcb1fff7d3b75bdddb54a6220e0a8ed0eae622abf398c370a6046b7e582d4",
-          "title": "Govt withdraws suspension of former Gazipur police commissioner Nazmul Karim",
+          "input_id": "7951c02f89b9e8ac80bd2d3643bf176dd92ecc7d355ff6ed317006a3e2a6dac2",
+          "version": "c519597f185609195915f10be22cc8877a1f02c49119eed8fe90ecf66f0bf837",
+          "title": "The Six Million Dollar Man star Lee Majors dies at 87",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7dd24be28aa9e612282a20915994ec931eaec7255bf7075d57127a6ae999f09a"
+        "7951c02f89b9e8ac80bd2d3643bf176dd92ecc7d355ff6ed317006a3e2a6dac2"
       ],
       "channels": [
         "discovery"
@@ -735,14 +733,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:842410501d2a75e25da3f8ae",
-      "title": "Kisumu CC hails government empowerment programs as game changer in tackling crime",
+      "lead_id": "lead:4273aa9b418b1a9635f2add1",
+      "title": "Iran says it captured 12th US MQM-170 drone near Strait of Hormuz",
       "urls": [
-        "https://www.kenyanews.go.ke/kisumu-cc-hails-government-empowerment-programs-as-game-changer-in-tackling-crime/"
+        "https://www.aa.com.tr/en/middle-east/iran-says-it-captured-12th-us-mqm-170-drone-near-strait-of-hormuz/4157554"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -750,19 +748,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ce1f37de54e2b6105ff65401790bfa42b9b05852865d1bafc1367defdbfee924"
+        "dd3aaa90f8918465206b9658094f3e07d18fb87ecb2578e9400311ed7716d91a"
       ],
       "observations": [
         {
-          "input_id": "1cdedd6c73b3306fe263a73fe66cddb2a17f216e2aa7ebb739b429e61c22432d",
-          "version": "ce1f37de54e2b6105ff65401790bfa42b9b05852865d1bafc1367defdbfee924",
-          "title": "Kisumu CC hails government empowerment programs as game changer in tackling crime",
+          "input_id": "8b48acc805fdbbe8beaad17a9eb69f508883f843e47c5ea38d7027f0fc5258b1",
+          "version": "dd3aaa90f8918465206b9658094f3e07d18fb87ecb2578e9400311ed7716d91a",
+          "title": "Iran says it captured 12th US MQM-170 drone near Strait of Hormuz",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1cdedd6c73b3306fe263a73fe66cddb2a17f216e2aa7ebb739b429e61c22432d"
+        "8b48acc805fdbbe8beaad17a9eb69f508883f843e47c5ea38d7027f0fc5258b1"
       ],
       "channels": [
         "discovery"
@@ -774,14 +772,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:8485d68eedfcfed3ef650878",
-      "title": "Debitul scăzut al Dunării reduce producția hidro la Porțile de Fier",
+      "lead_id": "lead:45d457339255675f2d77b9a0",
+      "title": "Republicans win final two seats in US Congress",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/debitul-scazut-al-dunarii-reduce-productia-hidro-la-portile-de-fier-id239019.html"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -789,19 +787,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7b961141dcd0fa0ae244a1395c0dd3face1a9f68ab851031423bb2666388dce5"
+        "193486ec539222cdec68fc2d6c2a9fbe6eb85428cc9e2b217d58f43737e28e1a"
       ],
       "observations": [
         {
-          "input_id": "f275e6535d6238a73a2f5abbf8527b04daf1f79315c4964ec73b42e9e474cd9a",
-          "version": "7b961141dcd0fa0ae244a1395c0dd3face1a9f68ab851031423bb2666388dce5",
-          "title": "Debitul scăzut al Dunării reduce producția hidro la Porțile de Fier",
+          "input_id": "af63d00698c480fb089769edd77657334e5486edd0d79ce8c728c2bfde4496f5",
+          "version": "193486ec539222cdec68fc2d6c2a9fbe6eb85428cc9e2b217d58f43737e28e1a",
+          "title": "Republicans win final two seats in US Congress",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f275e6535d6238a73a2f5abbf8527b04daf1f79315c4964ec73b42e9e474cd9a"
+        "af63d00698c480fb089769edd77657334e5486edd0d79ce8c728c2bfde4496f5"
       ],
       "channels": [
         "discovery"
@@ -813,35 +811,35 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
     }
   ],
-  "remaining_actionable": 8805,
+  "remaining_actionable": 8807,
   "priority_item_ids": [
     "lead:8e56324b02e990893272b761",
     "lead:b475e9ad167ee2ca25cb9fb2",
     "lead:bf249418c4627d727b13086e",
+    "lead:b17693a2ff192bf53f281d3e",
+    "lead:b80d986e4f72ccde9beb9875",
     "lead:b8f0bf1c1f8277b7729ab5d9",
     "lead:d74e0b4e83c6c47e319675d1",
     "lead:fc496147cc3f919c258f2881",
+    "lead:fd3464b62eb5812698021e6c",
+    "lead:6ba23528667c3335cd5864c0",
+    "lead:efa64b4d2ce4422263056e4b",
     "lead:3a895e1c149f946e029c86bf",
     "lead:0112229f110463c25d3ff495",
-    "lead:8f4118ebd1ae49a89a1eda59",
-    "lead:fa9d6bdb58aafc08fed462f1",
-    "lead:204f7dec0b86cbc546eaab46",
-    "lead:84516bd38323924953a56c64",
-    "lead:fa7d4bab13b1e7631e30767d",
-    "lead:89ea9a120e8642c0ad571d1c"
+    "lead:8f4118ebd1ae49a89a1eda59"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:7ecf730b671964f248137f2d",
-    "lead:7f5cffff99ef5f62f125c77b",
-    "lead:80800d37dbadb8f93a01fb43",
-    "lead:8225200e2ff911585e266f40",
-    "lead:842410501d2a75e25da3f8ae",
-    "lead:8485d68eedfcfed3ef650878"
+    "lead:2c82b5e0b043d4501b551122",
+    "lead:2d2c2d5472afa87a8e07346f",
+    "lead:364a6e87002cf6474187f588",
+    "lead:39c0821f6c28b8d48e10527d",
+    "lead:4273aa9b418b1a9635f2add1",
+    "lead:45d457339255675f2d77b9a0"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124805

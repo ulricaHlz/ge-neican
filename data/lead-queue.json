@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T22:55:27+00:00",
+  "generated_at": "2026-12-13T22:56:50+00:00",
   "counts": {
-    "held": 95,
-    "pending": 8689,
-    "processed": 377,
-    "recheck_due": 56,
-    "retry_due": 55,
+    "held": 92,
+    "pending": 8682,
+    "processed": 378,
+    "recheck_due": 59,
+    "retry_due": 61,
     "update_candidate": 25
   },
   "entries": [
@@ -134,6 +134,84 @@
       "first_seen_at": "2026-12-12T18:05:26+00:00"
     },
     {
+      "lead_id": "lead:b17693a2ff192bf53f281d3e",
+      "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+      "urls": [
+        "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b"
+      ],
+      "observations": [
+        {
+          "input_id": "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f",
+          "version": "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b",
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:b80d986e4f72ccde9beb9875",
+      "title": "Medical Forces Command to Standardise Requirements for Unmanned Evacuation",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/11/53989_medical_forces_command.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "14ff2598c2f2799060a61328f980c5661278128c86640dd6cb7030202aa615eb"
+      ],
+      "observations": [
+        {
+          "input_id": "c81794bbe1a33a28a30b3187cb525163f9edf1ca4d5efda9a677cd17a86a63af",
+          "version": "14ff2598c2f2799060a61328f980c5661278128c86640dd6cb7030202aa615eb",
+          "title": "Medical Forces Command to Standardise Requirements for Unmanned Evacuation",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c81794bbe1a33a28a30b3187cb525163f9edf1ca4d5efda9a677cd17a86a63af"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua原文访问失败，未取得可核读的替代全文。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
       "lead_id": "lead:b8f0bf1c1f8277b7729ab5d9",
       "title": "'Personal data not compromised' in Tasmanian government cyber attack",
       "urls": [
@@ -251,6 +329,123 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-12T17:56:18+00:00",
       "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:fd3464b62eb5812698021e6c",
+      "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
+      "urls": [
+        "https://www.rnz.co.nz/news/science-and-technology/3163504/pace-is-just-escalating-national-cyber-security-centre-dealing-with-one-ai-cyber-attack-daily"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf"
+      ],
+      "observations": [
+        {
+          "input_id": "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8",
+          "version": "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf",
+          "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "RNZ具体URL访问失败，替代检索未找到可核验完整报道；每日AI攻击统计口径待核。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:6ba23528667c3335cd5864c0",
+      "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
+      "urls": [
+        "https://allafrica.com/stories/202612090319.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370"
+      ],
+      "observations": [
+        {
+          "input_id": "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5",
+          "version": "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370",
+          "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AllAfrica原文访问失败；找到OCCRP调查线索，但原始财产记录及当前制裁状态未核对，来源未登记，不公开指控。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:efa64b4d2ce4422263056e4b",
+      "title": "Man arrested over acid attack on former mother-in-law in Jashore",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-acid-attack-former-mother-law-jashore-4356366"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97"
+      ],
+      "observations": [
+        {
+          "input_id": "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf",
+          "version": "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97",
+          "title": "Man arrested over acid attack on former mother-in-law in Jashore",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star原文访问失败，未核准事实或公共影响。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
       "lead_id": "lead:3a895e1c149f946e029c86bf",
@@ -739,6 +934,45 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T10:49:28+00:00",
       "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:a74ed209c78a8717221615aa",
+      "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
+      "urls": [
+        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/bangladesh-condemns-deadly-attack-mining-project-pakistan-4355611"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b"
+      ],
+      "observations": [
+        {
+          "input_id": "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e",
+          "version": "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b",
+          "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star具体报道访问失败，未取得孟加拉外交声明正文。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
       "lead_id": "lead:64b1ebc7ca0aa3690f94f323",
@@ -3820,6 +4054,47 @@
       "retry_at": "2026-12-13T22:51:55.146000+00:00",
       "related_event_ids": [
         "20261206-pacific-wcpfc23-tuna-management"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": null,
+      "first_seen_at": null
+    },
+    {
+      "lead_id": "lead:7d1da907b067f00d6edc4fe9",
+      "title": "刚果（金）：世卫组织警告武装冲突正在破坏埃博拉疫情防控",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
+      ],
+      "reported_claim": "**03｜刚果（金）：世卫组织警告武装冲突正在破坏埃博拉疫情防控**\n\n12月5日至6日 · 公共卫生、军事安全 · 已发快讯\n\n世卫组织总干事谭德塞指出，刚果（金）东部持续交战导致医务人员撤离、防疫物资运输受阻及人口流离失所。\n\n12月5日防疫运输人员遇袭，构成此次警告的新增背景。\n\n**影响：** 疫情控制能力下降，周边国家跨境防疫压力可能进一步上升。\n\n来源：。\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7be8a9ceb305f27a95b9c8320007595e2c1102f7001da2e2fb8d122fe805b4bf"
+      ],
+      "observations": [
+        {
+          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:32",
+          "version": "7be8a9ceb305f27a95b9c8320007595e2c1102f7001da2e2fb8d122fe805b4bf",
+          "title": "刚果（金）：世卫组织警告武装冲突正在破坏埃博拉疫情防控",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:32"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [
+        "20261206-drc-who-ebola-conflict-warning"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -8464,45 +8739,6 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:15938a77c2ddb2137ca5c4eb",
-      "title": "Somalia relaunches national airline after 35-year hiatus",
-      "urls": [
-        "https://www.hiiraan.com/news4/2026/Dec/206992/somalia_relaunches_national_airline_after_35year_hiatus.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7fbaaedf6f22900d749f7a64e5fdeb37ef72eee8acece3414876efd6fbb0397f"
-      ],
-      "observations": [
-        {
-          "input_id": "f40b268b98c7d588041f73d8a192ed19ec8cc71cf206b15620284b5046677e46",
-          "version": "7fbaaedf6f22900d749f7a64e5fdeb37ef72eee8acece3414876efd6fbb0397f",
-          "title": "Somalia relaunches national airline after 35-year hiatus",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f40b268b98c7d588041f73d8a192ed19ec8cc71cf206b15620284b5046677e46"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
       "lead_id": "lead:15989a2cd9744ddc876a25c7",
       "title": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
       "urls": [
@@ -12778,45 +13014,6 @@
       ],
       "candidate_ids": [
         "e89135a7ce15f78e67466f281e1a19a58b12e434e28a66c5ffc48e6bb6d6d867"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
-      "lead_id": "lead:7d9e5526ea66fbf0ffaf3089",
-      "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
-      "urls": [
-        "https://www.channelnewsasia.com/world/iran-five-tankers-hit-strait-hormuz-6713441"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "359009aaa4d2726b98d624df4dc8ee021e3d3f300a94df7fdce293e9ccda7fce"
-      ],
-      "observations": [
-        {
-          "input_id": "19f64161e2de7c4dfeb5343077495ee6c4502e5a2edd58ea49a24d245781c9cf",
-          "version": "359009aaa4d2726b98d624df4dc8ee021e3d3f300a94df7fdce293e9ccda7fce",
-          "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "19f64161e2de7c4dfeb5343077495ee6c4502e5a2edd58ea49a24d245781c9cf"
       ],
       "channels": [
         "discovery"
@@ -17356,45 +17553,6 @@
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:23060b771a71bd797a3c9e64",
-      "title": "Iran, Libya discuss regional issues, call for continued political coordination",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/iran-libya-discuss-regional-issues-call-for-continued-political-coordination/4157493"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "677ac4e5193b95818c2ebc8384aa81c72ad931cb01dd7f5e18cd3c21b50c7851"
-      ],
-      "observations": [
-        {
-          "input_id": "b347a683422c34944982fc7d5610647d16a6f42b82e8b9b9dc119cbaa874c0df",
-          "version": "677ac4e5193b95818c2ebc8384aa81c72ad931cb01dd7f5e18cd3c21b50c7851",
-          "title": "Iran, Libya discuss regional issues, call for continued political coordination",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b347a683422c34944982fc7d5610647d16a6f42b82e8b9b9dc119cbaa874c0df"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
       "lead_id": "lead:234489b256fc9b667e11b476",
       "title": "Interview: TOTE Services on Getting the VCM Shipbuilding Model Right",
       "urls": [
@@ -17471,45 +17629,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-13T19:36:51+00:00",
       "first_seen_at": "2026-12-13T13:14:42+00:00"
-    },
-    {
-      "lead_id": "lead:2b90f783e70ea489bd7ca2d7",
-      "title": "Saudi Arabia to urge US to ease tensions with Iran: Report",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/saudi-arabia-to-urge-us-to-ease-tensions-with-iran-report/4157655"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4a430e5c763433d5b5a11a2d52127fd904a28b0477780cc81f12a10df05a3095"
-      ],
-      "observations": [
-        {
-          "input_id": "50966d6c5bb069ac90aa182fa52f1ebcb5818e7b111cca4d032dfe96bc9cfa73",
-          "version": "4a430e5c763433d5b5a11a2d52127fd904a28b0477780cc81f12a10df05a3095",
-          "title": "Saudi Arabia to urge US to ease tensions with Iran: Report",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "50966d6c5bb069ac90aa182fa52f1ebcb5818e7b111cca4d032dfe96bc9cfa73"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
       "lead_id": "lead:2c82b5e0b043d4501b551122",
@@ -19072,45 +19191,6 @@
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:d48a90356c4d8cfe815db85c",
-      "title": "France’s Greens vote to back Melenchon for president",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3584ca43cd4d21919957efb32bfa494e8c2449738ca5ed1c4ba5caa8394a0a85"
-      ],
-      "observations": [
-        {
-          "input_id": "75e5ac7f3f31994f8cf994cba3faaf8defbe7011a7215b307d508166bb8e3fe9",
-          "version": "3584ca43cd4d21919957efb32bfa494e8c2449738ca5ed1c4ba5caa8394a0a85",
-          "title": "France’s Greens vote to back Melenchon for president",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "75e5ac7f3f31994f8cf994cba3faaf8defbe7011a7215b307d508166bb8e3fe9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
       "lead_id": "lead:d9e11cacd36f6dff2725eabe",
       "title": "Arsenal end winless run to take charge at the top of Premier League",
       "urls": [
@@ -19291,45 +19371,6 @@
       ],
       "candidate_ids": [
         "4ed7244c4b900b3b8c0f376b11bb6c7ff736f3899648d00e0f00083fb816c258"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
-      "lead_id": "lead:f3d5561215bcbd6e66b56ea2",
-      "title": "France's Greens back Melenchon's bid for 2027 presidential election",
-      "urls": [
-        "https://www.aa.com.tr/en/europe/frances-greens-back-melenchons-bid-for-2027-presidential-election/4157505"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "73217af1484b30e72aebf18db549afaac9f8e3259b1c954a47b1b77a99fe3672"
-      ],
-      "observations": [
-        {
-          "input_id": "3c6666e7e50ce075ce06592820bf843729cfe5325b8b1a8cb00c57f25484ce6f",
-          "version": "73217af1484b30e72aebf18db549afaac9f8e3259b1c954a47b1b77a99fe3672",
-          "title": "France's Greens back Melenchon's bid for 2027 presidential election",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "3c6666e7e50ce075ce06592820bf843729cfe5325b8b1a8cb00c57f25484ce6f"
       ],
       "channels": [
         "discovery"
@@ -64141,45 +64182,6 @@
       ],
       "candidate_ids": [
         "620e8f12931f169eb5ad0768a965dc1cfd37cb88d2235202cc12dbec80fb7493"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T05:46:31+00:00",
-      "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
-      "lead_id": "lead:67b2844289a224172ac676bc",
-      "title": "Iran declares Saturday public holiday to conserve energy",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3ca616d5a14273e0ffc6e8273494715e919e8f8fd51472df1355d6e9d71bd704"
-      ],
-      "observations": [
-        {
-          "input_id": "bb25a8939b176ae2b90fa7f68bfacd7515828b6873f9d7da5e5cdbf970c27c2d",
-          "version": "3ca616d5a14273e0ffc6e8273494715e919e8f8fd51472df1355d6e9d71bd704",
-          "title": "Iran declares Saturday public holiday to conserve energy",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "bb25a8939b176ae2b90fa7f68bfacd7515828b6873f9d7da5e5cdbf970c27c2d"
       ],
       "channels": [
         "discovery"
@@ -283228,6 +283230,45 @@
       "first_seen_at": "2026-12-08T07:07:02+00:00"
     },
     {
+      "lead_id": "lead:f344018cf925fda569d21a70",
+      "title": "PREMIUM Samoa Economy Community Faleata No. 2 worker questions missing pay, $150 constituency payments 07 December 2026, 4:40PM",
+      "urls": [
+        "https://www.samoaobserver.ws/category/samoa/123496"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c62478326f62dca39f75219e5b37665a8225480d6802835743dcf798b57e288d"
+      ],
+      "observations": [
+        {
+          "input_id": "9ce448ec7108fa1fbade45c4899851d2ea2feecf5ca5baef6db073e3a70176cf",
+          "version": "c62478326f62dca39f75219e5b37665a8225480d6802835743dcf798b57e288d",
+          "title": "PREMIUM Samoa Economy Community Faleata No. 2 worker questions missing pay, $150 constituency payments 07 December 2026, 4:40PM",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "9ce448ec7108fa1fbade45c4899851d2ea2feecf5ca5baef6db073e3a70176cf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Samoa Observer付费原文不可读，未核准支付争议。",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
       "lead_id": "lead:f363289373c8669caa2247a7",
       "title": "WCPFC23 closes with progress on bigeye tuna and interim arrangements for South Pacific albacore",
       "urls": [
@@ -330457,6 +330498,45 @@
       "first_seen_at": "2026-12-07T06:06:30+00:00"
     },
     {
+      "lead_id": "lead:f4339221459b981a22ae78d9",
+      "title": "Congo-Kinshasa: Deadly Fighting Derails Ebola Response in DR Congo",
+      "urls": [
+        "https://allafrica.com/stories/202612060168.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4063d12753b1dfe587a20cd5e6294ae19dc1fe1d6aae2e010ef52549c01ada41"
+      ],
+      "observations": [
+        {
+          "input_id": "51c3cbf71b811afb69ad65ab15bebbec0a7e21ee431dee719a2a5e80380497e1",
+          "version": "4063d12753b1dfe587a20cd5e6294ae19dc1fe1d6aae2e010ef52549c01ada41",
+          "title": "Congo-Kinshasa: Deadly Fighting Derails Ebola Response in DR Congo",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "51c3cbf71b811afb69ad65ab15bebbec0a7e21ee431dee719a2a5e80380497e1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
       "lead_id": "lead:f5442e6e1b8fcc813f82bc59",
       "title": "Israel : Opposition parties devided over how to end Netanyahu's rule",
       "urls": [
@@ -344751,7 +344831,7 @@
           "version": "0c317d3f261a8001a91013f70b339cb811c2a20d28984bb481a2f5afe4422b7d",
           "title": "Ghana to earn millions from verified reductions in deforestation",
           "needs_review": false,
-          "decision": "held"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
@@ -344760,9 +344840,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T06:56:12+08:00",
       "related_event_ids": [
         "20261213-ghana-forest-carbon-credit-leaf"
       ],
@@ -345108,7 +345188,7 @@
           "version": "39638dca4f80256a7b688052babd1213a65a2add2003fbbcac7801a7132d6de6",
           "title": "News Netherlands explores Fiji water support Fiji is looking to strengthen its water security through closer cooperation with the Netherlands, as climate change and El Niño continue to put pressure on the country’s water resources. December 14, 2026 6:03 am",
           "needs_review": false,
-          "decision": "held"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
@@ -345117,9 +345197,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T06:56:12+08:00",
       "related_event_ids": [
         "20261210-fiji-drought-water-distribution"
       ],
@@ -347594,84 +347674,6 @@
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:b17693a2ff192bf53f281d3e",
-      "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-      "urls": [
-        "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b"
-      ],
-      "observations": [
-        {
-          "input_id": "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f",
-          "version": "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b",
-          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:b80d986e4f72ccde9beb9875",
-      "title": "Medical Forces Command to Standardise Requirements for Unmanned Evacuation",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/11/53989_medical_forces_command.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "14ff2598c2f2799060a61328f980c5661278128c86640dd6cb7030202aa615eb"
-      ],
-      "observations": [
-        {
-          "input_id": "c81794bbe1a33a28a30b3187cb525163f9edf1ca4d5efda9a677cd17a86a63af",
-          "version": "14ff2598c2f2799060a61328f980c5661278128c86640dd6cb7030202aa615eb",
-          "title": "Medical Forces Command to Standardise Requirements for Unmanned Evacuation",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c81794bbe1a33a28a30b3187cb525163f9edf1ca4d5efda9a677cd17a86a63af"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua原文访问失败，未取得可核读的替代全文。",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
       "lead_id": "lead:ce91887df1ff8bdda576359f",
       "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
       "urls": [
@@ -349430,45 +349432,6 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
-      "lead_id": "lead:fd3464b62eb5812698021e6c",
-      "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
-      "urls": [
-        "https://www.rnz.co.nz/news/science-and-technology/3163504/pace-is-just-escalating-national-cyber-security-centre-dealing-with-one-ai-cyber-attack-daily"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf"
-      ],
-      "observations": [
-        {
-          "input_id": "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8",
-          "version": "c724ffaa13e8267708a76e2a51809344dc29abba577aeeec64d7ec318bfc8fcf",
-          "title": "'Pace is just escalating': National Cyber Security Centre dealing with one AI cyber attack daily",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "1ec49e7aab90a89f3b22d138c0af25eab063c9cede589c9f00bd1738df0810c8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "RNZ具体URL访问失败，替代检索未找到可核验完整报道；每日AI攻击统计口径待核。",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
       "lead_id": "lead:755cf52862d5980ffcd51936",
       "title": "Bulgaria cites nuclear plant concerns over new EU sanctions on Russia",
       "urls": [
@@ -350628,45 +350591,6 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:6ba23528667c3335cd5864c0",
-      "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
-      "urls": [
-        "https://allafrica.com/stories/202612090319.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370"
-      ],
-      "observations": [
-        {
-          "input_id": "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5",
-          "version": "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370",
-          "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "AllAfrica原文访问失败；找到OCCRP调查线索，但原始财产记录及当前制裁状态未核对，来源未登记，不公开指控。",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
       "lead_id": "lead:70804c257f44c79cb64fc08b",
       "title": "Police investigating third Alice Springs machete attack this week",
       "urls": [
@@ -351675,45 +351599,6 @@
       "related_event_ids": [
         "20261205-reko-diq"
       ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:efa64b4d2ce4422263056e4b",
-      "title": "Man arrested over acid attack on former mother-in-law in Jashore",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-acid-attack-former-mother-law-jashore-4356366"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97"
-      ],
-      "observations": [
-        {
-          "input_id": "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf",
-          "version": "e7beb40bd8cd559cc1505620de06f35144b1117d03dada8f37677ad69af9bd97",
-          "title": "Man arrested over acid attack on former mother-in-law in Jashore",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e7b08895b21513d5502cf0c4dc45c69fc9faba4ca5aa9d72a8e1563fb17bafcf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Daily Star原文访问失败，未核准事实或公共影响。",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -356120,45 +356005,6 @@
       "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:a74ed209c78a8717221615aa",
-      "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
-      "urls": [
-        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/bangladesh-condemns-deadly-attack-mining-project-pakistan-4355611"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b"
-      ],
-      "observations": [
-        {
-          "input_id": "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e",
-          "version": "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b",
-          "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Daily Star具体报道访问失败，未取得孟加拉外交声明正文。",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
       "lead_id": "lead:dfc1a9e90f81d7667ef26a3e",
       "title": "OpenAI ignored warnings over Canadian school shooting suspect months before attack: Report",
       "urls": [
@@ -358003,47 +357849,6 @@
       "first_seen_at": "2026-12-07T06:06:30+00:00"
     },
     {
-      "lead_id": "lead:7d1da907b067f00d6edc4fe9",
-      "title": "刚果（金）：世卫组织警告武装冲突正在破坏埃博拉疫情防控",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
-      ],
-      "reported_claim": "**03｜刚果（金）：世卫组织警告武装冲突正在破坏埃博拉疫情防控**\n\n12月5日至6日 · 公共卫生、军事安全 · 已发快讯\n\n世卫组织总干事谭德塞指出，刚果（金）东部持续交战导致医务人员撤离、防疫物资运输受阻及人口流离失所。\n\n12月5日防疫运输人员遇袭，构成此次警告的新增背景。\n\n**影响：** 疫情控制能力下降，周边国家跨境防疫压力可能进一步上升。\n\n来源：。\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7be8a9ceb305f27a95b9c8320007595e2c1102f7001da2e2fb8d122fe805b4bf"
-      ],
-      "observations": [
-        {
-          "input_id": "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:32",
-          "version": "7be8a9ceb305f27a95b9c8320007595e2c1102f7001da2e2fb8d122fe805b4bf",
-          "title": "刚果（金）：世卫组织警告武装冲突正在破坏埃博拉疫情防控",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "hourly:93eba7ce-eb3f-4a5e-b38c-06989b317f50:32"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [
-        "20261206-drc-who-ebola-conflict-warning"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": null,
-      "first_seen_at": null
-    },
-    {
       "lead_id": "lead:be6709c9bfaa5e4db7189443",
       "title": "孟加拉国：确认国内首例报告的猴痘病例",
       "urls": [
@@ -358263,6 +358068,45 @@
       "first_seen_at": null
     },
     {
+      "lead_id": "lead:15938a77c2ddb2137ca5c4eb",
+      "title": "Somalia relaunches national airline after 35-year hiatus",
+      "urls": [
+        "https://www.hiiraan.com/news4/2026/Dec/206992/somalia_relaunches_national_airline_after_35year_hiatus.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7fbaaedf6f22900d749f7a64e5fdeb37ef72eee8acece3414876efd6fbb0397f"
+      ],
+      "observations": [
+        {
+          "input_id": "f40b268b98c7d588041f73d8a192ed19ec8cc71cf206b15620284b5046677e46",
+          "version": "7fbaaedf6f22900d749f7a64e5fdeb37ef72eee8acece3414876efd6fbb0397f",
+          "title": "Somalia relaunches national airline after 35-year hiatus",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f40b268b98c7d588041f73d8a192ed19ec8cc71cf206b15620284b5046677e46"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮尝试访问具体URL返回不可访问；标题与已有公开事件近似，但未能核读本版本正文，不能仅凭标题判断是否存在新进展。",
+      "retry_at": "2026-12-15T06:56:12+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
       "lead_id": "lead:2a41e87c0be1d4af8ecf3707",
       "title": "Tinubu demands action on xenophobia in S’Africa, counter-terrorism force",
       "urls": [
@@ -358333,6 +358177,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
+      "lead_id": "lead:7d9e5526ea66fbf0ffaf3089",
+      "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+      "urls": [
+        "https://www.channelnewsasia.com/world/iran-five-tankers-hit-strait-hormuz-6713441"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "359009aaa4d2726b98d624df4dc8ee021e3d3f300a94df7fdce293e9ccda7fce"
+      ],
+      "observations": [
+        {
+          "input_id": "19f64161e2de7c4dfeb5343077495ee6c4502e5a2edd58ea49a24d245781c9cf",
+          "version": "359009aaa4d2726b98d624df4dc8ee021e3d3f300a94df7fdce293e9ccda7fce",
+          "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "19f64161e2de7c4dfeb5343077495ee6c4502e5a2edd58ea49a24d245781c9cf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮尝试访问具体URL返回不可访问；标题与已有公开事件近似，但未能核读本版本正文，不能仅凭标题判断是否存在新进展。",
+      "retry_at": "2026-12-15T06:56:12+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -358419,6 +358302,84 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
+      "lead_id": "lead:23060b771a71bd797a3c9e64",
+      "title": "Iran, Libya discuss regional issues, call for continued political coordination",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/iran-libya-discuss-regional-issues-call-for-continued-political-coordination/4157493"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "677ac4e5193b95818c2ebc8384aa81c72ad931cb01dd7f5e18cd3c21b50c7851"
+      ],
+      "observations": [
+        {
+          "input_id": "b347a683422c34944982fc7d5610647d16a6f42b82e8b9b9dc119cbaa874c0df",
+          "version": "677ac4e5193b95818c2ebc8384aa81c72ad931cb01dd7f5e18cd3c21b50c7851",
+          "title": "Iran, Libya discuss regional issues, call for continued political coordination",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b347a683422c34944982fc7d5610647d16a6f42b82e8b9b9dc119cbaa874c0df"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮尝试访问具体URL返回不可访问；标题与已有公开事件近似，但未能核读本版本正文，不能仅凭标题判断是否存在新进展。",
+      "retry_at": "2026-12-15T06:56:12+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
+      "lead_id": "lead:2b90f783e70ea489bd7ca2d7",
+      "title": "Saudi Arabia to urge US to ease tensions with Iran: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/saudi-arabia-to-urge-us-to-ease-tensions-with-iran-report/4157655"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4a430e5c763433d5b5a11a2d52127fd904a28b0477780cc81f12a10df05a3095"
+      ],
+      "observations": [
+        {
+          "input_id": "50966d6c5bb069ac90aa182fa52f1ebcb5818e7b111cca4d032dfe96bc9cfa73",
+          "version": "4a430e5c763433d5b5a11a2d52127fd904a28b0477780cc81f12a10df05a3095",
+          "title": "Saudi Arabia to urge US to ease tensions with Iran: Report",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "50966d6c5bb069ac90aa182fa52f1ebcb5818e7b111cca4d032dfe96bc9cfa73"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T06:56:12+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
       "lead_id": "lead:4523636da75e643396ee44aa",
       "title": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report",
       "urls": [
@@ -358489,6 +358450,84 @@
       "status": "held",
       "reason": "半岛电视台12月13日加沙具体URL打开失败，需另查当地医疗通报。",
       "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
+      "lead_id": "lead:d48a90356c4d8cfe815db85c",
+      "title": "France’s Greens vote to back Melenchon for president",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3584ca43cd4d21919957efb32bfa494e8c2449738ca5ed1c4ba5caa8394a0a85"
+      ],
+      "observations": [
+        {
+          "input_id": "75e5ac7f3f31994f8cf994cba3faaf8defbe7011a7215b307d508166bb8e3fe9",
+          "version": "3584ca43cd4d21919957efb32bfa494e8c2449738ca5ed1c4ba5caa8394a0a85",
+          "title": "France’s Greens vote to back Melenchon for president",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "75e5ac7f3f31994f8cf994cba3faaf8defbe7011a7215b307d508166bb8e3fe9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮尝试访问具体URL返回不可访问；标题与已有公开事件近似，但未能核读本版本正文，不能仅凭标题判断是否存在新进展。",
+      "retry_at": "2026-12-15T06:56:12+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
+      "lead_id": "lead:f3d5561215bcbd6e66b56ea2",
+      "title": "France's Greens back Melenchon's bid for 2027 presidential election",
+      "urls": [
+        "https://www.aa.com.tr/en/europe/frances-greens-back-melenchons-bid-for-2027-presidential-election/4157505"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "73217af1484b30e72aebf18db549afaac9f8e3259b1c954a47b1b77a99fe3672"
+      ],
+      "observations": [
+        {
+          "input_id": "3c6666e7e50ce075ce06592820bf843729cfe5325b8b1a8cb00c57f25484ce6f",
+          "version": "73217af1484b30e72aebf18db549afaac9f8e3259b1c954a47b1b77a99fe3672",
+          "title": "France's Greens back Melenchon's bid for 2027 presidential election",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3c6666e7e50ce075ce06592820bf843729cfe5325b8b1a8cb00c57f25484ce6f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮尝试访问具体URL返回不可访问；标题与已有公开事件近似，但未能核读本版本正文，不能仅凭标题判断是否存在新进展。",
+      "retry_at": "2026-12-15T06:56:12+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -358612,6 +358651,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-12T17:56:18+00:00",
       "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:67b2844289a224172ac676bc",
+      "title": "Iran declares Saturday public holiday to conserve energy",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3ca616d5a14273e0ffc6e8273494715e919e8f8fd51472df1355d6e9d71bd704"
+      ],
+      "observations": [
+        {
+          "input_id": "bb25a8939b176ae2b90fa7f68bfacd7515828b6873f9d7da5e5cdbf970c27c2d",
+          "version": "3ca616d5a14273e0ffc6e8273494715e919e8f8fd51472df1355d6e9d71bd704",
+          "title": "Iran declares Saturday public holiday to conserve energy",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "bb25a8939b176ae2b90fa7f68bfacd7515828b6873f9d7da5e5cdbf970c27c2d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T06:56:12+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
       "lead_id": "lead:bcd855190063c00f1fe23f89",
@@ -361773,45 +361851,6 @@
       "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:f344018cf925fda569d21a70",
-      "title": "PREMIUM Samoa Economy Community Faleata No. 2 worker questions missing pay, $150 constituency payments 07 December 2026, 4:40PM",
-      "urls": [
-        "https://www.samoaobserver.ws/category/samoa/123496"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c62478326f62dca39f75219e5b37665a8225480d6802835743dcf798b57e288d"
-      ],
-      "observations": [
-        {
-          "input_id": "9ce448ec7108fa1fbade45c4899851d2ea2feecf5ca5baef6db073e3a70176cf",
-          "version": "c62478326f62dca39f75219e5b37665a8225480d6802835743dcf798b57e288d",
-          "title": "PREMIUM Samoa Economy Community Faleata No. 2 worker questions missing pay, $150 constituency payments 07 December 2026, 4:40PM",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "9ce448ec7108fa1fbade45c4899851d2ea2feecf5ca5baef6db073e3a70176cf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Samoa Observer付费原文不可读，未核准支付争议。",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
       "lead_id": "lead:f35512a39efa59cb0d06989e",
       "title": "Fish inspectors see export processing first-hand at Golden Ocean",
       "urls": [
@@ -363676,45 +363715,6 @@
       "status": "held",
       "reason": "France24具体URL不可访问，未核实示威日期和诉求。",
       "retry_at": "2026-12-14T08:50:54.989000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
-      "lead_id": "lead:f4339221459b981a22ae78d9",
-      "title": "Congo-Kinshasa: Deadly Fighting Derails Ebola Response in DR Congo",
-      "urls": [
-        "https://allafrica.com/stories/202612060168.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4063d12753b1dfe587a20cd5e6294ae19dc1fe1d6aae2e010ef52549c01ada41"
-      ],
-      "observations": [
-        {
-          "input_id": "51c3cbf71b811afb69ad65ab15bebbec0a7e21ee431dee719a2a5e80380497e1",
-          "version": "4063d12753b1dfe587a20cd5e6294ae19dc1fe1d6aae2e010ef52549c01ada41",
-          "title": "Congo-Kinshasa: Deadly Fighting Derails Ebola Response in DR Congo",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "51c3cbf71b811afb69ad65ab15bebbec0a7e21ee431dee719a2a5e80380497e1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T22:51:14+00:00",
+  "generated_at": "2026-12-13T22:54:40+00:00",
   "counts": {
-    "open": 150,
+    "open": 152,
     "due": 119,
     "closed": 124
   },
@@ -3043,6 +3043,31 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
+      "lead_id": "lead:2d2775bebc28b7e03af981c9",
+      "title": "德国多地反AfD示威",
+      "reason": "DW和美联社具体URL均不可访问，已核读德国公共广播报道但域名未登记，待登记替代正文。",
+      "last_reviewed_at": "2026-12-14T06:53:43+08:00",
+      "retry_at": "2026-12-14T08:50:00+08:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "url": "https://apnews.com/article/7a53963f844d105eb76e0456f21bbc5d"
+        }
+      ],
+      "lead_versions": [
+        "6cd52849747a77cb8e56d71711254a23c5dc95908327e492c046285f451f6457"
+      ],
+      "candidate_ids": [
+        "lead:2d2775bebc28b7e03af981c9",
+        "8dece63dbfb030d1f710db6f458e43ca486ab5bfdc7a87e63c4233fb92610ca9"
+      ],
+      "audit_file": "data/editorial-runs/20261214-0650-morning-c-065343.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
       "lead_id": "lead:4523636da75e643396ee44aa",
       "title": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report",
       "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
@@ -3414,6 +3439,19 @@
         "bc160cc63ed3a67d771d105105296af52d783508ccb6b3d473771f98240b7bde"
       ],
       "audit_file": "data/editorial-runs/20261214-0450-increment-c-205531088.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "20261214-australia-anupoll-trust-financial-stress",
+      "title": "澳大利亚广播公司：ANUpoll调查显示澳大利亚民众财政压力升至该调查历史高位",
+      "reason": "Publication gate: editorial-a947a15c7e68ed9a2d3fe610.json: display level does not match scores",
+      "last_reviewed_at": "2026-12-14T06:53:43+08:00",
+      "retry_at": "2026-12-14T10:53:43+08:00",
+      "due": false,
+      "sources": [],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261214-0650-morning-c-065343.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -4541,28 +4579,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
+        "new_publications": 7,
+        "recent_new_events": 6,
         "older_backfills": 1,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 7,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "欧洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "美洲": {
         "new_publications": 3,

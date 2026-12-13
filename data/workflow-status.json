@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:55:58+00:00",
+  "generated_at": "2026-12-13T00:58:37+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 69,
+      "held": 70,
       "pending": 7977,
-      "processed": 320,
+      "processed": 325,
       "recheck_due": 48,
-      "retry_due": 45,
-      "update_candidate": 26
+      "retry_due": 40,
+      "update_candidate": 25
     },
-    "generated_at": "2026-12-13T00:55:58+00:00",
+    "generated_at": "2026-12-13T00:58:37+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 115,
-      "due": 91,
-      "closed": 103
+      "open": 111,
+      "due": 86,
+      "closed": 107
     },
     "due_items": [
       {
@@ -62,29 +62,6 @@
         "candidate_ids": [
           "lead:2aca1f131da06905ae5fd828",
           "575a088b91a60c53f6585e94f25d984afb107cb7962ad13e364bc265c38ee1dd"
-        ],
-        "audit_file": "data/editorial-runs/20261210-2050-evening-a-125407491.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:339a1ab7272c1e47612afc81",
-        "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
-        "reason": "原LB.ua具体URL实际打开失败，未读正文，无法核准市政交通方案争议范围。",
-        "last_reviewed_at": "2026-12-10T12:54:07.491Z",
-        "retry_at": "2026-12-10T16:54:07+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "en.lb.ua",
-            "url": "https://en.lb.ua/news/2026/12/08/53456_kyiv_authorities_warn.html"
-          }
-        ],
-        "lead_versions": [
-          "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2"
-        ],
-        "candidate_ids": [
-          "lead:339a1ab7272c1e47612afc81",
-          "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
         ],
         "audit_file": "data/editorial-runs/20261210-2050-evening-a-125407491.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
@@ -286,30 +263,60 @@
         ],
         "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:356d61517f2d79ce2bf8a9fb",
+        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+        "reason": "实际核读NASA 12月9日合同公告，潜在合同总值4580万美元，基本期2027年1月4日至9月30日；NASA域名尚未在当前official_hosts登记，需核查来源登记后再审。",
+        "last_reviewed_at": "2026-12-11T08:46:27.907Z",
+        "retry_at": "2026-12-11T12:46:27+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+          }
+        ],
+        "lead_versions": [
+          "8148754a0fffe0e3a85f314cbaa137039306610126d3cf08ad123d2fd211c332"
+        ],
+        "candidate_ids": [
+          "lead:356d61517f2d79ce2bf8a9fb",
+          "0f8bbf9f837822f2169e3c9316682a8f9192830dbe22332abd5186c0df718a76"
+        ],
+        "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 79
+    "remaining_due": 74
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0850-news-c-005533377.json",
-    "reviewed_at": "2026-12-13T00:55:33.377Z",
+    "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
+    "reviewed_at": "2026-12-13T00:58:17.519Z",
     "stored_event_ids": [
-      "20261208-us-russia-prisoner-exchange-talks",
-      "20261213-fiji-prb-social-housing-financing-proposal"
+      "20261209-pakistan-afghan-crossborder-claims-dispute"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:339a1ab7272c1e47612afc81",
+        "reason": "原LB具体链接此前访问失败，本轮实际核读Interfax Ukraine替代报道，确有基辅市政当局对免费公交方案提出异议，但该替代域名未在本轮读取的登记媒体名单内，原始公函尚未取得。保留待核验。"
+      },
+      {
+        "lead_id": "lead:35f6aad205fbfd21b6952f26",
+        "reason": "本轮实际打开新华财经具体链接仍无法取得报道正文，无法核准讲话日期和原话。"
+      }
+    ],
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-13",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 15,
+        "new_publications": 16,
         "recent_new_events": 14,
-        "older_backfills": 1,
-        "earlier_event_dates": 15,
+        "older_backfills": 2,
+        "earlier_event_dates": 16,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,

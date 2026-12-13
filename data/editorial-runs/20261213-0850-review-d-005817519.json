@@ -1,0 +1,159 @@
+{
+  "run_id": "20261213-0850-review-d-005817519",
+  "input_file": "20261213-0850-review-d-005817519.json",
+  "input_hash": "63c09087f799dda64bcae03fe51d32d19b5f7febfedb011d99ffa54b4fd3a195",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-13T00:58:17.519Z",
+  "processed_at": "2026-12-13T00:58:33+00:00",
+  "coverage_notes": {
+    "scope": "首批实际线上验收后复查增量队列及到期旧暂缓；处理7项，新增1项旧日期补录、4项重复排除（其中1项为本轮先暂缓后补到证据）、2项仍暂缓。未读剩余不记暂缓。",
+    "relay": "本轮开始和新闻入库后均查relay-state，仍无08:30中转完成回执。",
+    "source_resolution": "摘要无待补URL项目。"
+  },
+  "decisions": [
+    {
+      "lead_id": "lead:339a1ab7272c1e47612afc81",
+      "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
+      "candidate_ids": [
+        "lead:339a1ab7272c1e47612afc81",
+        "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
+      ],
+      "lead_versions": [
+        "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2"
+      ],
+      "reason": "原LB具体链接此前访问失败，本轮实际核读Interfax Ukraine替代报道，确有基辅市政当局对免费公交方案提出异议，但该替代域名未在本轮读取的登记媒体名单内，原始公函尚未取得。保留待核验。",
+      "sources": [
+        {
+          "name": "Interfax Ukraine",
+          "url": "https://en.interfax.com.ua/news/general/1249041.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2026/12/08/53456_kyiv_authorities_warn.html"
+        }
+      ],
+      "retry_at": "2026-12-13T04:58:17.519Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:35f6aad205fbfd21b6952f26",
+      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+      "candidate_ids": [
+        "lead:35f6aad205fbfd21b6952f26",
+        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
+      ],
+      "lead_versions": [
+        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
+      ],
+      "reason": "本轮实际打开新华财经具体链接仍无法取得报道正文，无法核准讲话日期和原话。",
+      "sources": [
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
+        }
+      ],
+      "retry_at": "2026-12-13T04:58:17.519Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:9dfe0a269daabf9925106870",
+      "title": "News $100 million price tag for 1,200 homes The Lami to Nausori corridor faces a shortfall of about 40,000 homes, with the Public Rental Board estimating it needs $100 million to build 1,200 homes at Jittu Estate and Lagilagi. December 13, 2026 8:00 am",
+      "candidate_ids": [
+        "lead:9dfe0a269daabf9925106870",
+        "5b4bbb5796f4ba73c9186f5473aae70ab6eb7f8eb218831ca42b41bdfb9b862e"
+      ],
+      "lead_versions": [
+        "6e48c85804f4c0d163a7954e9c2a896335a15d1aef86ff8ae3f37ab5a90c5f7d"
+      ],
+      "related_event_id": "20261213-fiji-prb-social-housing-financing-proposal",
+      "reason": "本轮同一FBC报道已核读并取得publication及线上验收；金额、套数与原档一致，无新进展。",
+      "sources": [
+        {
+          "name": "FBC",
+          "url": "https://www.fbcnews.com.fj/news/100-million-price-tag-for-1200-homes/"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:2cc9e5b04527ec9d2a1446c7",
+      "title": "Bunnings hit by cyber attack, 70,000 customers affected",
+      "candidate_ids": [
+        "lead:2cc9e5b04527ec9d2a1446c7",
+        "f46f96a608255e1e7849378f6807ed33dd9c102f1934278123386a4b70e926be"
+      ],
+      "lead_versions": [
+        "d6040c11b54e79ad8f85ef89bb3bba901bbb8d2f2b96053e8383702128795d0c"
+      ],
+      "related_event_id": "20261209-au-bunnings-data-breach",
+      "reason": "RNZ链接仍不可读，实际核读ABC 12月11日和Bunnings企业通告，确认约7万条记录而非已确认7万人；原档已有相同信息，无新增。",
+      "sources": [
+        {
+          "name": "ABC",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+        },
+        {
+          "name": "Bunnings",
+          "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:d8f968e0a41c0c126ed9fcbd",
+      "title": "卡塔尔液化天然气运输船遇袭及外交回应（待核验）",
+      "candidate_ids": [
+        "lead:d8f968e0a41c0c126ed9fcbd",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:bd40f1c0-5544-466e-8ae5-6d23c7fcd54f:327f97716f964d13"
+      ],
+      "lead_versions": [
+        "c63ec56ee849f748ed31fb9d77fdcf3f3e27a7ab86013b8b2ff1c14cbfdcca11"
+      ],
+      "related_event_id": "20261208-qatar-umm-salal-condemnation",
+      "reason": "实际核读卡塔尔外交部12月8日信函通报及半岛电视台同日具体报道；同一船名、受损无伤亡、外交谴责均已收录。UKMTO个案原链接未取得，不确认具体事故日期或其他未核实主张，不重复建档。",
+      "sources": [
+        {
+          "name": "卡塔尔外交部",
+          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/08/qatar-sends-two-identical-letters-to-un--unsc-over-iran's-targeting-of-lng-carrier-umm-slal"
+        },
+        {
+          "name": "半岛电视台",
+          "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:20cdabf327d53494f38bfecf",
+      "title": "Iran's economy is collapsing: Scott Bessent",
+      "candidate_ids": [
+        "lead:20cdabf327d53494f38bfecf",
+        "5247852eb8008fac2c1a948e53a9f4b58bd438688900c7be205c65f167e7321c"
+      ],
+      "lead_versions": [
+        "fca8f9c26e174255421bfea133af6f58d28b83cf5363598ec49454e9dc4e8234"
+      ],
+      "related_event_id": "20261208-us-iran-baranskyi-shipping-sanctions",
+      "reason": "本轮先暂缓，随后取得并核读美国财政部12月8日公告，制裁行动与既有事件相同。贝森特对伊朗经济的判断是其归属表态，不作经济崩溃已确认的新事件。",
+      "sources": [
+        {
+          "name": "美国财政部",
+          "url": "https://home.treasury.gov/news/press-releases/sb0706"
+        },
+        {
+          "name": "香港电台",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1880797-20261209.htm"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261209-pakistan-afghan-crossborder-claims-dispute",
+      "title": "巴基斯坦《黎明报》：巴阿双方对跨境行动及损失说法存在分歧",
+      "decision": "approved",
+      "reason": "12月9日跨境行动争议，旧暂缓因来源准入未通过；现已核对名单及原文，原日期补录。",
+      "approval_file": "editorial-0d813e16060e167857b9956c.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

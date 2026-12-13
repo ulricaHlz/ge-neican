@@ -1,0 +1,31 @@
+{
+  "run_id": "20261213-1650-afternoon-dedup-e-085545746",
+  "input_file": "20261213-1650-afternoon-dedup-e-085545746.json",
+  "input_hash": "1576638c048ccbc2c4baabc38a53d5d6cbf1826f45a0eff941de2bbbc320027d",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-13T08:55:45.746Z",
+  "processed_at": "2026-12-13T08:56:02+00:00",
+  "coverage_notes": "复读最新队列时出现同篇AA的另一个候选版本，按已实际核读的同URL原档销账。中转仍未恢复，未发现本轮新到的中转重要线索。",
+  "decisions": [
+    {
+      "lead_id": "lead:522a0132d7641d35b7b0df9a",
+      "title": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
+      "reason": "本轮实际核读的www版原文已由正式publication回执入库；与前一非www链接是同一报道、同一事件，不重复发布。",
+      "related_event_id": "20261213-saudi-riyadh-drone-interception-claim",
+      "candidate_ids": [
+        "lead:522a0132d7641d35b7b0df9a",
+        "452fcec3d035114d9878e5238c7f766603ad3285cc568271c38f3a775b7819a7"
+      ],
+      "lead_versions": [
+        "cddfe2bcd2e19af34dd1c5fa9621b25f99dcc21ab48120bd0a6edf47b70ad303"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/4157161"
+        }
+      ],
+      "decision": "rejected"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

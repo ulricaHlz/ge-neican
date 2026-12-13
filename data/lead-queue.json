@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T08:55:23+00:00",
+  "generated_at": "2026-12-13T08:56:06+00:00",
   "counts": {
     "held": 81,
     "pending": 8195,
-    "processed": 336,
+    "processed": 337,
     "recheck_due": 58,
     "retry_due": 37,
-    "update_candidate": 26
+    "update_candidate": 25
   },
   "entries": [
-    {
-      "lead_id": "lead:522a0132d7641d35b7b0df9a",
-      "title": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/4157161"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cddfe2bcd2e19af34dd1c5fa9621b25f99dcc21ab48120bd0a6edf47b70ad303"
-      ],
-      "observations": [
-        {
-          "input_id": "452fcec3d035114d9878e5238c7f766603ad3285cc568271c38f3a775b7819a7",
-          "version": "cddfe2bcd2e19af34dd1c5fa9621b25f99dcc21ab48120bd0a6edf47b70ad303",
-          "title": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "452fcec3d035114d9878e5238c7f766603ad3285cc568271c38f3a775b7819a7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261213-saudi-riyadh-drone-interception-claim"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T07:36:56+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
-    },
     {
       "lead_id": "lead:2ec04bb1ae54c6e2bb4bd33c",
       "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
@@ -325194,6 +325153,47 @@
       "retry_at": "2026-12-14T08:54:53.723000+00:00",
       "related_event_ids": [
         "20261212-cuba-national-defense-priority"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-13T07:36:56+00:00",
+      "first_seen_at": "2026-12-13T07:36:56+00:00"
+    },
+    {
+      "lead_id": "lead:522a0132d7641d35b7b0df9a",
+      "title": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/4157161"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cddfe2bcd2e19af34dd1c5fa9621b25f99dcc21ab48120bd0a6edf47b70ad303"
+      ],
+      "observations": [
+        {
+          "input_id": "452fcec3d035114d9878e5238c7f766603ad3285cc568271c38f3a775b7819a7",
+          "version": "cddfe2bcd2e19af34dd1c5fa9621b25f99dcc21ab48120bd0a6edf47b70ad303",
+          "title": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "452fcec3d035114d9878e5238c7f766603ad3285cc568271c38f3a775b7819a7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-14T08:55:45.746000+00:00",
+      "related_event_ids": [
+        "20261213-saudi-riyadh-drone-interception-claim"
       ],
       "verification": "pending",
       "priority_hint": 2,

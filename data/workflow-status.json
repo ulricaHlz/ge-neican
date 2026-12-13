@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:30:57+00:00",
+  "generated_at": "2026-12-13T04:47:48+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 70,
-      "pending": 7977,
-      "processed": 325,
+      "pending": 7975,
+      "processed": 326,
       "recheck_due": 48,
       "retry_due": 40,
-      "update_candidate": 25
+      "update_candidate": 26
     },
-    "generated_at": "2026-12-13T03:30:57+00:00",
+    "generated_at": "2026-12-13T04:47:48+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -290,23 +290,14 @@
     "remaining_due": 82
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
-    "reviewed_at": "2026-12-13T00:58:17.519Z",
+    "audit_file": "data/editorial-runs/20261213-1250-euro-044721895.json",
+    "reviewed_at": "2026-12-13T04:47:21.895Z",
     "stored_event_ids": [
-      "20261209-pakistan-afghan-crossborder-claims-dispute"
+      "20261210-eu-digital-euro-cash-agreement"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:339a1ab7272c1e47612afc81",
-        "reason": "原LB具体链接此前访问失败，本轮实际核读Interfax Ukraine替代报道，确有基辅市政当局对免费公交方案提出异议，但该替代域名未在本轮读取的登记媒体名单内，原始公函尚未取得。保留待核验。"
-      },
-      {
-        "lead_id": "lead:35f6aad205fbfd21b6952f26",
-        "reason": "本轮实际打开新华财经具体链接仍无法取得报道正文，无法核准讲话日期和原话。"
-      }
-    ],
-    "rejected_count": 4
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-13",
@@ -325,16 +316,16 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "美洲": {
         "new_publications": 5,

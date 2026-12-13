@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T12:52:18+00:00",
+  "generated_at": "2026-12-13T12:53:30+00:00",
   "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 84,
-      "pending": 8195,
-      "processed": 341,
+      "held": 87,
+      "pending": 8189,
+      "processed": 345,
       "recheck_due": 51,
-      "retry_due": 37,
+      "retry_due": 36,
       "update_candidate": 25
     },
-    "generated_at": "2026-12-13T12:52:18+00:00",
+    "generated_at": "2026-12-13T12:53:30+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 122,
+      "open": 124,
       "due": 112,
-      "closed": 115
+      "closed": 116
     },
     "due_items": [
       {
@@ -290,43 +290,29 @@
     "remaining_due": 100
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261213-2050-evening-a-125156427.json",
-    "reviewed_at": "2026-12-13T12:51:56.427Z",
+    "audit_file": "data/editorial-runs/20261213-2050-evening-b-125304676.json",
+    "reviewed_at": "2026-12-13T12:53:04.676Z",
     "stored_event_ids": [
-      "20261211-us-milwaukee-mosque-attack-investigation"
+      "20261208-us-russia-prisoner-exchange-talks",
+      "20261212-nigeria-election-illegal-arms-enforcement",
+      "20261213-nigeria-atiku-campaign-attack-disputed"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:34a3827d0dec812bf2e6ff30",
-        "reason": "RNZ具体网页返回不可访问；已比对新西兰警方原档，不能确认该报道是否有新增细节。"
+        "lead_id": "lead:077c0f7ed5536b72ad4ba553",
+        "reason": "AllAfrica具体URL返回不可访问，未核读正文，不按标题判断重要性。"
       },
       {
-        "lead_id": "lead:717561ca3d31a12a1d0f6849",
-        "reason": "Daily Star具体网页返回不可访问，未取得司法阶段正文。"
+        "lead_id": "lead:0b0167892ed15bc31f82ca98",
+        "reason": "AllAfrica具体URL返回不可访问，未核实司法监督程序。"
       },
       {
-        "lead_id": "lead:91d6fda6d281e9f36a131d31",
-        "reason": "PBS视频具体页返回不可访问，不能核读新增内容。"
-      },
-      {
-        "lead_id": "lead:9332ee34529caea727b35d28",
-        "reason": "CBC具体文章返回不可访问，不能核读新增内容。"
-      },
-      {
-        "lead_id": "lead:b3fa62f9189edab7cdfaa201",
-        "reason": "Daily Star具体网页返回不可访问，未取得家属说法完整正文。"
-      },
-      {
-        "lead_id": "lead:e60184d6ff2051eef1a5b4a0",
-        "reason": "PBS具体文章返回不可访问，不能核读新增内容。"
-      },
-      {
-        "lead_id": "lead:04dba765c85b22e6d97d0732",
-        "reason": "AllAfrica具体文章返回不可访问，已比对IGAD声明原档，不能确认转载是否有增量。"
+        "lead_id": "lead:0d6a0d88f194d282242d79c4",
+        "reason": "Daily Star具体URL返回不可访问，无法核实谈判组与人质释放进展。"
       }
     ],
-    "rejected_count": 5
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-13",
@@ -369,16 +355,16 @@
         "target_gap": 1
       },
       "非洲": {
-        "new_publications": 8,
-        "recent_new_events": 6,
+        "new_publications": 10,
+        "recent_new_events": 8,
         "older_backfills": 2,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 9,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 2
       },
       "大洋洲": {
         "new_publications": 11,

@@ -1,54 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T12:52:18+00:00",
+  "generated_at": "2026-12-13T12:53:30+00:00",
   "counts": {
-    "held": 84,
-    "pending": 8195,
-    "processed": 341,
+    "held": 87,
+    "pending": 8189,
+    "processed": 345,
     "recheck_due": 51,
-    "retry_due": 37,
+    "retry_due": 36,
     "update_candidate": 25
   },
   "items": [
-    {
-      "lead_id": "lead:596edf03f41f24b18998db87",
-      "title": "Crocodile attack survivor calls for controlled culling as population 'explodes'",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9d5a94f355a8a8d767855d55c30dc9e24a7d9cc50ce2b47afb8aa5be914f83c2"
-      ],
-      "observations": [
-        {
-          "input_id": "c9214c90eb7d84a1bb21c1eb723a0e47cc24b37e45f700aafe8afeb06230cd33",
-          "version": "9d5a94f355a8a8d767855d55c30dc9e24a7d9cc50ce2b47afb8aa5be914f83c2",
-          "title": "Crocodile attack survivor calls for controlled culling as population 'explodes'",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c9214c90eb7d84a1bb21c1eb723a0e47cc24b37e45f700aafe8afeb06230cd33"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "ABC具体原文打开失败，未核读正文，无法确认相关主张是否转为全国性政策。",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
     {
       "lead_id": "lead:79fc1ebe89f5b6c1b923e7ba",
       "title": "One killed in drone attack that Colombian president says targeted him",
@@ -645,49 +606,51 @@
       "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
     },
     {
-      "lead_id": "lead:a740186bec9c4c12dff40d78",
-      "title": "We are currently experiencing issues with the DW app",
+      "lead_id": "lead:246287bdd9f9768384a88a88",
+      "title": "02｜欧盟：正式通过新版企业并购审查准则",
       "urls": [
-        "https://www.dw.com/en/we-are-currently-experiencing-issues-with-the-dw-app/a-80163820?maca=en-rss-en-all-1573-rdf"
+        "https://competition-policy.ec.europa.eu/mergers/new-merger-guidelines_en"
       ],
-      "reported_claim": "",
+      "reported_claim": "## 02｜欧盟：正式通过新版企业并购审查准则\n\n12月7日 · 经济\n\n欧盟委员会通过二十年来规模最大的一次并购审查准则改革，将于2027年1月1日起适用于新申报的并购交易。\n\n新规则更重视创新、投资、经济韧性及全球竞争因素，同时保留反垄断审查。\n\n**影响：** 欧洲试图在防止市场垄断与培育能够参与中美竞争的大型企业之间重新取得平衡。\n\n来源：url欧盟委员会新版并购准则https://competition-policy.ec.europa.eu/mergers/new-merger-guidelines_en。\n\n---\n\n",
       "source_resolution": "url_available",
       "reported_sources": [],
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cac9cb640b010a8d52a0d0a9bb7f1526daccdac9f97c0544c0922fcf76afa6bf"
+        "51b660d7678bdfe386a3a3fcdd1f6611ad917ae122edb7dc95a5f676909f58f2"
       ],
       "observations": [
         {
-          "input_id": "35ce9660e0878b8d64110462da3ab996034ce77bdb67804c18c8e2c3aef16eba",
-          "version": "cac9cb640b010a8d52a0d0a9bb7f1526daccdac9f97c0544c0922fcf76afa6bf",
-          "title": "We are currently experiencing issues with the DW app",
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:24a4297a8add7760",
+          "version": "51b660d7678bdfe386a3a3fcdd1f6611ad917ae122edb7dc95a5f676909f58f2",
+          "title": "02｜欧盟：正式通过新版企业并购审查准则",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "35ce9660e0878b8d64110462da3ab996034ce77bdb67804c18c8e2c3aef16eba"
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:24a4297a8add7760"
       ],
       "channels": [
-        "discovery"
+        "chat"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T04:36:15+00:00",
+      "related_event_ids": [
+        "20261207-eu-merger-guidelines-adopted"
+      ],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T03:45:09+00:00",
-      "first_seen_at": "2026-12-08T03:45:09+00:00"
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T04:28:44.857485+00:00",
+      "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
     },
     {
-      "lead_id": "lead:a74f29111d815682825e3855",
-      "title": "Teenagers face murder charges over death of Brooklyn immigrant chef",
+      "lead_id": "lead:e4a1a7e1c7c91c21f83947e4",
+      "title": "Hong Kong hosts Olympic assembly for first time",
       "urls": [
-        "https://www.rnz.co.nz/news/world/3092219/teenagers-face-murder-charges-over-death-of-brooklyn-immigrant-chef"
+        "https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -695,136 +658,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7f04269f9f7c399cae726f8f5e5805af0d5cb1673bf3365ac335a0231aa79e57"
+        "2c2aabcc7e76ea9b319c5367d0093159bc7fe0f34637263eda30140ddd3aec13"
       ],
       "observations": [
         {
-          "input_id": "717ece4392001413e178212ac0c0a752a148857fedc87cf8ab16e4f586136896",
-          "version": "7f04269f9f7c399cae726f8f5e5805af0d5cb1673bf3365ac335a0231aa79e57",
-          "title": "Teenagers face murder charges over death of Brooklyn immigrant chef",
+          "input_id": "5f5f77f1e9b0b7bb4be5ef17f2bc688bdb341873d514112666e4012f9e40c25b",
+          "version": "2c2aabcc7e76ea9b319c5367d0093159bc7fe0f34637263eda30140ddd3aec13",
+          "title": "Hong Kong hosts Olympic assembly for first time",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "717ece4392001413e178212ac0c0a752a148857fedc87cf8ab16e4f586136896"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T03:45:09+00:00"
-    },
-    {
-      "lead_id": "lead:afc6e8351a60ccfdaee99570",
-      "title": "Search for missing plane MH370 resumes after 12 years",
-      "urls": [
-        "https://www.dawn.com/news/2049764/search-for-missing-plane-mh370-resumes-after-12-years"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "450955ece9cc595f95db196fb73c542b61d66624a7587b78d318a72039c3d1ce"
-      ],
-      "observations": [
-        {
-          "input_id": "1ad0426eaf1786c0a1d6bf290fdb3e56ab10b892b9efdfd79bef3065d77535cf",
-          "version": "450955ece9cc595f95db196fb73c542b61d66624a7587b78d318a72039c3d1ce",
-          "title": "Search for missing plane MH370 resumes after 12 years",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1ad0426eaf1786c0a1d6bf290fdb3e56ab10b892b9efdfd79bef3065d77535cf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T03:45:09+00:00"
-    },
-    {
-      "lead_id": "lead:b4930da92caf348cd66315ad",
-      "title": "Hoons on notice as noise camera roll-out considered by SA councils",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-08/noise-detection-camera-push-to-target-hoon-driving-on-sa-roads/107473360"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8f94abb5f0c2dc3c09c8359c11cc3f0b1507d8570fb9e1484edf41a0dc2f7842"
-      ],
-      "observations": [
-        {
-          "input_id": "92e14ba659accf3a021903d3f7e7e7461cd4dda38be226f8abbf260e72e51604",
-          "version": "8f94abb5f0c2dc3c09c8359c11cc3f0b1507d8570fb9e1484edf41a0dc2f7842",
-          "title": "Hoons on notice as noise camera roll-out considered by SA councils",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "92e14ba659accf3a021903d3f7e7e7461cd4dda38be226f8abbf260e72e51604"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T03:45:09+00:00",
-      "first_seen_at": "2026-12-08T03:45:09+00:00"
-    },
-    {
-      "lead_id": "lead:b56553bb741f75bf3eb2690e",
-      "title": "2027: Aliyu’s security adviser tasks APC youths on grassroots mobilisation",
-      "urls": [
-        "https://punchng.com/2027-aliyus-security-adviser-tasks-apc-youths-on-grassroots-mobilisation/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "db880027a525d206e9361b7f43db8564f59b529bf89a7b2fbdf59173032150c9"
-      ],
-      "observations": [
-        {
-          "input_id": "f6b45cf0ca416b97a4839dcda9884c62224797f8ba21116b833e925ce0602cb5",
-          "version": "db880027a525d206e9361b7f43db8564f59b529bf89a7b2fbdf59173032150c9",
-          "title": "2027: Aliyu’s security adviser tasks APC youths on grassroots mobilisation",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f6b45cf0ca416b97a4839dcda9884c62224797f8ba21116b833e925ce0602cb5"
+        "5f5f77f1e9b0b7bb4be5ef17f2bc688bdb341873d514112666e4012f9e40c25b"
       ],
       "channels": [
         "discovery"
@@ -837,13 +683,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:50:28+00:00",
-      "first_seen_at": "2026-12-08T03:45:09+00:00"
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:b74c1fb12f4d59968deba49e",
-      "title": "High energy costs, expensive financing hit export growth",
+      "lead_id": "lead:e95084a1bcd4bcfd87659406",
+      "title": "South West Ngella MPA calls for ward boundary review",
       "urls": [
-        "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth"
+        "https://www.sibconline.com.sb/south-west-ngella-mpa-calls-for-ward-boundary-review/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -851,19 +697,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d09bf98a16392d9293dfbe71dfd832fc4a00d51dbd88e168bddcd79065ab2c17"
+        "255a70c32d07c2444d2814ddad3b6cae9c9202a62c0acbdb37d0233312d54333"
       ],
       "observations": [
         {
-          "input_id": "0435e941c58c1cbf2581ff65afc97f2b101ae103a3560897ea6a7c6ce4e8a0f3",
-          "version": "d09bf98a16392d9293dfbe71dfd832fc4a00d51dbd88e168bddcd79065ab2c17",
-          "title": "High energy costs, expensive financing hit export growth",
+          "input_id": "e35a47ab7ac5fe42a3d295086483fca8553a2756677a2c1900f8511fcc86b4ee",
+          "version": "255a70c32d07c2444d2814ddad3b6cae9c9202a62c0acbdb37d0233312d54333",
+          "title": "South West Ngella MPA calls for ward boundary review",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0435e941c58c1cbf2581ff65afc97f2b101ae103a3560897ea6a7c6ce4e8a0f3"
+        "e35a47ab7ac5fe42a3d295086483fca8553a2756677a2c1900f8511fcc86b4ee"
       ],
       "channels": [
         "discovery"
@@ -875,13 +721,168 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T03:45:09+00:00"
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
+    },
+    {
+      "lead_id": "lead:e9bb552e6873f02e61897cab",
+      "title": "Australia sues China-linked rare earths investors on national security grounds",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1739a6e304df0f1818dc2ed60a7a0e2b6269e7aa6cbf27b970ae8aeca421761a"
+      ],
+      "observations": [
+        {
+          "input_id": "d1c9868541cdd69d5bc98801f1ad0abd0815910a2f57a800786f211755e5b388",
+          "version": "1739a6e304df0f1818dc2ed60a7a0e2b6269e7aa6cbf27b970ae8aeca421761a",
+          "title": "Australia sues China-linked rare earths investors on national security grounds",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d1c9868541cdd69d5bc98801f1ad0abd0815910a2f57a800786f211755e5b388"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
+    },
+    {
+      "lead_id": "lead:e9e7b8e4896fbeea63b381fe",
+      "title": "Shadow Minister condemns two additional tobacco licences, calls for enforcement of Tobacco Control Act",
+      "urls": [
+        "https://www.sibconline.com.sb/shadow-minister-condemns-two-additional-tobacco-licences-calls-for-enforcement-of-tobacco-control-act/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6ce58fe5f6b7fd55ebb8c63f4831f3a7895da748b7ae5e46dc07b6791fd806f7"
+      ],
+      "observations": [
+        {
+          "input_id": "3359d1368dcc37400ac1252deb05a56cf8fba00edcbcdf63346476ea1d356e6b",
+          "version": "6ce58fe5f6b7fd55ebb8c63f4831f3a7895da748b7ae5e46dc07b6791fd806f7",
+          "title": "Shadow Minister condemns two additional tobacco licences, calls for enforcement of Tobacco Control Act",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "3359d1368dcc37400ac1252deb05a56cf8fba00edcbcdf63346476ea1d356e6b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
+    },
+    {
+      "lead_id": "lead:ea8a2e14c611325ca0fcbc13",
+      "title": "Bushfire so intense it spawned its own storm cloud",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d2c9434b95412fa59671678ced65385033fd69d1337c3ca7b77affa563259f3c"
+      ],
+      "observations": [
+        {
+          "input_id": "022b6f588c7435e0b5021c4522767928f1e73fbde59bb487a0554fdd53297321",
+          "version": "d2c9434b95412fa59671678ced65385033fd69d1337c3ca7b77affa563259f3c",
+          "title": "Bushfire so intense it spawned its own storm cloud",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "022b6f588c7435e0b5021c4522767928f1e73fbde59bb487a0554fdd53297321"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
+    },
+    {
+      "lead_id": "lead:ee8368059d3f49048c03cfda",
+      "title": "Opposition congratulates GREAT Government on launch of Free Education Policy",
+      "urls": [
+        "https://www.sibconline.com.sb/opposition-congratulates-great-government-on-launch-of-free-education-policy/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c4af7db650ad18c37de00907e163331b11bce484e95a9e5f1ad159d4195f4d39"
+      ],
+      "observations": [
+        {
+          "input_id": "70f54859b0c62e37d98d336975a14f9e88f6e6c21338dfa3be7bba798dd9888d",
+          "version": "c4af7db650ad18c37de00907e163331b11bce484e95a9e5f1ad159d4195f4d39",
+          "title": "Opposition congratulates GREAT Government on launch of Free Education Policy",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "70f54859b0c62e37d98d336975a14f9e88f6e6c21338dfa3be7bba798dd9888d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     }
   ],
-  "remaining_actionable": 8288,
+  "remaining_actionable": 8281,
   "priority_item_ids": [
-    "lead:596edf03f41f24b18998db87",
     "lead:79fc1ebe89f5b6c1b923e7ba",
     "lead:8f4118ebd1ae49a89a1eda59",
     "lead:fa9d6bdb58aafc08fed462f1",
@@ -894,16 +895,17 @@
     "lead:b81eef23bf881ba3907f7916",
     "lead:cce6a7143aac8673fe088735",
     "lead:a77246a7316cac109830cb6f",
-    "lead:0d2d90f41679df4543ad77c9"
+    "lead:0d2d90f41679df4543ad77c9",
+    "lead:246287bdd9f9768384a88a88"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:a740186bec9c4c12dff40d78",
-    "lead:a74f29111d815682825e3855",
-    "lead:afc6e8351a60ccfdaee99570",
-    "lead:b4930da92caf348cd66315ad",
-    "lead:b56553bb741f75bf3eb2690e",
-    "lead:b74c1fb12f4d59968deba49e"
+    "lead:e4a1a7e1c7c91c21f83947e4",
+    "lead:e95084a1bcd4bcfd87659406",
+    "lead:e9bb552e6873f02e61897cab",
+    "lead:e9e7b8e4896fbeea63b381fe",
+    "lead:ea8a2e14c611325ca0fcbc13",
+    "lead:ee8368059d3f49048c03cfda"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124803

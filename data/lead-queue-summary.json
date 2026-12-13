@@ -1,15 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T16:53:05+00:00",
+  "generated_at": "2026-12-13T19:36:42+00:00",
   "counts": {
-    "held": 86,
+    "held": 78,
     "pending": 8416,
-    "processed": 359,
-    "recheck_due": 49,
-    "retry_due": 47,
+    "processed": 358,
+    "recheck_due": 50,
+    "retry_due": 55,
     "update_candidate": 22
   },
   "items": [
+    {
+      "lead_id": "lead:22a8831d16fb4788ab86d366",
+      "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
+      "urls": [
+        "https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02"
+      ],
+      "observations": [
+        {
+          "input_id": "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418",
+          "version": "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02",
+          "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS具体页面再次返回不可访问；未取得问答逐字原文或新的提名决定，不将假设性问题当作实际安全预警。",
+      "retry_at": "2026-12-13T16:54:45.962000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
     {
       "lead_id": "lead:b7b36fa19125818327daaac7",
       "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
@@ -200,6 +239,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-09T03:05:42+00:00",
       "first_seen_at": "2026-12-09T03:05:42+00:00"
+    },
+    {
+      "lead_id": "lead:0112229f110463c25d3ff495",
+      "title": "Plateau attack victims say security forces didn't help",
+      "urls": [
+        "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "52e2c616fb9841329a183f745515dc15efbf6d28d7995704fa10c48012defc33"
+      ],
+      "observations": [
+        {
+          "input_id": "18c5754aa9b93a099ce67e7bd64b1d2f08d9c0dcdc7cb65de16ab48ceec6a6c2",
+          "version": "52e2c616fb9841329a183f745515dc15efbf6d28d7995704fa10c48012defc33",
+          "title": "Plateau attack victims say security forces didn't help",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "18c5754aa9b93a099ce67e7bd64b1d2f08d9c0dcdc7cb65de16ab48ceec6a6c2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24原视频不可访问，找到AP同一报道索引，但尚未完成与公开事件的具体来源及增量对照。",
+      "retry_at": "2026-12-13T16:54:45.962000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
       "lead_id": "lead:8f4118ebd1ae49a89a1eda59",
@@ -532,10 +610,10 @@
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:5a5f313064e986f1f0ab7097",
-      "title": "Pakistan says more than three dozen 'terrorists' killed after Barrick mine attack",
+      "lead_id": "lead:26aea4456250fabf0c22889c",
+      "title": "Gavi commits another $50 million to Congo Ebola fight as vaccine funding rebounds",
       "urls": [
-        "https://www.thedailystar.net/news/world/news/pakistan-says-more-three-dozen-terrorists-killed-after-barrick-mine-attack-4355686"
+        "https://nairametrics.com/2026/12/11/gavi-commits-another-50-million-to-congo-ebola-fight-as-vaccine-funding-rebounds/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -543,97 +621,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4b8bd37d360624ab25d90c42d767cc966c53765c3d8868988f0b16387e2541de"
+        "a1e48e03fbeec2d3d381304725894491cc4ecc8cd9cb96fbaf9a7605844f1b09"
       ],
       "observations": [
         {
-          "input_id": "e2dd52771bade0df8fddb642c2fdc33f383caeda7a7f5394ba96ee7f17c5b739",
-          "version": "4b8bd37d360624ab25d90c42d767cc966c53765c3d8868988f0b16387e2541de",
-          "title": "Pakistan says more than three dozen 'terrorists' killed after Barrick mine attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e2dd52771bade0df8fddb642c2fdc33f383caeda7a7f5394ba96ee7f17c5b739"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体链接返回URL not accessible，无法判断与已发布巴阿跨境行动相比是否有增量。",
-      "retry_at": "2026-12-13T12:54:44.413000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:7f142b3e23abb47c1ea1ddc6",
-      "title": "UN Security Council condemns Reko Diq attack as ‘heinous and cowardly’",
-      "urls": [
-        "https://www.dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "174593b5c60c3d7e9c8f5bdc74b6021b2823101fb70fc5e478aea54ebc176525"
-      ],
-      "observations": [
-        {
-          "input_id": "7765d642870a0ba88e53ebfcd76ab7171cbca819ee2d0ffe09c914d690341703",
-          "version": "174593b5c60c3d7e9c8f5bdc74b6021b2823101fb70fc5e478aea54ebc176525",
-          "title": "UN Security Council condemns Reko Diq attack as ‘heinous and cowardly’",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "7765d642870a0ba88e53ebfcd76ab7171cbca819ee2d0ffe09c914d690341703"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-13T05:00:27.635000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
-    },
-    {
-      "lead_id": "lead:6afd810c00e018a2580fdfd6",
-      "title": "Bono Region GNFS intensifies education on El Niño, fire outbreaks",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-news-bono-region-gnfs-intensifies-education-on-el-nino-fire-outbreaks.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cf0cbb4bd47502f2260e453cc0eecab92d49bfa9d906d165c8e6f2391e1f927e"
-      ],
-      "observations": [
-        {
-          "input_id": "1cba05088b782c32d8edb04c304a24af48830ec4a56dd81f1bf0a2f1ff2f71a8",
-          "version": "cf0cbb4bd47502f2260e453cc0eecab92d49bfa9d906d165c8e6f2391e1f927e",
-          "title": "Bono Region GNFS intensifies education on El Niño, fire outbreaks",
+          "input_id": "6bef3a2df409079050156a7e76147945dd6d77401e2e7358699d8bae65771a59",
+          "version": "a1e48e03fbeec2d3d381304725894491cc4ecc8cd9cb96fbaf9a7605844f1b09",
+          "title": "Gavi commits another $50 million to Congo Ebola fight as vaccine funding rebounds",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1cba05088b782c32d8edb04c304a24af48830ec4a56dd81f1bf0a2f1ff2f71a8"
+        "6bef3a2df409079050156a7e76147945dd6d77401e2e7358699d8bae65771a59"
       ],
       "channels": [
         "discovery"
@@ -645,14 +645,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:6c0416d2bc8b538207cade11",
-      "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
+      "lead_id": "lead:26dda990793bf1a394faa313",
+      "title": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
       "urls": [
-        "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss"
+        "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -660,19 +660,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fe36bf4c4e2271645419ad057f2333ca071aaa670ca91cc8eee43223df68cb0d"
+        "5c4c6bf8ca2b0498ca355d6a6010190748e44146845c3dfbc96df422b236819e"
       ],
       "observations": [
         {
-          "input_id": "834248d744fec782403f11b73c1d34c08483b5b60dd1c89387760d73509fe037",
-          "version": "fe36bf4c4e2271645419ad057f2333ca071aaa670ca91cc8eee43223df68cb0d",
-          "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
+          "input_id": "5c35706d71230a3d13ac5e089c426c09c89b94b72888fb8bbae369234fee2bd2",
+          "version": "5c4c6bf8ca2b0498ca355d6a6010190748e44146845c3dfbc96df422b236819e",
+          "title": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "834248d744fec782403f11b73c1d34c08483b5b60dd1c89387760d73509fe037"
+        "5c35706d71230a3d13ac5e089c426c09c89b94b72888fb8bbae369234fee2bd2"
       ],
       "channels": [
         "discovery"
@@ -684,14 +684,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:6c747c50f745e549f4df89ab",
-      "title": "Venezuela insta al futuro Gobierno de España a centrarse en el interés del país y rechaza \"condicionamientos externos\"",
+      "lead_id": "lead:27499e67cc3858adc930b347",
+      "title": "PHC orders govt to devise institutional mechanism for child protection",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-venezuela-insta-futuro-gobierno-espana-centrarse-interes-pais-rechaza-condicionamientos-20261212005357.html"
+        "https://www.dawn.com/news/2050625/phc-orders-govt-to-devise-institutional-mechanism-for-child-protection"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -699,19 +699,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5f67e88d5e8890da8133179fb27f922b262be524ec5a8a53334b520a94cd580a"
+        "23ff399b623b3c5a9fcc5cc24529805e6453a8a25b721f88c5d6548a1017690d"
       ],
       "observations": [
         {
-          "input_id": "4a22082c825810bc5aae337d697a02af4cb71bbbbbdc0c3d44798fb01a5d03bb",
-          "version": "5f67e88d5e8890da8133179fb27f922b262be524ec5a8a53334b520a94cd580a",
-          "title": "Venezuela insta al futuro Gobierno de España a centrarse en el interés del país y rechaza \"condicionamientos externos\"",
+          "input_id": "39b114d5eb3d4e2ce2543659c7f8a4e17673e6140fa44ddd4263afcd683e8733",
+          "version": "23ff399b623b3c5a9fcc5cc24529805e6453a8a25b721f88c5d6548a1017690d",
+          "title": "PHC orders govt to devise institutional mechanism for child protection",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4a22082c825810bc5aae337d697a02af4cb71bbbbbdc0c3d44798fb01a5d03bb"
+        "39b114d5eb3d4e2ce2543659c7f8a4e17673e6140fa44ddd4263afcd683e8733"
       ],
       "channels": [
         "discovery"
@@ -723,14 +723,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:6dc919306447c2448975414f",
-      "title": "Aeroportul Otopeni: Peste 15.000 de țigarete nedeclarate, descoperite în bagajele unei pasagere",
+      "lead_id": "lead:27511e885cb57243ef308398",
+      "title": "GMTF breaks ground for new medical oxygen plant at Komfo Anokye Teaching Hospital",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/aeroportul-otopeni-peste-15-000-de-tigarete-nedeclarate-descoperite-in-bagajele-unei-pasagere-id238980.html"
+        "https://www.graphic.com.gh/news/general-news/gmtf-breaks-ground-for-new-medical-oxygen-plant-at-komfo-anokye-teaching-hospital.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -738,19 +738,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8d2ac9a34f31e1ec9e569fdec1fd69f6b358c942a7656d437e1de8f1a77c2d2b"
+        "b9019547e4d7ccdbf082916e0ae22a853d182e82ddfbcc693ac878a8526d1164"
       ],
       "observations": [
         {
-          "input_id": "6c4f591d5f5a5c3c3be53844d749828728ae480e927e766e316a8baf4ed8bc21",
-          "version": "8d2ac9a34f31e1ec9e569fdec1fd69f6b358c942a7656d437e1de8f1a77c2d2b",
-          "title": "Aeroportul Otopeni: Peste 15.000 de țigarete nedeclarate, descoperite în bagajele unei pasagere",
+          "input_id": "88e1de74a8cdf7935732c431bd26e6ef096e945004c2e9f3b7837729769a6d0f",
+          "version": "b9019547e4d7ccdbf082916e0ae22a853d182e82ddfbcc693ac878a8526d1164",
+          "title": "GMTF breaks ground for new medical oxygen plant at Komfo Anokye Teaching Hospital",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "6c4f591d5f5a5c3c3be53844d749828728ae480e927e766e316a8baf4ed8bc21"
+        "88e1de74a8cdf7935732c431bd26e6ef096e945004c2e9f3b7837729769a6d0f"
       ],
       "channels": [
         "discovery"
@@ -762,14 +762,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:6e5dff9923cfa805811253ee",
-      "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+      "lead_id": "lead:27c11e881c41aba53c4cf465",
+      "title": "Saudi Fund for Development Lays Foundation Stone for Housing Infrastructure Works in Guyana",
       "urls": [
-        "https://www.channelnewsasia.com/world/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-6712216"
+        "https://en.antaranews.com/news/449587/saudi-fund-for-development-lays-foundation-stone-for-housing-infrastructure-works-in-guyana"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -777,19 +777,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0f135739eca0e47ce4d54752a65872ffcc271117537e5288da511c65c9e33301"
+        "14efe25e7cb8bb154c890c77f455bd928079fa90c2c628877500fc1d33ccc8e5"
       ],
       "observations": [
         {
-          "input_id": "d9e31f3de6d7ae759d2f49ed98bca1f55de8db76aba456e687ceef0e0c47f99f",
-          "version": "0f135739eca0e47ce4d54752a65872ffcc271117537e5288da511c65c9e33301",
-          "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+          "input_id": "04a8c705845d5e42a44bc8eda8a5666abf0be58896e2c8f91072cd170cd094a5",
+          "version": "14efe25e7cb8bb154c890c77f455bd928079fa90c2c628877500fc1d33ccc8e5",
+          "title": "Saudi Fund for Development Lays Foundation Stone for Housing Infrastructure Works in Guyana",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d9e31f3de6d7ae759d2f49ed98bca1f55de8db76aba456e687ceef0e0c47f99f"
+        "04a8c705845d5e42a44bc8eda8a5666abf0be58896e2c8f91072cd170cd094a5"
       ],
       "channels": [
         "discovery"
@@ -801,14 +801,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T07:36:57+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:6e96f137fe9b6edc37441c5c",
-      "title": "Ghana not out of woods on HIV - GAC",
+      "lead_id": "lead:283061f7df6d5572fe30e3ea",
+      "title": "Iran declares fresh public holiday to save energy",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-not-out-of-woods-on-hiv-gac.html"
+        "https://www.channelnewsasia.com/world/iran-war-public-holiday-save-energy-6710471"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -816,19 +816,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0abb6b531636b0886b0b95b74f8bc19f1b61da0f52baafc439e9f9e834ae9902"
+        "bd006a0cd882430b3c2ec1eeee603cb31002af7c5c04836ec0f81dc1e2e56ee6"
       ],
       "observations": [
         {
-          "input_id": "cc1f1e35713adb2e300b3e21d123f0367f02dabc7912979076b3c6beedf7ef1b",
-          "version": "0abb6b531636b0886b0b95b74f8bc19f1b61da0f52baafc439e9f9e834ae9902",
-          "title": "Ghana not out of woods on HIV - GAC",
+          "input_id": "90e9902e0c499f4ae568cefae5903ae6c56693e2d8b007e8956807b82e73c6cb",
+          "version": "bd006a0cd882430b3c2ec1eeee603cb31002af7c5c04836ec0f81dc1e2e56ee6",
+          "title": "Iran declares fresh public holiday to save energy",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "cc1f1e35713adb2e300b3e21d123f0367f02dabc7912979076b3c6beedf7ef1b"
+        "90e9902e0c499f4ae568cefae5903ae6c56693e2d8b007e8956807b82e73c6cb"
       ],
       "channels": [
         "discovery"
@@ -840,16 +840,18 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     }
   ],
-  "remaining_actionable": 8514,
+  "remaining_actionable": 8523,
   "priority_item_ids": [
+    "lead:22a8831d16fb4788ab86d366",
     "lead:b7b36fa19125818327daaac7",
     "lead:cd43b103bf527b0ee68a4b63",
     "lead:d5c0d6d00f77f36a19158f50",
     "lead:3a895e1c149f946e029c86bf",
+    "lead:0112229f110463c25d3ff495",
     "lead:8f4118ebd1ae49a89a1eda59",
     "lead:fa9d6bdb58aafc08fed462f1",
     "lead:204f7dec0b86cbc546eaab46",
@@ -857,18 +859,16 @@
     "lead:fa7d4bab13b1e7631e30767d",
     "lead:89ea9a120e8642c0ad571d1c",
     "lead:c4f8be7dfb9bc66e5a8a8eed",
-    "lead:155f2ba6005651cdf7ceb808",
-    "lead:5a5f313064e986f1f0ab7097",
-    "lead:7f142b3e23abb47c1ea1ddc6"
+    "lead:155f2ba6005651cdf7ceb808"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:6afd810c00e018a2580fdfd6",
-    "lead:6c0416d2bc8b538207cade11",
-    "lead:6c747c50f745e549f4df89ab",
-    "lead:6dc919306447c2448975414f",
-    "lead:6e5dff9923cfa805811253ee",
-    "lead:6e96f137fe9b6edc37441c5c"
+    "lead:26aea4456250fabf0c22889c",
+    "lead:26dda990793bf1a394faa313",
+    "lead:27499e67cc3858adc930b347",
+    "lead:27511e885cb57243ef308398",
+    "lead:27c11e881c41aba53c4cf465",
+    "lead:283061f7df6d5572fe30e3ea"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124804

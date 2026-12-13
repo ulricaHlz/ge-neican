@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T12:56:55+00:00",
+  "generated_at": "2026-12-13T12:57:56+00:00",
   "counts": {
     "held": 77,
     "pending": 8186,
-    "processed": 353,
+    "processed": 354,
     "recheck_due": 48,
     "retry_due": 46,
-    "update_candidate": 23
+    "update_candidate": 22
   },
   "items": [
-    {
-      "lead_id": "lead:8dca2b125a719845ab5752fe",
-      "title": "News Government prepares for extended El Niño impact $20 million initially allocated for the El Niño response will not be enough to address the prolonged drought, with the Government warning that further funding will be needed as farmers lose crops, livestock and access to water. December 13, 2026 6:16 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/government-prepares-for-extended-el-nino-impact/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c4ca8497d254db3ed8fd113c375187988da8e7530f2a6a3805486171e3b0e42a"
-      ],
-      "observations": [
-        {
-          "input_id": "7e85b5780e9a57c36a7203da8a2579505257e8c42fe361b7967621d9eef8d4e4",
-          "version": "c4ca8497d254db3ed8fd113c375187988da8e7530f2a6a3805486171e3b0e42a",
-          "title": "News Government prepares for extended El Niño impact $20 million initially allocated for the El Niño response will not be enough to address the prolonged drought, with the Government warning that further funding will be needed as farmers lose crops, livestock and access to water. December 13, 2026 6:16 pm",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7e85b5780e9a57c36a7203da8a2579505257e8c42fe361b7967621d9eef8d4e4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261210-fiji-drought-water-distribution"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T07:36:57+00:00",
-      "first_seen_at": "2026-12-13T07:36:57+00:00"
-    },
     {
       "lead_id": "lead:cd43b103bf527b0ee68a4b63",
       "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
@@ -612,10 +571,10 @@
       "first_seen_at": "2026-12-08T05:41:16+00:00"
     },
     {
-      "lead_id": "lead:7d7055c3b601dbfd7eb12dc0",
-      "title": "Unemployment rate rises to 4.9%",
+      "lead_id": "lead:8635d247792209da77f33968",
+      "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
       "urls": [
-        "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
+        "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -623,19 +582,60 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a7d776fc0f3b9231b2a53796877c74020d27bf40ee4b306d92612f90e55ec792"
+        "ebf03c05ba9043cdaa3184190e794b9fa23d261076c69a278eac18235ff4c8d3"
       ],
       "observations": [
         {
-          "input_id": "7796634f1ce771fb6936729e06af67760b0856d21dfe2bb567a29886e3f52f4e",
-          "version": "a7d776fc0f3b9231b2a53796877c74020d27bf40ee4b306d92612f90e55ec792",
-          "title": "Unemployment rate rises to 4.9%",
+          "input_id": "a2e08582bc70ff9f6c191d810d94352100935d48489f9564c996d51cef249b80",
+          "version": "ebf03c05ba9043cdaa3184190e794b9fa23d261076c69a278eac18235ff4c8d3",
+          "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a2e08582bc70ff9f6c191d810d94352100935d48489f9564c996d51cef249b80"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-09T07:02:26+00:00",
+      "related_event_ids": [
+        "20261207-sipri-top100-arms-revenues"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T06:58:32+00:00",
+      "first_seen_at": "2026-12-08T06:58:32+00:00"
+    },
+    {
+      "lead_id": "lead:ecffd5dcbd4d75a79f57c3bb",
+      "title": "Highest quarterly wage growth since December quarter 2023",
+      "urls": [
+        "https://www.abs.gov.au/media-centre/media-releases/highest-quarterly-wage-growth-december-quarter-2023"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7779398f9ba822bdff0ff7098f1d3110b6f9e4a2fbdab41ada194be4b68eecf8"
+      ],
+      "observations": [
+        {
+          "input_id": "afad0fe0ac49deb5b7ef3bf8bbf5c76389f7093c86f63948abbe7236186122d0",
+          "version": "7779398f9ba822bdff0ff7098f1d3110b6f9e4a2fbdab41ada194be4b68eecf8",
+          "title": "Highest quarterly wage growth since December quarter 2023",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7796634f1ce771fb6936729e06af67760b0856d21dfe2bb567a29886e3f52f4e"
+        "afad0fe0ac49deb5b7ef3bf8bbf5c76389f7093c86f63948abbe7236186122d0"
       ],
       "channels": [
         "discovery"
@@ -651,10 +651,10 @@
       "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:7e155c21720b3ba3c2132466",
-      "title": "Media Alert: Mineral and Petroleum Resources Committee Takes Mine Health and Safety Bill Public Hearings to North West",
+      "lead_id": "lead:ef5ecdeebd77c6e78c5d4c21",
+      "title": "Centre for Plant Medicine Research moves to establish Ghana's first snake farm",
       "urls": [
-        "https://www.parliament.gov.za/press-releases/media-alert-mineral-and-petroleum-resources-committee-takes-mine-health-and-safety-bill-public-hearings-north-west_02_12_2026"
+        "https://www.graphic.com.gh/news/general-news/centre-for-plant-medicine-research-moves-to-establish-ghanas-first-snake-farm.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -662,19 +662,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1a856a4b831e9ef615a33068f351b9d60620b698d588e828f950e5516e417fa6"
+        "73bdd4bd1653bd76c063d223babd410e9772b2a8e3a8e97ec15a0cfbdb514695"
       ],
       "observations": [
         {
-          "input_id": "11f0916b3014742c967d537c1d72b3166f18069cae6593943ef6aa690009a929",
-          "version": "1a856a4b831e9ef615a33068f351b9d60620b698d588e828f950e5516e417fa6",
-          "title": "Media Alert: Mineral and Petroleum Resources Committee Takes Mine Health and Safety Bill Public Hearings to North West",
+          "input_id": "52f0da78d7831a28d9fd9d17cfb873e8cb99735016cdaf25466d3cfd8f71be15",
+          "version": "73bdd4bd1653bd76c063d223babd410e9772b2a8e3a8e97ec15a0cfbdb514695",
+          "title": "Centre for Plant Medicine Research moves to establish Ghana's first snake farm",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "11f0916b3014742c967d537c1d72b3166f18069cae6593943ef6aa690009a929"
+        "52f0da78d7831a28d9fd9d17cfb873e8cb99735016cdaf25466d3cfd8f71be15"
       ],
       "channels": [
         "discovery"
@@ -690,10 +690,10 @@
       "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:8031d6e63e50338e98d744e8",
-      "title": "【环球财经】巴西前10个月商务旅游收入创新高",
+      "lead_id": "lead:efed226fcf0d24a305b72555",
+      "title": "Largest fall in filled jobs in five years",
       "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261208/4506094_1.html"
+        "https://www.abs.gov.au/media-centre/media-releases/largest-fall-filled-jobs-five-years"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -701,19 +701,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d88f11f3c7beaa01d877fb8e7096b3b6ecd278d56d8cb03d05b5ca39540c0fde"
+        "ffb8ed5f5fbf3b09e7571c5e4cc91775aab00168d9e936c9fef7b2064965051b"
       ],
       "observations": [
         {
-          "input_id": "f527cd141b46cdd3bba4a63f465b3afad3cc4e8ec8920568c3f9d923c2cd7059",
-          "version": "d88f11f3c7beaa01d877fb8e7096b3b6ecd278d56d8cb03d05b5ca39540c0fde",
-          "title": "【环球财经】巴西前10个月商务旅游收入创新高",
+          "input_id": "ebe4f172c0e93facd2c27e48ca20b28aeeff64b7ef9bdace6d8baa8f16c19fd4",
+          "version": "ffb8ed5f5fbf3b09e7571c5e4cc91775aab00168d9e936c9fef7b2064965051b",
+          "title": "Largest fall in filled jobs in five years",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f527cd141b46cdd3bba4a63f465b3afad3cc4e8ec8920568c3f9d923c2cd7059"
+        "ebe4f172c0e93facd2c27e48ca20b28aeeff64b7ef9bdace6d8baa8f16c19fd4"
       ],
       "channels": [
         "discovery"
@@ -729,10 +729,10 @@
       "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:803a27a7d9ee119f9c41d872",
-      "title": "Australians buying more fruit and fewer vegetables",
+      "lead_id": "lead:f3ccf2ff4f31b44fe01ddc93",
+      "title": "AngloGold Ashanti supports Kumasi Central Prison with GH¢60,000 donation",
       "urls": [
-        "https://www.abs.gov.au/media-centre/media-releases/australians-buying-more-fruit-and-fewer-vegetables"
+        "https://www.graphic.com.gh/news/general-news/anglogold-ashanti-supports-kumasi-central-prison-with-ghc60-000-donation.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -740,19 +740,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "42b960c2d10f983ed67bb2c1e541f2ba69faceaa18907f8565a72985f28a1e61"
+        "331c1c9369a9bbcfac98c0593c5543eff23448a5842e1d9665ad89b52da51249"
       ],
       "observations": [
         {
-          "input_id": "0970eae1c73e51b7b73d9050b71ccbcae855d7948a8ac2961d8e338402ac2465",
-          "version": "42b960c2d10f983ed67bb2c1e541f2ba69faceaa18907f8565a72985f28a1e61",
-          "title": "Australians buying more fruit and fewer vegetables",
+          "input_id": "a0758081fe91922d7c174e36daecc9a71b689b0627eb7c152df5bd2e30571fb5",
+          "version": "331c1c9369a9bbcfac98c0593c5543eff23448a5842e1d9665ad89b52da51249",
+          "title": "AngloGold Ashanti supports Kumasi Central Prison with GH¢60,000 donation",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0970eae1c73e51b7b73d9050b71ccbcae855d7948a8ac2961d8e338402ac2465"
+        "a0758081fe91922d7c174e36daecc9a71b689b0627eb7c152df5bd2e30571fb5"
       ],
       "channels": [
         "discovery"
@@ -768,10 +768,10 @@
       "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:83ecdd76f8ed8e2292e143eb",
-      "title": "我国是全球纺织服装产业链最完整、供应链配套能力最强的核心生产与出口大国，长期在国际市场上占据重要地位。近年来，纺织服装业像在做一道“加减混合运算题”：纱产量从2021年的2873.71万吨降至2025年的2215.8万吨，布产量从501.95亿米下滑到306.74亿米。",
+      "lead_id": "lead:f41a2572c3083fb7f2d82253",
+      "title": "Aimeliik Legislature calls for investigation of AIMSPLA Chairman Sriderio Rengulbai for alleged misconduct in...",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1208/c1004-40847382.html"
+        "https://pina.com.fj/2023/08/14/aimeliik-legislature-calls-for-investigation-of-aimspla-chairman-sriderio-rengulbai-for-alleged-misconduct-in-office/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -779,19 +779,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "949312d5ec5b192dfc38ccf5827a7b5b33b00122a79a18b909dc1daffdfe97fb"
+        "1cc27c9bc11a18024741e0312bc94981edd88c405f35e68dfec1212dbc7f9316"
       ],
       "observations": [
         {
-          "input_id": "ec30442a5f2c2568831ba0c8ec4ec9d6d4d63d6177afb9c6536261e12114de57",
-          "version": "949312d5ec5b192dfc38ccf5827a7b5b33b00122a79a18b909dc1daffdfe97fb",
-          "title": "我国是全球纺织服装产业链最完整、供应链配套能力最强的核心生产与出口大国，长期在国际市场上占据重要地位。近年来，纺织服装业像在做一道“加减混合运算题”：纱产量从2021年的2873.71万吨降至2025年的2215.8万吨，布产量从501.95亿米下滑到306.74亿米。",
+          "input_id": "64728d4be5cb99eba4e91eb83d884670388b3ff4e812b0516e2e0f63e227f352",
+          "version": "1cc27c9bc11a18024741e0312bc94981edd88c405f35e68dfec1212dbc7f9316",
+          "title": "Aimeliik Legislature calls for investigation of AIMSPLA Chairman Sriderio Rengulbai for alleged misconduct in...",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ec30442a5f2c2568831ba0c8ec4ec9d6d4d63d6177afb9c6536261e12114de57"
+        "64728d4be5cb99eba4e91eb83d884670388b3ff4e812b0516e2e0f63e227f352"
       ],
       "channels": [
         "discovery"
@@ -807,10 +807,10 @@
       "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:842860c7480e6c091c9db9d9",
-      "title": "Fifty 50 Club donates GH¢45,000 to support three critically ill patients",
+      "lead_id": "lead:f556aa8fb6ce72473a344a9c",
+      "title": "Pacific Leaders set AI rules, push stronger digital connectivity",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/fifty-50-club-donates-ghc45-000-to-support-three-critically-ill-patients.html"
+        "https://pina.com.fj/2026/09/06/pacific-leaders-set-ai-rules-push-stronger-digital-connectivity/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -818,19 +818,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "53667dbac7aa66a1ac9553755fbda5feccf304bf6df38d3dff9edfbd1324ea3d"
+        "4e241bc97be9197275d58147858cce4e94d7c3f6ae6fdc0c83d600d347331f08"
       ],
       "observations": [
         {
-          "input_id": "85c89870dbde62a89be29d2bfad2dbb613b6651bc5926d3687969dcb53c86288",
-          "version": "53667dbac7aa66a1ac9553755fbda5feccf304bf6df38d3dff9edfbd1324ea3d",
-          "title": "Fifty 50 Club donates GH¢45,000 to support three critically ill patients",
+          "input_id": "37683e8d09c929b56db9a29aeea68d1ff9852d2256cbdabf910dff5af442ed07",
+          "version": "4e241bc97be9197275d58147858cce4e94d7c3f6ae6fdc0c83d600d347331f08",
+          "title": "Pacific Leaders set AI rules, push stronger digital connectivity",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "85c89870dbde62a89be29d2bfad2dbb613b6651bc5926d3687969dcb53c86288"
+        "37683e8d09c929b56db9a29aeea68d1ff9852d2256cbdabf910dff5af442ed07"
       ],
       "channels": [
         "discovery"
@@ -846,9 +846,8 @@
       "first_seen_at": "2026-12-08T07:34:12+00:00"
     }
   ],
-  "remaining_actionable": 8283,
+  "remaining_actionable": 8282,
   "priority_item_ids": [
-    "lead:8dca2b125a719845ab5752fe",
     "lead:cd43b103bf527b0ee68a4b63",
     "lead:d5c0d6d00f77f36a19158f50",
     "lead:3a895e1c149f946e029c86bf",
@@ -861,16 +860,17 @@
     "lead:c4f8be7dfb9bc66e5a8a8eed",
     "lead:155f2ba6005651cdf7ceb808",
     "lead:5a5f313064e986f1f0ab7097",
-    "lead:7f142b3e23abb47c1ea1ddc6"
+    "lead:7f142b3e23abb47c1ea1ddc6",
+    "lead:8635d247792209da77f33968"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:7d7055c3b601dbfd7eb12dc0",
-    "lead:7e155c21720b3ba3c2132466",
-    "lead:8031d6e63e50338e98d744e8",
-    "lead:803a27a7d9ee119f9c41d872",
-    "lead:83ecdd76f8ed8e2292e143eb",
-    "lead:842860c7480e6c091c9db9d9"
+    "lead:ecffd5dcbd4d75a79f57c3bb",
+    "lead:ef5ecdeebd77c6e78c5d4c21",
+    "lead:efed226fcf0d24a305b72555",
+    "lead:f3ccf2ff4f31b44fe01ddc93",
+    "lead:f41a2572c3083fb7f2d82253",
+    "lead:f556aa8fb6ce72473a344a9c"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124803

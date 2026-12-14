@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T22:59:41+00:00",
+  "generated_at": "2026-12-14T23:01:01+00:00",
   "counts": {
     "held": 79,
-    "pending": 10048,
+    "pending": 10047,
     "processed": 432,
     "recheck_due": 70,
     "retry_due": 116,
-    "update_candidate": 23
+    "update_candidate": 24
   },
   "items": [
     {
@@ -50,6 +50,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-14T12:28:45+00:00",
       "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:c5586403e35879ac6e578945",
+      "title": "UAE supplies Tuvalu with power generators and drinking water technology",
+      "urls": [
+        "https://pina.com.fj/2026/12/14/uae-supplies-tuvalu-with-power-generators-and-drinking-water-technology/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ce84b4f5cd710a11a2f72e7da33bb56cd18c16543b1a53ba99eb40a62f851dcb"
+      ],
+      "observations": [
+        {
+          "input_id": "2e72ad54524eedfcce74f1d6a5c2ebd806baeb1ba3f9fa0d3ede69e234e7da62",
+          "version": "ce84b4f5cd710a11a2f72e7da33bb56cd18c16543b1a53ba99eb40a62f851dcb",
+          "title": "UAE supplies Tuvalu with power generators and drinking water technology",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2e72ad54524eedfcce74f1d6a5c2ebd806baeb1ba3f9fa0d3ede69e234e7da62"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261213-uae-tuvalu-energy-water-aid"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T06:22:12+00:00",
+      "first_seen_at": "2026-12-14T06:22:12+00:00"
     },
     {
       "lead_id": "lead:a2da916e0c3bbec252deff93",
@@ -528,45 +569,6 @@
       "first_seen_at": "2026-12-13T13:14:42+00:00"
     },
     {
-      "lead_id": "lead:ea669e4ebc2058600ac9afca",
-      "title": "2 killed, 16 injured in Ukrainian drone attack on Belgorod region",
-      "urls": [
-        "https://www.aa.com.tr/en/russia-ukraine-war/2-killed-16-injured-in-ukrainian-drone-attack-on-belgorod-region/4157416"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3b85f6494a81cc83843030b4a145265c679cb1598f0a5a989e32d45f14730523"
-      ],
-      "observations": [
-        {
-          "input_id": "799a691dd468e55dbf9965a5c63f8bb1f08e0c004f8c9ae6c4276cbd60dd9ec2",
-          "version": "3b85f6494a81cc83843030b4a145265c679cb1598f0a5a989e32d45f14730523",
-          "title": "2 killed, 16 injured in Ukrainian drone attack on Belgorod region",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "799a691dd468e55dbf9965a5c63f8bb1f08e0c004f8c9ae6c4276cbd60dd9ec2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "AA别尔哥罗德具体报道打开失败，未核实当局通报。",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:42+00:00",
-      "first_seen_at": "2026-12-13T13:14:42+00:00"
-    },
-    {
       "lead_id": "lead:f041cc423512ab775855564f",
       "title": "Ashaiman Assembly outlines interventions to boost agriculture",
       "urls": [
@@ -804,6 +806,7 @@
   "remaining_actionable": 10237,
   "priority_item_ids": [
     "lead:fd6925983e134578da6df22e",
+    "lead:c5586403e35879ac6e578945",
     "lead:a2da916e0c3bbec252deff93",
     "lead:1ea81f87e837e21eb7db5865",
     "lead:8442740b984894ee18e628cf",
@@ -815,8 +818,7 @@
     "lead:8878fddd3277930e3e426c67",
     "lead:a05b1ab55ad886ce267db47d",
     "lead:420cef4fc540a73f86b5707a",
-    "lead:6e3c0b786b7e63b6b8e4466c",
-    "lead:ea669e4ebc2058600ac9afca"
+    "lead:6e3c0b786b7e63b6b8e4466c"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [

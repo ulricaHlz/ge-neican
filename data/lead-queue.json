@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T22:59:41+00:00",
+  "generated_at": "2026-12-14T23:01:01+00:00",
   "counts": {
     "held": 79,
-    "pending": 10048,
+    "pending": 10047,
     "processed": 432,
     "recheck_due": 70,
     "retry_due": 116,
-    "update_candidate": 23
+    "update_candidate": 24
   },
   "entries": [
     {
@@ -50,6 +50,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-14T12:28:45+00:00",
       "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:c5586403e35879ac6e578945",
+      "title": "UAE supplies Tuvalu with power generators and drinking water technology",
+      "urls": [
+        "https://pina.com.fj/2026/12/14/uae-supplies-tuvalu-with-power-generators-and-drinking-water-technology/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ce84b4f5cd710a11a2f72e7da33bb56cd18c16543b1a53ba99eb40a62f851dcb"
+      ],
+      "observations": [
+        {
+          "input_id": "2e72ad54524eedfcce74f1d6a5c2ebd806baeb1ba3f9fa0d3ede69e234e7da62",
+          "version": "ce84b4f5cd710a11a2f72e7da33bb56cd18c16543b1a53ba99eb40a62f851dcb",
+          "title": "UAE supplies Tuvalu with power generators and drinking water technology",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2e72ad54524eedfcce74f1d6a5c2ebd806baeb1ba3f9fa0d3ede69e234e7da62"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261213-uae-tuvalu-energy-water-aid"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T06:22:12+00:00",
+      "first_seen_at": "2026-12-14T06:22:12+00:00"
     },
     {
       "lead_id": "lead:a2da916e0c3bbec252deff93",
@@ -51082,45 +51123,6 @@
       ],
       "candidate_ids": [
         "d754a8d80e892d5cf6f41c5986935aaeac3b3e671d2b400605a058369288dbbb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T06:22:12+00:00",
-      "first_seen_at": "2026-12-14T06:22:12+00:00"
-    },
-    {
-      "lead_id": "lead:c5586403e35879ac6e578945",
-      "title": "UAE supplies Tuvalu with power generators and drinking water technology",
-      "urls": [
-        "https://pina.com.fj/2026/12/14/uae-supplies-tuvalu-with-power-generators-and-drinking-water-technology/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ce84b4f5cd710a11a2f72e7da33bb56cd18c16543b1a53ba99eb40a62f851dcb"
-      ],
-      "observations": [
-        {
-          "input_id": "2e72ad54524eedfcce74f1d6a5c2ebd806baeb1ba3f9fa0d3ede69e234e7da62",
-          "version": "ce84b4f5cd710a11a2f72e7da33bb56cd18c16543b1a53ba99eb40a62f851dcb",
-          "title": "UAE supplies Tuvalu with power generators and drinking water technology",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2e72ad54524eedfcce74f1d6a5c2ebd806baeb1ba3f9fa0d3ede69e234e7da62"
       ],
       "channels": [
         "discovery"

@@ -1,15 +1,56 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T23:02:19+00:00",
+  "generated_at": "2026-12-14T23:04:28+00:00",
   "counts": {
     "held": 79,
-    "pending": 10046,
+    "pending": 10045,
     "processed": 436,
     "recheck_due": 69,
     "retry_due": 116,
-    "update_candidate": 22
+    "update_candidate": 23
   },
   "items": [
+    {
+      "lead_id": "lead:cdc775fc0b2258aab6c585a0",
+      "title": "Egypt urges Israel to act on Lapid’s remarks on Gaza suffering, West Bank attacks",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/egypt-urges-israel-to-act-on-lapid-s-remarks-on-gaza-suffering-west-bank-attacks/4157722"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b1cc0d49182c72efe406552b21a51c2cbf65f2db77f8240f73850d4e6ee42e91"
+      ],
+      "observations": [
+        {
+          "input_id": "3752b198ff4554cb084eb9ef318419096703356feabb339357544ecef1e2823d",
+          "version": "b1cc0d49182c72efe406552b21a51c2cbf65f2db77f8240f73850d4e6ee42e91",
+          "title": "Egypt urges Israel to act on Lapid’s remarks on Gaza suffering, West Bank attacks",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "3752b198ff4554cb084eb9ef318419096703356feabb339357544ecef1e2823d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261213-israel-lapid-foreign-policy-speech"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
+    },
     {
       "lead_id": "lead:a2da916e0c3bbec252deff93",
       "title": "Indonesia military helicopter crash kills six, injures another",
@@ -522,45 +563,6 @@
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:323744d86611bb4e9d5a59fd",
-      "title": "Kherson CHP Plant Will Not Operate This Winter After Russian Attack, Says Prokudin",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/11/53999_kherson_chp_plant_operate_winter.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ded29d6e75526a3af75297ef6875205ff5019dfa95f7c8e0aeaa597940a3c373"
-      ],
-      "observations": [
-        {
-          "input_id": "6ffb10553e265d60f7388c84e284d56a55c0b73905ddffc143b5ad398e99f573",
-          "version": "ded29d6e75526a3af75297ef6875205ff5019dfa95f7c8e0aeaa597940a3c373",
-          "title": "Kherson CHP Plant Will Not Operate This Winter After Russian Attack, Says Prokudin",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6ffb10553e265d60f7388c84e284d56a55c0b73905ddffc143b5ad398e99f573"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua正文已核读，地方政府称热电厂今冬不能恢复；替代来源报道亦引用同一地方官员，来源未登记且与现有乌能源设施事件可能重合，需确认原event_id及登记来源。",
-      "retry_at": "2026-12-14T20:55:31.088000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
       "lead_id": "lead:3ce212e40be1b9c1e2ab7c9f",
       "title": "Africa records weakest air cargo performance in October as jet fuel hits 13-year high",
       "urls": [
@@ -797,6 +799,7 @@
   ],
   "remaining_actionable": 10233,
   "priority_item_ids": [
+    "lead:cdc775fc0b2258aab6c585a0",
     "lead:a2da916e0c3bbec252deff93",
     "lead:8442740b984894ee18e628cf",
     "lead:3518b058457c91b1c3f2b1a4",
@@ -809,8 +812,7 @@
     "lead:6e3c0b786b7e63b6b8e4466c",
     "lead:ea669e4ebc2058600ac9afca",
     "lead:aed1202af71e2817aca6a30d",
-    "lead:1e612fbf1b0fd6646dd5c35a",
-    "lead:323744d86611bb4e9d5a59fd"
+    "lead:1e612fbf1b0fd6646dd5c35a"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [

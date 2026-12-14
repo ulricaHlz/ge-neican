@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T20:55:18+00:00",
+  "generated_at": "2026-12-14T20:58:41+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 90,
-      "pending": 10063,
-      "processed": 425,
-      "recheck_due": 67,
-      "retry_due": 100,
+      "held": 93,
+      "pending": 10057,
+      "processed": 426,
+      "recheck_due": 68,
+      "retry_due": 101,
       "update_candidate": 23
     },
-    "generated_at": "2026-12-14T20:55:18+00:00",
+    "generated_at": "2026-12-14T20:58:41+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 191,
-      "due": 164,
+      "open": 195,
+      "due": 171,
       "closed": 137
     },
     "due_items": [
@@ -184,28 +184,6 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
-        "lead_id": "lead:01a9863c276336004b8dccff",
-        "title": "Germany Grants UNICEF New €50m Winter Aid Package for Ukraine",
-        "reason": "实际读UNICEF 12月7日公告：5000万欧元新资金；待核查官方来源准入及原事件是否已覆盖，不把9日转载作为新日期。",
-        "last_reviewed_at": "2026-12-11T12:56:52.095Z",
-        "retry_at": "2026-12-11T16:50:00+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.unicef.org/ukraine/en/press-releases/germany-boosts-winter-support-help-over-32-million-people-ukraine-maintain-access"
-          }
-        ],
-        "lead_versions": [
-          "c8735975f1f0a9c0d1a3cee8703b90af8c1332eabefeeeeb52f68a0dc512dd26"
-        ],
-        "candidate_ids": [
-          "lead:01a9863c276336004b8dccff",
-          "69bd2d2b07ee5054a90a2128493bb47ee413761acee4a1022581a7741d95bb66"
-        ],
-        "audit_file": "data/editorial-runs/20261211-2050-evening-rotation-125652095.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
         "lead_id": "lead:021ad2f9e0b36e93f5f9ec8d",
         "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
         "reason": "已读The National和EPIC对12月9日监管禁售声明报道；原Dawn未取得正文，替代媒体未在已读登记列表。",
@@ -292,95 +270,92 @@
         ],
         "audit_file": "data/editorial-runs/20261212-0050-second-164828354.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:bbb4ed3c8bb82d62a1b92620",
+        "title": "Congo-Kinshasa: WHO Urges Six-Month Truce in DR Congo to Protect Ebola Health Workers",
+        "reason": "AllAfrica具体链接不可访问；另核读ABC News原档同一六个月停火倡议，原事件已收录；仍未核对RFI转载是否有新数据。",
+        "last_reviewed_at": "2026-12-11T16:48:28.354Z",
+        "retry_at": "2026-12-11T20:48:28+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://allafrica.com/stories/202612110032.html"
+          }
+        ],
+        "lead_versions": [
+          "0daa64441e488cd04c6039d4ddcd49c05ddda392c984879fe0371eb796f41bfa"
+        ],
+        "candidate_ids": [
+          "lead:bbb4ed3c8bb82d62a1b92620",
+          "60639e33f40e6a81be4d14410b5fee039b7e8be27db505d996a90b58e7ec5883"
+        ],
+        "audit_file": "data/editorial-runs/20261212-0050-second-164828354.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 152
+    "remaining_due": 159
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-0450-regional-205456289.json",
-    "reviewed_at": "2026-12-14T20:54:56.289Z",
+    "audit_file": "data/editorial-runs/20261215-0450-diplomacy-repair-205820196.json",
+    "reviewed_at": "2026-12-14T20:58:20.196Z",
     "stored_event_ids": [
-      "20261211-fiji-economic-growth-forecast-revision",
-      "20261213-peru-dengue-health-emergency",
-      "20261214-morocco-israel-envoy-appointment",
-      "20261214-senegal-2027-budget-decree"
+      "20261212-trump-putin-g20-attendance",
+      "20261213-un-fletcher-gaza-aid-opening",
+      "20261214-eu-kallas-israel-visit-priorities"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:0117e5a2fea559368fbc3b6b",
-        "reason": "半岛电视台视频具体URL不可访问，未读到事件正文。"
+        "lead_id": "lead:9de6d12e34008ff237997c62",
+        "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。"
       },
       {
-        "lead_id": "lead:3c0b69b2f71a31fb2dea00ec",
-        "reason": "Ynet具体URL不可访问，无法确认是评论还是新增外交行动。"
+        "lead_id": "lead:c6e0dd7f469d94a94f6f6307",
+        "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。"
       },
       {
-        "lead_id": "lead:c274b2d7841b8e9696aee250",
-        "reason": "半岛电视台原文直接打开两次失败；标题涉及已收录的20261214-eu-iran-cyber-sanctions，但尚未能核对是否含新增事实。"
+        "lead_id": "lead:701c7c443e04b8700b7adf05",
+        "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。"
       },
       {
-        "lead_id": "lead:0c184872e7f9761a054e6a07",
-        "reason": "France24原文不可访问，疑似同一欧盟制裁事件20261214-eu-iran-cyber-sanctions，不能按标题直接销账。"
+        "lead_id": "lead:6d38c38464b523537085f79b",
+        "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。"
       },
       {
-        "lead_id": "lead:22fcab24dbba52f1fb7acdc2",
-        "reason": "AllAfrica具体链接无法打开；已有20261214-sudan-khartoum-drone-ethiopia-claim，尚不能核对本篇是否有新增内容。"
-      },
-      {
-        "lead_id": "lead:23263de6c1b512a310d89d63",
-        "reason": "英国政府演讲链接末尾截断，直接访问失败，需完整具体原文。"
-      },
-      {
-        "lead_id": "lead:28303e1bcc50d905917c0cdf",
-        "reason": "德国之声具体URL无法访问；需核实措施适用范围与正式状态。"
-      },
-      {
-        "lead_id": "lead:8a878d3a6b40d632db37f418",
-        "reason": "LB.ua具体URL不可访问，原事件20261214-eu-russia-22nd-sanctions-package-agreement只确认拟议范围，不能确认施罗德列名。"
-      },
-      {
-        "lead_id": "lead:d0ee9b6de7318dc7ed0ab287",
-        "reason": "RNZ具体URL不可访问，未取得事故原文。"
-      },
-      {
-        "lead_id": "lead:d2339f3558678f3b08d5c325",
-        "reason": "实际核读AllAfrica转载RFI的12月6日文章，涉及外劳增长和劳工权利；目前转载站及原始RFI未列入登记来源，需溯源官方劳工数据。"
-      },
-      {
-        "lead_id": "lead:d26f59b2b44d264821a031ee",
-        "reason": "Samoa Observer具体链接不可访问。"
+        "lead_id": "lead:01a9863c276336004b8dccff",
+        "reason": "再次打开UNICEF具体冬季援助公告并检索登记媒体，未找到可独立使用的登记来源；暂不绕过来源准入规则。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-15",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 2,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
-      },
-      "欧洲": {
         "new_publications": 3,
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 2,
         "target_gap": 7
+      },
+      "欧洲": {
+        "new_publications": 4,
+        "recent_new_events": 4,
+        "older_backfills": 0,
+        "earlier_event_dates": 4,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "美洲": {
         "new_publications": 1,
@@ -447,11 +422,13 @@
     "胡塞沙特战区": {
       "event_ids": [
         "20261213-saudi-riyadh-drone-interception-claim",
+        "20261213-un-fletcher-gaza-aid-opening",
+        "20261214-eu-kallas-israel-visit-priorities",
         "20261214-yemen-hodeida-hospital-strike-claim"
       ],
-      "distinct_events": 2,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 1
     }
   },
   "audio": {

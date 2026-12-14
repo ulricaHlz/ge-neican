@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T20:55:18+00:00",
+  "generated_at": "2026-12-14T20:58:41+00:00",
   "counts": {
-    "open": 191,
-    "due": 164,
+    "open": 195,
+    "due": 171,
     "closed": 137
   },
   "due_items": [
@@ -167,28 +167,6 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
-      "lead_id": "lead:01a9863c276336004b8dccff",
-      "title": "Germany Grants UNICEF New €50m Winter Aid Package for Ukraine",
-      "reason": "实际读UNICEF 12月7日公告：5000万欧元新资金；待核查官方来源准入及原事件是否已覆盖，不把9日转载作为新日期。",
-      "last_reviewed_at": "2026-12-11T12:56:52.095Z",
-      "retry_at": "2026-12-11T16:50:00+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.unicef.org/ukraine/en/press-releases/germany-boosts-winter-support-help-over-32-million-people-ukraine-maintain-access"
-        }
-      ],
-      "lead_versions": [
-        "c8735975f1f0a9c0d1a3cee8703b90af8c1332eabefeeeeb52f68a0dc512dd26"
-      ],
-      "candidate_ids": [
-        "lead:01a9863c276336004b8dccff",
-        "69bd2d2b07ee5054a90a2128493bb47ee413761acee4a1022581a7741d95bb66"
-      ],
-      "audit_file": "data/editorial-runs/20261211-2050-evening-rotation-125652095.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
       "lead_id": "lead:021ad2f9e0b36e93f5f9ec8d",
       "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
       "reason": "已读The National和EPIC对12月9日监管禁售声明报道；原Dawn未取得正文，替代媒体未在已读登记列表。",
@@ -275,9 +253,31 @@
       ],
       "audit_file": "data/editorial-runs/20261212-0050-second-164828354.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:bbb4ed3c8bb82d62a1b92620",
+      "title": "Congo-Kinshasa: WHO Urges Six-Month Truce in DR Congo to Protect Ebola Health Workers",
+      "reason": "AllAfrica具体链接不可访问；另核读ABC News原档同一六个月停火倡议，原事件已收录；仍未核对RFI转载是否有新数据。",
+      "last_reviewed_at": "2026-12-11T16:48:28.354Z",
+      "retry_at": "2026-12-11T20:48:28+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://allafrica.com/stories/202612110032.html"
+        }
+      ],
+      "lead_versions": [
+        "0daa64441e488cd04c6039d4ddcd49c05ddda392c984879fe0371eb796f41bfa"
+      ],
+      "candidate_ids": [
+        "lead:bbb4ed3c8bb82d62a1b92620",
+        "60639e33f40e6a81be4d14410b5fee039b7e8be27db505d996a90b58e7ec5883"
+      ],
+      "audit_file": "data/editorial-runs/20261212-0050-second-164828354.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 152,
+  "remaining_due": 159,
   "model_calls": 0,
   "notice": "Work status only. No source read, factual approval or deployment verification is implied.",
   "daily_coverage": {
@@ -285,28 +285,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 2,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
-      },
-      "欧洲": {
         "new_publications": 3,
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 2,
         "target_gap": 7
+      },
+      "欧洲": {
+        "new_publications": 4,
+        "recent_new_events": 4,
+        "older_backfills": 0,
+        "earlier_event_dates": 4,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "美洲": {
         "new_publications": 1,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T12:54:04+00:00",
+  "generated_at": "2026-12-14T15:36:00+00:00",
   "counts": {
     "held": 88,
     "pending": 9588,
-    "processed": 417,
-    "recheck_due": 62,
+    "processed": 416,
+    "recheck_due": 63,
     "retry_due": 84,
     "update_candidate": 24
   },
@@ -1544,6 +1544,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T09:13:28+00:00",
       "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:e9bb552e6873f02e61897cab",
+      "title": "Australia sues China-linked rare earths investors on national security grounds",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1739a6e304df0f1818dc2ed60a7a0e2b6269e7aa6cbf27b970ae8aeca421761a"
+      ],
+      "observations": [
+        {
+          "input_id": "d1c9868541cdd69d5bc98801f1ad0abd0815910a2f57a800786f211755e5b388",
+          "version": "1739a6e304df0f1818dc2ed60a7a0e2b6269e7aa6cbf27b970ae8aeca421761a",
+          "title": "Australia sues China-linked rare earths investors on national security grounds",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d1c9868541cdd69d5bc98801f1ad0abd0815910a2f57a800786f211755e5b388"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-14T12:56:35.122000+00:00",
+      "related_event_ids": [
+        "20261208-australia-northern-minerals-investor-lawsuit"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
       "lead_id": "lead:041039d2bf6408e5c15a2b3b",
@@ -393395,47 +393436,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T09:13:28+00:00",
       "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:e9bb552e6873f02e61897cab",
-      "title": "Australia sues China-linked rare earths investors on national security grounds",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1739a6e304df0f1818dc2ed60a7a0e2b6269e7aa6cbf27b970ae8aeca421761a"
-      ],
-      "observations": [
-        {
-          "input_id": "d1c9868541cdd69d5bc98801f1ad0abd0815910a2f57a800786f211755e5b388",
-          "version": "1739a6e304df0f1818dc2ed60a7a0e2b6269e7aa6cbf27b970ae8aeca421761a",
-          "title": "Australia sues China-linked rare earths investors on national security grounds",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "d1c9868541cdd69d5bc98801f1ad0abd0815910a2f57a800786f211755e5b388"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-14T12:56:35.122000+00:00",
-      "related_event_ids": [
-        "20261208-australia-northern-minerals-investor-lawsuit"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
       "lead_id": "lead:d8f968e0a41c0c126ed9fcbd",

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T04:46:41+00:00",
+  "generated_at": "2026-12-14T04:48:12+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 99,
-      "pending": 9011,
-      "processed": 389,
-      "recheck_due": 58,
-      "retry_due": 63,
-      "update_candidate": 22
+      "held": 105,
+      "pending": 9004,
+      "processed": 394,
+      "recheck_due": 59,
+      "retry_due": 57,
+      "update_candidate": 23
     },
-    "generated_at": "2026-12-14T04:46:41+00:00",
+    "generated_at": "2026-12-14T04:48:12+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 163,
-      "due": 125,
-      "closed": 132
+      "due": 119,
+      "closed": 134
     },
     "due_items": [
       {
@@ -295,40 +295,43 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 113
+    "remaining_due": 107
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-1250-increment-a-044624020.json",
-    "reviewed_at": "2026-12-14T04:46:24.020Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261214-1250-increment-b-044743789.json",
+    "reviewed_at": "2026-12-14T04:47:43.789Z",
+    "stored_event_ids": [
+      "20261210-fiji-drought-water-distribution",
+      "20261212-serbia-defense-factory-explosion"
+    ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:0fdaa48d6dd090053cdd6e85",
-        "reason": "具体原文直开返回不可访问，未读到正文；须换源确认事件时间、地点与说法归属。"
+        "lead_id": "lead:24df288de1f7539258d96580",
+        "reason": "PBS具体原文不可访问；无法判断是否有原事件未覆盖的实质性进展。"
       },
       {
-        "lead_id": "lead:49b43527b7ef99d6496580d4",
-        "reason": "具体原文直开不可访问；尚不能核对是否为新行动而非12月11日已有公共交通事件后续。"
+        "lead_id": "lead:8b93d82403443273d7648465",
+        "reason": "实际核读安纳多卢12月12日报道，汇总包含已收录的医院新生儿事件及前次受伤者死亡；暂不能分离其余病例和已发记录的重叠范围，避免把总数作为新增。"
       },
       {
-        "lead_id": "lead:a7b58680d3adf37fb149658e",
-        "reason": "联合国具体feed URL不可访问，尚无法与已发海地撤离事件比较实际增量。"
+        "lead_id": "lead:916cfe0fb3cc4d3732377065",
+        "reason": "Daily Star具体原文不可访问，未获正文，不能核对该地方案件的公共影响。"
       },
       {
-        "lead_id": "lead:b7a46eca46e2ca0c723a06a1",
-        "reason": "Punch具体URL不可访问，尚无法核对是否增加独立调查要求等新事实。"
+        "lead_id": "lead:e1c66414426139d4d5f45a35",
+        "reason": "CBC具体URL不可访问，未核实宗教场所重开事实，既有安保记录不证明本项。"
       },
       {
-        "lead_id": "lead:ba10c257ff9e3c05fd2dbf75",
-        "reason": "实际读到安纳多卢12月14日报道，所述动机来自转引卫报及未独立认证文件；尚未核读卫报具体原文或警方对动机的调查结论，不传播行凶者材料，保留既有事件。"
+        "lead_id": "lead:0bb079182001405f7000f59a",
+        "reason": "Kenya News Agency具体URL不可访问，未核读正文或判断地方职务变化的意义。"
       },
       {
-        "lead_id": "lead:f84626c45d47e7867c6a7902",
-        "reason": "实际核读LB.ua 12月13日报道及地方军事行政主管归属，当前政策未登记LB.ua域名；须换已登记来源，且军事说法未经独立核实。"
+        "lead_id": "lead:0e0ebcd6f388a737122cf752",
+        "reason": "Daily Star具体原文不可访问，未能核对政党领导人讲话实际政策内容。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-14",
@@ -351,7 +354,7 @@
         "recent_new_events": 4,
         "older_backfills": 0,
         "earlier_event_dates": 4,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

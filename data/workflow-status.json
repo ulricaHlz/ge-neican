@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T22:58:32+00:00",
+  "generated_at": "2026-12-14T22:59:41+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 71,
-      "pending": 10053,
-      "processed": 426,
-      "recheck_due": 71,
-      "retry_due": 124,
+      "held": 79,
+      "pending": 10048,
+      "processed": 432,
+      "recheck_due": 70,
+      "retry_due": 116,
       "update_candidate": 23
     },
-    "generated_at": "2026-12-14T22:58:32+00:00",
+    "generated_at": "2026-12-14T22:59:41+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 198,
-      "due": 171,
-      "closed": 137
+      "open": 196,
+      "due": 163,
+      "closed": 142
     },
     "due_items": [
       {
@@ -294,39 +294,62 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 159
+    "remaining_due": 151
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-0650-morning-regions-225805277.json",
-    "reviewed_at": "2026-12-14T22:58:05.277Z",
+    "audit_file": "data/editorial-runs/20261215-0650-morning-review-225908950.json",
+    "reviewed_at": "2026-12-14T22:59:08.950Z",
     "stored_event_ids": [
-      "20261208-us-russia-prisoner-exchange-talks",
-      "20261209-fiji-parliament-dissolution-date",
-      "20261214-mexico-eu-trade-agreement-talks",
-      "20261214-urupabol-tarija-declaration"
+      "20261207-dprk-naval-crowdfunding-report",
+      "20261213-colombia-armed-group-membership-estimate",
+      "20261214-nigeria-us-minerals-investment-g20"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "20261213-colombia-armed-group-membership-estimate",
-        "reason": "Publication gate: editorial-f12365cdcd8328d5d5a94eb6.json: display level does not match scores"
+        "lead_id": "lead:8caba546cd8a004d0eba0ba8",
+        "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。"
       },
       {
-        "lead_id": "20261214-nigeria-us-minerals-investment-g20",
-        "reason": "Publication gate: editorial-54a87d91167342db46935c6b.json: display level does not match scores"
+        "lead_id": "lead:eccf13362e629f3a7946f31f",
+        "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。"
+      },
+      {
+        "lead_id": "lead:001cd890c3af2a280bcd501a",
+        "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。"
+      },
+      {
+        "lead_id": "lead:07117dddbddb37a93e8f4b3c",
+        "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。"
+      },
+      {
+        "lead_id": "lead:33fd9d9734a730e72db535c8",
+        "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。"
+      },
+      {
+        "lead_id": "lead:976186d57b8228e7e5d9007b",
+        "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。"
+      },
+      {
+        "lead_id": "lead:f7bada6e0713783a646759f2",
+        "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。"
+      },
+      {
+        "lead_id": "lead:112d1ebb8926cf4b8e2cfcbd",
+        "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。"
       }
     ],
-    "rejected_count": 0
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-15",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 5,
+        "new_publications": 6,
         "recent_new_events": 5,
-        "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "older_backfills": 1,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -347,28 +370,28 @@
         "target_gap": 6
       },
       "美洲": {
+        "new_publications": 4,
+        "recent_new_events": 4,
+        "older_backfills": 0,
+        "earlier_event_dates": 4,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 1,
+        "target_gap": 6
+      },
+      "非洲": {
         "new_publications": 3,
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 1,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 2,
         "target_gap": 7
-      },
-      "非洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
       },
       "大洋洲": {
         "new_publications": 1,

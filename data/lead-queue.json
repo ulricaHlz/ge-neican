@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T23:30:34+00:00",
+  "generated_at": "2026-12-14T00:55:14+00:00",
   "counts": {
-    "held": 92,
-    "pending": 8681,
-    "processed": 380,
-    "recheck_due": 60,
-    "retry_due": 61,
-    "update_candidate": 23
+    "held": 85,
+    "pending": 8675,
+    "processed": 384,
+    "recheck_due": 59,
+    "retry_due": 72,
+    "update_candidate": 22
   },
   "entries": [
     {
-      "lead_id": "lead:bf249418c4627d727b13086e",
-      "title": "Fiji exports 'Earth's finest water' as almost 100 communities run dry",
+      "lead_id": "lead:24df288de1f7539258d96580",
+      "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062"
+        "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,34 +22,307 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8a5856b70275ece0c1c9c1c9e32cbe1ca0fe3457b365bf67a42e8621f42af23b"
+        "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054"
       ],
       "observations": [
         {
-          "input_id": "144f63cff72e54e07b7658f58e54746d39ab41e05eb535a00e01b15c31f31f66",
-          "version": "8a5856b70275ece0c1c9c1c9e32cbe1ca0fe3457b365bf67a42e8621f42af23b",
-          "title": "Fiji exports 'Earth's finest water' as almost 100 communities run dry",
+          "input_id": "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1",
+          "version": "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054",
+          "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "144f63cff72e54e07b7658f58e54746d39ab41e05eb535a00e01b15c31f31f66"
+        "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
+      "retry_at": "2026-12-14T00:54:01.633000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:8b93d82403443273d7648465",
+      "title": "9 more Palestinians fall prey to Israel's ongoing Gaza ceasefire violations",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/9-more-palestinians-fall-prey-to-israels-ongoing-gaza-ceasefire-violations/4156499"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e6bff466562eb22774ea2cd4de9b89f716e07637bf47dd97554e6d9590de8594"
+      ],
+      "observations": [
+        {
+          "input_id": "2fb277e36f3e4d25f3bc0789d9cb0743a92841e75469cd7d7470a69c6a53788e",
+          "version": "e6bff466562eb22774ea2cd4de9b89f716e07637bf47dd97554e6d9590de8594",
+          "title": "9 more Palestinians fall prey to Israel's ongoing Gaza ceasefire violations",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2fb277e36f3e4d25f3bc0789d9cb0743a92841e75469cd7d7470a69c6a53788e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已读AA 12月12日汇总，涉及多个不同事件及此前伤者死亡，与已发布新生儿救治事件重合，不能将累计数当作单次独立事件；需按各事件去重并厘清新变化。",
+      "retry_at": "2026-12-14T00:54:59.822000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:916cfe0fb3cc4d3732377065",
+      "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/si-injured-al-attack-barguna-pistol-snatched-4359296"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417"
+      ],
+      "observations": [
+        {
+          "input_id": "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5",
+          "version": "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417",
+          "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
+      "retry_at": "2026-12-14T00:54:01.633000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:9febcd52fbe684e81bb3e64a",
+      "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
+      "urls": [
+        "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e8830437a154ba784da3e0d24d8d50f95a3285bee16b0b4e5b5aaf3134c3e3e5"
+      ],
+      "observations": [
+        {
+          "input_id": "eb43e6b0b60789461276136b4e9b58e68dbfa076d87eed5df32252ae8fd02067",
+          "version": "e8830437a154ba784da3e0d24d8d50f95a3285bee16b0b4e5b5aaf3134c3e3e5",
+          "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "eb43e6b0b60789461276136b4e9b58e68dbfa076d87eed5df32252ae8fd02067"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
+      "retry_at": "2026-12-14T00:54:01.633000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:b09fc53b5111f86d3d35b8a6",
+      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+      "urls": [
+        "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "307dacda4c75867872d246a4a167457da6eabfe0990d8eff79463dfa0ac07e03"
+      ],
+      "observations": [
+        {
+          "input_id": "3d27f42dc36ec1b033690c2a8d651185acd6aba894b9e0565450a3491e743784",
+          "version": "307dacda4c75867872d246a4a167457da6eabfe0990d8eff79463dfa0ac07e03",
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3d27f42dc36ec1b033690c2a8d651185acd6aba894b9e0565450a3491e743784"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
+      "retry_at": "2026-12-14T00:54:01.633000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:ddc16e3b8b22d80b525fd917",
+      "title": "Milwaukee Islamic center president calls mosque attack an ‘act of terror and hate’",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/milwaukee-islamic-center-president-calls-mosque-attack-an-act-of-terror-and-hate-/4157149"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9a35998e6a5f82759ee01e52bc267c72ea7847ee1e13ec31e5e2ce80b91a3334"
+      ],
+      "observations": [
+        {
+          "input_id": "c1e5e4126b7c71aee5c0ff0dc277f53c7122b898b99ec6fd9121d13e5b42c3e2",
+          "version": "9a35998e6a5f82759ee01e52bc267c72ea7847ee1e13ec31e5e2ce80b91a3334",
+          "title": "Milwaukee Islamic center president calls mosque attack an ‘act of terror and hate’",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c1e5e4126b7c71aee5c0ff0dc277f53c7122b898b99ec6fd9121d13e5b42c3e2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
+      "retry_at": "2026-12-14T00:54:01.633000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:e1c66414426139d4d5f45a35",
+      "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
+      "urls": [
+        "https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a"
+      ],
+      "observations": [
+        {
+          "input_id": "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb",
+          "version": "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a",
+          "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
+      "retry_at": "2026-12-14T00:54:01.633000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:2a86573bf4fd5515fe8ebb2f",
+      "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india/4157030"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a76632b6276a686ee35fc7ae8ae9c1245df0f1326ea7d0d7a318144213065dd8"
+      ],
+      "observations": [
+        {
+          "input_id": "84b8efdf40d9b3523ffe9f0f4245ec5d4bbd86c27f86c50644322aee74dc33f9",
+          "version": "a76632b6276a686ee35fc7ae8ae9c1245df0f1326ea7d0d7a318144213065dd8",
+          "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "84b8efdf40d9b3523ffe9f0f4245ec5d4bbd86c27f86c50644322aee74dc33f9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
+      "retry_at": "2026-12-14T00:54:01.633000+00:00",
       "related_event_ids": [
-        "20261210-fiji-drought-water-distribution"
+        "20261211-hormuz-tanker-late-report"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-12T18:05:26+00:00",
-      "first_seen_at": "2026-12-12T18:05:26+00:00"
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
       "lead_id": "lead:b17693a2ff192bf53f281d3e",
@@ -123,47 +396,6 @@
       "reason": "LB.ua原文访问失败，未取得可核读的替代全文。",
       "retry_at": "2026-12-13T22:55:46.507000+00:00",
       "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:b8f0bf1c1f8277b7729ab5d9",
-      "title": "'Personal data not compromised' in Tasmanian government cyber attack",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "22e75b14a1bd4995c6d444e32a58afbb5810ec5bc198acaec2a6d89aac5f734c"
-      ],
-      "observations": [
-        {
-          "input_id": "59519b568f58c76699498cb12122c70d5bf39409edbc2d8bc35fbc6b170c2c63",
-          "version": "22e75b14a1bd4995c6d444e32a58afbb5810ec5bc198acaec2a6d89aac5f734c",
-          "title": "'Personal data not compromised' in Tasmanian government cyber attack",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "59519b568f58c76699498cb12122c70d5bf39409edbc2d8bc35fbc6b170c2c63"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-13T22:50:18.037000+00:00",
-      "related_event_ids": [
-        "20261212-australia-tasmania-government-cyber-incident"
-      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -325,6 +557,84 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:11a3b2a67d8d9c57e74b16a1",
+      "title": "Shettima visits Plateau Friday to console attack victims",
+      "urls": [
+        "https://punchng.com/shettima-visits-plateau-friday-to-console-attack-victims/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "616a27612744dfe736349a9ab4e60d9d0b046f29f6d519c57fe3c00900860423"
+      ],
+      "observations": [
+        {
+          "input_id": "cec788d714f0bd8e300812ff799bd8a3a6379e41d7a9739c673ba7d896978bed",
+          "version": "616a27612744dfe736349a9ab4e60d9d0b046f29f6d519c57fe3c00900860423",
+          "title": "Shettima visits Plateau Friday to console attack victims",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "cec788d714f0bd8e300812ff799bd8a3a6379e41d7a9739c673ba7d896978bed"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已读Punch 12月10日及政府12月10日预告，均只证实拟访问；未确认访问结果。",
+      "retry_at": "2026-12-14T00:54:59.822000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:1d4556ee37520729e2a2d814",
+      "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
+      "urls": [
+        "https://www.thedailystar.net/news/news/bgb-gives-tk-15-lakh-each-families-3-personnel-killed-knf-attack-4358141"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54"
+      ],
+      "observations": [
+        {
+          "input_id": "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147",
+          "version": "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54",
+          "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮具体Daily Star链接不可访问，尚不能核定赔偿安排及与既有事件关系。",
+      "retry_at": "2026-12-14T00:54:59.822000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
       "lead_id": "lead:6ba23528667c3335cd5864c0",
@@ -13166,240 +13476,6 @@
       ],
       "candidate_ids": [
         "075d5b18ae9ad4efbb13cef39be8445a52ca6a7aaedbe1c2f237c057a867b5d2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
-      "lead_id": "lead:7ecf730b671964f248137f2d",
-      "title": "13 die in Abia road crash",
-      "urls": [
-        "https://punchng.com/13-die-in-abia-road-crash-as-frsc-warns-against-speeding/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "28ae3544d7c6bda7a18874bb3460d690d2e0eace084e8db1669e22f5c4ed47bf"
-      ],
-      "observations": [
-        {
-          "input_id": "ce1d0ceaa492be8b0a3891e8e520d12b2af8555e62370132b77db0c6467e3bcb",
-          "version": "28ae3544d7c6bda7a18874bb3460d690d2e0eace084e8db1669e22f5c4ed47bf",
-          "title": "13 die in Abia road crash",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ce1d0ceaa492be8b0a3891e8e520d12b2af8555e62370132b77db0c6467e3bcb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
-      "lead_id": "lead:7f5cffff99ef5f62f125c77b",
-      "title": "'The money is still sitting in your fund': Mahama expresses disappointment over undisbursed film fund",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/the-money-is-still-sitting-in-your-fund-mahama-expresses-disappointment-over-undisbursed-film-fund.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "340991383313c811fad41ba135e6d8117d53e6d179c108eb0f0c10a1836c19e4"
-      ],
-      "observations": [
-        {
-          "input_id": "0e05ef7ac9ce1caff8360d5c540ce15ed4b5c7444d7093bc52dfa56c1fa78b13",
-          "version": "340991383313c811fad41ba135e6d8117d53e6d179c108eb0f0c10a1836c19e4",
-          "title": "'The money is still sitting in your fund': Mahama expresses disappointment over undisbursed film fund",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "0e05ef7ac9ce1caff8360d5c540ce15ed4b5c7444d7093bc52dfa56c1fa78b13"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
-      "lead_id": "lead:80800d37dbadb8f93a01fb43",
-      "title": "RDC : l’allocation stratégique des ressources recommandée pour améliorer la performance des assurances",
-      "urls": [
-        "https://acp.cd/nation/rdc-lallocation-strategique-des-ressources-recommandee-pour-ameliorer-la-performance-des-assurances/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c6941eaef7ad81d25f43cca071b4d8dd4e7fe79d3aac59e05039d04484068e07"
-      ],
-      "observations": [
-        {
-          "input_id": "b06a57e1d0caccc02fa1e504064a2b34c7d8d0f505485ed246818c79b772953f",
-          "version": "c6941eaef7ad81d25f43cca071b4d8dd4e7fe79d3aac59e05039d04484068e07",
-          "title": "RDC : l’allocation stratégique des ressources recommandée pour améliorer la performance des assurances",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b06a57e1d0caccc02fa1e504064a2b34c7d8d0f505485ed246818c79b772953f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
-      "lead_id": "lead:8225200e2ff911585e266f40",
-      "title": "Govt withdraws suspension of former Gazipur police commissioner Nazmul Karim",
-      "urls": [
-        "https://www.thedailystar.net/news/governance/news/govt-withdraws-suspension-former-gazipur-police-commissioner-nazmul-karim-4359861"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a9bfcb1fff7d3b75bdddb54a6220e0a8ed0eae622abf398c370a6046b7e582d4"
-      ],
-      "observations": [
-        {
-          "input_id": "7dd24be28aa9e612282a20915994ec931eaec7255bf7075d57127a6ae999f09a",
-          "version": "a9bfcb1fff7d3b75bdddb54a6220e0a8ed0eae622abf398c370a6046b7e582d4",
-          "title": "Govt withdraws suspension of former Gazipur police commissioner Nazmul Karim",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7dd24be28aa9e612282a20915994ec931eaec7255bf7075d57127a6ae999f09a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
-      "lead_id": "lead:842410501d2a75e25da3f8ae",
-      "title": "Kisumu CC hails government empowerment programs as game changer in tackling crime",
-      "urls": [
-        "https://www.kenyanews.go.ke/kisumu-cc-hails-government-empowerment-programs-as-game-changer-in-tackling-crime/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ce1f37de54e2b6105ff65401790bfa42b9b05852865d1bafc1367defdbfee924"
-      ],
-      "observations": [
-        {
-          "input_id": "1cdedd6c73b3306fe263a73fe66cddb2a17f216e2aa7ebb739b429e61c22432d",
-          "version": "ce1f37de54e2b6105ff65401790bfa42b9b05852865d1bafc1367defdbfee924",
-          "title": "Kisumu CC hails government empowerment programs as game changer in tackling crime",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1cdedd6c73b3306fe263a73fe66cddb2a17f216e2aa7ebb739b429e61c22432d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
-      "lead_id": "lead:8485d68eedfcfed3ef650878",
-      "title": "Debitul scăzut al Dunării reduce producția hidro la Porțile de Fier",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/debitul-scazut-al-dunarii-reduce-productia-hidro-la-portile-de-fier-id239019.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7b961141dcd0fa0ae244a1395c0dd3face1a9f68ab851031423bb2666388dce5"
-      ],
-      "observations": [
-        {
-          "input_id": "f275e6535d6238a73a2f5abbf8527b04daf1f79315c4964ec73b42e9e474cd9a",
-          "version": "7b961141dcd0fa0ae244a1395c0dd3face1a9f68ab851031423bb2666388dce5",
-          "title": "Debitul scăzut al Dunării reduce producția hidro la Porțile de Fier",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f275e6535d6238a73a2f5abbf8527b04daf1f79315c4964ec73b42e9e474cd9a"
       ],
       "channels": [
         "discovery"
@@ -189812,6 +189888,45 @@
       "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
+      "lead_id": "lead:24375f1e9bd4d46d974dc324",
+      "title": "Corruption is theft from ordinary Solomon Islanders",
+      "urls": [
+        "https://www.sibconline.com.sb/corruption-is-theft-from-ordinary-solomon-islanders/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654"
+      ],
+      "observations": [
+        {
+          "input_id": "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e",
+          "version": "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654",
+          "title": "Corruption is theft from ordinary Solomon Islanders",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮具体SIBC链接不可访问，无法核定是否有实质反腐政策。",
+      "retry_at": "2026-12-14T00:54:59.822000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
+    },
+    {
       "lead_id": "lead:264640a8778a6b71096bfd70",
       "title": "Canberra tower viewed as 'embarrassment' to be redeveloped",
       "urls": [
@@ -346562,45 +346677,6 @@
       "first_seen_at": "2026-12-13T07:36:56+00:00"
     },
     {
-      "lead_id": "lead:24df288de1f7539258d96580",
-      "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
-      "urls": [
-        "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054"
-      ],
-      "observations": [
-        {
-          "input_id": "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1",
-          "version": "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054",
-          "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
-      "retry_at": "2026-12-14T00:54:01.633000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
       "lead_id": "lead:4040426001d7b3e8b3403406",
       "title": "Eisenkot names Ron Prosor as Israel’s next ambassador to US",
       "urls": [
@@ -346638,84 +346714,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:8b93d82403443273d7648465",
-      "title": "9 more Palestinians fall prey to Israel's ongoing Gaza ceasefire violations",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/9-more-palestinians-fall-prey-to-israels-ongoing-gaza-ceasefire-violations/4156499"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e6bff466562eb22774ea2cd4de9b89f716e07637bf47dd97554e6d9590de8594"
-      ],
-      "observations": [
-        {
-          "input_id": "2fb277e36f3e4d25f3bc0789d9cb0743a92841e75469cd7d7470a69c6a53788e",
-          "version": "e6bff466562eb22774ea2cd4de9b89f716e07637bf47dd97554e6d9590de8594",
-          "title": "9 more Palestinians fall prey to Israel's ongoing Gaza ceasefire violations",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2fb277e36f3e4d25f3bc0789d9cb0743a92841e75469cd7d7470a69c6a53788e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已读AA 12月12日汇总，涉及多个不同事件及此前伤者死亡，与已发布新生儿救治事件重合，不能将累计数当作单次独立事件；需按各事件去重并厘清新变化。",
-      "retry_at": "2026-12-14T00:54:59.822000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:916cfe0fb3cc4d3732377065",
-      "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/si-injured-al-attack-barguna-pistol-snatched-4359296"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417"
-      ],
-      "observations": [
-        {
-          "input_id": "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5",
-          "version": "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417",
-          "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
-      "retry_at": "2026-12-14T00:54:01.633000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-12T23:59:08+00:00",
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
@@ -346761,84 +346759,6 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:9febcd52fbe684e81bb3e64a",
-      "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
-      "urls": [
-        "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e8830437a154ba784da3e0d24d8d50f95a3285bee16b0b4e5b5aaf3134c3e3e5"
-      ],
-      "observations": [
-        {
-          "input_id": "eb43e6b0b60789461276136b4e9b58e68dbfa076d87eed5df32252ae8fd02067",
-          "version": "e8830437a154ba784da3e0d24d8d50f95a3285bee16b0b4e5b5aaf3134c3e3e5",
-          "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "eb43e6b0b60789461276136b4e9b58e68dbfa076d87eed5df32252ae8fd02067"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
-      "retry_at": "2026-12-14T00:54:01.633000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:b09fc53b5111f86d3d35b8a6",
-      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-      "urls": [
-        "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "307dacda4c75867872d246a4a167457da6eabfe0990d8eff79463dfa0ac07e03"
-      ],
-      "observations": [
-        {
-          "input_id": "3d27f42dc36ec1b033690c2a8d651185acd6aba894b9e0565450a3491e743784",
-          "version": "307dacda4c75867872d246a4a167457da6eabfe0990d8eff79463dfa0ac07e03",
-          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "3d27f42dc36ec1b033690c2a8d651185acd6aba894b9e0565450a3491e743784"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
-      "retry_at": "2026-12-14T00:54:01.633000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
       "lead_id": "lead:b50a6b36f0600b8af50533a1",
       "title": "News Immigration security weakness resolved The Ministry of Immigration is assuring the public that no personal data has been compromised following the discovery of cybersecurity vulnerabilities in its online immigration portal. December 13, 2026 8:05 am",
       "urls": [
@@ -346880,10 +346800,10 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:ddc16e3b8b22d80b525fd917",
-      "title": "Milwaukee Islamic center president calls mosque attack an ‘act of terror and hate’",
+      "lead_id": "lead:bf249418c4627d727b13086e",
+      "title": "Fiji exports 'Earth's finest water' as almost 100 communities run dry",
       "urls": [
-        "https://www.aa.com.tr/en/americas/milwaukee-islamic-center-president-calls-mosque-attack-an-act-of-terror-and-hate-/4157149"
+        "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -346891,71 +346811,34 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9a35998e6a5f82759ee01e52bc267c72ea7847ee1e13ec31e5e2ce80b91a3334"
+        "8a5856b70275ece0c1c9c1c9e32cbe1ca0fe3457b365bf67a42e8621f42af23b"
       ],
       "observations": [
         {
-          "input_id": "c1e5e4126b7c71aee5c0ff0dc277f53c7122b898b99ec6fd9121d13e5b42c3e2",
-          "version": "9a35998e6a5f82759ee01e52bc267c72ea7847ee1e13ec31e5e2ce80b91a3334",
-          "title": "Milwaukee Islamic center president calls mosque attack an ‘act of terror and hate’",
+          "input_id": "144f63cff72e54e07b7658f58e54746d39ab41e05eb535a00e01b15c31f31f66",
+          "version": "8a5856b70275ece0c1c9c1c9e32cbe1ca0fe3457b365bf67a42e8621f42af23b",
+          "title": "Fiji exports 'Earth's finest water' as almost 100 communities run dry",
           "needs_review": false,
-          "decision": "held"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
-        "c1e5e4126b7c71aee5c0ff0dc277f53c7122b898b99ec6fd9121d13e5b42c3e2"
+        "144f63cff72e54e07b7658f58e54746d39ab41e05eb535a00e01b15c31f31f66"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
-      "retry_at": "2026-12-14T00:54:01.633000+00:00",
-      "related_event_ids": [],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T00:54:45.107000+00:00",
+      "related_event_ids": [
+        "20261210-fiji-drought-water-distribution"
+      ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:e1c66414426139d4d5f45a35",
-      "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
-      "urls": [
-        "https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a"
-      ],
-      "observations": [
-        {
-          "input_id": "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb",
-          "version": "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a",
-          "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
-      "retry_at": "2026-12-14T00:54:01.633000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-12T18:05:26+00:00",
+      "first_seen_at": "2026-12-12T18:05:26+00:00"
     },
     {
       "lead_id": "lead:aed1202af71e2817aca6a30d",
@@ -347112,47 +346995,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:2a86573bf4fd5515fe8ebb2f",
-      "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india/4157030"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a76632b6276a686ee35fc7ae8ae9c1245df0f1326ea7d0d7a318144213065dd8"
-      ],
-      "observations": [
-        {
-          "input_id": "84b8efdf40d9b3523ffe9f0f4245ec5d4bbd86c27f86c50644322aee74dc33f9",
-          "version": "a76632b6276a686ee35fc7ae8ae9c1245df0f1326ea7d0d7a318144213065dd8",
-          "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "84b8efdf40d9b3523ffe9f0f4245ec5d4bbd86c27f86c50644322aee74dc33f9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
-      "retry_at": "2026-12-14T00:54:01.633000+00:00",
-      "related_event_ids": [
-        "20261211-hormuz-tanker-late-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-12T17:56:18+00:00",
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
@@ -347667,6 +347509,47 @@
       "reason": "",
       "retry_at": "2026-12-13T20:51:44.871000+00:00",
       "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:b8f0bf1c1f8277b7729ab5d9",
+      "title": "'Personal data not compromised' in Tasmanian government cyber attack",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "22e75b14a1bd4995c6d444e32a58afbb5810ec5bc198acaec2a6d89aac5f734c"
+      ],
+      "observations": [
+        {
+          "input_id": "59519b568f58c76699498cb12122c70d5bf39409edbc2d8bc35fbc6b170c2c63",
+          "version": "22e75b14a1bd4995c6d444e32a58afbb5810ec5bc198acaec2a6d89aac5f734c",
+          "title": "'Personal data not compromised' in Tasmanian government cyber attack",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "59519b568f58c76699498cb12122c70d5bf39409edbc2d8bc35fbc6b170c2c63"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T00:54:45.107000+00:00",
+      "related_event_ids": [
+        "20261212-australia-tasmania-government-cyber-incident"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -349514,45 +349397,6 @@
       "first_seen_at": "2026-12-10T19:32:00+00:00"
     },
     {
-      "lead_id": "lead:11a3b2a67d8d9c57e74b16a1",
-      "title": "Shettima visits Plateau Friday to console attack victims",
-      "urls": [
-        "https://punchng.com/shettima-visits-plateau-friday-to-console-attack-victims/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "616a27612744dfe736349a9ab4e60d9d0b046f29f6d519c57fe3c00900860423"
-      ],
-      "observations": [
-        {
-          "input_id": "cec788d714f0bd8e300812ff799bd8a3a6379e41d7a9739c673ba7d896978bed",
-          "version": "616a27612744dfe736349a9ab4e60d9d0b046f29f6d519c57fe3c00900860423",
-          "title": "Shettima visits Plateau Friday to console attack victims",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "cec788d714f0bd8e300812ff799bd8a3a6379e41d7a9739c673ba7d896978bed"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已读Punch 12月10日及政府12月10日预告，均只证实拟访问；未确认访问结果。",
-      "retry_at": "2026-12-14T00:54:59.822000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
       "lead_id": "lead:190a91ea54bbc82461d85003",
       "title": "Economy expands 6.9% in 3rd quarter",
       "urls": [
@@ -349666,45 +349510,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-12T22:51:42.553000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:1d4556ee37520729e2a2d814",
-      "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
-      "urls": [
-        "https://www.thedailystar.net/news/news/bgb-gives-tk-15-lakh-each-families-3-personnel-killed-knf-attack-4358141"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54"
-      ],
-      "observations": [
-        {
-          "input_id": "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147",
-          "version": "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54",
-          "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮具体Daily Star链接不可访问，尚不能核定赔偿安排及与既有事件关系。",
-      "retry_at": "2026-12-14T00:54:59.822000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -358226,6 +358031,240 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
+      "lead_id": "lead:7ecf730b671964f248137f2d",
+      "title": "13 die in Abia road crash",
+      "urls": [
+        "https://punchng.com/13-die-in-abia-road-crash-as-frsc-warns-against-speeding/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "28ae3544d7c6bda7a18874bb3460d690d2e0eace084e8db1669e22f5c4ed47bf"
+      ],
+      "observations": [
+        {
+          "input_id": "ce1d0ceaa492be8b0a3891e8e520d12b2af8555e62370132b77db0c6467e3bcb",
+          "version": "28ae3544d7c6bda7a18874bb3460d690d2e0eace084e8db1669e22f5c4ed47bf",
+          "title": "13 die in Abia road crash",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ce1d0ceaa492be8b0a3891e8e520d12b2af8555e62370132b77db0c6467e3bcb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Punch具体原文不可访问，未核读事故及公共影响。",
+      "retry_at": "2026-12-15T00:54:45.107000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
+      "lead_id": "lead:7f5cffff99ef5f62f125c77b",
+      "title": "'The money is still sitting in your fund': Mahama expresses disappointment over undisbursed film fund",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/the-money-is-still-sitting-in-your-fund-mahama-expresses-disappointment-over-undisbursed-film-fund.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "340991383313c811fad41ba135e6d8117d53e6d179c108eb0f0c10a1836c19e4"
+      ],
+      "observations": [
+        {
+          "input_id": "0e05ef7ac9ce1caff8360d5c540ce15ed4b5c7444d7093bc52dfa56c1fa78b13",
+          "version": "340991383313c811fad41ba135e6d8117d53e6d179c108eb0f0c10a1836c19e4",
+          "title": "'The money is still sitting in your fund': Mahama expresses disappointment over undisbursed film fund",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "0e05ef7ac9ce1caff8360d5c540ce15ed4b5c7444d7093bc52dfa56c1fa78b13"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T00:54:45.107000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
+      "lead_id": "lead:80800d37dbadb8f93a01fb43",
+      "title": "RDC : l’allocation stratégique des ressources recommandée pour améliorer la performance des assurances",
+      "urls": [
+        "https://acp.cd/nation/rdc-lallocation-strategique-des-ressources-recommandee-pour-ameliorer-la-performance-des-assurances/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c6941eaef7ad81d25f43cca071b4d8dd4e7fe79d3aac59e05039d04484068e07"
+      ],
+      "observations": [
+        {
+          "input_id": "b06a57e1d0caccc02fa1e504064a2b34c7d8d0f505485ed246818c79b772953f",
+          "version": "c6941eaef7ad81d25f43cca071b4d8dd4e7fe79d3aac59e05039d04484068e07",
+          "title": "RDC : l’allocation stratégique des ressources recommandée pour améliorer la performance des assurances",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "b06a57e1d0caccc02fa1e504064a2b34c7d8d0f505485ed246818c79b772953f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T00:54:45.107000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
+      "lead_id": "lead:8225200e2ff911585e266f40",
+      "title": "Govt withdraws suspension of former Gazipur police commissioner Nazmul Karim",
+      "urls": [
+        "https://www.thedailystar.net/news/governance/news/govt-withdraws-suspension-former-gazipur-police-commissioner-nazmul-karim-4359861"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a9bfcb1fff7d3b75bdddb54a6220e0a8ed0eae622abf398c370a6046b7e582d4"
+      ],
+      "observations": [
+        {
+          "input_id": "7dd24be28aa9e612282a20915994ec931eaec7255bf7075d57127a6ae999f09a",
+          "version": "a9bfcb1fff7d3b75bdddb54a6220e0a8ed0eae622abf398c370a6046b7e582d4",
+          "title": "Govt withdraws suspension of former Gazipur police commissioner Nazmul Karim",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7dd24be28aa9e612282a20915994ec931eaec7255bf7075d57127a6ae999f09a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Daily Star具体原文不可访问，未核定行政决定及其影响。",
+      "retry_at": "2026-12-15T00:54:45.107000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
+      "lead_id": "lead:842410501d2a75e25da3f8ae",
+      "title": "Kisumu CC hails government empowerment programs as game changer in tackling crime",
+      "urls": [
+        "https://www.kenyanews.go.ke/kisumu-cc-hails-government-empowerment-programs-as-game-changer-in-tackling-crime/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ce1f37de54e2b6105ff65401790bfa42b9b05852865d1bafc1367defdbfee924"
+      ],
+      "observations": [
+        {
+          "input_id": "1cdedd6c73b3306fe263a73fe66cddb2a17f216e2aa7ebb739b429e61c22432d",
+          "version": "ce1f37de54e2b6105ff65401790bfa42b9b05852865d1bafc1367defdbfee924",
+          "title": "Kisumu CC hails government empowerment programs as game changer in tackling crime",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1cdedd6c73b3306fe263a73fe66cddb2a17f216e2aa7ebb739b429e61c22432d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Kenya News Agency具体原文不可访问，未核读当地项目实际效果。",
+      "retry_at": "2026-12-15T00:54:45.107000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
+      "lead_id": "lead:8485d68eedfcfed3ef650878",
+      "title": "Debitul scăzut al Dunării reduce producția hidro la Porțile de Fier",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/romania/debitul-scazut-al-dunarii-reduce-productia-hidro-la-portile-de-fier-id239019.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7b961141dcd0fa0ae244a1395c0dd3face1a9f68ab851031423bb2666388dce5"
+      ],
+      "observations": [
+        {
+          "input_id": "f275e6535d6238a73a2f5abbf8527b04daf1f79315c4964ec73b42e9e474cd9a",
+          "version": "7b961141dcd0fa0ae244a1395c0dd3face1a9f68ab851031423bb2666388dce5",
+          "title": "Debitul scăzut al Dunării reduce producția hidro la Porțile de Fier",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f275e6535d6238a73a2f5abbf8527b04daf1f79315c4964ec73b42e9e474cd9a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "罗马尼亚公共广播具体原文不可访问；替代检索未取得具体报道，无法核准水文及发电变化。",
+      "retry_at": "2026-12-15T00:54:45.107000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
       "lead_id": "lead:99224ac9b9197da0b21614ef",
       "title": "Anand emphasizes guardrails with Canada-India trade, security, defence agreements",
       "urls": [
@@ -360362,45 +360401,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-14T00:54:59.822000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:24375f1e9bd4d46d974dc324",
-      "title": "Corruption is theft from ordinary Solomon Islanders",
-      "urls": [
-        "https://www.sibconline.com.sb/corruption-is-theft-from-ordinary-solomon-islanders/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654"
-      ],
-      "observations": [
-        {
-          "input_id": "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e",
-          "version": "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654",
-          "title": "Corruption is theft from ordinary Solomon Islanders",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮具体SIBC链接不可访问，无法核定是否有实质反腐政策。",
       "retry_at": "2026-12-14T00:54:59.822000+00:00",
       "related_event_ids": [],
       "verification": "pending",

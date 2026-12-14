@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T23:30:34+00:00",
+  "generated_at": "2026-12-14T00:55:14+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 92,
-      "pending": 8681,
-      "processed": 380,
-      "recheck_due": 60,
-      "retry_due": 61,
-      "update_candidate": 23
+      "held": 85,
+      "pending": 8675,
+      "processed": 384,
+      "recheck_due": 59,
+      "retry_due": 72,
+      "update_candidate": 22
     },
-    "generated_at": "2026-12-13T23:30:34+00:00",
+    "generated_at": "2026-12-14T00:55:14+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 154,
-      "due": 119,
+      "open": 158,
+      "due": 134,
       "closed": 130
     },
     "due_items": [
@@ -295,19 +295,32 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 107
+    "remaining_due": 122
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-0650-morning-g-attribution-fix.json",
-    "reviewed_at": "2026-12-14T07:01:05+08:00",
-    "stored_event_ids": [
-      "20261204-mx-us-tariff-talks",
-      "20261206-drc-who-ebola-conflict-warning",
-      "20261211-argentina-chile-ambassador-replacement"
-    ],
+    "audit_file": "data/editorial-runs/20261214-0850-rotation-a-20261214005445107.json",
+    "reviewed_at": "2026-12-14T00:54:45.107Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:7ecf730b671964f248137f2d",
+        "reason": "Punch具体原文不可访问，未核读事故及公共影响。"
+      },
+      {
+        "lead_id": "lead:8225200e2ff911585e266f40",
+        "reason": "Daily Star具体原文不可访问，未核定行政决定及其影响。"
+      },
+      {
+        "lead_id": "lead:842410501d2a75e25da3f8ae",
+        "reason": "Kenya News Agency具体原文不可访问，未核读当地项目实际效果。"
+      },
+      {
+        "lead_id": "lead:8485d68eedfcfed3ef650878",
+        "reason": "罗马尼亚公共广播具体原文不可访问；替代检索未取得具体报道，无法核准水文及发电变化。"
+      }
+    ],
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-14",

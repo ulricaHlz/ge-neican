@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T12:50:41+00:00",
+  "generated_at": "2026-12-14T12:52:09+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 90,
-      "pending": 9606,
-      "processed": 406,
-      "recheck_due": 61,
-      "retry_due": 76,
+      "held": 83,
+      "pending": 9603,
+      "processed": 408,
+      "recheck_due": 62,
+      "retry_due": 83,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-14T12:50:41+00:00",
+    "generated_at": "2026-12-14T12:52:09+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -298,11 +298,15 @@
     "remaining_due": 147
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-2050-priority-125015415.json",
-    "reviewed_at": "2026-12-14T12:50:15.415Z",
+    "audit_file": "data/editorial-runs/20261214-2050-regional-125139460.json",
+    "reviewed_at": "2026-12-14T12:51:39.460Z",
     "stored_event_ids": [
-      "20261214-czech-eu-russian-recruiter-sanctions-proposal",
-      "20261214-eu-organised-crime-sanctions-framework"
+      "20261213-ecuador-el-nino-national-emergency-request",
+      "20261213-israel-state-inquiry-announcement",
+      "20261214-germany-gaza-humanitarian-aid-pledge",
+      "20261214-kenya-abc-bank-receivership",
+      "20261214-sudan-khartoum-drone-ethiopia-claim",
+      "20261214-yemen-hodeida-hospital-strike-claim"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -313,10 +317,22 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 10,
-        "recent_new_events": 8,
+        "new_publications": 11,
+        "recent_new_events": 9,
         "older_backfills": 2,
         "earlier_event_dates": 8,
+        "updated_events": 4,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 1
+      },
+      "欧洲": {
+        "new_publications": 8,
+        "recent_new_events": 8,
+        "older_backfills": 0,
+        "earlier_event_dates": 5,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -324,41 +340,29 @@
         "minimum_gap": 0,
         "target_gap": 2
       },
-      "欧洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
-        "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 3,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
-      },
       "美洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "非洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
         "earlier_event_dates": 3,
         "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "大洋洲": {
         "new_publications": 5,
@@ -410,11 +414,13 @@
       "event_ids": [
         "20261210-saudi-crown-prince-g20-absence",
         "20261210-yemen-government-fighting-statement",
-        "20261213-israel-lapid-foreign-policy-speech"
+        "20261213-israel-lapid-foreign-policy-speech",
+        "20261214-germany-gaza-humanitarian-aid-pledge",
+        "20261214-yemen-hodeida-hospital-strike-claim"
       ],
-      "distinct_events": 3,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 0
     }
   },
   "audio": {

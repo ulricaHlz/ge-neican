@@ -1,0 +1,114 @@
+{
+  "run_id": "20261214-1250-rotation-c-045153348",
+  "input_file": "20261214-1250-rotation-c-045153348.json",
+  "input_hash": "6497a4bfd9da8fed8817ddda6ecdd3f19911d91daefa529b02b7b80756c3d5cd",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-14T04:51:53.348Z",
+  "processed_at": "2026-12-14T04:52:09+00:00",
+  "coverage_notes": [
+    "复读队列及公开档案，处理新到斐济重复线索及三项到期暂缓；另外核读西班牙与尼日利亚官方报道。",
+    "俄乌、加沙及海湾已核读部分具体报道，涉及旧事件重复、来源未登记或统计范围无法分离，未为覆盖凑数。",
+    "原选定20项均已交接，未选定积压保留；跨聊天中转仍滞后，音频私有线索未取得具体内容。"
+  ],
+  "decisions": [
+    {
+      "lead_id": "lead:354209ce4898e54641cbdc57",
+      "title": "Press briefing - European Council meeting of 17-18 December 2026",
+      "candidate_ids": [
+        "lead:354209ce4898e54641cbdc57",
+        "9399f36687605d297ae2cfc01ba33c484f7a4667ff5bb7dddec0d9be00b9e5ba"
+      ],
+      "lead_versions": [
+        "4bb1eda0d8a72a349b33f053bd51d55888d741d3ec95ffd58bc30e8cc722e757"
+      ],
+      "retry_at": "2026-12-15T04:51:53.348Z",
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/press-briefing-european-council-meeting-of-17-18-december-2026/"
+        }
+      ],
+      "reason": "重新访问欧洲理事会简报公告仍无法获得正文；仅有标题不能确认安排，继续暂缓。",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:356d61517f2d79ce2bf8a9fb",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "candidate_ids": [
+        "lead:356d61517f2d79ce2bf8a9fb",
+        "0f8bbf9f837822f2169e3c9316682a8f9192830dbe22332abd5186c0df718a76"
+      ],
+      "lead_versions": [
+        "8148754a0fffe0e3a85f314cbaa137039306610126d3cf08ad123d2fd211c332"
+      ],
+      "retry_at": "2026-12-15T04:51:53.348Z",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+        }
+      ],
+      "reason": "重新核读NASA合同公告；官方域名仍未列入当前official_hosts，未找到符合门禁的替代原文；不改变已登记来源规则。",
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261204-png-bougainville-vote-current-conflict",
+      "title": "布干维尔议会表决结果及15年过渡安排",
+      "candidate_ids": [
+        "20261204-png-bougainville-vote-current-conflict"
+      ],
+      "lead_versions": [],
+      "retry_at": "2026-12-15T04:51:53.348Z",
+      "sources": [
+        {
+          "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
+        },
+        {
+          "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
+        },
+        {
+          "name": "ABC",
+          "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/"
+        }
+      ],
+      "reason": "两条总理府原始URL仍无法访问；另核读ABC与路透12月2日报道，支持25票赞成、81票反对以及15年过渡提议，但无法直接核对原官方文本冲突，且报道日期与既有档案日期有差异，暂不改档。",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:5c8ce231d49cbd0f87683623",
+      "title": "News Government boosts support for El-Nino-hit farmers The Government is stepping up support for farmers affected by the prolonged El Niño-induced drought, with a focus on protecting food production and livelihoods. December 14, 2026 12:05 pm",
+      "candidate_ids": [
+        "lead:5c8ce231d49cbd0f87683623",
+        "259ec3ca0bf8aa0ebc74cfdf3ab6094bfbda329aa5b84ae9cc51a37243294655"
+      ],
+      "lead_versions": [
+        "c1572b5c76dd0311583d78324c9e54df182940f7fae532b44d22e02b70da2d98"
+      ],
+      "related_event_id": "20261210-fiji-drought-water-distribution",
+      "reason": "本轮上一批已核读同一FBC原文并更新该event_id；新入队版本无额外实质变化，重复销账。",
+      "sources": [
+        {
+          "url": "https://www.fbcnews.com.fj/news/government-boosts-support-for-el-nino-hit-farmers/"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261205-nigeria-plateau-violence",
+      "title": "尼日利亚高原州袭击后，美尼重申安全合作",
+      "decision": "approved",
+      "reason": "跨国安全合作表态，更新既有事件的外交层面。",
+      "approval_file": "editorial-033d3601d36a474c53396ea9.json"
+    },
+    {
+      "lead_id": "20261213-spain-government-transfer-team-proposal",
+      "title": "埃菲社：西班牙看守政府与人民党拟设权力交接工作组",
+      "decision": "approved",
+      "reason": "政府交接机制的实际新筹备进展，不将计划写为结果。",
+      "approval_file": "editorial-29a063862ef5324f201324b7.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

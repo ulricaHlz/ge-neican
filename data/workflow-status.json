@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T04:48:12+00:00",
+  "generated_at": "2026-12-14T04:52:13+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 105,
+      "held": 96,
       "pending": 9004,
       "processed": 394,
-      "recheck_due": 59,
-      "retry_due": 57,
-      "update_candidate": 23
+      "recheck_due": 60,
+      "retry_due": 66,
+      "update_candidate": 22
     },
-    "generated_at": "2026-12-14T04:48:12+00:00",
+    "generated_at": "2026-12-14T04:52:13+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 163,
-      "due": 119,
+      "due": 134,
       "closed": 134
     },
     "due_items": [
@@ -136,28 +136,6 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
-        "lead_id": "lead:354209ce4898e54641cbdc57",
-        "title": "Press briefing - European Council meeting of 17-18 December 2026",
-        "reason": "欧洲理事会具体公告URL打开失败，未读正文，不能确认简报安排。",
-        "last_reviewed_at": "2026-12-11T08:46:27.907Z",
-        "retry_at": "2026-12-11T12:46:27+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/press-briefing-european-council-meeting-of-17-18-december-2026/"
-          }
-        ],
-        "lead_versions": [
-          "4bb1eda0d8a72a349b33f053bd51d55888d741d3ec95ffd58bc30e8cc722e757"
-        ],
-        "candidate_ids": [
-          "lead:354209ce4898e54641cbdc57",
-          "9399f36687605d297ae2cfc01ba33c484f7a4667ff5bb7dddec0d9be00b9e5ba"
-        ],
-        "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
         "lead_id": "lead:3569b816824a8558743e2499",
         "title": "\"Nunca les dije que mamá había fallecido\": habla por primera vez la niña colombiana que sobrevivió 40 días en la selva junto a sus tres hermanos menores",
         "reason": "BBC Mundo具体链接打开失败，未读正文，不能判定采访新增事实及价值。",
@@ -175,28 +153,6 @@
         "candidate_ids": [
           "lead:3569b816824a8558743e2499",
           "6c45b4efffbeafc7b82c79d1cc15b612fccaac189c5aa3277b49363a5cd37a45"
-        ],
-        "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:356d61517f2d79ce2bf8a9fb",
-        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-        "reason": "实际核读NASA 12月9日合同公告，潜在合同总值4580万美元，基本期2027年1月4日至9月30日；NASA域名尚未在当前official_hosts登记，需核查来源登记后再审。",
-        "last_reviewed_at": "2026-12-11T08:46:27.907Z",
-        "retry_at": "2026-12-11T12:46:27+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
-          }
-        ],
-        "lead_versions": [
-          "8148754a0fffe0e3a85f314cbaa137039306610126d3cf08ad123d2fd211c332"
-        ],
-        "candidate_ids": [
-          "lead:356d61517f2d79ce2bf8a9fb",
-          "0f8bbf9f837822f2169e3c9316682a8f9192830dbe22332abd5186c0df718a76"
         ],
         "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
@@ -221,28 +177,6 @@
           "f6c937be716e7e9873c28cb7bdc8675c4a71df3775358ef557d18ee4b48ab15f"
         ],
         "audit_file": "data/editorial-runs/20261211-1650-rotation-084627907.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "20261204-png-bougainville-vote-current-conflict",
-        "title": "布干维尔议会表决结果及15年过渡安排",
-        "reason": "重新打开总理府所列15年安排具体原文仍不可访问，未解决原记录中官方文本冲突；不确认争议票数。",
-        "last_reviewed_at": "2026-12-11T08:50:04.388Z",
-        "retry_at": "2026-12-11T12:50:04+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
-          },
-          {
-            "url": "https://www.pmnec.gov.pg/parliamentary-statement-by-hon-james-marape-mpprime-minister-of-the-independent-state-of-papua-new-guineaon-the-outcome-of-the-parliamentary-vote-on-the-bougainville-referendum-and-the-proposed-15-y/"
-          }
-        ],
-        "lead_versions": [],
-        "candidate_ids": [
-          "20261204-png-bougainville-vote-current-conflict"
-        ],
-        "audit_file": "data/editorial-runs/20261211-1650-close-085004388.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
@@ -293,45 +227,99 @@
         ],
         "audit_file": "data/editorial-runs/20261211-2050-evening-rotation-125652095.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:01a9863c276336004b8dccff",
+        "title": "Germany Grants UNICEF New €50m Winter Aid Package for Ukraine",
+        "reason": "实际读UNICEF 12月7日公告：5000万欧元新资金；待核查官方来源准入及原事件是否已覆盖，不把9日转载作为新日期。",
+        "last_reviewed_at": "2026-12-11T12:56:52.095Z",
+        "retry_at": "2026-12-11T16:50:00+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.unicef.org/ukraine/en/press-releases/germany-boosts-winter-support-help-over-32-million-people-ukraine-maintain-access"
+          }
+        ],
+        "lead_versions": [
+          "c8735975f1f0a9c0d1a3cee8703b90af8c1332eabefeeeeb52f68a0dc512dd26"
+        ],
+        "candidate_ids": [
+          "lead:01a9863c276336004b8dccff",
+          "69bd2d2b07ee5054a90a2128493bb47ee413761acee4a1022581a7741d95bb66"
+        ],
+        "audit_file": "data/editorial-runs/20261211-2050-evening-rotation-125652095.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:021ad2f9e0b36e93f5f9ec8d",
+        "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
+        "reason": "已读The National和EPIC对12月9日监管禁售声明报道；原Dawn未取得正文，替代媒体未在已读登记列表。",
+        "last_reviewed_at": "2026-12-11T12:56:52.095Z",
+        "retry_at": "2026-12-11T16:50:00+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/"
+          }
+        ],
+        "lead_versions": [
+          "622c277e81f01033237e28a212194a09f0c33a03b990692003fea6c79716057f"
+        ],
+        "candidate_ids": [
+          "lead:021ad2f9e0b36e93f5f9ec8d",
+          "18aa41bbe7a80d279d114c9a760d71867d0a7e4253026be9e493c9d97bd4092b"
+        ],
+        "audit_file": "data/editorial-runs/20261211-2050-evening-rotation-125652095.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:b7bef7fbf116ed1acef8e881",
+        "title": "Ajutorul pentru plata energiei electrice acordat celor cu venituri mici va continua până la finalul anului viitor",
+        "reason": "罗马尼亚公共广播具体链接不可访问；检索未取得对应延长补贴正文。",
+        "last_reviewed_at": "2026-12-11T16:48:28.354Z",
+        "retry_at": "2026-12-11T20:48:28+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.romania-actualitati.ro/stiri/romania/ajutorul-pentru-plata-energiei-electrice-acordat-celor-cu-venituri-mici-va-continua-pana-la-finalul-anului-viitor-id238916.html"
+          }
+        ],
+        "lead_versions": [
+          "c792db11af8e585212e072fe8e9481935fce012651fe0b04af2658475ad081f9"
+        ],
+        "candidate_ids": [
+          "lead:b7bef7fbf116ed1acef8e881",
+          "7d7e4302ca7f3e5a6228d03ab84ea96a494d6b711edb20ff75da06e0e5888b65"
+        ],
+        "audit_file": "data/editorial-runs/20261212-0050-second-164828354.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 107
+    "remaining_due": 122
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-1250-increment-b-044743789.json",
-    "reviewed_at": "2026-12-14T04:47:43.789Z",
+    "audit_file": "data/editorial-runs/20261214-1250-rotation-c-045153348.json",
+    "reviewed_at": "2026-12-14T04:51:53.348Z",
     "stored_event_ids": [
-      "20261210-fiji-drought-water-distribution",
-      "20261212-serbia-defense-factory-explosion"
+      "20261205-nigeria-plateau-violence",
+      "20261213-spain-government-transfer-team-proposal"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:24df288de1f7539258d96580",
-        "reason": "PBS具体原文不可访问；无法判断是否有原事件未覆盖的实质性进展。"
+        "lead_id": "lead:354209ce4898e54641cbdc57",
+        "reason": "重新访问欧洲理事会简报公告仍无法获得正文；仅有标题不能确认安排，继续暂缓。"
       },
       {
-        "lead_id": "lead:8b93d82403443273d7648465",
-        "reason": "实际核读安纳多卢12月12日报道，汇总包含已收录的医院新生儿事件及前次受伤者死亡；暂不能分离其余病例和已发记录的重叠范围，避免把总数作为新增。"
+        "lead_id": "lead:356d61517f2d79ce2bf8a9fb",
+        "reason": "重新核读NASA合同公告；官方域名仍未列入当前official_hosts，未找到符合门禁的替代原文；不改变已登记来源规则。"
       },
       {
-        "lead_id": "lead:916cfe0fb3cc4d3732377065",
-        "reason": "Daily Star具体原文不可访问，未获正文，不能核对该地方案件的公共影响。"
-      },
-      {
-        "lead_id": "lead:e1c66414426139d4d5f45a35",
-        "reason": "CBC具体URL不可访问，未核实宗教场所重开事实，既有安保记录不证明本项。"
-      },
-      {
-        "lead_id": "lead:0bb079182001405f7000f59a",
-        "reason": "Kenya News Agency具体URL不可访问，未核读正文或判断地方职务变化的意义。"
-      },
-      {
-        "lead_id": "lead:0e0ebcd6f388a737122cf752",
-        "reason": "Daily Star具体原文不可访问，未能核对政党领导人讲话实际政策内容。"
+        "lead_id": "20261204-png-bougainville-vote-current-conflict",
+        "reason": "两条总理府原始URL仍无法访问；另核读ABC与路透12月2日报道，支持25票赞成、81票反对以及15年过渡提议，但无法直接核对原官方文本冲突，且报道日期与既有档案日期有差异，暂不改档。"
       }
     ],
-    "rejected_count": 6
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-14",
@@ -350,16 +338,16 @@
         "target_gap": 4
       },
       "欧洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "美洲": {
         "new_publications": 5,
@@ -378,7 +366,7 @@
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

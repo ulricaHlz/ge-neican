@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T20:53:33+00:00",
+  "generated_at": "2026-12-14T20:55:18+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 79,
-      "pending": 10076,
-      "processed": 423,
+      "held": 90,
+      "pending": 10063,
+      "processed": 425,
       "recheck_due": 67,
       "retry_due": 100,
       "update_candidate": 23
     },
-    "generated_at": "2026-12-14T20:53:33+00:00",
+    "generated_at": "2026-12-14T20:55:18+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 180,
+      "open": 191,
       "due": 164,
       "closed": 137
     },
@@ -297,35 +297,62 @@
     "remaining_due": 152
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-0450-hormuz-205312636.json",
-    "reviewed_at": "2026-12-14T20:53:12.636Z",
+    "audit_file": "data/editorial-runs/20261215-0450-regional-205456289.json",
+    "reviewed_at": "2026-12-14T20:54:56.289Z",
     "stored_event_ids": [
-      "20261213-oman-emirates5-vessel-attack-india"
+      "20261211-fiji-economic-growth-forecast-revision",
+      "20261213-peru-dengue-health-emergency",
+      "20261214-morocco-israel-envoy-appointment",
+      "20261214-senegal-2027-budget-decree"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:85f808791160c29ceb1f7dec",
-        "reason": "已实际核读Punch 12月14日专访报道，部长质疑反对党遇袭指控并要求披露死者身份；Punch尚未列入newsroom_hosts，原电视采访链接无法打开，需登记来源或取得登记媒体报道；关联20261213-nigeria-atiku-campaign-attack-disputed。"
+        "lead_id": "lead:0117e5a2fea559368fbc3b6b",
+        "reason": "半岛电视台视频具体URL不可访问，未读到事件正文。"
       },
       {
-        "lead_id": "lead:8b69cc5537e8f8eb03197ae3",
-        "reason": "Punch具体链接无法打开，现有反对党事件档案未包含该报道所称拒绝披露身份细节，需取得正文。"
+        "lead_id": "lead:3c0b69b2f71a31fb2dea00ec",
+        "reason": "Ynet具体URL不可访问，无法确认是评论还是新增外交行动。"
       },
       {
-        "lead_id": "lead:61f6bcfced3dc4139694c361",
-        "reason": "秘鲁官方报纸具体原文链接无法打开；未取得救援行动正文及日期，需换源。"
+        "lead_id": "lead:c274b2d7841b8e9696aee250",
+        "reason": "半岛电视台原文直接打开两次失败；标题涉及已收录的20261214-eu-iran-cyber-sanctions，但尚未能核对是否含新增事实。"
       },
       {
-        "lead_id": "lead:baf2605bb284f2779b739a06",
-        "reason": "半岛电视台具体链接两次不可访问；已对照既有喀土穆袭击事件及另家报道，不能确认该篇伤亡统计是否有独立增量。"
+        "lead_id": "lead:0c184872e7f9761a054e6a07",
+        "reason": "France24原文不可访问，疑似同一欧盟制裁事件20261214-eu-iran-cyber-sanctions，不能按标题直接销账。"
       },
       {
-        "lead_id": "lead:d14b4573f78dd274e5990d93",
-        "reason": "已阅读德国Tagesschau 12月7日WDR调查报道，涉及新法及情报部门拟扩大乌克兰支持；非现行登记媒体，需查法案及登记来源，按原日期补录而非今天新增。"
+        "lead_id": "lead:22fcab24dbba52f1fb7acdc2",
+        "reason": "AllAfrica具体链接无法打开；已有20261214-sudan-khartoum-drone-ethiopia-claim，尚不能核对本篇是否有新增内容。"
+      },
+      {
+        "lead_id": "lead:23263de6c1b512a310d89d63",
+        "reason": "英国政府演讲链接末尾截断，直接访问失败，需完整具体原文。"
+      },
+      {
+        "lead_id": "lead:28303e1bcc50d905917c0cdf",
+        "reason": "德国之声具体URL无法访问；需核实措施适用范围与正式状态。"
+      },
+      {
+        "lead_id": "lead:8a878d3a6b40d632db37f418",
+        "reason": "LB.ua具体URL不可访问，原事件20261214-eu-russia-22nd-sanctions-package-agreement只确认拟议范围，不能确认施罗德列名。"
+      },
+      {
+        "lead_id": "lead:d0ee9b6de7318dc7ed0ab287",
+        "reason": "RNZ具体URL不可访问，未取得事故原文。"
+      },
+      {
+        "lead_id": "lead:d2339f3558678f3b08d5c325",
+        "reason": "实际核读AllAfrica转载RFI的12月6日文章，涉及外劳增长和劳工权利；目前转载站及原始RFI未列入登记来源，需溯源官方劳工数据。"
+      },
+      {
+        "lead_id": "lead:d26f59b2b44d264821a031ee",
+        "reason": "Samoa Observer具体链接不可访问。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-15",
@@ -356,34 +383,34 @@
         "target_gap": 7
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "大洋洲": {
-        "new_publications": 0,
+        "new_publications": 1,
         "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,

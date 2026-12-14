@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T22:55:29+00:00",
+  "generated_at": "2026-12-14T22:58:32+00:00",
   "counts": {
-    "held": 76,
-    "pending": 10054,
+    "held": 71,
+    "pending": 10053,
     "processed": 426,
     "recheck_due": 71,
-    "retry_due": 119,
-    "update_candidate": 22
+    "retry_due": 124,
+    "update_candidate": 23
   },
   "items": [
     {
@@ -87,6 +87,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-14T19:37:06+00:00",
       "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:fd6925983e134578da6df22e",
+      "title": "News Major changes proposed to Constitution Bill The proposed Constitution Amendment Bill is facing significant changes, with a Parliamentary Committee recommending the removal of controversial immunity provisions and stronger protections for landowners and children’s rights. December 14, 2026 6:40 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/major-changes-proposed-to-constitution-bill/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "096d1ecfdda781c9ee1c3f2524c7e4c7d05e0f61e443f787de085c6d501f87d4"
+      ],
+      "observations": [
+        {
+          "input_id": "b1d35ec7456f59497b5bcca1d3a979bd4676729aa91b3a50bfbc59f0726409fe",
+          "version": "096d1ecfdda781c9ee1c3f2524c7e4c7d05e0f61e443f787de085c6d501f87d4",
+          "title": "News Major changes proposed to Constitution Bill The proposed Constitution Amendment Bill is facing significant changes, with a Parliamentary Committee recommending the removal of controversial immunity provisions and stronger protections for landowners and children’s rights. December 14, 2026 6:40 pm",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "b1d35ec7456f59497b5bcca1d3a979bd4676729aa91b3a50bfbc59f0726409fe"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261209-fiji-parliament-dissolution-date"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
     },
     {
       "lead_id": "lead:af71af840c3e9cb40132425b",
@@ -524,10 +565,10 @@
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:8442740b984894ee18e628cf",
-      "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
+      "lead_id": "lead:27fcf25f84697af53846bc48",
+      "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
       "urls": [
-        "https://www.aa.com.tr/en/life/serena-williams-husband-sued-over-alleged-dog-attack-on-daughters-swimming-instructor/4157507"
+        "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -535,58 +576,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5"
+        "a7e0fa60726f43785940db89ca2a12276c83b8371b5bbc61d9c42c98f9a6c2a4"
       ],
       "observations": [
         {
-          "input_id": "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32",
-          "version": "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5",
-          "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
-      "lead_id": "lead:703d0527441b9252a9eaca54",
-      "title": "How much does it cost to put your rubbish out?",
-      "urls": [
-        "https://www.rnz.co.nz/news/personal-finance/3055873/how-much-does-it-cost-to-put-your-rubbish-out"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d6bff42819c7ff1895a56e1bce540542059ac0360ebdb63f3d7661a540e7497c"
-      ],
-      "observations": [
-        {
-          "input_id": "f629f24c252745fd21c7eb5bc089e3df6e784f164ff4a3f112d36ead2bfc6c54",
-          "version": "d6bff42819c7ff1895a56e1bce540542059ac0360ebdb63f3d7661a540e7497c",
-          "title": "How much does it cost to put your rubbish out?",
+          "input_id": "0845d0898b591b8880b4f771d1ba82e7074ade64d638cddddb521dfd4429b8ab",
+          "version": "a7e0fa60726f43785940db89ca2a12276c83b8371b5bbc61d9c42c98f9a6c2a4",
+          "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f629f24c252745fd21c7eb5bc089e3df6e784f164ff4a3f112d36ead2bfc6c54"
+        "0845d0898b591b8880b4f771d1ba82e7074ade64d638cddddb521dfd4429b8ab"
       ],
       "channels": [
         "discovery"
@@ -598,14 +600,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-06T20:22:40+00:00"
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:76c305d7ff00fb4c6c214574",
-      "title": "Iran allows women to get motorcycle licenses, with hijab mandatory",
+      "lead_id": "lead:29448047f312aec291f31337",
+      "title": "Weatherald beats out Konstas and Bancroft to join Test squad",
       "urls": [
-        "https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-rdf"
+        "https://www.abc.net.au/news/2026-12-06/jake-weatherald-beats-sam-konstas-cam-bancroft-to-test-squad/107467704"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +615,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "afe170cc0d951adae46b739ac8007c097b8dabf620a2a371d903d3f1b77642fe"
+        "a8b7afa2b2f855e11511e8d0316f49eead8fd320f3fb12a8d41d3526ba833c8c"
       ],
       "observations": [
         {
-          "input_id": "09e261a289e4f3bce4fcfcd5e6110b11fe3cc750ac88952f3489bfbd79469301",
-          "version": "afe170cc0d951adae46b739ac8007c097b8dabf620a2a371d903d3f1b77642fe",
-          "title": "Iran allows women to get motorcycle licenses, with hijab mandatory",
+          "input_id": "9d05aeca5cd0b44c8bbd1134e380dc07673ec7c49e2d7d564d80f0cf6c8e9652",
+          "version": "a8b7afa2b2f855e11511e8d0316f49eead8fd320f3fb12a8d41d3526ba833c8c",
+          "title": "Weatherald beats out Konstas and Bancroft to join Test squad",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "09e261a289e4f3bce4fcfcd5e6110b11fe3cc750ac88952f3489bfbd79469301"
+        "9d05aeca5cd0b44c8bbd1134e380dc07673ec7c49e2d7d564d80f0cf6c8e9652"
       ],
       "channels": [
         "discovery"
@@ -637,14 +639,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-06T20:22:40+00:00",
-      "first_seen_at": "2026-12-06T20:22:40+00:00"
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:787d573f341e7866d9061266",
-      "title": "Weather: Gales and heavy rain to lash South Island as front sweeps in",
+      "lead_id": "lead:29712022076b0091c7dca74c",
+      "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
       "urls": [
-        "https://www.rnz.co.nz/news/weather/3057061/weather-gales-and-heavy-rain-to-lash-south-island-as-front-sweeps-in"
+        "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +654,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3be83dd4dee67e4347e1d40104870411bb2c898118824f76a94f493d6f88812a"
+        "ce2cc46c938d668706dbfa128702a51881b190ac283cdb480d181549bef74bfa"
       ],
       "observations": [
         {
-          "input_id": "84e306f71567cc24d66e7afd35dd9524c1e09069abb66e48b7cf72c7f653792f",
-          "version": "3be83dd4dee67e4347e1d40104870411bb2c898118824f76a94f493d6f88812a",
-          "title": "Weather: Gales and heavy rain to lash South Island as front sweeps in",
+          "input_id": "d7fe13caa80a97251eb64cf0738e1fe5c6346213d55770105a4a359f7ec65266",
+          "version": "ce2cc46c938d668706dbfa128702a51881b190ac283cdb480d181549bef74bfa",
+          "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "84e306f71567cc24d66e7afd35dd9524c1e09069abb66e48b7cf72c7f653792f"
+        "d7fe13caa80a97251eb64cf0738e1fe5c6346213d55770105a4a359f7ec65266"
       ],
       "channels": [
         "discovery"
@@ -676,14 +678,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-06T20:22:40+00:00"
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:7a0ffc1875ef9fd2410dabd8",
-      "title": "Mauritius looks to migrants to fill jobs as concerns grow over workers' rights",
+      "lead_id": "lead:2a3369cf7aa8377b03dcac55",
+      "title": "Albanian prosecutors probe former defence minister for corruption",
       "urls": [
-        "https://www.rfi.fr/en/africa/20261206-mauritius-looks-to-migrants-to-fill-jobs-as-concerns-grow-over-workers-rights"
+        "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +693,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "01ec333a23cf4c9e8efacf9cdf19e8d3933f847090bc1e6fe7992684c0293d00"
+        "1082453e8d60e1654e4bd263e3df9698034b807329b05218dbb7982588fb4802"
       ],
       "observations": [
         {
-          "input_id": "4774cddd12937a2bc2cc28924f69a68154aa8a271710ac533d2198d59cf6002a",
-          "version": "01ec333a23cf4c9e8efacf9cdf19e8d3933f847090bc1e6fe7992684c0293d00",
-          "title": "Mauritius looks to migrants to fill jobs as concerns grow over workers' rights",
+          "input_id": "d4f5007dd40d34acc6c379295f5024a74837a6b90a6d40bc88e24fa036bb6336",
+          "version": "1082453e8d60e1654e4bd263e3df9698034b807329b05218dbb7982588fb4802",
+          "title": "Albanian prosecutors probe former defence minister for corruption",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4774cddd12937a2bc2cc28924f69a68154aa8a271710ac533d2198d59cf6002a"
+        "d4f5007dd40d34acc6c379295f5024a74837a6b90a6d40bc88e24fa036bb6336"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
+    },
+    {
+      "lead_id": "lead:2a3c2cbd893a7cf350fb980e",
+      "title": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
+      "urls": [
+        "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "59d9b17bb92011bdd9d00bae949e84c6791c9bf2bb0909d84afc33538bd72f1f"
+      ],
+      "observations": [
+        {
+          "input_id": "ad54576bbd731c0d7efaf61bfb76d700ea412c4bc2daf182fe0ae2c1245d9162",
+          "version": "59d9b17bb92011bdd9d00bae949e84c6791c9bf2bb0909d84afc33538bd72f1f",
+          "title": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ad54576bbd731c0d7efaf61bfb76d700ea412c4bc2daf182fe0ae2c1245d9162"
       ],
       "channels": [
         "discovery"
@@ -716,13 +757,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-06T20:22:40+00:00"
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:7dd6188b30ce7102dff1d5cb",
-      "title": "Gambia: CJID Deploys Election Monitoring and Fact-Checking Team to the Gambia, Releases Two Pre-Election Reports",
+      "lead_id": "lead:2a80893b8832e09a1a83defb",
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
       "urls": [
-        "https://allafrica.com/stories/202612050100.html"
+        "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +771,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6535c146fa354a4f19bef543399ab98fc81f71ed8b5324c8e39d1c812d3d240e"
+        "fe8c9f50c0155e2e43ed353bcfd2a6d0bf50c2ce0bb0604184eae08edcd2b54c"
       ],
       "observations": [
         {
-          "input_id": "bcf1dff3fc56370da42cbabb6d17d401aa6b31a39e3799f06a8289a5022f2c4b",
-          "version": "6535c146fa354a4f19bef543399ab98fc81f71ed8b5324c8e39d1c812d3d240e",
-          "title": "Gambia: CJID Deploys Election Monitoring and Fact-Checking Team to the Gambia, Releases Two Pre-Election Reports",
+          "input_id": "237ed1a8c016b2dfde08320942e39cb690f3783d201ecd32f75ba5b0c7c78c97",
+          "version": "fe8c9f50c0155e2e43ed353bcfd2a6d0bf50c2ce0bb0604184eae08edcd2b54c",
+          "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "bcf1dff3fc56370da42cbabb6d17d401aa6b31a39e3799f06a8289a5022f2c4b"
+        "237ed1a8c016b2dfde08320942e39cb690f3783d201ecd32f75ba5b0c7c78c97"
       ],
       "channels": [
         "discovery"
@@ -754,53 +795,15 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-06T20:22:40+00:00",
-      "first_seen_at": "2026-12-06T20:22:40+00:00"
-    },
-    {
-      "lead_id": "lead:7e23997ef40631a9d2cf3edc",
-      "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
-      "urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c9b484e416fac94a6ec179fb15a4891bca0e9549de61f9068f64d290ba3cfed3"
-      ],
-      "observations": [
-        {
-          "input_id": "98f77a645af45ecc6f0dfdf62d99d13046de2c389581886e99737bcd1ebe902a",
-          "version": "c9b484e416fac94a6ec179fb15a4891bca0e9549de61f9068f64d290ba3cfed3",
-          "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "98f77a645af45ecc6f0dfdf62d99d13046de2c389581886e99737bcd1ebe902a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-06T20:22:40+00:00",
-      "first_seen_at": "2026-12-06T20:22:40+00:00"
+      "latest_observed_at": "2026-12-06T11:22:53+00:00",
+      "first_seen_at": "2026-12-06T11:22:53+00:00"
     }
   ],
-  "remaining_actionable": 10246,
+  "remaining_actionable": 10251,
   "priority_item_ids": [
     "lead:8caba546cd8a004d0eba0ba8",
     "lead:eccf13362e629f3a7946f31f",
+    "lead:fd6925983e134578da6df22e",
     "lead:af71af840c3e9cb40132425b",
     "lead:001cd890c3af2a280bcd501a",
     "lead:07117dddbddb37a93e8f4b3c",
@@ -811,17 +814,16 @@
     "lead:a2da916e0c3bbec252deff93",
     "lead:ad3841cabfcfe390fd0fb300",
     "lead:f7bada6e0713783a646759f2",
-    "lead:1ea81f87e837e21eb7db5865",
-    "lead:8442740b984894ee18e628cf"
+    "lead:1ea81f87e837e21eb7db5865"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:703d0527441b9252a9eaca54",
-    "lead:76c305d7ff00fb4c6c214574",
-    "lead:787d573f341e7866d9061266",
-    "lead:7a0ffc1875ef9fd2410dabd8",
-    "lead:7dd6188b30ce7102dff1d5cb",
-    "lead:7e23997ef40631a9d2cf3edc"
+    "lead:27fcf25f84697af53846bc48",
+    "lead:29448047f312aec291f31337",
+    "lead:29712022076b0091c7dca74c",
+    "lead:2a3369cf7aa8377b03dcac55",
+    "lead:2a3c2cbd893a7cf350fb980e",
+    "lead:2a80893b8832e09a1a83defb"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124811

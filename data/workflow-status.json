@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T16:57:37+00:00",
+  "generated_at": "2026-12-14T17:00:12+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 85,
+      "held": 84,
       "pending": 9576,
-      "processed": 426,
+      "processed": 427,
       "recheck_due": 62,
       "retry_due": 90,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-14T16:57:37+00:00",
+    "generated_at": "2026-12-14T17:00:12+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 176,
+      "open": 175,
       "due": 164,
-      "closed": 136
+      "closed": 137
     },
     "due_items": [
       {
@@ -297,37 +297,18 @@
     "remaining_due": 152
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-0050-second-165712231.json",
-    "reviewed_at": "2026-12-14T16:57:12.231Z",
+    "audit_file": "data/editorial-runs/20261215-0050-third-165947174.json",
+    "reviewed_at": "2026-12-14T16:59:47.174Z",
     "stored_event_ids": [
-      "20261212-cuba-national-defense-priority",
-      "20261214-eu-iran-cyber-sanctions",
-      "20261214-eu-russia-fimi-sanctions"
+      "20261212-trump-putin-g20-attendance",
+      "20261213-fiji-renewable-investment-plan",
+      "20261213-saudi-riyadh-drone-interception-claim",
+      "20261214-eu-russia-22nd-sanctions-package-agreement",
+      "20261214-yemen-hodeida-hospital-strike-claim"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:2ec557fdf3b8711abde55281",
-        "reason": "本轮已读Punch记者正文，报道源为电视台声明；Punch未列入现行newsroom_hosts，仍缺独立准入来源及是否针对新闻职业的证据。"
-      },
-      {
-        "lead_id": "lead:ab0b14d7f705cfca5d56060a",
-        "reason": "DW原文再次访问失败，无法核对既有海地事件是否有新增数字。"
-      },
-      {
-        "lead_id": "lead:a599a1e587000501108894ff",
-        "reason": "半岛电视台视频页访问失败，未取得正文或转录。"
-      },
-      {
-        "lead_id": "lead:34a3827d0dec812bf2e6ff30",
-        "reason": "RNZ原文仍不可访问，不能判断是否存在新进展。"
-      },
-      {
-        "lead_id": "lead:717561ca3d31a12a1d0f6849",
-        "reason": "Daily Star原文打开失败，司法程序阶段未核实。"
-      }
-    ],
-    "rejected_count": 6
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-15",
@@ -338,7 +319,7 @@
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -346,16 +327,16 @@
         "target_gap": 9
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
         "new_publications": 0,
@@ -386,7 +367,7 @@
         "recent_new_events": 0,
         "older_backfills": 0,
         "earlier_event_dates": 0,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -403,11 +384,13 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261212-trump-putin-g20-attendance",
+        "20261214-eu-russia-22nd-sanctions-package-agreement",
         "20261214-eu-russia-fimi-sanctions"
       ],
-      "distinct_events": 1,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 2
     },
     "美以伊战区": {
       "event_ids": [],
@@ -416,10 +399,13 @@
       "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261213-saudi-riyadh-drone-interception-claim",
+        "20261214-yemen-hodeida-hospital-strike-claim"
+      ],
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 3
     }
   },
   "audio": {

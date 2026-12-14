@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T15:36:00+00:00",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-14T16:55:47+00:00",
+  "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 88,
-      "pending": 9588,
-      "processed": 416,
-      "recheck_due": 63,
-      "retry_due": 84,
-      "update_candidate": 24
+      "held": 80,
+      "pending": 9582,
+      "processed": 419,
+      "recheck_due": 64,
+      "retry_due": 96,
+      "update_candidate": 22
     },
-    "generated_at": "2026-12-14T15:36:00+00:00",
+    "generated_at": "2026-12-14T16:55:47+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 174,
-      "due": 163,
+      "open": 177,
+      "due": 170,
       "closed": 135
     },
     "due_items": [
@@ -294,116 +294,98 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 151
+    "remaining_due": 158
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-2050-rotation-125345591.json",
-    "reviewed_at": "2026-12-14T12:53:45.591Z",
+    "audit_file": "data/editorial-runs/20261215-0050-first-165528521.json",
+    "reviewed_at": "2026-12-14T16:55:28.521Z",
     "stored_event_ids": [
-      "20261212-pakistan-polio-campaign-security-attack",
-      "20261214-israeli-defense-overseas-manufacturing-investigation",
-      "20261214-uk-russia-energy-cyber-sanctions"
+      "20261213-china-beidou-industrial-adoption-data"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:741acf4fd3252a733c188d63",
-        "reason": "原链接及f.aa.com.tr替代直开均失败，搜索可见报道但未取得可核读页面；不据摘要确认袭击归属。"
+        "lead_id": "lead:7968b6803b31ab30d4d92786",
+        "reason": "具体LB.ua链接打开返回URL not accessible，尚无正文，制裁方案阶段待核查。"
       },
       {
-        "lead_id": "lead:6ebe8b3c216faf17c6ef4388",
-        "reason": "LB.ua具体链接直开失败，定向检索未得到对应完整文章；不能核实具体新进展。"
+        "lead_id": "lead:a7b58680d3adf37fb149658e",
+        "reason": "联合国新闻具体feed链接打开返回URL not accessible；既有海地撤离事件，尚不能核实新数字。"
       },
       {
-        "lead_id": "lead:718332b524ad1fac534227f7",
-        "reason": "AllAfrica具体链接实际打开失败；检索到DW对应转载和美联社报道但未完成原文打开，可能是已收录Atiku事件，保留待复核。"
+        "lead_id": "lead:beda9f4d5b87dd555f072462",
+        "reason": "DW具体网页打开失败，尚不能比对其与已收录英国制裁的增量。"
       },
       {
-        "lead_id": "lead:181226e7720fe6942104efd9",
-        "reason": "已核读El Peruano具体报道，跨地区灾后学校食品援助，但域名未在登记名单，定向检索未取得登记来源对应文件；保留待换源。"
-      },
-      {
-        "lead_id": "lead:18f9f0fa0d6257f6641fd9aa",
-        "reason": "BBC原链接及去参数链接打开失败，检索仅得到非正式镜像人物报道；不冒充核读原文。"
-      },
-      {
-        "lead_id": "lead:193dab9c0163fa77ea3cc720",
-        "reason": "已核读LB.ua转述彭博社消息，但该站和彭博域名未登记，原彭博链接打开失败；未取得登记来源的可读具体报道，不把匿名消息写成签约。"
-      },
-      {
-        "lead_id": "lead:2aca1f131da06905ae5fd828",
-        "reason": "到期旧暂缓重新直开Daily Star失败，搜索获得该案具体结果及后续但未完成页面核读，继续保留原待办。"
-      },
-      {
-        "lead_id": "lead:636db416bca2b9076866f369",
-        "reason": "到期旧暂缓重新直开Kenya News Agency失败，搜索取得同题但未完成页面核读，仍不据摘要作结论。"
+        "lead_id": "lead:c8be1e4c668c046dd6dd344a",
+        "reason": "黎明报具体链接打开失败，未核实巴努事件。"
       }
     ],
-    "rejected_count": 6
+    "rejected_count": 3
   },
   "daily_coverage": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 12,
-        "recent_new_events": 10,
-        "older_backfills": 2,
-        "earlier_event_dates": 8,
-        "updated_events": 5,
+        "new_publications": 1,
+        "recent_new_events": 1,
+        "older_backfills": 0,
+        "earlier_event_dates": 1,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "欧洲": {
-        "new_publications": 9,
-        "recent_new_events": 9,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 3,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 1
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "美洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
-        "older_backfills": 1,
-        "earlier_event_dates": 6,
-        "updated_events": 2,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
-        "updated_events": 5,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 4,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,
@@ -414,43 +396,22 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261208-us-russia-prisoner-exchange-talks",
-        "20261212-trump-putin-g20-attendance",
-        "20261213-uk-g20-ai-governance-proposal",
-        "20261213-ukraine-finland-norway-g20-coordination",
-        "20261214-czech-eu-russian-recruiter-sanctions-proposal",
-        "20261214-uk-russia-energy-cyber-sanctions"
-      ],
-      "distinct_events": 6,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [
-        "20261210-saudi-crown-prince-g20-absence",
-        "20261213-eight-countries-gaza-ceasefire-joint-statement",
-        "20261213-iran-hormuz-three-tanker-fire-claim",
-        "20261213-israel-lapid-foreign-policy-speech",
-        "20261213-israel-state-inquiry-announcement",
-        "20261214-iran-kuwait-attack-claim",
-        "20261214-israel-iran-strike-plan-report"
-      ],
-      "distinct_events": 7,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [
-        "20261210-saudi-crown-prince-g20-absence",
-        "20261210-yemen-government-fighting-statement",
-        "20261213-israel-lapid-foreign-policy-speech",
-        "20261214-germany-gaza-humanitarian-aid-pledge",
-        "20261214-yemen-hodeida-hospital-strike-claim"
-      ],
-      "distinct_events": 5,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     }
   },
   "audio": {

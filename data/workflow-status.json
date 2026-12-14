@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T08:50:23+00:00",
+  "generated_at": "2026-12-14T08:52:49+00:00",
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 95,
-      "pending": 9203,
-      "processed": 397,
-      "recheck_due": 62,
-      "retry_due": 67,
+      "held": 93,
+      "pending": 9191,
+      "processed": 405,
+      "recheck_due": 61,
+      "retry_due": 74,
       "update_candidate": 22
     },
-    "generated_at": "2026-12-14T08:50:23+00:00",
+    "generated_at": "2026-12-14T08:52:49+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 163,
-      "due": 160,
-      "closed": 134
+      "open": 168,
+      "due": 159,
+      "closed": 135
     },
     "due_items": [
       {
@@ -295,30 +295,54 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 148
+    "remaining_due": 147
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261214-1650-initial-084959243.json",
-    "reviewed_at": "2026-12-14T08:49:59.243Z",
+    "audit_file": "data/editorial-runs/20261214-1650-rotation-085223701.json",
+    "reviewed_at": "2026-12-14T08:52:23.701Z",
     "stored_event_ids": [
-      "20261208-woolworths-second-cyber-incident",
-      "20261214-iran-kuwait-attack-claim",
-      "20261214-israel-iran-strike-plan-report",
-      "20261214-tasmania-legal-aid-cyber-incident"
+      "20261207-india-telangana-nipah-advisory",
+      "20261211-palau-adb-grid-reliability-loan",
+      "20261213-nigeria-atiku-campaign-attack-disputed"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 1
+    "held": [
+      {
+        "lead_id": "lead:bfd49dcd10981474027f4452",
+        "reason": "原半岛直播链接实际打开失败；检索仅取得非正式镜像及其他相关报道，不能将整个直播多项主张当已核读；其中科威特声明已单独交接。"
+      },
+      {
+        "lead_id": "lead:33f05770ff300371da3975c6",
+        "reason": "实际打开新华财经原文失败；定向检索未取得对应财政部或应急管理部门具体可读公告，不确认拨付数字。"
+      },
+      {
+        "lead_id": "lead:3def2404b43061207f5a828c",
+        "reason": "新华财经具体链接实际打不开；检索未取得对应12月14日债市完整正文，不据标题认定利率新低。"
+      },
+      {
+        "lead_id": "lead:6616da26799338406b9b4d52",
+        "reason": "原AllAfrica页面打不开；已核读Premium Times 12月12日执政党表态及PUNCH 12月14日报道，但原线索是总统府另一次发言，未取得登记来源对该次发言的准确正文；不混淆不同发言。"
+      },
+      {
+        "lead_id": "lead:50ccfd554db1695aee75c5fa",
+        "reason": "实际核读Europa Press 12月6日正文，移民权益组织及官方/运营方对绝食规模存在分歧；该媒体未在已读准入列表，尚无登记来源支撑限定表述。"
+      },
+      {
+        "lead_id": "lead:50d43cd038a8bec3a3020d03",
+        "reason": "实际核读Europa Press 12月6日正文，中方海警声明经环球时报转引；该域名未登记，且尚未找到已登记来源对应具体原文；不把单方领海主张写成确认。"
+      }
+    ],
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2026-12-14",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 9,
+        "new_publications": 10,
         "recent_new_events": 8,
-        "older_backfills": 1,
-        "earlier_event_dates": 7,
+        "older_backfills": 2,
+        "earlier_event_dates": 8,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -355,7 +379,7 @@
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 4,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -363,16 +387,16 @@
         "target_gap": 7
       },
       "大洋洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       }
     },
     "unknown_first_publication_count": 113,

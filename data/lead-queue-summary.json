@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T21:21:26+00:00",
+  "generated_at": "2026-12-14T22:55:29+00:00",
   "counts": {
-    "held": 93,
-    "pending": 10057,
+    "held": 76,
+    "pending": 10054,
     "processed": 426,
-    "recheck_due": 68,
-    "retry_due": 101,
-    "update_candidate": 23
+    "recheck_due": 71,
+    "retry_due": 119,
+    "update_candidate": 22
   },
   "items": [
-    {
-      "lead_id": "lead:e12c7c8fa758de5dd70008b8",
-      "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
-      "urls": [
-        "https://www.ochaopt.org/content/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27"
-      ],
-      "observations": [
-        {
-          "input_id": "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff",
-          "version": "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27",
-          "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261213-un-fletcher-gaza-aid-opening"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
     {
       "lead_id": "lead:8caba546cd8a004d0eba0ba8",
       "title": "Wounded Father and Son Evacuated From Frontline Marhanets",
@@ -405,6 +364,47 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
+      "lead_id": "lead:a2da916e0c3bbec252deff93",
+      "title": "Indonesia military helicopter crash kills six, injures another",
+      "urls": [
+        "https://www.dawn.com/news/2050968/indonesia-military-helicopter-crash-kills-six-injures-another"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4dc15161e84de49c048e2a749470c6052b98b61dc115899603802a4447652d31"
+      ],
+      "observations": [
+        {
+          "input_id": "867e98e2d54f9afc69d02045ef159f27c8694abd0f3770963c8668a3e1b2015c",
+          "version": "4dc15161e84de49c048e2a749470c6052b98b61dc115899603802a4447652d31",
+          "title": "Indonesia military helicopter crash kills six, injures another",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "867e98e2d54f9afc69d02045ef159f27c8694abd0f3770963c8668a3e1b2015c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T06:53:43+08:00",
+      "related_event_ids": [
+        "20261213-indonesia-army-helicopter-crash"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
       "lead_id": "lead:ad3841cabfcfe390fd0fb300",
       "title": "People at Bondi during terror attack say the trauma is still 'raw'",
       "urls": [
@@ -483,10 +483,10 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:0c87b99db9dc590a32bb470b",
-      "title": "Drone attack kills 6 Colombian soldiers in northeast",
+      "lead_id": "lead:1ea81f87e837e21eb7db5865",
+      "title": "Yemeni army says it ‘neutralized’ 384 Houthi fighters in 854 military operations",
       "urls": [
-        "https://www.aa.com.tr/en/americas/drone-attack-kills-6-colombian-soldiers-in-northeast/4157496"
+        "https://aa.com.tr/en/middle-east/yemeni-army-says-it-neutralized-384-houthi-fighters-in-854-military-operations/4157050"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -494,29 +494,68 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1708a25fc28e90bcf4f4e73b7e667bdc3f6091e12460c03544fe88020fb5b33b"
+        "63fb6cd5e70d0a52d5ae9b490500b5005d57495f7c24329f207d6e91215f7da5"
       ],
       "observations": [
         {
-          "input_id": "62defb34b3da1ad4a13ee2b887fdd68d813fbf8b61fd478bcc05487588dd37f8",
-          "version": "1708a25fc28e90bcf4f4e73b7e667bdc3f6091e12460c03544fe88020fb5b33b",
-          "title": "Drone attack kills 6 Colombian soldiers in northeast",
+          "input_id": "07718219c4c34506874e4216e8508c72a0f26ce3f1f6ea8c7170edae6c061d6a",
+          "version": "63fb6cd5e70d0a52d5ae9b490500b5005d57495f7c24329f207d6e91215f7da5",
+          "title": "Yemeni army says it ‘neutralized’ 384 Houthi fighters in 854 military operations",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "62defb34b3da1ad4a13ee2b887fdd68d813fbf8b61fd478bcc05487588dd37f8"
+        "07718219c4c34506874e4216e8508c72a0f26ce3f1f6ea8c7170edae6c061d6a"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-14T20:52:35.037000+00:00",
+      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [
-        "20261213-colombia-abrego-military-attack"
+        "20261210-yemen-government-fighting-statement"
       ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
+      "lead_id": "lead:8442740b984894ee18e628cf",
+      "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
+      "urls": [
+        "https://www.aa.com.tr/en/life/serena-williams-husband-sued-over-alleged-dog-attack-on-daughters-swimming-instructor/4157507"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5"
+      ],
+      "observations": [
+        {
+          "input_id": "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32",
+          "version": "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5",
+          "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
+      "retry_at": "2026-12-15T06:48:10+08:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -524,10 +563,10 @@
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:62527cce8efa26471256f087",
-      "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+      "lead_id": "lead:703d0527441b9252a9eaca54",
+      "title": "How much does it cost to put your rubbish out?",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
+        "https://www.rnz.co.nz/news/personal-finance/3055873/how-much-does-it-cost-to-put-your-rubbish-out"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -535,58 +574,136 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "215c08bbfc86981c035f2937752cf1c2016875e4a12b9e1efff6eef6ecdec3eb"
+        "d6bff42819c7ff1895a56e1bce540542059ac0360ebdb63f3d7661a540e7497c"
       ],
       "observations": [
         {
-          "input_id": "0bb37bd514b3461015c5df0ffa96f74efa131b3f96a2d7543e7df8275d8d5c83",
-          "version": "215c08bbfc86981c035f2937752cf1c2016875e4a12b9e1efff6eef6ecdec3eb",
-          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "0bb37bd514b3461015c5df0ffa96f74efa131b3f96a2d7543e7df8275d8d5c83"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-14T20:50:49.337000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
-      "lead_id": "lead:ff539bcc8e094a07b811a8d1",
-      "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
-      "urls": [
-        "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "02ae69e234dd771471252978736e6ef79065dfe5bc47444ee23828331a1078e4"
-      ],
-      "observations": [
-        {
-          "input_id": "1fcb9406a2ca9d69e787ca2055e7eb708b8fd337f7500d6bbe6a1a5115614bac",
-          "version": "02ae69e234dd771471252978736e6ef79065dfe5bc47444ee23828331a1078e4",
-          "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
+          "input_id": "f629f24c252745fd21c7eb5bc089e3df6e784f164ff4a3f112d36ead2bfc6c54",
+          "version": "d6bff42819c7ff1895a56e1bce540542059ac0360ebdb63f3d7661a540e7497c",
+          "title": "How much does it cost to put your rubbish out?",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1fcb9406a2ca9d69e787ca2055e7eb708b8fd337f7500d6bbe6a1a5115614bac"
+        "f629f24c252745fd21c7eb5bc089e3df6e784f164ff4a3f112d36ead2bfc6c54"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
+    },
+    {
+      "lead_id": "lead:76c305d7ff00fb4c6c214574",
+      "title": "Iran allows women to get motorcycle licenses, with hijab mandatory",
+      "urls": [
+        "https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "afe170cc0d951adae46b739ac8007c097b8dabf620a2a371d903d3f1b77642fe"
+      ],
+      "observations": [
+        {
+          "input_id": "09e261a289e4f3bce4fcfcd5e6110b11fe3cc750ac88952f3489bfbd79469301",
+          "version": "afe170cc0d951adae46b739ac8007c097b8dabf620a2a371d903d3f1b77642fe",
+          "title": "Iran allows women to get motorcycle licenses, with hijab mandatory",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "09e261a289e4f3bce4fcfcd5e6110b11fe3cc750ac88952f3489bfbd79469301"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-06T20:22:40+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
+    },
+    {
+      "lead_id": "lead:787d573f341e7866d9061266",
+      "title": "Weather: Gales and heavy rain to lash South Island as front sweeps in",
+      "urls": [
+        "https://www.rnz.co.nz/news/weather/3057061/weather-gales-and-heavy-rain-to-lash-south-island-as-front-sweeps-in"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3be83dd4dee67e4347e1d40104870411bb2c898118824f76a94f493d6f88812a"
+      ],
+      "observations": [
+        {
+          "input_id": "84e306f71567cc24d66e7afd35dd9524c1e09069abb66e48b7cf72c7f653792f",
+          "version": "3be83dd4dee67e4347e1d40104870411bb2c898118824f76a94f493d6f88812a",
+          "title": "Weather: Gales and heavy rain to lash South Island as front sweeps in",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "84e306f71567cc24d66e7afd35dd9524c1e09069abb66e48b7cf72c7f653792f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
+    },
+    {
+      "lead_id": "lead:7a0ffc1875ef9fd2410dabd8",
+      "title": "Mauritius looks to migrants to fill jobs as concerns grow over workers' rights",
+      "urls": [
+        "https://www.rfi.fr/en/africa/20261206-mauritius-looks-to-migrants-to-fill-jobs-as-concerns-grow-over-workers-rights"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "01ec333a23cf4c9e8efacf9cdf19e8d3933f847090bc1e6fe7992684c0293d00"
+      ],
+      "observations": [
+        {
+          "input_id": "4774cddd12937a2bc2cc28924f69a68154aa8a271710ac533d2198d59cf6002a",
+          "version": "01ec333a23cf4c9e8efacf9cdf19e8d3933f847090bc1e6fe7992684c0293d00",
+          "title": "Mauritius looks to migrants to fill jobs as concerns grow over workers' rights",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "4774cddd12937a2bc2cc28924f69a68154aa8a271710ac533d2198d59cf6002a"
       ],
       "channels": [
         "discovery"
@@ -599,13 +716,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
     },
     {
-      "lead_id": "lead:ff76eb67cdf56512af73eb62",
-      "title": "Studenții „nu vor renunța la drepturile lor”",
+      "lead_id": "lead:7dd6188b30ce7102dff1d5cb",
+      "title": "Gambia: CJID Deploys Election Monitoring and Fact-Checking Team to the Gambia, Releases Two Pre-Election Reports",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/studentii-nu-vor-renunta-la-drepturile-lor-id238668.html"
+        "https://allafrica.com/stories/202612050100.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +730,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c6e09b048678430b2548212a746dfe14197109c804d051de1b51297ecccd4179"
+        "6535c146fa354a4f19bef543399ab98fc81f71ed8b5324c8e39d1c812d3d240e"
       ],
       "observations": [
         {
-          "input_id": "213a65d1ad4a9aac116b914cd7485c1308cbf1b1113776e95db73e1c046a64d1",
-          "version": "c6e09b048678430b2548212a746dfe14197109c804d051de1b51297ecccd4179",
-          "title": "Studenții „nu vor renunța la drepturile lor”",
+          "input_id": "bcf1dff3fc56370da42cbabb6d17d401aa6b31a39e3799f06a8289a5022f2c4b",
+          "version": "6535c146fa354a4f19bef543399ab98fc81f71ed8b5324c8e39d1c812d3d240e",
+          "title": "Gambia: CJID Deploys Election Monitoring and Fact-Checking Team to the Gambia, Releases Two Pre-Election Reports",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "213a65d1ad4a9aac116b914cd7485c1308cbf1b1113776e95db73e1c046a64d1"
+        "bcf1dff3fc56370da42cbabb6d17d401aa6b31a39e3799f06a8289a5022f2c4b"
       ],
       "channels": [
         "discovery"
@@ -637,14 +754,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "latest_observed_at": "2026-12-06T20:22:40+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
     },
     {
-      "lead_id": "lead:ff8cadd76918a52f7854d2d7",
-      "title": "The spirit of the Rarotonga Treaty",
+      "lead_id": "lead:7e23997ef40631a9d2cf3edc",
+      "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
       "urls": [
-        "https://pina.com.fj/2026/12/07/the-spirit-of-the-rarotonga-treaty/"
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +769,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a9283a7ef2a308005d6db079d431b7273dc494c30ad7474206de8d5798662fcf"
+        "c9b484e416fac94a6ec179fb15a4891bca0e9549de61f9068f64d290ba3cfed3"
       ],
       "observations": [
         {
-          "input_id": "471573b9b01d9e76370fd07877932c27ba19394e7c809205dc2a2fa583e5b2bd",
-          "version": "a9283a7ef2a308005d6db079d431b7273dc494c30ad7474206de8d5798662fcf",
-          "title": "The spirit of the Rarotonga Treaty",
+          "input_id": "98f77a645af45ecc6f0dfdf62d99d13046de2c389581886e99737bcd1ebe902a",
+          "version": "c9b484e416fac94a6ec179fb15a4891bca0e9549de61f9068f64d290ba3cfed3",
+          "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "471573b9b01d9e76370fd07877932c27ba19394e7c809205dc2a2fa583e5b2bd"
+        "98f77a645af45ecc6f0dfdf62d99d13046de2c389581886e99737bcd1ebe902a"
       ],
       "channels": [
         "discovery"
@@ -676,130 +793,12 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:01768ebb023c508f36e0ed3d",
-      "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
-      "urls": [
-        "https://www.aljazeera.com/sports/2026/12/7/bezos-backed-consortium-approved-to-buy-a-38-percent-stake-in-liverpool?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e958cfcd81dbedcc7241c95184d849dd66629506b55f46fab0d2f02c3c50d595"
-      ],
-      "observations": [
-        {
-          "input_id": "3413f8fd51b304c2235dded5b19c46f7b61d1677698febe4ec6b834987685feb",
-          "version": "e958cfcd81dbedcc7241c95184d849dd66629506b55f46fab0d2f02c3c50d595",
-          "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "3413f8fd51b304c2235dded5b19c46f7b61d1677698febe4ec6b834987685feb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:09+00:00",
-      "first_seen_at": "2026-12-07T14:28:09+00:00"
-    },
-    {
-      "lead_id": "lead:0b07a3fc0ebf8b5beceb0619",
-      "title": "North Korea turns to crowdfunding to finance warship construction",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fb3d5091217b1724497b888d17b353b93847daf51a6eae632280002d697740a2"
-      ],
-      "observations": [
-        {
-          "input_id": "fcd61dfbc91486c5b05861af47ef22803ad4f8336925724fe69317f5a05d0172",
-          "version": "fb3d5091217b1724497b888d17b353b93847daf51a6eae632280002d697740a2",
-          "title": "North Korea turns to crowdfunding to finance warship construction",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "fcd61dfbc91486c5b05861af47ef22803ad4f8336925724fe69317f5a05d0172"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:09+00:00",
-      "first_seen_at": "2026-12-07T14:28:09+00:00"
-    },
-    {
-      "lead_id": "lead:112d1ebb8926cf4b8e2cfcbd",
-      "title": "China flaunts military hardware in biggest air show",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "907a510699de9efc5d8dbc4a0c8849f9d97454038c6ed9aa53e41bc54bdea790"
-      ],
-      "observations": [
-        {
-          "input_id": "2988ca7382659aad930fee243ae06c7f3c14d9fd464ddbe081d703cdfde6b727",
-          "version": "907a510699de9efc5d8dbc4a0c8849f9d97454038c6ed9aa53e41bc54bdea790",
-          "title": "China flaunts military hardware in biggest air show",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2988ca7382659aad930fee243ae06c7f3c14d9fd464ddbe081d703cdfde6b727"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:09+00:00",
-      "first_seen_at": "2026-12-07T14:28:09+00:00"
+      "latest_observed_at": "2026-12-06T20:22:40+00:00",
+      "first_seen_at": "2026-12-06T20:22:40+00:00"
     }
   ],
-  "remaining_actionable": 10229,
+  "remaining_actionable": 10246,
   "priority_item_ids": [
-    "lead:e12c7c8fa758de5dd70008b8",
     "lead:8caba546cd8a004d0eba0ba8",
     "lead:eccf13362e629f3a7946f31f",
     "lead:af71af840c3e9cb40132425b",
@@ -809,19 +808,20 @@
     "lead:33fd9d9734a730e72db535c8",
     "lead:7878b2a2ce4cbed76fbec9ca",
     "lead:976186d57b8228e7e5d9007b",
+    "lead:a2da916e0c3bbec252deff93",
     "lead:ad3841cabfcfe390fd0fb300",
     "lead:f7bada6e0713783a646759f2",
-    "lead:0c87b99db9dc590a32bb470b",
-    "lead:62527cce8efa26471256f087"
+    "lead:1ea81f87e837e21eb7db5865",
+    "lead:8442740b984894ee18e628cf"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:ff539bcc8e094a07b811a8d1",
-    "lead:ff76eb67cdf56512af73eb62",
-    "lead:ff8cadd76918a52f7854d2d7",
-    "lead:01768ebb023c508f36e0ed3d",
-    "lead:0b07a3fc0ebf8b5beceb0619",
-    "lead:112d1ebb8926cf4b8e2cfcbd"
+    "lead:703d0527441b9252a9eaca54",
+    "lead:76c305d7ff00fb4c6c214574",
+    "lead:787d573f341e7866d9061266",
+    "lead:7a0ffc1875ef9fd2410dabd8",
+    "lead:7dd6188b30ce7102dff1d5cb",
+    "lead:7e23997ef40631a9d2cf3edc"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124811

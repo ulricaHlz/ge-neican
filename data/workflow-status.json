@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T21:21:26+00:00",
+  "generated_at": "2026-12-14T22:55:29+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 93,
-      "pending": 10057,
+      "held": 76,
+      "pending": 10054,
       "processed": 426,
-      "recheck_due": 68,
-      "retry_due": 101,
-      "update_candidate": 23
+      "recheck_due": 71,
+      "retry_due": 119,
+      "update_candidate": 22
     },
-    "generated_at": "2026-12-14T21:21:26+00:00",
+    "generated_at": "2026-12-14T22:55:29+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 195,
+      "open": 196,
       "due": 171,
       "closed": 137
     },
@@ -297,53 +297,36 @@
     "remaining_due": 159
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-0450-diplomacy-repair-205820196.json",
-    "reviewed_at": "2026-12-14T20:58:20.196Z",
+    "audit_file": "data/editorial-runs/20261215-0650-morning-trade-225506749.json",
+    "reviewed_at": "2026-12-14T22:55:06.749Z",
     "stored_event_ids": [
-      "20261212-trump-putin-g20-attendance",
-      "20261213-un-fletcher-gaza-aid-opening",
-      "20261214-eu-kallas-israel-visit-priorities"
+      "20261214-us-india-g20-trade-signing",
+      "20261214-us-vietnam-g20-trade-signing"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:9de6d12e34008ff237997c62",
-        "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。"
-      },
-      {
-        "lead_id": "lead:c6e0dd7f469d94a94f6f6307",
-        "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。"
-      },
-      {
-        "lead_id": "lead:701c7c443e04b8700b7adf05",
-        "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。"
-      },
-      {
-        "lead_id": "lead:6d38c38464b523537085f79b",
-        "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。"
-      },
-      {
-        "lead_id": "lead:01a9863c276336004b8dccff",
-        "reason": "再次打开UNICEF具体冬季援助公告并检索登记媒体，未找到可独立使用的登记来源；暂不绕过来源准入规则。"
+        "lead_id": "lead:e12c7c8fa758de5dd70008b8",
+        "reason": "尝试打开OCHA具体公告，网页工具返回URL not accessible；已知关联事件存在，未取得本观察的正文，不能判断有无增量。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-15",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 5,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "欧洲": {
         "new_publications": 4,

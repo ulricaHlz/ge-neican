@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T21:21:26+00:00",
+  "generated_at": "2026-12-14T22:55:29+00:00",
   "counts": {
-    "held": 93,
-    "pending": 10057,
+    "held": 76,
+    "pending": 10054,
     "processed": 426,
-    "recheck_due": 68,
-    "retry_due": 101,
-    "update_candidate": 23
+    "recheck_due": 71,
+    "retry_due": 119,
+    "update_candidate": 22
   },
   "entries": [
-    {
-      "lead_id": "lead:e12c7c8fa758de5dd70008b8",
-      "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
-      "urls": [
-        "https://www.ochaopt.org/content/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27"
-      ],
-      "observations": [
-        {
-          "input_id": "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff",
-          "version": "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27",
-          "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261213-un-fletcher-gaza-aid-opening"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
     {
       "lead_id": "lead:8caba546cd8a004d0eba0ba8",
       "title": "Wounded Father and Son Evacuated From Frontline Marhanets",
@@ -405,6 +364,47 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
+      "lead_id": "lead:a2da916e0c3bbec252deff93",
+      "title": "Indonesia military helicopter crash kills six, injures another",
+      "urls": [
+        "https://www.dawn.com/news/2050968/indonesia-military-helicopter-crash-kills-six-injures-another"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4dc15161e84de49c048e2a749470c6052b98b61dc115899603802a4447652d31"
+      ],
+      "observations": [
+        {
+          "input_id": "867e98e2d54f9afc69d02045ef159f27c8694abd0f3770963c8668a3e1b2015c",
+          "version": "4dc15161e84de49c048e2a749470c6052b98b61dc115899603802a4447652d31",
+          "title": "Indonesia military helicopter crash kills six, injures another",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "867e98e2d54f9afc69d02045ef159f27c8694abd0f3770963c8668a3e1b2015c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T06:53:43+08:00",
+      "related_event_ids": [
+        "20261213-indonesia-army-helicopter-crash"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
       "lead_id": "lead:ad3841cabfcfe390fd0fb300",
       "title": "People at Bondi during terror attack say the trauma is still 'raw'",
       "urls": [
@@ -483,10 +483,10 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:0c87b99db9dc590a32bb470b",
-      "title": "Drone attack kills 6 Colombian soldiers in northeast",
+      "lead_id": "lead:1ea81f87e837e21eb7db5865",
+      "title": "Yemeni army says it ‘neutralized’ 384 Houthi fighters in 854 military operations",
       "urls": [
-        "https://www.aa.com.tr/en/americas/drone-attack-kills-6-colombian-soldiers-in-northeast/4157496"
+        "https://aa.com.tr/en/middle-east/yemeni-army-says-it-neutralized-384-houthi-fighters-in-854-military-operations/4157050"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -494,40 +494,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1708a25fc28e90bcf4f4e73b7e667bdc3f6091e12460c03544fe88020fb5b33b"
+        "63fb6cd5e70d0a52d5ae9b490500b5005d57495f7c24329f207d6e91215f7da5"
       ],
       "observations": [
         {
-          "input_id": "62defb34b3da1ad4a13ee2b887fdd68d813fbf8b61fd478bcc05487588dd37f8",
-          "version": "1708a25fc28e90bcf4f4e73b7e667bdc3f6091e12460c03544fe88020fb5b33b",
-          "title": "Drone attack kills 6 Colombian soldiers in northeast",
+          "input_id": "07718219c4c34506874e4216e8508c72a0f26ce3f1f6ea8c7170edae6c061d6a",
+          "version": "63fb6cd5e70d0a52d5ae9b490500b5005d57495f7c24329f207d6e91215f7da5",
+          "title": "Yemeni army says it ‘neutralized’ 384 Houthi fighters in 854 military operations",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "62defb34b3da1ad4a13ee2b887fdd68d813fbf8b61fd478bcc05487588dd37f8"
+        "07718219c4c34506874e4216e8508c72a0f26ce3f1f6ea8c7170edae6c061d6a"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-14T20:52:35.037000+00:00",
+      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [
-        "20261213-colombia-abrego-military-attack"
+        "20261210-yemen-government-fighting-statement"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "material_development_hint",
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-13T19:36:51+00:00",
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:62527cce8efa26471256f087",
-      "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+      "lead_id": "lead:8442740b984894ee18e628cf",
+      "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
+        "https://www.aa.com.tr/en/life/serena-williams-husband-sued-over-alleged-dog-attack-on-daughters-swimming-instructor/4157507"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -535,26 +535,26 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "215c08bbfc86981c035f2937752cf1c2016875e4a12b9e1efff6eef6ecdec3eb"
+        "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5"
       ],
       "observations": [
         {
-          "input_id": "0bb37bd514b3461015c5df0ffa96f74efa131b3f96a2d7543e7df8275d8d5c83",
-          "version": "215c08bbfc86981c035f2937752cf1c2016875e4a12b9e1efff6eef6ecdec3eb",
-          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+          "input_id": "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32",
+          "version": "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5",
+          "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
           "needs_review": true,
-          "decision": "approved"
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "0bb37bd514b3461015c5df0ffa96f74efa131b3f96a2d7543e7df8275d8d5c83"
+        "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-14T20:50:49.337000+00:00",
+      "status": "retry_due",
+      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
+      "retry_at": "2026-12-15T06:48:10+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -957,6 +957,84 @@
       "first_seen_at": "2026-12-13T13:14:42+00:00"
     },
     {
+      "lead_id": "lead:aed1202af71e2817aca6a30d",
+      "title": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8d8bf2931887cb54f5f241f9b14a4e380fa5ad4470226f251c38712417a77ef4"
+      ],
+      "observations": [
+        {
+          "input_id": "9779c24001ade33f143e3a99ee16424aeac4031ff6ffe2c9bd9a0c8d7d1c6213",
+          "version": "8d8bf2931887cb54f5f241f9b14a4e380fa5ad4470226f251c38712417a77ef4",
+          "title": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "9779c24001ade33f143e3a99ee16424aeac4031ff6ffe2c9bd9a0c8d7d1c6213"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T18:05:23+00:00",
+      "first_seen_at": "2026-12-12T18:05:23+00:00"
+    },
+    {
+      "lead_id": "lead:1e612fbf1b0fd6646dd5c35a",
+      "title": "Putin agrees to holiday ceasefire",
+      "urls": [
+        "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bf194767a795d8eef12c6bb2aaecbb6927a44230f8fd7f989a503cde0f7b1bf2"
+      ],
+      "observations": [
+        {
+          "input_id": "0da525b0a8be4525522df6d4f7d1b32b55bb340712965c07c06d10766c9bdc27",
+          "version": "bf194767a795d8eef12c6bb2aaecbb6927a44230f8fd7f989a503cde0f7b1bf2",
+          "title": "Putin agrees to holiday ceasefire",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0da525b0a8be4525522df6d4f7d1b32b55bb340712965c07c06d10766c9bdc27"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24具体原文不可访问；已从半岛电视台核读同一谈判进展并更新原事件，尚未确认该视频是否有独立增量。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
       "lead_id": "lead:323744d86611bb4e9d5a59fd",
       "title": "Kherson CHP Plant Will Not Operate This Winter After Russian Attack, Says Prokudin",
       "urls": [
@@ -988,6 +1066,123 @@
       "status": "retry_due",
       "reason": "LB.ua正文已核读，地方政府称热电厂今冬不能恢复；替代来源报道亦引用同一地方官员，来源未登记且与现有乌能源设施事件可能重合，需确认原event_id及登记来源。",
       "retry_at": "2026-12-14T20:55:31.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:62cb42d9b1b8e60aea66d94c",
+      "title": "Northeast State police foil attack on Somali army commander’s residence",
+      "urls": [
+        "https://www.hiiraan.com/security4/2026/Dec/206979/northeast_state_police_foil_attack_on_somali_army_commanders_residence.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a0ff415289ff57ccd6196bf50bb3591bbc0b1b0f4fcfe27ab3d4ab7bfb6068ef"
+      ],
+      "observations": [
+        {
+          "input_id": "c41822142b45c3ce8164472d58ecf77a3e70f1d05bd0a4f7a47aed20b0824bc4",
+          "version": "a0ff415289ff57ccd6196bf50bb3591bbc0b1b0f4fcfe27ab3d4ab7bfb6068ef",
+          "title": "Northeast State police foil attack on Somali army commander’s residence",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c41822142b45c3ce8164472d58ecf77a3e70f1d05bd0a4f7a47aed20b0824bc4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Hiiraan具体原文不可访问，尚未核读索马里警方声明。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
+      "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+      "urls": [
+        "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b"
+      ],
+      "observations": [
+        {
+          "input_id": "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45",
+          "version": "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b",
+          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24具体原文不可访问，尚不能判断是否有调查新进展。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:97c5a69b54066a5b1b89eff1",
+      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9"
+      ],
+      "observations": [
+        {
+          "input_id": "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec",
+          "version": "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9",
+          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1187,6 +1382,125 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:22a8831d16fb4788ab86d366",
+      "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
+      "urls": [
+        "https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02"
+      ],
+      "observations": [
+        {
+          "input_id": "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418",
+          "version": "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02",
+          "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS具体原文不可访问，尚不能核实听证会内容。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:b7b36fa19125818327daaac7",
+      "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/10/53807_high-rise_building_catches_fire.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c"
+      ],
+      "observations": [
+        {
+          "input_id": "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47",
+          "version": "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c",
+          "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读LB.ua 12月10日地方军事行政当局通报；域名未登记，且需对照该日乌能源及城市袭击原档，不能确定独立事件。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:f11eb6d91d15d42d4d792d75",
+      "title": "《上海国际金融中心建设“十五五”规划》发布",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261211/4507922_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d06cfa38544dc83753cac39e53540c707eb7d1463072d64095c772634de5a517"
+      ],
+      "observations": [
+        {
+          "input_id": "1a00f0a860d61497a1f388c0affd8fac7994647ec726a7fc168ff0f0b72b5371",
+          "version": "d06cfa38544dc83753cac39e53540c707eb7d1463072d64095c772634de5a517",
+          "title": "《上海国际金融中心建设“十五五”规划》发布",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1a00f0a860d61497a1f388c0affd8fac7994647ec726a7fc168ff0f0b72b5371"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T06:48:10+08:00",
+      "related_event_ids": [
+        "20261211-shanghai-international-financial-centre-plan"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
@@ -1667,6 +1981,45 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
+      "lead_id": "lead:cd43b103bf527b0ee68a4b63",
+      "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
+      ],
+      "observations": [
+        {
+          "input_id": "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6",
+          "version": "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85",
+          "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读LB.ua 12月9日援引乌国家警察通报，域名未登记，需替代已登记来源核对。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
       "lead_id": "lead:dddf84f43ed2159efcdcc405",
       "title": "Balochistan CTD registers terrorism case over Reko Diq camp attack",
       "urls": [
@@ -1706,6 +2059,80 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-09T11:06:54+00:00",
       "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:d5c0d6d00f77f36a19158f50",
+      "title": "03｜美国政府拨款危机进入国会表决阶段",
+      "urls": [
+        "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c"
+      ],
+      "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [
+        "路透社、美国国会相关表态"
+      ],
+      "unresolved_citations": [
+        "turn796820news120",
+        "turn907659news48",
+        "turn907659news49"
+      ],
+      "source_resolution_inputs": [
+        {
+          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
+          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
+          "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
+          "reported_sources": [
+            "路透社、美国国会相关表态"
+          ],
+          "unresolved_citations": [
+            "turn796820news120",
+            "turn907659news48",
+            "turn907659news49"
+          ],
+          "source_urls": [],
+          "source_resolution": "required",
+          "status": "candidate_unverified"
+        }
+      ],
+      "versions": [
+        "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
+        "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "version": "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "needs_review": true,
+          "decision": "held"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
+          "version": "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
+          "title": "03｜美国政府拨款危机进入国会表决阶段",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "retry_due",
+      "reason": "AP原文当前不可访问；此前拨款已获总统签署并有正式记录，需比较旧线索的实际版本内容后结清。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [
+        "20261205-us-budget-deadline"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T03:50:29+00:00",
+      "first_seen_at": "2026-12-09T02:20:44+00:00"
     },
     {
       "lead_id": "lead:204f7dec0b86cbc546eaab46",
@@ -67245,6 +67672,45 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
+      "lead_id": "lead:2a41e87c0be1d4af8ecf3707",
+      "title": "Tinubu demands action on xenophobia in S’Africa, counter-terrorism force",
+      "urls": [
+        "https://punchng.com/tinubu-demands-action-on-xenophobia-in-safrica-counter-terrorism-force/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fa8dd1419d85dfe395d0a8972c6ae02c88b1940eba3a88710d3e3214ef188be2"
+      ],
+      "observations": [
+        {
+          "input_id": "2fff88d0ad328904365a07dabdf3e16678605bc652443a1e47e28bb704b273b0",
+          "version": "fa8dd1419d85dfe395d0a8972c6ae02c88b1940eba3a88710d3e3214ef188be2",
+          "title": "Tinubu demands action on xenophobia in S’Africa, counter-terrorism force",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2fff88d0ad328904365a07dabdf3e16678605bc652443a1e47e28bb704b273b0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
+      "retry_at": "2026-12-15T06:48:10+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
       "lead_id": "lead:2ad1a132089e0795129cd530",
       "title": "Australia changing Pacific perception: PM Albanese",
       "urls": [
@@ -71223,6 +71689,45 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
+      "lead_id": "lead:99224ac9b9197da0b21614ef",
+      "title": "Anand emphasizes guardrails with Canada-India trade, security, defence agreements",
+      "urls": [
+        "https://www.cbc.ca/news/politics/anand-india-canada-trade-deal-security-defence-carney-modi-9.7459749?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d6d8cf2459e30857961be63bef88baa3c07cb147516da43fae0847b1d9e8709b"
+      ],
+      "observations": [
+        {
+          "input_id": "4e7f9cd98408ead301de9cc1ed6ed03a1ea9fe5ca443e995a9e4dda96a727c16",
+          "version": "d6d8cf2459e30857961be63bef88baa3c07cb147516da43fae0847b1d9e8709b",
+          "title": "Anand emphasizes guardrails with Canada-India trade, security, defence agreements",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4e7f9cd98408ead301de9cc1ed6ed03a1ea9fe5ca443e995a9e4dda96a727c16"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
+      "retry_at": "2026-12-15T06:48:10+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
       "lead_id": "lead:9ec0167ac96c1d545df28d43",
       "title": "'Pray that everything turns out well': Tropical Cyclone Yani enters Cook Islands waters",
       "urls": [
@@ -72346,6 +72851,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:54+00:00",
+      "first_seen_at": "2026-12-13T19:36:54+00:00"
+    },
+    {
+      "lead_id": "lead:c53d1beeb5d90d2cb65b0888",
+      "title": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+      "urls": [
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4a6259a9558486f23cdc2d0d2d274b9f6a4bd4abb5f75f8ce7c438e5e121a6e3"
+      ],
+      "observations": [
+        {
+          "input_id": "c55435ce46dd5091b30046f9338c5372b0cbd47604d8e9a8ea29292c3b63fb9c",
+          "version": "4a6259a9558486f23cdc2d0d2d274b9f6a4bd4abb5f75f8ce7c438e5e121a6e3",
+          "title": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c55435ce46dd5091b30046f9338c5372b0cbd47604d8e9a8ea29292c3b63fb9c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
+      "retry_at": "2026-12-15T06:48:10+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -74616,6 +75160,45 @@
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
+      "lead_id": "lead:4523636da75e643396ee44aa",
+      "title": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "65c604935c9c71887a48f1e9237c6a165e6b20ff101b8ca92c1bc43256d6dbfb"
+      ],
+      "observations": [
+        {
+          "input_id": "a735fe429f48a2aa3d704b84fe86d88364ee457e8793882ed359e8946cae8ecf",
+          "version": "65c604935c9c71887a48f1e9237c6a165e6b20ff101b8ca92c1bc43256d6dbfb",
+          "title": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a735fe429f48a2aa3d704b84fe86d88364ee457e8793882ed359e8946cae8ecf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
+      "retry_at": "2026-12-15T06:48:10+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
       "lead_id": "lead:45d457339255675f2d77b9a0",
       "title": "Republicans win final two seats in US Congress",
       "urls": [
@@ -74764,6 +75347,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
+      "lead_id": "lead:5950b64ec10378aa5b006c39",
+      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "352bc32021012ba69d485bef9921090837c25779e061861866a85839de40fb93"
+      ],
+      "observations": [
+        {
+          "input_id": "90ef3a65a48ea7d023f6c8fdb5d04e99a6c5bccf6ca8672b24fbb24aeb1b6631",
+          "version": "352bc32021012ba69d485bef9921090837c25779e061861866a85839de40fb93",
+          "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "90ef3a65a48ea7d023f6c8fdb5d04e99a6c5bccf6ca8672b24fbb24aeb1b6631"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台12月13日加沙具体URL打开失败，需另查当地医疗通报。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -77422,6 +78044,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-13T13:14:44+00:00",
       "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:2d2775bebc28b7e03af981c9",
+      "title": "Germany news: Anti-AfD protests take place nationwide",
+      "urls": [
+        "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6cd52849747a77cb8e56d71711254a23c5dc95908327e492c046285f451f6457"
+      ],
+      "observations": [
+        {
+          "input_id": "8dece63dbfb030d1f710db6f458e43ca486ab5bfdc7a87e63c4233fb92610ca9",
+          "version": "6cd52849747a77cb8e56d71711254a23c5dc95908327e492c046285f451f6457",
+          "title": "Germany news: Anti-AfD protests take place nationwide",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8dece63dbfb030d1f710db6f458e43ca486ab5bfdc7a87e63c4233fb92610ca9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "DW和美联社具体URL均不可访问，已核读德国公共广播报道但域名未登记，待登记替代正文。",
+      "retry_at": "2026-12-15T06:53:43+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T13:14:44+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
       "lead_id": "lead:311be848dc87e881c12155c3",
@@ -170626,6 +171287,162 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:efd526f443b7ef36e01935df",
+      "title": "In pictures: Hawke's Bay and Canterbury fires",
+      "urls": [
+        "https://www.rnz.co.nz/news/emergencies_local/3167448/in-pictures-hawke-s-bay-and-canterbury-fires"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7a0feb7997c6dd2c2b62cf7b90763e8d7e68000000dcf52e560dbd2900d4f3bf"
+      ],
+      "observations": [
+        {
+          "input_id": "3eecb512cfbcb12d9a06cb6f0869fab42cdb3615ecfe30912bd309833ba49a89",
+          "version": "7a0feb7997c6dd2c2b62cf7b90763e8d7e68000000dcf52e560dbd2900d4f3bf",
+          "title": "In pictures: Hawke's Bay and Canterbury fires",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3eecb512cfbcb12d9a06cb6f0869fab42cdb3615ecfe30912bd309833ba49a89"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "RNZ具体图片报道无法访问，未能核定灾害影响。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:f019278697762c5c6a47a73f",
+      "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
+      "urls": [
+        "https://www.pbs.org/newshour/world/nobel-peace-prize-winner-navi-pillay-condemns-u-s-and-russian-attacks-on-the-icc"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7e0d4c60fae11ef3bdcaa456aba1415a30d0b3ddf4d4fa3f6551919696898bbb"
+      ],
+      "observations": [
+        {
+          "input_id": "06b83f2aae8ba4643d99ea5fca92a7d6587f9d792578aec9c6fdaa20db8951e7",
+          "version": "7e0d4c60fae11ef3bdcaa456aba1415a30d0b3ddf4d4fa3f6551919696898bbb",
+          "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "06b83f2aae8ba4643d99ea5fca92a7d6587f9d792578aec9c6fdaa20db8951e7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS具体原文无法访问，未核读访谈。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:f0326603dc434f10ea0b68f7",
+      "title": "Igboho’s Iru Ekun rejects militia tag, says it’s a registered security outfit",
+      "urls": [
+        "https://punchng.com/igbohos-iru-ekun-rejects-militia-tag-says-its-a-registered-security-outfit/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e43ef5b8a35cde82dc36b660e47eeec52f444a046fc485e58cb06b452a19dfa6"
+      ],
+      "observations": [
+        {
+          "input_id": "a95ac7cda1de7128ee18d109699b78fc15a54a50abb8c04272218c5db0b5a2a5",
+          "version": "e43ef5b8a35cde82dc36b660e47eeec52f444a046fc485e58cb06b452a19dfa6",
+          "title": "Igboho’s Iru Ekun rejects militia tag, says it’s a registered security outfit",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a95ac7cda1de7128ee18d109699b78fc15a54a50abb8c04272218c5db0b5a2a5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读Punch 12月11日报道，安全组织律师声明反驳州长定性；Punch域名尚未登记，且未取得登记证明，需其他可靠来源。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-11T10:08:58+00:00",
+      "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:f137b91fd8cb42bea293a8f1",
+      "title": "Windows smashed, fire lit inside Tāneatua Police station",
+      "urls": [
+        "https://www.rnz.co.nz/news/crime-and-justice/3161220/windows-smashed-fire-lit-inside-taneatua-police-station"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e565002800d767affcb7c96844cf5ecdcb65ab20bed987d15df0fa634611e48e"
+      ],
+      "observations": [
+        {
+          "input_id": "8c6851ffc6da8a30596eccea12b5a5cc3fb86e0c56fcd151da8a3e3538332e3b",
+          "version": "e565002800d767affcb7c96844cf5ecdcb65ab20bed987d15df0fa634611e48e",
+          "title": "Windows smashed, fire lit inside Tāneatua Police station",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8c6851ffc6da8a30596eccea12b5a5cc3fb86e0c56fcd151da8a3e3538332e3b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "RNZ具体报道无法访问，未确认是否超出地方治安。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -340644,84 +341461,6 @@
       "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:ff76eb67cdf56512af73eb62",
-      "title": "Studenții „nu vor renunța la drepturile lor”",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/studentii-nu-vor-renunta-la-drepturile-lor-id238668.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c6e09b048678430b2548212a746dfe14197109c804d051de1b51297ecccd4179"
-      ],
-      "observations": [
-        {
-          "input_id": "213a65d1ad4a9aac116b914cd7485c1308cbf1b1113776e95db73e1c046a64d1",
-          "version": "c6e09b048678430b2548212a746dfe14197109c804d051de1b51297ecccd4179",
-          "title": "Studenții „nu vor renunța la drepturile lor”",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "213a65d1ad4a9aac116b914cd7485c1308cbf1b1113776e95db73e1c046a64d1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:ff8cadd76918a52f7854d2d7",
-      "title": "The spirit of the Rarotonga Treaty",
-      "urls": [
-        "https://pina.com.fj/2026/12/07/the-spirit-of-the-rarotonga-treaty/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a9283a7ef2a308005d6db079d431b7273dc494c30ad7474206de8d5798662fcf"
-      ],
-      "observations": [
-        {
-          "input_id": "471573b9b01d9e76370fd07877932c27ba19394e7c809205dc2a2fa583e5b2bd",
-          "version": "a9283a7ef2a308005d6db079d431b7273dc494c30ad7474206de8d5798662fcf",
-          "title": "The spirit of the Rarotonga Treaty",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "471573b9b01d9e76370fd07877932c27ba19394e7c809205dc2a2fa583e5b2bd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
       "lead_id": "lead:ff9dd9054561a69a8bff43e1",
       "title": "Toţi beneficiarii sociali vor primi drepturile înainte de sărbători",
       "urls": [
@@ -357529,45 +358268,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-07T17:24:59+00:00",
       "first_seen_at": "2026-12-07T17:24:59+00:00"
-    },
-    {
-      "lead_id": "lead:01768ebb023c508f36e0ed3d",
-      "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
-      "urls": [
-        "https://www.aljazeera.com/sports/2026/12/7/bezos-backed-consortium-approved-to-buy-a-38-percent-stake-in-liverpool?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e958cfcd81dbedcc7241c95184d849dd66629506b55f46fab0d2f02c3c50d595"
-      ],
-      "observations": [
-        {
-          "input_id": "3413f8fd51b304c2235dded5b19c46f7b61d1677698febe4ec6b834987685feb",
-          "version": "e958cfcd81dbedcc7241c95184d849dd66629506b55f46fab0d2f02c3c50d595",
-          "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "3413f8fd51b304c2235dded5b19c46f7b61d1677698febe4ec6b834987685feb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:09+00:00",
-      "first_seen_at": "2026-12-07T14:28:09+00:00"
     },
     {
       "lead_id": "lead:0b07a3fc0ebf8b5beceb0619",
@@ -400432,6 +401132,47 @@
       "first_seen_at": "2026-12-14T19:37:08+00:00"
     },
     {
+      "lead_id": "lead:e12c7c8fa758de5dd70008b8",
+      "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
+      "urls": [
+        "https://www.ochaopt.org/content/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27"
+      ],
+      "observations": [
+        {
+          "input_id": "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff",
+          "version": "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27",
+          "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "尝试打开OCHA具体公告，网页工具返回URL not accessible；已知关联事件存在，未取得本观察的正文，不能判断有无增量。",
+      "retry_at": "2026-12-15T22:55:06.749000+00:00",
+      "related_event_ids": [
+        "20261213-un-fletcher-gaza-aid-opening"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T19:37:08+00:00",
+      "first_seen_at": "2026-12-14T19:37:08+00:00"
+    },
+    {
       "lead_id": "lead:0c184872e7f9761a054e6a07",
       "title": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
       "urls": [
@@ -402484,47 +403225,6 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:a2da916e0c3bbec252deff93",
-      "title": "Indonesia military helicopter crash kills six, injures another",
-      "urls": [
-        "https://www.dawn.com/news/2050968/indonesia-military-helicopter-crash-kills-six-injures-another"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4dc15161e84de49c048e2a749470c6052b98b61dc115899603802a4447652d31"
-      ],
-      "observations": [
-        {
-          "input_id": "867e98e2d54f9afc69d02045ef159f27c8694abd0f3770963c8668a3e1b2015c",
-          "version": "4dc15161e84de49c048e2a749470c6052b98b61dc115899603802a4447652d31",
-          "title": "Indonesia military helicopter crash kills six, injures another",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "867e98e2d54f9afc69d02045ef159f27c8694abd0f3770963c8668a3e1b2015c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-15T06:53:43+08:00",
-      "related_event_ids": [
-        "20261213-indonesia-army-helicopter-crash"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
       "lead_id": "lead:b475e9ad167ee2ca25cb9fb2",
       "title": "'Human suffering is not a weapon': Israel's new foreign minister wants a reset",
       "urls": [
@@ -402646,10 +403346,10 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:1ea81f87e837e21eb7db5865",
-      "title": "Yemeni army says it ‘neutralized’ 384 Houthi fighters in 854 military operations",
+      "lead_id": "lead:0c87b99db9dc590a32bb470b",
+      "title": "Drone attack kills 6 Colombian soldiers in northeast",
       "urls": [
-        "https://aa.com.tr/en/middle-east/yemeni-army-says-it-neutralized-384-houthi-fighters-in-854-military-operations/4157050"
+        "https://www.aa.com.tr/en/americas/drone-attack-kills-6-colombian-soldiers-in-northeast/4157496"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -402657,32 +403357,32 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "63fb6cd5e70d0a52d5ae9b490500b5005d57495f7c24329f207d6e91215f7da5"
+        "1708a25fc28e90bcf4f4e73b7e667bdc3f6091e12460c03544fe88020fb5b33b"
       ],
       "observations": [
         {
-          "input_id": "07718219c4c34506874e4216e8508c72a0f26ce3f1f6ea8c7170edae6c061d6a",
-          "version": "63fb6cd5e70d0a52d5ae9b490500b5005d57495f7c24329f207d6e91215f7da5",
-          "title": "Yemeni army says it ‘neutralized’ 384 Houthi fighters in 854 military operations",
+          "input_id": "62defb34b3da1ad4a13ee2b887fdd68d813fbf8b61fd478bcc05487588dd37f8",
+          "version": "1708a25fc28e90bcf4f4e73b7e667bdc3f6091e12460c03544fe88020fb5b33b",
+          "title": "Drone attack kills 6 Colombian soldiers in northeast",
           "needs_review": false,
-          "decision": "approved"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
-        "07718219c4c34506874e4216e8508c72a0f26ce3f1f6ea8c7170edae6c061d6a"
+        "62defb34b3da1ad4a13ee2b887fdd68d813fbf8b61fd478bcc05487588dd37f8"
       ],
       "channels": [
         "discovery"
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-15T06:49:37+08:00",
+      "retry_at": "2026-12-15T22:55:06.749000+00:00",
       "related_event_ids": [
-        "20261210-yemen-government-fighting-statement"
+        "20261213-colombia-abrego-military-attack"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-13T19:36:51+00:00",
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
@@ -402765,10 +403465,10 @@
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
-      "lead_id": "lead:8442740b984894ee18e628cf",
-      "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
+      "lead_id": "lead:62527cce8efa26471256f087",
+      "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
       "urls": [
-        "https://www.aa.com.tr/en/life/serena-williams-husband-sued-over-alleged-dog-attack-on-daughters-swimming-instructor/4157507"
+        "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -402776,26 +403476,26 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5"
+        "215c08bbfc86981c035f2937752cf1c2016875e4a12b9e1efff6eef6ecdec3eb"
       ],
       "observations": [
         {
-          "input_id": "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32",
-          "version": "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5",
-          "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
+          "input_id": "0bb37bd514b3461015c5df0ffa96f74efa131b3f96a2d7543e7df8275d8d5c83",
+          "version": "215c08bbfc86981c035f2937752cf1c2016875e4a12b9e1efff6eef6ecdec3eb",
+          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
           "needs_review": false,
-          "decision": "held"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
-        "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32"
+        "0bb37bd514b3461015c5df0ffa96f74efa131b3f96a2d7543e7df8275d8d5c83"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T22:55:06.749000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -404006,45 +404706,6 @@
       "first_seen_at": "2026-12-12T18:05:26+00:00"
     },
     {
-      "lead_id": "lead:aed1202af71e2817aca6a30d",
-      "title": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8d8bf2931887cb54f5f241f9b14a4e380fa5ad4470226f251c38712417a77ef4"
-      ],
-      "observations": [
-        {
-          "input_id": "9779c24001ade33f143e3a99ee16424aeac4031ff6ffe2c9bd9a0c8d7d1c6213",
-          "version": "8d8bf2931887cb54f5f241f9b14a4e380fa5ad4470226f251c38712417a77ef4",
-          "title": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "9779c24001ade33f143e3a99ee16424aeac4031ff6ffe2c9bd9a0c8d7d1c6213"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T18:05:23+00:00",
-      "first_seen_at": "2026-12-12T18:05:23+00:00"
-    },
-    {
       "lead_id": "lead:0fd36acba907f869e3f62882",
       "title": "Puntland and Jubbaland demand Hassan Sheikh step down by end of December",
       "urls": [
@@ -404117,45 +404778,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-13T20:50:14.535000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:1e612fbf1b0fd6646dd5c35a",
-      "title": "Putin agrees to holiday ceasefire",
-      "urls": [
-        "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bf194767a795d8eef12c6bb2aaecbb6927a44230f8fd7f989a503cde0f7b1bf2"
-      ],
-      "observations": [
-        {
-          "input_id": "0da525b0a8be4525522df6d4f7d1b32b55bb340712965c07c06d10766c9bdc27",
-          "version": "bf194767a795d8eef12c6bb2aaecbb6927a44230f8fd7f989a503cde0f7b1bf2",
-          "title": "Putin agrees to holiday ceasefire",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0da525b0a8be4525522df6d4f7d1b32b55bb340712965c07c06d10766c9bdc27"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "France24具体原文不可访问；已从半岛电视台核读同一谈判进展并更新原事件，尚未确认该视频是否有独立增量。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -404283,84 +404905,6 @@
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:62cb42d9b1b8e60aea66d94c",
-      "title": "Northeast State police foil attack on Somali army commander’s residence",
-      "urls": [
-        "https://www.hiiraan.com/security4/2026/Dec/206979/northeast_state_police_foil_attack_on_somali_army_commanders_residence.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a0ff415289ff57ccd6196bf50bb3591bbc0b1b0f4fcfe27ab3d4ab7bfb6068ef"
-      ],
-      "observations": [
-        {
-          "input_id": "c41822142b45c3ce8164472d58ecf77a3e70f1d05bd0a4f7a47aed20b0824bc4",
-          "version": "a0ff415289ff57ccd6196bf50bb3591bbc0b1b0f4fcfe27ab3d4ab7bfb6068ef",
-          "title": "Northeast State police foil attack on Somali army commander’s residence",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c41822142b45c3ce8164472d58ecf77a3e70f1d05bd0a4f7a47aed20b0824bc4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Hiiraan具体原文不可访问，尚未核读索马里警方声明。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
-      "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
-      "urls": [
-        "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b"
-      ],
-      "observations": [
-        {
-          "input_id": "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45",
-          "version": "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b",
-          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "France24具体原文不可访问，尚不能判断是否有调查新进展。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
       "lead_id": "lead:91d4c35a848390464d7ba4b8",
       "title": "Iran’s Revolutionary Guard says it brought down 3 US attack drones",
       "urls": [
@@ -404439,45 +404983,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:97c5a69b54066a5b1b89eff1",
-      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9"
-      ],
-      "observations": [
-        {
-          "input_id": "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec",
-          "version": "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9",
-          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-12T17:56:18+00:00",
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
@@ -405963,45 +406468,6 @@
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
     {
-      "lead_id": "lead:22a8831d16fb4788ab86d366",
-      "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
-      "urls": [
-        "https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02"
-      ],
-      "observations": [
-        {
-          "input_id": "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418",
-          "version": "cfdcd77e6903c80c95c7702879ad047a2e72457ab236fe7482cb30f768ce7c02",
-          "title": "WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "df307fcd725f453656382e99714ec06b9eefacd3dd67bd35bd4561a15aa93418"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "PBS具体原文不可访问，尚不能核实听证会内容。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
       "lead_id": "lead:49aa3053fc76a517fc9c20ca",
       "title": "Third-term agenda attack on Ghana’s development - Clergy",
       "urls": [
@@ -406359,86 +406825,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:b7b36fa19125818327daaac7",
-      "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/10/53807_high-rise_building_catches_fire.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c"
-      ],
-      "observations": [
-        {
-          "input_id": "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47",
-          "version": "545df2b91d3ae6b656b18b9c1dd525daff6413b4885ffb3d2df748c3b858011c",
-          "title": "High-Rise Building Catches Fire in Zaporizhzhia After Attack as Number of Injured Rises (Updated)",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5d67131727aaa300008dc0db3cae9b977a11a3fdc7256b8a76badcd729ba5b47"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读LB.ua 12月10日地方军事行政当局通报；域名未登记，且需对照该日乌能源及城市袭击原档，不能确定独立事件。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:f11eb6d91d15d42d4d792d75",
-      "title": "《上海国际金融中心建设“十五五”规划》发布",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261211/4507922_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d06cfa38544dc83753cac39e53540c707eb7d1463072d64095c772634de5a517"
-      ],
-      "observations": [
-        {
-          "input_id": "1a00f0a860d61497a1f388c0affd8fac7994647ec726a7fc168ff0f0b72b5371",
-          "version": "d06cfa38544dc83753cac39e53540c707eb7d1463072d64095c772634de5a517",
-          "title": "《上海国际金融中心建设“十五五”规划》发布",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "1a00f0a860d61497a1f388c0affd8fac7994647ec726a7fc168ff0f0b72b5371"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [
-        "20261211-shanghai-international-financial-centre-plan"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-11T10:08:58+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
     },
@@ -408139,45 +408525,6 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:cd43b103bf527b0ee68a4b63",
-      "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/09/53548_russian_drones_attack_police.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85"
-      ],
-      "observations": [
-        {
-          "input_id": "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6",
-          "version": "6552301ad4381cca42abe538faa4d41bac64af79ce7a6f58f066a939760a9a85",
-          "title": "Russian Drones Attack Police, Medical Facility and Home in Kherson Region",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "da05d372b83b359bce1edf98ea3d1a2fd987fc8b05a4c865cd7954cd60c4f5f6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读LB.ua 12月9日援引乌国家警察通报，域名未登记，需替代已登记来源核对。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
       "lead_id": "lead:efa64b4d2ce4422263056e4b",
       "title": "Man arrested over acid attack on former mother-in-law in Jashore",
       "urls": [
@@ -409271,80 +409618,6 @@
       "retry_at": "2026-12-11T08:54:06.695000+00:00",
       "related_event_ids": [
         "20261204-russian-helicopter-diaoyu-japan-briefing"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T03:50:29+00:00",
-      "first_seen_at": "2026-12-09T02:20:44+00:00"
-    },
-    {
-      "lead_id": "lead:d5c0d6d00f77f36a19158f50",
-      "title": "03｜美国政府拨款危机进入国会表决阶段",
-      "urls": [
-        "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c"
-      ],
-      "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [
-        "路透社、美国国会相关表态"
-      ],
-      "unresolved_citations": [
-        "turn796820news120",
-        "turn907659news48",
-        "turn907659news49"
-      ],
-      "source_resolution_inputs": [
-        {
-          "lead_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "origin_chat": "6b141654-cf04-83ea-a014-bc7ed71eaf3b",
-          "origin_message_id": "6b991741-dbcb-42bf-b0f0-33560b3eb34e",
-          "reported_claim": "## 03｜美国政府拨款危机进入国会表决阶段\n\n美国｜政治、军事｜12月8日｜已发快讯，有新增进展\n\n美国众议院领导层推进临时拨款法案，拟于12月9日进行表决。此前特朗普及五角大楼将政府停摆与停止援乌、调整海外驻军联系起来。\n\n乌克兰总统泽连斯基强调，美军在欧洲的存在对威慑俄罗斯具有重要作用；北约秘书长吕特则表示仍信任特朗普政府的同盟承诺。\n\n目前撤军安排仍属于未正式执行的草案。\n\n来源：路透社、美国国会相关表态。citeturn796820news120turn907659news48turn907659news49\n\n",
-          "reported_sources": [
-            "路透社、美国国会相关表态"
-          ],
-          "unresolved_citations": [
-            "turn796820news120",
-            "turn907659news48",
-            "turn907659news49"
-          ],
-          "source_urls": [],
-          "source_resolution": "required",
-          "status": "candidate_unverified"
-        }
-      ],
-      "versions": [
-        "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
-        "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519"
-      ],
-      "observations": [
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "version": "62f5cf0d9a63dec558d5baf00fe396dcdc36a475f78b7b53d755c0fecb701519",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "needs_review": false,
-          "decision": "held"
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c",
-          "version": "26361c6fff0dd0c03c5b47c5eaffb56140b28833209014f96d175dc0893fbb2d",
-          "title": "03｜美国政府拨款危机进入国会表决阶段",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:ccf015f9183c355c"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "held",
-      "reason": "AP原文当前不可访问；此前拨款已获总统签署并有正式记录，需比较旧线索的实际版本内容后结清。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [
-        "20261205-us-budget-deadline"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -414648,45 +414921,6 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:2a41e87c0be1d4af8ecf3707",
-      "title": "Tinubu demands action on xenophobia in S’Africa, counter-terrorism force",
-      "urls": [
-        "https://punchng.com/tinubu-demands-action-on-xenophobia-in-safrica-counter-terrorism-force/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fa8dd1419d85dfe395d0a8972c6ae02c88b1940eba3a88710d3e3214ef188be2"
-      ],
-      "observations": [
-        {
-          "input_id": "2fff88d0ad328904365a07dabdf3e16678605bc652443a1e47e28bb704b273b0",
-          "version": "fa8dd1419d85dfe395d0a8972c6ae02c88b1940eba3a88710d3e3214ef188be2",
-          "title": "Tinubu demands action on xenophobia in S’Africa, counter-terrorism force",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2fff88d0ad328904365a07dabdf3e16678605bc652443a1e47e28bb704b273b0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
       "lead_id": "lead:441b27d878f7b0df0173bea1",
       "title": "News National security above politics Fiji cannot afford to let political ambitions come before national preparedness as the threat of an intensifying El Niño crisis raises concerns over the country’s water, food and energy security. December 14, 2026 6:00 am",
       "urls": [
@@ -414999,84 +415233,6 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:99224ac9b9197da0b21614ef",
-      "title": "Anand emphasizes guardrails with Canada-India trade, security, defence agreements",
-      "urls": [
-        "https://www.cbc.ca/news/politics/anand-india-canada-trade-deal-security-defence-carney-modi-9.7459749?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d6d8cf2459e30857961be63bef88baa3c07cb147516da43fae0847b1d9e8709b"
-      ],
-      "observations": [
-        {
-          "input_id": "4e7f9cd98408ead301de9cc1ed6ed03a1ea9fe5ca443e995a9e4dda96a727c16",
-          "version": "d6d8cf2459e30857961be63bef88baa3c07cb147516da43fae0847b1d9e8709b",
-          "title": "Anand emphasizes guardrails with Canada-India trade, security, defence agreements",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4e7f9cd98408ead301de9cc1ed6ed03a1ea9fe5ca443e995a9e4dda96a727c16"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
-      "lead_id": "lead:c53d1beeb5d90d2cb65b0888",
-      "title": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
-      "urls": [
-        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4a6259a9558486f23cdc2d0d2d274b9f6a4bd4abb5f75f8ce7c438e5e121a6e3"
-      ],
-      "observations": [
-        {
-          "input_id": "c55435ce46dd5091b30046f9338c5372b0cbd47604d8e9a8ea29292c3b63fb9c",
-          "version": "4a6259a9558486f23cdc2d0d2d274b9f6a4bd4abb5f75f8ce7c438e5e121a6e3",
-          "title": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c55435ce46dd5091b30046f9338c5372b0cbd47604d8e9a8ea29292c3b63fb9c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:54+00:00",
-      "first_seen_at": "2026-12-13T19:36:54+00:00"
-    },
-    {
       "lead_id": "lead:23060b771a71bd797a3c9e64",
       "title": "Iran, Libya discuss regional issues, call for continued political coordination",
       "urls": [
@@ -415147,84 +415303,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-15T06:56:12+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
-      "lead_id": "lead:4523636da75e643396ee44aa",
-      "title": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "65c604935c9c71887a48f1e9237c6a165e6b20ff101b8ca92c1bc43256d6dbfb"
-      ],
-      "observations": [
-        {
-          "input_id": "a735fe429f48a2aa3d704b84fe86d88364ee457e8793882ed359e8946cae8ecf",
-          "version": "65c604935c9c71887a48f1e9237c6a165e6b20ff101b8ca92c1bc43256d6dbfb",
-          "title": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a735fe429f48a2aa3d704b84fe86d88364ee457e8793882ed359e8946cae8ecf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
-      "lead_id": "lead:5950b64ec10378aa5b006c39",
-      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "352bc32021012ba69d485bef9921090837c25779e061861866a85839de40fb93"
-      ],
-      "observations": [
-        {
-          "input_id": "90ef3a65a48ea7d023f6c8fdb5d04e99a6c5bccf6ca8672b24fbb24aeb1b6631",
-          "version": "352bc32021012ba69d485bef9921090837c25779e061861866a85839de40fb93",
-          "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "90ef3a65a48ea7d023f6c8fdb5d04e99a6c5bccf6ca8672b24fbb24aeb1b6631"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台12月13日加沙具体URL打开失败，需另查当地医疗通报。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -415309,45 +415387,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-13T19:36:51+00:00",
       "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
-      "lead_id": "lead:2d2775bebc28b7e03af981c9",
-      "title": "Germany news: Anti-AfD protests take place nationwide",
-      "urls": [
-        "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6cd52849747a77cb8e56d71711254a23c5dc95908327e492c046285f451f6457"
-      ],
-      "observations": [
-        {
-          "input_id": "8dece63dbfb030d1f710db6f458e43ca486ab5bfdc7a87e63c4233fb92610ca9",
-          "version": "6cd52849747a77cb8e56d71711254a23c5dc95908327e492c046285f451f6457",
-          "title": "Germany news: Anti-AfD protests take place nationwide",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8dece63dbfb030d1f710db6f458e43ca486ab5bfdc7a87e63c4233fb92610ca9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "DW和美联社具体URL均不可访问，已核读德国公共广播报道但域名未登记，待登记替代正文。",
-      "retry_at": "2026-12-15T06:53:43+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
       "lead_id": "lead:9247d29a6f4f22e888155912",
@@ -416325,123 +416364,6 @@
       "first_seen_at": "2026-12-11T10:09:00+00:00"
     },
     {
-      "lead_id": "lead:efd526f443b7ef36e01935df",
-      "title": "In pictures: Hawke's Bay and Canterbury fires",
-      "urls": [
-        "https://www.rnz.co.nz/news/emergencies_local/3167448/in-pictures-hawke-s-bay-and-canterbury-fires"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7a0feb7997c6dd2c2b62cf7b90763e8d7e68000000dcf52e560dbd2900d4f3bf"
-      ],
-      "observations": [
-        {
-          "input_id": "3eecb512cfbcb12d9a06cb6f0869fab42cdb3615ecfe30912bd309833ba49a89",
-          "version": "7a0feb7997c6dd2c2b62cf7b90763e8d7e68000000dcf52e560dbd2900d4f3bf",
-          "title": "In pictures: Hawke's Bay and Canterbury fires",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "3eecb512cfbcb12d9a06cb6f0869fab42cdb3615ecfe30912bd309833ba49a89"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "RNZ具体图片报道无法访问，未能核定灾害影响。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:f019278697762c5c6a47a73f",
-      "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
-      "urls": [
-        "https://www.pbs.org/newshour/world/nobel-peace-prize-winner-navi-pillay-condemns-u-s-and-russian-attacks-on-the-icc"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7e0d4c60fae11ef3bdcaa456aba1415a30d0b3ddf4d4fa3f6551919696898bbb"
-      ],
-      "observations": [
-        {
-          "input_id": "06b83f2aae8ba4643d99ea5fca92a7d6587f9d792578aec9c6fdaa20db8951e7",
-          "version": "7e0d4c60fae11ef3bdcaa456aba1415a30d0b3ddf4d4fa3f6551919696898bbb",
-          "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "06b83f2aae8ba4643d99ea5fca92a7d6587f9d792578aec9c6fdaa20db8951e7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "PBS具体原文无法访问，未核读访谈。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:f0326603dc434f10ea0b68f7",
-      "title": "Igboho’s Iru Ekun rejects militia tag, says it’s a registered security outfit",
-      "urls": [
-        "https://punchng.com/igbohos-iru-ekun-rejects-militia-tag-says-its-a-registered-security-outfit/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e43ef5b8a35cde82dc36b660e47eeec52f444a046fc485e58cb06b452a19dfa6"
-      ],
-      "observations": [
-        {
-          "input_id": "a95ac7cda1de7128ee18d109699b78fc15a54a50abb8c04272218c5db0b5a2a5",
-          "version": "e43ef5b8a35cde82dc36b660e47eeec52f444a046fc485e58cb06b452a19dfa6",
-          "title": "Igboho’s Iru Ekun rejects militia tag, says it’s a registered security outfit",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a95ac7cda1de7128ee18d109699b78fc15a54a50abb8c04272218c5db0b5a2a5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读Punch 12月11日报道，安全组织律师声明反驳州长定性；Punch域名尚未登记，且未取得登记证明，需其他可靠来源。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
       "lead_id": "lead:f0939209fc7334737a0626fe",
       "title": "Sevenoaks District Council: Local Plan intervention letter",
       "urls": [
@@ -416473,45 +416395,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:f137b91fd8cb42bea293a8f1",
-      "title": "Windows smashed, fire lit inside Tāneatua Police station",
-      "urls": [
-        "https://www.rnz.co.nz/news/crime-and-justice/3161220/windows-smashed-fire-lit-inside-taneatua-police-station"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e565002800d767affcb7c96844cf5ecdcb65ab20bed987d15df0fa634611e48e"
-      ],
-      "observations": [
-        {
-          "input_id": "8c6851ffc6da8a30596eccea12b5a5cc3fb86e0c56fcd151da8a3e3538332e3b",
-          "version": "e565002800d767affcb7c96844cf5ecdcb65ab20bed987d15df0fa634611e48e",
-          "title": "Windows smashed, fire lit inside Tāneatua Police station",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8c6851ffc6da8a30596eccea12b5a5cc3fb86e0c56fcd151da8a3e3538332e3b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "RNZ具体报道无法访问，未确认是否超出地方治安。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -419211,6 +419094,84 @@
       "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
+      "lead_id": "lead:ff76eb67cdf56512af73eb62",
+      "title": "Studenții „nu vor renunța la drepturile lor”",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/romania/studentii-nu-vor-renunta-la-drepturile-lor-id238668.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c6e09b048678430b2548212a746dfe14197109c804d051de1b51297ecccd4179"
+      ],
+      "observations": [
+        {
+          "input_id": "213a65d1ad4a9aac116b914cd7485c1308cbf1b1113776e95db73e1c046a64d1",
+          "version": "c6e09b048678430b2548212a746dfe14197109c804d051de1b51297ecccd4179",
+          "title": "Studenții „nu vor renunța la drepturile lor”",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "213a65d1ad4a9aac116b914cd7485c1308cbf1b1113776e95db73e1c046a64d1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T22:55:06.749000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:ff8cadd76918a52f7854d2d7",
+      "title": "The spirit of the Rarotonga Treaty",
+      "urls": [
+        "https://pina.com.fj/2026/12/07/the-spirit-of-the-rarotonga-treaty/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a9283a7ef2a308005d6db079d431b7273dc494c30ad7474206de8d5798662fcf"
+      ],
+      "observations": [
+        {
+          "input_id": "471573b9b01d9e76370fd07877932c27ba19394e7c809205dc2a2fa583e5b2bd",
+          "version": "a9283a7ef2a308005d6db079d431b7273dc494c30ad7474206de8d5798662fcf",
+          "title": "The spirit of the Rarotonga Treaty",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "471573b9b01d9e76370fd07877932c27ba19394e7c809205dc2a2fa583e5b2bd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T22:55:06.749000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
       "lead_id": "lead:24ec52e17fa47794893f00dd",
       "title": "Former Cameroon National Team Captain Nicolas Nkoulou Joins WFP to Champion School Meals",
       "urls": [
@@ -419599,6 +419560,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-07T17:24:59+00:00",
       "first_seen_at": "2026-12-07T17:24:59+00:00"
+    },
+    {
+      "lead_id": "lead:01768ebb023c508f36e0ed3d",
+      "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
+      "urls": [
+        "https://www.aljazeera.com/sports/2026/12/7/bezos-backed-consortium-approved-to-buy-a-38-percent-stake-in-liverpool?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e958cfcd81dbedcc7241c95184d849dd66629506b55f46fab0d2f02c3c50d595"
+      ],
+      "observations": [
+        {
+          "input_id": "3413f8fd51b304c2235dded5b19c46f7b61d1677698febe4ec6b834987685feb",
+          "version": "e958cfcd81dbedcc7241c95184d849dd66629506b55f46fab0d2f02c3c50d595",
+          "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "3413f8fd51b304c2235dded5b19c46f7b61d1677698febe4ec6b834987685feb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-15T22:55:06.749000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T14:28:09+00:00",
+      "first_seen_at": "2026-12-07T14:28:09+00:00"
     },
     {
       "lead_id": "lead:5cde2e11f02249cdcce7a383",

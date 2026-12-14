@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T00:57:59+00:00",
+  "generated_at": "2026-12-14T01:00:16+00:00",
   "counts": {
-    "open": 158,
-    "due": 126,
-    "closed": 131
+    "open": 157,
+    "due": 125,
+    "closed": 132
   },
   "due_items": [
     {
@@ -278,7 +278,7 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 114,
+  "remaining_due": 113,
   "open_items": [
     {
       "lead_id": "lead:2aca1f131da06905ae5fd828",
@@ -1496,29 +1496,6 @@
       "candidate_ids": [
         "lead:9febcd52fbe684e81bb3e64a",
         "eb43e6b0b60789461276136b4e9b58e68dbfa076d87eed5df32252ae8fd02067"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0850-review-a-005401633.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:b09fc53b5111f86d3d35b8a6",
-      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-      "reason": "本轮打开具体URL返回不可访问，尚未核读正文；已有相关事件不能证明本候选无新进展，保留待换源复查。",
-      "last_reviewed_at": "2026-12-13T00:54:01.633Z",
-      "retry_at": "2026-12-13T04:54:01+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "www.france24.com",
-          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
-        }
-      ],
-      "lead_versions": [
-        "307dacda4c75867872d246a4a167457da6eabfe0990d8eff79463dfa0ac07e03"
-      ],
-      "candidate_ids": [
-        "lead:b09fc53b5111f86d3d35b8a6",
-        "3d27f42dc36ec1b033690c2a8d651185acd6aba894b9e0565450a3491e743784"
       ],
       "audit_file": "data/editorial-runs/20261213-0850-review-a-005401633.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
@@ -4716,6 +4693,12 @@
       "status": "published",
       "event_id": "20261206-drc-who-ebola-conflict-warning",
       "reason": "Matching approved input actually stored; public record exists."
+    },
+    {
+      "lead_id": "lead:b09fc53b5111f86d3d35b8a6",
+      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+      "status": "excluded",
+      "reason": "France24直开失败，替代全文转载可读，核对12月12日公开档：胡塞对沙特基础设施新一轮行动声明与亚丁海岸警卫队遇袭均已有各自事件（后者20261212-yemen-aden-coastguard-headquarters-attack），无额外实质进展，不把行动声明当确认。"
     },
     {
       "lead_id": "lead:20cdabf327d53494f38bfecf",

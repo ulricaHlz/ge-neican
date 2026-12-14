@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T00:57:04+00:00",
+  "generated_at": "2026-12-14T00:57:59+00:00",
   "counts": {
-    "held": 90,
+    "held": 95,
     "pending": 8673,
-    "processed": 384,
+    "processed": 386,
     "recheck_due": 57,
-    "retry_due": 69,
+    "retry_due": 62,
     "update_candidate": 24
   },
   "items": [
@@ -407,45 +407,6 @@
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:d74e0b4e83c6c47e319675d1",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "urls": [
-        "https://www.hiiraan.com/world4/2026/Dec/206982/one_person_killed_in_targeted_attack_on_muslim_community_at_milwaukee_mosque.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ec3174f543b6d4b8a2de4a2d88e011c0181c15edaeb8446933f898f5cee312c0"
-      ],
-      "observations": [
-        {
-          "input_id": "80bd09b85c78698c41302fff660f69f9c32715c63eb99f69601f00fe9ab30b28",
-          "version": "ec3174f543b6d4b8a2de4a2d88e011c0181c15edaeb8446933f898f5cee312c0",
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "80bd09b85c78698c41302fff660f69f9c32715c63eb99f69601f00fe9ab30b28"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Hiiraan具体URL访问失败，公开档已收录同一宗教场所事件，但候选伤亡更新未核读，不能结清新主张。",
-      "retry_at": "2026-12-13T22:50:18.037000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
       "lead_id": "lead:11a3b2a67d8d9c57e74b16a1",
       "title": "Shettima visits Plateau Friday to console attack victims",
       "urls": [
@@ -524,10 +485,10 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
-      "lead_id": "lead:6ba23528667c3335cd5864c0",
-      "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
+      "lead_id": "lead:204f7dec0b86cbc546eaab46",
+      "title": "Pakistan attacks Afghan site after terror attack on mine project",
       "urls": [
-        "https://allafrica.com/stories/202612090319.html"
+        "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -535,38 +496,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370"
+        "c2fb9a1f799f065846ee70186f5dd14d0144d5382a95e54ba56cca9f20e619aa"
       ],
       "observations": [
         {
-          "input_id": "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5",
-          "version": "9e256951a424a69a69f5e5f79082eccf908c3f870245276f48db078cdcbbc370",
-          "title": "Zimbabwe: Tagwirei's Wife Bought 22 Dubai Apartments Worth U.S.$15 Million Before US Sanctions - Records Show",
+          "input_id": "eb7cf08287af681f1eb475bee54a5c8bbe2cf771ff60ada89df0015ad3948736",
+          "version": "c2fb9a1f799f065846ee70186f5dd14d0144d5382a95e54ba56cca9f20e619aa",
+          "title": "Pakistan attacks Afghan site after terror attack on mine project",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "9d8e6cd744e862d4aa147cc9a0eb5babf188d84fa085af85ccc43a3b09cbd8a5"
+        "eb7cf08287af681f1eb475bee54a5c8bbe2cf771ff60ada89df0015ad3948736"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "AllAfrica原文访问失败；找到OCCRP调查线索，但原始财产记录及当前制裁状态未核对，来源未登记，不公开指控。",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
+      "reason": "DW去RSS参数具体链接仍无法访问；检索发现其他报道，但候选是否有新增事实无法确定。",
+      "retry_at": "2026-12-13T04:56:25.051000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
-      "lead_id": "lead:11b9f342d8645ce192383f4c",
-      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "lead_id": "lead:84516bd38323924953a56c64",
+      "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
       "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168931"
+        "https://en.lb.ua/news/2026/12/08/53492_russians_attack_kyivchop_highway.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -574,118 +535,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3fad2f5bd571327d23bb82328ae67945d34d72c0c1961545fef83f687f94ecf1"
+        "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed"
       ],
       "observations": [
         {
-          "input_id": "81617337ca6c3a223cb80aa67d5824d0e09aabbd7685b55be08fa7d2a95376af",
-          "version": "3fad2f5bd571327d23bb82328ae67945d34d72c0c1961545fef83f687f94ecf1",
-          "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+          "input_id": "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861",
+          "version": "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed",
+          "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "81617337ca6c3a223cb80aa67d5824d0e09aabbd7685b55be08fa7d2a95376af"
+        "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "已重读LB.ua 12月8日地方军政部门通报，媒体域名尚未登记；伤亡、归责未独立核实，需合格具体来源。",
+      "retry_at": "2026-12-13T12:54:44.413000+00:00",
       "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
-    },
-    {
-      "lead_id": "lead:133d34eb0b88870e48138ad4",
-      "title": "Forward look: 7 - 20 December 2026",
-      "urls": [
-        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/forward-look-2026/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4aa406a17e86fe6b839ba9c0441983d2385a731915961d436aa898f20778ccf3"
-      ],
-      "observations": [
-        {
-          "input_id": "fd35f9f7bd69819d42251a11b642bf93f5a20c09ad6c405f147162dda8de5d7a",
-          "version": "4aa406a17e86fe6b839ba9c0441983d2385a731915961d436aa898f20778ccf3",
-          "title": "Forward look: 7 - 20 December 2026",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "fd35f9f7bd69819d42251a11b642bf93f5a20c09ad6c405f147162dda8de5d7a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
-    },
-    {
-      "lead_id": "lead:13625539ac54f14a0c70304d",
-      "title": "Israel kills Hamas military chief Nafid Zibeh in Gaza City airstrike",
-      "urls": [
-        "https://www.ynetnews.com/article/rjeegwge7g"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "35d526b7ec19e140e2e4fe7ad15b410290bf9f1161283f5d0fcb9f6885e7176e"
-      ],
-      "observations": [
-        {
-          "input_id": "70691f8b607c0abcd2380a3ae4f09024b7157e514f650a177f013cb7ff31077a",
-          "version": "35d526b7ec19e140e2e4fe7ad15b410290bf9f1161283f5d0fcb9f6885e7176e",
-          "title": "Israel kills Hamas military chief Nafid Zibeh in Gaza City airstrike",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "70691f8b607c0abcd2380a3ae4f09024b7157e514f650a177f013cb7ff31077a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261206-gaza-hamas-command-strike"
-      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-06T11:22:53+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
-      "lead_id": "lead:138955f462e67210de3e4fb3",
-      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+      "lead_id": "lead:37f45aa5820492b0b28458bc",
+      "title": "Read more",
       "urls": [
-        "https://www.channelnewsasia.com/world/us-supreme-court-clears-way-fort-hood-shooters-execution-6605931"
+        "https://matangitonga.to/2026/12/04/monday-public-holiday-king-tupou-i-day"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -693,58 +574,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "526802de282b01b3bf33f53c6b7580190d1db6a474b02c5a17c849616c130f39"
+        "2580a8f694d1ec40ba6ed8ffb36f2014527ce51ebac3c695c0f62da1f17ff092"
       ],
       "observations": [
         {
-          "input_id": "f266d2be8472d68a21e8485c1093b978a6a3bb3497664e814abc67054ccce590",
-          "version": "526802de282b01b3bf33f53c6b7580190d1db6a474b02c5a17c849616c130f39",
-          "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+          "input_id": "37462bf6c232217ad34a1f77ee1188044287e816a84601fdd3f0ea7f24acdd4f",
+          "version": "2580a8f694d1ec40ba6ed8ffb36f2014527ce51ebac3c695c0f62da1f17ff092",
+          "title": "Read more",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f266d2be8472d68a21e8485c1093b978a6a3bb3497664e814abc67054ccce590"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-06T11:22:53+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
-    },
-    {
-      "lead_id": "lead:1549e643956a76dd31aa84dc",
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "urls": [
-        "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4c246a340bffa3dabee138ab0bdc94a52eb34e0f5d50cd4344033efb3c434672"
-      ],
-      "observations": [
-        {
-          "input_id": "325a2d06cee138cc11ca9d61312d5ad710721f602dd5c8f46e6d89fc8badfb7e",
-          "version": "4c246a340bffa3dabee138ab0bdc94a52eb34e0f5d50cd4344033efb3c434672",
-          "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "325a2d06cee138cc11ca9d61312d5ad710721f602dd5c8f46e6d89fc8badfb7e"
+        "37462bf6c232217ad34a1f77ee1188044287e816a84601fdd3f0ea7f24acdd4f"
       ],
       "channels": [
         "discovery"
@@ -757,13 +599,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
     },
     {
-      "lead_id": "lead:1654970740f6b5cb7e3d41d9",
-      "title": "Leaders demand action on Mt Elgon teen pregnancies as First Lady pledges Sh1m",
+      "lead_id": "lead:387f32e50c0b16d0ae6f7461",
+      "title": "Solomon Islands-Australia relations",
       "urls": [
-        "https://www.kenyanews.go.ke/leaders-demand-action-on-mt-elgon-teen-pregnancies-as-first-lady-pledges-sh1m/"
+        "https://sibconline.com.sb/category/solomon-islands-australia-relations/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -771,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b7e233217a65fbe857d55054fff921a30348b362ef45d85977db59771d42f0a7"
+        "4b31f1f495c4fe24a8f6966930c41cdba9b2d1f351ac1e8aa9f9a2076c8dc47a"
       ],
       "observations": [
         {
-          "input_id": "c7607a43f15bca67de404aa4475f6ff1d78e7b787545929f51c8b497014ddf14",
-          "version": "b7e233217a65fbe857d55054fff921a30348b362ef45d85977db59771d42f0a7",
-          "title": "Leaders demand action on Mt Elgon teen pregnancies as First Lady pledges Sh1m",
+          "input_id": "e702fd18bd5d189711a6d5e372bcac0f99055df0a83f28f2e39c2240cb785923",
+          "version": "4b31f1f495c4fe24a8f6966930c41cdba9b2d1f351ac1e8aa9f9a2076c8dc47a",
+          "title": "Solomon Islands-Australia relations",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "c7607a43f15bca67de404aa4475f6ff1d78e7b787545929f51c8b497014ddf14"
+        "e702fd18bd5d189711a6d5e372bcac0f99055df0a83f28f2e39c2240cb785923"
       ],
       "channels": [
         "discovery"
@@ -795,11 +637,167 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-06T11:22:53+00:00",
-      "first_seen_at": "2026-12-06T11:22:53+00:00"
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:3979b0ce6ffe74b8e86ebb83",
+      "title": "LASTMA rolls out night patrols ahead of Detty December",
+      "urls": [
+        "https://punchng.com/lastma-rolls-out-night-patrols-ahead-of-detty-december/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d1e0e04566c462e4dc3640647614ce1e2fab5e0b002810279028182fc9ebe458"
+      ],
+      "observations": [
+        {
+          "input_id": "5a89448c093f5af7f10729192e659933c151ac037e75f39f5bdd65af7c20b9be",
+          "version": "d1e0e04566c462e4dc3640647614ce1e2fab5e0b002810279028182fc9ebe458",
+          "title": "LASTMA rolls out night patrols ahead of Detty December",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "5a89448c093f5af7f10729192e659933c151ac037e75f39f5bdd65af7c20b9be"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:3aaa490af3383a18f75cdf79",
+      "title": "Karachi's Safoora Flyover’s first level opened to traffic",
+      "urls": [
+        "https://www.dawn.com/news/2049487/karachis-safoora-flyovers-first-level-opened-to-traffic"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "23bd712c4b926cdec9c605eede4672fd01d6d90c1af17d4bb877c1ad03dd3352"
+      ],
+      "observations": [
+        {
+          "input_id": "0ec8b0822b3d5b371011e342ad7c4ddf8c1ed94aabfd3f900b5b8d986b4178a7",
+          "version": "23bd712c4b926cdec9c605eede4672fd01d6d90c1af17d4bb877c1ad03dd3352",
+          "title": "Karachi's Safoora Flyover’s first level opened to traffic",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "0ec8b0822b3d5b371011e342ad7c4ddf8c1ed94aabfd3f900b5b8d986b4178a7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:3acc551b82e4f424f59e0005",
+      "title": "Five bodies found in Kech, Nasirabad",
+      "urls": [
+        "https://www.dawn.com/news/2049550/five-bodies-found-in-kech-nasirabad"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "619c11050ff7e37775902d0b6ee607b0f3374f22e0391ecf65ac5de57bf7f0c3"
+      ],
+      "observations": [
+        {
+          "input_id": "24e1ced47e87f1e3574f4f547283bac6bcbf22ba7d25cca036b5e1c74a1de9c0",
+          "version": "619c11050ff7e37775902d0b6ee607b0f3374f22e0391ecf65ac5de57bf7f0c3",
+          "title": "Five bodies found in Kech, Nasirabad",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "24e1ced47e87f1e3574f4f547283bac6bcbf22ba7d25cca036b5e1c74a1de9c0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
+    },
+    {
+      "lead_id": "lead:3b78db588ed67a45c087e577",
+      "title": "Handbal: România, la prima victorie la EURO 2026",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/sport/handbal-romania-la-prima-victorie-la-euro-2026-id238645.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "25367c4a557b3860712731352a055e90949a8623203b9baf596feff307ba03e3"
+      ],
+      "observations": [
+        {
+          "input_id": "958cf6dce38c6c3b4b042b6b3fae8163c96fab1085da3315774fea9a70d8d820",
+          "version": "25367c4a557b3860712731352a055e90949a8623203b9baf596feff307ba03e3",
+          "title": "Handbal: România, la prima victorie la EURO 2026",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "958cf6dce38c6c3b4b042b6b3fae8163c96fab1085da3315774fea9a70d8d820"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T06:06:30+00:00",
+      "first_seen_at": "2026-12-07T06:06:30+00:00"
     }
   ],
-  "remaining_actionable": 8803,
+  "remaining_actionable": 8796,
   "priority_item_ids": [
     "lead:5ec986490a14c08bb5a4dd29",
     "lead:a2730d12b8894d74ba2236c1",
@@ -811,19 +809,19 @@
     "lead:ddc16e3b8b22d80b525fd917",
     "lead:e1c66414426139d4d5f45a35",
     "lead:2a86573bf4fd5515fe8ebb2f",
-    "lead:d74e0b4e83c6c47e319675d1",
     "lead:11a3b2a67d8d9c57e74b16a1",
     "lead:1d4556ee37520729e2a2d814",
-    "lead:6ba23528667c3335cd5864c0"
+    "lead:204f7dec0b86cbc546eaab46",
+    "lead:84516bd38323924953a56c64"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:11b9f342d8645ce192383f4c",
-    "lead:133d34eb0b88870e48138ad4",
-    "lead:13625539ac54f14a0c70304d",
-    "lead:138955f462e67210de3e4fb3",
-    "lead:1549e643956a76dd31aa84dc",
-    "lead:1654970740f6b5cb7e3d41d9"
+    "lead:37f45aa5820492b0b28458bc",
+    "lead:387f32e50c0b16d0ae6f7461",
+    "lead:3979b0ce6ffe74b8e86ebb83",
+    "lead:3aaa490af3383a18f75cdf79",
+    "lead:3acc551b82e4f424f59e0005",
+    "lead:3b78db588ed67a45c087e577"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124806

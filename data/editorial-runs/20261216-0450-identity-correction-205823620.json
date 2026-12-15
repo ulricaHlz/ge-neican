@@ -1,0 +1,209 @@
+{
+  "run_id": "20261216-0450-identity-correction-205823620",
+  "input_file": "20261216-0450-identity-correction-205823620.json",
+  "input_hash": "d85e9d5d5fe1626021c340d8073b277ceb17ad8b26ddb591c6b02229ed7ac9a3",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-15T20:58:23.620Z",
+  "processed_at": "2026-12-15T20:58:44+00:00",
+  "coverage_notes": "重要纠正：rotation-b在刷新摘要后仍按旧数组序号索引，导致ICC四项候选及Dawn批准、若干暂缓/排除身份错配。此次使用初始快照固定lead_id、input_id、version逐项回读，提交实际证据和更正结果；不删除旧审计、不改公开日档。ICC原事实可核读，沿原事件补充金融交易比例；错配候选重新审核，未取得原文/登记来源或存在分歧者暂缓。旧回执中的错误映射不能视为正确证据，最新决定应覆盖对应版本。核读Dawn、AA、AOL、ICIR、Punch、El Peruano、ABC、半岛电视台、Ynet；本轮仍缺大洋洲新增。",
+  "decisions": [
+    {
+      "lead_id": "lead:8ea2893494e3d525b4be51b6",
+      "title": "Gaza conjoined newborn twins need urgent evacuation",
+      "candidate_ids": [
+        "lead:8ea2893494e3d525b4be51b6",
+        "ccd9de0d49ebcbc9f3fffa922f9b1f9881685aea32b9b12efb4f2c6d00520a4c"
+      ],
+      "lead_versions": [
+        "d95e0533c557ef9457eebdcb511b8383ec769d3681f363bd13aff92af3e87847"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss"
+        }
+      ],
+      "reason": "半岛电视台视频URL及去追踪参数URL均返回不可访问，未获得正文或转录；纠正错误的ICC关联。",
+      "retry_at": "2026-12-16T00:58:23.620Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:f83881b00e596280a3ea83ff",
+      "title": "EU moves to scrap proposed Horizon sanctions",
+      "candidate_ids": [
+        "lead:f83881b00e596280a3ea83ff",
+        "6abe7228f1016c90ed691536acc5be7b42d576f3a145e0c7338992fa959f4f4c"
+      ],
+      "lead_versions": [
+        "e3c662f3dae66f6052b7c3e0eafd9312ec54492852a9e6032e9e4b92df3bf424"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ynetnews.com/article/rky511trx7l"
+        }
+      ],
+      "reason": "实际核读Ynet报道，卡拉斯拟启动撤回Horizon限制提案流程；EEAS公开讲话未确认此具体步骤，相关媒体对确认程度有差异，暂缓独立结论；纠正错误的ICC关联。",
+      "retry_at": "2026-12-16T00:58:23.620Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:85f808791160c29ceb1f7dec",
+      "title": "Rivers attack: Wike demands identities of two slain ADC supporters",
+      "candidate_ids": [
+        "lead:85f808791160c29ceb1f7dec",
+        "9070a93fb716a38e9336db7e9b27411e2a692fc413184de1b1a444d2a44a303f"
+      ],
+      "lead_versions": [
+        "e5eb1defe409cfe7fcde87884c7816659d8a9c7153af4c7eade353bf056bf842"
+      ],
+      "sources": [
+        {
+          "url": "https://punchng.com/rivers-attack-wike-demands-identities-of-two-slain-adc-supporters/"
+        }
+      ],
+      "reason": "实际核读Punch 12月14日部长质疑相关伤亡主张，反对党表示愿保密提交证据；来源未登记，待换源并关联既有尼日利亚竞选事件。纠正上一批错误的Dawn映射。",
+      "retry_at": "2026-12-16T00:58:23.620Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:8b69cc5537e8f8eb03197ae3",
+      "title": "Rivers attack: ADC withholds identities of two slain supporters, demands probe",
+      "candidate_ids": [
+        "lead:8b69cc5537e8f8eb03197ae3",
+        "506d913af16753a7a63313fa773272199d81ad34f29f6de9c1b28a5f1a0867d2"
+      ],
+      "lead_versions": [
+        "920507fb40602213a70306a6b10f3562443f56150ef58e5cde6054a10374d610"
+      ],
+      "sources": [
+        {
+          "url": "https://punchng.com/rivers-attack-adc-withholds-identities-of-two-slain-supporters-demands-probe/"
+        }
+      ],
+      "reason": "实际核读Punch 12月14日反对党声明，身份按家属请求不公开，可向调查方保密提交；该媒体未登记，待换已登记地区媒体。",
+      "retry_at": "2026-12-16T00:58:23.620Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:61f6bcfced3dc4139694c361",
+      "title": "La Fuerza Aérea y la Marina Guerra del Perú intensificaron sus operaciones de evacuación aeromédica en el norte del país para garantizar el traslado oportuno de pacientes que requieren atención especializada ante las emergencias ocasionadas por el fenómeno El Niño.",
+      "candidate_ids": [
+        "lead:61f6bcfced3dc4139694c361",
+        "1fe9c5c4b4bc0cf38084c540b8e12c77332607a283aa331f0ab6435943baa02a"
+      ],
+      "lead_versions": [
+        "2bcdb19e9a3b00c18c991838edda3b9a4027382560cb7ddc2083bd0a3a8218a7"
+      ],
+      "sources": [
+        {
+          "url": "https://elperuano.pe/noticia/310937-fap-y-marina-refuerzan-puentes-aereos-para-trasladar-a-pacientes-que-necesitan-atencion-medica"
+        }
+      ],
+      "reason": "实际核读El Peruano 12月14日07:45报道，秘鲁军方加强灾害医疗转运；具体媒体尚未登记，待替代官方原文核验。",
+      "retry_at": "2026-12-16T00:58:23.620Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:2afed3a06ab71e94c1837187",
+      "title": "Israel: Gadi Eisenkot are şanse mari să devină premier",
+      "candidate_ids": [
+        "lead:2afed3a06ab71e94c1837187",
+        "2b835aa6ecd152f34766b3c55a999d3442678bda2dc3ba8149866e3068901d7d"
+      ],
+      "lead_versions": [
+        "01d19d0a5fd7939f29e9d7ca7cb4fc27cd2b3e78ca4fbeaa951fe02396b29bbc"
+      ],
+      "sources": [
+        {
+          "url": "https://www.romania-actualitati.ro/stiri/in-lume/israel-gadi-eisenkot-are-sanse-mari-sa-devina-premier-id238888.html"
+        }
+      ],
+      "reason": "实际核读罗马尼亚广播12月10日组阁前报道；已有就任结果，原预测不再新增。纠正上一批误关联尼日利亚银行评论。",
+      "related_event_id": "20261209-israel-eisenkot-coalition-agreement",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:baf2605bb284f2779b739a06",
+      "title": "Drone attack on Sudan’s capital Khartoum kills one",
+      "candidate_ids": [
+        "lead:baf2605bb284f2779b739a06",
+        "fb497f4d2ac63e9c7d1c119dc0c72122bad9dd23b3acab39edfb611452d8dbdd"
+      ],
+      "lead_versions": [
+        "aed6b3ac802bf10a60da2c65229e4854c152988800384056b3325bd63030d7fa"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss"
+        }
+      ],
+      "reason": "实际核读半岛电视台与AFP 12月14日报道；与已入库同日苏丹医生网络伤亡声明、军方指控及埃塞俄比亚此前否认一致，无实质新增。",
+      "related_event_id": "20261214-sudan-khartoum-drone-ethiopia-claim",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:9f0da756ec05164bc00caff8",
+      "title": "After years of failure, Indigenous policy desperately needs a reset",
+      "candidate_ids": [
+        "lead:9f0da756ec05164bc00caff8",
+        "056b903f24f73080fce008cad0d41468929aa438e9fadf4dd8c2ea54c33d0d17"
+      ],
+      "lead_versions": [
+        "c34bb03b83017c1891504a3a034e921089c5c86d97de12875cffe1d7f5cd33d7"
+      ],
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-11/indigenous-policy-needs-reset-after-years-of-failure/107485730"
+        }
+      ],
+      "reason": "实际核读ABC 12月11日评论，对澳大利亚原住民政策提出分析建议，不作为独立新事件；其提及议会调查报告需另行核对原文。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:9ea201bbbb4dcfbde9d2063c",
+      "title": "The most powerful people controlling Nigerian banks",
+      "candidate_ids": [
+        "lead:9ea201bbbb4dcfbde9d2063c",
+        "b91a16270d94874f27112d2099c7373b08620ddc31355b55ddeef66fe80381c3"
+      ],
+      "lead_versions": [
+        "b8c0cc39aebe0bfb820d245cc2148262d88251b3692aa33b54574dcd2f2970c7"
+      ],
+      "sources": [
+        {
+          "url": "https://nairametrics.com/2026/12/10/the-most-powerful-people-controlling-nigerian-banks/"
+        }
+      ],
+      "reason": "实际核读Nairametrics 12月10日银行股权人物盘点，非当日新政策或重大股权变动；排除并纠正上一批错误的以色列关联。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261215-icc-sakharov-eu-sanctions-protection",
+      "title": "AOL刊载报道：国际刑事法院获萨哈罗夫奖并呼吁欧盟保障其运作",
+      "decision": "approved",
+      "reason": "补充法院金融运作对欧盟的依赖及明确的正确四个同事件候选；原错误候选分别另行审核。",
+      "approval_file": "editorial-0116c1f1c7df4a303919e09a.json"
+    },
+    {
+      "lead_id": "20261215-pakistan-balochistan-reko-diq-resolution",
+      "title": "《黎明报》：俾路支省议会通过谴责雷科迪克矿业项目遇袭的决议",
+      "decision": "approved",
+      "reason": "跨国矿业投资安全及地方议会正式回应。",
+      "approval_file": "editorial-666a941d98567b14b0112ca4.json"
+    },
+    {
+      "lead_id": "20261215-hamas-badran-gaza-next-phase-interview",
+      "title": "阿纳多卢通讯社：哈马斯官员谈加沙停火与下一阶段政治角色",
+      "decision": "approved",
+      "reason": "加沙治理与停火谈判相关的具体公开政治表态。",
+      "approval_file": "editorial-477ed0b014fe2e1903c6e285.json"
+    },
+    {
+      "lead_id": "20261210-nigeria-ghana-unaccredited-institutions-warning",
+      "title": "尼日利亚ICIR：尼日利亚高校监管部门警示七所未获认证的机构",
+      "decision": "approved",
+      "reason": "两国教育监管机构交叉通报及学历认可问题；旧日期补录。",
+      "approval_file": "editorial-0df20b58170fea1f6cced443.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

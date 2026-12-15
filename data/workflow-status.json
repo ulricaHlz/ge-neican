@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T20:54:09+00:00",
+  "generated_at": "2026-12-15T20:58:50+00:00",
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 74,
-      "pending": 11373,
-      "processed": 492,
-      "recheck_due": 70,
-      "retry_due": 146,
+      "held": 56,
+      "pending": 11371,
+      "processed": 497,
+      "recheck_due": 71,
+      "retry_due": 160,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-15T20:54:09+00:00",
+    "generated_at": "2026-12-15T20:58:50+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 222,
-      "due": 204,
-      "closed": 161
+      "open": 217,
+      "due": 208,
+      "closed": 168
     },
     "due_items": [
       {
@@ -294,67 +294,64 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 192
+    "remaining_due": 196
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261216-0450-rotation-b-205340485.json",
-    "reviewed_at": "2026-12-15T20:53:40.485Z",
+    "audit_file": "data/editorial-runs/20261216-0450-identity-correction-205823620.json",
+    "reviewed_at": "2026-12-15T20:58:23.620Z",
     "stored_event_ids": [
-      "20261214-us-triumphal-arch-appeal",
+      "20261210-nigeria-ghana-unaccredited-institutions-warning",
+      "20261215-hamas-badran-gaza-next-phase-interview",
       "20261215-icc-sakharov-eu-sanctions-protection",
-      "20261215-yemen-gulf-of-aden-bulk-carrier-boarding"
+      "20261215-pakistan-balochistan-reko-diq-resolution"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:101c668f35dbdec74912bb4d",
-        "reason": "RNZ原文打不开且搜索域名被robots限制；核读美联社同事件12月15日报道，现有记录已覆盖供货中断，但无法确认RNZ有无新进展。"
+        "lead_id": "lead:8ea2893494e3d525b4be51b6",
+        "reason": "半岛电视台视频URL及去追踪参数URL均返回不可访问，未获得正文或转录；纠正错误的ICC关联。"
       },
       {
-        "lead_id": "lead:baf2605bb284f2779b739a06",
-        "reason": "原链接打开失败，搜索取得采访部分内容，未完整核对采访正文及新主张。"
+        "lead_id": "lead:f83881b00e596280a3ea83ff",
+        "reason": "实际核读Ynet报道，卡拉斯拟启动撤回Horizon限制提案流程；EEAS公开讲话未确认此具体步骤，相关媒体对确认程度有差异，暂缓独立结论；纠正错误的ICC关联。"
       },
       {
-        "lead_id": "lead:61f6bcfced3dc4139694c361",
-        "reason": "半岛电视台视频页面打不开，未获得正文或实际转录。"
+        "lead_id": "lead:85f808791160c29ceb1f7dec",
+        "reason": "实际核读Punch 12月14日部长质疑相关伤亡主张，反对党表示愿保密提交证据；来源未登记，待换源并关联既有尼日利亚竞选事件。纠正上一批错误的Dawn映射。"
       },
       {
         "lead_id": "lead:8b69cc5537e8f8eb03197ae3",
-        "reason": "Ynet具体链接无法打开，未确认欧盟Horizon提案撤回的法律阶段。"
+        "reason": "实际核读Punch 12月14日反对党声明，身份按家属请求不公开，可向调查方保密提交；该媒体未登记，待换已登记地区媒体。"
       },
       {
-        "lead_id": "lead:9f0da756ec05164bc00caff8",
-        "reason": "Nairametrics正文已读，确认尼日利亚监管机构12月10日发布七所机构学历不受认可的警告，但该媒体未在现行登记清单，需换源核对监管公告。"
-      },
-      {
-        "lead_id": "20261215-pakistan-balochistan-reko-diq-resolution",
-        "reason": "Publication gate: editorial-f0d56530c1df6fd0d3561478.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
+        "lead_id": "lead:61f6bcfced3dc4139694c361",
+        "reason": "实际核读El Peruano 12月14日07:45报道，秘鲁军方加强灾害医疗转运；具体媒体尚未登记，待替代官方原文核验。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-16",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 5,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "欧洲": {
         "new_publications": 2,
         "recent_new_events": 2,
         "older_backfills": 0,
         "earlier_event_dates": 2,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -374,10 +371,10 @@
         "target_gap": 8
       },
       "非洲": {
-        "new_publications": 0,
+        "new_publications": 1,
         "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -423,11 +420,12 @@
     "胡塞沙特战区": {
       "event_ids": [
         "20261214-eu-kallas-israel-visit-priorities",
+        "20261215-hamas-badran-gaza-next-phase-interview",
         "20261215-yemen-gulf-of-aden-bulk-carrier-boarding"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     }
   },
   "audio": {

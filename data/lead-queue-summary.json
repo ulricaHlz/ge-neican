@@ -1,15 +1,171 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T16:52:05+00:00",
+  "generated_at": "2026-12-15T19:43:15+00:00",
   "counts": {
-    "held": 75,
+    "held": 67,
     "pending": 10884,
-    "processed": 485,
-    "recheck_due": 67,
-    "retry_due": 137,
+    "processed": 482,
+    "recheck_due": 70,
+    "retry_due": 145,
     "update_candidate": 24
   },
   "items": [
+    {
+      "lead_id": "lead:7968b6803b31ab30d4d92786",
+      "title": "EU’s 22nd Sanctions Package Against Russia to Target Crypto, Energy and Banks",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/14/54424_eus_22nd_sanctions_package.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7c11e046ccbccfbc191286c2de67a9ae0dc67c7500fd5b0ad5523831e8754b09"
+      ],
+      "observations": [
+        {
+          "input_id": "644be66711bc3d6e7f1bcb037676e48a8422794734943ce6112082cab3f860bc",
+          "version": "7c11e046ccbccfbc191286c2de67a9ae0dc67c7500fd5b0ad5523831e8754b09",
+          "title": "EU’s 22nd Sanctions Package Against Russia to Target Crypto, Energy and Banks",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "644be66711bc3d6e7f1bcb037676e48a8422794734943ce6112082cab3f860bc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T16:59:47.174000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:a7b58680d3adf37fb149658e",
+      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168993"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219"
+      ],
+      "observations": [
+        {
+          "input_id": "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee",
+          "version": "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219",
+          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "联合国新闻具体feed链接打开返回URL not accessible；既有海地撤离事件，尚不能核实新数字。",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
+    },
+    {
+      "lead_id": "lead:beda9f4d5b87dd555f072462",
+      "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+      "urls": [
+        "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604"
+      ],
+      "observations": [
+        {
+          "input_id": "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29",
+          "version": "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604",
+          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "DW具体网页打开失败，尚不能比对其与已收录英国制裁的增量。",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:c8be1e4c668c046dd6dd344a",
+      "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
+      "urls": [
+        "https://www.dawn.com/news/2051171/constable-among-10-injured-in-suspected-drone-attack-near-police-checkpost-in-bannu-sources"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8"
+      ],
+      "observations": [
+        {
+          "input_id": "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9",
+          "version": "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8",
+          "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "黎明报具体链接打开失败，未核实巴努事件。",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
     {
       "lead_id": "lead:0fdaa48d6dd090053cdd6e85",
       "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
@@ -206,10 +362,10 @@
       "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:24df288de1f7539258d96580",
-      "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+      "lead_id": "lead:2ec557fdf3b8711abde55281",
+      "title": "News Central demands action after attack on Abuja journalist",
       "urls": [
-        "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans"
+        "https://punchng.com/news-central-demands-action-after-attack-on-abuja-journalist/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -217,38 +373,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054"
+        "d28cc1a7161642d9d518b516f99118ebd639b8f6d81d163a91763c46ab41e25c"
       ],
       "observations": [
         {
-          "input_id": "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1",
-          "version": "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054",
-          "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+          "input_id": "210efb802c292c36e176bcec675870f282a132d93706c4f09a8418844fe8f71b",
+          "version": "d28cc1a7161642d9d518b516f99118ebd639b8f6d81d163a91763c46ab41e25c",
+          "title": "News Central demands action after attack on Abuja journalist",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1"
+        "210efb802c292c36e176bcec675870f282a132d93706c4f09a8418844fe8f71b"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "PBS具体原文不可访问；无法判断是否有原事件未覆盖的实质性进展。",
-      "retry_at": "2026-12-15T04:47:43.789000+00:00",
+      "reason": "本轮已读Punch记者正文，报道源为电视台声明；Punch未列入现行newsroom_hosts，仍缺独立准入来源及是否针对新闻职业的证据。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:8b93d82403443273d7648465",
-      "title": "9 more Palestinians fall prey to Israel's ongoing Gaza ceasefire violations",
+      "lead_id": "lead:3f52b3368f3dfd556e8ad635",
+      "title": "Cuba boosts defences as Trump plays down reports of attack plans",
       "urls": [
-        "https://aa.com.tr/en/middle-east/9-more-palestinians-fall-prey-to-israels-ongoing-gaza-ceasefire-violations/4156499"
+        "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -256,272 +412,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e6bff466562eb22774ea2cd4de9b89f716e07637bf47dd97554e6d9590de8594"
+        "54e69ee7be791aa3be35682b9384b2825089f4c2a5c9cacfaae7a270e65df454"
       ],
       "observations": [
         {
-          "input_id": "2fb277e36f3e4d25f3bc0789d9cb0743a92841e75469cd7d7470a69c6a53788e",
-          "version": "e6bff466562eb22774ea2cd4de9b89f716e07637bf47dd97554e6d9590de8594",
-          "title": "9 more Palestinians fall prey to Israel's ongoing Gaza ceasefire violations",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2fb277e36f3e4d25f3bc0789d9cb0743a92841e75469cd7d7470a69c6a53788e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际核读安纳多卢12月12日报道，汇总包含已收录的医院新生儿事件及前次受伤者死亡；暂不能分离其余病例和已发记录的重叠范围，避免把总数作为新增。",
-      "retry_at": "2026-12-15T04:47:43.789000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:916cfe0fb3cc4d3732377065",
-      "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/si-injured-al-attack-barguna-pistol-snatched-4359296"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417"
-      ],
-      "observations": [
-        {
-          "input_id": "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5",
-          "version": "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417",
-          "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体原文不可访问，未获正文，不能核对该地方案件的公共影响。",
-      "retry_at": "2026-12-15T04:47:43.789000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:e1c66414426139d4d5f45a35",
-      "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
-      "urls": [
-        "https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a"
-      ],
-      "observations": [
-        {
-          "input_id": "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb",
-          "version": "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a",
-          "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "CBC具体URL不可访问，未核实宗教场所重开事实，既有安保记录不证明本项。",
-      "retry_at": "2026-12-15T04:47:43.789000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:323744d86611bb4e9d5a59fd",
-      "title": "Kherson CHP Plant Will Not Operate This Winter After Russian Attack, Says Prokudin",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/11/53999_kherson_chp_plant_operate_winter.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ded29d6e75526a3af75297ef6875205ff5019dfa95f7c8e0aeaa597940a3c373"
-      ],
-      "observations": [
-        {
-          "input_id": "6ffb10553e265d60f7388c84e284d56a55c0b73905ddffc143b5ad398e99f573",
-          "version": "ded29d6e75526a3af75297ef6875205ff5019dfa95f7c8e0aeaa597940a3c373",
-          "title": "Kherson CHP Plant Will Not Operate This Winter After Russian Attack, Says Prokudin",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6ffb10553e265d60f7388c84e284d56a55c0b73905ddffc143b5ad398e99f573"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua正文已核读，地方政府称热电厂今冬不能恢复；替代来源报道亦引用同一地方官员，来源未登记且与现有乌能源设施事件可能重合，需确认原event_id及登记来源。",
-      "retry_at": "2026-12-14T20:55:31.088000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:62cb42d9b1b8e60aea66d94c",
-      "title": "Northeast State police foil attack on Somali army commander’s residence",
-      "urls": [
-        "https://www.hiiraan.com/security4/2026/Dec/206979/northeast_state_police_foil_attack_on_somali_army_commanders_residence.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a0ff415289ff57ccd6196bf50bb3591bbc0b1b0f4fcfe27ab3d4ab7bfb6068ef"
-      ],
-      "observations": [
-        {
-          "input_id": "c41822142b45c3ce8164472d58ecf77a3e70f1d05bd0a4f7a47aed20b0824bc4",
-          "version": "a0ff415289ff57ccd6196bf50bb3591bbc0b1b0f4fcfe27ab3d4ab7bfb6068ef",
-          "title": "Northeast State police foil attack on Somali army commander’s residence",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c41822142b45c3ce8164472d58ecf77a3e70f1d05bd0a4f7a47aed20b0824bc4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Hiiraan具体原文不可访问，尚未核读索马里警方声明。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
-      "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
-      "urls": [
-        "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b"
-      ],
-      "observations": [
-        {
-          "input_id": "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45",
-          "version": "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b",
-          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "France24具体原文不可访问，尚不能判断是否有调查新进展。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
-    },
-    {
-      "lead_id": "lead:97c5a69b54066a5b1b89eff1",
-      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9"
-      ],
-      "observations": [
-        {
-          "input_id": "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec",
-          "version": "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9",
-          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "input_id": "c530619570f9fa934f43821609f4a16e094a3004d2b93cf85f04721aca7c91ec",
+          "version": "54e69ee7be791aa3be35682b9384b2825089f4c2a5c9cacfaae7a270e65df454",
+          "title": "Cuba boosts defences as Trump plays down reports of attack plans",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec"
+        "c530619570f9fa934f43821609f4a16e094a3004d2b93cf85f04721aca7c91ec"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-15T06:49:37+08:00",
-      "related_event_ids": [],
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [
+        "20261212-cuba-national-defense-priority"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:b17693a2ff192bf53f281d3e",
-      "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+      "lead_id": "lead:9295b7feaae676a906dc41f9",
+      "title": "央视网消息（新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位。",
       "urls": [
-        "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+        "https://finance.people.com.cn/n1/2026/1213/c1004-40850198.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -529,38 +453,79 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b"
+        "36f0de0e22e16e7556a471b530d24088511848337312fcaf23fffdbe2f634d6d"
       ],
       "observations": [
         {
-          "input_id": "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f",
-          "version": "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b",
-          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "input_id": "ccd60c6e6591c084f534bb3bcf03f3f4e904a3654108a4b90813cdd28b2a6ea3",
+          "version": "36f0de0e22e16e7556a471b530d24088511848337312fcaf23fffdbe2f634d6d",
+          "title": "央视网消息（新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位。",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ccd60c6e6591c084f534bb3bcf03f3f4e904a3654108a4b90813cdd28b2a6ea3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [
+        "20261213-china-beidou-industrial-adoption-data"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:ab0b14d7f705cfca5d56060a",
+      "title": "Haiti: Gang violence near capital city sees thousands evacuated",
+      "urls": [
+        "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "426375b0e254e9665539889e2f268feb83d6e799469d3ad43467e5e3b85708a3"
+      ],
+      "observations": [
+        {
+          "input_id": "97a81c12fbd00688ae8a03113da29c88aa40b5fe44ac93de94d16e2c714912f7",
+          "version": "426375b0e254e9665539889e2f268feb83d6e799469d3ad43467e5e3b85708a3",
+          "title": "Haiti: Gang violence near capital city sees thousands evacuated",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f"
+        "97a81c12fbd00688ae8a03113da29c88aa40b5fe44ac93de94d16e2c714912f7"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "France24具体网页仍不可访问，路透社原事件已收录；未核读本候选新细节，不以父事件替代核验。",
-      "retry_at": "2026-12-15T00:56:40.746000+00:00",
+      "reason": "DW原文再次访问失败，无法核对既有海地事件是否有新增数字。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:f1ec056fa0f627c668c602ea",
-      "title": "EU announces economic protection measures",
+      "lead_id": "lead:a599a1e587000501108894ff",
+      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
       "urls": [
-        "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -568,19 +533,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6ca230c5309b5ed94c2f2a710752706e97009a0fd488790812eac27b32df6a83"
+        "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176"
       ],
       "observations": [
         {
-          "input_id": "e188bc1c90bea39f498fc5629e759c0c6af9dfbad66979ecbca024c255e436ea",
-          "version": "6ca230c5309b5ed94c2f2a710752706e97009a0fd488790812eac27b32df6a83",
-          "title": "EU announces economic protection measures",
+          "input_id": "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac",
+          "version": "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176",
+          "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频页访问失败，未取得正文或转录。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:56+00:00",
+      "first_seen_at": "2026-12-13T07:36:56+00:00"
+    },
+    {
+      "lead_id": "lead:b409c141a94205e419cd4ffe",
+      "title": "Cash-only eateries face FBR action",
+      "urls": [
+        "https://www.dawn.com/news/2049982/cash-only-eateries-face-fbr-action"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1f2e93f135b64e61be2540c8732cafe84c505c594b1e395a6dd02fff1adf348d"
+      ],
+      "observations": [
+        {
+          "input_id": "b7b8bc931b2578a3d9d3752b48da6a887e3a0b950b7d6a3ae862c598af652835",
+          "version": "1f2e93f135b64e61be2540c8732cafe84c505c594b1e395a6dd02fff1adf348d",
+          "title": "Cash-only eateries face FBR action",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "e188bc1c90bea39f498fc5629e759c0c6af9dfbad66979ecbca024c255e436ea"
+        "b7b8bc931b2578a3d9d3752b48da6a887e3a0b950b7d6a3ae862c598af652835"
       ],
       "channels": [
         "discovery"
@@ -592,14 +596,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:f2129b3a37a58c5c4e3a108c",
-      "title": "Trump lashes out at Fed after US interest rate hike",
+      "lead_id": "lead:b4998edd9dedce878c660347",
+      "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era",
       "urls": [
-        "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
+        "https://www.channelnewsasia.com/business/music-streaming-spotify-cuts-jobs-6647791"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -607,19 +611,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c8c18f8b28cc6c20f7c698f738dc256bc08a6ff97d86d78f6c187f4b4b12a9a5"
+        "789909b8ec8e87ef11ad1831aaeb6ce3d9f53657071f9ab16d0ebe9bd284db58"
       ],
       "observations": [
         {
-          "input_id": "8c3db20c78c7e3720213804d3c110be81f983ae35acfa4a1531a194d5698b326",
-          "version": "c8c18f8b28cc6c20f7c698f738dc256bc08a6ff97d86d78f6c187f4b4b12a9a5",
-          "title": "Trump lashes out at Fed after US interest rate hike",
+          "input_id": "f7ae5a9d7f080f82c9c4a7b9c050c4fc4952020686a2ef4108688743a400f9c5",
+          "version": "789909b8ec8e87ef11ad1831aaeb6ce3d9f53657071f9ab16d0ebe9bd284db58",
+          "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "8c3db20c78c7e3720213804d3c110be81f983ae35acfa4a1531a194d5698b326"
+        "f7ae5a9d7f080f82c9c4a7b9c050c4fc4952020686a2ef4108688743a400f9c5"
       ],
       "channels": [
         "discovery"
@@ -631,14 +635,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:f25a105b8d654aded18199ae",
-      "title": "Reuters: Greenland Urges NATO to Step Up Military Presence in the Arctic",
+      "lead_id": "lead:b51ac9a0e58f690b430156fc",
+      "title": "Recovered assets must benefit Ghanaians - Mary Addah",
       "urls": [
-        "https://en.lb.ua/news/2026/12/09/53718_reuters_greenland_urges_nato.html"
+        "https://www.graphic.com.gh/news/politics/ghana-news-recovered-assets-must-benefit-ghanaians-mary-addah.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -646,19 +650,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "717ca3882f3f82533dba563cbdf8b00e1bfc36553bbd5345fb0a3383d07485cb"
+        "5148e27450bd85554bd464dc6a22ff473e8808ed11ee26a397524b077280dcb4"
       ],
       "observations": [
         {
-          "input_id": "5b7100a591e7891c0833edfafc41c3cff55e02d474a7c5ee20c15b342aecf6c7",
-          "version": "717ca3882f3f82533dba563cbdf8b00e1bfc36553bbd5345fb0a3383d07485cb",
-          "title": "Reuters: Greenland Urges NATO to Step Up Military Presence in the Arctic",
+          "input_id": "53674c6c17a4d447a20cb25c02a11f293086c55ee8b01817a37b65104e95489d",
+          "version": "5148e27450bd85554bd464dc6a22ff473e8808ed11ee26a397524b077280dcb4",
+          "title": "Recovered assets must benefit Ghanaians - Mary Addah",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "5b7100a591e7891c0833edfafc41c3cff55e02d474a7c5ee20c15b342aecf6c7"
+        "53674c6c17a4d447a20cb25c02a11f293086c55ee8b01817a37b65104e95489d"
       ],
       "channels": [
         "discovery"
@@ -670,14 +674,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:f2b7acdb70201f1d3f8acac5",
-      "title": "今年前11个月职工医保个账省内共济超570亿元",
+      "lead_id": "lead:b569c2eaa52c9ff75abee54e",
+      "title": "Pre-arrest bail of Imran’s sisters extended",
       "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261210/4507116_1.html"
+        "https://www.dawn.com/news/2049998/pre-arrest-bail-of-imrans-sisters-extended"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -685,19 +689,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ce006a69c13ed3876457b94684d1b5921373282aa47569edf9090503b3f98393"
+        "a8374cce7235fda079b263e46ceb139453f9745b2dfcf85441d745cb12ff71a0"
       ],
       "observations": [
         {
-          "input_id": "8b206e1622f5ce9dbe99094a9c47fc2dfaab58826a281babe01830e45470a899",
-          "version": "ce006a69c13ed3876457b94684d1b5921373282aa47569edf9090503b3f98393",
-          "title": "今年前11个月职工医保个账省内共济超570亿元",
+          "input_id": "bf4e035877914b70c0cee441fec2e2724479d02f321b0d2961a5905b15799a23",
+          "version": "a8374cce7235fda079b263e46ceb139453f9745b2dfcf85441d745cb12ff71a0",
+          "title": "Pre-arrest bail of Imran’s sisters extended",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "8b206e1622f5ce9dbe99094a9c47fc2dfaab58826a281babe01830e45470a899"
+        "bf4e035877914b70c0cee441fec2e2724479d02f321b0d2961a5905b15799a23"
       ],
       "channels": [
         "discovery"
@@ -709,14 +713,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:f2de10cb5d2ea516886e15ca",
-      "title": "$60B in losses to Iraqi economy from regional war: Government",
+      "lead_id": "lead:b5989a7ed8a2b9ad42eb7e23",
+      "title": "Trump admin to hire AI-savvy cybersecurity engineers",
       "urls": [
-        "https://aa.com.tr/en/middle-east/-60b-in-losses-to-iraqi-economy-from-regional-war-government/4153198"
+        "https://www.thedailystar.net/news/technology/news/trump-admin-hire-ai-savvy-cybersecurity-engineers-4356651"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -724,19 +728,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bfc80e25c4ed238d0462c1d95735412388eac297f8c502decea68c6735d920ac"
+        "05b4f5bb4a832087f44dbc564134dca3ffe7cacc4b5cac0b7ba77993a36e55d4"
       ],
       "observations": [
         {
-          "input_id": "bb6a01743a2e76d84a623e283e599999c017288ced3b2486027dbdca305e8c18",
-          "version": "bfc80e25c4ed238d0462c1d95735412388eac297f8c502decea68c6735d920ac",
-          "title": "$60B in losses to Iraqi economy from regional war: Government",
+          "input_id": "84638561faf08f5d3e803bc4726fb5d65ee1c213c90fe667e5bd453e8b7c240b",
+          "version": "05b4f5bb4a832087f44dbc564134dca3ffe7cacc4b5cac0b7ba77993a36e55d4",
+          "title": "Trump admin to hire AI-savvy cybersecurity engineers",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "bb6a01743a2e76d84a623e283e599999c017288ced3b2486027dbdca305e8c18"
+        "84638561faf08f5d3e803bc4726fb5d65ee1c213c90fe667e5bd453e8b7c240b"
       ],
       "channels": [
         "discovery"
@@ -748,14 +752,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:f301ae908ae1402b45872ba7",
-      "title": "Hombres armados matan a un profesor y secuestran a 25 estudiantes en el centro-sur de Nigeria",
+      "lead_id": "lead:b5ac739512395a8221b6e4a2",
+      "title": "Africa: All of Africa Today - December 9, 2026",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-hombres-armados-matan-profesor-secuestran-25-estudiantes-centro-sur-nigeria-20261209212341.html"
+        "https://allafrica.com/stories/202612090170.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -763,19 +767,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "07012cb08e0120daa867e4a07c4b2556b8124417929e3b4da4b885cc1d5cdcbd"
+        "8875d5043b870f5ead23b0112d110306f8f6fcccd3473a04affb072981e77a04"
       ],
       "observations": [
         {
-          "input_id": "4641b0a4f7eee034f0dc3b21e64a8114d672f9eb2eb90a27602d7a113a3e79c7",
-          "version": "07012cb08e0120daa867e4a07c4b2556b8124417929e3b4da4b885cc1d5cdcbd",
-          "title": "Hombres armados matan a un profesor y secuestran a 25 estudiantes en el centro-sur de Nigeria",
+          "input_id": "b7a1cc3e8a8cefffaa0450d9c39fd0382967f96fb98f4290abb5d61e7f220cae",
+          "version": "8875d5043b870f5ead23b0112d110306f8f6fcccd3473a04affb072981e77a04",
+          "title": "Africa: All of Africa Today - December 9, 2026",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4641b0a4f7eee034f0dc3b21e64a8114d672f9eb2eb90a27602d7a113a3e79c7"
+        "b7a1cc3e8a8cefffaa0450d9c39fd0382967f96fb98f4290abb5d61e7f220cae"
       ],
       "channels": [
         "discovery"
@@ -787,35 +791,35 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     }
   ],
-  "remaining_actionable": 11092,
+  "remaining_actionable": 11103,
   "priority_item_ids": [
+    "lead:7968b6803b31ab30d4d92786",
+    "lead:a7b58680d3adf37fb149658e",
+    "lead:beda9f4d5b87dd555f072462",
+    "lead:c8be1e4c668c046dd6dd344a",
     "lead:0fdaa48d6dd090053cdd6e85",
     "lead:49b43527b7ef99d6496580d4",
     "lead:b7a46eca46e2ca0c723a06a1",
     "lead:ba10c257ff9e3c05fd2dbf75",
     "lead:f84626c45d47e7867c6a7902",
-    "lead:24df288de1f7539258d96580",
-    "lead:8b93d82403443273d7648465",
-    "lead:916cfe0fb3cc4d3732377065",
-    "lead:e1c66414426139d4d5f45a35",
-    "lead:323744d86611bb4e9d5a59fd",
-    "lead:62cb42d9b1b8e60aea66d94c",
-    "lead:8a8f3765f8ee119f53d76bd7",
-    "lead:97c5a69b54066a5b1b89eff1",
-    "lead:b17693a2ff192bf53f281d3e"
+    "lead:2ec557fdf3b8711abde55281",
+    "lead:3f52b3368f3dfd556e8ad635",
+    "lead:9295b7feaae676a906dc41f9",
+    "lead:ab0b14d7f705cfca5d56060a",
+    "lead:a599a1e587000501108894ff"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:f1ec056fa0f627c668c602ea",
-    "lead:f2129b3a37a58c5c4e3a108c",
-    "lead:f25a105b8d654aded18199ae",
-    "lead:f2b7acdb70201f1d3f8acac5",
-    "lead:f2de10cb5d2ea516886e15ca",
-    "lead:f301ae908ae1402b45872ba7"
+    "lead:b409c141a94205e419cd4ffe",
+    "lead:b4998edd9dedce878c660347",
+    "lead:b51ac9a0e58f690b430156fc",
+    "lead:b569c2eaa52c9ff75abee54e",
+    "lead:b5989a7ed8a2b9ad42eb7e23",
+    "lead:b5ac739512395a8221b6e4a2"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124816

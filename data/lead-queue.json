@@ -1,15 +1,171 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T16:52:05+00:00",
+  "generated_at": "2026-12-15T19:43:15+00:00",
   "counts": {
-    "held": 75,
+    "held": 67,
     "pending": 10884,
-    "processed": 485,
-    "recheck_due": 67,
-    "retry_due": 137,
+    "processed": 482,
+    "recheck_due": 70,
+    "retry_due": 145,
     "update_candidate": 24
   },
   "entries": [
+    {
+      "lead_id": "lead:7968b6803b31ab30d4d92786",
+      "title": "EU’s 22nd Sanctions Package Against Russia to Target Crypto, Energy and Banks",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/14/54424_eus_22nd_sanctions_package.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7c11e046ccbccfbc191286c2de67a9ae0dc67c7500fd5b0ad5523831e8754b09"
+      ],
+      "observations": [
+        {
+          "input_id": "644be66711bc3d6e7f1bcb037676e48a8422794734943ce6112082cab3f860bc",
+          "version": "7c11e046ccbccfbc191286c2de67a9ae0dc67c7500fd5b0ad5523831e8754b09",
+          "title": "EU’s 22nd Sanctions Package Against Russia to Target Crypto, Energy and Banks",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "644be66711bc3d6e7f1bcb037676e48a8422794734943ce6112082cab3f860bc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T16:59:47.174000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:a7b58680d3adf37fb149658e",
+      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168993"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219"
+      ],
+      "observations": [
+        {
+          "input_id": "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee",
+          "version": "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219",
+          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "联合国新闻具体feed链接打开返回URL not accessible；既有海地撤离事件，尚不能核实新数字。",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
+    },
+    {
+      "lead_id": "lead:beda9f4d5b87dd555f072462",
+      "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+      "urls": [
+        "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604"
+      ],
+      "observations": [
+        {
+          "input_id": "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29",
+          "version": "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604",
+          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "DW具体网页打开失败，尚不能比对其与已收录英国制裁的增量。",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:c8be1e4c668c046dd6dd344a",
+      "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
+      "urls": [
+        "https://www.dawn.com/news/2051171/constable-among-10-injured-in-suspected-drone-attack-near-police-checkpost-in-bannu-sources"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8"
+      ],
+      "observations": [
+        {
+          "input_id": "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9",
+          "version": "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8",
+          "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "黎明报具体链接打开失败，未核实巴努事件。",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
     {
       "lead_id": "lead:0fdaa48d6dd090053cdd6e85",
       "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
@@ -204,6 +360,205 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-14T03:02:56+00:00",
       "first_seen_at": "2026-12-14T03:02:56+00:00"
+    },
+    {
+      "lead_id": "lead:2ec557fdf3b8711abde55281",
+      "title": "News Central demands action after attack on Abuja journalist",
+      "urls": [
+        "https://punchng.com/news-central-demands-action-after-attack-on-abuja-journalist/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d28cc1a7161642d9d518b516f99118ebd639b8f6d81d163a91763c46ab41e25c"
+      ],
+      "observations": [
+        {
+          "input_id": "210efb802c292c36e176bcec675870f282a132d93706c4f09a8418844fe8f71b",
+          "version": "d28cc1a7161642d9d518b516f99118ebd639b8f6d81d163a91763c46ab41e25c",
+          "title": "News Central demands action after attack on Abuja journalist",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "210efb802c292c36e176bcec675870f282a132d93706c4f09a8418844fe8f71b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮已读Punch记者正文，报道源为电视台声明；Punch未列入现行newsroom_hosts，仍缺独立准入来源及是否针对新闻职业的证据。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:3f52b3368f3dfd556e8ad635",
+      "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+      "urls": [
+        "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "54e69ee7be791aa3be35682b9384b2825089f4c2a5c9cacfaae7a270e65df454"
+      ],
+      "observations": [
+        {
+          "input_id": "c530619570f9fa934f43821609f4a16e094a3004d2b93cf85f04721aca7c91ec",
+          "version": "54e69ee7be791aa3be35682b9384b2825089f4c2a5c9cacfaae7a270e65df454",
+          "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "c530619570f9fa934f43821609f4a16e094a3004d2b93cf85f04721aca7c91ec"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [
+        "20261212-cuba-national-defense-priority"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:9295b7feaae676a906dc41f9",
+      "title": "央视网消息（新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位。",
+      "urls": [
+        "https://finance.people.com.cn/n1/2026/1213/c1004-40850198.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "36f0de0e22e16e7556a471b530d24088511848337312fcaf23fffdbe2f634d6d"
+      ],
+      "observations": [
+        {
+          "input_id": "ccd60c6e6591c084f534bb3bcf03f3f4e904a3654108a4b90813cdd28b2a6ea3",
+          "version": "36f0de0e22e16e7556a471b530d24088511848337312fcaf23fffdbe2f634d6d",
+          "title": "央视网消息（新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位。",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ccd60c6e6591c084f534bb3bcf03f3f4e904a3654108a4b90813cdd28b2a6ea3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [
+        "20261213-china-beidou-industrial-adoption-data"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:ab0b14d7f705cfca5d56060a",
+      "title": "Haiti: Gang violence near capital city sees thousands evacuated",
+      "urls": [
+        "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "426375b0e254e9665539889e2f268feb83d6e799469d3ad43467e5e3b85708a3"
+      ],
+      "observations": [
+        {
+          "input_id": "97a81c12fbd00688ae8a03113da29c88aa40b5fe44ac93de94d16e2c714912f7",
+          "version": "426375b0e254e9665539889e2f268feb83d6e799469d3ad43467e5e3b85708a3",
+          "title": "Haiti: Gang violence near capital city sees thousands evacuated",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "97a81c12fbd00688ae8a03113da29c88aa40b5fe44ac93de94d16e2c714912f7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "DW原文再次访问失败，无法核对既有海地事件是否有新增数字。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:a599a1e587000501108894ff",
+      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176"
+      ],
+      "observations": [
+        {
+          "input_id": "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac",
+          "version": "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176",
+          "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频页访问失败，未取得正文或转录。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:56+00:00",
+      "first_seen_at": "2026-12-13T07:36:56+00:00"
     },
     {
       "lead_id": "lead:24df288de1f7539258d96580",
@@ -672,6 +1027,84 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-12T17:56:18+00:00",
       "first_seen_at": "2026-12-12T17:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:34a3827d0dec812bf2e6ff30",
+      "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+      "urls": [
+        "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708"
+      ],
+      "observations": [
+        {
+          "input_id": "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f",
+          "version": "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708",
+          "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "RNZ原文仍不可访问，不能判断是否存在新进展。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:717561ca3d31a12a1d0f6849",
+      "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/chhatra-league-leader-sent-jail-over-arson-attack-madanis-house-4358366"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11"
+      ],
+      "observations": [
+        {
+          "input_id": "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871",
+          "version": "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11",
+          "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star原文打开失败，司法程序阶段未核实。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
       "lead_id": "lead:91d6fda6d281e9f36a131d31",
@@ -436434,162 +436867,6 @@
       "first_seen_at": "2026-12-14T06:22:12+00:00"
     },
     {
-      "lead_id": "lead:7968b6803b31ab30d4d92786",
-      "title": "EU’s 22nd Sanctions Package Against Russia to Target Crypto, Energy and Banks",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/14/54424_eus_22nd_sanctions_package.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7c11e046ccbccfbc191286c2de67a9ae0dc67c7500fd5b0ad5523831e8754b09"
-      ],
-      "observations": [
-        {
-          "input_id": "644be66711bc3d6e7f1bcb037676e48a8422794734943ce6112082cab3f860bc",
-          "version": "7c11e046ccbccfbc191286c2de67a9ae0dc67c7500fd5b0ad5523831e8754b09",
-          "title": "EU’s 22nd Sanctions Package Against Russia to Target Crypto, Energy and Banks",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "644be66711bc3d6e7f1bcb037676e48a8422794734943ce6112082cab3f860bc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-15T16:59:47.174000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
-      "lead_id": "lead:a7b58680d3adf37fb149658e",
-      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-      "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168993"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219"
-      ],
-      "observations": [
-        {
-          "input_id": "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee",
-          "version": "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219",
-          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "联合国新闻具体feed链接打开返回URL not accessible；既有海地撤离事件，尚不能核实新数字。",
-      "retry_at": "2026-12-15T16:55:28.521000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
-    {
-      "lead_id": "lead:beda9f4d5b87dd555f072462",
-      "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-      "urls": [
-        "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604"
-      ],
-      "observations": [
-        {
-          "input_id": "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29",
-          "version": "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604",
-          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "DW具体网页打开失败，尚不能比对其与已收录英国制裁的增量。",
-      "retry_at": "2026-12-15T16:55:28.521000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
-      "lead_id": "lead:c8be1e4c668c046dd6dd344a",
-      "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
-      "urls": [
-        "https://www.dawn.com/news/2051171/constable-among-10-injured-in-suspected-drone-attack-near-police-checkpost-in-bannu-sources"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8"
-      ],
-      "observations": [
-        {
-          "input_id": "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9",
-          "version": "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8",
-          "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "黎明报具体链接打开失败，未核实巴努事件。",
-      "retry_at": "2026-12-15T16:55:28.521000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
       "lead_id": "lead:d0090b8ae2d73ab2eff2b436",
       "title": "Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU",
       "urls": [
@@ -438791,86 +439068,6 @@
       "first_seen_at": "2026-12-13T13:14:42+00:00"
     },
     {
-      "lead_id": "lead:2ec557fdf3b8711abde55281",
-      "title": "News Central demands action after attack on Abuja journalist",
-      "urls": [
-        "https://punchng.com/news-central-demands-action-after-attack-on-abuja-journalist/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d28cc1a7161642d9d518b516f99118ebd639b8f6d81d163a91763c46ab41e25c"
-      ],
-      "observations": [
-        {
-          "input_id": "210efb802c292c36e176bcec675870f282a132d93706c4f09a8418844fe8f71b",
-          "version": "d28cc1a7161642d9d518b516f99118ebd639b8f6d81d163a91763c46ab41e25c",
-          "title": "News Central demands action after attack on Abuja journalist",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "210efb802c292c36e176bcec675870f282a132d93706c4f09a8418844fe8f71b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮已读Punch记者正文，报道源为电视台声明；Punch未列入现行newsroom_hosts，仍缺独立准入来源及是否针对新闻职业的证据。",
-      "retry_at": "2026-12-15T16:57:12.231000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T07:36:57+00:00",
-      "first_seen_at": "2026-12-13T07:36:57+00:00"
-    },
-    {
-      "lead_id": "lead:3f52b3368f3dfd556e8ad635",
-      "title": "Cuba boosts defences as Trump plays down reports of attack plans",
-      "urls": [
-        "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "54e69ee7be791aa3be35682b9384b2825089f4c2a5c9cacfaae7a270e65df454"
-      ],
-      "observations": [
-        {
-          "input_id": "c530619570f9fa934f43821609f4a16e094a3004d2b93cf85f04721aca7c91ec",
-          "version": "54e69ee7be791aa3be35682b9384b2825089f4c2a5c9cacfaae7a270e65df454",
-          "title": "Cuba boosts defences as Trump plays down reports of attack plans",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "c530619570f9fa934f43821609f4a16e094a3004d2b93cf85f04721aca7c91ec"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-15T16:57:12.231000+00:00",
-      "related_event_ids": [
-        "20261212-cuba-national-defense-priority"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T07:36:57+00:00",
-      "first_seen_at": "2026-12-13T07:36:57+00:00"
-    },
-    {
       "lead_id": "lead:64a2b80d31f35e2849236da4",
       "title": "News Drought exposes dependence on hydropower Fiji is planning a $2 billion investment in renewable energy, with a major focus on solar power, as the country looks to reduce its dependence on hydropower. December 13, 2026 2:06 pm",
       "urls": [
@@ -438994,47 +439191,6 @@
       "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:9295b7feaae676a906dc41f9",
-      "title": "央视网消息（新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位。",
-      "urls": [
-        "https://finance.people.com.cn/n1/2026/1213/c1004-40850198.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "36f0de0e22e16e7556a471b530d24088511848337312fcaf23fffdbe2f634d6d"
-      ],
-      "observations": [
-        {
-          "input_id": "ccd60c6e6591c084f534bb3bcf03f3f4e904a3654108a4b90813cdd28b2a6ea3",
-          "version": "36f0de0e22e16e7556a471b530d24088511848337312fcaf23fffdbe2f634d6d",
-          "title": "央视网消息（新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位。",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ccd60c6e6591c084f534bb3bcf03f3f4e904a3654108a4b90813cdd28b2a6ea3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-15T16:55:28.521000+00:00",
-      "related_event_ids": [
-        "20261213-china-beidou-industrial-adoption-data"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T07:36:57+00:00",
-      "first_seen_at": "2026-12-13T07:36:57+00:00"
-    },
-    {
       "lead_id": "lead:a09f5806efec8320fe3618da",
       "title": "News Sayed-Khaiyum returns to political arena Former Minister for Finance and former Attorney General Aiyaz Sayed-Khaiyum is making a return to the political arena. December 13, 2026 3:31 pm",
       "urls": [
@@ -439113,45 +439269,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T07:36:57+00:00",
-      "first_seen_at": "2026-12-13T07:36:57+00:00"
-    },
-    {
-      "lead_id": "lead:ab0b14d7f705cfca5d56060a",
-      "title": "Haiti: Gang violence near capital city sees thousands evacuated",
-      "urls": [
-        "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "426375b0e254e9665539889e2f268feb83d6e799469d3ad43467e5e3b85708a3"
-      ],
-      "observations": [
-        {
-          "input_id": "97a81c12fbd00688ae8a03113da29c88aa40b5fe44ac93de94d16e2c714912f7",
-          "version": "426375b0e254e9665539889e2f268feb83d6e799469d3ad43467e5e3b85708a3",
-          "title": "Haiti: Gang violence near capital city sees thousands evacuated",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "97a81c12fbd00688ae8a03113da29c88aa40b5fe44ac93de94d16e2c714912f7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "DW原文再次访问失败，无法核对既有海地事件是否有新增数字。",
-      "retry_at": "2026-12-15T16:57:12.231000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-13T07:36:57+00:00",
       "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
@@ -439312,45 +439429,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T07:36:56+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
-    },
-    {
-      "lead_id": "lead:a599a1e587000501108894ff",
-      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176"
-      ],
-      "observations": [
-        {
-          "input_id": "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac",
-          "version": "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176",
-          "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台视频页访问失败，未取得正文或转录。",
-      "retry_at": "2026-12-15T16:57:12.231000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-13T07:36:56+00:00",
       "first_seen_at": "2026-12-13T07:36:56+00:00"
     },
@@ -440637,45 +440715,6 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:34a3827d0dec812bf2e6ff30",
-      "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
-      "urls": [
-        "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708"
-      ],
-      "observations": [
-        {
-          "input_id": "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f",
-          "version": "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708",
-          "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "RNZ原文仍不可访问，不能判断是否存在新进展。",
-      "retry_at": "2026-12-15T16:57:12.231000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
       "lead_id": "lead:452daac392b1075a7e343224",
       "title": "Man held over suspected Cologne Christmas market attack plot",
       "urls": [
@@ -440832,45 +440871,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:717561ca3d31a12a1d0f6849",
-      "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/chhatra-league-leader-sent-jail-over-arson-attack-madanis-house-4358366"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11"
-      ],
-      "observations": [
-        {
-          "input_id": "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871",
-          "version": "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11",
-          "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Daily Star原文打开失败，司法程序阶段未核实。",
-      "retry_at": "2026-12-15T16:57:12.231000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-12T05:46:29+00:00",
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },

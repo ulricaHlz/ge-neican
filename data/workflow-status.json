@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T03:42:48+00:00",
+  "generated_at": "2026-12-15T04:52:49+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 74,
-      "pending": 10437,
-      "processed": 449,
+      "held": 61,
+      "pending": 10436,
+      "processed": 451,
       "recheck_due": 66,
-      "retry_due": 120,
-      "update_candidate": 25
+      "retry_due": 133,
+      "update_candidate": 24
     },
-    "generated_at": "2026-12-15T03:42:48+00:00",
+    "generated_at": "2026-12-15T04:52:49+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 195,
-      "due": 178,
+      "open": 196,
+      "due": 190,
       "closed": 148
     },
     "due_items": [
@@ -294,17 +294,22 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 166
+    "remaining_due": 178
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-0850-score-correction-005343.json",
-    "reviewed_at": "2026-12-15T00:53:43.647Z",
+    "audit_file": "data/editorial-runs/20261215-1250-a-045221404.json",
+    "reviewed_at": "2026-12-15T04:52:21.404Z",
     "stored_event_ids": [
-      "20261214-vatican-iran-president-peace-call"
+      "20261211-eu-rwanda-mining-regulator-sanctions"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "20261214-israel-lebanon-strike-eisenkot",
+        "reason": "Publication gate: editorial-42f261229208e24b702ecafd.json: independent evidence review or eligible attributed report required; military statement must explicitly remain unconfirmed with public uncertainty"
+      }
+    ],
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-15",
@@ -347,10 +352,10 @@
         "target_gap": 4
       },
       "非洲": {
-        "new_publications": 7,
+        "new_publications": 8,
         "recent_new_events": 5,
-        "older_backfills": 2,
-        "earlier_event_dates": 7,
+        "older_backfills": 3,
+        "earlier_event_dates": 8,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,

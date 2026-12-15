@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:52:02+00:00",
+  "generated_at": "2026-12-15T22:55:05+00:00",
   "counts": {
-    "held": 65,
-    "pending": 11363,
+    "held": 68,
+    "pending": 11359,
     "processed": 509,
     "recheck_due": 69,
     "retry_due": 148,
-    "update_candidate": 25
+    "update_candidate": 26
   },
   "entries": [
     {
@@ -50,6 +50,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-15T03:41:56+00:00",
       "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:8ba64b646c2ad255cef8e555",
+      "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9"
+      ],
+      "observations": [
+        {
+          "input_id": "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594",
+          "version": "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9",
+          "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261214-australia-frontier-ai-access-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T06:22:12+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
       "lead_id": "lead:49b43527b7ef99d6496580d4",
@@ -9893,84 +9934,6 @@
       "first_seen_at": "2026-12-15T19:43:37+00:00"
     },
     {
-      "lead_id": "lead:0091b72cbab1e10e39af8439",
-      "title": "Pachet de măsuri pentru deşeurile reciclabile, prezentat de Comisia Europeană",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/in-lume/pachet-de-masuri-pentru-deseurile-reciclabile-prezentat-de-comisia-europeana-id239163.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7d764d3e0ca8f03de627ce7cd613e094c8729aa28d519f4355f9bd597f774a5d"
-      ],
-      "observations": [
-        {
-          "input_id": "b6425a30dffd37e8a5b331665356a39189d0a58ad95c7fb17ff78a10b9d0fe84",
-          "version": "7d764d3e0ca8f03de627ce7cd613e094c8729aa28d519f4355f9bd597f774a5d",
-          "title": "Pachet de măsuri pentru deşeurile reciclabile, prezentat de Comisia Europeană",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b6425a30dffd37e8a5b331665356a39189d0a58ad95c7fb17ff78a10b9d0fe84"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:00f12ab54d1400c1ea5f1d91",
-      "title": "Tasmania's ocean heat forecast outgrows BOM scale",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "12f6894ed603cbd0ab80134be2432449cd9e83f46a586c61b1d91dcd1d30c52d"
-      ],
-      "observations": [
-        {
-          "input_id": "367f8fdec7d82e1afcaadf6f3d9df0541cf3afeeaed90a6f12ddc06027317bbd",
-          "version": "12f6894ed603cbd0ab80134be2432449cd9e83f46a586c61b1d91dcd1d30c52d",
-          "title": "Tasmania's ocean heat forecast outgrows BOM scale",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "367f8fdec7d82e1afcaadf6f3d9df0541cf3afeeaed90a6f12ddc06027317bbd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
       "lead_id": "lead:00fa46131ee37386b1f4c8ea",
       "title": "Knight Piésold takes Schools Initiative Programme to Fiaseman SHS",
       "urls": [
@@ -10190,45 +10153,6 @@
       ],
       "candidate_ids": [
         "39afc3674bb97f3f36f65e2a0d014155fac874e420989f29fcb0532a51752afb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:03b5d0dc375707395d659144",
-      "title": "Govt won't say what extra resources may be used to combat cyber attacks",
-      "urls": [
-        "https://www.rnz.co.nz/news/political/3224800/govt-won-t-say-what-extra-resources-may-be-used-to-combat-cyber-attacks"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "93e8931768f455733a85a0a6b9cef22681c93b0a1b1e4330aabdee1e7872bbb2"
-      ],
-      "observations": [
-        {
-          "input_id": "7b7d0d0797814112fb53e77bd7b4282c4fb0c3d41da1dc0ee97c48f693fa033e",
-          "version": "93e8931768f455733a85a0a6b9cef22681c93b0a1b1e4330aabdee1e7872bbb2",
-          "title": "Govt won't say what extra resources may be used to combat cyber attacks",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7b7d0d0797814112fb53e77bd7b4282c4fb0c3d41da1dc0ee97c48f693fa033e"
       ],
       "channels": [
         "discovery"
@@ -103686,45 +103610,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-14T06:22:12+00:00",
       "first_seen_at": "2026-12-14T06:22:12+00:00"
-    },
-    {
-      "lead_id": "lead:8ba64b646c2ad255cef8e555",
-      "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9"
-      ],
-      "observations": [
-        {
-          "input_id": "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594",
-          "version": "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9",
-          "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T06:22:12+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
       "lead_id": "lead:8ce3c67c59b7d96b23bed4aa",
@@ -469322,6 +469207,123 @@
       "priority_reason": "chat_lead",
       "latest_observed_at": null,
       "first_seen_at": null
+    },
+    {
+      "lead_id": "lead:0091b72cbab1e10e39af8439",
+      "title": "Pachet de măsuri pentru deşeurile reciclabile, prezentat de Comisia Europeană",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/in-lume/pachet-de-masuri-pentru-deseurile-reciclabile-prezentat-de-comisia-europeana-id239163.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7d764d3e0ca8f03de627ce7cd613e094c8729aa28d519f4355f9bd597f774a5d"
+      ],
+      "observations": [
+        {
+          "input_id": "b6425a30dffd37e8a5b331665356a39189d0a58ad95c7fb17ff78a10b9d0fe84",
+          "version": "7d764d3e0ca8f03de627ce7cd613e094c8729aa28d519f4355f9bd597f774a5d",
+          "title": "Pachet de măsuri pentru deşeurile reciclabile, prezentat de Comisia Europeană",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b6425a30dffd37e8a5b331665356a39189d0a58ad95c7fb17ff78a10b9d0fe84"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开候选具体原文未取得可核读正文；尚不能确认事件日期、具体政策或实际影响，不按标题批准。",
+      "retry_at": "2026-12-16T22:54:35.851000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:00f12ab54d1400c1ea5f1d91",
+      "title": "Tasmania's ocean heat forecast outgrows BOM scale",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "12f6894ed603cbd0ab80134be2432449cd9e83f46a586c61b1d91dcd1d30c52d"
+      ],
+      "observations": [
+        {
+          "input_id": "367f8fdec7d82e1afcaadf6f3d9df0541cf3afeeaed90a6f12ddc06027317bbd",
+          "version": "12f6894ed603cbd0ab80134be2432449cd9e83f46a586c61b1d91dcd1d30c52d",
+          "title": "Tasmania's ocean heat forecast outgrows BOM scale",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "367f8fdec7d82e1afcaadf6f3d9df0541cf3afeeaed90a6f12ddc06027317bbd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开候选具体原文未取得可核读正文；尚不能确认事件日期、具体政策或实际影响，不按标题批准。",
+      "retry_at": "2026-12-16T22:54:35.851000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:03b5d0dc375707395d659144",
+      "title": "Govt won't say what extra resources may be used to combat cyber attacks",
+      "urls": [
+        "https://www.rnz.co.nz/news/political/3224800/govt-won-t-say-what-extra-resources-may-be-used-to-combat-cyber-attacks"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "93e8931768f455733a85a0a6b9cef22681c93b0a1b1e4330aabdee1e7872bbb2"
+      ],
+      "observations": [
+        {
+          "input_id": "7b7d0d0797814112fb53e77bd7b4282c4fb0c3d41da1dc0ee97c48f693fa033e",
+          "version": "93e8931768f455733a85a0a6b9cef22681c93b0a1b1e4330aabdee1e7872bbb2",
+          "title": "Govt won't say what extra resources may be used to combat cyber attacks",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7b7d0d0797814112fb53e77bd7b4282c4fb0c3d41da1dc0ee97c48f693fa033e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开候选具体原文未取得可核读正文；尚不能确认事件日期、具体政策或实际影响，不按标题批准。",
+      "retry_at": "2026-12-16T22:54:35.851000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
     },
     {
       "lead_id": "lead:1924c7864d139b123fa105cb",

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:52:02+00:00",
+  "generated_at": "2026-12-15T22:55:05+00:00",
   "counts": {
-    "held": 65,
-    "pending": 11363,
+    "held": 68,
+    "pending": 11359,
     "processed": 509,
     "recheck_due": 69,
     "retry_due": 148,
-    "update_candidate": 25
+    "update_candidate": 26
   },
   "items": [
     {
@@ -50,6 +50,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-15T03:41:56+00:00",
       "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:8ba64b646c2ad255cef8e555",
+      "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9"
+      ],
+      "observations": [
+        {
+          "input_id": "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594",
+          "version": "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9",
+          "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261214-australia-frontier-ai-access-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T06:22:12+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
       "lead_id": "lead:49b43527b7ef99d6496580d4",
@@ -524,10 +565,10 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:e1c66414426139d4d5f45a35",
-      "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
+      "lead_id": "lead:e20a76c790caa40e14e72138",
+      "title": "人民网北京12月11日电 （记者赵竹青）12月8日至10日，第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会在深圳举办。中国科学院近代物理研究所携加速器驱动先进核能系统（ADANES）亮相，以多项全球首创技术展现我国先进核能原创实力。",
       "urls": [
-        "https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237?cmp=rss"
+        "https://finance.people.com.cn/n1/2026/1211/c1004-40849649.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -535,58 +576,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a"
+        "7b1dc65a5bab07af662780eb9eaa8f326ca74cd15d5e9bdc684c4c6a8afa38dd"
       ],
       "observations": [
         {
-          "input_id": "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb",
-          "version": "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a",
-          "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "CBC具体URL不可访问，未核实宗教场所重开事实，既有安保记录不证明本项。",
-      "retry_at": "2026-12-15T04:47:43.789000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:973967cc1ef83601b45364e6",
-      "title": "Mystery deepens as KP police ‘fail’ to trace Afridi",
-      "urls": [
-        "https://www.dawn.com/news/2050677/mystery-deepens-as-kp-police-fail-to-trace-afridi"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2e300bf87b73ca59ac91e3ab6fc20c1307d5ba6dbb8277271a42f29564f184ca"
-      ],
-      "observations": [
-        {
-          "input_id": "edee693c548ce46f719af4060b20884f02dbd1d0308a6058ddf8614442e93fd4",
-          "version": "2e300bf87b73ca59ac91e3ab6fc20c1307d5ba6dbb8277271a42f29564f184ca",
-          "title": "Mystery deepens as KP police ‘fail’ to trace Afridi",
+          "input_id": "0d14ff07dce940cfcd5c7f71dfb2c3b60178791d8e9e6edbb92a86c8948002c1",
+          "version": "7b1dc65a5bab07af662780eb9eaa8f326ca74cd15d5e9bdc684c4c6a8afa38dd",
+          "title": "人民网北京12月11日电 （记者赵竹青）12月8日至10日，第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会在深圳举办。中国科学院近代物理研究所携加速器驱动先进核能系统（ADANES）亮相，以多项全球首创技术展现我国先进核能原创实力。",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "edee693c548ce46f719af4060b20884f02dbd1d0308a6058ddf8614442e93fd4"
+        "0d14ff07dce940cfcd5c7f71dfb2c3b60178791d8e9e6edbb92a86c8948002c1"
       ],
       "channels": [
         "discovery"
@@ -602,10 +604,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:99063fbd65f30dc0b514b6e1",
-      "title": "全球感知｜欧盟“碳关税”拟扩围，汽配家电出海迎“碳账”大考",
+      "lead_id": "lead:e231fe16f6ac1a95e7278931",
+      "title": "PHOTOS: Usyk, McGregor, McIlroy, other stars attend Fury-Joshua fight",
       "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261212/4508185_1.html"
+        "https://punchng.com/photos-usyk-mcgregor-mcilroy-other-stars-attend-fury-joshua-fight/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +615,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a8b15d3b0c0780543878a6aec802447b95bdbd0c9d4846fa51c693d9855a0cbe"
+        "6dd5eed4afd578256d891119c804a8984ec64b23e32fffc7f1fa8a5919b88243"
       ],
       "observations": [
         {
-          "input_id": "fde7b0a915e12c94afa7ecf28980fc2297c38defc0e4a4306cab53ae2593be6d",
-          "version": "a8b15d3b0c0780543878a6aec802447b95bdbd0c9d4846fa51c693d9855a0cbe",
-          "title": "全球感知｜欧盟“碳关税”拟扩围，汽配家电出海迎“碳账”大考",
+          "input_id": "0a909c5020c0aa2f643513d26ce9a4529339eab199f3bcb9149a70c7b08d8cd1",
+          "version": "6dd5eed4afd578256d891119c804a8984ec64b23e32fffc7f1fa8a5919b88243",
+          "title": "PHOTOS: Usyk, McGregor, McIlroy, other stars attend Fury-Joshua fight",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "fde7b0a915e12c94afa7ecf28980fc2297c38defc0e4a4306cab53ae2593be6d"
+        "0a909c5020c0aa2f643513d26ce9a4529339eab199f3bcb9149a70c7b08d8cd1"
       ],
       "channels": [
         "discovery"
@@ -641,10 +643,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:992d6fefc8262963e61a3192",
-      "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+      "lead_id": "lead:e2c0540608c2520c7f08e82e",
+      "title": "Tronsonul Obârșia Lotrului-Curpăt din Transalpina rămâne deschis în sezonul rece",
       "urls": [
-        "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
+        "https://www.romania-actualitati.ro/stiri/romania/tronsonul-obarsia-lotrului-curpat-din-transalpina-ramane-deschis-in-sezonul-rece-id238957.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +654,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "71b51f450ebcdfe693a33b98032eb13d4576e413f5dd319a032d25763d3ba1da"
+        "57e3c88599124d2f9da6606dbe2de3188474bef27a0d7e7abe0efe8385079868"
       ],
       "observations": [
         {
-          "input_id": "3810ee5cb2c672eebcfc09e88d8fd52315d82d04c6fad446e53256b554608071",
-          "version": "71b51f450ebcdfe693a33b98032eb13d4576e413f5dd319a032d25763d3ba1da",
-          "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+          "input_id": "6f33b072ca1f441572ca769f981c6b8058b83527137e8e431459d5c3030b393b",
+          "version": "57e3c88599124d2f9da6606dbe2de3188474bef27a0d7e7abe0efe8385079868",
+          "title": "Tronsonul Obârșia Lotrului-Curpăt din Transalpina rămâne deschis în sezonul rece",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "3810ee5cb2c672eebcfc09e88d8fd52315d82d04c6fad446e53256b554608071"
+        "6f33b072ca1f441572ca769f981c6b8058b83527137e8e431459d5c3030b393b"
       ],
       "channels": [
         "discovery"
@@ -680,10 +682,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:99373c34f31e35b538400c10",
-      "title": "Al menos ocho palestinos muertos en nuevos ataques de Israel contra Gaza a pesar del alto el fuego",
+      "lead_id": "lead:e3c5e2b57fe730aa63f042cb",
+      "title": "Jakarta kicks off 2026 Christmas festivities",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-menos-dos-palestinos-muertos-nuevos-ataques-israel-contra-gaza-pesar-alto-fuego-20261211131210.html"
+        "https://en.antaranews.com/news/449535/jakarta-kicks-off-2026-christmas-festivities"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +693,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "369f5865d3286af7d4a6fd7a236759461cf0b31f4a16557984f25ced171e5b78"
+        "e91af881145bb079bf9c563bd794c6e0b041c8604f454dd8040211274f4b1f0e"
       ],
       "observations": [
         {
-          "input_id": "bca1c6e965ff0be7d501e274c9ed7c9a73dfc057ad53306af70103836393b834",
-          "version": "369f5865d3286af7d4a6fd7a236759461cf0b31f4a16557984f25ced171e5b78",
-          "title": "Al menos ocho palestinos muertos en nuevos ataques de Israel contra Gaza a pesar del alto el fuego",
+          "input_id": "13d93b9588cd5a1c1edf3fcc09b77f107a8fa64241a5db97d2bb6ae656c17e54",
+          "version": "e91af881145bb079bf9c563bd794c6e0b041c8604f454dd8040211274f4b1f0e",
+          "title": "Jakarta kicks off 2026 Christmas festivities",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "bca1c6e965ff0be7d501e274c9ed7c9a73dfc057ad53306af70103836393b834"
+        "13d93b9588cd5a1c1edf3fcc09b77f107a8fa64241a5db97d2bb6ae656c17e54"
       ],
       "channels": [
         "discovery"
@@ -719,10 +721,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:9a062f6b4ac1ecdeed69d102",
-      "title": "长期以来，大批资源型城市为工业化输送能源、原材料，为经济发展作出了重要贡献。随着资源枯竭、产业迭代、环保约束收紧，一些城市陷入“资源耗尽、产业空心、生态受损、发展失速”的困境。",
+      "lead_id": "lead:e514d6b559640706360d68e2",
+      "title": "Fight against Haitian gangs causes hundreds to flee their homes",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1212/c1004-40849999.html"
+        "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +732,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ffdd8630755aac4007ac61d34e807dbfd0d1aacb1ef45c68b11294aa26061c00"
+        "f9c773d4221ddb262ac5e755a877d7657ad7f96298c3cfaddb408bb1e1486296"
       ],
       "observations": [
         {
-          "input_id": "b8dc0262cc7655853167aa8ece321f747116f6686b968a8e35ea18cb2dc87c56",
-          "version": "ffdd8630755aac4007ac61d34e807dbfd0d1aacb1ef45c68b11294aa26061c00",
-          "title": "长期以来，大批资源型城市为工业化输送能源、原材料，为经济发展作出了重要贡献。随着资源枯竭、产业迭代、环保约束收紧，一些城市陷入“资源耗尽、产业空心、生态受损、发展失速”的困境。",
+          "input_id": "24ad85795b32ca65429254c95471f5df8805f24baf572154c344f7206e763ebe",
+          "version": "f9c773d4221ddb262ac5e755a877d7657ad7f96298c3cfaddb408bb1e1486296",
+          "title": "Fight against Haitian gangs causes hundreds to flee their homes",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b8dc0262cc7655853167aa8ece321f747116f6686b968a8e35ea18cb2dc87c56"
+        "24ad85795b32ca65429254c95471f5df8805f24baf572154c344f7206e763ebe"
       ],
       "channels": [
         "discovery"
@@ -758,10 +760,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:9a0f7155374248a552aaeb44",
-      "title": "Eisenkot avisa a los \"enemigos\" de Israel de que \"no habrá vacío de poder, ni un periodo de gracia\"",
+      "lead_id": "lead:e51d64ad29123c4150a0f05c",
+      "title": "Medical student recounts fight for survival during attempted Flydubai hijacking",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-eisenkot-avisa-enemigos-israel-no-habra-vacio-poder-periodo-gracia-20261211175349.html"
+        "https://www.pbs.org/newshour/show/medical-student-recounts-fight-for-survival-during-attempted-flydubai-hijacking"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +771,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "86ac85e57f34a2aa406ea0baea71cd45d9137ad60466a85062ef00a4d6203335"
+        "844b39fa623ea6ebe5e7f64e809478ae27e3a2d9fb6e7a581b412573790e7622"
       ],
       "observations": [
         {
-          "input_id": "04934f86a2e6075eaa24ea509f4a65251828adfaf658c5a50232b41006afc3e7",
-          "version": "86ac85e57f34a2aa406ea0baea71cd45d9137ad60466a85062ef00a4d6203335",
-          "title": "Eisenkot avisa a los \"enemigos\" de Israel de que \"no habrá vacío de poder, ni un periodo de gracia\"",
+          "input_id": "f79648e648e44bb0470c6024834e276b112fecce4d1402f6c952e52c1c71f6f6",
+          "version": "844b39fa623ea6ebe5e7f64e809478ae27e3a2d9fb6e7a581b412573790e7622",
+          "title": "Medical student recounts fight for survival during attempted Flydubai hijacking",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "04934f86a2e6075eaa24ea509f4a65251828adfaf658c5a50232b41006afc3e7"
+        "f79648e648e44bb0470c6024834e276b112fecce4d1402f6c952e52c1c71f6f6"
       ],
       "channels": [
         "discovery"
@@ -797,9 +799,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     }
   ],
-  "remaining_actionable": 11585,
+  "remaining_actionable": 11582,
   "priority_item_ids": [
     "lead:2ca581a93ec65d3ab50dea23",
+    "lead:8ba64b646c2ad255cef8e555",
     "lead:49b43527b7ef99d6496580d4",
     "lead:b7a46eca46e2ca0c723a06a1",
     "lead:ba10c257ff9e3c05fd2dbf75",
@@ -811,17 +814,16 @@
     "lead:a599a1e587000501108894ff",
     "lead:24df288de1f7539258d96580",
     "lead:8b93d82403443273d7648465",
-    "lead:916cfe0fb3cc4d3732377065",
-    "lead:e1c66414426139d4d5f45a35"
+    "lead:916cfe0fb3cc4d3732377065"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:973967cc1ef83601b45364e6",
-    "lead:99063fbd65f30dc0b514b6e1",
-    "lead:992d6fefc8262963e61a3192",
-    "lead:99373c34f31e35b538400c10",
-    "lead:9a062f6b4ac1ecdeed69d102",
-    "lead:9a0f7155374248a552aaeb44"
+    "lead:e20a76c790caa40e14e72138",
+    "lead:e231fe16f6ac1a95e7278931",
+    "lead:e2c0540608c2520c7f08e82e",
+    "lead:e3c5e2b57fe730aa63f042cb",
+    "lead:e514d6b559640706360d68e2",
+    "lead:e51d64ad29123c4150a0f05c"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124817

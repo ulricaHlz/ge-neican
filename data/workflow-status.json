@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T00:48:43+00:00",
+  "generated_at": "2026-12-15T00:50:50+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 83,
-      "pending": 10045,
-      "processed": 439,
-      "recheck_due": 68,
-      "retry_due": 111,
-      "update_candidate": 22
+      "held": 88,
+      "pending": 10037,
+      "processed": 447,
+      "recheck_due": 66,
+      "retry_due": 106,
+      "update_candidate": 24
     },
-    "generated_at": "2026-12-15T00:48:43+00:00",
+    "generated_at": "2026-12-15T00:50:50+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 195,
-      "due": 158,
-      "closed": 143
+      "due": 153,
+      "closed": 147
     },
     "due_items": [
       {
@@ -294,67 +294,80 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 146
+    "remaining_due": 141
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-0850-recheck-a-084722.json",
-    "reviewed_at": "2026-12-15T08:47:22+08:00",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261215-0850-region-and-rotation-b-005029.json",
+    "reviewed_at": "2026-12-15T00:50:29.547Z",
+    "stored_event_ids": [
+      "20261207-romania-livestock-export-restrictions",
+      "20261208-nyc-subway-security-expansion",
+      "20261211-ghana-new-economy-industrial-plan",
+      "20261213-belgorod-regional-governor-attack-claim",
+      "20261214-au-g20-south-africa-exclusion-response",
+      "20261214-tonga-drought-response-report",
+      "20261214-us-turkey-f35-negotiation",
+      "20261214-zambia-imf-ecf-approval"
+    ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:3518b058457c91b1c3f2b1a4",
-        "reason": "本轮已读Punch警方澄清具体正文，警方并未逐项回应所称枪击及死亡，旧事件已含警方否认；道路封锁解释的完整限定及来源登记仍需处理。"
+        "lead_id": "lead:1e612fbf1b0fd6646dd5c35a",
+        "reason": "France24具体候选链接不可访问；另实际核读路透12月14日关于三段停火的报道，原事件已经包含该报道及三段安排。尚不能确定France24此条是否有不同信息。"
       },
       {
-        "lead_id": "lead:5cbac963a0ee46bea2deea7c",
-        "reason": "本轮直接打开ANTARA候选原文返回URL not accessible，未能核查是否有独立增量。"
+        "lead_id": "lead:3ce212e40be1b9c1e2ab7c9f",
+        "reason": "已读Nairametrics 12月1日正文，原始统计为IATA；现有登记媒体不含该域名，未取得IATA原始公报，保留待核。"
       },
       {
-        "lead_id": "lead:78dc94d4e1fca16f54d160d4",
-        "reason": "本轮直接打开Daily Star具体原文返回URL not accessible，无法核定事件范围。"
+        "lead_id": "lead:3da4e0d418f630367705b087",
+        "reason": "France24具体链接不可访问；原12月6日美国23小时交易事件已记录启动与五家平台，候选正文无法确认是否另含增量。"
       },
       {
-        "lead_id": "lead:a05b1ab55ad886ce267db47d",
-        "reason": "本轮直接打开RNZ具体原文返回URL not accessible，无法核定疏散规模与影响。"
+        "lead_id": "lead:3e1ac545d77094eb3ea59ab6",
+        "reason": "已读Nairametrics正文，所列总发行额含央行流动性回笼操作，不能写成政府举债；域名未登记，尚未核读原始FMDA月报。"
+      },
+      {
+        "lead_id": "lead:3fbb33bc24d53ea6cda6c1c8",
+        "reason": "ANTARA候选首次返回站点导航，继续打开正文两次均返回URL not accessible，未取得足够正文。"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-15",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
+        "new_publications": 8,
+        "recent_new_events": 7,
+        "older_backfills": 1,
+        "earlier_event_dates": 8,
+        "updated_events": 5,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 3
+      },
+      "欧洲": {
         "new_publications": 7,
         "recent_new_events": 6,
         "older_backfills": 1,
         "earlier_event_dates": 7,
-        "updated_events": 5,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
         "target_gap": 4
       },
-      "欧洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
-        "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 2,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
-      },
       "美洲": {
         "new_publications": 6,
         "recent_new_events": 6,
         "older_backfills": 0,
         "earlier_event_dates": 6,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -362,28 +375,28 @@
         "target_gap": 4
       },
       "非洲": {
-        "new_publications": 4,
-        "recent_new_events": 3,
-        "older_backfills": 1,
-        "earlier_event_dates": 4,
+        "new_publications": 7,
+        "recent_new_events": 5,
+        "older_backfills": 2,
+        "earlier_event_dates": 7,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 2,
         "older_backfills": 1,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       }
     },
     "unknown_first_publication_count": 113,
@@ -397,11 +410,12 @@
       "event_ids": [
         "20261208-us-russia-prisoner-exchange-talks",
         "20261212-trump-putin-g20-attendance",
+        "20261213-belgorod-regional-governor-attack-claim",
         "20261214-eu-russia-22nd-sanctions-package-agreement",
         "20261214-eu-russia-fimi-sanctions",
         "20261214-uk-intelligence-russia-2027-risk-assessment"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

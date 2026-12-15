@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T23:33:12+00:00",
+  "generated_at": "2026-12-15T00:48:43+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 79,
+      "held": 83,
       "pending": 10045,
-      "processed": 436,
-      "recheck_due": 69,
-      "retry_due": 116,
-      "update_candidate": 23
+      "processed": 439,
+      "recheck_due": 68,
+      "retry_due": 111,
+      "update_candidate": 22
     },
-    "generated_at": "2026-12-14T23:33:12+00:00",
+    "generated_at": "2026-12-15T00:48:43+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 196,
-      "due": 163,
-      "closed": 142
+      "open": 195,
+      "due": 158,
+      "closed": 143
     },
     "due_items": [
       {
@@ -294,19 +294,32 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 151
+    "remaining_due": 146
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-0650-morning-theaters-230406033.json",
-    "reviewed_at": "2026-12-14T23:04:06.033Z",
-    "stored_event_ids": [
-      "20261210-yemen-government-fighting-statement",
-      "20261213-israel-lapid-foreign-policy-speech",
-      "20261214-saudi-g20-hormuz-navigation"
-    ],
+    "audit_file": "data/editorial-runs/20261215-0850-recheck-a-084722.json",
+    "reviewed_at": "2026-12-15T08:47:22+08:00",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:3518b058457c91b1c3f2b1a4",
+        "reason": "本轮已读Punch警方澄清具体正文，警方并未逐项回应所称枪击及死亡，旧事件已含警方否认；道路封锁解释的完整限定及来源登记仍需处理。"
+      },
+      {
+        "lead_id": "lead:5cbac963a0ee46bea2deea7c",
+        "reason": "本轮直接打开ANTARA候选原文返回URL not accessible，未能核查是否有独立增量。"
+      },
+      {
+        "lead_id": "lead:78dc94d4e1fca16f54d160d4",
+        "reason": "本轮直接打开Daily Star具体原文返回URL not accessible，无法核定事件范围。"
+      },
+      {
+        "lead_id": "lead:a05b1ab55ad886ce267db47d",
+        "reason": "本轮直接打开RNZ具体原文返回URL not accessible，无法核定疏散规模与影响。"
+      }
+    ],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-15",

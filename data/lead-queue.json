@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T23:33:12+00:00",
+  "generated_at": "2026-12-15T00:48:43+00:00",
   "counts": {
-    "held": 79,
+    "held": 83,
     "pending": 10045,
-    "processed": 436,
-    "recheck_due": 69,
-    "retry_due": 116,
-    "update_candidate": 23
+    "processed": 439,
+    "recheck_due": 68,
+    "retry_due": 111,
+    "update_candidate": 22
   },
   "entries": [
-    {
-      "lead_id": "lead:cdc775fc0b2258aab6c585a0",
-      "title": "Egypt urges Israel to act on Lapid’s remarks on Gaza suffering, West Bank attacks",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/egypt-urges-israel-to-act-on-lapid-s-remarks-on-gaza-suffering-west-bank-attacks/4157722"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b1cc0d49182c72efe406552b21a51c2cbf65f2db77f8240f73850d4e6ee42e91"
-      ],
-      "observations": [
-        {
-          "input_id": "3752b198ff4554cb084eb9ef318419096703356feabb339357544ecef1e2823d",
-          "version": "b1cc0d49182c72efe406552b21a51c2cbf65f2db77f8240f73850d4e6ee42e91",
-          "title": "Egypt urges Israel to act on Lapid’s remarks on Gaza suffering, West Bank attacks",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "3752b198ff4554cb084eb9ef318419096703356feabb339357544ecef1e2823d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261213-israel-lapid-foreign-policy-speech"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
     {
       "lead_id": "lead:a2da916e0c3bbec252deff93",
       "title": "Indonesia military helicopter crash kills six, injures another",
@@ -93,123 +52,6 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:8442740b984894ee18e628cf",
-      "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
-      "urls": [
-        "https://www.aa.com.tr/en/life/serena-williams-husband-sued-over-alleged-dog-attack-on-daughters-swimming-instructor/4157507"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5"
-      ],
-      "observations": [
-        {
-          "input_id": "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32",
-          "version": "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5",
-          "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
-      "lead_id": "lead:3518b058457c91b1c3f2b1a4",
-      "title": "Police say no evidence of attack on Atiku, explain Rivers rally roadblocks",
-      "urls": [
-        "https://punchng.com/police-say-no-evidence-of-attack-on-atiku-explain-rivers-rally-roadblocks/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "703a51466dfb06cae75f203dbce2f159666fc06d56030ac6e545237de9fc7c12"
-      ],
-      "observations": [
-        {
-          "input_id": "d4f3a0fb9007fb6cb91436eab1fc4f24d7e5cd3b34e1a2daaa46757cbcaec0f9",
-          "version": "703a51466dfb06cae75f203dbce2f159666fc06d56030ac6e545237de9fc7c12",
-          "title": "Police say no evidence of attack on Atiku, explain Rivers rally roadblocks",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d4f3a0fb9007fb6cb91436eab1fc4f24d7e5cd3b34e1a2daaa46757cbcaec0f9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Punch具体报道打不开；已有阿提库事件，但本候选可能含道路封锁新解释，不能按标题结清。",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-13T13:14:44+00:00"
-    },
-    {
-      "lead_id": "lead:5cbac963a0ee46bea2deea7c",
-      "title": "Evacuation underway after army chopper crash in Indonesia's West Java",
-      "urls": [
-        "https://en.antaranews.com/news/449767/evacuation-underway-after-army-chopper-crash-in-indonesias-west-java"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "52c4e70e2598855a53d2da043b0b29e13f77ebdc4f8c01a14cfcf7150f372c00"
-      ],
-      "observations": [
-        {
-          "input_id": "90504b68502fa4bf905a7ee823209444ab10b571969add3b79d783a23dbfa0ba",
-          "version": "52c4e70e2598855a53d2da043b0b29e13f77ebdc4f8c01a14cfcf7150f372c00",
-          "title": "Evacuation underway after army chopper crash in Indonesia's West Java",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "90504b68502fa4bf905a7ee823209444ab10b571969add3b79d783a23dbfa0ba"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "替代检索后实际打开ANTARA最新军方事故通报，事故伤亡已更新，原因仍调查；ANTARA域名尚未登记，暂不通过来源门禁。",
-      "retry_at": "2026-12-14T16:52:40.851000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-13T13:14:44+00:00"
-    },
-    {
       "lead_id": "lead:76277f39e15ef360c0ebca7d",
       "title": "US rallies honour Chinese chef killed in NYC subway attack",
       "urls": [
@@ -240,45 +82,6 @@
       ],
       "status": "retry_due",
       "reason": "ABC具体报道不可访问，无法核实集会内容及是否有公共政策增量。",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-13T13:14:44+00:00"
-    },
-    {
-      "lead_id": "lead:78dc94d4e1fca16f54d160d4",
-      "title": "Two injured in petrol bomb attack on pickup van in Barishal",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/two-injured-petrol-bomb-attack-pickup-van-barishal-4359676"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a92dd3eb867b28cd1eb43d012a887e7755425e3587ab8a04f1a47fd352330c7c"
-      ],
-      "observations": [
-        {
-          "input_id": "2312b339f702d0ad8766b7e5c8bd759ec0a54e3d15056211c5666fb264bcaae3",
-          "version": "a92dd3eb867b28cd1eb43d012a887e7755425e3587ab8a04f1a47fd352330c7c",
-          "title": "Two injured in petrol bomb attack on pickup van in Barishal",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2312b339f702d0ad8766b7e5c8bd759ec0a54e3d15056211c5666fb264bcaae3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体报道不可访问，未核实事故和政治背景。",
       "retry_at": "2026-12-14T16:50:43.967000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -325,86 +128,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-13T13:14:44+00:00",
       "first_seen_at": "2026-12-13T13:14:44+00:00"
-    },
-    {
-      "lead_id": "lead:a05b1ab55ad886ce267db47d",
-      "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
-      "urls": [
-        "https://www.rnz.co.nz/news/emergencies_local/3189556/lower-hutt-homes-evacuated-as-fire-fighters-battle-large-vegetation-fire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "99d795a49b4a9d1abf03d7ec8eaf62142077577337f841dbdb3f363daa510e35"
-      ],
-      "observations": [
-        {
-          "input_id": "569b89d22e6bfe664bf330c969c7344b940ce629a446d3c2369b8bfb9dd1775c",
-          "version": "99d795a49b4a9d1abf03d7ec8eaf62142077577337f841dbdb3f363daa510e35",
-          "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "569b89d22e6bfe664bf330c969c7344b940ce629a446d3c2369b8bfb9dd1775c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "RNZ具体报道不可访问，未核实疏散范围。",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-13T07:36:57+00:00"
-    },
-    {
-      "lead_id": "lead:420cef4fc540a73f86b5707a",
-      "title": "Iran says 3 more tankers on fire after hitting mines in Hormuz",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/iran-says-3-oil-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz/4157283"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ec81131bf901bd7948c44b46f4366371ba64753d63ec03f5d911e07e5e0c9909"
-      ],
-      "observations": [
-        {
-          "input_id": "eae9516f2c55be107a88cb2c6b33e9ab3a5e85ba45ea91a21ca44826c6c7e9e3",
-          "version": "ec81131bf901bd7948c44b46f4366371ba64753d63ec03f5d911e07e5e0c9909",
-          "title": "Iran says 3 more tankers on fire after hitting mines in Hormuz",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "eae9516f2c55be107a88cb2c6b33e9ab3a5e85ba45ea91a21ca44826c6c7e9e3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [
-        "20261213-iran-hormuz-three-tanker-fire-claim"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T13:14:42+00:00",
-      "first_seen_at": "2026-12-13T13:14:42+00:00"
     },
     {
       "lead_id": "lead:6e3c0b786b7e63b6b8e4466c",
@@ -402714,6 +402437,47 @@
       "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
+      "lead_id": "lead:cdc775fc0b2258aab6c585a0",
+      "title": "Egypt urges Israel to act on Lapid’s remarks on Gaza suffering, West Bank attacks",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/egypt-urges-israel-to-act-on-lapid-s-remarks-on-gaza-suffering-west-bank-attacks/4157722"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b1cc0d49182c72efe406552b21a51c2cbf65f2db77f8240f73850d4e6ee42e91"
+      ],
+      "observations": [
+        {
+          "input_id": "3752b198ff4554cb084eb9ef318419096703356feabb339357544ecef1e2823d",
+          "version": "b1cc0d49182c72efe406552b21a51c2cbf65f2db77f8240f73850d4e6ee42e91",
+          "title": "Egypt urges Israel to act on Lapid’s remarks on Gaza suffering, West Bank attacks",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "3752b198ff4554cb084eb9ef318419096703356feabb339357544ecef1e2823d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T08:47:22+08:00",
+      "related_event_ids": [
+        "20261213-israel-lapid-foreign-policy-speech"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
+    },
+    {
       "lead_id": "lead:f84626c45d47e7867c6a7902",
       "title": "Russians Attack Dnipropetrovsk Region With Nearly 50 Drones",
       "urls": [
@@ -403549,6 +403313,45 @@
       "first_seen_at": "2026-12-13T19:36:51+00:00"
     },
     {
+      "lead_id": "lead:8442740b984894ee18e628cf",
+      "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
+      "urls": [
+        "https://www.aa.com.tr/en/life/serena-williams-husband-sued-over-alleged-dog-attack-on-daughters-swimming-instructor/4157507"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5"
+      ],
+      "observations": [
+        {
+          "input_id": "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32",
+          "version": "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5",
+          "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T08:47:22+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T19:36:51+00:00",
+      "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
       "lead_id": "lead:dbc2db862e980664f3f58ef9",
       "title": "Iran says 2 more tankers hit Hormuz mines, day's total now 5",
       "urls": [
@@ -403668,6 +403471,203 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-13T19:36:51+00:00",
       "first_seen_at": "2026-12-13T19:36:51+00:00"
+    },
+    {
+      "lead_id": "lead:3518b058457c91b1c3f2b1a4",
+      "title": "Police say no evidence of attack on Atiku, explain Rivers rally roadblocks",
+      "urls": [
+        "https://punchng.com/police-say-no-evidence-of-attack-on-atiku-explain-rivers-rally-roadblocks/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "703a51466dfb06cae75f203dbce2f159666fc06d56030ac6e545237de9fc7c12"
+      ],
+      "observations": [
+        {
+          "input_id": "d4f3a0fb9007fb6cb91436eab1fc4f24d7e5cd3b34e1a2daaa46757cbcaec0f9",
+          "version": "703a51466dfb06cae75f203dbce2f159666fc06d56030ac6e545237de9fc7c12",
+          "title": "Police say no evidence of attack on Atiku, explain Rivers rally roadblocks",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d4f3a0fb9007fb6cb91436eab1fc4f24d7e5cd3b34e1a2daaa46757cbcaec0f9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮已读Punch警方澄清具体正文，警方并未逐项回应所称枪击及死亡，旧事件已含警方否认；道路封锁解释的完整限定及来源登记仍需处理。",
+      "retry_at": "2026-12-16T08:47:22+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T13:14:44+00:00",
+      "first_seen_at": "2026-12-13T13:14:44+00:00"
+    },
+    {
+      "lead_id": "lead:5cbac963a0ee46bea2deea7c",
+      "title": "Evacuation underway after army chopper crash in Indonesia's West Java",
+      "urls": [
+        "https://en.antaranews.com/news/449767/evacuation-underway-after-army-chopper-crash-in-indonesias-west-java"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "52c4e70e2598855a53d2da043b0b29e13f77ebdc4f8c01a14cfcf7150f372c00"
+      ],
+      "observations": [
+        {
+          "input_id": "90504b68502fa4bf905a7ee823209444ab10b571969add3b79d783a23dbfa0ba",
+          "version": "52c4e70e2598855a53d2da043b0b29e13f77ebdc4f8c01a14cfcf7150f372c00",
+          "title": "Evacuation underway after army chopper crash in Indonesia's West Java",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "90504b68502fa4bf905a7ee823209444ab10b571969add3b79d783a23dbfa0ba"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮直接打开ANTARA候选原文返回URL not accessible，未能核查是否有独立增量。",
+      "retry_at": "2026-12-16T08:47:22+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T13:14:44+00:00",
+      "first_seen_at": "2026-12-13T13:14:44+00:00"
+    },
+    {
+      "lead_id": "lead:78dc94d4e1fca16f54d160d4",
+      "title": "Two injured in petrol bomb attack on pickup van in Barishal",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/two-injured-petrol-bomb-attack-pickup-van-barishal-4359676"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a92dd3eb867b28cd1eb43d012a887e7755425e3587ab8a04f1a47fd352330c7c"
+      ],
+      "observations": [
+        {
+          "input_id": "2312b339f702d0ad8766b7e5c8bd759ec0a54e3d15056211c5666fb264bcaae3",
+          "version": "a92dd3eb867b28cd1eb43d012a887e7755425e3587ab8a04f1a47fd352330c7c",
+          "title": "Two injured in petrol bomb attack on pickup van in Barishal",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2312b339f702d0ad8766b7e5c8bd759ec0a54e3d15056211c5666fb264bcaae3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮直接打开Daily Star具体原文返回URL not accessible，无法核定事件范围。",
+      "retry_at": "2026-12-16T08:47:22+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T13:14:44+00:00",
+      "first_seen_at": "2026-12-13T13:14:44+00:00"
+    },
+    {
+      "lead_id": "lead:a05b1ab55ad886ce267db47d",
+      "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
+      "urls": [
+        "https://www.rnz.co.nz/news/emergencies_local/3189556/lower-hutt-homes-evacuated-as-fire-fighters-battle-large-vegetation-fire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "99d795a49b4a9d1abf03d7ec8eaf62142077577337f841dbdb3f363daa510e35"
+      ],
+      "observations": [
+        {
+          "input_id": "569b89d22e6bfe664bf330c969c7344b940ce629a446d3c2369b8bfb9dd1775c",
+          "version": "99d795a49b4a9d1abf03d7ec8eaf62142077577337f841dbdb3f363daa510e35",
+          "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "569b89d22e6bfe664bf330c969c7344b940ce629a446d3c2369b8bfb9dd1775c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮直接打开RNZ具体原文返回URL not accessible，无法核定疏散规模与影响。",
+      "retry_at": "2026-12-16T08:47:22+08:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T13:14:44+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:420cef4fc540a73f86b5707a",
+      "title": "Iran says 3 more tankers on fire after hitting mines in Hormuz",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iran-says-3-oil-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz/4157283"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ec81131bf901bd7948c44b46f4366371ba64753d63ec03f5d911e07e5e0c9909"
+      ],
+      "observations": [
+        {
+          "input_id": "eae9516f2c55be107a88cb2c6b33e9ab3a5e85ba45ea91a21ca44826c6c7e9e3",
+          "version": "ec81131bf901bd7948c44b46f4366371ba64753d63ec03f5d911e07e5e0c9909",
+          "title": "Iran says 3 more tankers on fire after hitting mines in Hormuz",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "eae9516f2c55be107a88cb2c6b33e9ab3a5e85ba45ea91a21ca44826c6c7e9e3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T08:47:22+08:00",
+      "related_event_ids": [
+        "20261213-iran-hormuz-three-tanker-fire-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-13T13:14:42+00:00",
+      "first_seen_at": "2026-12-13T13:14:42+00:00"
     },
     {
       "lead_id": "lead:9e2fd6365d4d3d45be40a2fb",

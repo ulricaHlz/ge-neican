@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T23:33:12+00:00",
+  "generated_at": "2026-12-15T00:48:43+00:00",
   "counts": {
-    "held": 79,
+    "held": 83,
     "pending": 10045,
-    "processed": 436,
-    "recheck_due": 69,
-    "retry_due": 116,
-    "update_candidate": 23
+    "processed": 439,
+    "recheck_due": 68,
+    "retry_due": 111,
+    "update_candidate": 22
   },
   "items": [
-    {
-      "lead_id": "lead:cdc775fc0b2258aab6c585a0",
-      "title": "Egypt urges Israel to act on Lapid’s remarks on Gaza suffering, West Bank attacks",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/egypt-urges-israel-to-act-on-lapid-s-remarks-on-gaza-suffering-west-bank-attacks/4157722"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b1cc0d49182c72efe406552b21a51c2cbf65f2db77f8240f73850d4e6ee42e91"
-      ],
-      "observations": [
-        {
-          "input_id": "3752b198ff4554cb084eb9ef318419096703356feabb339357544ecef1e2823d",
-          "version": "b1cc0d49182c72efe406552b21a51c2cbf65f2db77f8240f73850d4e6ee42e91",
-          "title": "Egypt urges Israel to act on Lapid’s remarks on Gaza suffering, West Bank attacks",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "3752b198ff4554cb084eb9ef318419096703356feabb339357544ecef1e2823d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261213-israel-lapid-foreign-policy-speech"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
     {
       "lead_id": "lead:a2da916e0c3bbec252deff93",
       "title": "Indonesia military helicopter crash kills six, injures another",
@@ -93,123 +52,6 @@
       "first_seen_at": "2026-12-13T19:36:54+00:00"
     },
     {
-      "lead_id": "lead:8442740b984894ee18e628cf",
-      "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
-      "urls": [
-        "https://www.aa.com.tr/en/life/serena-williams-husband-sued-over-alleged-dog-attack-on-daughters-swimming-instructor/4157507"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5"
-      ],
-      "observations": [
-        {
-          "input_id": "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32",
-          "version": "1baac3b81a8e0106865f5e5ae326e745a629d19580ed4e25e74561c0500bd0f5",
-          "title": "Serena Williams, husband sued over alleged dog attack on daughter's swimming instructor",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5c25d0bf8da4ae23a66fde1c4e0bb5efb74626dbea745c37e97f9c4b455b7f32"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮直接打开具体候选原文（CBC去除RSS参数）返回URL not accessible，未读正文；尚不能核定实质增量及与既有事件关系。",
-      "retry_at": "2026-12-15T06:48:10+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T19:36:51+00:00"
-    },
-    {
-      "lead_id": "lead:3518b058457c91b1c3f2b1a4",
-      "title": "Police say no evidence of attack on Atiku, explain Rivers rally roadblocks",
-      "urls": [
-        "https://punchng.com/police-say-no-evidence-of-attack-on-atiku-explain-rivers-rally-roadblocks/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "703a51466dfb06cae75f203dbce2f159666fc06d56030ac6e545237de9fc7c12"
-      ],
-      "observations": [
-        {
-          "input_id": "d4f3a0fb9007fb6cb91436eab1fc4f24d7e5cd3b34e1a2daaa46757cbcaec0f9",
-          "version": "703a51466dfb06cae75f203dbce2f159666fc06d56030ac6e545237de9fc7c12",
-          "title": "Police say no evidence of attack on Atiku, explain Rivers rally roadblocks",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d4f3a0fb9007fb6cb91436eab1fc4f24d7e5cd3b34e1a2daaa46757cbcaec0f9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Punch具体报道打不开；已有阿提库事件，但本候选可能含道路封锁新解释，不能按标题结清。",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-13T13:14:44+00:00"
-    },
-    {
-      "lead_id": "lead:5cbac963a0ee46bea2deea7c",
-      "title": "Evacuation underway after army chopper crash in Indonesia's West Java",
-      "urls": [
-        "https://en.antaranews.com/news/449767/evacuation-underway-after-army-chopper-crash-in-indonesias-west-java"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "52c4e70e2598855a53d2da043b0b29e13f77ebdc4f8c01a14cfcf7150f372c00"
-      ],
-      "observations": [
-        {
-          "input_id": "90504b68502fa4bf905a7ee823209444ab10b571969add3b79d783a23dbfa0ba",
-          "version": "52c4e70e2598855a53d2da043b0b29e13f77ebdc4f8c01a14cfcf7150f372c00",
-          "title": "Evacuation underway after army chopper crash in Indonesia's West Java",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "90504b68502fa4bf905a7ee823209444ab10b571969add3b79d783a23dbfa0ba"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "替代检索后实际打开ANTARA最新军方事故通报，事故伤亡已更新，原因仍调查；ANTARA域名尚未登记，暂不通过来源门禁。",
-      "retry_at": "2026-12-14T16:52:40.851000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-13T13:14:44+00:00"
-    },
-    {
       "lead_id": "lead:76277f39e15ef360c0ebca7d",
       "title": "US rallies honour Chinese chef killed in NYC subway attack",
       "urls": [
@@ -240,45 +82,6 @@
       ],
       "status": "retry_due",
       "reason": "ABC具体报道不可访问，无法核实集会内容及是否有公共政策增量。",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-13T13:14:44+00:00"
-    },
-    {
-      "lead_id": "lead:78dc94d4e1fca16f54d160d4",
-      "title": "Two injured in petrol bomb attack on pickup van in Barishal",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/two-injured-petrol-bomb-attack-pickup-van-barishal-4359676"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a92dd3eb867b28cd1eb43d012a887e7755425e3587ab8a04f1a47fd352330c7c"
-      ],
-      "observations": [
-        {
-          "input_id": "2312b339f702d0ad8766b7e5c8bd759ec0a54e3d15056211c5666fb264bcaae3",
-          "version": "a92dd3eb867b28cd1eb43d012a887e7755425e3587ab8a04f1a47fd352330c7c",
-          "title": "Two injured in petrol bomb attack on pickup van in Barishal",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2312b339f702d0ad8766b7e5c8bd759ec0a54e3d15056211c5666fb264bcaae3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体报道不可访问，未核实事故和政治背景。",
       "retry_at": "2026-12-14T16:50:43.967000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -325,86 +128,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-13T13:14:44+00:00",
       "first_seen_at": "2026-12-13T13:14:44+00:00"
-    },
-    {
-      "lead_id": "lead:a05b1ab55ad886ce267db47d",
-      "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
-      "urls": [
-        "https://www.rnz.co.nz/news/emergencies_local/3189556/lower-hutt-homes-evacuated-as-fire-fighters-battle-large-vegetation-fire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "99d795a49b4a9d1abf03d7ec8eaf62142077577337f841dbdb3f363daa510e35"
-      ],
-      "observations": [
-        {
-          "input_id": "569b89d22e6bfe664bf330c969c7344b940ce629a446d3c2369b8bfb9dd1775c",
-          "version": "99d795a49b4a9d1abf03d7ec8eaf62142077577337f841dbdb3f363daa510e35",
-          "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "569b89d22e6bfe664bf330c969c7344b940ce629a446d3c2369b8bfb9dd1775c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "RNZ具体报道不可访问，未核实疏散范围。",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T13:14:44+00:00",
-      "first_seen_at": "2026-12-13T07:36:57+00:00"
-    },
-    {
-      "lead_id": "lead:420cef4fc540a73f86b5707a",
-      "title": "Iran says 3 more tankers on fire after hitting mines in Hormuz",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/iran-says-3-oil-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz/4157283"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ec81131bf901bd7948c44b46f4366371ba64753d63ec03f5d911e07e5e0c9909"
-      ],
-      "observations": [
-        {
-          "input_id": "eae9516f2c55be107a88cb2c6b33e9ab3a5e85ba45ea91a21ca44826c6c7e9e3",
-          "version": "ec81131bf901bd7948c44b46f4366371ba64753d63ec03f5d911e07e5e0c9909",
-          "title": "Iran says 3 more tankers on fire after hitting mines in Hormuz",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "eae9516f2c55be107a88cb2c6b33e9ab3a5e85ba45ea91a21ca44826c6c7e9e3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [
-        "20261213-iran-hormuz-three-tanker-fire-claim"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T13:14:42+00:00",
-      "first_seen_at": "2026-12-13T13:14:42+00:00"
     },
     {
       "lead_id": "lead:6e3c0b786b7e63b6b8e4466c",
@@ -563,10 +286,10 @@
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:3ce212e40be1b9c1e2ab7c9f",
-      "title": "Africa records weakest air cargo performance in October as jet fuel hits 13-year high",
+      "lead_id": "lead:323744d86611bb4e9d5a59fd",
+      "title": "Kherson CHP Plant Will Not Operate This Winter After Russian Attack, Says Prokudin",
       "urls": [
-        "https://nairametrics.com/2026/12/01/africa-records-weakest-air-cargo-performance-in-october-as-jet-fuel-hits-13-year-high/"
+        "https://en.lb.ua/news/2026/12/11/53999_kherson_chp_plant_operate_winter.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -574,38 +297,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ddc6b8ccdadd1fcbe61373bec52536ce172df064ef72e443ac9226461256b296"
+        "ded29d6e75526a3af75297ef6875205ff5019dfa95f7c8e0aeaa597940a3c373"
       ],
       "observations": [
         {
-          "input_id": "fef30a61a81268231c556340f58e865b8f36d986358d428d16c117b1f93af1ea",
-          "version": "ddc6b8ccdadd1fcbe61373bec52536ce172df064ef72e443ac9226461256b296",
-          "title": "Africa records weakest air cargo performance in October as jet fuel hits 13-year high",
+          "input_id": "6ffb10553e265d60f7388c84e284d56a55c0b73905ddffc143b5ad398e99f573",
+          "version": "ded29d6e75526a3af75297ef6875205ff5019dfa95f7c8e0aeaa597940a3c373",
+          "title": "Kherson CHP Plant Will Not Operate This Winter After Russian Attack, Says Prokudin",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "fef30a61a81268231c556340f58e865b8f36d986358d428d16c117b1f93af1ea"
+        "6ffb10553e265d60f7388c84e284d56a55c0b73905ddffc143b5ad398e99f573"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "LB.ua正文已核读，地方政府称热电厂今冬不能恢复；替代来源报道亦引用同一地方官员，来源未登记且与现有乌能源设施事件可能重合，需确认原event_id及登记来源。",
+      "retry_at": "2026-12-14T20:55:31.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:3d137a2ed2d96597aa7363f9",
-      "title": "România ar putea relua exporturile de oi și capre din februarie 2027",
+      "lead_id": "lead:62cb42d9b1b8e60aea66d94c",
+      "title": "Northeast State police foil attack on Somali army commander’s residence",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/economie/romania-ar-putea-relua-exporturile-de-oi-si-capre-din-februarie-2027-id238676.html"
+        "https://www.hiiraan.com/security4/2026/Dec/206979/northeast_state_police_foil_attack_on_somali_army_commanders_residence.aspx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,38 +336,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b1a51e34e5fdf2b35d87b1967073cf80b78c50096c92ceb9ed6b2c3c610240e1"
+        "a0ff415289ff57ccd6196bf50bb3591bbc0b1b0f4fcfe27ab3d4ab7bfb6068ef"
       ],
       "observations": [
         {
-          "input_id": "6a5b7496b413314a7157c13c4b74eba39611e85d2816b38c04133eaf312b703c",
-          "version": "b1a51e34e5fdf2b35d87b1967073cf80b78c50096c92ceb9ed6b2c3c610240e1",
-          "title": "România ar putea relua exporturile de oi și capre din februarie 2027",
+          "input_id": "c41822142b45c3ce8164472d58ecf77a3e70f1d05bd0a4f7a47aed20b0824bc4",
+          "version": "a0ff415289ff57ccd6196bf50bb3591bbc0b1b0f4fcfe27ab3d4ab7bfb6068ef",
+          "title": "Northeast State police foil attack on Somali army commander’s residence",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "6a5b7496b413314a7157c13c4b74eba39611e85d2816b38c04133eaf312b703c"
+        "c41822142b45c3ce8164472d58ecf77a3e70f1d05bd0a4f7a47aed20b0824bc4"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "Hiiraan具体原文不可访问，尚未核读索马里警方声明。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:3da4e0d418f630367705b087",
-      "title": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
+      "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
+      "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
       "urls": [
-        "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq"
+        "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,38 +375,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "783f0c413cc72159c6974c17120b86e790f48b191d06813177364a4c62a9a919"
+        "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b"
       ],
       "observations": [
         {
-          "input_id": "8ea81a469b90aa86f566c81ab8ee4de3a0bed4458c7a8be02479336bdad539c1",
-          "version": "783f0c413cc72159c6974c17120b86e790f48b191d06813177364a4c62a9a919",
-          "title": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
+          "input_id": "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45",
+          "version": "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b",
+          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "8ea81a469b90aa86f566c81ab8ee4de3a0bed4458c7a8be02479336bdad539c1"
+        "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "France24具体原文不可访问，尚不能判断是否有调查新进展。",
+      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:3e1ac545d77094eb3ea59ab6",
-      "title": "Nigeria raises N12.95 trillion from securities in November as OMO surges 54%",
+      "lead_id": "lead:97c5a69b54066a5b1b89eff1",
+      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
       "urls": [
-        "https://nairametrics.com/2026/12/04/nigeria-raises-n12-95-trillion-from-securities-in-november-as-omo-surges-54/"
+        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,38 +414,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7236870c548b2e13ea5dbcacf6466fda832150e39b0c3765adcbc8765bf17bb7"
+        "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9"
       ],
       "observations": [
         {
-          "input_id": "b162a27163697431ad51f03080a19c40862b2ab349a88b0d2a2316281234eb2e",
-          "version": "7236870c548b2e13ea5dbcacf6466fda832150e39b0c3765adcbc8765bf17bb7",
-          "title": "Nigeria raises N12.95 trillion from securities in November as OMO surges 54%",
+          "input_id": "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec",
+          "version": "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9",
+          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "b162a27163697431ad51f03080a19c40862b2ab349a88b0d2a2316281234eb2e"
+        "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T06:49:37+08:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T17:56:18+00:00",
+      "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
-      "lead_id": "lead:3e41dfd172ccec029b2c457f",
-      "title": "The Odyssey leads Golden Globes field with nine nominations",
+      "lead_id": "lead:91d6fda6d281e9f36a131d31",
+      "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-08/golden-globes-nominees-announced-the-odyssey/107462440"
+        "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,38 +453,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0c780671cd8e6fba462c78eb4cf918c201215b4f6311d7c42a6bc46b775abb79"
+        "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de"
       ],
       "observations": [
         {
-          "input_id": "f786936bcdfa4e56677c0fb08bdcdf38ca454994bd549c47bc46a9128cd7a3d5",
-          "version": "0c780671cd8e6fba462c78eb4cf918c201215b4f6311d7c42a6bc46b775abb79",
-          "title": "The Odyssey leads Golden Globes field with nine nominations",
+          "input_id": "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00",
+          "version": "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de",
+          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "f786936bcdfa4e56677c0fb08bdcdf38ca454994bd549c47bc46a9128cd7a3d5"
+        "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "PBS视频具体页返回不可访问，不能核读新增内容。",
+      "retry_at": "2026-12-14T12:51:56.427000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:3fbb33bc24d53ea6cda6c1c8",
-      "title": "Natuna subsidized fertilizer reaches farmers on outer islands",
+      "lead_id": "lead:9332ee34529caea727b35d28",
+      "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
       "urls": [
-        "https://en.antaranews.com/news/448183/natuna-subsidized-fertilizer-reaches-farmers-on-outer-islands"
+        "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +492,97 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "62110883805c768b271911815b16a1cf8dfa4219f04bccd5076e35e56d12a7dd"
+        "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be"
       ],
       "observations": [
         {
-          "input_id": "97986bd3ea1b58e726a1d56b26af227c008d3422ecca2fc174d62ed9928d08df",
-          "version": "62110883805c768b271911815b16a1cf8dfa4219f04bccd5076e35e56d12a7dd",
-          "title": "Natuna subsidized fertilizer reaches farmers on outer islands",
+          "input_id": "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff",
+          "version": "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be",
+          "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "CBC具体文章返回不可访问，不能核读新增内容。",
+      "retry_at": "2026-12-14T12:51:56.427000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:b3fa62f9189edab7cdfaa201",
+      "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/houthi-attack-2-bangladeshis-killed-ksa-families-say-4358606"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66"
+      ],
+      "observations": [
+        {
+          "input_id": "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210",
+          "version": "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66",
+          "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star具体网页返回不可访问，未取得家属说法完整正文。",
+      "retry_at": "2026-12-14T12:51:56.427000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:fe561b82e1072b48d93e2c3c",
+      "title": "Former Kiribati president slams Australia’s ‘politicisation’ of climate action and power of fossil fuel lobby",
+      "urls": [
+        "https://pina.com.fj/2022/05/17/former-kiribati-president-slams-australias-politicisation-of-climate-action-and-power-of-fossil-fuel-lobby/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bec3b05644cf7458f57c02be9cd411b2b85d3c7bd81444a78776eab4d20f1102"
+      ],
+      "observations": [
+        {
+          "input_id": "a9511e4528895160fdc3ce6f0fe3cce1a43cd09b95dc60e19e87510bac6dc9e4",
+          "version": "bec3b05644cf7458f57c02be9cd411b2b85d3c7bd81444a78776eab4d20f1102",
+          "title": "Former Kiribati president slams Australia’s ‘politicisation’ of climate action and power of fossil fuel lobby",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "97986bd3ea1b58e726a1d56b26af227c008d3422ecca2fc174d62ed9928d08df"
+        "a9511e4528895160fdc3ce6f0fe3cce1a43cd09b95dc60e19e87510bac6dc9e4"
       ],
       "channels": [
         "discovery"
@@ -793,36 +594,248 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
+      "latest_observed_at": "2026-12-07T17:31:35+00:00",
+      "first_seen_at": "2026-12-07T17:31:35+00:00"
+    },
+    {
+      "lead_id": "lead:25cc4ee5c1dfdf11976cfa29",
+      "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
+      "urls": [
+        "https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-iw-konjunkturprognose-2027-nur-noch-ein-prozent-wachstum.html",
+        "https://www.xiaoyuzhoufm.com/episode/6b1568f88b841ef58e573d49"
+      ],
+      "reported_claim": "真实CPU机器转录277.09—295.13秒谈德国IW预测。播客称2027年增长约1%、赤字2170亿欧元；本轮回溯IW当前原文为2200亿，不能照抄播客数字。新闻发布日期应为IW原文12月5日，不是音频或本轮处理日期。",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0"
+      ],
+      "observations": [
+        {
+          "input_id": "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast",
+          "version": "20569b5c0671d056979ef9f4f11d09a28fa2a5ee566c9d97ec5706324f6347f0",
+          "title": "德国IW冬季经济预测：2027年增长约1%及财政压力",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "audio:6b1568f88b841ef58e573d49:277.09-iw-forecast"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-08T20:20:19+00:00",
+      "related_event_ids": [
+        "20261205-germany-iw-winter-forecast"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-07T20:20:19+00:00",
+      "first_seen_at": "2026-12-07T20:20:19+00:00"
+    },
+    {
+      "lead_id": "lead:657b8ca6097d5c64de6113ce",
+      "title": "国际刑事法院125个缔约国一致通过决议，应对美国制裁",
+      "urls": [
+        "https://apnews.com/article/d24601f0c3c7ebc7f81ad091b4a50b9f",
+        "https://asp.icc-cpi.int/sessions/documentation/25th-session",
+        "https://www.government.nl/documents/2026/10/09/joint-statement-on-support-for-icc",
+        "https://www.government.nl/documents/2026/12/3/stetement-minister-tom-berendsen-at-the-assembly-of-state-parties-from-the-icc",
+        "https://www.reuters.com/world/china/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions-2026-12-07/",
+        "https://www.youtube.com/watch?v=ELITYAfjQ74"
+      ],
+      "reported_claim": "# 【重大突发快讯｜非日报】\n\n2026年12月8日\n\n## 国际刑事法院125个缔约国一致通过决议，应对美国制裁\n\n**事件类别：** 国际政治、国际法、外交\n**实际发生时间：** 12月7日，荷兰当地时间\n**涉及地区：** 美国、欧洲及国际刑事法院各缔约国\n\n### 一、最新进展\n\n国际刑事法院（ICC）125个缔约国于12月7日一致通过决议，决定成立一个最多由11个成员国组成的外交联络小组，优先与美国等非缔约国进行磋商，寻求解除或推迟威胁法院正常运作的制裁措施。\n\n与此同时，会议没有接受美方限制法院调查政治及军事领导人权限的要求，继续维护法院司法独立性。\n\n美国针对法院机构的新一轮制裁预计于**2027年4月7日生效**。citeturn771281news27turn771281news28\n\n### 二、美国为什么制裁国际刑事法院？\n\n美国并非《罗马规约》缔约国，与国际刑事法院长期存在司法管辖权争议，主要涉及美国人员在阿富汗的涉嫌战争罪行调查，以及法院针对以色列领导人签发的逮捕令。\n\n双方的核心分歧如下：\n\n| 争议 | 美国立场 | 国际刑事法院立场 |\n|--------|--------|--------|\n| 非缔约国公民 | 反对法院对其行使相关管辖权 | 在符合法定条件下可以行使管辖权 |\n| 国家领导人 | 要求限制相关调查和起诉权限 | 维护《罗马规约》确立的司法权限 |\n| 经济制裁 | 作为施压手段 | 认为制裁威胁司法独立及正常运作 |\n\n### 三、历史事件时间线\n\n1998年7月\n\n《罗马规约》获得通过，为建立永久性国际刑事法院奠定法律基础。\n\n---\n\n2002年7月\n\n《罗马规约》正式生效。\n\n---\n\n2024年11月\n\n国际刑事法院对内塔尼亚胡等人签发逮捕令，加剧美国与法院的矛盾。\n\n---\n\n2026年9月28日\n\n受美国制裁及签证限制等因素影响，缔约国大会决定将年度会议由纽约迁至海牙。\n\n---\n\n2026年10月9日\n\n英国、法国、德国、日本、加拿大等九国外长发表联合声明，反对美国新一轮制裁。\n\n---\n\n2026年12月7日\n\n**125个缔约国一致通过应对制裁的外交决议。**\n\n---\n\n2027年4月7日\n\n美国新一轮机构制裁预定生效，仍存在外交协商窗口。\n\nciteturn771281search0turn771281search1turn771281news27\n\n### 四、为什么重要？\n\n此次争端不仅涉及国际司法权，还涉及**美国利用金融和技术基础设施实施域外制裁的能力**。\n\n据美联社报道，国际刑事法院已经采取部分应对措施，包括将部分银行业务转移至欧洲、使用欧元结算，以及寻求欧洲中央银行方面的协助。citeturn771281news28\n\n这意味着即使国际机构位于欧洲、并非美国政府管辖的机构，仍可能因为依赖美元结算、美国金融机构和技术服务而受到美国制裁影响。\n\n不过，成立外交联络小组不等于制裁已经解除，也不意味着缔约国能够完全消除美国金融制裁的影响。\n\n### 五、原始来源与交叉核验\n\n- url国际刑事法院第25届缔约国大会官方文件入口https://asp.icc-cpi.int/sessions/documentation/25th-session\n- url国际刑事法院12月7日决议通过会议官方录像https://www.youtube.com/watch?v=ELITYAfjQ74\n- url九国外长反对美国制裁的联合声明https://www.government.nl/documents/2026/10/09/joint-statement-on-support-for-icc\n- url荷兰外交部长12月3日大会讲话全文https://www.government.nl/documents/2026/12/3/stetement-minister-tom-berendsen-at-the-assembly-of-state-parties-from-the-icc\n- url美联社最新报道https://apnews.com/article/d24601f0c3c7ebc7f81ad091b4a50b9f\n- url路透社交叉核验https://www.reuters.com/world/china/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions-2026-12-07/\n\n**核验限制：** 决议通过已获得两家通讯社报道支持，尚未取得最终决议全文；官方会议录像尚未完成转录。本次未直接修改",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2438f88d0603f500af1822e6cec742e5422581f6535a3cf9a5c7f7b7ce4bff98",
+        "3dad1f68870ed5d5c8ea4ce3214636092729153aaf7f52181c25e3a44619e495"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:2bcd1568-853d-47e3-8dfe-872433e8ffe4:f4738ebaed2f4d2a",
+          "version": "2438f88d0603f500af1822e6cec742e5422581f6535a3cf9a5c7f7b7ce4bff98",
+          "title": "国际刑事法院125个缔约国一致通过决议，应对美国制裁",
+          "needs_review": true,
+          "decision": "approved"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:b65c16de1661f527",
+          "version": "3dad1f68870ed5d5c8ea4ce3214636092729153aaf7f52181c25e3a44619e495",
+          "title": "07｜国际刑事法院：缔约国通过应对美国制裁的外交决议",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:2bcd1568-853d-47e3-8dfe-872433e8ffe4:f4738ebaed2f4d2a",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:fb4048d9-4057-4e01-9ba5-8ea3521a8fe7:b65c16de1661f527"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T04:28:44.857485+00:00",
+      "first_seen_at": "2026-12-07T20:36:38+00:00"
+    },
+    {
+      "lead_id": "lead:099297533873a941f92336c3",
+      "title": "The Knesset vote that could make or break Eisenkot's PM bid",
+      "urls": [
+        "https://www.ynetnews.com/article/rjyhqongxg"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "58ee7086cce03c29111628e9106187535df4630e0ef56803ef74538a7d29ec8b"
+      ],
+      "observations": [
+        {
+          "input_id": "7754b2a72fd60be984ea9ea7d729d4d7acd7aee6bbc4161c0caca5d19470d8ce",
+          "version": "58ee7086cce03c29111628e9106187535df4630e0ef56803ef74538a7d29ec8b",
+          "title": "The Knesset vote that could make or break Eisenkot's PM bid",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "7754b2a72fd60be984ea9ea7d729d4d7acd7aee6bbc4161c0caca5d19470d8ce"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:06:59+00:00",
+      "first_seen_at": "2026-12-07T21:47:20+00:00"
+    },
+    {
+      "lead_id": "lead:27f60219a292bb01ed9e1660",
+      "title": "Eisenkot courts rebel as Netanyahu urges defiance",
+      "urls": [
+        "https://www.ynetnews.com/article/bkuwatnl7x"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e55420464dce319f90dcd2b50bdca30389e425fbc4bf3d15d808fbcef8a11acd"
+      ],
+      "observations": [
+        {
+          "input_id": "27ea3dc329ed1145ef2e364d4de580076f571e69a229634dbcc4733266939dae",
+          "version": "e55420464dce319f90dcd2b50bdca30389e425fbc4bf3d15d808fbcef8a11acd",
+          "title": "Eisenkot courts rebel as Netanyahu urges defiance",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "27ea3dc329ed1145ef2e364d4de580076f571e69a229634dbcc4733266939dae"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T03:45:08+00:00",
+      "first_seen_at": "2026-12-07T21:47:20+00:00"
+    },
+    {
+      "lead_id": "lead:4957bd20347572e2b6416df9",
+      "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bbdb4ff48fad275cc32475bce0e8c30e74daaab5f699b86ba3419e4cc5ca5f5a"
+      ],
+      "observations": [
+        {
+          "input_id": "5b10724a62f616e5a1b7f0b37fb403f41e55bcc93cb4a2873a3149cce6be80e3",
+          "version": "bbdb4ff48fad275cc32475bce0e8c30e74daaab5f699b86ba3419e4cc5ca5f5a",
+          "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "5b10724a62f616e5a1b7f0b37fb403f41e55bcc93cb4a2873a3149cce6be80e3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T21:47:20+00:00",
+      "first_seen_at": "2026-12-07T21:47:20+00:00"
     }
   ],
-  "remaining_actionable": 10233,
+  "remaining_actionable": 10226,
   "priority_item_ids": [
-    "lead:cdc775fc0b2258aab6c585a0",
     "lead:a2da916e0c3bbec252deff93",
-    "lead:8442740b984894ee18e628cf",
-    "lead:3518b058457c91b1c3f2b1a4",
-    "lead:5cbac963a0ee46bea2deea7c",
     "lead:76277f39e15ef360c0ebca7d",
-    "lead:78dc94d4e1fca16f54d160d4",
     "lead:8878fddd3277930e3e426c67",
-    "lead:a05b1ab55ad886ce267db47d",
-    "lead:420cef4fc540a73f86b5707a",
     "lead:6e3c0b786b7e63b6b8e4466c",
     "lead:ea669e4ebc2058600ac9afca",
     "lead:aed1202af71e2817aca6a30d",
-    "lead:1e612fbf1b0fd6646dd5c35a"
+    "lead:1e612fbf1b0fd6646dd5c35a",
+    "lead:323744d86611bb4e9d5a59fd",
+    "lead:62cb42d9b1b8e60aea66d94c",
+    "lead:8a8f3765f8ee119f53d76bd7",
+    "lead:97c5a69b54066a5b1b89eff1",
+    "lead:91d6fda6d281e9f36a131d31",
+    "lead:9332ee34529caea727b35d28",
+    "lead:b3fa62f9189edab7cdfaa201"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:3ce212e40be1b9c1e2ab7c9f",
-    "lead:3d137a2ed2d96597aa7363f9",
-    "lead:3da4e0d418f630367705b087",
-    "lead:3e1ac545d77094eb3ea59ab6",
-    "lead:3e41dfd172ccec029b2c457f",
-    "lead:3fbb33bc24d53ea6cda6c1c8"
+    "lead:fe561b82e1072b48d93e2c3c",
+    "lead:25cc4ee5c1dfdf11976cfa29",
+    "lead:657b8ca6097d5c64de6113ce",
+    "lead:099297533873a941f92336c3",
+    "lead:27f60219a292bb01ed9e1660",
+    "lead:4957bd20347572e2b6416df9"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124811
+  "rotation_cycle": 124812
 }

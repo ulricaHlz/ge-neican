@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:57:00+00:00",
+  "generated_at": "2026-12-15T22:58:39+00:00",
   "counts": {
     "held": 66,
     "pending": 11359,
-    "processed": 510,
+    "processed": 512,
     "recheck_due": 69,
     "retry_due": 149,
-    "update_candidate": 26
+    "update_candidate": 24
   },
   "entries": [
-    {
-      "lead_id": "lead:2ca581a93ec65d3ab50dea23",
-      "title": "Victorian election results show Labor perilously close to winning no seats",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667"
-      ],
-      "observations": [
-        {
-          "input_id": "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7",
-          "version": "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667",
-          "title": "Victorian election results show Labor perilously close to winning no seats",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261215-australia-victoria-election-final-count"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
     {
       "lead_id": "lead:e12c7c8fa758de5dd70008b8",
       "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
@@ -91,47 +50,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-14T19:37:08+00:00",
       "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
-    {
-      "lead_id": "lead:8ba64b646c2ad255cef8e555",
-      "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9"
-      ],
-      "observations": [
-        {
-          "input_id": "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594",
-          "version": "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9",
-          "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261214-australia-frontier-ai-access-talks"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-14T06:22:12+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
       "lead_id": "lead:49b43527b7ef99d6496580d4",
@@ -454052,6 +453970,47 @@
       "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
+      "lead_id": "lead:2ca581a93ec65d3ab50dea23",
+      "title": "Victorian election results show Labor perilously close to winning no seats",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667"
+      ],
+      "observations": [
+        {
+          "input_id": "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7",
+          "version": "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667",
+          "title": "Victorian election results show Labor perilously close to winning no seats",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:58:10.388000+00:00",
+      "related_event_ids": [
+        "20261215-australia-victoria-election-final-count"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
       "lead_id": "lead:3025ee6097c8500a1585ea06",
       "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
       "urls": [
@@ -456623,6 +456582,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-14T06:22:12+00:00",
       "first_seen_at": "2026-12-14T06:22:12+00:00"
+    },
+    {
+      "lead_id": "lead:8ba64b646c2ad255cef8e555",
+      "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9"
+      ],
+      "observations": [
+        {
+          "input_id": "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594",
+          "version": "2afb902995ae3614316317c95f718632a7e491761e4b80aef8ef23abab1257d9",
+          "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "2c4c3078f51862cd4b00e2c92a1213c908e10dd651959f479d1fee71160e2594"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:58:10.388000+00:00",
+      "related_event_ids": [
+        "20261214-australia-frontier-ai-access-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T06:22:12+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
       "lead_id": "lead:c5586403e35879ac6e578945",

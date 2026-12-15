@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:49:47+00:00",
+  "generated_at": "2026-12-15T22:52:02+00:00",
   "counts": {
-    "held": 61,
-    "pending": 11367,
-    "processed": 500,
-    "recheck_due": 71,
-    "retry_due": 156,
-    "update_candidate": 24
+    "held": 65,
+    "pending": 11363,
+    "processed": 509,
+    "recheck_due": 69,
+    "retry_due": 148,
+    "update_candidate": 25
   },
   "entries": [
     {
-      "lead_id": "lead:3c0b69b2f71a31fb2dea00ec",
-      "title": "Yair Lapid’s diplomatic reset: can Israel reverse sanctions and win back Europe?",
+      "lead_id": "lead:2ca581a93ec65d3ab50dea23",
+      "title": "Victorian election results show Labor perilously close to winning no seats",
       "urls": [
-        "https://www.ynetnews.com/article/sjz3h3aemx"
+        "https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,383 +22,34 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "15c367717f9907ac36ee64bffc128e0a600319cbefe795f841341c477a366d90"
+        "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667"
       ],
       "observations": [
         {
-          "input_id": "4e483c79f23d9248c7d8610d60e0dbd1a58800f7efe07cb14d3e7fd17119588b",
-          "version": "15c367717f9907ac36ee64bffc128e0a600319cbefe795f841341c477a366d90",
-          "title": "Yair Lapid’s diplomatic reset: can Israel reverse sanctions and win back Europe?",
+          "input_id": "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7",
+          "version": "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667",
+          "title": "Victorian election results show Labor perilously close to winning no seats",
           "needs_review": true,
-          "decision": "held"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "4e483c79f23d9248c7d8610d60e0dbd1a58800f7efe07cb14d3e7fd17119588b"
+        "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "Ynet具体URL不可访问，无法确认是评论还是新增外交行动。",
-      "retry_at": "2026-12-15T20:54:56.289000+00:00",
-      "related_event_ids": [],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261215-australia-victoria-election-final-count"
+      ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
-    {
-      "lead_id": "lead:dbeeaee613ed630d6b033f50",
-      "title": "India says sailors missing after attack on UAE boat near Oman",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8f88b9dabdf3c9098f8e811de9c24b792f9dc60209c02ef3b4a127c76718bfb8"
-      ],
-      "observations": [
-        {
-          "input_id": "e9155b7d0aede09ccda8237a5039f6ef4e7b749ce59a398c2256d8f987c909d3",
-          "version": "8f88b9dabdf3c9098f8e811de9c24b792f9dc60209c02ef3b4a127c76718bfb8",
-          "title": "India says sailors missing after attack on UAE boat near Oman",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "e9155b7d0aede09ccda8237a5039f6ef4e7b749ce59a398c2256d8f987c909d3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-15T20:53:12.636000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
-    {
-      "lead_id": "lead:23263de6c1b512a310d89d63",
-      "title": "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council",
-      "urls": [
-        "https://www.gov.uk/government/speeches/we-urge-russia-to-demonstrate-genuine-commitment-to-peace-by-accepting-a-full-ceasefire-and-engaging-meaningfully-in-negotiations-uk-statement-at-the-"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4fea02a6087370a67bfe0a94131985953c4323eb12fbaba2a98d762de3b83f61"
-      ],
-      "observations": [
-        {
-          "input_id": "b74d4948cc2604d6ca2d9462351867ad3f3bb9680ddfb13cf6cfb6be76e89f9e",
-          "version": "4fea02a6087370a67bfe0a94131985953c4323eb12fbaba2a98d762de3b83f61",
-          "title": "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b74d4948cc2604d6ca2d9462351867ad3f3bb9680ddfb13cf6cfb6be76e89f9e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "英国政府演讲链接末尾截断，直接访问失败，需完整具体原文。",
-      "retry_at": "2026-12-15T20:54:56.289000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:8a878d3a6b40d632db37f418",
-      "title": "Former German Chancellor Schröder Hit by EU’s 22nd Sanctions Package Against Russia",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/14/54516_former_german_chancellor_schrder.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "dd9bb064f9e79724c90365821378c49c6bf10a7ebf3345be69de52262c1f44ea"
-      ],
-      "observations": [
-        {
-          "input_id": "f35fdb1dd6063a5874e132afdfac29f0ca93e4deb5e852777efde48d2b58c41f",
-          "version": "dd9bb064f9e79724c90365821378c49c6bf10a7ebf3345be69de52262c1f44ea",
-          "title": "Former German Chancellor Schröder Hit by EU’s 22nd Sanctions Package Against Russia",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f35fdb1dd6063a5874e132afdfac29f0ca93e4deb5e852777efde48d2b58c41f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua具体URL不可访问，原事件20261214-eu-russia-22nd-sanctions-package-agreement只确认拟议范围，不能确认施罗德列名。",
-      "retry_at": "2026-12-15T20:54:56.289000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:9de6d12e34008ff237997c62",
-      "title": "UK accuses Russia of Cyberattack on energy infrastructure, imposes sanctions",
-      "urls": [
-        "https://nairametrics.com/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-infrastructure-imposes-sanctions/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "dccaf8686faec56b96003829aa441b93a5e7f7b1279e92102e1c4ae170efad05"
-      ],
-      "observations": [
-        {
-          "input_id": "21c28348c7ce1219c3420ba7ae18d25499a5e2f3e11034e1603b7a8e0eebaa95",
-          "version": "dccaf8686faec56b96003829aa441b93a5e7f7b1279e92102e1c4ae170efad05",
-          "title": "UK accuses Russia of Cyberattack on energy infrastructure, imposes sanctions",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "21c28348c7ce1219c3420ba7ae18d25499a5e2f3e11034e1603b7a8e0eebaa95"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。",
-      "retry_at": "2026-12-15T20:58:20.196000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:c6e0dd7f469d94a94f6f6307",
-      "title": "EU sanctions Iran Guards over fridge hacks",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1881497-20261214.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7c626007066b15ce2674f583fe311546153cab2aebfba1197fc7c569f83ee2e0"
-      ],
-      "observations": [
-        {
-          "input_id": "b2a401c8a2d099c8bc8f21cf266ab567a7a2b1e808951320017dcd8c8e14f8bf",
-          "version": "7c626007066b15ce2674f583fe311546153cab2aebfba1197fc7c569f83ee2e0",
-          "title": "EU sanctions Iran Guards over fridge hacks",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b2a401c8a2d099c8bc8f21cf266ab567a7a2b1e808951320017dcd8c8e14f8bf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。",
-      "retry_at": "2026-12-15T20:58:20.196000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:c8f1cfda5fe9cad1c5c22598",
-      "title": "Italy’s Prime Minister Urges Putin to Agree to Lasting Ceasefire and Finally Come to the Negotiating Table",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/14/54554_italys_prime_minister_urges.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "98d3bf2fbaedb9cf36f56db45570b997149c9dadb2501625b47a39f8cd122e3b"
-      ],
-      "observations": [
-        {
-          "input_id": "ff35ad879bb8da69e9185f783be928b7616eb96b77997984a80e1848e38c479c",
-          "version": "98d3bf2fbaedb9cf36f56db45570b997149c9dadb2501625b47a39f8cd122e3b",
-          "title": "Italy’s Prime Minister Urges Putin to Agree to Lasting Ceasefire and Finally Come to the Negotiating Table",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ff35ad879bb8da69e9185f783be928b7616eb96b77997984a80e1848e38c479c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-15T20:58:20.196000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:beda9f4d5b87dd555f072462",
-      "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-      "urls": [
-        "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604"
-      ],
-      "observations": [
-        {
-          "input_id": "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29",
-          "version": "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604",
-          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "DW具体网页打开失败，尚不能比对其与已收录英国制裁的增量。",
-      "retry_at": "2026-12-15T16:55:28.521000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
-      "lead_id": "lead:c8be1e4c668c046dd6dd344a",
-      "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
-      "urls": [
-        "https://www.dawn.com/news/2051171/constable-among-10-injured-in-suspected-drone-attack-near-police-checkpost-in-bannu-sources"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8"
-      ],
-      "observations": [
-        {
-          "input_id": "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9",
-          "version": "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8",
-          "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "黎明报具体链接打开失败，未核实巴努事件。",
-      "retry_at": "2026-12-15T16:55:28.521000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
-      "lead_id": "lead:0fdaa48d6dd090053cdd6e85",
-      "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/israeli-occupiers-wound-palestinian-child-in-attack-on-family-returning-from-visit/4157736"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f153f18e0f7bbe1a8907d22ca614501c24cb298763d11ab23ad51883d57fd4a5"
-      ],
-      "observations": [
-        {
-          "input_id": "74ae2909a1f92588bda31239e9179e75d08371a3bc24021b3cf6eea272f332e8",
-          "version": "f153f18e0f7bbe1a8907d22ca614501c24cb298763d11ab23ad51883d57fd4a5",
-          "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "74ae2909a1f92588bda31239e9179e75d08371a3bc24021b3cf6eea272f332e8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "具体原文直开返回不可访问，未读到正文；须换源确认事件时间、地点与说法归属。",
-      "retry_at": "2026-12-15T04:46:24.020000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
       "lead_id": "lead:49b43527b7ef99d6496580d4",
@@ -12060,45 +11711,6 @@
       ],
       "candidate_ids": [
         "b4eeccffec361d6ff2b3271ff9a5317e00184839560ff93954188b08ba2306d1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:1924c7864d139b123fa105cb",
-      "title": "Condenado a cadena perpetua el líder del movimiento tunecino Ennahda, Rachid Ghanuchi",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-condenado-cadena-perpetua-lider-movimiento-tunecino-ennahda-rachid-ghanuchi-20261215173330.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "546fde636cc6de2d49f2ed97cc9ed3df738c1b4bc05dbadb81bbeab66c903abc"
-      ],
-      "observations": [
-        {
-          "input_id": "7cce471fc4ad81bf85bcfefcbe19dcc128aa3a4a38c5947b9d786d10074a9103",
-          "version": "546fde636cc6de2d49f2ed97cc9ed3df738c1b4bc05dbadb81bbeab66c903abc",
-          "title": "Condenado a cadena perpetua el líder del movimiento tunecino Ennahda, Rachid Ghanuchi",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7cce471fc4ad81bf85bcfefcbe19dcc128aa3a4a38c5947b9d786d10074a9103"
       ],
       "channels": [
         "discovery"
@@ -51879,45 +51491,6 @@
       ],
       "candidate_ids": [
         "f713cad26e4481b829f0b87a1f6228d014a65329717c0191233434f85af76f82"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:2ca581a93ec65d3ab50dea23",
-      "title": "Victorian election results show Labor perilously close to winning no seats",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667"
-      ],
-      "observations": [
-        {
-          "input_id": "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7",
-          "version": "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667",
-          "title": "Victorian election results show Labor perilously close to winning no seats",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7"
       ],
       "channels": [
         "discovery"
@@ -243798,84 +243371,6 @@
       ],
       "candidate_ids": [
         "08d425ece46f67de041bd4f90fa6c2e4db426d8e818591f4129b133be76b5e3e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:9d7f0ed6271c83bc484e52c5",
-      "title": "长江中游城市群承东启西、连南接北，是推动长江经济带发展、促进中部地区崛起的重点区域。国家税务总局数据显示，今年1至10月，长江中游城市群高技术产业、数字经济产业销售收入同比分别增长12.2%、6.3%，高技术制造业、数字产品制造业均同比增长30%以上；购进研发和技术服务金额同比增长19.5%，其中制造业增长22.4%。",
-      "urls": [
-        "https://finance.people.com.cn/n1/2026/1210/c1004-40849132.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "78a671cd6a0b4f38490b59815feb32a1972f0774e4fb9362bec3f77bfef75dee"
-      ],
-      "observations": [
-        {
-          "input_id": "ae5acab4ae8b5d34ad514d490a10622cfd15a61f068c7cddff8d606854b62b56",
-          "version": "78a671cd6a0b4f38490b59815feb32a1972f0774e4fb9362bec3f77bfef75dee",
-          "title": "长江中游城市群承东启西、连南接北，是推动长江经济带发展、促进中部地区崛起的重点区域。国家税务总局数据显示，今年1至10月，长江中游城市群高技术产业、数字经济产业销售收入同比分别增长12.2%、6.3%，高技术制造业、数字产品制造业均同比增长30%以上；购进研发和技术服务金额同比增长19.5%，其中制造业增长22.4%。",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ae5acab4ae8b5d34ad514d490a10622cfd15a61f068c7cddff8d606854b62b56"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:9e768a26916585e4015494b5",
-      "title": "Ramokgopa announces key energy procurement milestones",
-      "urls": [
-        "https://www.sanews.gov.za/south-africa/ramokgopa-announces-key-energy-procurement-milestones"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "073a43a3721228e5438eb8135603a59d9269b05799b455ece2f606336749fa9a"
-      ],
-      "observations": [
-        {
-          "input_id": "277a982c60da8767d2e5a7990a020d036d7f3c48f925e4b198b7de914ff2c829",
-          "version": "073a43a3721228e5438eb8135603a59d9269b05799b455ece2f606336749fa9a",
-          "title": "Ramokgopa announces key energy procurement milestones",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "277a982c60da8767d2e5a7990a020d036d7f3c48f925e4b198b7de914ff2c829"
       ],
       "channels": [
         "discovery"
@@ -455343,6 +454838,45 @@
       "first_seen_at": "2026-12-14T19:37:08+00:00"
     },
     {
+      "lead_id": "lead:3c0b69b2f71a31fb2dea00ec",
+      "title": "Yair Lapid’s diplomatic reset: can Israel reverse sanctions and win back Europe?",
+      "urls": [
+        "https://www.ynetnews.com/article/sjz3h3aemx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "15c367717f9907ac36ee64bffc128e0a600319cbefe795f841341c477a366d90"
+      ],
+      "observations": [
+        {
+          "input_id": "4e483c79f23d9248c7d8610d60e0dbd1a58800f7efe07cb14d3e7fd17119588b",
+          "version": "15c367717f9907ac36ee64bffc128e0a600319cbefe795f841341c477a366d90",
+          "title": "Yair Lapid’s diplomatic reset: can Israel reverse sanctions and win back Europe?",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "4e483c79f23d9248c7d8610d60e0dbd1a58800f7efe07cb14d3e7fd17119588b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:08+00:00",
+      "first_seen_at": "2026-12-14T19:37:08+00:00"
+    },
+    {
       "lead_id": "lead:baf2605bb284f2779b739a06",
       "title": "Drone attack on Sudan’s capital Khartoum kills one",
       "urls": [
@@ -455413,6 +454947,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-16T22:49:27.501000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:08+00:00",
+      "first_seen_at": "2026-12-14T19:37:08+00:00"
+    },
+    {
+      "lead_id": "lead:dbeeaee613ed630d6b033f50",
+      "title": "India says sailors missing after attack on UAE boat near Oman",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8f88b9dabdf3c9098f8e811de9c24b792f9dc60209c02ef3b4a127c76718bfb8"
+      ],
+      "observations": [
+        {
+          "input_id": "e9155b7d0aede09ccda8237a5039f6ef4e7b749ce59a398c2256d8f987c909d3",
+          "version": "8f88b9dabdf3c9098f8e811de9c24b792f9dc60209c02ef3b4a127c76718bfb8",
+          "title": "India says sailors missing after attack on UAE boat near Oman",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "e9155b7d0aede09ccda8237a5039f6ef4e7b749ce59a398c2256d8f987c909d3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -455581,6 +455154,47 @@
       "first_seen_at": "2026-12-14T12:28:45+00:00"
     },
     {
+      "lead_id": "lead:23263de6c1b512a310d89d63",
+      "title": "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council",
+      "urls": [
+        "https://www.gov.uk/government/speeches/we-urge-russia-to-demonstrate-genuine-commitment-to-peace-by-accepting-a-full-ceasefire-and-engaging-meaningfully-in-negotiations-uk-statement-at-the-"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4fea02a6087370a67bfe0a94131985953c4323eb12fbaba2a98d762de3b83f61"
+      ],
+      "observations": [
+        {
+          "input_id": "b74d4948cc2604d6ca2d9462351867ad3f3bb9680ddfb13cf6cfb6be76e89f9e",
+          "version": "4fea02a6087370a67bfe0a94131985953c4323eb12fbaba2a98d762de3b83f61",
+          "title": "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "b74d4948cc2604d6ca2d9462351867ad3f3bb9680ddfb13cf6cfb6be76e89f9e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [
+        "20261214-uk-unsc-ukraine-ceasefire-winter-support"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
       "lead_id": "lead:61f6bcfced3dc4139694c361",
       "title": "La Fuerza Aérea y la Marina Guerra del Perú intensificaron sus operaciones de evacuación aeromédica en el norte del país para garantizar el traslado oportuno de pacientes que requieren atención especializada ante las emergencias ocasionadas por el fenómeno El Niño.",
       "urls": [
@@ -455612,6 +455226,45 @@
       "status": "held",
       "reason": "实际核读El Peruano 12月14日07:45报道，秘鲁军方加强灾害医疗转运；具体媒体尚未登记，待替代官方原文核验。",
       "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:8a878d3a6b40d632db37f418",
+      "title": "Former German Chancellor Schröder Hit by EU’s 22nd Sanctions Package Against Russia",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/14/54516_former_german_chancellor_schrder.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "dd9bb064f9e79724c90365821378c49c6bf10a7ebf3345be69de52262c1f44ea"
+      ],
+      "observations": [
+        {
+          "input_id": "f35fdb1dd6063a5874e132afdfac29f0ca93e4deb5e852777efde48d2b58c41f",
+          "version": "dd9bb064f9e79724c90365821378c49c6bf10a7ebf3345be69de52262c1f44ea",
+          "title": "Former German Chancellor Schröder Hit by EU’s 22nd Sanctions Package Against Russia",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f35fdb1dd6063a5874e132afdfac29f0ca93e4deb5e852777efde48d2b58c41f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "LB.ua具体原文无法访问，尚不能核对前总理是否列名及最终法规。",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -455690,6 +455343,123 @@
       "status": "held",
       "reason": "本轮打开该具体原文失败，未取得可核读正文；不凭标题确认事件或重复。",
       "retry_at": "2026-12-15T22:59:08.950000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:9de6d12e34008ff237997c62",
+      "title": "UK accuses Russia of Cyberattack on energy infrastructure, imposes sanctions",
+      "urls": [
+        "https://nairametrics.com/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-infrastructure-imposes-sanctions/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "dccaf8686faec56b96003829aa441b93a5e7f7b1279e92102e1c4ae170efad05"
+      ],
+      "observations": [
+        {
+          "input_id": "21c28348c7ce1219c3420ba7ae18d25499a5e2f3e11034e1603b7a8e0eebaa95",
+          "version": "dccaf8686faec56b96003829aa441b93a5e7f7b1279e92102e1c4ae170efad05",
+          "title": "UK accuses Russia of Cyberattack on energy infrastructure, imposes sanctions",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "21c28348c7ce1219c3420ba7ae18d25499a5e2f3e11034e1603b7a8e0eebaa95"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:c6e0dd7f469d94a94f6f6307",
+      "title": "EU sanctions Iran Guards over fridge hacks",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1881497-20261214.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7c626007066b15ce2674f583fe311546153cab2aebfba1197fc7c569f83ee2e0"
+      ],
+      "observations": [
+        {
+          "input_id": "b2a401c8a2d099c8bc8f21cf266ab567a7a2b1e808951320017dcd8c8e14f8bf",
+          "version": "7c626007066b15ce2674f583fe311546153cab2aebfba1197fc7c569f83ee2e0",
+          "title": "EU sanctions Iran Guards over fridge hacks",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b2a401c8a2d099c8bc8f21cf266ab567a7a2b1e808951320017dcd8c8e14f8bf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "RTHK具体原文不可访问，尚不能核对该篇独有增量。",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:c8f1cfda5fe9cad1c5c22598",
+      "title": "Italy’s Prime Minister Urges Putin to Agree to Lasting Ceasefire and Finally Come to the Negotiating Table",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/14/54554_italys_prime_minister_urges.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "98d3bf2fbaedb9cf36f56db45570b997149c9dadb2501625b47a39f8cd122e3b"
+      ],
+      "observations": [
+        {
+          "input_id": "ff35ad879bb8da69e9185f783be928b7616eb96b77997984a80e1848e38c479c",
+          "version": "98d3bf2fbaedb9cf36f56db45570b997149c9dadb2501625b47a39f8cd122e3b",
+          "title": "Italy’s Prime Minister Urges Putin to Agree to Lasting Ceasefire and Finally Come to the Negotiating Table",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "ff35ad879bb8da69e9185f783be928b7616eb96b77997984a80e1848e38c479c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -456451,6 +456221,86 @@
       "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
+      "lead_id": "lead:beda9f4d5b87dd555f072462",
+      "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+      "urls": [
+        "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604"
+      ],
+      "observations": [
+        {
+          "input_id": "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29",
+          "version": "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604",
+          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "DW具体原文不可访问，虽已有同主题英国制裁事件，未核对本篇细节。",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:c8be1e4c668c046dd6dd344a",
+      "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
+      "urls": [
+        "https://www.dawn.com/news/2051171/constable-among-10-injured-in-suspected-drone-attack-near-police-checkpost-in-bannu-sources"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8"
+      ],
+      "observations": [
+        {
+          "input_id": "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9",
+          "version": "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8",
+          "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [
+        "20261214-pakistan-bannu-suspected-drone-incident"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
       "lead_id": "lead:d0090b8ae2d73ab2eff2b436",
       "title": "Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU",
       "urls": [
@@ -457008,6 +456858,45 @@
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-14T06:22:12+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
+    },
+    {
+      "lead_id": "lead:0fdaa48d6dd090053cdd6e85",
+      "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israeli-occupiers-wound-palestinian-child-in-attack-on-family-returning-from-visit/4157736"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f153f18e0f7bbe1a8907d22ca614501c24cb298763d11ab23ad51883d57fd4a5"
+      ],
+      "observations": [
+        {
+          "input_id": "74ae2909a1f92588bda31239e9179e75d08371a3bc24021b3cf6eea272f332e8",
+          "version": "f153f18e0f7bbe1a8907d22ca614501c24cb298763d11ab23ad51883d57fd4a5",
+          "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "74ae2909a1f92588bda31239e9179e75d08371a3bc24021b3cf6eea272f332e8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际读阿纳多卢转引WAFA的12月13日西岸袭击报道；尚未比对该具体事件与既有西岸定居者袭击记录，避免重复或误关联。",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
       "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
@@ -461739,6 +461628,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:9e768a26916585e4015494b5",
+      "title": "Ramokgopa announces key energy procurement milestones",
+      "urls": [
+        "https://www.sanews.gov.za/south-africa/ramokgopa-announces-key-energy-procurement-milestones"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "073a43a3721228e5438eb8135603a59d9269b05799b455ece2f606336749fa9a"
+      ],
+      "observations": [
+        {
+          "input_id": "277a982c60da8767d2e5a7990a020d036d7f3c48f925e4b198b7de914ff2c829",
+          "version": "073a43a3721228e5438eb8135603a59d9269b05799b455ece2f606336749fa9a",
+          "title": "Ramokgopa announces key energy procurement milestones",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "277a982c60da8767d2e5a7990a020d036d7f3c48f925e4b198b7de914ff2c829"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [
+        "20261210-south-africa-energy-procurement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-10T19:31:59+00:00",
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
@@ -469394,6 +469324,45 @@
       "first_seen_at": null
     },
     {
+      "lead_id": "lead:1924c7864d139b123fa105cb",
+      "title": "Condenado a cadena perpetua el líder del movimiento tunecino Ennahda, Rachid Ghanuchi",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-condenado-cadena-perpetua-lider-movimiento-tunecino-ennahda-rachid-ghanuchi-20261215173330.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "546fde636cc6de2d49f2ed97cc9ed3df738c1b4bc05dbadb81bbeab66c903abc"
+      ],
+      "observations": [
+        {
+          "input_id": "7cce471fc4ad81bf85bcfefcbe19dcc128aa3a4a38c5947b9d786d10074a9103",
+          "version": "546fde636cc6de2d49f2ed97cc9ed3df738c1b4bc05dbadb81bbeab66c903abc",
+          "title": "Condenado a cadena perpetua el líder del movimiento tunecino Ennahda, Rachid Ghanuchi",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "7cce471fc4ad81bf85bcfefcbe19dcc128aa3a4a38c5947b9d786d10074a9103"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
       "lead_id": "lead:21876968a1a213db388923a8",
       "title": "Burnham to Publicly Rebuke Putin If He Joins G20 Summit by Video Link",
       "urls": [
@@ -471219,6 +471188,45 @@
       "status": "held",
       "reason": "RNZ具体原文不可访问，尚未核对涉及的机构、风险评估范围及实际时间。",
       "retry_at": "2026-12-16T22:49:27.501000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:9d7f0ed6271c83bc484e52c5",
+      "title": "长江中游城市群承东启西、连南接北，是推动长江经济带发展、促进中部地区崛起的重点区域。国家税务总局数据显示，今年1至10月，长江中游城市群高技术产业、数字经济产业销售收入同比分别增长12.2%、6.3%，高技术制造业、数字产品制造业均同比增长30%以上；购进研发和技术服务金额同比增长19.5%，其中制造业增长22.4%。",
+      "urls": [
+        "https://finance.people.com.cn/n1/2026/1210/c1004-40849132.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "78a671cd6a0b4f38490b59815feb32a1972f0774e4fb9362bec3f77bfef75dee"
+      ],
+      "observations": [
+        {
+          "input_id": "ae5acab4ae8b5d34ad514d490a10622cfd15a61f068c7cddff8d606854b62b56",
+          "version": "78a671cd6a0b4f38490b59815feb32a1972f0774e4fb9362bec3f77bfef75dee",
+          "title": "长江中游城市群承东启西、连南接北，是推动长江经济带发展、促进中部地区崛起的重点区域。国家税务总局数据显示，今年1至10月，长江中游城市群高技术产业、数字经济产业销售收入同比分别增长12.2%、6.3%，高技术制造业、数字产品制造业均同比增长30%以上；购进研发和技术服务金额同比增长19.5%，其中制造业增长22.4%。",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "ae5acab4ae8b5d34ad514d490a10622cfd15a61f068c7cddff8d606854b62b56"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:51:36.704000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

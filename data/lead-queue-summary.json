@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:49:47+00:00",
+  "generated_at": "2026-12-15T22:52:02+00:00",
   "counts": {
-    "held": 61,
-    "pending": 11367,
-    "processed": 500,
-    "recheck_due": 71,
-    "retry_due": 156,
-    "update_candidate": 24
+    "held": 65,
+    "pending": 11363,
+    "processed": 509,
+    "recheck_due": 69,
+    "retry_due": 148,
+    "update_candidate": 25
   },
   "items": [
     {
-      "lead_id": "lead:3c0b69b2f71a31fb2dea00ec",
-      "title": "Yair Lapid’s diplomatic reset: can Israel reverse sanctions and win back Europe?",
+      "lead_id": "lead:2ca581a93ec65d3ab50dea23",
+      "title": "Victorian election results show Labor perilously close to winning no seats",
       "urls": [
-        "https://www.ynetnews.com/article/sjz3h3aemx"
+        "https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,383 +22,34 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "15c367717f9907ac36ee64bffc128e0a600319cbefe795f841341c477a366d90"
+        "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667"
       ],
       "observations": [
         {
-          "input_id": "4e483c79f23d9248c7d8610d60e0dbd1a58800f7efe07cb14d3e7fd17119588b",
-          "version": "15c367717f9907ac36ee64bffc128e0a600319cbefe795f841341c477a366d90",
-          "title": "Yair Lapid’s diplomatic reset: can Israel reverse sanctions and win back Europe?",
+          "input_id": "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7",
+          "version": "629bce9fd56be5380c23582ebede4b55956f1d0d8067f1b49a1b376d5771d667",
+          "title": "Victorian election results show Labor perilously close to winning no seats",
           "needs_review": true,
-          "decision": "held"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "4e483c79f23d9248c7d8610d60e0dbd1a58800f7efe07cb14d3e7fd17119588b"
+        "234a575d4994cbedd41c7d3671976ecd1cfb37fd2bf3a7884f54c9f6ba6211f7"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "Ynet具体URL不可访问，无法确认是评论还是新增外交行动。",
-      "retry_at": "2026-12-15T20:54:56.289000+00:00",
-      "related_event_ids": [],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261215-australia-victoria-election-final-count"
+      ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
-    {
-      "lead_id": "lead:dbeeaee613ed630d6b033f50",
-      "title": "India says sailors missing after attack on UAE boat near Oman",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8f88b9dabdf3c9098f8e811de9c24b792f9dc60209c02ef3b4a127c76718bfb8"
-      ],
-      "observations": [
-        {
-          "input_id": "e9155b7d0aede09ccda8237a5039f6ef4e7b749ce59a398c2256d8f987c909d3",
-          "version": "8f88b9dabdf3c9098f8e811de9c24b792f9dc60209c02ef3b4a127c76718bfb8",
-          "title": "India says sailors missing after attack on UAE boat near Oman",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "e9155b7d0aede09ccda8237a5039f6ef4e7b749ce59a398c2256d8f987c909d3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-15T20:53:12.636000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
-    {
-      "lead_id": "lead:23263de6c1b512a310d89d63",
-      "title": "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council",
-      "urls": [
-        "https://www.gov.uk/government/speeches/we-urge-russia-to-demonstrate-genuine-commitment-to-peace-by-accepting-a-full-ceasefire-and-engaging-meaningfully-in-negotiations-uk-statement-at-the-"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4fea02a6087370a67bfe0a94131985953c4323eb12fbaba2a98d762de3b83f61"
-      ],
-      "observations": [
-        {
-          "input_id": "b74d4948cc2604d6ca2d9462351867ad3f3bb9680ddfb13cf6cfb6be76e89f9e",
-          "version": "4fea02a6087370a67bfe0a94131985953c4323eb12fbaba2a98d762de3b83f61",
-          "title": "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b74d4948cc2604d6ca2d9462351867ad3f3bb9680ddfb13cf6cfb6be76e89f9e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "英国政府演讲链接末尾截断，直接访问失败，需完整具体原文。",
-      "retry_at": "2026-12-15T20:54:56.289000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:8a878d3a6b40d632db37f418",
-      "title": "Former German Chancellor Schröder Hit by EU’s 22nd Sanctions Package Against Russia",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/14/54516_former_german_chancellor_schrder.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "dd9bb064f9e79724c90365821378c49c6bf10a7ebf3345be69de52262c1f44ea"
-      ],
-      "observations": [
-        {
-          "input_id": "f35fdb1dd6063a5874e132afdfac29f0ca93e4deb5e852777efde48d2b58c41f",
-          "version": "dd9bb064f9e79724c90365821378c49c6bf10a7ebf3345be69de52262c1f44ea",
-          "title": "Former German Chancellor Schröder Hit by EU’s 22nd Sanctions Package Against Russia",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f35fdb1dd6063a5874e132afdfac29f0ca93e4deb5e852777efde48d2b58c41f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua具体URL不可访问，原事件20261214-eu-russia-22nd-sanctions-package-agreement只确认拟议范围，不能确认施罗德列名。",
-      "retry_at": "2026-12-15T20:54:56.289000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:9de6d12e34008ff237997c62",
-      "title": "UK accuses Russia of Cyberattack on energy infrastructure, imposes sanctions",
-      "urls": [
-        "https://nairametrics.com/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-infrastructure-imposes-sanctions/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "dccaf8686faec56b96003829aa441b93a5e7f7b1279e92102e1c4ae170efad05"
-      ],
-      "observations": [
-        {
-          "input_id": "21c28348c7ce1219c3420ba7ae18d25499a5e2f3e11034e1603b7a8e0eebaa95",
-          "version": "dccaf8686faec56b96003829aa441b93a5e7f7b1279e92102e1c4ae170efad05",
-          "title": "UK accuses Russia of Cyberattack on energy infrastructure, imposes sanctions",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "21c28348c7ce1219c3420ba7ae18d25499a5e2f3e11034e1603b7a8e0eebaa95"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。",
-      "retry_at": "2026-12-15T20:58:20.196000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:c6e0dd7f469d94a94f6f6307",
-      "title": "EU sanctions Iran Guards over fridge hacks",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1881497-20261214.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7c626007066b15ce2674f583fe311546153cab2aebfba1197fc7c569f83ee2e0"
-      ],
-      "observations": [
-        {
-          "input_id": "b2a401c8a2d099c8bc8f21cf266ab567a7a2b1e808951320017dcd8c8e14f8bf",
-          "version": "7c626007066b15ce2674f583fe311546153cab2aebfba1197fc7c569f83ee2e0",
-          "title": "EU sanctions Iran Guards over fridge hacks",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b2a401c8a2d099c8bc8f21cf266ab567a7a2b1e808951320017dcd8c8e14f8bf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "尝试打开候选具体URL未取得正文；不凭标题判定是否有新事实。",
-      "retry_at": "2026-12-15T20:58:20.196000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:c8f1cfda5fe9cad1c5c22598",
-      "title": "Italy’s Prime Minister Urges Putin to Agree to Lasting Ceasefire and Finally Come to the Negotiating Table",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/14/54554_italys_prime_minister_urges.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "98d3bf2fbaedb9cf36f56db45570b997149c9dadb2501625b47a39f8cd122e3b"
-      ],
-      "observations": [
-        {
-          "input_id": "ff35ad879bb8da69e9185f783be928b7616eb96b77997984a80e1848e38c479c",
-          "version": "98d3bf2fbaedb9cf36f56db45570b997149c9dadb2501625b47a39f8cd122e3b",
-          "title": "Italy’s Prime Minister Urges Putin to Agree to Lasting Ceasefire and Finally Come to the Negotiating Table",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ff35ad879bb8da69e9185f783be928b7616eb96b77997984a80e1848e38c479c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-15T20:58:20.196000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:beda9f4d5b87dd555f072462",
-      "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-      "urls": [
-        "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604"
-      ],
-      "observations": [
-        {
-          "input_id": "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29",
-          "version": "77fcd627d370fa3e434a2af7f5c7cab0ff2b15287d78dd9df25542c1779ae604",
-          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f44151a01eab4191f8be95429d47f75a293a4d6ec9107c0b6a5e69600dcecb29"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "DW具体网页打开失败，尚不能比对其与已收录英国制裁的增量。",
-      "retry_at": "2026-12-15T16:55:28.521000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
-      "lead_id": "lead:c8be1e4c668c046dd6dd344a",
-      "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
-      "urls": [
-        "https://www.dawn.com/news/2051171/constable-among-10-injured-in-suspected-drone-attack-near-police-checkpost-in-bannu-sources"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8"
-      ],
-      "observations": [
-        {
-          "input_id": "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9",
-          "version": "eb7466dce94b5fb5b234f0aa82ee4681f3597d717437f3f14399d7515fe41cd8",
-          "title": "Constable among 10 injured in suspected drone attack near police checkpost in Bannu: sources",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4331f1d530738e90f55ebf3e72c2f5c7643c7b1d2fb1e4b3d3d4e06e765a56b9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "黎明报具体链接打开失败，未核实巴努事件。",
-      "retry_at": "2026-12-15T16:55:28.521000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
-      "lead_id": "lead:0fdaa48d6dd090053cdd6e85",
-      "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/israeli-occupiers-wound-palestinian-child-in-attack-on-family-returning-from-visit/4157736"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f153f18e0f7bbe1a8907d22ca614501c24cb298763d11ab23ad51883d57fd4a5"
-      ],
-      "observations": [
-        {
-          "input_id": "74ae2909a1f92588bda31239e9179e75d08371a3bc24021b3cf6eea272f332e8",
-          "version": "f153f18e0f7bbe1a8907d22ca614501c24cb298763d11ab23ad51883d57fd4a5",
-          "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "74ae2909a1f92588bda31239e9179e75d08371a3bc24021b3cf6eea272f332e8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "具体原文直开返回不可访问，未读到正文；须换源确认事件时间、地点与说法归属。",
-      "retry_at": "2026-12-15T04:46:24.020000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
       "lead_id": "lead:49b43527b7ef99d6496580d4",
@@ -557,10 +208,10 @@
       "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:521a538270391e2a938c78be",
-      "title": "Jorge Yarur, el millonario chileno que compró el \"vestido de la venganza\" de la princesa Diana de Gales por US$5,8 millones",
+      "lead_id": "lead:2ec557fdf3b8711abde55281",
+      "title": "News Central demands action after attack on Abuja journalist",
       "urls": [
-        "https://www.bbc.com/mundo/articles/cqwy4evk4dl9o?at_medium=RSS&at_campaign=rss"
+        "https://punchng.com/news-central-demands-action-after-attack-on-abuja-journalist/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -568,19 +219,374 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "949afeda2eba10b95f3195a82d143f68e7aa5c0371a01299e01a39b5dff67aae"
+        "d28cc1a7161642d9d518b516f99118ebd639b8f6d81d163a91763c46ab41e25c"
       ],
       "observations": [
         {
-          "input_id": "7dadc6ed22c08d5b15be1517e2fdca9ede8599ef1fa26894662846ee8f6bf7c2",
-          "version": "949afeda2eba10b95f3195a82d143f68e7aa5c0371a01299e01a39b5dff67aae",
-          "title": "Jorge Yarur, el millonario chileno que compró el \"vestido de la venganza\" de la princesa Diana de Gales por US$5,8 millones",
+          "input_id": "210efb802c292c36e176bcec675870f282a132d93706c4f09a8418844fe8f71b",
+          "version": "d28cc1a7161642d9d518b516f99118ebd639b8f6d81d163a91763c46ab41e25c",
+          "title": "News Central demands action after attack on Abuja journalist",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "210efb802c292c36e176bcec675870f282a132d93706c4f09a8418844fe8f71b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮已读Punch记者正文，报道源为电视台声明；Punch未列入现行newsroom_hosts，仍缺独立准入来源及是否针对新闻职业的证据。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:3f52b3368f3dfd556e8ad635",
+      "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+      "urls": [
+        "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "54e69ee7be791aa3be35682b9384b2825089f4c2a5c9cacfaae7a270e65df454"
+      ],
+      "observations": [
+        {
+          "input_id": "c530619570f9fa934f43821609f4a16e094a3004d2b93cf85f04721aca7c91ec",
+          "version": "54e69ee7be791aa3be35682b9384b2825089f4c2a5c9cacfaae7a270e65df454",
+          "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "c530619570f9fa934f43821609f4a16e094a3004d2b93cf85f04721aca7c91ec"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [
+        "20261212-cuba-national-defense-priority"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:9295b7feaae676a906dc41f9",
+      "title": "央视网消息（新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位。",
+      "urls": [
+        "https://finance.people.com.cn/n1/2026/1213/c1004-40850198.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "36f0de0e22e16e7556a471b530d24088511848337312fcaf23fffdbe2f634d6d"
+      ],
+      "observations": [
+        {
+          "input_id": "ccd60c6e6591c084f534bb3bcf03f3f4e904a3654108a4b90813cdd28b2a6ea3",
+          "version": "36f0de0e22e16e7556a471b530d24088511848337312fcaf23fffdbe2f634d6d",
+          "title": "央视网消息（新闻联播）：今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。 最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位。",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ccd60c6e6591c084f534bb3bcf03f3f4e904a3654108a4b90813cdd28b2a6ea3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T16:55:28.521000+00:00",
+      "related_event_ids": [
+        "20261213-china-beidou-industrial-adoption-data"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:ab0b14d7f705cfca5d56060a",
+      "title": "Haiti: Gang violence near capital city sees thousands evacuated",
+      "urls": [
+        "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "426375b0e254e9665539889e2f268feb83d6e799469d3ad43467e5e3b85708a3"
+      ],
+      "observations": [
+        {
+          "input_id": "97a81c12fbd00688ae8a03113da29c88aa40b5fe44ac93de94d16e2c714912f7",
+          "version": "426375b0e254e9665539889e2f268feb83d6e799469d3ad43467e5e3b85708a3",
+          "title": "Haiti: Gang violence near capital city sees thousands evacuated",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "97a81c12fbd00688ae8a03113da29c88aa40b5fe44ac93de94d16e2c714912f7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "DW原文再次访问失败，无法核对既有海地事件是否有新增数字。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:a599a1e587000501108894ff",
+      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176"
+      ],
+      "observations": [
+        {
+          "input_id": "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac",
+          "version": "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176",
+          "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频页访问失败，未取得正文或转录。",
+      "retry_at": "2026-12-15T16:57:12.231000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:56+00:00",
+      "first_seen_at": "2026-12-13T07:36:56+00:00"
+    },
+    {
+      "lead_id": "lead:24df288de1f7539258d96580",
+      "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+      "urls": [
+        "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054"
+      ],
+      "observations": [
+        {
+          "input_id": "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1",
+          "version": "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054",
+          "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS具体原文不可访问；无法判断是否有原事件未覆盖的实质性进展。",
+      "retry_at": "2026-12-15T04:47:43.789000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:8b93d82403443273d7648465",
+      "title": "9 more Palestinians fall prey to Israel's ongoing Gaza ceasefire violations",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/9-more-palestinians-fall-prey-to-israels-ongoing-gaza-ceasefire-violations/4156499"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e6bff466562eb22774ea2cd4de9b89f716e07637bf47dd97554e6d9590de8594"
+      ],
+      "observations": [
+        {
+          "input_id": "2fb277e36f3e4d25f3bc0789d9cb0743a92841e75469cd7d7470a69c6a53788e",
+          "version": "e6bff466562eb22774ea2cd4de9b89f716e07637bf47dd97554e6d9590de8594",
+          "title": "9 more Palestinians fall prey to Israel's ongoing Gaza ceasefire violations",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2fb277e36f3e4d25f3bc0789d9cb0743a92841e75469cd7d7470a69c6a53788e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读安纳多卢12月12日报道，汇总包含已收录的医院新生儿事件及前次受伤者死亡；暂不能分离其余病例和已发记录的重叠范围，避免把总数作为新增。",
+      "retry_at": "2026-12-15T04:47:43.789000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:916cfe0fb3cc4d3732377065",
+      "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/si-injured-al-attack-barguna-pistol-snatched-4359296"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417"
+      ],
+      "observations": [
+        {
+          "input_id": "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5",
+          "version": "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417",
+          "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star具体原文不可访问，未获正文，不能核对该地方案件的公共影响。",
+      "retry_at": "2026-12-15T04:47:43.789000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:e1c66414426139d4d5f45a35",
+      "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
+      "urls": [
+        "https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a"
+      ],
+      "observations": [
+        {
+          "input_id": "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb",
+          "version": "262a443c956efc0b0b84664bb1edb557f8c8abfdd49f36ddbd120684eb43ee9a",
+          "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f76b07b6ba85758878678cb890eaafa84781f13bbeddf594b929fd700ee189eb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "CBC具体URL不可访问，未核实宗教场所重开事实，既有安保记录不证明本项。",
+      "retry_at": "2026-12-15T04:47:43.789000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:973967cc1ef83601b45364e6",
+      "title": "Mystery deepens as KP police ‘fail’ to trace Afridi",
+      "urls": [
+        "https://www.dawn.com/news/2050677/mystery-deepens-as-kp-police-fail-to-trace-afridi"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2e300bf87b73ca59ac91e3ab6fc20c1307d5ba6dbb8277271a42f29564f184ca"
+      ],
+      "observations": [
+        {
+          "input_id": "edee693c548ce46f719af4060b20884f02dbd1d0308a6058ddf8614442e93fd4",
+          "version": "2e300bf87b73ca59ac91e3ab6fc20c1307d5ba6dbb8277271a42f29564f184ca",
+          "title": "Mystery deepens as KP police ‘fail’ to trace Afridi",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7dadc6ed22c08d5b15be1517e2fdca9ede8599ef1fa26894662846ee8f6bf7c2"
+        "edee693c548ce46f719af4060b20884f02dbd1d0308a6058ddf8614442e93fd4"
       ],
       "channels": [
         "discovery"
@@ -593,13 +599,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:522d5599bbcd2d3befb5bc2c",
-      "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
+      "lead_id": "lead:99063fbd65f30dc0b514b6e1",
+      "title": "全球感知｜欧盟“碳关税”拟扩围，汽配家电出海迎“碳账”大考",
       "urls": [
-        "https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk"
+        "https://www.cnfin.com/hg-lb/detail/20261212/4508185_1.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -607,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f8003b0d2e7034ee6fdfd23163602d3621a6bb6e98719c2c4c51336098ba9372"
+        "a8b15d3b0c0780543878a6aec802447b95bdbd0c9d4846fa51c693d9855a0cbe"
       ],
       "observations": [
         {
-          "input_id": "1a2c4bd78adf14b524ada533175dfa30436cbd74528916d06e9e231083f8658a",
-          "version": "f8003b0d2e7034ee6fdfd23163602d3621a6bb6e98719c2c4c51336098ba9372",
-          "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
+          "input_id": "fde7b0a915e12c94afa7ecf28980fc2297c38defc0e4a4306cab53ae2593be6d",
+          "version": "a8b15d3b0c0780543878a6aec802447b95bdbd0c9d4846fa51c693d9855a0cbe",
+          "title": "全球感知｜欧盟“碳关税”拟扩围，汽配家电出海迎“碳账”大考",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1a2c4bd78adf14b524ada533175dfa30436cbd74528916d06e9e231083f8658a"
+        "fde7b0a915e12c94afa7ecf28980fc2297c38defc0e4a4306cab53ae2593be6d"
       ],
       "channels": [
         "discovery"
@@ -631,14 +637,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:5264f922e2a8a44b41bb7688",
-      "title": "The standout books of 2026, chosen by our critics",
+      "lead_id": "lead:992d6fefc8262963e61a3192",
+      "title": "Ryanair data breach exposes personal details of 500,000 passengers",
       "urls": [
-        "https://www.pbs.org/newshour/show/the-standout-books-of-2026-chosen-by-our-critics"
+        "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -646,19 +652,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ee5fcd3cf78bc00217dfa42580ed86750e0ae18d3f15c0c44f349828f5453f61"
+        "71b51f450ebcdfe693a33b98032eb13d4576e413f5dd319a032d25763d3ba1da"
       ],
       "observations": [
         {
-          "input_id": "b4ea855dfeb3a77ec1c5f28d24dcc3d269f2314884564dc2cd96bfb9f4036e31",
-          "version": "ee5fcd3cf78bc00217dfa42580ed86750e0ae18d3f15c0c44f349828f5453f61",
-          "title": "The standout books of 2026, chosen by our critics",
+          "input_id": "3810ee5cb2c672eebcfc09e88d8fd52315d82d04c6fad446e53256b554608071",
+          "version": "71b51f450ebcdfe693a33b98032eb13d4576e413f5dd319a032d25763d3ba1da",
+          "title": "Ryanair data breach exposes personal details of 500,000 passengers",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b4ea855dfeb3a77ec1c5f28d24dcc3d269f2314884564dc2cd96bfb9f4036e31"
+        "3810ee5cb2c672eebcfc09e88d8fd52315d82d04c6fad446e53256b554608071"
       ],
       "channels": [
         "discovery"
@@ -670,14 +676,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:52a4b10ba45d185b95572aeb",
-      "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+      "lead_id": "lead:99373c34f31e35b538400c10",
+      "title": "Al menos ocho palestinos muertos en nuevos ataques de Israel contra Gaza a pesar del alto el fuego",
       "urls": [
-        "https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion"
+        "https://www.europapress.es/internacional/noticia-menos-dos-palestinos-muertos-nuevos-ataques-israel-contra-gaza-pesar-alto-fuego-20261211131210.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -685,19 +691,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9fc137c22093f7f202a72b7cd6fa1c8d78199514820db210d58f027628be45f2"
+        "369f5865d3286af7d4a6fd7a236759461cf0b31f4a16557984f25ced171e5b78"
       ],
       "observations": [
         {
-          "input_id": "bf8ff695b228763d8949becf61e0a777756d1c37162cbaf811786de7112caf7c",
-          "version": "9fc137c22093f7f202a72b7cd6fa1c8d78199514820db210d58f027628be45f2",
-          "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+          "input_id": "bca1c6e965ff0be7d501e274c9ed7c9a73dfc057ad53306af70103836393b834",
+          "version": "369f5865d3286af7d4a6fd7a236759461cf0b31f4a16557984f25ced171e5b78",
+          "title": "Al menos ocho palestinos muertos en nuevos ataques de Israel contra Gaza a pesar del alto el fuego",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "bf8ff695b228763d8949becf61e0a777756d1c37162cbaf811786de7112caf7c"
+        "bca1c6e965ff0be7d501e274c9ed7c9a73dfc057ad53306af70103836393b834"
       ],
       "channels": [
         "discovery"
@@ -709,14 +715,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:5303605289e0a5472b9f2a3a",
-      "title": "'This is torture': Mississippi residents describe toll of living near xAI data center",
+      "lead_id": "lead:9a062f6b4ac1ecdeed69d102",
+      "title": "长期以来，大批资源型城市为工业化输送能源、原材料，为经济发展作出了重要贡献。随着资源枯竭、产业迭代、环保约束收紧，一些城市陷入“资源耗尽、产业空心、生态受损、发展失速”的困境。",
       "urls": [
-        "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center"
+        "https://finance.people.com.cn/n1/2026/1212/c1004-40849999.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -724,19 +730,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6629df38e0ee32aaa94236822856e28bc25d0966195e6b36a3970580c8253d78"
+        "ffdd8630755aac4007ac61d34e807dbfd0d1aacb1ef45c68b11294aa26061c00"
       ],
       "observations": [
         {
-          "input_id": "4a9868d0e01352892c6328aae80454ec4733051011f22267115dbef8d1fd3e04",
-          "version": "6629df38e0ee32aaa94236822856e28bc25d0966195e6b36a3970580c8253d78",
-          "title": "'This is torture': Mississippi residents describe toll of living near xAI data center",
+          "input_id": "b8dc0262cc7655853167aa8ece321f747116f6686b968a8e35ea18cb2dc87c56",
+          "version": "ffdd8630755aac4007ac61d34e807dbfd0d1aacb1ef45c68b11294aa26061c00",
+          "title": "长期以来，大批资源型城市为工业化输送能源、原材料，为经济发展作出了重要贡献。随着资源枯竭、产业迭代、环保约束收紧，一些城市陷入“资源耗尽、产业空心、生态受损、发展失速”的困境。",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4a9868d0e01352892c6328aae80454ec4733051011f22267115dbef8d1fd3e04"
+        "b8dc0262cc7655853167aa8ece321f747116f6686b968a8e35ea18cb2dc87c56"
       ],
       "channels": [
         "discovery"
@@ -748,14 +754,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:54e8d0d5c1ece623cac04ef4",
-      "title": "UNDP launches national youth video competition to promote peace in Somalia",
+      "lead_id": "lead:9a0f7155374248a552aaeb44",
+      "title": "Eisenkot avisa a los \"enemigos\" de Israel de que \"no habrá vacío de poder, ni un periodo de gracia\"",
       "urls": [
-        "https://www.hiiraan.com/news4/2026/Dec/206974/undp_launches_national_youth_video_competition_to_promote_peace_in_somalia.aspx"
+        "https://www.europapress.es/internacional/noticia-eisenkot-avisa-enemigos-israel-no-habra-vacio-poder-periodo-gracia-20261211175349.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -763,19 +769,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0834b7b1be1c37817b2f98eb952c8a927c89714f9563ceeef69c914626d258b5"
+        "86ac85e57f34a2aa406ea0baea71cd45d9137ad60466a85062ef00a4d6203335"
       ],
       "observations": [
         {
-          "input_id": "ed685ac723dcde65d98b39e2b68b1243c4e4334e888dd4615ef23c6656b2fba5",
-          "version": "0834b7b1be1c37817b2f98eb952c8a927c89714f9563ceeef69c914626d258b5",
-          "title": "UNDP launches national youth video competition to promote peace in Somalia",
+          "input_id": "04934f86a2e6075eaa24ea509f4a65251828adfaf658c5a50232b41006afc3e7",
+          "version": "86ac85e57f34a2aa406ea0baea71cd45d9137ad60466a85062ef00a4d6203335",
+          "title": "Eisenkot avisa a los \"enemigos\" de Israel de que \"no habrá vacío de poder, ni un periodo de gracia\"",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ed685ac723dcde65d98b39e2b68b1243c4e4334e888dd4615ef23c6656b2fba5"
+        "04934f86a2e6075eaa24ea509f4a65251828adfaf658c5a50232b41006afc3e7"
       ],
       "channels": [
         "discovery"
@@ -787,35 +793,35 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     }
   ],
-  "remaining_actionable": 11598,
+  "remaining_actionable": 11585,
   "priority_item_ids": [
-    "lead:3c0b69b2f71a31fb2dea00ec",
-    "lead:dbeeaee613ed630d6b033f50",
-    "lead:23263de6c1b512a310d89d63",
-    "lead:8a878d3a6b40d632db37f418",
-    "lead:9de6d12e34008ff237997c62",
-    "lead:c6e0dd7f469d94a94f6f6307",
-    "lead:c8f1cfda5fe9cad1c5c22598",
-    "lead:beda9f4d5b87dd555f072462",
-    "lead:c8be1e4c668c046dd6dd344a",
-    "lead:0fdaa48d6dd090053cdd6e85",
+    "lead:2ca581a93ec65d3ab50dea23",
     "lead:49b43527b7ef99d6496580d4",
     "lead:b7a46eca46e2ca0c723a06a1",
     "lead:ba10c257ff9e3c05fd2dbf75",
-    "lead:f84626c45d47e7867c6a7902"
+    "lead:f84626c45d47e7867c6a7902",
+    "lead:2ec557fdf3b8711abde55281",
+    "lead:3f52b3368f3dfd556e8ad635",
+    "lead:9295b7feaae676a906dc41f9",
+    "lead:ab0b14d7f705cfca5d56060a",
+    "lead:a599a1e587000501108894ff",
+    "lead:24df288de1f7539258d96580",
+    "lead:8b93d82403443273d7648465",
+    "lead:916cfe0fb3cc4d3732377065",
+    "lead:e1c66414426139d4d5f45a35"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:521a538270391e2a938c78be",
-    "lead:522d5599bbcd2d3befb5bc2c",
-    "lead:5264f922e2a8a44b41bb7688",
-    "lead:52a4b10ba45d185b95572aeb",
-    "lead:5303605289e0a5472b9f2a3a",
-    "lead:54e8d0d5c1ece623cac04ef4"
+    "lead:973967cc1ef83601b45364e6",
+    "lead:99063fbd65f30dc0b514b6e1",
+    "lead:992d6fefc8262963e61a3192",
+    "lead:99373c34f31e35b538400c10",
+    "lead:9a062f6b4ac1ecdeed69d102",
+    "lead:9a0f7155374248a552aaeb44"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124817

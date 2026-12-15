@@ -1,0 +1,82 @@
+{
+  "run_id": "20261215-2050-increment-c",
+  "input_file": "20261215-2050-increment-c.json",
+  "input_hash": "cc5f46dd57f9f353c392d47c11baa8937cc1d8e4b791e9bf2776914eaee06afd",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-15T12:51:58.367Z",
+  "processed_at": "2026-12-15T12:52:19+00:00",
+  "coverage_notes": {
+    "scope": "第一批后刷新队列，额外打开5个候选具体来源；已选初始20项均已交接。其余新出现候选未选入本批，不标记审核。",
+    "source_resolution": "刷新摘要无待溯源项。",
+    "cross_chat": "两路最后成功仍为12月9日。",
+    "five_continents": "日间增量，旧IATA预测原日期补录，不冒充今日新增。"
+  },
+  "decisions": [
+    {
+      "lead_id": "lead:9ab6d4ce958ef91d5a47eb82",
+      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+      "reason": "联合国新闻feed具体链接打开失败，未获正文，暂不能确认会议承诺及时间。",
+      "sources": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168952"
+      ],
+      "candidate_ids": [
+        "lead:9ab6d4ce958ef91d5a47eb82",
+        "d55ec1909230416c92677f595586c7d6e8928e160afe03f0de12ddbfbaadc9c1"
+      ],
+      "lead_versions": [
+        "cccb8f012fd1068460b4f770b1ae4ce7b63c0754639832fdc70f35cfe397841a"
+      ],
+      "retry_at": "2026-12-15T16:51:58.367Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:a05536ff90ecc01357a01f43",
+      "title": "Defence Ministry to Allow Extensions to Defence Contracts Due to Prolonged Air-Raid Alerts",
+      "reason": "实际核读LB.ua 12月8日报道并打开其指向乌国防部原始公告的链接；LB.ua及mod.gov.ua未登记，尚需核对官方完整正文及来源准入，不把2027年合同调整写成既有合同变更。",
+      "sources": [
+        "https://en.lb.ua/news/2026/12/08/53440_defence_ministry_allow.html"
+      ],
+      "candidate_ids": [
+        "lead:a05536ff90ecc01357a01f43",
+        "fe15c81cb7f760d93f6e2548749d3d42d406fd206b7b134ab37fc5bb8d8b037b"
+      ],
+      "lead_versions": [
+        "6badda8e643369310c26411c0a05bcc656f54cdd25fe326ace8e6681edab54c7"
+      ],
+      "retry_at": "2026-12-15T16:51:58.367Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:0881894ce1e24b493142b4fd",
+      "title": "Israel PM Eisenkot rejects plan to attack Iran",
+      "reason": "实际打开Dawn同篇12月14日报道，核对原档引用的第14频道、艾森科特条件及报道日期，拒绝对伊军事行动的消息已收录；此候选主张无新增。",
+      "sources": [
+        "https://www.dawn.com/news/2051087/israel-pm-eisenkot-rejects-plan-to-attack-iran"
+      ],
+      "candidate_ids": [
+        "lead:0881894ce1e24b493142b4fd",
+        "2bfc85c24f88f4bec630b257758ffd0d428147eb3a46ff7b447497c5134c0105"
+      ],
+      "lead_versions": [
+        "58ca31c9b33b92430644c9c41accafb4d73074acdf1d17dc06f7371d5a59be62"
+      ],
+      "related_event_id": "20261214-israel-iran-strike-plan-report",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261208-iata-2027-airline-profit-outlook",
+      "title": "CNA：国际航协预计2027年全球航空业净利润降至139亿美元",
+      "decision": "approved",
+      "reason": "全球燃油冲击向航空业利润和运输价格传导。",
+      "approval_file": "editorial-86ca57280250deb5b8bea071.json"
+    },
+    {
+      "lead_id": "20261214-china-gansu-ningxia-earthquake-relief",
+      "title": "新华财经：中央拨付1.4亿元救灾资金支持甘肃、宁夏地震应急工作",
+      "decision": "approved",
+      "reason": "跨省重大自然灾害的中央救灾资金安排。",
+      "approval_file": "editorial-b34cfce2e85f75c8dbe4162b.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

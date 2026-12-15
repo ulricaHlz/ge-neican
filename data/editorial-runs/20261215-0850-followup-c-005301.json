@@ -1,0 +1,72 @@
+{
+  "run_id": "20261215-0850-followup-c-005301",
+  "input_file": "20261215-0850-followup-c-005301.json",
+  "input_hash": "33fb13cd639ae9caaea17e82bb1264ed761f8c12f7f657684e2475a337e4eda5",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-15T00:53:01.694Z",
+  "processed_at": "2026-12-15T00:53:21+00:00",
+  "coverage_notes": "第二批线上验收后再次处理队列新显示的同URL重复项两条。核读路透社和梵蒂冈官方媒体通话声明，不当作独立双证；PINA转载RNZ的库克群岛气旋预警，斐济气象具体页打开失败，故只采用已读归属报道，不推断登陆；比对12月10日也门原档，半岛电视台14日现场记者提供交战升级、医疗短缺新观察，沿原event_id合并，军事声明仍未独立核实。另PINA帕劳公海会议与COP31具体页无法打开；巴新-瓦努阿图防务协议具体签署日仍未确定；帕劳ADB贷款已见12月11日原档，非新增；区域旱情研究原始日期12月10日，HIV综述含旧统计，均不冒充当天新增。未见本轮中转恢复，继续原队列，不重开既有暂缓。",
+  "decisions": [
+    {
+      "lead_id": "lead:efa307d220030f205664f33d",
+      "title": "New Economy will deliver jobs - Chief of Staff",
+      "reason": "本轮第二批已实际核读此完全相同URL，正式publication回执已确认原事件入库；队列刷新后重新出现的同源候选没有额外事实或独立更新，关联原事件销账。",
+      "sources": [
+        {
+          "name": "已核读原文",
+          "url": "https://www.graphic.com.gh/news/general-news/ghana-news-new-economy-will-deliver-jobs-chief-of-staff.html"
+        }
+      ],
+      "candidate_ids": [
+        "lead:efa307d220030f205664f33d",
+        "e05589aed22d6f02ff52be4734b7b063f1f6410dd2459f9156cd7e5ad05114f0"
+      ],
+      "lead_versions": [
+        "42a20104e314426a70c84957b96811c7646c578472a45b14631e07687734555e"
+      ],
+      "related_event_id": "20261211-ghana-new-economy-industrial-plan",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:3a1220be8f1cf3615fd452cd",
+      "title": "Severe drought grips Tonga as El Nino takes toll on South Pacific island nations",
+      "reason": "本轮第二批已实际核读此完全相同URL，正式publication回执已确认原事件入库；队列刷新后重新出现的同源候选没有额外事实或独立更新，关联原事件销账。",
+      "sources": [
+        {
+          "name": "已核读原文",
+          "url": "https://pina.com.fj/2026/12/14/severe-drought-grips-tonga-as-el-nino-takes-toll-on-south-pacific-island-nations/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:3a1220be8f1cf3615fd452cd",
+        "51f4347c850cd43ef462417163e6b02dd43a984c44b725613ac42452fb91e4fe"
+      ],
+      "lead_versions": [
+        "c9b64100fcf0a908d3b0b8b2c802a5bdd32cff3fc1c871e03febfdd61606b39a"
+      ],
+      "related_event_id": "20261214-tonga-drought-response-report",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261214-vatican-iran-president-peace-call",
+      "title": "路透社：梵蒂冈国务卿与伊朗总统通话，呼吁通过谈判实现和平",
+      "decision": "held",
+      "reason": "Publication gate: editorial-2c7e2fd8e5424f4a74f62b7f.json: display level does not match scores"
+    },
+    {
+      "lead_id": "20261214-cook-islands-yani-cyclone-warning",
+      "title": "PINA：库克群岛北部两岛进入热带气旋警报状态",
+      "decision": "approved",
+      "reason": "PINA：库克群岛北部两岛进入热带气旋警报状态",
+      "approval_file": "editorial-62a7fad920943fc4b006ca4d.json"
+    },
+    {
+      "lead_id": "20261210-yemen-government-fighting-statement",
+      "title": "半岛电视台：也门塔伊兹交战再升级，医疗服务持续承压",
+      "decision": "approved",
+      "reason": "半岛电视台：也门塔伊兹交战再升级，医疗服务持续承压",
+      "approval_file": "editorial-56b0702140acb520b2ebfc24.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

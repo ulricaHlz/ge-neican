@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T15:54:02+00:00",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-15T16:49:13+00:00",
+  "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
       "held": 73,
-      "pending": 10890,
-      "processed": 467,
-      "recheck_due": 76,
+      "pending": 10887,
+      "processed": 474,
+      "recheck_due": 72,
       "retry_due": 142,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-15T15:54:02+00:00",
+    "generated_at": "2026-12-15T16:49:13+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -297,88 +297,78 @@
     "remaining_due": 184
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-2050-increment-c.json",
-    "reviewed_at": "2026-12-15T12:51:58.367Z",
+    "audit_file": "data/editorial-runs/20261216-0050-recheck-a-20261215164852978.json",
+    "reviewed_at": "2026-12-15T16:48:52.978Z",
     "stored_event_ids": [
-      "20261208-iata-2027-airline-profit-outlook",
-      "20261214-china-gansu-ningxia-earthquake-relief"
+      "20261212-pakistan-polio-campaign-security-attack"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:9ab6d4ce958ef91d5a47eb82",
-        "reason": "联合国新闻feed具体链接打开失败，未获正文，暂不能确认会议承诺及时间。"
-      },
-      {
-        "lead_id": "lead:a05536ff90ecc01357a01f43",
-        "reason": "实际核读LB.ua 12月8日报道并打开其指向乌国防部原始公告的链接；LB.ua及mod.gov.ua未登记，尚需核对官方完整正文及来源准入，不把2027年合同调整写成既有合同变更。"
-      }
-    ],
-    "rejected_count": 1
+    "held": [],
+    "rejected_count": 6
   },
   "daily_coverage": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 15,
-        "recent_new_events": 12,
-        "older_backfills": 3,
-        "earlier_event_dates": 15,
-        "updated_events": 6,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
-      },
-      "欧洲": {
-        "new_publications": 11,
-        "recent_new_events": 7,
-        "older_backfills": 4,
-        "earlier_event_dates": 11,
-        "updated_events": 3,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
-      },
-      "美洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 7,
-        "updated_events": 3,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
-      },
-      "非洲": {
-        "new_publications": 9,
-        "recent_new_events": 6,
-        "older_backfills": 3,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 0,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 4
+        "minimum_gap": 5,
+        "target_gap": 10
       },
-      "大洋洲": {
-        "new_publications": 7,
-        "recent_new_events": 5,
-        "older_backfills": 2,
-        "earlier_event_dates": 6,
-        "updated_events": 3,
+      "欧洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
+        "minimum_gap": 5,
+        "target_gap": 10
+      },
+      "美洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
+      },
+      "非洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
+      },
+      "大洋洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,
@@ -389,46 +379,22 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261208-us-russia-prisoner-exchange-talks",
-        "20261212-trump-putin-g20-attendance",
-        "20261213-belgorod-regional-governor-attack-claim",
-        "20261214-eu-russia-22nd-sanctions-package-agreement",
-        "20261214-eu-russia-fimi-sanctions",
-        "20261214-uk-intelligence-russia-2027-risk-assessment"
-      ],
-      "distinct_events": 6,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [
-        "20261213-iran-hormuz-three-tanker-fire-claim",
-        "20261213-israel-lapid-foreign-policy-speech",
-        "20261213-oman-emirates5-vessel-attack-india",
-        "20261214-hormuz-tanker-fire-ukmto-report",
-        "20261214-israel-lebanon-strike-eisenkot",
-        "20261214-saudi-g20-hormuz-navigation",
-        "20261214-vatican-iran-president-peace-call"
-      ],
-      "distinct_events": 7,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [
-        "20261210-yemen-government-fighting-statement",
-        "20261211-saudi-western-air-defense-statement",
-        "20261213-israel-lapid-foreign-policy-speech",
-        "20261213-saudi-riyadh-drone-interception-claim",
-        "20261213-un-fletcher-gaza-aid-opening",
-        "20261214-eu-kallas-israel-visit-priorities",
-        "20261214-yemen-hodeida-hospital-strike-claim",
-        "20261214-yemen-ras-isa-new-strike-claim"
-      ],
-      "distinct_events": 8,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     }
   },
   "audio": {

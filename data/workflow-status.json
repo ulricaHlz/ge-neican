@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T12:49:22+00:00",
+  "generated_at": "2026-12-15T12:51:15+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 67,
-      "pending": 10909,
-      "processed": 465,
-      "recheck_due": 71,
-      "retry_due": 136,
+      "held": 79,
+      "pending": 10893,
+      "processed": 469,
+      "recheck_due": 72,
+      "retry_due": 135,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-15T12:49:22+00:00",
+    "generated_at": "2026-12-15T12:51:15+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 207,
-      "due": 199,
-      "closed": 153
+      "open": 215,
+      "due": 197,
+      "closed": 156
     },
     "due_items": [
       {
@@ -294,20 +294,73 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 187
+    "remaining_due": 185
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-2050-south-sudan-westbank-a.json",
-    "reviewed_at": "2026-12-15T12:48:59.045Z",
+    "audit_file": "data/editorial-runs/20261215-2050-rotation-b.json",
+    "reviewed_at": "2026-12-15T12:50:44.138Z",
     "stored_event_ids": [
-      "20261207-west-bank-ein-fashkha-reserve-expansion-statement",
-      "20261215-uk-south-sudan-sanctions-aid"
+      "20261201-imo-mepc85-decarbonization-negotiation",
+      "20261206-panstar-arctic-voyage-vessel-sale",
+      "20261208-us-russia-prisoner-exchange-talks",
+      "20261208-woolworths-second-cyber-incident",
+      "20261214-yemen-ras-isa-new-strike-claim",
+      "meta-global-platform-outage-20261214",
+      "uk-burnham-g20-putin-address-20261213"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:d7a894b8324a06116d72bf6d",
-        "reason": "RNZ具体链接打开失败；替代1News报道不在登记媒体范围，美联社具体稿尚待打开核读并与12月8日原事件比较。"
+        "lead_id": "lead:2e6c7850b3564560170ccdaf",
+        "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。"
+      },
+      {
+        "lead_id": "lead:28303e1bcc50d905917c0cdf",
+        "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。"
+      },
+      {
+        "lead_id": "lead:41ff87ecb9e63583ddff979a",
+        "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。"
+      },
+      {
+        "lead_id": "lead:8c721cd3877d20bfd6f8ffc7",
+        "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。"
+      },
+      {
+        "lead_id": "lead:c73d8cc7b510cc9f143f2ba8",
+        "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。"
+      },
+      {
+        "lead_id": "lead:e4b339acb5a00c452831cf80",
+        "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。"
+      },
+      {
+        "lead_id": "lead:f8a60a5eefdb724af2460d31",
+        "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。"
+      },
+      {
+        "lead_id": "lead:ef070d1c6769056be2d76dd5",
+        "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。"
+      },
+      {
+        "lead_id": "lead:0c42f6f18626332ccaafe094",
+        "reason": "LB.ua直接打开失败；检索取得Ukrinform与Interfax乌总理通报，均未在当前登记媒体列表，未取得合规原始公告；不得把同一声明算独立证实。"
+      },
+      {
+        "lead_id": "lead:261d4961799e7d5d0a959ad9",
+        "reason": "Punch直接打开失败；检索返回具名记者报道和部长否认的部分正文，但未打开完整原文，Punch未登记；尚需核对完整回应与原事件。"
+      },
+      {
+        "lead_id": "lead:bfd49dcd10981474027f4452",
+        "reason": "半岛电视台直播页实际打开只显示标题及关闭页面，没有具体分条正文；无法核对新增数字、日期和原事件范围。"
+      },
+      {
+        "lead_id": "lead:f02b6d9e8f808515ed3e602b",
+        "reason": "实际核读Punch转载AFP全文，并检索到中国外交部12月8日原始记者会问答；两域名未在当前政策名单，未取得已登记媒体的完整具体报道。毛宁未承诺暂停AI研发。"
+      },
+      {
+        "lead_id": "lead:9d9324f232ebdda90bef4151",
+        "reason": "France24原链接打开失败；替代路透社报道同一12月11日制裁，已关联原事件，但不能确认France24有无新进展，故不销账。"
       }
     ],
     "rejected_count": 1
@@ -317,10 +370,10 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 12,
-        "recent_new_events": 10,
-        "older_backfills": 2,
-        "earlier_event_dates": 12,
+        "new_publications": 14,
+        "recent_new_events": 11,
+        "older_backfills": 3,
+        "earlier_event_dates": 14,
         "updated_events": 6,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -329,28 +382,28 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 8,
-        "recent_new_events": 6,
-        "older_backfills": 2,
-        "earlier_event_dates": 8,
+        "new_publications": 10,
+        "recent_new_events": 7,
+        "older_backfills": 3,
+        "earlier_event_dates": 10,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "非洲": {
         "new_publications": 9,
@@ -369,7 +422,7 @@
         "recent_new_events": 5,
         "older_backfills": 2,
         "earlier_event_dates": 6,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -419,9 +472,10 @@
         "20261213-saudi-riyadh-drone-interception-claim",
         "20261213-un-fletcher-gaza-aid-opening",
         "20261214-eu-kallas-israel-visit-priorities",
-        "20261214-yemen-hodeida-hospital-strike-claim"
+        "20261214-yemen-hodeida-hospital-strike-claim",
+        "20261214-yemen-ras-isa-new-strike-claim"
       ],
-      "distinct_events": 7,
+      "distinct_events": 8,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

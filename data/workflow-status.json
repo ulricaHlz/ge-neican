@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T04:56:43+00:00",
+  "generated_at": "2026-12-15T04:57:28+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 72,
+      "held": 71,
       "pending": 10414,
-      "processed": 465,
+      "processed": 466,
       "recheck_due": 66,
       "retry_due": 130,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-15T04:56:43+00:00",
+    "generated_at": "2026-12-15T04:57:28+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 203,
+      "open": 202,
       "due": 187,
-      "closed": 152
+      "closed": 153
     },
     "due_items": [
       {
@@ -297,46 +297,30 @@
     "remaining_due": 175
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-1250-c-045618560.json",
-    "reviewed_at": "2026-12-15T04:56:18.560Z",
+    "audit_file": "data/editorial-runs/20261215-1250-d-045704301.json",
+    "reviewed_at": "2026-12-15T04:57:04.301Z",
     "stored_event_ids": [
-      "20261206-drc-who-ebola-conflict-warning",
-      "20261210-romania-energy-voucher-extension",
-      "20261211-saudi-western-air-defense-statement",
-      "20261213-saudi-riyadh-drone-interception-claim"
+      "20261214-hormuz-tanker-fire-ukmto-report"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:35d9cf36bd5b4c89a15cc928",
-        "reason": "本轮重新打开AA具体网页仍仅标题及导航，未读到各部长组合分配正文，不能核对新事实。"
-      },
-      {
-        "lead_id": "lead:ad1a0283f02b297763140228",
-        "reason": "FBC具体网页不可访问，未确认全文、时间及政策措施。"
-      },
-      {
-        "lead_id": "lead:bef25a4d23cd50af5835a215",
-        "reason": "Maritime Executive具体链接实际访问失败，无法核对船只身份、日期及是否已有同一海运事件。"
-      }
-    ],
-    "rejected_count": 2
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-15",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 10,
-        "recent_new_events": 9,
+        "new_publications": 11,
+        "recent_new_events": 10,
         "older_backfills": 1,
-        "earlier_event_dates": 10,
+        "earlier_event_dates": 11,
         "updated_events": 6,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "欧洲": {
         "new_publications": 8,
@@ -412,11 +396,12 @@
         "20261213-iran-hormuz-three-tanker-fire-claim",
         "20261213-israel-lapid-foreign-policy-speech",
         "20261213-oman-emirates5-vessel-attack-india",
+        "20261214-hormuz-tanker-fire-ukmto-report",
         "20261214-israel-lebanon-strike-eisenkot",
         "20261214-saudi-g20-hormuz-navigation",
         "20261214-vatican-iran-president-peace-call"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

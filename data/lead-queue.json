@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T04:56:43+00:00",
+  "generated_at": "2026-12-15T04:57:28+00:00",
   "counts": {
-    "held": 72,
+    "held": 71,
     "pending": 10414,
-    "processed": 465,
+    "processed": 466,
     "recheck_due": 66,
     "retry_due": 130,
     "update_candidate": 24
@@ -415960,7 +415960,7 @@
           "version": "cd63d83d8525d60bf1b6c635f8b8daa4a4c0816ecab765c2ca5e08c315c8e37b",
           "title": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -415969,10 +415969,12 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "Maritime Executive具体链接实际访问失败，无法核对船只身份、日期及是否已有同一海运事件。",
-      "retry_at": "2026-12-16T04:56:18.560000+00:00",
-      "related_event_ids": [],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T04:57:04.301000+00:00",
+      "related_event_ids": [
+        "20261214-hormuz-tanker-fire-ukmto-report"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",

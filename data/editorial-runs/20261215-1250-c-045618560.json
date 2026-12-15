@@ -1,0 +1,135 @@
+{
+  "run_id": "20261215-1250-c-045618560",
+  "input_file": "20261215-1250-c-045618560.json",
+  "input_hash": "50b9d7eb4f4155ba2a3371baf92b0645b145362912711466ffac8740c05e37ce",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-15T04:56:18.560Z",
+  "processed_at": "2026-12-15T04:56:38+00:00",
+  "coverage_notes": "复读最新队列并处理两个本轮新入队同源重复，复查到期罗马尼亚电费补贴、刚果埃博拉、以色列组阁，前两项换源核实；核读路透15日沙特通报及14日AA原文，修正同轮初次访问失败。FBC灾害和海事具体原文访问失败；其余未选定候选保留原队列。",
+  "decisions": [
+    {
+      "lead_id": "lead:35d9cf36bd5b4c89a15cc928",
+      "title": "EXPLAINER - 25 ministers: How will Eisenkot’s coalition partners share portfolios in Israel’s incoming government?",
+      "reason": "本轮重新打开AA具体网页仍仅标题及导航，未读到各部长组合分配正文，不能核对新事实。",
+      "candidate_ids": [
+        "lead:35d9cf36bd5b4c89a15cc928",
+        "f6c937be716e7e9873c28cb7bdc8675c4a71df3775358ef557d18ee4b48ab15f"
+      ],
+      "lead_versions": [
+        "9e99874f62f36e31ce5d04b08d94f3718af902d213db7493d014536bd9e3f4cb"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/features/explainer-25-ministers-how-will-eisenkot-s-coalition-partners-share-portfolios-in-israel-s-incoming-government/4153753"
+        }
+      ],
+      "retry_at": "2026-12-15T08:56:18.560Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:ad1a0283f02b297763140228",
+      "title": "News Persons with disabilities left behind in disasters Persons with disabilities are being left behind during climate or natural disasters, with evacuation centers often failing to meet their needs. December 15, 2026 1:10 pm",
+      "reason": "FBC具体网页不可访问，未确认全文、时间及政策措施。",
+      "candidate_ids": [
+        "lead:ad1a0283f02b297763140228",
+        "e9f747d21f95bed551d39e187225e28844e782aa2439e2f5ec802817bbb7d591"
+      ],
+      "lead_versions": [
+        "2ee80c0f57867495e9ec2f7d8fbec0f4a2e86e8dd192d8ab711ffee03bcc7987"
+      ],
+      "sources": [
+        {
+          "url": "https://www.fbcnews.com.fj/news/persons-with-disabilities-left-behind-in-disasters/"
+        }
+      ],
+      "retry_at": "2026-12-15T08:56:18.560Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:bef25a4d23cd50af5835a215",
+      "title": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz",
+      "reason": "Maritime Executive具体链接实际访问失败，无法核对船只身份、日期及是否已有同一海运事件。",
+      "candidate_ids": [
+        "lead:bef25a4d23cd50af5835a215",
+        "c01da3cbccd647943a34ff8015f616652a7ef52a97233ed85e3be84839a21296"
+      ],
+      "lead_versions": [
+        "cd63d83d8525d60bf1b6c635f8b8daa4a4c0816ecab765c2ca5e08c315c8e37b"
+      ],
+      "sources": [
+        {
+          "url": "https://news.maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz"
+        }
+      ],
+      "retry_at": "2026-12-15T08:56:18.560Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:795c0a8b0e3642461e4aedf6",
+      "title": "Queensland stamp duty plummets by $2.5b",
+      "reason": "与本轮已入库ABC昆士兰财政评估具体原文、日期、金额相同；无新增事实。",
+      "candidate_ids": [
+        "lead:795c0a8b0e3642461e4aedf6",
+        "7a074f4baf1f894a2b67d1582fecf5b0d7ebfbd74b826fd0d2e7731e9374c475"
+      ],
+      "lead_versions": [
+        "d89ee4b169480363c80c011bed741819f3d917eb4477d2cf544275a94443e83f"
+      ],
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-15/qld-government-mid-year-economic-review/107500446"
+        }
+      ],
+      "related_event_id": "20261215-australia-queensland-midyear-budget",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:7a4defcc663c6e8cfa00735b",
+      "title": "Pacific negotiators defend rejection of COP31 deal, warn of widening climate...",
+      "reason": "与本轮已入库PINA太平洋气候融资报道同一具体URL及会后评估，重复输入。",
+      "candidate_ids": [
+        "lead:7a4defcc663c6e8cfa00735b",
+        "6a46c6a92cdd6089ee8bdc9f9c629ddfd9e99a3e80da7c529a56beed3f73d9ed"
+      ],
+      "lead_versions": [
+        "3f4b4a6b000ad3e594b36d81346680a718b43d16aea918bf435acabe16c4417b"
+      ],
+      "sources": [
+        {
+          "url": "https://pina.com.fj/2026/12/14/pacific-negotiators-defend-rejection-of-cop31-deal-warn-of-widening-climate-finance-gap/"
+        }
+      ],
+      "related_event_id": "20261214-pacific-cop31-climate-finance-webinar",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261210-romania-energy-voucher-extension",
+      "title": "罗马尼亚政府延长低收入家庭电费补贴，2027年首季补贴翻倍",
+      "decision": "approved",
+      "reason": "旧暂缓换源，确认批准日期、补贴期限与金额",
+      "approval_file": "editorial-111a4d61e3a14d1e0e4d7c3f.json"
+    },
+    {
+      "lead_id": "20261206-drc-who-ebola-conflict-warning",
+      "title": "刚果（金）埃博拉疫情：世卫呼吁至少六个月停火，美方调整风险补贴",
+      "decision": "approved",
+      "reason": "具体政策限制与防疫停火期限均为原记录未完整交代的实质背景",
+      "approval_file": "editorial-fccbf735ca4dc5b1dbaa376d.json"
+    },
+    {
+      "lead_id": "20261213-saudi-riyadh-drone-interception-claim",
+      "title": "路透社：沙特主导联军15日再次通报拦截行动",
+      "decision": "approved",
+      "reason": "15日新增拦截通报及解除警报，保留原ID",
+      "approval_file": "editorial-e9b4820200bc519402a2b23a.json"
+    },
+    {
+      "lead_id": "20261211-saudi-western-air-defense-statement",
+      "title": "沙特领导联军称实施拦截，胡塞方面发出新一轮威胁",
+      "decision": "approved",
+      "reason": "14日再次发表安全警告及新的归因声明",
+      "approval_file": "editorial-32a7b6aa934a0a9f32b7f609.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

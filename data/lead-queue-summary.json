@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:55:05+00:00",
+  "generated_at": "2026-12-15T22:57:00+00:00",
   "counts": {
-    "held": 68,
+    "held": 66,
     "pending": 11359,
-    "processed": 509,
+    "processed": 510,
     "recheck_due": 69,
-    "retry_due": 148,
+    "retry_due": 149,
     "update_candidate": 26
   },
   "items": [
@@ -50,6 +50,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-15T03:41:56+00:00",
       "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:e12c7c8fa758de5dd70008b8",
+      "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
+      "urls": [
+        "https://www.ochaopt.org/content/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27"
+      ],
+      "observations": [
+        {
+          "input_id": "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff",
+          "version": "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27",
+          "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "尝试打开OCHA具体公告，网页工具返回URL not accessible；已知关联事件存在，未取得本观察的正文，不能判断有无增量。",
+      "retry_at": "2026-12-15T22:55:06.749000+00:00",
+      "related_event_ids": [
+        "20261213-un-fletcher-gaza-aid-opening"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T19:37:08+00:00",
+      "first_seen_at": "2026-12-14T19:37:08+00:00"
     },
     {
       "lead_id": "lead:8ba64b646c2ad255cef8e555",
@@ -526,10 +567,10 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:916cfe0fb3cc4d3732377065",
-      "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
+      "lead_id": "lead:c82bda93e97be5774e3cd7e1",
+      "title": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
       "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/si-injured-al-attack-barguna-pistol-snatched-4359296"
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -537,58 +578,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417"
+        "6afc1c4109d8db6288246d07f3c050ebcb32d40adeb6ba3e3f5ab31ba7c3ac96"
       ],
       "observations": [
         {
-          "input_id": "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5",
-          "version": "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417",
-          "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体原文不可访问，未获正文，不能核对该地方案件的公共影响。",
-      "retry_at": "2026-12-15T04:47:43.789000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:e20a76c790caa40e14e72138",
-      "title": "人民网北京12月11日电 （记者赵竹青）12月8日至10日，第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会在深圳举办。中国科学院近代物理研究所携加速器驱动先进核能系统（ADANES）亮相，以多项全球首创技术展现我国先进核能原创实力。",
-      "urls": [
-        "https://finance.people.com.cn/n1/2026/1211/c1004-40849649.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7b1dc65a5bab07af662780eb9eaa8f326ca74cd15d5e9bdc684c4c6a8afa38dd"
-      ],
-      "observations": [
-        {
-          "input_id": "0d14ff07dce940cfcd5c7f71dfb2c3b60178791d8e9e6edbb92a86c8948002c1",
-          "version": "7b1dc65a5bab07af662780eb9eaa8f326ca74cd15d5e9bdc684c4c6a8afa38dd",
-          "title": "人民网北京12月11日电 （记者赵竹青）12月8日至10日，第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会在深圳举办。中国科学院近代物理研究所携加速器驱动先进核能系统（ADANES）亮相，以多项全球首创技术展现我国先进核能原创实力。",
+          "input_id": "29fac3f36da24505ce640cd764f70bd41648f333f35636f985e4c318e3ac314c",
+          "version": "6afc1c4109d8db6288246d07f3c050ebcb32d40adeb6ba3e3f5ab31ba7c3ac96",
+          "title": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0d14ff07dce940cfcd5c7f71dfb2c3b60178791d8e9e6edbb92a86c8948002c1"
+        "29fac3f36da24505ce640cd764f70bd41648f333f35636f985e4c318e3ac314c"
       ],
       "channels": [
         "discovery"
@@ -604,10 +606,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:e231fe16f6ac1a95e7278931",
-      "title": "PHOTOS: Usyk, McGregor, McIlroy, other stars attend Fury-Joshua fight",
+      "lead_id": "lead:c87dbd0b5588016102f98bed",
+      "title": "La educación puede transformar vidas. Eso lo sabe la profesora Jackeline Karina Sevairos Pérez, puneña de nacimiento e hija de una profesora, quien encontró en su adolescencia la razón para convertirse también en maestra. Vivió momentos familiares difíciles y sintió la ausencia de alguien que pudiera advertir lo que le sucedía, experiencia que, años después, sería el motor que encendió su vocación.",
       "urls": [
-        "https://punchng.com/photos-usyk-mcgregor-mcilroy-other-stars-attend-fury-joshua-fight/"
+        "https://elperuano.pe/noticia/310830-maestra-por-vocacion-conoce-a-la-docente-punena-reconocida-con-las-palmas-magisteriales"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -615,19 +617,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6dd5eed4afd578256d891119c804a8984ec64b23e32fffc7f1fa8a5919b88243"
+        "1b5004614e661fef9cc327c49f74724a55ca0a7c600abe2163f8e9d3ac3817a0"
       ],
       "observations": [
         {
-          "input_id": "0a909c5020c0aa2f643513d26ce9a4529339eab199f3bcb9149a70c7b08d8cd1",
-          "version": "6dd5eed4afd578256d891119c804a8984ec64b23e32fffc7f1fa8a5919b88243",
-          "title": "PHOTOS: Usyk, McGregor, McIlroy, other stars attend Fury-Joshua fight",
+          "input_id": "8bd14f379732f4f863ca27626da4a8356f9ca5a1061a97880a3036918cf974b2",
+          "version": "1b5004614e661fef9cc327c49f74724a55ca0a7c600abe2163f8e9d3ac3817a0",
+          "title": "La educación puede transformar vidas. Eso lo sabe la profesora Jackeline Karina Sevairos Pérez, puneña de nacimiento e hija de una profesora, quien encontró en su adolescencia la razón para convertirse también en maestra. Vivió momentos familiares difíciles y sintió la ausencia de alguien que pudiera advertir lo que le sucedía, experiencia que, años después, sería el motor que encendió su vocación.",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0a909c5020c0aa2f643513d26ce9a4529339eab199f3bcb9149a70c7b08d8cd1"
+        "8bd14f379732f4f863ca27626da4a8356f9ca5a1061a97880a3036918cf974b2"
       ],
       "channels": [
         "discovery"
@@ -643,10 +645,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:e2c0540608c2520c7f08e82e",
-      "title": "Tronsonul Obârșia Lotrului-Curpăt din Transalpina rămâne deschis în sezonul rece",
+      "lead_id": "lead:c8c799be3d168228fe8dab05",
+      "title": "News Fiji explores culinary heritage opportunities The China Cultural Centre organised a Chinese culinary workshop to celebrate the recognition of Chinese cuisine as intangible cultural heritage by UNESCO, while promoting cultural exchange and exploring the value of traditional food. December 12, 2026 3:09 pm",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/tronsonul-obarsia-lotrului-curpat-din-transalpina-ramane-deschis-in-sezonul-rece-id238957.html"
+        "https://www.fbcnews.com.fj/news/fiji-explores-culinary-heritage-opportunities/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -654,19 +656,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "57e3c88599124d2f9da6606dbe2de3188474bef27a0d7e7abe0efe8385079868"
+        "0720f61b244d50207bcd2f12c477d8a18d1326e45a418e5624b308e6af2d1664"
       ],
       "observations": [
         {
-          "input_id": "6f33b072ca1f441572ca769f981c6b8058b83527137e8e431459d5c3030b393b",
-          "version": "57e3c88599124d2f9da6606dbe2de3188474bef27a0d7e7abe0efe8385079868",
-          "title": "Tronsonul Obârșia Lotrului-Curpăt din Transalpina rămâne deschis în sezonul rece",
+          "input_id": "bf940d4c5778528c86cc15042049034405d734e6b223318cfd08302d37b951da",
+          "version": "0720f61b244d50207bcd2f12c477d8a18d1326e45a418e5624b308e6af2d1664",
+          "title": "News Fiji explores culinary heritage opportunities The China Cultural Centre organised a Chinese culinary workshop to celebrate the recognition of Chinese cuisine as intangible cultural heritage by UNESCO, while promoting cultural exchange and exploring the value of traditional food. December 12, 2026 3:09 pm",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "6f33b072ca1f441572ca769f981c6b8058b83527137e8e431459d5c3030b393b"
+        "bf940d4c5778528c86cc15042049034405d734e6b223318cfd08302d37b951da"
       ],
       "channels": [
         "discovery"
@@ -682,10 +684,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:e3c5e2b57fe730aa63f042cb",
-      "title": "Jakarta kicks off 2026 Christmas festivities",
+      "lead_id": "lead:c9081c65ecdde78ad9c7483b",
+      "title": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
       "urls": [
-        "https://en.antaranews.com/news/449535/jakarta-kicks-off-2026-christmas-festivities"
+        "https://www.dawn.com/news/2050600/ali-twins-strike-double-gold-as-pakistan-finish-runners-up-at-asian-mma-championships"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -693,19 +695,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e91af881145bb079bf9c563bd794c6e0b041c8604f454dd8040211274f4b1f0e"
+        "5467ee92b5a92d8f3f03367b00ae3fed1dc791e380a0fc9f79c070576659ddb4"
       ],
       "observations": [
         {
-          "input_id": "13d93b9588cd5a1c1edf3fcc09b77f107a8fa64241a5db97d2bb6ae656c17e54",
-          "version": "e91af881145bb079bf9c563bd794c6e0b041c8604f454dd8040211274f4b1f0e",
-          "title": "Jakarta kicks off 2026 Christmas festivities",
+          "input_id": "b3a8cee4a45c6620f0d9e86b20577b52f6487d52d87124c76033dbe87f4cb14a",
+          "version": "5467ee92b5a92d8f3f03367b00ae3fed1dc791e380a0fc9f79c070576659ddb4",
+          "title": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "13d93b9588cd5a1c1edf3fcc09b77f107a8fa64241a5db97d2bb6ae656c17e54"
+        "b3a8cee4a45c6620f0d9e86b20577b52f6487d52d87124c76033dbe87f4cb14a"
       ],
       "channels": [
         "discovery"
@@ -721,10 +723,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:e514d6b559640706360d68e2",
-      "title": "Fight against Haitian gangs causes hundreds to flee their homes",
+      "lead_id": "lead:c91a2f7fe6e682212b68b148",
+      "title": "Microsoft releases emergency security update as hackers exploit critical Windows server flaw",
       "urls": [
-        "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes"
+        "https://nairametrics.com/2026/12/11/microsoft-releases-emergency-security-update-as-hackers-exploit-critical-windows-server-flaw/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -732,19 +734,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f9c773d4221ddb262ac5e755a877d7657ad7f96298c3cfaddb408bb1e1486296"
+        "2c0b276b8de72c71cd7c22a6333be1e48405b11cf3000e3ba6250acbf210aea7"
       ],
       "observations": [
         {
-          "input_id": "24ad85795b32ca65429254c95471f5df8805f24baf572154c344f7206e763ebe",
-          "version": "f9c773d4221ddb262ac5e755a877d7657ad7f96298c3cfaddb408bb1e1486296",
-          "title": "Fight against Haitian gangs causes hundreds to flee their homes",
+          "input_id": "78d344b859173a623147fb132dafb8f032444c027a673be09869d240238ccfe8",
+          "version": "2c0b276b8de72c71cd7c22a6333be1e48405b11cf3000e3ba6250acbf210aea7",
+          "title": "Microsoft releases emergency security update as hackers exploit critical Windows server flaw",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "24ad85795b32ca65429254c95471f5df8805f24baf572154c344f7206e763ebe"
+        "78d344b859173a623147fb132dafb8f032444c027a673be09869d240238ccfe8"
       ],
       "channels": [
         "discovery"
@@ -760,10 +762,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:e51d64ad29123c4150a0f05c",
-      "title": "Medical student recounts fight for survival during attempted Flydubai hijacking",
+      "lead_id": "lead:c98cf1c0bcd62a7326715246",
+      "title": "Cómo se reconfigura el cerebro tras el parto y cómo esos cambios se mantienen durante años",
       "urls": [
-        "https://www.pbs.org/newshour/show/medical-student-recounts-fight-for-survival-during-attempted-flydubai-hijacking"
+        "https://www.bbc.com/mundo/articles/cmy0xdw90q0wo?at_medium=RSS&at_campaign=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -771,19 +773,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "844b39fa623ea6ebe5e7f64e809478ae27e3a2d9fb6e7a581b412573790e7622"
+        "55135ad96dbbea977c551445320767c7d02605fe6a6bebd467f5dbd201a27346"
       ],
       "observations": [
         {
-          "input_id": "f79648e648e44bb0470c6024834e276b112fecce4d1402f6c952e52c1c71f6f6",
-          "version": "844b39fa623ea6ebe5e7f64e809478ae27e3a2d9fb6e7a581b412573790e7622",
-          "title": "Medical student recounts fight for survival during attempted Flydubai hijacking",
+          "input_id": "3c35f8cf96f1fe745cb1c6f04c7840566064f2ad413898547420ad47e09ebae0",
+          "version": "55135ad96dbbea977c551445320767c7d02605fe6a6bebd467f5dbd201a27346",
+          "title": "Cómo se reconfigura el cerebro tras el parto y cómo esos cambios se mantienen durante años",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f79648e648e44bb0470c6024834e276b112fecce4d1402f6c952e52c1c71f6f6"
+        "3c35f8cf96f1fe745cb1c6f04c7840566064f2ad413898547420ad47e09ebae0"
       ],
       "channels": [
         "discovery"
@@ -799,9 +801,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     }
   ],
-  "remaining_actionable": 11582,
+  "remaining_actionable": 11583,
   "priority_item_ids": [
     "lead:2ca581a93ec65d3ab50dea23",
+    "lead:e12c7c8fa758de5dd70008b8",
     "lead:8ba64b646c2ad255cef8e555",
     "lead:49b43527b7ef99d6496580d4",
     "lead:b7a46eca46e2ca0c723a06a1",
@@ -813,17 +816,16 @@
     "lead:ab0b14d7f705cfca5d56060a",
     "lead:a599a1e587000501108894ff",
     "lead:24df288de1f7539258d96580",
-    "lead:8b93d82403443273d7648465",
-    "lead:916cfe0fb3cc4d3732377065"
+    "lead:8b93d82403443273d7648465"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:e20a76c790caa40e14e72138",
-    "lead:e231fe16f6ac1a95e7278931",
-    "lead:e2c0540608c2520c7f08e82e",
-    "lead:e3c5e2b57fe730aa63f042cb",
-    "lead:e514d6b559640706360d68e2",
-    "lead:e51d64ad29123c4150a0f05c"
+    "lead:c82bda93e97be5774e3cd7e1",
+    "lead:c87dbd0b5588016102f98bed",
+    "lead:c8c799be3d168228fe8dab05",
+    "lead:c9081c65ecdde78ad9c7483b",
+    "lead:c91a2f7fe6e682212b68b148",
+    "lead:c98cf1c0bcd62a7326715246"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124817

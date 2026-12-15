@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:55:05+00:00",
+  "generated_at": "2026-12-15T22:57:00+00:00",
   "counts": {
-    "held": 68,
+    "held": 66,
     "pending": 11359,
-    "processed": 509,
+    "processed": 510,
     "recheck_due": 69,
-    "retry_due": 148,
+    "retry_due": 149,
     "update_candidate": 26
   },
   "entries": [
@@ -50,6 +50,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-15T03:41:56+00:00",
       "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:e12c7c8fa758de5dd70008b8",
+      "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
+      "urls": [
+        "https://www.ochaopt.org/content/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27"
+      ],
+      "observations": [
+        {
+          "input_id": "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff",
+          "version": "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27",
+          "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "尝试打开OCHA具体公告，网页工具返回URL not accessible；已知关联事件存在，未取得本观察的正文，不能判断有无增量。",
+      "retry_at": "2026-12-15T22:55:06.749000+00:00",
+      "related_event_ids": [
+        "20261213-un-fletcher-gaza-aid-opening"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T19:37:08+00:00",
+      "first_seen_at": "2026-12-14T19:37:08+00:00"
     },
     {
       "lead_id": "lead:8ba64b646c2ad255cef8e555",
@@ -454879,47 +454920,6 @@
       "first_seen_at": "2026-12-14T19:37:08+00:00"
     },
     {
-      "lead_id": "lead:e12c7c8fa758de5dd70008b8",
-      "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
-      "urls": [
-        "https://www.ochaopt.org/content/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27"
-      ],
-      "observations": [
-        {
-          "input_id": "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff",
-          "version": "4beed1dd08a99d3e86d074e7d3ded69ff59eb8cccb1fafc131db6db28d407f27",
-          "title": "UN relief chief urges immediate action to seize opening for more aid into Gaza",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "80798badec8e6bb88d1a8a0846ac7888bb0399c22224abf4bfd05d372f45dcff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "尝试打开OCHA具体公告，网页工具返回URL not accessible；已知关联事件存在，未取得本观察的正文，不能判断有无增量。",
-      "retry_at": "2026-12-15T22:55:06.749000+00:00",
-      "related_event_ids": [
-        "20261213-un-fletcher-gaza-aid-opening"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
-    {
       "lead_id": "lead:0c184872e7f9761a054e6a07",
       "title": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
       "urls": [
@@ -469228,7 +469228,7 @@
           "version": "7d764d3e0ca8f03de627ce7cd613e094c8729aa28d519f4355f9bd597f774a5d",
           "title": "Pachet de măsuri pentru deşeurile reciclabile, prezentat de Comisia Europeană",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -469237,9 +469237,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "实际打开候选具体原文未取得可核读正文；尚不能确认事件日期、具体政策或实际影响，不按标题批准。",
-      "retry_at": "2026-12-16T22:54:35.851000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-16T22:56:33.407000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

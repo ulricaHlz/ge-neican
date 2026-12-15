@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T04:52:49+00:00",
+  "generated_at": "2026-12-15T04:54:05+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 61,
-      "pending": 10436,
-      "processed": 451,
+      "held": 70,
+      "pending": 10417,
+      "processed": 460,
       "recheck_due": 66,
       "retry_due": 133,
-      "update_candidate": 24
+      "update_candidate": 25
     },
-    "generated_at": "2026-12-15T04:52:49+00:00",
+    "generated_at": "2026-12-15T04:54:05+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 196,
+      "open": 204,
       "due": 190,
-      "closed": 148
+      "closed": 149
     },
     "due_items": [
       {
@@ -297,42 +297,79 @@
     "remaining_due": 178
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-1250-a-045221404.json",
-    "reviewed_at": "2026-12-15T04:52:21.404Z",
+    "audit_file": "data/editorial-runs/20261215-1250-b-045343039.json",
+    "reviewed_at": "2026-12-15T04:53:43.039Z",
     "stored_event_ids": [
-      "20261211-eu-rwanda-mining-regulator-sanctions"
+      "20261209-fiji-fiu-compliance-review",
+      "20261214-canada-g20-ai-technology-stability-board",
+      "20261214-eu-russia-22nd-sanctions-package-agreement",
+      "20261214-israel-lebanon-strike-eisenkot",
+      "20261214-pacific-cop31-climate-finance-webinar",
+      "20261215-australia-queensland-midyear-budget"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "20261214-israel-lebanon-strike-eisenkot",
-        "reason": "Publication gate: editorial-42f261229208e24b702ecafd.json: independent evidence review or eligible attributed report required; military statement must explicitly remain unconfirmed with public uncertainty"
+        "lead_id": "lead:25571f49a8e2a80af6ba70d0",
+        "reason": "CBC具体文章不可访问；原库有新生儿救治记录，无法确认是否同一病例或有新事实。"
+      },
+      {
+        "lead_id": "lead:3025ee6097c8500a1585ea06",
+        "reason": "PBS具体文章不可访问；原库已有内阁批准调查委员会事件，无法核对是否新细节。"
+      },
+      {
+        "lead_id": "lead:6050e0b0a57aeb35236abb67",
+        "reason": "半岛电视台具体RSS链接不可访问，未取得正文；既有宗教场所袭击调查已入库，不能确定增量。"
+      },
+      {
+        "lead_id": "lead:6afbed8dca40c17ffda736f7",
+        "reason": "Dawn具体原文不可访问，未能核对报道日期、责任及实际内容。"
+      },
+      {
+        "lead_id": "lead:6c5aad0ef6f045f2261796d2",
+        "reason": "Samoa Observer具体报道不可访问；未确认当地政府表态或新增事实。"
+      },
+      {
+        "lead_id": "lead:96e0f41ca0d262e61f389d61",
+        "reason": "阿纳多卢通讯社具体链接不可访问；未取得可核读正文，不复述行动威胁内容。"
+      },
+      {
+        "lead_id": "lead:a138bba8dfafc39f6c7c27b6",
+        "reason": "Dawn及科威特外交部具体链接不可访问；既有12月14日事件已含科威特谴责，尚无法确认本线索有新进展。"
+      },
+      {
+        "lead_id": "lead:a66631d6fce29e320f16b7ab",
+        "reason": "已读LB具体报道，法国总统G20表态与既有峰会事件相关，但LB未登记为可单源发布媒体，未确认有独立实质进展。"
+      },
+      {
+        "lead_id": "lead:695a0750cabfac5776366bf1",
+        "reason": "BBC西语具体链接不可访问，未核实报道中的指控与证据范围。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-15",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 9,
-        "recent_new_events": 8,
+        "new_publications": 10,
+        "recent_new_events": 9,
         "older_backfills": 1,
-        "earlier_event_dates": 9,
+        "earlier_event_dates": 10,
         "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "欧洲": {
         "new_publications": 7,
         "recent_new_events": 6,
         "older_backfills": 1,
         "earlier_event_dates": 7,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -344,7 +381,7 @@
         "recent_new_events": 6,
         "older_backfills": 0,
         "earlier_event_dates": 6,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -364,16 +401,16 @@
         "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 4,
-        "recent_new_events": 3,
-        "older_backfills": 1,
-        "earlier_event_dates": 4,
+        "new_publications": 7,
+        "recent_new_events": 5,
+        "older_backfills": 2,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       }
     },
     "unknown_first_publication_count": 113,
@@ -401,10 +438,11 @@
         "20261213-iran-hormuz-three-tanker-fire-claim",
         "20261213-israel-lapid-foreign-policy-speech",
         "20261213-oman-emirates5-vessel-attack-india",
+        "20261214-israel-lebanon-strike-eisenkot",
         "20261214-saudi-g20-hormuz-navigation",
         "20261214-vatican-iran-president-peace-call"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

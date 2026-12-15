@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T07:27:34+00:00",
+  "generated_at": "2026-12-15T08:48:39+00:00",
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 71,
-      "pending": 10511,
-      "processed": 466,
+      "held": 73,
+      "pending": 10507,
+      "processed": 468,
       "recheck_due": 66,
       "retry_due": 130,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-15T07:27:34+00:00",
+    "generated_at": "2026-12-15T08:48:39+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 202,
+      "open": 206,
       "due": 187,
       "closed": 153
     },
@@ -297,14 +297,29 @@
     "remaining_due": 175
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261215-1250-d-045704301.json",
-    "reviewed_at": "2026-12-15T04:57:04.301Z",
-    "stored_event_ids": [
-      "20261214-hormuz-tanker-fire-ukmto-report"
-    ],
+    "audit_file": "data/editorial-runs/20261215-1650-rotation-a.json",
+    "reviewed_at": "2026-12-15T16:47:06+08:00",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:233857194e437e942fe72735",
+        "reason": "已实际核读LB.ua 12月14日具体报道，并检索、打开Ukrinform 12月14日14:38报道；两者均把280m美元表述为世界银行贷款、由日本政府担保，用于18类社会援助支出。当前newsroom_hosts未登记LB.ua或ukrinform.net，不能仅凭本轮自填来源类别放行；尚需登记核实Ukrinform机构/域名，或取得已登记媒体/官方原始文件。未将贷款写成已拨付或项目已执行。"
+      },
+      {
+        "lead_id": "lead:2350969e742c59aad88115e7",
+        "reason": "AllAfrica具体链接本轮打开失败；另已找到并实际核读Africa CDC官网12月11日正式公报。公报确认理事会于12月11日续会并通过经修订的总干事报告及建议，关于总干事任期续任的报告将提交非洲疾控中心国家元首和政府首脑委员会审议，尚非最终任命决定。因africacdc.org未列入当前登记来源政策，且本轮未完成该机构/域名来源登记，暂不按官方来源通道交接。"
+      },
+      {
+        "lead_id": "uk-burnham-g20-putin-address-20261213",
+        "reason": "Publication gate: editorial-1ee8d5f21683de452c4d4912.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts; attributed report requires an actually-read registered newsroom, research report or official document"
+      },
+      {
+        "lead_id": "meta-global-platform-outage-20261214",
+        "reason": "Publication gate: editorial-1a34200bbf46e0fb36bcefb4.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts; attributed report requires an actually-read registered newsroom, research report or official document"
+      }
+    ],
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-15",

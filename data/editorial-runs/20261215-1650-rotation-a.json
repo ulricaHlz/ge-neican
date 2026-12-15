@@ -1,0 +1,129 @@
+{
+  "run_id": "20261215-1650-rotation-a",
+  "input_file": "20261215-1650-rotation-a.json",
+  "input_hash": "1b7dcc8c71cd497b2acf48bd5378069e235f6e478b602e09583aff643d3355c5",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-15T16:47:06+08:00",
+  "processed_at": "2026-12-15T08:48:35+00:00",
+  "coverage_notes": {
+    "checked_at": "2026-12-15T16:47:06+08:00",
+    "scope": "日间增量轮次；处理lead-queue-summary.backlog_rotation_ids前6项，实际核读6项中的全部具体候选来源/替代原始来源。source_resolution_ids为空。另读取三战区观察配置及五洲来源健康摘要；本轮未完成全量五洲或三战区扫描，不声称覆盖达标。",
+    "source_resolution": "source_resolution_ids为空，本轮无待溯源输入。",
+    "backlog": "6项轮换线索均有结果：2项批准交接、2项暂缓、2项排除；candidate_ids与lead_versions沿用队列实际值。",
+    "five_continents": "本轮仅处理轮换线索，未按五洲配额扩展。来源健康摘要生成于2026-12-15T07:27:34Z，非本轮实时抓取；显示27个ok、10个error、7个stale、4个blocked、5个empty、17个freshness_unknown、4个manual_pending、5个dated_index。不可据此称来源全部健康。",
+    "theaters": [
+      {
+        "theater": "俄乌",
+        "checked_at": "2026-12-15T16:47:06+08:00",
+        "actual_source_urls_and_failures": [
+          "https://en.lb.ua/news/2026/12/14/54408_burnham_publicly_rebuke_putin_he.html",
+          "https://www.aol.com/articles/uks-burnham-vows-call-putin-200133000.html"
+        ],
+        "last_substantive_update": "本轮读到12月13日G20外交表态；该条按路透社归属报道交接，未独立核实发言所引俄方伤亡数字。",
+        "held_reasons": [],
+        "no_publish_reason": "有一项合格外交表态交接。"
+      },
+      {
+        "theater": "美以伊",
+        "checked_at": "2026-12-15T16:47:06+08:00",
+        "actual_source_urls_and_failures": [],
+        "last_substantive_update": "本轮轮换候选未提供可归入美以伊战区的具体事件。",
+        "held_reasons": [],
+        "no_publish_reason": "本轮未做独立专项扩展检索，保留既有战区待办。"
+      },
+      {
+        "theater": "胡塞沙特",
+        "checked_at": "2026-12-15T16:47:06+08:00",
+        "actual_source_urls_and_failures": [],
+        "last_substantive_update": "本轮轮换候选未提供可归入胡塞沙特战区的具体事件。",
+        "held_reasons": [],
+        "no_publish_reason": "本轮未做独立专项扩展检索，保留既有战区待办。"
+      }
+    ],
+    "cross_chat": "relay-state显示最近成功读取时间为2026-12-09T12:44:21Z，当前约超过6天未成功，存在严重滞后；本轮未调用不存在的read_thread工具。云端只处理main中已持久化的候选。",
+    "audio": "本轮为16:50轮次，不做12:50音频检查；最新audio-runs/latest.json回执为2026-12-15T07:26:42Z，完成19期不同节目、待转录0、失败0、私有线索33条未向云端开放。"
+  },
+  "decisions": [
+    {
+      "lead_id": "lead:233857194e437e942fe72735",
+      "title": "Government Secures $280m for Social Payments Under World Bank Project",
+      "reason": "已实际核读LB.ua 12月14日具体报道，并检索、打开Ukrinform 12月14日14:38报道；两者均把280m美元表述为世界银行贷款、由日本政府担保，用于18类社会援助支出。当前newsroom_hosts未登记LB.ua或ukrinform.net，不能仅凭本轮自填来源类别放行；尚需登记核实Ukrinform机构/域名，或取得已登记媒体/官方原始文件。未将贷款写成已拨付或项目已执行。",
+      "sources": [
+        "https://en.lb.ua/news/2026/12/14/54432_government_secures_280m_social.html",
+        "https://www.ukrinform.net/rubric-economy/4195042-ukraine-to-receive-usd-280m-from-world-bank-for-social-benefits.html"
+      ],
+      "candidate_ids": [
+        "lead:233857194e437e942fe72735",
+        "7335b28954cce256089af20b9efc215f583bea2838459d274609316260f6b3d6"
+      ],
+      "lead_versions": [
+        "662ca3deb8501225c609a3af2602625831717ffbab7f38b2d9ad345837ebf51c"
+      ],
+      "retry_at": "2026-12-15T20:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:2350969e742c59aad88115e7",
+      "title": "Africa: Communique - Continuation of the 16th Ordinary Meeting of the Africa CDC Governing Board",
+      "reason": "AllAfrica具体链接本轮打开失败；另已找到并实际核读Africa CDC官网12月11日正式公报。公报确认理事会于12月11日续会并通过经修订的总干事报告及建议，关于总干事任期续任的报告将提交非洲疾控中心国家元首和政府首脑委员会审议，尚非最终任命决定。因africacdc.org未列入当前登记来源政策，且本轮未完成该机构/域名来源登记，暂不按官方来源通道交接。",
+      "sources": [
+        "https://allafrica.com/stories/202612140005.html",
+        "https://africacdc.org/news-item/communique-continuation-of-the-16th-ordinary-meeting-of-the-africa-cdc-governing-board/"
+      ],
+      "candidate_ids": [
+        "lead:2350969e742c59aad88115e7",
+        "927af83bf83b1a8aa5509d3b9a491a08d1b423129c0ee6bac7d6ad9225481218"
+      ],
+      "lead_versions": [
+        "e4bcfdebbd0f14fff10e73ee8c715c7665c2b9ec4e50a6546b8ae0dcb81c8bd8"
+      ],
+      "retry_at": "2026-12-15T20:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:22b24fd80da97ed9f4ebd986",
+      "title": "SunTrust Bank Named Best Retail Bank of the Year at 2026 Africa Brand Awards",
+      "reason": "已实际核读Punch全文。页面明确标注Branded Content，正文主要复述银行自身宣传性表述，未提供独立评审方法或具有全国金融市场意义的新增数据；按广告/品牌宣传及公共价值不足排除，不将其作为独立金融新闻。",
+      "sources": [
+        "https://punchng.com/suntrust-bank-named-best-retail-bank-of-the-year-at-2026-africa-brand-awards/"
+      ],
+      "candidate_ids": [
+        "lead:22b24fd80da97ed9f4ebd986",
+        "6a3c12de71870a72c11d1317d7464bba34159384eccd3e7af38ff482ab523d75"
+      ],
+      "lead_versions": [
+        "37f8956681ce95573ece1cd4d16ac79f39b9335438b70dcb573f572f0a137d3c"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:243e6abdfc16d93820e63232",
+      "title": "WACCI calls for investment in improved crop varieties",
+      "reason": "已实际核读Graphic Online全文。报道内容为加纳大学西非作物改良中心研究人员呼吁增加研发投资和商业化合作，并介绍已登记的玉米及番茄品种；未报告新的品种发布、政策拨款或规模化采用结果。按一般研究倡议、缺乏足以进入国际新闻层的新增影响排除。",
+      "sources": [
+        "https://www.graphic.com.gh/news/general-news/ghana-news-wacci-calls-for-investment-in-improved-crop-varieties.html"
+      ],
+      "candidate_ids": [
+        "lead:243e6abdfc16d93820e63232",
+        "f7df74c37dd04037acfa0b868d69616cefe193a107e8cc526ac25be47baa9a58"
+      ],
+      "lead_versions": [
+        "bf562773a35537215657b66ff219424598a159af7295c5136115d528336da43a"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "uk-burnham-g20-putin-address-20261213",
+      "title": "路透社：英国首相称若普京远程出席G20，将留场谴责俄对乌战争",
+      "decision": "held",
+      "reason": "Publication gate: editorial-1ee8d5f21683de452c4d4912.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts; attributed report requires an actually-read registered newsroom, research report or official document"
+    },
+    {
+      "lead_id": "meta-global-platform-outage-20261214",
+      "title": "据澳大利亚广播公司报道：Meta多项社交平台发生全球性服务中断后陆续恢复",
+      "decision": "held",
+      "reason": "Publication gate: editorial-1a34200bbf46e0fb36bcefb4.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts; attributed report requires an actually-read registered newsroom, research report or official document"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

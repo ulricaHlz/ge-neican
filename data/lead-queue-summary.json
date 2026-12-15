@@ -1,15 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T12:52:25+00:00",
+  "generated_at": "2026-12-15T15:54:02+00:00",
   "counts": {
-    "held": 81,
+    "held": 73,
     "pending": 10890,
-    "processed": 470,
-    "recheck_due": 73,
-    "retry_due": 134,
+    "processed": 467,
+    "recheck_due": 76,
+    "retry_due": 142,
     "update_candidate": 24
   },
   "items": [
+    {
+      "lead_id": "lead:741acf4fd3252a733c188d63",
+      "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/israeli-occupiers-wound-palestinian-child-in-attack-on-family-returning-from-visit/4157736"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8b466e8fe16f885a615470b3867faf54b207de0ccc980c14725e59b12f158947"
+      ],
+      "observations": [
+        {
+          "input_id": "3cb40dba82fd79d552b2db64547eb550728c2b3b49a3baac0888ae6c61c0d4c7",
+          "version": "8b466e8fe16f885a615470b3867faf54b207de0ccc980c14725e59b12f158947",
+          "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3cb40dba82fd79d552b2db64547eb550728c2b3b49a3baac0888ae6c61c0d4c7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "原链接及f.aa.com.tr替代直开均失败，搜索可见报道但未取得可核读页面；不据摘要确认袭击归属。",
+      "retry_at": "2026-12-15T12:53:45.591000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:46+00:00",
+      "first_seen_at": "2026-12-14T12:28:46+00:00"
+    },
     {
       "lead_id": "lead:8b2edf2969ca4ce088a1cf1c",
       "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
@@ -165,6 +204,201 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-14T12:28:46+00:00",
       "first_seen_at": "2026-12-14T12:28:46+00:00"
+    },
+    {
+      "lead_id": "lead:cc698e834769af0fb50befd2",
+      "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7e4d27df97f58ce79c7d64f1bdd51ae1c4b55942e39cb4365b837c9598d62b0b"
+      ],
+      "observations": [
+        {
+          "input_id": "a132769e2fc5c76a86508d8af6325da340909e2cd50a3e934266f1bfc1a2b55a",
+          "version": "7e4d27df97f58ce79c7d64f1bdd51ae1c4b55942e39cb4365b837c9598d62b0b",
+          "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a132769e2fc5c76a86508d8af6325da340909e2cd50a3e934266f1bfc1a2b55a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T12:53:45.591000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:46+00:00",
+      "first_seen_at": "2026-12-14T12:28:46+00:00"
+    },
+    {
+      "lead_id": "lead:206b1d10c07e63de954b98e4",
+      "title": "British PM accuses Russia of cyber attack on the UK's energy infrastructure",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-14/uk-accuses-russia-of-energy-cyber-attack/107499214"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e00fde91008886b4a8e0d3f12f085755a079dd174eca83b5faee028c0cf3ccea"
+      ],
+      "observations": [
+        {
+          "input_id": "52c2a63925682ad97abb0b4598bad63812498ce202c2f621c767e1ad1dcef563",
+          "version": "e00fde91008886b4a8e0d3f12f085755a079dd174eca83b5faee028c0cf3ccea",
+          "title": "British PM accuses Russia of cyber attack on the UK's energy infrastructure",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "52c2a63925682ad97abb0b4598bad63812498ce202c2f621c767e1ad1dcef563"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T12:53:45.591000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:66db28faf873b82cf26798d5",
+      "title": "2 polio workers shot dead in KP’s Bajaur as district’s vaccination drive comes under attack again",
+      "urls": [
+        "https://www.dawn.com/news/2051172/2-polio-workers-shot-dead-in-kps-bajaur-as-districts-vaccination-drive-comes-under-attack-again"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e3b4e72edb02dc36fb2f45688a28962c56e372dde1cc70d4e58e61850d116801"
+      ],
+      "observations": [
+        {
+          "input_id": "5bb4ea7193491760e59435a7346b32734e870de68e6b7303e46788c8e873ee5a",
+          "version": "e3b4e72edb02dc36fb2f45688a28962c56e372dde1cc70d4e58e61850d116801",
+          "title": "2 polio workers shot dead in KP’s Bajaur as district’s vaccination drive comes under attack again",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "5bb4ea7193491760e59435a7346b32734e870de68e6b7303e46788c8e873ee5a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-15T12:53:45.591000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:6ebe8b3c216faf17c6ef4388",
+      "title": "Ukrainian Troops Use Ayudag-6 Hexacopter to Evacuate Wounded Soldier From Battlefield for Third Time",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/14/54428_ukrainian_troops_use_ayudag-6.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5ee23f8abd074c28436e0e58d2ec2f083fc98f0706ca07ffd7d74b6d15b77375"
+      ],
+      "observations": [
+        {
+          "input_id": "9107d43c301b4caab03c62440dcc51f253839bb13fb713bfcd81a1e15876df53",
+          "version": "5ee23f8abd074c28436e0e58d2ec2f083fc98f0706ca07ffd7d74b6d15b77375",
+          "title": "Ukrainian Troops Use Ayudag-6 Hexacopter to Evacuate Wounded Soldier From Battlefield for Third Time",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "9107d43c301b4caab03c62440dcc51f253839bb13fb713bfcd81a1e15876df53"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体链接直开失败，定向检索未得到对应完整文章；不能核实具体新进展。",
+      "retry_at": "2026-12-15T12:53:45.591000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:718332b524ad1fac534227f7",
+      "title": "Nigeria: Opposition Leader Atiku Decries Alleged Attack on Campaign",
+      "urls": [
+        "https://allafrica.com/stories/202612140128.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "daebee75267ce52786c93ce0ea75919d9ed85af6f53cafc4670d3bebab2b7aea"
+      ],
+      "observations": [
+        {
+          "input_id": "18252025f01ea224f29820d92dbdb06c76d591de833113c31754e2991809e6dc",
+          "version": "daebee75267ce52786c93ce0ea75919d9ed85af6f53cafc4670d3bebab2b7aea",
+          "title": "Nigeria: Opposition Leader Atiku Decries Alleged Attack on Campaign",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "18252025f01ea224f29820d92dbdb06c76d591de833113c31754e2991809e6dc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AllAfrica具体链接实际打开失败；检索到DW对应转载和美联社报道但未完成原文打开，可能是已收录Atiku事件，保留待复核。",
+      "retry_at": "2026-12-15T12:53:45.591000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T06:22:12+00:00"
     },
     {
       "lead_id": "lead:3def2404b43061207f5a828c",
@@ -325,10 +559,10 @@
       "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:0fdaa48d6dd090053cdd6e85",
-      "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
+      "lead_id": "lead:edab6fc2cd3ff87a17c73dcf",
+      "title": "Atiku pledges affordable Nigeria at Yar’Adua’s memorial",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/israeli-occupiers-wound-palestinian-child-in-attack-on-family-returning-from-visit/4157736"
+        "https://punchng.com/atiku-pledges-affordable-nigeria-at-yaraduas-memorial/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -336,292 +570,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f153f18e0f7bbe1a8907d22ca614501c24cb298763d11ab23ad51883d57fd4a5"
+        "2a59a366459ab2145097182ceb6061f1e82f5b6895e6ef0d45f417130fed0134"
       ],
       "observations": [
         {
-          "input_id": "74ae2909a1f92588bda31239e9179e75d08371a3bc24021b3cf6eea272f332e8",
-          "version": "f153f18e0f7bbe1a8907d22ca614501c24cb298763d11ab23ad51883d57fd4a5",
-          "title": "Israeli occupiers wound Palestinian child in attack on family returning from visit",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "74ae2909a1f92588bda31239e9179e75d08371a3bc24021b3cf6eea272f332e8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "具体原文直开返回不可访问，未读到正文；须换源确认事件时间、地点与说法归属。",
-      "retry_at": "2026-12-15T04:46:24.020000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
-    {
-      "lead_id": "lead:49b43527b7ef99d6496580d4",
-      "title": "Russians Attack Zaporizhzhia’s Kosmichnyi District Again, Leaving People Injured",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/13/54376_russians_attack_zaporizhzhias.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "37a31bd1c375ede24f6099420d939273b48b1fec042bfa82f90bb80fa5e832f0"
-      ],
-      "observations": [
-        {
-          "input_id": "7cb529e1e1d6557f6e98323e02540ae2697b9f47e7baa120e018f87f6e98e3f1",
-          "version": "37a31bd1c375ede24f6099420d939273b48b1fec042bfa82f90bb80fa5e832f0",
-          "title": "Russians Attack Zaporizhzhia’s Kosmichnyi District Again, Leaving People Injured",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7cb529e1e1d6557f6e98323e02540ae2697b9f47e7baa120e018f87f6e98e3f1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "具体原文直开不可访问；尚不能核对是否为新行动而非12月11日已有公共交通事件后续。",
-      "retry_at": "2026-12-15T04:46:24.020000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
-    {
-      "lead_id": "lead:b7a46eca46e2ca0c723a06a1",
-      "title": "Rivers violence: ADC seeks independent probe, police deny attack",
-      "urls": [
-        "https://punchng.com/rivers-violence-adc-seeks-independent-probe-police-deny-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ef7f079d9e4a4b119fc0975f43ccf94c2b2cc2625e5928012a761a0f6798b7ca"
-      ],
-      "observations": [
-        {
-          "input_id": "bd704a59d3a45e403f3078e660acb33fc1356c3b546ce8de1378395a27471d30",
-          "version": "ef7f079d9e4a4b119fc0975f43ccf94c2b2cc2625e5928012a761a0f6798b7ca",
-          "title": "Rivers violence: ADC seeks independent probe, police deny attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bd704a59d3a45e403f3078e660acb33fc1356c3b546ce8de1378395a27471d30"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Punch具体URL不可访问，尚无法核对是否增加独立调查要求等新事实。",
-      "retry_at": "2026-12-15T04:46:24.020000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
-    {
-      "lead_id": "lead:ba10c257ff9e3c05fd2dbf75",
-      "title": "Wisconsin mosque attack suspect reportedly cited report published by British lawmaker as inspiration",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/wisconsin-mosque-attack-suspect-reportedly-cited-report-published-by-british-lawmaker-as-inspiration/4157711"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0df64bff74571508e8d3ded1186f0136ff3b9b40cceae97778b78b8df2742fab"
-      ],
-      "observations": [
-        {
-          "input_id": "71d0901e04362309ea084afa4fcfb32ce0123f5843da0f7fa8a0c0018ca69fd8",
-          "version": "0df64bff74571508e8d3ded1186f0136ff3b9b40cceae97778b78b8df2742fab",
-          "title": "Wisconsin mosque attack suspect reportedly cited report published by British lawmaker as inspiration",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "71d0901e04362309ea084afa4fcfb32ce0123f5843da0f7fa8a0c0018ca69fd8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际读到安纳多卢12月14日报道，所述动机来自转引卫报及未独立认证文件；尚未核读卫报具体原文或警方对动机的调查结论，不传播行凶者材料，保留既有事件。",
-      "retry_at": "2026-12-15T04:46:24.020000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
-    {
-      "lead_id": "lead:f84626c45d47e7867c6a7902",
-      "title": "Russians Attack Dnipropetrovsk Region With Nearly 50 Drones",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/13/54366_russians_attack_dnipropetrovsk.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "df30040d727970b5214be4b1a818359ec6383f14bd7e645b9936af9b770fd930"
-      ],
-      "observations": [
-        {
-          "input_id": "73fa0dcea5f6050f37e230f027bf2666c35a6cb43851e8abe40150fc28041786",
-          "version": "df30040d727970b5214be4b1a818359ec6383f14bd7e645b9936af9b770fd930",
-          "title": "Russians Attack Dnipropetrovsk Region With Nearly 50 Drones",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "73fa0dcea5f6050f37e230f027bf2666c35a6cb43851e8abe40150fc28041786"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际核读LB.ua 12月13日报道及地方军事行政主管归属，当前政策未登记LB.ua域名；须换已登记来源，且军事说法未经独立核实。",
-      "retry_at": "2026-12-15T04:46:24.020000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
-    {
-      "lead_id": "lead:24df288de1f7539258d96580",
-      "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
-      "urls": [
-        "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054"
-      ],
-      "observations": [
-        {
-          "input_id": "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1",
-          "version": "ca88b8018d1d90c030d07d432f55ded0e4df2bfc6aa5a72cd5ffae01feeab054",
-          "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "766b39ee8f8564b3472fb8f0feb7b95183831711b02822014b8349c886bd4bf1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "PBS具体原文不可访问；无法判断是否有原事件未覆盖的实质性进展。",
-      "retry_at": "2026-12-15T04:47:43.789000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:021ad2f9e0b36e93f5f9ec8d",
-      "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
-      "urls": [
-        "https://www.dawn.com/news/2050111/iraq-bans-smash-hit-grand-theft-auto-vi-over-harmful-content"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "622c277e81f01033237e28a212194a09f0c33a03b990692003fea6c79716057f"
-      ],
-      "observations": [
-        {
-          "input_id": "18aa41bbe7a80d279d114c9a760d71867d0a7e4253026be9e493c9d97bd4092b",
-          "version": "622c277e81f01033237e28a212194a09f0c33a03b990692003fea6c79716057f",
-          "title": "Iraq bans smash hit Grand Theft Auto VI over 'harmful' content",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "18aa41bbe7a80d279d114c9a760d71867d0a7e4253026be9e493c9d97bd4092b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "已读The National和EPIC对12月9日监管禁售声明报道；原Dawn未取得正文，替代媒体未在已读登记列表。",
-      "retry_at": "2026-12-12T12:56:52.095000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:028f8399fd686195a1ffa0af",
-      "title": "Wellington city councillors vote against proposed change to rates system",
-      "urls": [
-        "https://www.rnz.co.nz/news/business/3143174/wellington-city-councillors-vote-against-proposed-change-to-rates-system"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c25d89655b429523fe7390b6b3b3ee08c6abce185e585bc5519f1420676bfb51"
-      ],
-      "observations": [
-        {
-          "input_id": "dee53f1c05a139897372243607fcd03cdfc795cd98cf5097e92ccf1fd69cf82c",
-          "version": "c25d89655b429523fe7390b6b3b3ee08c6abce185e585bc5519f1420676bfb51",
-          "title": "Wellington city councillors vote against proposed change to rates system",
+          "input_id": "15df67e8f9e5378572480d4baefc46ad55dc0999a6250066084dcd7601027a8f",
+          "version": "2a59a366459ab2145097182ceb6061f1e82f5b6895e6ef0d45f417130fed0134",
+          "title": "Atiku pledges affordable Nigeria at Yar’Adua’s memorial",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "dee53f1c05a139897372243607fcd03cdfc795cd98cf5097e92ccf1fd69cf82c"
+        "15df67e8f9e5378572480d4baefc46ad55dc0999a6250066084dcd7601027a8f"
       ],
       "channels": [
         "discovery"
@@ -633,14 +594,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-09T00:01:59+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
-      "lead_id": "lead:03a408fcde0874c92c9588c5",
-      "title": "FAO Director-General warns Ghana against losing farmlands to expanding settlements, urges better planning",
+      "lead_id": "lead:edcf65f3a05e0b9d7715dae3",
+      "title": "Uganda: Cabinet Approves Uganda's Accession to UN High Seas Treaty",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-risks-losing-farmlands-to-buildings-fao-chief-warns.html"
+        "https://allafrica.com/stories/202612080330.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -648,19 +609,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "be972d6eaf01e5d3e7108de261ebe4a05fa03483729c490d459e2e4d1f9a5594"
+        "ecc88aa2dad75b20a49a2c92ce73b92a184bbadbabc1eb4eaa10cbef4923913a"
       ],
       "observations": [
         {
-          "input_id": "a2d162d85d72c4229fd4d56fa8057dc6f42c5ba652d8ff9a279a6ce76a508925",
-          "version": "be972d6eaf01e5d3e7108de261ebe4a05fa03483729c490d459e2e4d1f9a5594",
-          "title": "FAO Director-General warns Ghana against losing farmlands to expanding settlements, urges better planning",
+          "input_id": "9ebf356ef596b0cbc352a4da4b381013f7367b4938e6d21a5ea98fb469607099",
+          "version": "ecc88aa2dad75b20a49a2c92ce73b92a184bbadbabc1eb4eaa10cbef4923913a",
+          "title": "Uganda: Cabinet Approves Uganda's Accession to UN High Seas Treaty",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a2d162d85d72c4229fd4d56fa8057dc6f42c5ba652d8ff9a279a6ce76a508925"
+        "9ebf356ef596b0cbc352a4da4b381013f7367b4938e6d21a5ea98fb469607099"
       ],
       "channels": [
         "discovery"
@@ -672,14 +633,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
-      "lead_id": "lead:03de063867e3e929b6d79bc8",
-      "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+      "lead_id": "lead:eec7ae1f9140f4bbf9ab84ca",
+      "title": "UCL: Man United survive Leipzig onslaught to earn precious 1-1 draw",
       "urls": [
-        "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf"
+        "https://punchng.com/ucl-man-united-survive-leipzig-onslaught-to-earn-precious-1-1-draw/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -687,19 +648,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "12165ca8a6a5690e38e97ed97fafea4300a35839c855a790beed98afec5d508c"
+        "2e88382e3a95422ce8316e1ab7c51c85ff7cbf2d3e1ee896cce7745fb4e0a237"
       ],
       "observations": [
         {
-          "input_id": "41d6c5da94c3ae9d058da75828c460d0e72eddfc8a95a1f9fa18f88abc610d8b",
-          "version": "12165ca8a6a5690e38e97ed97fafea4300a35839c855a790beed98afec5d508c",
-          "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+          "input_id": "8efc66471a618ed42c87030775f1d6765beda1548c6370f9128e070ca5fb7122",
+          "version": "2e88382e3a95422ce8316e1ab7c51c85ff7cbf2d3e1ee896cce7745fb4e0a237",
+          "title": "UCL: Man United survive Leipzig onslaught to earn precious 1-1 draw",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "41d6c5da94c3ae9d058da75828c460d0e72eddfc8a95a1f9fa18f88abc610d8b"
+        "8efc66471a618ed42c87030775f1d6765beda1548c6370f9128e070ca5fb7122"
       ],
       "channels": [
         "discovery"
@@ -711,14 +672,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-08T23:29:44+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
-      "lead_id": "lead:04dba765c85b22e6d97d0732",
-      "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
+      "lead_id": "lead:ef55933ad3307b50a8732fce",
+      "title": "PIANGO pushes for skills, accountability and climate action in talks with Pacific Australia Skills",
       "urls": [
-        "https://allafrica.com/stories/202612090322.html"
+        "https://pina.com.fj/2025/09/30/piango-pushes-for-skills-accountability-and-climate-action-in-talks-with-pacific-australia-skills/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -726,58 +687,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2"
+        "2434d2027c5b75516f0a2ecf773278aa014ea82a14e166ebc5607cd3e40a9e97"
       ],
       "observations": [
         {
-          "input_id": "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4",
-          "version": "3c3561610164610f1e238ddb10463567914a9e93d0b107f683b755e152a956f2",
-          "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "20c37f040622f151ef5d366196714ce7fcee92cab76f4fb519c65285c98a70a4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "AllAfrica具体文章返回不可访问，已比对IGAD声明原档，不能确认转载是否有增量。",
-      "retry_at": "2026-12-14T12:51:56.427000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:04f3d51c4cae0eb278434095",
-      "title": "6 din 10 români au avut luni în care le-a fost greu să-şi plătească facturile",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/6-din-10-romani-au-avut-luni-in-care-le-a-fost-greu-sa-si-plateasca-facturile-id238830.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "368d8c563d0481d85b1ecca71a85afdce586b3cdda14bc5947d5ee630dd20edf"
-      ],
-      "observations": [
-        {
-          "input_id": "df9b5caf31abb3e4be59bd990d106b98eec4c243af11d13e1465f4eec2a736f3",
-          "version": "368d8c563d0481d85b1ecca71a85afdce586b3cdda14bc5947d5ee630dd20edf",
-          "title": "6 din 10 români au avut luni în care le-a fost greu să-şi plătească facturile",
+          "input_id": "009bc86e37a42df798d77e577c69eda354bc5f53e8b50b6f31a29305949e59a0",
+          "version": "2434d2027c5b75516f0a2ecf773278aa014ea82a14e166ebc5607cd3e40a9e97",
+          "title": "PIANGO pushes for skills, accountability and climate action in talks with Pacific Australia Skills",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "df9b5caf31abb3e4be59bd990d106b98eec4c243af11d13e1465f4eec2a736f3"
+        "009bc86e37a42df798d77e577c69eda354bc5f53e8b50b6f31a29305949e59a0"
       ],
       "channels": [
         "discovery"
@@ -789,35 +711,113 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
+    },
+    {
+      "lead_id": "lead:efe9a72a65927438fd70893a",
+      "title": "French PM forces social security bill through parliament",
+      "urls": [
+        "https://www.france24.com/en/video/20261208-french-pm-forces-social-security-bill-through-parliament"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5733931dc3da35eca34d377edc3223139074f0c109d144be6a85c07b8b34b0e8"
+      ],
+      "observations": [
+        {
+          "input_id": "2e74786d6599e94f29fc67f01a28b77c67b36a96eedb85d43f787163fad1e3ac",
+          "version": "5733931dc3da35eca34d377edc3223139074f0c109d144be6a85c07b8b34b0e8",
+          "title": "French PM forces social security bill through parliament",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2e74786d6599e94f29fc67f01a28b77c67b36a96eedb85d43f787163fad1e3ac"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
+    },
+    {
+      "lead_id": "lead:eff38df69a2dfdd05492d0f6",
+      "title": "Global debt hits record US$372 trillion as AI, sovereigns compete for cash",
+      "urls": [
+        "https://www.channelnewsasia.com/world/global-debt-hits-record-ai-soverigns-china-us-6641721"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a4993e4dd9da4c1b0fe79836c138622ef837efeabcc5827ec1f26eeccb5b39e3"
+      ],
+      "observations": [
+        {
+          "input_id": "3f53ba103be20a3a1cc5b540233ec4ff1cd7abe4a0ddf0cbd4f3170ae1f3175d",
+          "version": "a4993e4dd9da4c1b0fe79836c138622ef837efeabcc5827ec1f26eeccb5b39e3",
+          "title": "Global debt hits record US$372 trillion as AI, sovereigns compete for cash",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "3f53ba103be20a3a1cc5b540233ec4ff1cd7abe4a0ddf0cbd4f3170ae1f3175d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
     }
   ],
-  "remaining_actionable": 11101,
+  "remaining_actionable": 11112,
   "priority_item_ids": [
+    "lead:741acf4fd3252a733c188d63",
     "lead:8b2edf2969ca4ce088a1cf1c",
     "lead:90b643dad0a6b682d81a2404",
     "lead:92488e42265c479f8732f982",
     "lead:a2b9876a820a4f8be6883f96",
+    "lead:cc698e834769af0fb50befd2",
+    "lead:206b1d10c07e63de954b98e4",
+    "lead:66db28faf873b82cf26798d5",
+    "lead:6ebe8b3c216faf17c6ef4388",
+    "lead:718332b524ad1fac534227f7",
     "lead:3def2404b43061207f5a828c",
     "lead:6616da26799338406b9b4d52",
     "lead:dbf4be1608bd66ca8f471cd9",
-    "lead:ed443b2ef26b6fe5522b16b7",
-    "lead:0fdaa48d6dd090053cdd6e85",
-    "lead:49b43527b7ef99d6496580d4",
-    "lead:b7a46eca46e2ca0c723a06a1",
-    "lead:ba10c257ff9e3c05fd2dbf75",
-    "lead:f84626c45d47e7867c6a7902",
-    "lead:24df288de1f7539258d96580"
+    "lead:ed443b2ef26b6fe5522b16b7"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:021ad2f9e0b36e93f5f9ec8d",
-    "lead:028f8399fd686195a1ffa0af",
-    "lead:03a408fcde0874c92c9588c5",
-    "lead:03de063867e3e929b6d79bc8",
-    "lead:04dba765c85b22e6d97d0732",
-    "lead:04f3d51c4cae0eb278434095"
+    "lead:edab6fc2cd3ff87a17c73dcf",
+    "lead:edcf65f3a05e0b9d7715dae3",
+    "lead:eec7ae1f9140f4bbf9ab84ca",
+    "lead:ef55933ad3307b50a8732fce",
+    "lead:efe9a72a65927438fd70893a",
+    "lead:eff38df69a2dfdd05492d0f6"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124815

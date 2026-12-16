@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T08:51:40+00:00",
+  "generated_at": "2026-12-16T08:56:28+00:00",
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 51,
-      "pending": 11757,
-      "processed": 537,
-      "recheck_due": 75,
-      "retry_due": 157,
-      "update_candidate": 26
+      "held": 54,
+      "pending": 11755,
+      "processed": 549,
+      "recheck_due": 73,
+      "retry_due": 147,
+      "update_candidate": 25
     },
-    "generated_at": "2026-12-16T08:51:40+00:00",
+    "generated_at": "2026-12-16T08:56:28+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 211,
-      "due": 203,
-      "closed": 196
+      "open": 204,
+      "due": 200,
+      "closed": 203
     },
     "due_items": [
       {
@@ -294,17 +294,35 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 191
+    "remaining_due": 188
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261216-1650-a-085117899.json",
-    "reviewed_at": "2026-12-16T08:51:17.899Z",
+    "audit_file": "data/editorial-runs/20261216-1650-b-085553425.json",
+    "reviewed_at": "2026-12-16T08:55:53.425Z",
     "stored_event_ids": [
-      "20261215-ghana-foreign-military-bases-policy"
+      "20261209-us-ai-cybersecurity-recruitment",
+      "20261213-israel-state-inquiry-announcement",
+      "20261214-ethiopia-eurobond-exchange-vote",
+      "20261214-france-g20-russia-sanctions-ceasefire",
+      "20261216-fiji-climate-relocation-community-risk",
+      "20261216-png-statistical-system-un-review"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 6
+    "held": [
+      {
+        "lead_id": "lead:25571f49a8e2a80af6ba70d0",
+        "reason": "CBC正文访问失败；CBS转载美联社报道可核对既有病例，但无法确认CBC所述最新健康状况，不据摘要更新。"
+      },
+      {
+        "lead_id": "lead:6c5aad0ef6f045f2261796d2",
+        "reason": "Samoa Observer付费/访问限制，替代检索仅找到澳洲纪念活动旧公告，无法核对该报道是否有萨摩亚政府新行动。"
+      },
+      {
+        "lead_id": "lead:a599a1e587000501108894ff",
+        "reason": "视频页面仅提供简短说明，未取得完整转录，无法核对平台声明与具体责任，不发布。"
+      }
+    ],
+    "rejected_count": 9
   },
   "daily_coverage": {
     "date": "2026-12-16",
@@ -315,7 +333,7 @@
         "recent_new_events": 13,
         "older_backfills": 1,
         "earlier_event_dates": 13,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -323,22 +341,22 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 12,
-        "recent_new_events": 8,
+        "new_publications": 13,
+        "recent_new_events": 9,
         "older_backfills": 4,
-        "earlier_event_dates": 12,
+        "earlier_event_dates": 13,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "美洲": {
-        "new_publications": 11,
+        "new_publications": 12,
         "recent_new_events": 9,
-        "older_backfills": 2,
-        "earlier_event_dates": 11,
+        "older_backfills": 3,
+        "earlier_event_dates": 12,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -347,20 +365,20 @@
         "target_gap": 1
       },
       "非洲": {
-        "new_publications": 9,
-        "recent_new_events": 6,
+        "new_publications": 10,
+        "recent_new_events": 7,
         "older_backfills": 3,
-        "earlier_event_dates": 9,
+        "earlier_event_dates": 10,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "大洋洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 9,
+        "recent_new_events": 9,
         "older_backfills": 0,
         "earlier_event_dates": 6,
         "updated_events": 1,
@@ -368,7 +386,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 1
       }
     },
     "unknown_first_publication_count": 113,
@@ -381,6 +399,7 @@
     "俄乌战区": {
       "event_ids": [
         "20261208-us-russia-prisoner-exchange-talks",
+        "20261214-france-g20-russia-sanctions-ceasefire",
         "20261214-uk-unsc-ukraine-ceasefire-winter-support",
         "20261214-ukraine-state-support-transport-routes",
         "20261215-italy-ukraine-aid-decree-meloni",
@@ -388,20 +407,21 @@
         "20261215-ukraine-imf-board-review-dec22",
         "20261215-zelensky-conditional-step-aside"
       ],
-      "distinct_events": 7,
+      "distinct_events": 8,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [
         "20261210-us-house-iran-war-resolution",
+        "20261213-israel-state-inquiry-announcement",
         "20261214-iran-blockade-breaking-order",
         "20261214-qatar-al-kharsaah-lng-incident",
         "20261215-iran-us-islamabad-deal-hormuz-conditional",
         "20261215-iraq-basra-pure-point-tanker-incident",
         "20261215-iraq-militia-disband-order"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

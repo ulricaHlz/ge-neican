@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T04:56:02+00:00",
+  "generated_at": "2026-12-16T04:56:52+00:00",
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 48,
-      "pending": 11771,
-      "processed": 525,
+      "held": 54,
+      "pending": 11763,
+      "processed": 528,
       "recheck_due": 77,
-      "retry_due": 158,
+      "retry_due": 157,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-16T04:56:02+00:00",
+    "generated_at": "2026-12-16T04:56:52+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 208,
-      "due": 208,
-      "closed": 186
+      "open": 213,
+      "due": 205,
+      "closed": 187
     },
     "due_items": [
       {
@@ -294,27 +294,62 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 196
+    "remaining_due": 193
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261216-1250-rotation-a-045533781.json",
-    "reviewed_at": "2026-12-16T04:55:33.781Z",
+    "audit_file": "data/editorial-runs/20261216-1250-current-b-045626358.json",
+    "reviewed_at": "2026-12-16T04:56:26.358Z",
     "stored_event_ids": [
-      "20261209-france-growth-forecast-budget-savings"
+      "20261215-g20-doral-declaration",
+      "20261215-nvidia-china-export-compliant-chip-delivery-pause",
+      "20261215-pakistan-pasni-security-statement"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 5
+    "held": [
+      {
+        "lead_id": "lead:9583e71e114f10461c6ed734",
+        "reason": "半岛电视台具体新闻链接不可访问，未取得议员表态正文。"
+      },
+      {
+        "lead_id": "lead:15f0c9a3eed9b9243735dafb",
+        "reason": "France24直播链接不可访问；已查路透G20综述及半岛电视台峰会报道，未取得该具体袭击的独立正文。"
+      },
+      {
+        "lead_id": "lead:3c8f4ba6b5adac074ada12ae",
+        "reason": "CNA具体原文不可访问；已公开同一司法部上诉事件，尚无法确认该报道有无新事实。"
+      },
+      {
+        "lead_id": "lead:5bebf2639a68c205f16e7f4d",
+        "reason": "ABC具体原文不可访问，已有12月14日上诉事件，但未核读此篇新增主张。"
+      },
+      {
+        "lead_id": "lead:25d8b06ca37e9c4cc44579b2",
+        "reason": "半岛电视台视频页仅取得简短简介，未核读庭审具体报道，不能仅凭简介更新法律程序。"
+      },
+      {
+        "lead_id": "lead:caa7b5b2774a0442e3f410ae",
+        "reason": "阿纳多卢具体新闻URL访问失败，未取得正文。"
+      },
+      {
+        "lead_id": "lead:78dc94d4e1fca16f54d160d4",
+        "reason": "The Daily Star具体URL不可访问，未取得正文判断重要性。"
+      },
+      {
+        "lead_id": "lead:a05b1ab55ad886ce267db47d",
+        "reason": "RNZ具体URL不可访问，检索亦受robots限制，未取得正文。"
+      }
+    ],
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-16",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 12,
-        "recent_new_events": 11,
+        "new_publications": 13,
+        "recent_new_events": 12,
         "older_backfills": 1,
-        "earlier_event_dates": 12,
+        "earlier_event_dates": 13,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -335,16 +370,16 @@
         "target_gap": 4
       },
       "美洲": {
-        "new_publications": 8,
-        "recent_new_events": 6,
+        "new_publications": 10,
+        "recent_new_events": 8,
         "older_backfills": 2,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 10,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 2
       },
       "非洲": {
         "new_publications": 8,

@@ -1,15 +1,171 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:50:30+00:00",
+  "generated_at": "2026-12-16T12:52:17+00:00",
   "counts": {
-    "held": 67,
+    "held": 51,
     "pending": 12206,
-    "processed": 554,
-    "recheck_due": 75,
-    "retry_due": 142,
+    "processed": 548,
+    "recheck_due": 82,
+    "retry_due": 157,
     "update_candidate": 25
   },
   "items": [
+    {
+      "lead_id": "lead:2e6c7850b3564560170ccdaf",
+      "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+      "urls": [
+        "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fb8acb19ff080dfcebac4ab861fc505347d030315d863318ce13907c6f6258de"
+      ],
+      "observations": [
+        {
+          "input_id": "5d05fe6443f953e345fb8c79061f0da4e45650a694ea68ee89200591db4d611f",
+          "version": "fb8acb19ff080dfcebac4ab861fc505347d030315d863318ce13907c6f6258de",
+          "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5d05fe6443f953e345fb8c79061f0da4e45650a694ea68ee89200591db4d611f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:44+00:00",
+      "first_seen_at": "2026-12-15T11:29:44+00:00"
+    },
+    {
+      "lead_id": "lead:0c42f6f18626332ccaafe094",
+      "title": "Photo Koretskyi: Overnight Russian Attack Causes Damage in 10 Regions, 11 Injured",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/15/54600_koretskyi_overnight_russian.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2a679faf67efe51449c2a9210dff11f2ad0ee95e65a6ddb7304847c626600e4a"
+      ],
+      "observations": [
+        {
+          "input_id": "c8a32881406d67a126f2642ff48e6082b32ba5a34a4dc4a804dcc21d9e2e663a",
+          "version": "2a679faf67efe51449c2a9210dff11f2ad0ee95e65a6ddb7304847c626600e4a",
+          "title": "Photo Koretskyi: Overnight Russian Attack Causes Damage in 10 Regions, 11 Injured",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c8a32881406d67a126f2642ff48e6082b32ba5a34a4dc4a804dcc21d9e2e663a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua直接打开失败；检索取得Ukrinform与Interfax乌总理通报，均未在当前登记媒体列表，未取得合规原始公告；不得把同一声明算独立证实。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:261d4961799e7d5d0a959ad9",
+      "title": "Wike disputes Atiku attack claim, questions alleged deaths",
+      "urls": [
+        "https://punchng.com/wike-disputes-atiku-attack-claim-questions-alleged-deaths/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "68b2e17eed2a2638d2a3dc8e71ae4920b4380465acfc7c8b69b2594ef294c906"
+      ],
+      "observations": [
+        {
+          "input_id": "bb184577a8aac6791b74410a4cdcd6bbd6cd7907439ad44d1e7ab4a80955184e",
+          "version": "68b2e17eed2a2638d2a3dc8e71ae4920b4380465acfc7c8b69b2594ef294c906",
+          "title": "Wike disputes Atiku attack claim, questions alleged deaths",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bb184577a8aac6791b74410a4cdcd6bbd6cd7907439ad44d1e7ab4a80955184e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Punch直接打开失败；检索返回具名记者报道和部长否认的部分正文，但未打开完整原文，Punch未登记；尚需核对完整回应与原事件。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:28303e1bcc50d905917c0cdf",
+      "title": "EU sanctions bar Russia's flag and anthem at sports events",
+      "urls": [
+        "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fa6b709ec11c07fd6f92b9bca0bf86ff939f6951b5933a83931b11525f70d4f0"
+      ],
+      "observations": [
+        {
+          "input_id": "e61f8bbcfe84340888a16124a6de4930415ff3b9a93aa6b5f8b48310cbdd785e",
+          "version": "fa6b709ec11c07fd6f92b9bca0bf86ff939f6951b5933a83931b11525f70d4f0",
+          "title": "EU sanctions bar Russia's flag and anthem at sports events",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e61f8bbcfe84340888a16124a6de4930415ff3b9a93aa6b5f8b48310cbdd785e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
     {
       "lead_id": "lead:28ac2539e7bf6c5a1205cac5",
       "title": "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe",
@@ -50,10 +206,10 @@
       "first_seen_at": "2026-12-15T11:29:42+00:00"
     },
     {
-      "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
-      "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+      "lead_id": "lead:41ff87ecb9e63583ddff979a",
+      "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
       "urls": [
-        "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+        "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,38 +217,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b"
+        "4287c00dd58ec94988b30294f80c4378053592c6bfa0c0620d5c49e96e0c104d"
       ],
       "observations": [
         {
-          "input_id": "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45",
-          "version": "684b7b84fcc72da8cc894807372790c767be52b773d25e161044cb725a96820b",
-          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+          "input_id": "6063b78aa0f3394957c3b897f6b74a0cff9bd920988a2a52915c7dd56098910f",
+          "version": "4287c00dd58ec94988b30294f80c4378053592c6bfa0c0620d5c49e96e0c104d",
+          "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45"
+        "6063b78aa0f3394957c3b897f6b74a0cff9bd920988a2a52915c7dd56098910f"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "France24具体原文不可访问，尚不能判断是否有调查新进展。",
-      "retry_at": "2026-12-15T06:49:37+08:00",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T11:29:42+00:00"
     },
     {
-      "lead_id": "lead:97c5a69b54066a5b1b89eff1",
-      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+      "lead_id": "lead:8c721cd3877d20bfd6f8ffc7",
+      "title": "Madani alleges gun attack on car in Netrokona, police say no evidence found",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
+        "https://www.thedailystar.net/news/news/madani-alleges-gun-attack-car-netrokona-police-say-no-evidence-found-4361586"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -100,38 +256,116 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9"
+        "a5ed93e8bc597bb59e4ff019998c5380562dea75ee826bcf1bac5aaae9f131e7"
       ],
       "observations": [
         {
-          "input_id": "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec",
-          "version": "306ebf48e96082cdfd3f6e08373aaf32776fd8c46e4e8d99378cc2ee141d60b9",
-          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "input_id": "e38033f6df4f48363090763f1631331a5c297c3125d5b68de8d090b5246ab73d",
+          "version": "a5ed93e8bc597bb59e4ff019998c5380562dea75ee826bcf1bac5aaae9f131e7",
+          "title": "Madani alleges gun attack on car in Netrokona, police say no evidence found",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e38033f6df4f48363090763f1631331a5c297c3125d5b68de8d090b5246ab73d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:9d9324f232ebdda90bef4151",
+      "title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
+      "urls": [
+        "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ce2aa047ac98692ce81dc38968abc4ed9e7d16592d3e36ffcac353f5d2566993"
+      ],
+      "observations": [
+        {
+          "input_id": "6276557df95e17237aba3e874d7357e449487441cdd68db3722e923b96e39682",
+          "version": "ce2aa047ac98692ce81dc38968abc4ed9e7d16592d3e36ffcac353f5d2566993",
+          "title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6276557df95e17237aba3e874d7357e449487441cdd68db3722e923b96e39682"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24原链接打开失败；替代路透社报道同一12月11日制裁，已关联原事件，但不能确认France24有无新进展，故不销账。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:d7a894b8324a06116d72bf6d",
+      "title": "Woolworths cyber attack: No end in sight for supermarket giant",
+      "urls": [
+        "https://www.rnz.co.nz/news/business/3223511/woolworths-cyber-attack-no-end-in-sight-for-supermarket-giant"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d625ec34b68e44fa1c1068fb29d6b45d4f7c3f1f4d9b1da22257093419342960"
+      ],
+      "observations": [
+        {
+          "input_id": "5aa43df2cd2b4961ae8858307faef714cdf77e65ceb1dd01b9e4d2c4f1002bff",
+          "version": "d625ec34b68e44fa1c1068fb29d6b45d4f7c3f1f4d9b1da22257093419342960",
+          "title": "Woolworths cyber attack: No end in sight for supermarket giant",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "e3e6e473770d87dff0b7275e088279457c44d05fa8ab18ffcbf7acb3aa8ebfec"
+        "5aa43df2cd2b4961ae8858307faef714cdf77e65ceb1dd01b9e4d2c4f1002bff"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-15T06:49:37+08:00",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T04:58:07+00:00"
     },
     {
-      "lead_id": "lead:b17693a2ff192bf53f281d3e",
-      "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+      "lead_id": "lead:c73d8cc7b510cc9f143f2ba8",
+      "title": "Five arrested over attack on police team in Barguna",
       "urls": [
-        "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+        "https://www.thedailystar.net/news/crime-justice/news/five-arrested-over-attack-police-team-barguna-4361336"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -139,38 +373,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b"
+        "a3d3fed2ebde63a8bb1302db21e78edbb4d82defba9d3168984650871d492b45"
       ],
       "observations": [
         {
-          "input_id": "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f",
-          "version": "37adb68e0d4ef918e8bb1899678cce6bfd09d9dedac479d6463822b818814b5b",
-          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "input_id": "5b36616b9cae2735ef3a109dd77d414c06aff53e7cf01dd46ce07568eaef267c",
+          "version": "a3d3fed2ebde63a8bb1302db21e78edbb4d82defba9d3168984650871d492b45",
+          "title": "Five arrested over attack on police team in Barguna",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "a355577b8c6be0a304255a091506d248ac2fb9c660e8fe43e4073711c78e1c9f"
+        "5b36616b9cae2735ef3a109dd77d414c06aff53e7cf01dd46ce07568eaef267c"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "France24具体网页仍不可访问，路透社原事件已收录；未核读本候选新细节，不以父事件替代核验。",
-      "retry_at": "2026-12-15T00:56:40.746000+00:00",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-15T04:58:07+00:00",
+      "first_seen_at": "2026-12-15T04:58:07+00:00"
     },
     {
-      "lead_id": "lead:b80d986e4f72ccde9beb9875",
-      "title": "Medical Forces Command to Standardise Requirements for Unmanned Evacuation",
+      "lead_id": "lead:e4b339acb5a00c452831cf80",
+      "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
       "urls": [
-        "https://en.lb.ua/news/2026/12/11/53989_medical_forces_command.html"
+        "https://www.pbs.org/newshour/show/milwaukee-attack-highlights-dangers-of-anti-muslim-rhetoric-and-extremism"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -178,38 +412,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "14ff2598c2f2799060a61328f980c5661278128c86640dd6cb7030202aa615eb"
+        "4ac4cc4aba8edaaca32109ec74772fd6bf643a505282461d6f993ee88ae7a25e"
       ],
       "observations": [
         {
-          "input_id": "c81794bbe1a33a28a30b3187cb525163f9edf1ca4d5efda9a677cd17a86a63af",
-          "version": "14ff2598c2f2799060a61328f980c5661278128c86640dd6cb7030202aa615eb",
-          "title": "Medical Forces Command to Standardise Requirements for Unmanned Evacuation",
+          "input_id": "5974dcfe055d2da33bd4f30780fae62c71154fc10364e441974941739416552b",
+          "version": "4ac4cc4aba8edaaca32109ec74772fd6bf643a505282461d6f993ee88ae7a25e",
+          "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "c81794bbe1a33a28a30b3187cb525163f9edf1ca4d5efda9a677cd17a86a63af"
+        "5974dcfe055d2da33bd4f30780fae62c71154fc10364e441974941739416552b"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "LB.ua正文已可读，乌军医疗部队拟统一无人撤运规范及统计；LB.ua与两家替代地区媒体域名未在现行可靠媒体登记，需核实登记或取得已登记来源。",
-      "retry_at": "2026-12-15T00:56:40.746000+00:00",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:e8b555de247153272cb2b4ee",
-      "title": "Shtefan: Brigadier General Serhii Sirchenko and Two Other Servicemen Killed in Kyiv Terror Attack (Updated)",
+      "lead_id": "lead:f8a60a5eefdb724af2460d31",
+      "title": "Woolworths customer 'still waiting for refund' amid ongoing cyber attack",
       "urls": [
-        "https://en.lb.ua/news/2026/12/11/54005_shtefan_brigadier_general_serhii.html"
+        "https://www.rnz.co.nz/news/personal-finance/3222685/woolworths-customer-still-waiting-for-refund-amid-ongoing-cyber-attack"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -217,38 +451,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0d13603b75e0ad164e7980460c84298dbdbd078c5bec71984a95bf9df4fde827"
+        "b85764f495db46dc3212700e3cdfb72d5e1c387318258e3a83734421550e3b3a"
       ],
       "observations": [
         {
-          "input_id": "0c8ba71135b909f05dcb69da8defbd227b36c8b27dac9d2fd1380590011c2bbf",
-          "version": "0d13603b75e0ad164e7980460c84298dbdbd078c5bec71984a95bf9df4fde827",
-          "title": "Shtefan: Brigadier General Serhii Sirchenko and Two Other Servicemen Killed in Kyiv Terror Attack (Updated)",
+          "input_id": "b04ccc56c7fd5e832131bd74cc4a4c350daec4f97896faad6e547da7c462f1de",
+          "version": "b85764f495db46dc3212700e3cdfb72d5e1c387318258e3a83734421550e3b3a",
+          "title": "Woolworths customer 'still waiting for refund' amid ongoing cyber attack",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "0c8ba71135b909f05dcb69da8defbd227b36c8b27dac9d2fd1380590011c2bbf"
+        "b04ccc56c7fd5e832131bd74cc4a4c350daec4f97896faad6e547da7c462f1de"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "已读LB.ua更新，原基辅案件已收录；本篇另列其他遇害者身份，来自个人社交媒体及转引，未独立核准且该域名未登记，不将身份细节当确认。",
-      "retry_at": "2026-12-15T00:56:40.746000+00:00",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:fc496147cc3f919c258f2881",
-      "title": "Hundreds protest in Baidoa over alleged Turkish airstrikes in Southwest state",
+      "lead_id": "lead:23a74da17020ca6580dd6ac8",
+      "title": "Meta investigates after global outage takes down Facebook and Instagram",
       "urls": [
-        "https://www.hiiraan.com/news4/2026/Dec/206978/hundreds_protest_in_baidoa_over_alleged_turkish_airstrikes_in_southwest_state.aspx"
+        "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -256,38 +490,79 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e7db492fb005bc650d3b99e1f47d82e18c0a38296bf7508a23ca876e1c3bc7df"
+        "44bc7786cfe4c3e2f6507d942cba01529893a10bc8f38a06acbeed0452b630fa"
       ],
       "observations": [
         {
-          "input_id": "da996bbe4c86035ef6f08898299d4200a768ded9a0eb4880035797585daa8f38",
-          "version": "e7db492fb005bc650d3b99e1f47d82e18c0a38296bf7508a23ca876e1c3bc7df",
-          "title": "Hundreds protest in Baidoa over alleged Turkish airstrikes in Southwest state",
+          "input_id": "ff3c5750469467b6f391bf0a0692e31982d0afa98059ec19c109604de7835cdc",
+          "version": "44bc7786cfe4c3e2f6507d942cba01529893a10bc8f38a06acbeed0452b630fa",
+          "title": "Meta investigates after global outage takes down Facebook and Instagram",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ff3c5750469467b6f391bf0a0692e31982d0afa98059ec19c109604de7835cdc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [
+        "meta-global-platform-outage-20261214"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:bfd49dcd10981474027f4452",
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "17e6661f7ac076b1bfe7c0f8925bd33720d5dbd10e37960bd924c329e5a1cfc2"
+      ],
+      "observations": [
+        {
+          "input_id": "bfdefa97f6ce080b397bbcc7d2be23183daa181af78b05c08e26175c209ff231",
+          "version": "17e6661f7ac076b1bfe7c0f8925bd33720d5dbd10e37960bd924c329e5a1cfc2",
+          "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "da996bbe4c86035ef6f08898299d4200a768ded9a0eb4880035797585daa8f38"
+        "bfdefa97f6ce080b397bbcc7d2be23183daa181af78b05c08e26175c209ff231"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "Hiiraan不可访问，Garowe Online替代报道可读，称发生抗议并载土耳其否认；Garowe域名未登记，需核对来源资格及与原拜多阿事件关联。",
-      "retry_at": "2026-12-15T00:56:40.746000+00:00",
+      "reason": "半岛电视台直播页实际打开只显示标题及关闭页面，没有具体分条正文；无法核对新增数字、日期和原事件范围。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T17:56:18+00:00",
-      "first_seen_at": "2026-12-12T17:56:18+00:00"
+      "latest_observed_at": "2026-12-14T06:22:19+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:34a3827d0dec812bf2e6ff30",
-      "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+      "lead_id": "lead:964ef6b44d4ec4bdada344be",
+      "title": "Civilians join NATO for Estonia exercises amid Russian threat",
       "urls": [
-        "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack"
+        "https://www.france24.com/en/video/20261207-civilians-join-nato-for-estonia-exercises-amid-russian-threat"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -295,292 +570,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708"
+        "b9225bd4442d55d468316154d4fb27c440f10665cf803963613a6b7646944848"
       ],
       "observations": [
         {
-          "input_id": "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f",
-          "version": "b950a111c93adc9b839f1c51c5aadcf97dd2e08420a0c4c9ada453ecc6c11708",
-          "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "713e2e940b6349dbb91c4f1bf4a5fe56ef103c95caed7709d09f32884fda944f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "RNZ原文仍不可访问，不能判断是否存在新进展。",
-      "retry_at": "2026-12-15T16:57:12.231000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:717561ca3d31a12a1d0f6849",
-      "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/chhatra-league-leader-sent-jail-over-arson-attack-madanis-house-4358366"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11"
-      ],
-      "observations": [
-        {
-          "input_id": "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871",
-          "version": "7d62e0bf0f8318ef0812c2b7e8f7dfdf91e4e425c33bd70a903cc2c7359a7e11",
-          "title": "Chhatra League leader sent to jail over arson attack on Madani’s house",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5226c9d40e4c07e2adec151c116bec981bd54074aa960a5908c08f1494898871"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star原文打开失败，司法程序阶段未核实。",
-      "retry_at": "2026-12-15T16:57:12.231000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:91d6fda6d281e9f36a131d31",
-      "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
-      "urls": [
-        "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de"
-      ],
-      "observations": [
-        {
-          "input_id": "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00",
-          "version": "c9717dd3aae4faf8610c282f9b56984e901641c26acba57986dae899e6f543de",
-          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "944d5ecac5afb513dd5af7f5ecae01ce229c835cb50c02129f1dbd8301ba1a00"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "PBS视频具体页返回不可访问，不能核读新增内容。",
-      "retry_at": "2026-12-14T12:51:56.427000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:9332ee34529caea727b35d28",
-      "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
-      "urls": [
-        "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be"
-      ],
-      "observations": [
-        {
-          "input_id": "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff",
-          "version": "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be",
-          "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "CBC具体文章返回不可访问，不能核读新增内容。",
-      "retry_at": "2026-12-14T12:51:56.427000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:b3fa62f9189edab7cdfaa201",
-      "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/houthi-attack-2-bangladeshis-killed-ksa-families-say-4358606"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66"
-      ],
-      "observations": [
-        {
-          "input_id": "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210",
-          "version": "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66",
-          "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体网页返回不可访问，未取得家属说法完整正文。",
-      "retry_at": "2026-12-14T12:51:56.427000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:e60184d6ff2051eef1a5b4a0",
-      "title": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
-      "urls": [
-        "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d681dd3f5ee84f6654a031c2f343af13f759037fdf9cb5cb4e922ccafeb4883e"
-      ],
-      "observations": [
-        {
-          "input_id": "452710a7ef2f5fdc6936534ad8844c5b79582e2bffca7d4c0b828e586842b738",
-          "version": "d681dd3f5ee84f6654a031c2f343af13f759037fdf9cb5cb4e922ccafeb4883e",
-          "title": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "452710a7ef2f5fdc6936534ad8844c5b79582e2bffca7d4c0b828e586842b738"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "PBS具体文章返回不可访问，不能核读新增内容。",
-      "retry_at": "2026-12-14T12:51:56.427000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:113979caf8578bf90e6c5910",
-      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-      "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168981"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bf5e8816025e31b2244033908cae062be73df3579d0b36d1e20070984f92d48a"
-      ],
-      "observations": [
-        {
-          "input_id": "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
-          "version": "bf5e8816025e31b2244033908cae062be73df3579d0b36d1e20070984f92d48a",
-          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "联合国简报去除feed路径后仍不可访问，未读到12月11日具体正文。",
-      "retry_at": "2026-12-14T16:50:43.967000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-11T10:08:58+00:00",
-      "first_seen_at": "2026-12-11T10:08:58+00:00"
-    },
-    {
-      "lead_id": "lead:dc3b4c8afd648ec660ccb60d",
-      "title": "Media Statement: Basic Education Committee Calls for Climate-Resilient Schools and Stronger Disaster Preparedness",
-      "urls": [
-        "https://www.parliament.gov.za/press-releases/media-statement-basic-education-committee-calls-climate-resilient-schools-and-stronger-disaster-preparedness"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b6658015c8572e189913a7658c7cc11db53a2b341417ce5c89bbb985ea129a59"
-      ],
-      "observations": [
-        {
-          "input_id": "7729eb9cfa059f4cb229c32aaec47ff470edcf1e6c643e9be8e8d0ae95501787",
-          "version": "b6658015c8572e189913a7658c7cc11db53a2b341417ce5c89bbb985ea129a59",
-          "title": "Media Statement: Basic Education Committee Calls for Climate-Resilient Schools and Stronger Disaster Preparedness",
+          "input_id": "658a465d14959916036743a8e0bd446aebe7f79b2bb9373300e558271c827f6d",
+          "version": "b9225bd4442d55d468316154d4fb27c440f10665cf803963613a6b7646944848",
+          "title": "Civilians join NATO for Estonia exercises amid Russian threat",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7729eb9cfa059f4cb229c32aaec47ff470edcf1e6c643e9be8e8d0ae95501787"
+        "658a465d14959916036743a8e0bd446aebe7f79b2bb9373300e558271c827f6d"
       ],
       "channels": [
         "discovery"
@@ -592,14 +594,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:dd79d2746cc60a72024331ca",
-      "title": "巴西球队参赛的两场决赛带动1.3亿美元经济活动",
+      "lead_id": "lead:97d2f8818006ff602423600b",
+      "title": "Five major stocks offered at prices over 40% below their peaks in midday trading",
       "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261208/4506077_1.html"
+        "https://nairametrics.com/2026/12/07/five-major-stocks-offered-at-prices-over-40-below-their-peaks-in-midday-trading/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -607,19 +609,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a3e50322515c83313d222c40fbf6f9e791eaaaa30cb84a48cdde6d340b03fd7d"
+        "311eaa8ca9a99336c4d72aafedf0bf7560a5f83a466a81abe5ad459927c5c2a7"
       ],
       "observations": [
         {
-          "input_id": "61bff971f6e914314d6eb9fe72dee539b301e1a8fad7c40221c529cb9abe542f",
-          "version": "a3e50322515c83313d222c40fbf6f9e791eaaaa30cb84a48cdde6d340b03fd7d",
-          "title": "巴西球队参赛的两场决赛带动1.3亿美元经济活动",
+          "input_id": "39c4e6bd2640e043f7778bc5f24213aa2703d969794d0d695ff0536465838711",
+          "version": "311eaa8ca9a99336c4d72aafedf0bf7560a5f83a466a81abe5ad459927c5c2a7",
+          "title": "Five major stocks offered at prices over 40% below their peaks in midday trading",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "61bff971f6e914314d6eb9fe72dee539b301e1a8fad7c40221c529cb9abe542f"
+        "39c4e6bd2640e043f7778bc5f24213aa2703d969794d0d695ff0536465838711"
       ],
       "channels": [
         "discovery"
@@ -631,14 +633,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:de122faa32a7488957c33832",
-      "title": "神舟二十三号载人飞船返回舱着陆瞬间。中国载人航天工程办公室供图 人民网北京11月30日电 （记者赵竹青）据中国载人航天工程办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+      "lead_id": "lead:9a073ad4dae606742bf20f7d",
+      "title": "Israelul ar putea avea un nou guvern în următoarele zile",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1130/c1004-40842457.html"
+        "https://www.romania-actualitati.ro/stiri/in-lume/israelul-ar-putea-avea-un-nou-guvern-in-urmatoarele-zile-id238666.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -646,19 +648,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f5a9a8e09878e7a7022b02d2fc18391a68d66dcd63893f610c1fa3765f6629b6"
+        "36385b03b95e4d8d8768626f2e81e0cbb003714af2d6aad0d2b6eee40bbbf136"
       ],
       "observations": [
         {
-          "input_id": "a4a3c30f457c397d4c913af465e5e703b60ee69d24f39e1689422bc35ac226b0",
-          "version": "f5a9a8e09878e7a7022b02d2fc18391a68d66dcd63893f610c1fa3765f6629b6",
-          "title": "神舟二十三号载人飞船返回舱着陆瞬间。中国载人航天工程办公室供图 人民网北京11月30日电 （记者赵竹青）据中国载人航天工程办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+          "input_id": "c52829ee90f7e5cae09160d0452b16b815e417c6acc642b21b59b49e038c8590",
+          "version": "36385b03b95e4d8d8768626f2e81e0cbb003714af2d6aad0d2b6eee40bbbf136",
+          "title": "Israelul ar putea avea un nou guvern în următoarele zile",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a4a3c30f457c397d4c913af465e5e703b60ee69d24f39e1689422bc35ac226b0"
+        "c52829ee90f7e5cae09160d0452b16b815e417c6acc642b21b59b49e038c8590"
       ],
       "channels": [
         "discovery"
@@ -670,14 +672,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:de15dec104cdeb39fedca2d3",
-      "title": "National Assembly Holds Virtual Mini-Plenaries for Consideration of Committee Reports",
+      "lead_id": "lead:9a5988b7458d14f63d6b45eb",
+      "title": "UN hails new anti-corruption network, as ‘important step’ to build trust, promote justice",
       "urls": [
-        "https://www.parliament.gov.za/press-releases/national-assembly-holds-virtual-mini-plenaries-consideration-committee-reports"
+        "https://pina.com.fj/2021/06/04/un-hails-new-anti-corruption-network-as-important-step-to-build-trust-promote-justice/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -685,19 +687,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8d31410bd7b1c53d89c833cddea980eefe58053df2d0873280deae8c450c8a85"
+        "a2c5ffb3da6d0d93d1f2111257baddb0bc8e79f5355fe8a3216ece6f8e47a2af"
       ],
       "observations": [
         {
-          "input_id": "04d1fbaf8213f79bbf02ecc9e70f5a8a8d766dcea23881e7ba22df13c7bc3bf3",
-          "version": "8d31410bd7b1c53d89c833cddea980eefe58053df2d0873280deae8c450c8a85",
-          "title": "National Assembly Holds Virtual Mini-Plenaries for Consideration of Committee Reports",
+          "input_id": "684ebf34b5ac6d6ffc46a724d4993c970bc8da8cc4d144ffe6fdd108cd6c7ff6",
+          "version": "a2c5ffb3da6d0d93d1f2111257baddb0bc8e79f5355fe8a3216ece6f8e47a2af",
+          "title": "UN hails new anti-corruption network, as ‘important step’ to build trust, promote justice",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "04d1fbaf8213f79bbf02ecc9e70f5a8a8d766dcea23881e7ba22df13c7bc3bf3"
+        "684ebf34b5ac6d6ffc46a724d4993c970bc8da8cc4d144ffe6fdd108cd6c7ff6"
       ],
       "channels": [
         "discovery"
@@ -709,14 +711,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:decfdaae1a1732ff72a3d14d",
-      "title": "Media Statement: International Relations Committee Undertakes Capacity Building Workshop on Conflict Prevention, Mediation and Resolution",
+      "lead_id": "lead:9aa65b52f3b8aea31d4ef33e",
+      "title": "Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan",
       "urls": [
-        "https://www.parliament.gov.za/press-releases/media-statement-international-relations-committee-undertakes-capacity-building-workshop-conflict-prevention-mediation-and-resolution"
+        "https://www.cbc.ca/news/politics/byelections-quebec-saskatchewan-ontario-9.7450269?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -724,19 +726,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "80e0c9d507a349c354e7dc5a25923a9f85180fac9947d22e87a3b08d12dadaeb"
+        "bf283e18ed0e1cdac35feb6ea88fc2c91b108f8107ef681bbf5e877b088a241a"
       ],
       "observations": [
         {
-          "input_id": "a643854259751e2807a5bccfe1978a12275471b64b8517217a1648b05aa438ee",
-          "version": "80e0c9d507a349c354e7dc5a25923a9f85180fac9947d22e87a3b08d12dadaeb",
-          "title": "Media Statement: International Relations Committee Undertakes Capacity Building Workshop on Conflict Prevention, Mediation and Resolution",
+          "input_id": "c20a5b616dd3b44137341400b18a9f96111aa22b8e1b40e94c96b06761530672",
+          "version": "bf283e18ed0e1cdac35feb6ea88fc2c91b108f8107ef681bbf5e877b088a241a",
+          "title": "Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a643854259751e2807a5bccfe1978a12275471b64b8517217a1648b05aa438ee"
+        "c20a5b616dd3b44137341400b18a9f96111aa22b8e1b40e94c96b06761530672"
       ],
       "channels": [
         "discovery"
@@ -748,14 +750,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:e00dc933f675396b57a3b8f4",
-      "title": "Missing 2024 award package: Best Marine Fisherman finally gets truck",
+      "lead_id": "lead:9adec0c7c0c31a4e7df1805d",
+      "title": "Commodity Prices Set to Increase by 23% in 2026 as Global Shocks Mount",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-news-missing-2024-award-package-best-marine-fisherman-finally-gets-truck.html"
+        "https://www.worldbank.org/en/news/press-release/2026/10/28/commodity-markets-outlook-october-2026"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -763,19 +765,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ef7bb58394137935929fb614aa6325efd85aff3349ac4dcd68af86f80ffa9aa9"
+        "415dc3e6be4b7114475f7c3afefd03010bb42118e36185da5c3322e38bf8e0ad"
       ],
       "observations": [
         {
-          "input_id": "9b4c39dae97333976b2c8e7eea13bbf8af3a114da1d8cef68a3c0a37e4527b80",
-          "version": "ef7bb58394137935929fb614aa6325efd85aff3349ac4dcd68af86f80ffa9aa9",
-          "title": "Missing 2024 award package: Best Marine Fisherman finally gets truck",
+          "input_id": "f0c1455a1dcd3e651a2f8eb2ceb608086dda9c292f2c207000fb5a83543c4296",
+          "version": "415dc3e6be4b7114475f7c3afefd03010bb42118e36185da5c3322e38bf8e0ad",
+          "title": "Commodity Prices Set to Increase by 23% in 2026 as Global Shocks Mount",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "9b4c39dae97333976b2c8e7eea13bbf8af3a114da1d8cef68a3c0a37e4527b80"
+        "f0c1455a1dcd3e651a2f8eb2ceb608086dda9c292f2c207000fb5a83543c4296"
       ],
       "channels": [
         "discovery"
@@ -787,35 +789,35 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     }
   ],
-  "remaining_actionable": 12428,
+  "remaining_actionable": 12450,
   "priority_item_ids": [
+    "lead:2e6c7850b3564560170ccdaf",
+    "lead:0c42f6f18626332ccaafe094",
+    "lead:261d4961799e7d5d0a959ad9",
+    "lead:28303e1bcc50d905917c0cdf",
     "lead:28ac2539e7bf6c5a1205cac5",
-    "lead:8a8f3765f8ee119f53d76bd7",
-    "lead:97c5a69b54066a5b1b89eff1",
-    "lead:b17693a2ff192bf53f281d3e",
-    "lead:b80d986e4f72ccde9beb9875",
-    "lead:e8b555de247153272cb2b4ee",
-    "lead:fc496147cc3f919c258f2881",
-    "lead:34a3827d0dec812bf2e6ff30",
-    "lead:717561ca3d31a12a1d0f6849",
-    "lead:91d6fda6d281e9f36a131d31",
-    "lead:9332ee34529caea727b35d28",
-    "lead:b3fa62f9189edab7cdfaa201",
-    "lead:e60184d6ff2051eef1a5b4a0",
-    "lead:113979caf8578bf90e6c5910"
+    "lead:41ff87ecb9e63583ddff979a",
+    "lead:8c721cd3877d20bfd6f8ffc7",
+    "lead:9d9324f232ebdda90bef4151",
+    "lead:d7a894b8324a06116d72bf6d",
+    "lead:c73d8cc7b510cc9f143f2ba8",
+    "lead:e4b339acb5a00c452831cf80",
+    "lead:f8a60a5eefdb724af2460d31",
+    "lead:23a74da17020ca6580dd6ac8",
+    "lead:bfd49dcd10981474027f4452"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:dc3b4c8afd648ec660ccb60d",
-    "lead:dd79d2746cc60a72024331ca",
-    "lead:de122faa32a7488957c33832",
-    "lead:de15dec104cdeb39fedca2d3",
-    "lead:decfdaae1a1732ff72a3d14d",
-    "lead:e00dc933f675396b57a3b8f4"
+    "lead:964ef6b44d4ec4bdada344be",
+    "lead:97d2f8818006ff602423600b",
+    "lead:9a073ad4dae606742bf20f7d",
+    "lead:9a5988b7458d14f63d6b45eb",
+    "lead:9aa65b52f3b8aea31d4ef33e",
+    "lead:9adec0c7c0c31a4e7df1805d"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124821

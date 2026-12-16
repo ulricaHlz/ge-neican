@@ -1,15 +1,171 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:50:30+00:00",
+  "generated_at": "2026-12-16T12:52:17+00:00",
   "counts": {
-    "held": 67,
+    "held": 51,
     "pending": 12206,
-    "processed": 554,
-    "recheck_due": 75,
-    "retry_due": 142,
+    "processed": 548,
+    "recheck_due": 82,
+    "retry_due": 157,
     "update_candidate": 25
   },
   "entries": [
+    {
+      "lead_id": "lead:2e6c7850b3564560170ccdaf",
+      "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+      "urls": [
+        "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fb8acb19ff080dfcebac4ab861fc505347d030315d863318ce13907c6f6258de"
+      ],
+      "observations": [
+        {
+          "input_id": "5d05fe6443f953e345fb8c79061f0da4e45650a694ea68ee89200591db4d611f",
+          "version": "fb8acb19ff080dfcebac4ab861fc505347d030315d863318ce13907c6f6258de",
+          "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5d05fe6443f953e345fb8c79061f0da4e45650a694ea68ee89200591db4d611f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:44+00:00",
+      "first_seen_at": "2026-12-15T11:29:44+00:00"
+    },
+    {
+      "lead_id": "lead:0c42f6f18626332ccaafe094",
+      "title": "Photo Koretskyi: Overnight Russian Attack Causes Damage in 10 Regions, 11 Injured",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/15/54600_koretskyi_overnight_russian.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2a679faf67efe51449c2a9210dff11f2ad0ee95e65a6ddb7304847c626600e4a"
+      ],
+      "observations": [
+        {
+          "input_id": "c8a32881406d67a126f2642ff48e6082b32ba5a34a4dc4a804dcc21d9e2e663a",
+          "version": "2a679faf67efe51449c2a9210dff11f2ad0ee95e65a6ddb7304847c626600e4a",
+          "title": "Photo Koretskyi: Overnight Russian Attack Causes Damage in 10 Regions, 11 Injured",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c8a32881406d67a126f2642ff48e6082b32ba5a34a4dc4a804dcc21d9e2e663a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua直接打开失败；检索取得Ukrinform与Interfax乌总理通报，均未在当前登记媒体列表，未取得合规原始公告；不得把同一声明算独立证实。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:261d4961799e7d5d0a959ad9",
+      "title": "Wike disputes Atiku attack claim, questions alleged deaths",
+      "urls": [
+        "https://punchng.com/wike-disputes-atiku-attack-claim-questions-alleged-deaths/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "68b2e17eed2a2638d2a3dc8e71ae4920b4380465acfc7c8b69b2594ef294c906"
+      ],
+      "observations": [
+        {
+          "input_id": "bb184577a8aac6791b74410a4cdcd6bbd6cd7907439ad44d1e7ab4a80955184e",
+          "version": "68b2e17eed2a2638d2a3dc8e71ae4920b4380465acfc7c8b69b2594ef294c906",
+          "title": "Wike disputes Atiku attack claim, questions alleged deaths",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bb184577a8aac6791b74410a4cdcd6bbd6cd7907439ad44d1e7ab4a80955184e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Punch直接打开失败；检索返回具名记者报道和部长否认的部分正文，但未打开完整原文，Punch未登记；尚需核对完整回应与原事件。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:28303e1bcc50d905917c0cdf",
+      "title": "EU sanctions bar Russia's flag and anthem at sports events",
+      "urls": [
+        "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fa6b709ec11c07fd6f92b9bca0bf86ff939f6951b5933a83931b11525f70d4f0"
+      ],
+      "observations": [
+        {
+          "input_id": "e61f8bbcfe84340888a16124a6de4930415ff3b9a93aa6b5f8b48310cbdd785e",
+          "version": "fa6b709ec11c07fd6f92b9bca0bf86ff939f6951b5933a83931b11525f70d4f0",
+          "title": "EU sanctions bar Russia's flag and anthem at sports events",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e61f8bbcfe84340888a16124a6de4930415ff3b9a93aa6b5f8b48310cbdd785e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
     {
       "lead_id": "lead:28ac2539e7bf6c5a1205cac5",
       "title": "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe",
@@ -48,6 +204,400 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-15T11:29:42+00:00",
       "first_seen_at": "2026-12-15T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:41ff87ecb9e63583ddff979a",
+      "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4287c00dd58ec94988b30294f80c4378053592c6bfa0c0620d5c49e96e0c104d"
+      ],
+      "observations": [
+        {
+          "input_id": "6063b78aa0f3394957c3b897f6b74a0cff9bd920988a2a52915c7dd56098910f",
+          "version": "4287c00dd58ec94988b30294f80c4378053592c6bfa0c0620d5c49e96e0c104d",
+          "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6063b78aa0f3394957c3b897f6b74a0cff9bd920988a2a52915c7dd56098910f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:8c721cd3877d20bfd6f8ffc7",
+      "title": "Madani alleges gun attack on car in Netrokona, police say no evidence found",
+      "urls": [
+        "https://www.thedailystar.net/news/news/madani-alleges-gun-attack-car-netrokona-police-say-no-evidence-found-4361586"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a5ed93e8bc597bb59e4ff019998c5380562dea75ee826bcf1bac5aaae9f131e7"
+      ],
+      "observations": [
+        {
+          "input_id": "e38033f6df4f48363090763f1631331a5c297c3125d5b68de8d090b5246ab73d",
+          "version": "a5ed93e8bc597bb59e4ff019998c5380562dea75ee826bcf1bac5aaae9f131e7",
+          "title": "Madani alleges gun attack on car in Netrokona, police say no evidence found",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e38033f6df4f48363090763f1631331a5c297c3125d5b68de8d090b5246ab73d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:9d9324f232ebdda90bef4151",
+      "title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
+      "urls": [
+        "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ce2aa047ac98692ce81dc38968abc4ed9e7d16592d3e36ffcac353f5d2566993"
+      ],
+      "observations": [
+        {
+          "input_id": "6276557df95e17237aba3e874d7357e449487441cdd68db3722e923b96e39682",
+          "version": "ce2aa047ac98692ce81dc38968abc4ed9e7d16592d3e36ffcac353f5d2566993",
+          "title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6276557df95e17237aba3e874d7357e449487441cdd68db3722e923b96e39682"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24原链接打开失败；替代路透社报道同一12月11日制裁，已关联原事件，但不能确认France24有无新进展，故不销账。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:d7a894b8324a06116d72bf6d",
+      "title": "Woolworths cyber attack: No end in sight for supermarket giant",
+      "urls": [
+        "https://www.rnz.co.nz/news/business/3223511/woolworths-cyber-attack-no-end-in-sight-for-supermarket-giant"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d625ec34b68e44fa1c1068fb29d6b45d4f7c3f1f4d9b1da22257093419342960"
+      ],
+      "observations": [
+        {
+          "input_id": "5aa43df2cd2b4961ae8858307faef714cdf77e65ceb1dd01b9e4d2c4f1002bff",
+          "version": "d625ec34b68e44fa1c1068fb29d6b45d4f7c3f1f4d9b1da22257093419342960",
+          "title": "Woolworths cyber attack: No end in sight for supermarket giant",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "5aa43df2cd2b4961ae8858307faef714cdf77e65ceb1dd01b9e4d2c4f1002bff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T11:29:42+00:00",
+      "first_seen_at": "2026-12-15T04:58:07+00:00"
+    },
+    {
+      "lead_id": "lead:c73d8cc7b510cc9f143f2ba8",
+      "title": "Five arrested over attack on police team in Barguna",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/five-arrested-over-attack-police-team-barguna-4361336"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a3d3fed2ebde63a8bb1302db21e78edbb4d82defba9d3168984650871d492b45"
+      ],
+      "observations": [
+        {
+          "input_id": "5b36616b9cae2735ef3a109dd77d414c06aff53e7cf01dd46ce07568eaef267c",
+          "version": "a3d3fed2ebde63a8bb1302db21e78edbb4d82defba9d3168984650871d492b45",
+          "title": "Five arrested over attack on police team in Barguna",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5b36616b9cae2735ef3a109dd77d414c06aff53e7cf01dd46ce07568eaef267c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T04:58:07+00:00",
+      "first_seen_at": "2026-12-15T04:58:07+00:00"
+    },
+    {
+      "lead_id": "lead:e4b339acb5a00c452831cf80",
+      "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
+      "urls": [
+        "https://www.pbs.org/newshour/show/milwaukee-attack-highlights-dangers-of-anti-muslim-rhetoric-and-extremism"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4ac4cc4aba8edaaca32109ec74772fd6bf643a505282461d6f993ee88ae7a25e"
+      ],
+      "observations": [
+        {
+          "input_id": "5974dcfe055d2da33bd4f30780fae62c71154fc10364e441974941739416552b",
+          "version": "4ac4cc4aba8edaaca32109ec74772fd6bf643a505282461d6f993ee88ae7a25e",
+          "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5974dcfe055d2da33bd4f30780fae62c71154fc10364e441974941739416552b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:f8a60a5eefdb724af2460d31",
+      "title": "Woolworths customer 'still waiting for refund' amid ongoing cyber attack",
+      "urls": [
+        "https://www.rnz.co.nz/news/personal-finance/3222685/woolworths-customer-still-waiting-for-refund-amid-ongoing-cyber-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b85764f495db46dc3212700e3cdfb72d5e1c387318258e3a83734421550e3b3a"
+      ],
+      "observations": [
+        {
+          "input_id": "b04ccc56c7fd5e832131bd74cc4a4c350daec4f97896faad6e547da7c462f1de",
+          "version": "b85764f495db46dc3212700e3cdfb72d5e1c387318258e3a83734421550e3b3a",
+          "title": "Woolworths customer 'still waiting for refund' amid ongoing cyber attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b04ccc56c7fd5e832131bd74cc4a4c350daec4f97896faad6e547da7c462f1de"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:23a74da17020ca6580dd6ac8",
+      "title": "Meta investigates after global outage takes down Facebook and Instagram",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "44bc7786cfe4c3e2f6507d942cba01529893a10bc8f38a06acbeed0452b630fa"
+      ],
+      "observations": [
+        {
+          "input_id": "ff3c5750469467b6f391bf0a0692e31982d0afa98059ec19c109604de7835cdc",
+          "version": "44bc7786cfe4c3e2f6507d942cba01529893a10bc8f38a06acbeed0452b630fa",
+          "title": "Meta investigates after global outage takes down Facebook and Instagram",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ff3c5750469467b6f391bf0a0692e31982d0afa98059ec19c109604de7835cdc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [
+        "meta-global-platform-outage-20261214"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:bfd49dcd10981474027f4452",
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "17e6661f7ac076b1bfe7c0f8925bd33720d5dbd10e37960bd924c329e5a1cfc2"
+      ],
+      "observations": [
+        {
+          "input_id": "bfdefa97f6ce080b397bbcc7d2be23183daa181af78b05c08e26175c209ff231",
+          "version": "17e6661f7ac076b1bfe7c0f8925bd33720d5dbd10e37960bd924c329e5a1cfc2",
+          "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bfdefa97f6ce080b397bbcc7d2be23183daa181af78b05c08e26175c209ff231"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台直播页实际打开只显示标题及关闭页面，没有具体分条正文；无法核对新增数字、日期和原事件范围。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T06:22:19+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
+    },
+    {
+      "lead_id": "lead:33f05770ff300371da3975c6",
+      "title": "两部门紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261214/4508510_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "98cfb2d95e9d0e94bdce318a3781887ebcf3adbec58331517935549ca7543f24"
+      ],
+      "observations": [
+        {
+          "input_id": "a23861991719980d367526fed7f37914a60fbcc9fd08f087bd1cbe81b231c43b",
+          "version": "98cfb2d95e9d0e94bdce318a3781887ebcf3adbec58331517935549ca7543f24",
+          "title": "两部门紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a23861991719980d367526fed7f37914a60fbcc9fd08f087bd1cbe81b231c43b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T12:51:58.367000+00:00",
+      "related_event_ids": [
+        "20261214-china-gansu-ningxia-earthquake-relief"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T06:22:12+00:00",
+      "first_seen_at": "2026-12-14T06:22:12+00:00"
     },
     {
       "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
@@ -1876,6 +2426,47 @@
       "first_seen_at": "2026-12-08T12:44:51+00:00"
     },
     {
+      "lead_id": "lead:99f226df5e5298f9cdd43e25",
+      "title": "Airfares set to rise in 2027 as global airline profits tumble on record jet fuel costs: IATA",
+      "urls": [
+        "https://www.channelnewsasia.com/world/iata-2027-higher-airfare-airline-profits-fall-record-jet-fuel-cost-6636341"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "812d56851f7b904b116fd7cc266a5f40369cf2f2f91cf5de18be3e9aed19e9f1"
+      ],
+      "observations": [
+        {
+          "input_id": "faf53c65d642831dffe626070db53f0f82d3228d1ba237bab47871fb6e4bf7d4",
+          "version": "812d56851f7b904b116fd7cc266a5f40369cf2f2f91cf5de18be3e9aed19e9f1",
+          "title": "Airfares set to rise in 2027 as global airline profits tumble on record jet fuel costs: IATA",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "faf53c65d642831dffe626070db53f0f82d3228d1ba237bab47871fb6e4bf7d4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T12:51:58.367000+00:00",
+      "related_event_ids": [
+        "20261208-iata-2027-airline-profit-outlook"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
       "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
       "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
       "urls": [
@@ -2151,6 +2742,88 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T09:13:28+00:00",
       "first_seen_at": "2026-12-08T07:50:28+00:00"
+    },
+    {
+      "lead_id": "lead:ecf4e4cc66815c46b6a438b4",
+      "title": "IMO Members Slow Walks Decarbonization to Frustration of Shipowners",
+      "urls": [
+        "https://news.maritime-executive.com/article/imo-members-slow-walks-decarbonization-to-frustration-of-shipowners"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "09b753beb5fea205a1eb94ba08d56350ad71ba7bb444757044f161a1465516a8"
+      ],
+      "observations": [
+        {
+          "input_id": "a599bf9efdd37b089ea2d3c2efd7ca9eaa45353fadc3124221dd29301f9bff0e",
+          "version": "09b753beb5fea205a1eb94ba08d56350ad71ba7bb444757044f161a1465516a8",
+          "title": "IMO Members Slow Walks Decarbonization to Frustration of Shipowners",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a599bf9efdd37b089ea2d3c2efd7ca9eaa45353fadc3124221dd29301f9bff0e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [
+        "20261201-imo-mepc85-decarbonization-negotiation"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:ee44abde24d339e6a252ac76",
+      "title": "Boxship That Completed South Korea’s First Arctic Voyage Put Up for Sale",
+      "urls": [
+        "https://news.maritime-executive.com/article/south-korea-s-boxship-that-completed-first-arctic-voyage-put-up-for-sale"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "45cd00fdcac14cfe551868f07b0f0e4ce3be6d22245cae16d121d4f50e314a65"
+      ],
+      "observations": [
+        {
+          "input_id": "d61908dc6477bcae133d045461e1fa0d0a9ca0a8de3cc252e19e1f6ed96d95a1",
+          "version": "45cd00fdcac14cfe551868f07b0f0e4ce3be6d22245cae16d121d4f50e314a65",
+          "title": "Boxship That Completed South Korea’s First Arctic Voyage Put Up for Sale",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d61908dc6477bcae133d045461e1fa0d0a9ca0a8de3cc252e19e1f6ed96d95a1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [
+        "20261206-panstar-arctic-voyage-vessel-sale"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
       "lead_id": "lead:f37cbbd887aba08b99313a58",
@@ -120981,6 +121654,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:21876968a1a213db388923a8",
+      "title": "Burnham to Publicly Rebuke Putin If He Joins G20 Summit by Video Link",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/14/54408_burnham_publicly_rebuke_putin_he.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "680d65f07b0321e28c828b52cecd3f7bb8d54c7914fbf578d0c9497ed8679741"
+      ],
+      "observations": [
+        {
+          "input_id": "ad56825396af34f8ee4fdcfc283fd6357cb1ba75ca1121c1314bde5c4d4f3506",
+          "version": "680d65f07b0321e28c828b52cecd3f7bb8d54c7914fbf578d0c9497ed8679741",
+          "title": "Burnham to Publicly Rebuke Putin If He Joins G20 Summit by Video Link",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ad56825396af34f8ee4fdcfc283fd6357cb1ba75ca1121c1314bde5c4d4f3506"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -360262,6 +360974,45 @@
       "first_seen_at": "2026-12-08T12:44:51+00:00"
     },
     {
+      "lead_id": "lead:9ab6d4ce958ef91d5a47eb82",
+      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168952"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cccb8f012fd1068460b4f770b1ae4ce7b63c0754639832fdc70f35cfe397841a"
+      ],
+      "observations": [
+        {
+          "input_id": "d55ec1909230416c92677f595586c7d6e8928e160afe03f0de12ddbfbaadc9c1",
+          "version": "cccb8f012fd1068460b4f770b1ae4ce7b63c0754639832fdc70f35cfe397841a",
+          "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d55ec1909230416c92677f595586c7d6e8928e160afe03f0de12ddbfbaadc9c1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "联合国新闻feed具体链接打开失败，未获正文，暂不能确认会议承诺及时间。",
+      "retry_at": "2026-12-16T12:51:58.367000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
       "lead_id": "lead:9afc3f941fdf6f521ff055d6",
       "title": "Ministrul Sănătăţii cere Primăriei Capitalei să intervină pentru asigurarea căldurii pe Platforma Medicală Fundeni",
       "urls": [
@@ -360338,6 +361089,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T12:44:51+00:00",
       "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:a05536ff90ecc01357a01f43",
+      "title": "Defence Ministry to Allow Extensions to Defence Contracts Due to Prolonged Air-Raid Alerts",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/08/53440_defence_ministry_allow.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6badda8e643369310c26411c0a05bcc656f54cdd25fe326ace8e6681edab54c7"
+      ],
+      "observations": [
+        {
+          "input_id": "fe15c81cb7f760d93f6e2548749d3d42d406fd206b7b134ab37fc5bb8d8b037b",
+          "version": "6badda8e643369310c26411c0a05bcc656f54cdd25fe326ace8e6681edab54c7",
+          "title": "Defence Ministry to Allow Extensions to Defence Contracts Due to Prolonged Air-Raid Alerts",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "fe15c81cb7f760d93f6e2548749d3d42d406fd206b7b134ab37fc5bb8d8b037b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读LB.ua 12月8日报道并打开其指向乌国防部原始公告的链接；LB.ua及mod.gov.ua未登记，尚需核对官方完整正文及来源准入，不把2027年合同调整写成既有合同变更。",
+      "retry_at": "2026-12-16T12:51:58.367000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
     },
     {
       "lead_id": "lead:a29818a80ac7a2227484fb45",
@@ -361976,6 +362766,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T12:44:51+00:00",
       "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
+      "lead_id": "lead:ef070d1c6769056be2d76dd5",
+      "title": "Electric vehicle sales surge in Alberta as gas prices drive demand",
+      "urls": [
+        "https://www.cbc.ca/news/canada/calgary/sidhu-alberta-seeing-record-electric-vehicle-sales-9.7448639?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "31c372c28b5a9710d629802d0acd762e49a9c61e8d8478e8a17e8e3953db7479"
+      ],
+      "observations": [
+        {
+          "input_id": "ce7430c3b7f48ed5c6b5da5f41aa469224066a8bdb235696b8ff7a69ac655b8d",
+          "version": "31c372c28b5a9710d629802d0acd762e49a9c61e8d8478e8a17e8e3953db7479",
+          "title": "Electric vehicle sales surge in Alberta as gas prices drive demand",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ce7430c3b7f48ed5c6b5da5f41aa469224066a8bdb235696b8ff7a69ac655b8d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
       "lead_id": "lead:efc587c4d610a155a3354783",
@@ -369744,6 +370573,45 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T09:36:46+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:f02b6d9e8f808515ed3e602b",
+      "title": "China calls for global AI regulation to ensure safety",
+      "urls": [
+        "https://punchng.com/china-calls-for-global-ai-regulation-to-ensure-safety/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3850797d987e3c7c4755a68aa7365c16a266d231063bf7831b4fefda231528b3"
+      ],
+      "observations": [
+        {
+          "input_id": "c2cd220665476efbb83fa00956b6a61f760d47a0d0e8f18e503587cc3e0310f4",
+          "version": "3850797d987e3c7c4755a68aa7365c16a266d231063bf7831b4fefda231528b3",
+          "title": "China calls for global AI regulation to ensure safety",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c2cd220665476efbb83fa00956b6a61f760d47a0d0e8f18e503587cc3e0310f4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读Punch转载AFP全文，并检索到中国外交部12月8日原始记者会问答；两域名未在当前政策名单，未取得已登记媒体的完整具体报道。毛宁未承诺暂停AI研发。",
+      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T09:25:02+00:00",
       "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
@@ -486145,7 +487013,7 @@
           "version": "1d952d04c2cbffb58fa03ecf5cd9a4faa7c2ee440dc6f7d4e33ebacbc5b5ffdb",
           "title": "Pakistan: 10 dead in Balochistan militant attack, army says",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -486154,9 +487022,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "DW具体报道无法访问；需要与已有帕斯尼事件核对主体及日期，避免重复。",
-      "retry_at": "2026-12-17T12:50:06.837000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T12:51:47.269000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -487226,357 +488094,6 @@
       "first_seen_at": "2026-12-15T19:43:33+00:00"
     },
     {
-      "lead_id": "lead:2e6c7850b3564560170ccdaf",
-      "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
-      "urls": [
-        "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fb8acb19ff080dfcebac4ab861fc505347d030315d863318ce13907c6f6258de"
-      ],
-      "observations": [
-        {
-          "input_id": "5d05fe6443f953e345fb8c79061f0da4e45650a694ea68ee89200591db4d611f",
-          "version": "fb8acb19ff080dfcebac4ab861fc505347d030315d863318ce13907c6f6258de",
-          "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5d05fe6443f953e345fb8c79061f0da4e45650a694ea68ee89200591db4d611f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:44+00:00",
-      "first_seen_at": "2026-12-15T11:29:44+00:00"
-    },
-    {
-      "lead_id": "lead:0c42f6f18626332ccaafe094",
-      "title": "Photo Koretskyi: Overnight Russian Attack Causes Damage in 10 Regions, 11 Injured",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/15/54600_koretskyi_overnight_russian.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2a679faf67efe51449c2a9210dff11f2ad0ee95e65a6ddb7304847c626600e4a"
-      ],
-      "observations": [
-        {
-          "input_id": "c8a32881406d67a126f2642ff48e6082b32ba5a34a4dc4a804dcc21d9e2e663a",
-          "version": "2a679faf67efe51449c2a9210dff11f2ad0ee95e65a6ddb7304847c626600e4a",
-          "title": "Photo Koretskyi: Overnight Russian Attack Causes Damage in 10 Regions, 11 Injured",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c8a32881406d67a126f2642ff48e6082b32ba5a34a4dc4a804dcc21d9e2e663a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua直接打开失败；检索取得Ukrinform与Interfax乌总理通报，均未在当前登记媒体列表，未取得合规原始公告；不得把同一声明算独立证实。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-15T11:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:261d4961799e7d5d0a959ad9",
-      "title": "Wike disputes Atiku attack claim, questions alleged deaths",
-      "urls": [
-        "https://punchng.com/wike-disputes-atiku-attack-claim-questions-alleged-deaths/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "68b2e17eed2a2638d2a3dc8e71ae4920b4380465acfc7c8b69b2594ef294c906"
-      ],
-      "observations": [
-        {
-          "input_id": "bb184577a8aac6791b74410a4cdcd6bbd6cd7907439ad44d1e7ab4a80955184e",
-          "version": "68b2e17eed2a2638d2a3dc8e71ae4920b4380465acfc7c8b69b2594ef294c906",
-          "title": "Wike disputes Atiku attack claim, questions alleged deaths",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bb184577a8aac6791b74410a4cdcd6bbd6cd7907439ad44d1e7ab4a80955184e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Punch直接打开失败；检索返回具名记者报道和部长否认的部分正文，但未打开完整原文，Punch未登记；尚需核对完整回应与原事件。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-15T11:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:28303e1bcc50d905917c0cdf",
-      "title": "EU sanctions bar Russia's flag and anthem at sports events",
-      "urls": [
-        "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fa6b709ec11c07fd6f92b9bca0bf86ff939f6951b5933a83931b11525f70d4f0"
-      ],
-      "observations": [
-        {
-          "input_id": "e61f8bbcfe84340888a16124a6de4930415ff3b9a93aa6b5f8b48310cbdd785e",
-          "version": "fa6b709ec11c07fd6f92b9bca0bf86ff939f6951b5933a83931b11525f70d4f0",
-          "title": "EU sanctions bar Russia's flag and anthem at sports events",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e61f8bbcfe84340888a16124a6de4930415ff3b9a93aa6b5f8b48310cbdd785e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:41ff87ecb9e63583ddff979a",
-      "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-15/coronial-findings-death-jessie-billy-ingham-flood-evacuation-ses/107501834"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4287c00dd58ec94988b30294f80c4378053592c6bfa0c0620d5c49e96e0c104d"
-      ],
-      "observations": [
-        {
-          "input_id": "6063b78aa0f3394957c3b897f6b74a0cff9bd920988a2a52915c7dd56098910f",
-          "version": "4287c00dd58ec94988b30294f80c4378053592c6bfa0c0620d5c49e96e0c104d",
-          "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6063b78aa0f3394957c3b897f6b74a0cff9bd920988a2a52915c7dd56098910f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-15T11:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:8c721cd3877d20bfd6f8ffc7",
-      "title": "Madani alleges gun attack on car in Netrokona, police say no evidence found",
-      "urls": [
-        "https://www.thedailystar.net/news/news/madani-alleges-gun-attack-car-netrokona-police-say-no-evidence-found-4361586"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a5ed93e8bc597bb59e4ff019998c5380562dea75ee826bcf1bac5aaae9f131e7"
-      ],
-      "observations": [
-        {
-          "input_id": "e38033f6df4f48363090763f1631331a5c297c3125d5b68de8d090b5246ab73d",
-          "version": "a5ed93e8bc597bb59e4ff019998c5380562dea75ee826bcf1bac5aaae9f131e7",
-          "title": "Madani alleges gun attack on car in Netrokona, police say no evidence found",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e38033f6df4f48363090763f1631331a5c297c3125d5b68de8d090b5246ab73d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-15T11:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:9d9324f232ebdda90bef4151",
-      "title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
-      "urls": [
-        "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ce2aa047ac98692ce81dc38968abc4ed9e7d16592d3e36ffcac353f5d2566993"
-      ],
-      "observations": [
-        {
-          "input_id": "6276557df95e17237aba3e874d7357e449487441cdd68db3722e923b96e39682",
-          "version": "ce2aa047ac98692ce81dc38968abc4ed9e7d16592d3e36ffcac353f5d2566993",
-          "title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6276557df95e17237aba3e874d7357e449487441cdd68db3722e923b96e39682"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "France24原链接打开失败；替代路透社报道同一12月11日制裁，已关联原事件，但不能确认France24有无新进展，故不销账。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:d7a894b8324a06116d72bf6d",
-      "title": "Woolworths cyber attack: No end in sight for supermarket giant",
-      "urls": [
-        "https://www.rnz.co.nz/news/business/3223511/woolworths-cyber-attack-no-end-in-sight-for-supermarket-giant"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d625ec34b68e44fa1c1068fb29d6b45d4f7c3f1f4d9b1da22257093419342960"
-      ],
-      "observations": [
-        {
-          "input_id": "5aa43df2cd2b4961ae8858307faef714cdf77e65ceb1dd01b9e4d2c4f1002bff",
-          "version": "d625ec34b68e44fa1c1068fb29d6b45d4f7c3f1f4d9b1da22257093419342960",
-          "title": "Woolworths cyber attack: No end in sight for supermarket giant",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "5aa43df2cd2b4961ae8858307faef714cdf77e65ceb1dd01b9e4d2c4f1002bff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-15T04:58:07+00:00"
-    },
-    {
-      "lead_id": "lead:c73d8cc7b510cc9f143f2ba8",
-      "title": "Five arrested over attack on police team in Barguna",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/five-arrested-over-attack-police-team-barguna-4361336"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a3d3fed2ebde63a8bb1302db21e78edbb4d82defba9d3168984650871d492b45"
-      ],
-      "observations": [
-        {
-          "input_id": "5b36616b9cae2735ef3a109dd77d414c06aff53e7cf01dd46ce07568eaef267c",
-          "version": "a3d3fed2ebde63a8bb1302db21e78edbb4d82defba9d3168984650871d492b45",
-          "title": "Five arrested over attack on police team in Barguna",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5b36616b9cae2735ef3a109dd77d414c06aff53e7cf01dd46ce07568eaef267c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T04:58:07+00:00",
-      "first_seen_at": "2026-12-15T04:58:07+00:00"
-    },
-    {
       "lead_id": "lead:25571f49a8e2a80af6ba70d0",
       "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
       "urls": [
@@ -488245,84 +488762,6 @@
       "related_event_ids": [
         "20261214-hormuz-tanker-fire-ukmto-report"
       ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:e4b339acb5a00c452831cf80",
-      "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
-      "urls": [
-        "https://www.pbs.org/newshour/show/milwaukee-attack-highlights-dangers-of-anti-muslim-rhetoric-and-extremism"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4ac4cc4aba8edaaca32109ec74772fd6bf643a505282461d6f993ee88ae7a25e"
-      ],
-      "observations": [
-        {
-          "input_id": "5974dcfe055d2da33bd4f30780fae62c71154fc10364e441974941739416552b",
-          "version": "4ac4cc4aba8edaaca32109ec74772fd6bf643a505282461d6f993ee88ae7a25e",
-          "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5974dcfe055d2da33bd4f30780fae62c71154fc10364e441974941739416552b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:f8a60a5eefdb724af2460d31",
-      "title": "Woolworths customer 'still waiting for refund' amid ongoing cyber attack",
-      "urls": [
-        "https://www.rnz.co.nz/news/personal-finance/3222685/woolworths-customer-still-waiting-for-refund-amid-ongoing-cyber-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b85764f495db46dc3212700e3cdfb72d5e1c387318258e3a83734421550e3b3a"
-      ],
-      "observations": [
-        {
-          "input_id": "b04ccc56c7fd5e832131bd74cc4a4c350daec4f97896faad6e547da7c462f1de",
-          "version": "b85764f495db46dc3212700e3cdfb72d5e1c387318258e3a83734421550e3b3a",
-          "title": "Woolworths customer 'still waiting for refund' amid ongoing cyber attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b04ccc56c7fd5e832131bd74cc4a4c350daec4f97896faad6e547da7c462f1de"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -489512,47 +489951,6 @@
       "first_seen_at": "2026-12-14T12:28:45+00:00"
     },
     {
-      "lead_id": "lead:23a74da17020ca6580dd6ac8",
-      "title": "Meta investigates after global outage takes down Facebook and Instagram",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "44bc7786cfe4c3e2f6507d942cba01529893a10bc8f38a06acbeed0452b630fa"
-      ],
-      "observations": [
-        {
-          "input_id": "ff3c5750469467b6f391bf0a0692e31982d0afa98059ec19c109604de7835cdc",
-          "version": "44bc7786cfe4c3e2f6507d942cba01529893a10bc8f38a06acbeed0452b630fa",
-          "title": "Meta investigates after global outage takes down Facebook and Instagram",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ff3c5750469467b6f391bf0a0692e31982d0afa98059ec19c109604de7835cdc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [
-        "meta-global-platform-outage-20261214"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
       "lead_id": "lead:32315407331d8370bb2fd0f5",
       "title": "Woolworths shares tumble as financial fallout of cyber attack mounts",
       "urls": [
@@ -490033,45 +490431,6 @@
       "first_seen_at": "2026-12-14T06:22:19+00:00"
     },
     {
-      "lead_id": "lead:bfd49dcd10981474027f4452",
-      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-      "urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "17e6661f7ac076b1bfe7c0f8925bd33720d5dbd10e37960bd924c329e5a1cfc2"
-      ],
-      "observations": [
-        {
-          "input_id": "bfdefa97f6ce080b397bbcc7d2be23183daa181af78b05c08e26175c209ff231",
-          "version": "17e6661f7ac076b1bfe7c0f8925bd33720d5dbd10e37960bd924c329e5a1cfc2",
-          "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bfdefa97f6ce080b397bbcc7d2be23183daa181af78b05c08e26175c209ff231"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台直播页实际打开只显示标题及关闭页面，没有具体分条正文；无法核对新增数字、日期和原事件范围。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T06:22:19+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
-    },
-    {
       "lead_id": "lead:0881894ce1e24b493142b4fd",
       "title": "Israel PM Eisenkot rejects plan to attack Iran",
       "urls": [
@@ -490104,47 +490463,6 @@
       "reason": "",
       "retry_at": "2026-12-16T12:51:58.367000+00:00",
       "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T06:22:12+00:00",
-      "first_seen_at": "2026-12-14T06:22:12+00:00"
-    },
-    {
-      "lead_id": "lead:33f05770ff300371da3975c6",
-      "title": "两部门紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261214/4508510_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "98cfb2d95e9d0e94bdce318a3781887ebcf3adbec58331517935549ca7543f24"
-      ],
-      "observations": [
-        {
-          "input_id": "a23861991719980d367526fed7f37914a60fbcc9fd08f087bd1cbe81b231c43b",
-          "version": "98cfb2d95e9d0e94bdce318a3781887ebcf3adbec58331517935549ca7543f24",
-          "title": "两部门紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a23861991719980d367526fed7f37914a60fbcc9fd08f087bd1cbe81b231c43b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T12:51:58.367000+00:00",
-      "related_event_ids": [
-        "20261214-china-gansu-ningxia-earthquake-relief"
-      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -500522,47 +500840,6 @@
       "first_seen_at": "2026-12-08T16:35:19.411722+00:00"
     },
     {
-      "lead_id": "lead:99f226df5e5298f9cdd43e25",
-      "title": "Airfares set to rise in 2027 as global airline profits tumble on record jet fuel costs: IATA",
-      "urls": [
-        "https://www.channelnewsasia.com/world/iata-2027-higher-airfare-airline-profits-fall-record-jet-fuel-cost-6636341"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "812d56851f7b904b116fd7cc266a5f40369cf2f2f91cf5de18be3e9aed19e9f1"
-      ],
-      "observations": [
-        {
-          "input_id": "faf53c65d642831dffe626070db53f0f82d3228d1ba237bab47871fb6e4bf7d4",
-          "version": "812d56851f7b904b116fd7cc266a5f40369cf2f2f91cf5de18be3e9aed19e9f1",
-          "title": "Airfares set to rise in 2027 as global airline profits tumble on record jet fuel costs: IATA",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "faf53c65d642831dffe626070db53f0f82d3228d1ba237bab47871fb6e4bf7d4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T12:51:58.367000+00:00",
-      "related_event_ids": [
-        "20261208-iata-2027-airline-profit-outlook"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
       "lead_id": "lead:c5465cec84a69a2982292ffc",
       "title": "Helicopter crashes in Highland Papua, passengers evacuated",
       "urls": [
@@ -501498,88 +501775,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T09:13:28+00:00",
       "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:ecf4e4cc66815c46b6a438b4",
-      "title": "IMO Members Slow Walks Decarbonization to Frustration of Shipowners",
-      "urls": [
-        "https://news.maritime-executive.com/article/imo-members-slow-walks-decarbonization-to-frustration-of-shipowners"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "09b753beb5fea205a1eb94ba08d56350ad71ba7bb444757044f161a1465516a8"
-      ],
-      "observations": [
-        {
-          "input_id": "a599bf9efdd37b089ea2d3c2efd7ca9eaa45353fadc3124221dd29301f9bff0e",
-          "version": "09b753beb5fea205a1eb94ba08d56350ad71ba7bb444757044f161a1465516a8",
-          "title": "IMO Members Slow Walks Decarbonization to Frustration of Shipowners",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a599bf9efdd37b089ea2d3c2efd7ca9eaa45353fadc3124221dd29301f9bff0e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [
-        "20261201-imo-mepc85-decarbonization-negotiation"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:ee44abde24d339e6a252ac76",
-      "title": "Boxship That Completed South Korea’s First Arctic Voyage Put Up for Sale",
-      "urls": [
-        "https://news.maritime-executive.com/article/south-korea-s-boxship-that-completed-first-arctic-voyage-put-up-for-sale"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "45cd00fdcac14cfe551868f07b0f0e4ce3be6d22245cae16d121d4f50e314a65"
-      ],
-      "observations": [
-        {
-          "input_id": "d61908dc6477bcae133d045461e1fa0d0a9ca0a8de3cc252e19e1f6ed96d95a1",
-          "version": "45cd00fdcac14cfe551868f07b0f0e4ce3be6d22245cae16d121d4f50e314a65",
-          "title": "Boxship That Completed South Korea’s First Arctic Voyage Put Up for Sale",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "d61908dc6477bcae133d045461e1fa0d0a9ca0a8de3cc252e19e1f6ed96d95a1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [
-        "20261206-panstar-arctic-voyage-vessel-sale"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
       "lead_id": "lead:d8f968e0a41c0c126ed9fcbd",
@@ -503574,45 +503769,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-15T19:43:37+00:00",
       "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:21876968a1a213db388923a8",
-      "title": "Burnham to Publicly Rebuke Putin If He Joins G20 Summit by Video Link",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/14/54408_burnham_publicly_rebuke_putin_he.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "680d65f07b0321e28c828b52cecd3f7bb8d54c7914fbf578d0c9497ed8679741"
-      ],
-      "observations": [
-        {
-          "input_id": "ad56825396af34f8ee4fdcfc283fd6357cb1ba75ca1121c1314bde5c4d4f3506",
-          "version": "680d65f07b0321e28c828b52cecd3f7bb8d54c7914fbf578d0c9497ed8679741",
-          "title": "Burnham to Publicly Rebuke Putin If He Joins G20 Summit by Video Link",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ad56825396af34f8ee4fdcfc283fd6357cb1ba75ca1121c1314bde5c4d4f3506"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
     },
     {
       "lead_id": "lead:22b24fd80da97ed9f4ebd986",
@@ -507476,123 +507632,6 @@
       "first_seen_at": "2026-12-08T12:44:51+00:00"
     },
     {
-      "lead_id": "lead:9ab6d4ce958ef91d5a47eb82",
-      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
-      "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168952"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cccb8f012fd1068460b4f770b1ae4ce7b63c0754639832fdc70f35cfe397841a"
-      ],
-      "observations": [
-        {
-          "input_id": "d55ec1909230416c92677f595586c7d6e8928e160afe03f0de12ddbfbaadc9c1",
-          "version": "cccb8f012fd1068460b4f770b1ae4ce7b63c0754639832fdc70f35cfe397841a",
-          "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d55ec1909230416c92677f595586c7d6e8928e160afe03f0de12ddbfbaadc9c1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "联合国新闻feed具体链接打开失败，未获正文，暂不能确认会议承诺及时间。",
-      "retry_at": "2026-12-16T12:51:58.367000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
-      "lead_id": "lead:a05536ff90ecc01357a01f43",
-      "title": "Defence Ministry to Allow Extensions to Defence Contracts Due to Prolonged Air-Raid Alerts",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/08/53440_defence_ministry_allow.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6badda8e643369310c26411c0a05bcc656f54cdd25fe326ace8e6681edab54c7"
-      ],
-      "observations": [
-        {
-          "input_id": "fe15c81cb7f760d93f6e2548749d3d42d406fd206b7b134ab37fc5bb8d8b037b",
-          "version": "6badda8e643369310c26411c0a05bcc656f54cdd25fe326ace8e6681edab54c7",
-          "title": "Defence Ministry to Allow Extensions to Defence Contracts Due to Prolonged Air-Raid Alerts",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "fe15c81cb7f760d93f6e2548749d3d42d406fd206b7b134ab37fc5bb8d8b037b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际核读LB.ua 12月8日报道并打开其指向乌国防部原始公告的链接；LB.ua及mod.gov.ua未登记，尚需核对官方完整正文及来源准入，不把2027年合同调整写成既有合同变更。",
-      "retry_at": "2026-12-16T12:51:58.367000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
-      "lead_id": "lead:ef070d1c6769056be2d76dd5",
-      "title": "Electric vehicle sales surge in Alberta as gas prices drive demand",
-      "urls": [
-        "https://www.cbc.ca/news/canada/calgary/sidhu-alberta-seeing-record-electric-vehicle-sales-9.7448639?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "31c372c28b5a9710d629802d0acd762e49a9c61e8d8478e8a17e8e3953db7479"
-      ],
-      "observations": [
-        {
-          "input_id": "ce7430c3b7f48ed5c6b5da5f41aa469224066a8bdb235696b8ff7a69ac655b8d",
-          "version": "31c372c28b5a9710d629802d0acd762e49a9c61e8d8478e8a17e8e3953db7479",
-          "title": "Electric vehicle sales surge in Alberta as gas prices drive demand",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ce7430c3b7f48ed5c6b5da5f41aa469224066a8bdb235696b8ff7a69ac655b8d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
       "lead_id": "lead:6e7b2895425cb3de78a6221f",
       "title": "Punish Headmasters registering BECE candidates ahead of schedule",
       "urls": [
@@ -507825,45 +507864,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T10:49:28+00:00",
       "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:f02b6d9e8f808515ed3e602b",
-      "title": "China calls for global AI regulation to ensure safety",
-      "urls": [
-        "https://punchng.com/china-calls-for-global-ai-regulation-to-ensure-safety/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3850797d987e3c7c4755a68aa7365c16a266d231063bf7831b4fefda231528b3"
-      ],
-      "observations": [
-        {
-          "input_id": "c2cd220665476efbb83fa00956b6a61f760d47a0d0e8f18e503587cc3e0310f4",
-          "version": "3850797d987e3c7c4755a68aa7365c16a266d231063bf7831b4fefda231528b3",
-          "title": "China calls for global AI regulation to ensure safety",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c2cd220665476efbb83fa00956b6a61f760d47a0d0e8f18e503587cc3e0310f4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际核读Punch转载AFP全文，并检索到中国外交部12月8日原始记者会问答；两域名未在当前政策名单，未取得已登记媒体的完整具体报道。毛宁未承诺暂停AI研发。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:25:02+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
       "lead_id": "lead:21e70a00d52e9de2928d438c",

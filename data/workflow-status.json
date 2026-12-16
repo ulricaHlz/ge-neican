@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:50:30+00:00",
+  "generated_at": "2026-12-16T12:52:17+00:00",
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 67,
+      "held": 51,
       "pending": 12206,
-      "processed": 554,
-      "recheck_due": 75,
-      "retry_due": 142,
+      "processed": 548,
+      "recheck_due": 82,
+      "retry_due": 157,
       "update_candidate": 25
     },
-    "generated_at": "2026-12-16T12:50:30+00:00",
+    "generated_at": "2026-12-16T12:52:17+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 212,
+      "open": 211,
       "due": 196,
-      "closed": 204
+      "closed": 205
     },
     "due_items": [
       {
@@ -297,68 +297,15 @@
     "remaining_due": 184
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261216-2050-evening-b-125006837.json",
-    "reviewed_at": "2026-12-16T12:50:06.837Z",
+    "audit_file": "data/editorial-runs/20261216-2050-evening-c-125147269.json",
+    "reviewed_at": "2026-12-16T12:51:47.269Z",
     "stored_event_ids": [
-      "20261214-malawi-kangankunde-rare-earth-mine-opening",
-      "20261215-kyiv-attack-heating-disruption"
+      "20261215-pakistan-pasni-security-statement",
+      "20261216-dominica-general-election"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:1a629ac4d7baa5312fe1aeae",
-        "reason": "Dawn具体URL无法访问，未核实事件事实及公共影响。"
-      },
-      {
-        "lead_id": "lead:549b67ea4458216b883c0173",
-        "reason": "DW具体报道无法访问；需要与已有帕斯尼事件核对主体及日期，避免重复。"
-      },
-      {
-        "lead_id": "lead:83c7bbc98c18a81db6e7e0a2",
-        "reason": "Anadolu原文访问失败；另见转述媒体引用匿名医源，但尚不能核准死亡原因及撤离限制的核心指控，且转述媒体未登记。"
-      },
-      {
-        "lead_id": "lead:98127acca4b136a5c19954d3",
-        "reason": "LB.ua具体链接无法访问；未取得该地方通报。"
-      },
-      {
-        "lead_id": "lead:b2af753c1a813bdd770567aa",
-        "reason": "半岛电视台具体视频不可访问，未获正文或转录，不能判断有无事实增量。"
-      },
-      {
-        "lead_id": "lead:f3a9be605658b564f926ac32",
-        "reason": "Anadolu具体报道无法访问；需要核对声明与已刊巴基斯坦安全事件关系。"
-      },
-      {
-        "lead_id": "lead:916cfe0fb3cc4d3732377065",
-        "reason": "再次访问Daily Star失败，地方案件的影响和责任未核对。"
-      },
-      {
-        "lead_id": "lead:e1c66414426139d4d5f45a35",
-        "reason": "CBC具体文章再次访问失败，不能核准清真寺重开事实。"
-      },
-      {
-        "lead_id": "lead:323744d86611bb4e9d5a59fd",
-        "reason": "已核读LB.ua 12月11日报道，州方称热电厂今冬无法恢复运行；LB.ua不在现行登记域名，补搜未取得已登记媒体具体原文；待核准来源准入。"
-      },
-      {
-        "lead_id": "lead:62cb42d9b1b8e60aea66d94c",
-        "reason": "Hiiraan具体文章再次无法访问，未获地方警方通报全文。"
-      },
-      {
-        "lead_id": "lead:5d9f9793fe5077ff54a5e250",
-        "reason": "UN News具体文章不可访问，未取得流离失所者评估正文。"
-      },
-      {
-        "lead_id": "lead:5df79504f1a0cef9b11770e0",
-        "reason": "已核读ABS-CBN 12月7日报道，仅证实菲方关于三艘船位置的声明，未证明聊天标题所称外交交涉阶段；ABS-CBN尚未登记。需核查外交原始声明及已刊事件对应。"
-      },
-      {
-        "lead_id": "lead:61c50e5f5200b8a368cbf3f5",
-        "reason": "France24具体原文不可访问；仅标题不足以作为已审核排除依据，内容提示娱乐奖项，低优先级。"
-      }
-    ],
-    "rejected_count": 3
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-16",
@@ -369,7 +316,7 @@
         "recent_new_events": 14,
         "older_backfills": 1,
         "earlier_event_dates": 13,
-        "updated_events": 4,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -389,8 +336,8 @@
         "target_gap": 0
       },
       "美洲": {
-        "new_publications": 12,
-        "recent_new_events": 9,
+        "new_publications": 13,
+        "recent_new_events": 10,
         "older_backfills": 3,
         "earlier_event_dates": 12,
         "updated_events": 3,
@@ -398,7 +345,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "非洲": {
         "new_publications": 12,

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:47:24+00:00",
+  "generated_at": "2026-12-16T00:50:49+00:00",
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 54,
-      "pending": 11359,
-      "processed": 513,
-      "recheck_due": 70,
-      "retry_due": 159,
+      "held": 56,
+      "pending": 11354,
+      "processed": 519,
+      "recheck_due": 73,
+      "retry_due": 153,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-16T00:47:24+00:00",
+    "generated_at": "2026-12-16T00:50:49+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 215,
-      "due": 194,
-      "closed": 178
+      "open": 212,
+      "due": 183,
+      "closed": 182
     },
     "due_items": [
       {
@@ -294,29 +294,63 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 182
+    "remaining_due": 171
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261216-0850-a-004700459.json",
-    "reviewed_at": "2026-12-16T00:47:00.459Z",
+    "audit_file": "data/editorial-runs/20261216-0850-b-005021662.json",
+    "reviewed_at": "2026-12-16T00:50:21.662Z",
     "stored_event_ids": [
-      "20261214-iran-blockade-breaking-order",
-      "20261214-qatar-al-kharsaah-lng-incident",
-      "20261215-fiji-household-financial-resilience"
+      "20261205-yemen-telecom-investment-plan",
+      "20261210-colombia-antioquia-farc-operation",
+      "20261210-us-house-iran-war-resolution",
+      "20261211-iaea-grossi-iran-quote-dispute"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 3
+    "held": [
+      {
+        "lead_id": "lead:49b43527b7ef99d6496580d4",
+        "reason": "LB.ua实际核读，地方当局12月13日袭击通报；该域名未登记，尚未找到能核对同一具体事件的登记来源，不能把其他日期袭击当作同一事件。"
+      },
+      {
+        "lead_id": "lead:ba10c257ff9e3c05fd2dbf75",
+        "reason": "已读阿纳多卢社报道及当事议员回应，核心归因涉及严重争议；尚不能核定执法部门原始材料或直接证据，不发布推断性归责。"
+      },
+      {
+        "lead_id": "lead:f84626c45d47e7867c6a7902",
+        "reason": "LB.ua实际核读12月13日地方通报；登记来源尚未核到同一通报，不能直接通过未登记来源门禁。"
+      },
+      {
+        "lead_id": "lead:001cd890c3af2a280bcd501a",
+        "reason": "CBC具体链接打开失败，无法核读正文；地方警务事件暂不从标题认定。"
+      },
+      {
+        "lead_id": "lead:07117dddbddb37a93e8f4b3c",
+        "reason": "Daily Star原文打开失败，另检索BSS转述，但未登记且尚未核对原始材料中的数字差异。"
+      },
+      {
+        "lead_id": "lead:976186d57b8228e7e5d9007b",
+        "reason": "RNZ具体链接打开失败，尚无可核读同一撤离解除事件的原文。"
+      },
+      {
+        "lead_id": "lead:f7bada6e0713783a646759f2",
+        "reason": "Daily Star具体链接打开失败；另搜只获不同日期或不同事件的袭击，无法核对本条时间主体及伤亡。"
+      },
+      {
+        "lead_id": "20261211-serbia-presidential-final-candidates",
+        "reason": "Publication gate: editorial-da68bcc13ec74da480560737.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
+      }
+    ],
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-16",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 11,
+        "new_publications": 12,
         "recent_new_events": 11,
-        "older_backfills": 0,
-        "earlier_event_dates": 11,
+        "older_backfills": 1,
+        "earlier_event_dates": 12,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -325,10 +359,10 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 6,
+        "new_publications": 7,
         "recent_new_events": 6,
-        "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "older_backfills": 1,
+        "earlier_event_dates": 7,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -337,11 +371,11 @@
         "target_gap": 4
       },
       "美洲": {
-        "new_publications": 7,
+        "new_publications": 8,
         "recent_new_events": 6,
-        "older_backfills": 1,
-        "earlier_event_dates": 7,
-        "updated_events": 0,
+        "older_backfills": 2,
+        "earlier_event_dates": 8,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -394,13 +428,14 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20261210-us-house-iran-war-resolution",
         "20261214-iran-blockade-breaking-order",
         "20261214-qatar-al-kharsaah-lng-incident",
         "20261215-iran-us-islamabad-deal-hormuz-conditional",
         "20261215-iraq-basra-pure-point-tanker-incident",
         "20261215-iraq-militia-disband-order"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

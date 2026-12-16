@@ -1,15 +1,61 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T03:41:35+00:00",
+  "generated_at": "2026-12-16T04:56:02+00:00",
   "counts": {
-    "held": 56,
-    "pending": 11777,
-    "processed": 523,
-    "recheck_due": 73,
-    "retry_due": 150,
+    "held": 48,
+    "pending": 11771,
+    "processed": 525,
+    "recheck_due": 77,
+    "retry_due": 158,
     "update_candidate": 24
   },
   "entries": [
+    {
+      "lead_id": "lead:5ce9e71cd77e88f094e48661",
+      "title": "更正：加拿大技术稳定委员会倡议已于12月9日在国会提出",
+      "urls": [
+        "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1",
+        "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy"
+      ],
+      "reported_claim": "加拿大总理办公室公开的12月9日国会讲话已阐述国际技术稳定委员会构想。12月14日美联社报道可核作G20场合继续推动，不表述为首次提出、机构成立或G20共同通过。拟合并至既有记录并补一手来源，不另计新事件。",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ba4fdd0bb5a71c3a8cd43df07f42c3adab03a9c1d43b1c7387d339d66cb1c5c7"
+      ],
+      "observations": [
+        {
+          "input_id": "20261215-canada-g20-ai-prior-announcement-correction",
+          "version": "ba4fdd0bb5a71c3a8cd43df07f42c3adab03a9c1d43b1c7387d339d66cb1c5c7",
+          "title": "更正：加拿大技术稳定委员会倡议已于12月9日在国会提出",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "20261215-canada-g20-ai-prior-announcement-correction"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [
+        "20261212-trump-putin-g20-attendance",
+        "20261214-au-g20-south-africa-exclusion-response",
+        "20261214-canada-g20-ai-technology-stability-board",
+        "20261214-us-india-g20-trade-signing",
+        "20261214-us-vietnam-g20-trade-signing"
+      ],
+      "verification": "pending",
+      "priority_hint": 3,
+      "priority_reason": "correction_hint",
+      "latest_observed_at": null,
+      "first_seen_at": null
+    },
     {
       "lead_id": "lead:dce644f22840fc6dbf83bb7e",
       "title": "Pakistan military says 10 civilians, 1 soldier killed in militant attack in southwest",
@@ -321,6 +367,357 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-16T01:51:58+00:00",
       "first_seen_at": "2026-12-16T01:51:58+00:00"
+    },
+    {
+      "lead_id": "lead:25571f49a8e2a80af6ba70d0",
+      "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
+      "urls": [
+        "https://www.cbc.ca/news/world/gaza-baby-survives-strike-in-mother-womb-9.7461380?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fe4bb8ef9540c069a3c635b824a1f0ed3f4ea58643338d6365443435701d2fb4"
+      ],
+      "observations": [
+        {
+          "input_id": "84ab31944b84fa2917601bd6614cfae1ed43e400bdf0ef678cf44f0391a15ed4",
+          "version": "fe4bb8ef9540c069a3c635b824a1f0ed3f4ea58643338d6365443435701d2fb4",
+          "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "84ab31944b84fa2917601bd6614cfae1ed43e400bdf0ef678cf44f0391a15ed4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "CBC具体文章不可访问；原库有新生儿救治记录，无法确认是否同一病例或有新事实。",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:3025ee6097c8500a1585ea06",
+      "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
+      "urls": [
+        "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "41b756f0d86c9fede73afb61cbe635fccfac6d946368a918e83a30741e471441"
+      ],
+      "observations": [
+        {
+          "input_id": "5abbb1bee00447ed78a59cc10ff8d6d8b5cd1301fb46fc1f0564afb36480e91f",
+          "version": "41b756f0d86c9fede73afb61cbe635fccfac6d946368a918e83a30741e471441",
+          "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5abbb1bee00447ed78a59cc10ff8d6d8b5cd1301fb46fc1f0564afb36480e91f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS具体文章不可访问；原库已有内阁批准调查委员会事件，无法核对是否新细节。",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:448b39641b65cc462a160ca2",
+      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c62c6d682943432f53461c0db04c9508a112c36ed0ad350dd3bf2d7dc9a6fed6"
+      ],
+      "observations": [
+        {
+          "input_id": "262b8360bf4e63d84e29443a14b53100e6aa80d1a5ee009be71f08085daf594c",
+          "version": "c62c6d682943432f53461c0db04c9508a112c36ed0ad350dd3bf2d7dc9a6fed6",
+          "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "262b8360bf4e63d84e29443a14b53100e6aa80d1a5ee009be71f08085daf594c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:6050e0b0a57aeb35236abb67",
+      "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c45ee4a92ba6bb5a03619a856be7d16699c2691025dae9f0c4920931cdd2fb4e"
+      ],
+      "observations": [
+        {
+          "input_id": "a95c139c73efef33f93047afddc25dc1b9791ce934fcaf47e8b7454acb541c59",
+          "version": "c45ee4a92ba6bb5a03619a856be7d16699c2691025dae9f0c4920931cdd2fb4e",
+          "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a95c139c73efef33f93047afddc25dc1b9791ce934fcaf47e8b7454acb541c59"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台具体RSS链接不可访问，未取得正文；既有宗教场所袭击调查已入库，不能确定增量。",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:6afbed8dca40c17ffda736f7",
+      "title": "Man shot dead, brother hurt in Kech drone attack",
+      "urls": [
+        "https://www.dawn.com/news/2051309/man-shot-dead-brother-hurt-in-kech-drone-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e9a7a3bf1d66016b45a9a09cfbbf14c456fe9b1257157fe2b60c6004befd6b9a"
+      ],
+      "observations": [
+        {
+          "input_id": "f55fa537e08730db1fbd539626b8bf6ab84c1563ba91069fc6afbd15e9f368b7",
+          "version": "e9a7a3bf1d66016b45a9a09cfbbf14c456fe9b1257157fe2b60c6004befd6b9a",
+          "title": "Man shot dead, brother hurt in Kech drone attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f55fa537e08730db1fbd539626b8bf6ab84c1563ba91069fc6afbd15e9f368b7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Dawn具体原文不可访问，未能核对报道日期、责任及实际内容。",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:6c5aad0ef6f045f2261796d2",
+      "title": "PREMIUM Samoa Government Australia remembers Bondi victims in terror attack 15 December 2026, 11:00AM",
+      "urls": [
+        "https://www.samoaobserver.ws/category/samoa/123628"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f71020898a328142f9a62976b146d4d7e3f61ff002503dfc6735157050b78d74"
+      ],
+      "observations": [
+        {
+          "input_id": "b3d40fecbea8953b3d18d52b38ed807f3a9d70a0cf597e4cb1f328e65663351f",
+          "version": "f71020898a328142f9a62976b146d4d7e3f61ff002503dfc6735157050b78d74",
+          "title": "PREMIUM Samoa Government Australia remembers Bondi victims in terror attack 15 December 2026, 11:00AM",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b3d40fecbea8953b3d18d52b38ed807f3a9d70a0cf597e4cb1f328e65663351f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Samoa Observer具体报道不可访问；未确认当地政府表态或新增事实。",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:862a9e29b8d38774b9a21feb",
+      "title": "卡拉斯：欧盟就第22轮对俄制裁达成政治协议",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261215/4509097_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "75c50c2a0eb8fb7e4234a5e5fce27c634a47b86e86d7835a043df59844de21e3"
+      ],
+      "observations": [
+        {
+          "input_id": "2a86e1ffc5f66c2038fc6fd73570380205b27dc0b56fba5e186914ef8deb4a14",
+          "version": "75c50c2a0eb8fb7e4234a5e5fce27c634a47b86e86d7835a043df59844de21e3",
+          "title": "卡拉斯：欧盟就第22轮对俄制裁达成政治协议",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "2a86e1ffc5f66c2038fc6fd73570380205b27dc0b56fba5e186914ef8deb4a14"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:a138bba8dfafc39f6c7c27b6",
+      "title": "Kuwait condemns Iranian drone attack on US airbase",
+      "urls": [
+        "https://www.dawn.com/news/2051318/kuwait-condemns-iranian-drone-attack-on-us-airbase"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "63b6f82b054f886e0b93a11e529dafc7d7251507211b767587fb7b640f697ccb"
+      ],
+      "observations": [
+        {
+          "input_id": "bbf72018d070b69400c2c86f0ff6fa3729f140652b820bef9bbb6cedfde0e915",
+          "version": "63b6f82b054f886e0b93a11e529dafc7d7251507211b767587fb7b640f697ccb",
+          "title": "Kuwait condemns Iranian drone attack on US airbase",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bbf72018d070b69400c2c86f0ff6fa3729f140652b820bef9bbb6cedfde0e915"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Dawn及科威特外交部具体链接不可访问；既有12月14日事件已含科威特谴责，尚无法确认本线索有新进展。",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:a66631d6fce29e320f16b7ab",
+      "title": "G20 Summit: Macron Says Sanctions on Russia Will Be Lifted Only If It Ends the War Against Ukraine",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/14/54560_g20_summit_macron_says_sanctions.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d326b78bb5ee3315f5f42f592a2a58f43c042a2fe31c8aae43c90682a2e917df"
+      ],
+      "observations": [
+        {
+          "input_id": "dbaf5fef541733651306b479f8d5435d872ec411f7971cec00e997177553c851",
+          "version": "d326b78bb5ee3315f5f42f592a2a58f43c042a2fe31c8aae43c90682a2e917df",
+          "title": "G20 Summit: Macron Says Sanctions on Russia Will Be Lifted Only If It Ends the War Against Ukraine",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "dbaf5fef541733651306b479f8d5435d872ec411f7971cec00e997177553c851"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已读LB具体报道，法国总统G20表态与既有峰会事件相关，但LB未登记为可单源发布媒体，未确认有独立实质进展。",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
       "lead_id": "lead:5cbac963a0ee46bea2deea7c",
@@ -2053,6 +2450,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
+      "lead_id": "lead:68eb21df2e97b85c4381f44f",
+      "title": "News FIU flags 26 compliance breaches The Financial Intelligence Unit identified 26 cases of non-compliance among financial institutions last year. December 9, 2026 5:05 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/fiu-flags-26-compliance-breaches/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bb6c811a2f29f93e7e8b60afe742c12d453abefb458c4c03053908ac922bdc87"
+      ],
+      "observations": [
+        {
+          "input_id": "79fbacea9c0439dd14da61708693e022209463ef47bac3d69cd264f11d60d7d6",
+          "version": "bb6c811a2f29f93e7e8b60afe742c12d453abefb458c4c03053908ac922bdc87",
+          "title": "News FIU flags 26 compliance breaches The Financial Intelligence Unit identified 26 cases of non-compliance among financial institutions last year. December 9, 2026 5:05 pm",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "79fbacea9c0439dd14da61708693e022209463ef47bac3d69cd264f11d60d7d6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [
+        "20261209-fiji-fiu-compliance-review"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-09T11:06:54+00:00",
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
@@ -301032,6 +301470,45 @@
       "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
+      "lead_id": "lead:695a0750cabfac5776366bf1",
+      "title": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte",
+      "urls": [
+        "https://www.bbc.com/mundo/articles/cmd71843zeqgo?at_medium=RSS&at_campaign=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c32acbb5f9d96da0c857d0d83b577c311a2f453259c96d5eef726375576e880c"
+      ],
+      "observations": [
+        {
+          "input_id": "4d7822021c6502dd177c66601b864e0b5d7fe51592cb2aecd405a1ce4088d8aa",
+          "version": "c32acbb5f9d96da0c857d0d83b577c311a2f453259c96d5eef726375576e880c",
+          "title": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4d7822021c6502dd177c66601b864e0b5d7fe51592cb2aecd405a1ce4088d8aa"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "BBC西语具体链接不可访问，未核实报道中的指控与证据范围。",
+      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
       "lead_id": "lead:6c176ac35e3e13f6edf79867",
       "title": "Legal aid: benefit checks with the DWP restored",
       "urls": [
@@ -311781,240 +312258,6 @@
       ],
       "candidate_ids": [
         "669608b447023a6812ee0fff374617726c6a0875abceec1329e8f1cc0ff519de"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:53+00:00",
-      "first_seen_at": "2026-12-09T11:06:53+00:00"
-    },
-    {
-      "lead_id": "lead:9d16f03caa8cc001b09e2f37",
-      "title": "Türkiye’s AJet targets 15% capacity growth in 2027, eyes youngest fleet",
-      "urls": [
-        "https://www.aa.com.tr/en/economy/-turkiye-s-ajet-targets-15-capacity-growth-in-2027-eyes-youngest-fleet/4152811"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6ea409736132dd70598f3d866c176f757c4c06230a81c7d02b83efdc80293e6e"
-      ],
-      "observations": [
-        {
-          "input_id": "8b513cb03c64c05ea02857ae8dd3455ce25d388f7546dbb883aba58df96a2adc",
-          "version": "6ea409736132dd70598f3d866c176f757c4c06230a81c7d02b83efdc80293e6e",
-          "title": "Türkiye’s AJet targets 15% capacity growth in 2027, eyes youngest fleet",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8b513cb03c64c05ea02857ae8dd3455ce25d388f7546dbb883aba58df96a2adc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:53+00:00",
-      "first_seen_at": "2026-12-09T11:06:53+00:00"
-    },
-    {
-      "lead_id": "lead:a5152c758b49a357f9b19a56",
-      "title": "Eight East Asian football associations endorse Infantino for FIFA reelection",
-      "urls": [
-        "https://www.aa.com.tr/en/sports/eight-east-asian-football-associations-endorse-infantino-for-fifa-reelection/4152828"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e4949bbd06f6e075401f2ff8eca83609f26b835ecc6b14909be1fab132a5e8ec"
-      ],
-      "observations": [
-        {
-          "input_id": "01831d6c69fd91274ca0598aaf18e039813d3dc52b8c1d98c906dcd7d5580c94",
-          "version": "e4949bbd06f6e075401f2ff8eca83609f26b835ecc6b14909be1fab132a5e8ec",
-          "title": "Eight East Asian football associations endorse Infantino for FIFA reelection",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "01831d6c69fd91274ca0598aaf18e039813d3dc52b8c1d98c906dcd7d5580c94"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:53+00:00",
-      "first_seen_at": "2026-12-09T11:06:53+00:00"
-    },
-    {
-      "lead_id": "lead:a85cb0fac9f2177d4761eab8",
-      "title": "France cuts growth forecasts, seeks extra budget savings",
-      "urls": [
-        "https://www.aa.com.tr/en/europe/france-cuts-growth-forecasts-seeks-extra-budget-savings/4152850"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0a502e0c71d5982e7829f5f6b7b6f474b596199ec0aa91f1750139f9b828f4e0"
-      ],
-      "observations": [
-        {
-          "input_id": "e85f00f49983dbc49f3bd509c5a9ea13f7e98322267d351d361c9e0b2b2d772e",
-          "version": "0a502e0c71d5982e7829f5f6b7b6f474b596199ec0aa91f1750139f9b828f4e0",
-          "title": "France cuts growth forecasts, seeks extra budget savings",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e85f00f49983dbc49f3bd509c5a9ea13f7e98322267d351d361c9e0b2b2d772e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:53+00:00",
-      "first_seen_at": "2026-12-09T11:06:53+00:00"
-    },
-    {
-      "lead_id": "lead:af261ef057b5b448a312cd54",
-      "title": "Spanish commentator apologises after racist remarks allegation about Gukesh",
-      "urls": [
-        "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "90bb47189fd8edc68cb9a390851eb07754abc8fb1887ea23b4845b1f9f4727c3"
-      ],
-      "observations": [
-        {
-          "input_id": "5b34d7e7ac3508366c2c91f6255716191f44ac3eb143c6dd43da9756f11a7522",
-          "version": "90bb47189fd8edc68cb9a390851eb07754abc8fb1887ea23b4845b1f9f4727c3",
-          "title": "Spanish commentator apologises after racist remarks allegation about Gukesh",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "5b34d7e7ac3508366c2c91f6255716191f44ac3eb143c6dd43da9756f11a7522"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:53+00:00",
-      "first_seen_at": "2026-12-09T11:06:53+00:00"
-    },
-    {
-      "lead_id": "lead:b0db4829f6b52f96cb287004",
-      "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
-      "urls": [
-        "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1f89be3f8910fe73b6eb919c818b399808892c385acebcbcc6b50741e39222b1"
-      ],
-      "observations": [
-        {
-          "input_id": "21af56ee0bfdeae6bf43b6119da8a2c1f1e3b3e6f5118091fbb15eb42de331a4",
-          "version": "1f89be3f8910fe73b6eb919c818b399808892c385acebcbcc6b50741e39222b1",
-          "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "21af56ee0bfdeae6bf43b6119da8a2c1f1e3b3e6f5118091fbb15eb42de331a4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:53+00:00",
-      "first_seen_at": "2026-12-09T11:06:53+00:00"
-    },
-    {
-      "lead_id": "lead:b0e737905143ee98dbf7be75",
-      "title": "Cricket Australia will consider apologising for Sandpapergate punishments",
-      "urls": [
-        "https://www.aljazeera.com/sports/2026/12/9/cricket-australia-will-consider-apologising-for-sandpapergate-punishments?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bd83a1289f994c5b314e38e0c9ec1bd826ba16557b338f8162207460c11f48d6"
-      ],
-      "observations": [
-        {
-          "input_id": "6a76affbe48c0ba3d7a994f47b77f71691e5dd276ef112ad59cf85988e6893d6",
-          "version": "bd83a1289f994c5b314e38e0c9ec1bd826ba16557b338f8162207460c11f48d6",
-          "title": "Cricket Australia will consider apologising for Sandpapergate punishments",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "6a76affbe48c0ba3d7a994f47b77f71691e5dd276ef112ad59cf85988e6893d6"
       ],
       "channels": [
         "discovery"
@@ -469443,52 +469686,6 @@
       "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
-      "lead_id": "lead:5ce9e71cd77e88f094e48661",
-      "title": "更正：加拿大技术稳定委员会倡议已于12月9日在国会提出",
-      "urls": [
-        "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1",
-        "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy"
-      ],
-      "reported_claim": "加拿大总理办公室公开的12月9日国会讲话已阐述国际技术稳定委员会构想。12月14日美联社报道可核作G20场合继续推动，不表述为首次提出、机构成立或G20共同通过。拟合并至既有记录并补一手来源，不另计新事件。",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ba4fdd0bb5a71c3a8cd43df07f42c3adab03a9c1d43b1c7387d339d66cb1c5c7"
-      ],
-      "observations": [
-        {
-          "input_id": "20261215-canada-g20-ai-prior-announcement-correction",
-          "version": "ba4fdd0bb5a71c3a8cd43df07f42c3adab03a9c1d43b1c7387d339d66cb1c5c7",
-          "title": "更正：加拿大技术稳定委员会倡议已于12月9日在国会提出",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "20261215-canada-g20-ai-prior-announcement-correction"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [
-        "20261212-trump-putin-g20-attendance",
-        "20261214-au-g20-south-africa-exclusion-response",
-        "20261214-canada-g20-ai-technology-stability-board",
-        "20261214-us-india-g20-trade-signing",
-        "20261214-us-vietnam-g20-trade-signing"
-      ],
-      "verification": "pending",
-      "priority_hint": 3,
-      "priority_reason": "correction_hint",
-      "latest_observed_at": null,
-      "first_seen_at": null
-    },
-    {
       "lead_id": "lead:ab6cdbf07734bdbb9534aa28",
       "title": "哈马斯军事翼负责人死亡报道的后续更正线索",
       "urls": [
@@ -470393,45 +470590,6 @@
       "first_seen_at": "2026-12-15T04:58:07+00:00"
     },
     {
-      "lead_id": "lead:25571f49a8e2a80af6ba70d0",
-      "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
-      "urls": [
-        "https://www.cbc.ca/news/world/gaza-baby-survives-strike-in-mother-womb-9.7461380?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fe4bb8ef9540c069a3c635b824a1f0ed3f4ea58643338d6365443435701d2fb4"
-      ],
-      "observations": [
-        {
-          "input_id": "84ab31944b84fa2917601bd6614cfae1ed43e400bdf0ef678cf44f0391a15ed4",
-          "version": "fe4bb8ef9540c069a3c635b824a1f0ed3f4ea58643338d6365443435701d2fb4",
-          "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "84ab31944b84fa2917601bd6614cfae1ed43e400bdf0ef678cf44f0391a15ed4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "CBC具体文章不可访问；原库有新生儿救治记录，无法确认是否同一病例或有新事实。",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
       "lead_id": "lead:2632a0f6275f3e0792069297",
       "title": "Zelenskyy Says Ceasefire Agreed for Three Holiday Periods, Ukraine Ready to Uphold It",
       "urls": [
@@ -470508,201 +470666,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:3025ee6097c8500a1585ea06",
-      "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
-      "urls": [
-        "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "41b756f0d86c9fede73afb61cbe635fccfac6d946368a918e83a30741e471441"
-      ],
-      "observations": [
-        {
-          "input_id": "5abbb1bee00447ed78a59cc10ff8d6d8b5cd1301fb46fc1f0564afb36480e91f",
-          "version": "41b756f0d86c9fede73afb61cbe635fccfac6d946368a918e83a30741e471441",
-          "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5abbb1bee00447ed78a59cc10ff8d6d8b5cd1301fb46fc1f0564afb36480e91f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "PBS具体文章不可访问；原库已有内阁批准调查委员会事件，无法核对是否新细节。",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:448b39641b65cc462a160ca2",
-      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c62c6d682943432f53461c0db04c9508a112c36ed0ad350dd3bf2d7dc9a6fed6"
-      ],
-      "observations": [
-        {
-          "input_id": "262b8360bf4e63d84e29443a14b53100e6aa80d1a5ee009be71f08085daf594c",
-          "version": "c62c6d682943432f53461c0db04c9508a112c36ed0ad350dd3bf2d7dc9a6fed6",
-          "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "262b8360bf4e63d84e29443a14b53100e6aa80d1a5ee009be71f08085daf594c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:6050e0b0a57aeb35236abb67",
-      "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c45ee4a92ba6bb5a03619a856be7d16699c2691025dae9f0c4920931cdd2fb4e"
-      ],
-      "observations": [
-        {
-          "input_id": "a95c139c73efef33f93047afddc25dc1b9791ce934fcaf47e8b7454acb541c59",
-          "version": "c45ee4a92ba6bb5a03619a856be7d16699c2691025dae9f0c4920931cdd2fb4e",
-          "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a95c139c73efef33f93047afddc25dc1b9791ce934fcaf47e8b7454acb541c59"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台具体RSS链接不可访问，未取得正文；既有宗教场所袭击调查已入库，不能确定增量。",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:6afbed8dca40c17ffda736f7",
-      "title": "Man shot dead, brother hurt in Kech drone attack",
-      "urls": [
-        "https://www.dawn.com/news/2051309/man-shot-dead-brother-hurt-in-kech-drone-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e9a7a3bf1d66016b45a9a09cfbbf14c456fe9b1257157fe2b60c6004befd6b9a"
-      ],
-      "observations": [
-        {
-          "input_id": "f55fa537e08730db1fbd539626b8bf6ab84c1563ba91069fc6afbd15e9f368b7",
-          "version": "e9a7a3bf1d66016b45a9a09cfbbf14c456fe9b1257157fe2b60c6004befd6b9a",
-          "title": "Man shot dead, brother hurt in Kech drone attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f55fa537e08730db1fbd539626b8bf6ab84c1563ba91069fc6afbd15e9f368b7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Dawn具体原文不可访问，未能核对报道日期、责任及实际内容。",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:6c5aad0ef6f045f2261796d2",
-      "title": "PREMIUM Samoa Government Australia remembers Bondi victims in terror attack 15 December 2026, 11:00AM",
-      "urls": [
-        "https://www.samoaobserver.ws/category/samoa/123628"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f71020898a328142f9a62976b146d4d7e3f61ff002503dfc6735157050b78d74"
-      ],
-      "observations": [
-        {
-          "input_id": "b3d40fecbea8953b3d18d52b38ed807f3a9d70a0cf597e4cb1f328e65663351f",
-          "version": "f71020898a328142f9a62976b146d4d7e3f61ff002503dfc6735157050b78d74",
-          "title": "PREMIUM Samoa Government Australia remembers Bondi victims in terror attack 15 December 2026, 11:00AM",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b3d40fecbea8953b3d18d52b38ed807f3a9d70a0cf597e4cb1f328e65663351f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Samoa Observer具体报道不可访问；未确认当地政府表态或新增事实。",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-15T03:41:56+00:00",
       "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
@@ -470789,45 +470752,6 @@
       "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:862a9e29b8d38774b9a21feb",
-      "title": "卡拉斯：欧盟就第22轮对俄制裁达成政治协议",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261215/4509097_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "75c50c2a0eb8fb7e4234a5e5fce27c634a47b86e86d7835a043df59844de21e3"
-      ],
-      "observations": [
-        {
-          "input_id": "2a86e1ffc5f66c2038fc6fd73570380205b27dc0b56fba5e186914ef8deb4a14",
-          "version": "75c50c2a0eb8fb7e4234a5e5fce27c634a47b86e86d7835a043df59844de21e3",
-          "title": "卡拉斯：欧盟就第22轮对俄制裁达成政治协议",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "2a86e1ffc5f66c2038fc6fd73570380205b27dc0b56fba5e186914ef8deb4a14"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
       "lead_id": "lead:9002dcc555c9c1e68ac95421",
       "title": "‘Pray that everything turns out well’: Tropical Cyclone Yani enters Cook...",
       "urls": [
@@ -470903,84 +470827,6 @@
       "related_event_ids": [
         "20261211-saudi-western-air-defense-statement"
       ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:a138bba8dfafc39f6c7c27b6",
-      "title": "Kuwait condemns Iranian drone attack on US airbase",
-      "urls": [
-        "https://www.dawn.com/news/2051318/kuwait-condemns-iranian-drone-attack-on-us-airbase"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "63b6f82b054f886e0b93a11e529dafc7d7251507211b767587fb7b640f697ccb"
-      ],
-      "observations": [
-        {
-          "input_id": "bbf72018d070b69400c2c86f0ff6fa3729f140652b820bef9bbb6cedfde0e915",
-          "version": "63b6f82b054f886e0b93a11e529dafc7d7251507211b767587fb7b640f697ccb",
-          "title": "Kuwait condemns Iranian drone attack on US airbase",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bbf72018d070b69400c2c86f0ff6fa3729f140652b820bef9bbb6cedfde0e915"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Dawn及科威特外交部具体链接不可访问；既有12月14日事件已含科威特谴责，尚无法确认本线索有新进展。",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:a66631d6fce29e320f16b7ab",
-      "title": "G20 Summit: Macron Says Sanctions on Russia Will Be Lifted Only If It Ends the War Against Ukraine",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/14/54560_g20_summit_macron_says_sanctions.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d326b78bb5ee3315f5f42f592a2a58f43c042a2fe31c8aae43c90682a2e917df"
-      ],
-      "observations": [
-        {
-          "input_id": "dbaf5fef541733651306b479f8d5435d872ec411f7971cec00e997177553c851",
-          "version": "d326b78bb5ee3315f5f42f592a2a58f43c042a2fe31c8aae43c90682a2e917df",
-          "title": "G20 Summit: Macron Says Sanctions on Russia Will Be Lifted Only If It Ends the War Against Ukraine",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "dbaf5fef541733651306b479f8d5435d872ec411f7971cec00e997177553c851"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已读LB具体报道，法国总统G20表态与既有峰会事件相关，但LB未登记为可单源发布媒体，未确认有独立实质进展。",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -479275,47 +479121,6 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:68eb21df2e97b85c4381f44f",
-      "title": "News FIU flags 26 compliance breaches The Financial Intelligence Unit identified 26 cases of non-compliance among financial institutions last year. December 9, 2026 5:05 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/fiu-flags-26-compliance-breaches/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bb6c811a2f29f93e7e8b60afe742c12d453abefb458c4c03053908ac922bdc87"
-      ],
-      "observations": [
-        {
-          "input_id": "79fbacea9c0439dd14da61708693e022209463ef47bac3d69cd264f11d60d7d6",
-          "version": "bb6c811a2f29f93e7e8b60afe742c12d453abefb458c4c03053908ac922bdc87",
-          "title": "News FIU flags 26 compliance breaches The Financial Intelligence Unit identified 26 cases of non-compliance among financial institutions last year. December 9, 2026 5:05 pm",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "79fbacea9c0439dd14da61708693e022209463ef47bac3d69cd264f11d60d7d6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
-      "related_event_ids": [
-        "20261209-fiji-fiu-compliance-review"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
       "lead_id": "lead:a2446d6d49261c43536f0ce1",
       "title": "Thousands evacuated from riot-hit city as Indonesia makes 'hoax' arrests",
       "urls": [
@@ -479509,6 +479314,47 @@
       "retry_at": "2026-12-10T16:48:39.975000+00:00",
       "related_event_ids": [
         "20261208-us-russia-prisoner-exchange-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-09T11:06:53+00:00",
+      "first_seen_at": "2026-12-09T11:06:53+00:00"
+    },
+    {
+      "lead_id": "lead:a85cb0fac9f2177d4761eab8",
+      "title": "France cuts growth forecasts, seeks extra budget savings",
+      "urls": [
+        "https://www.aa.com.tr/en/europe/france-cuts-growth-forecasts-seeks-extra-budget-savings/4152850"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0a502e0c71d5982e7829f5f6b7b6f474b596199ec0aa91f1750139f9b828f4e0"
+      ],
+      "observations": [
+        {
+          "input_id": "e85f00f49983dbc49f3bd509c5a9ea13f7e98322267d351d361c9e0b2b2d772e",
+          "version": "0a502e0c71d5982e7829f5f6b7b6f474b596199ec0aa91f1750139f9b828f4e0",
+          "title": "France cuts growth forecasts, seeks extra budget savings",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "e85f00f49983dbc49f3bd509c5a9ea13f7e98322267d351d361c9e0b2b2d772e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T04:55:33.781000+00:00",
+      "related_event_ids": [
+        "20261209-france-growth-forecast-budget-savings"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -488865,10 +488711,10 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:695a0750cabfac5776366bf1",
-      "title": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte",
+      "lead_id": "lead:9d16f03caa8cc001b09e2f37",
+      "title": "Türkiye’s AJet targets 15% capacity growth in 2027, eyes youngest fleet",
       "urls": [
-        "https://www.bbc.com/mundo/articles/cmd71843zeqgo?at_medium=RSS&at_campaign=rss"
+        "https://www.aa.com.tr/en/economy/-turkiye-s-ajet-targets-15-capacity-growth-in-2027-eyes-youngest-fleet/4152811"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -488876,32 +488722,188 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c32acbb5f9d96da0c857d0d83b577c311a2f453259c96d5eef726375576e880c"
+        "6ea409736132dd70598f3d866c176f757c4c06230a81c7d02b83efdc80293e6e"
       ],
       "observations": [
         {
-          "input_id": "4d7822021c6502dd177c66601b864e0b5d7fe51592cb2aecd405a1ce4088d8aa",
-          "version": "c32acbb5f9d96da0c857d0d83b577c311a2f453259c96d5eef726375576e880c",
-          "title": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte",
+          "input_id": "8b513cb03c64c05ea02857ae8dd3455ce25d388f7546dbb883aba58df96a2adc",
+          "version": "6ea409736132dd70598f3d866c176f757c4c06230a81c7d02b83efdc80293e6e",
+          "title": "Türkiye’s AJet targets 15% capacity growth in 2027, eyes youngest fleet",
           "needs_review": false,
-          "decision": "held"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
-        "4d7822021c6502dd177c66601b864e0b5d7fe51592cb2aecd405a1ce4088d8aa"
+        "8b513cb03c64c05ea02857ae8dd3455ce25d388f7546dbb883aba58df96a2adc"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "BBC西语具体链接不可访问，未核实报道中的指控与证据范围。",
-      "retry_at": "2026-12-16T04:53:43.039000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T04:55:33.781000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
+      "latest_observed_at": "2026-12-09T11:06:53+00:00",
+      "first_seen_at": "2026-12-09T11:06:53+00:00"
+    },
+    {
+      "lead_id": "lead:a5152c758b49a357f9b19a56",
+      "title": "Eight East Asian football associations endorse Infantino for FIFA reelection",
+      "urls": [
+        "https://www.aa.com.tr/en/sports/eight-east-asian-football-associations-endorse-infantino-for-fifa-reelection/4152828"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e4949bbd06f6e075401f2ff8eca83609f26b835ecc6b14909be1fab132a5e8ec"
+      ],
+      "observations": [
+        {
+          "input_id": "01831d6c69fd91274ca0598aaf18e039813d3dc52b8c1d98c906dcd7d5580c94",
+          "version": "e4949bbd06f6e075401f2ff8eca83609f26b835ecc6b14909be1fab132a5e8ec",
+          "title": "Eight East Asian football associations endorse Infantino for FIFA reelection",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "01831d6c69fd91274ca0598aaf18e039813d3dc52b8c1d98c906dcd7d5580c94"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T04:55:33.781000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T11:06:53+00:00",
+      "first_seen_at": "2026-12-09T11:06:53+00:00"
+    },
+    {
+      "lead_id": "lead:af261ef057b5b448a312cd54",
+      "title": "Spanish commentator apologises after racist remarks allegation about Gukesh",
+      "urls": [
+        "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "90bb47189fd8edc68cb9a390851eb07754abc8fb1887ea23b4845b1f9f4727c3"
+      ],
+      "observations": [
+        {
+          "input_id": "5b34d7e7ac3508366c2c91f6255716191f44ac3eb143c6dd43da9756f11a7522",
+          "version": "90bb47189fd8edc68cb9a390851eb07754abc8fb1887ea23b4845b1f9f4727c3",
+          "title": "Spanish commentator apologises after racist remarks allegation about Gukesh",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "5b34d7e7ac3508366c2c91f6255716191f44ac3eb143c6dd43da9756f11a7522"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T04:55:33.781000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T11:06:53+00:00",
+      "first_seen_at": "2026-12-09T11:06:53+00:00"
+    },
+    {
+      "lead_id": "lead:b0db4829f6b52f96cb287004",
+      "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+      "urls": [
+        "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1f89be3f8910fe73b6eb919c818b399808892c385acebcbcc6b50741e39222b1"
+      ],
+      "observations": [
+        {
+          "input_id": "21af56ee0bfdeae6bf43b6119da8a2c1f1e3b3e6f5118091fbb15eb42de331a4",
+          "version": "1f89be3f8910fe73b6eb919c818b399808892c385acebcbcc6b50741e39222b1",
+          "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "21af56ee0bfdeae6bf43b6119da8a2c1f1e3b3e6f5118091fbb15eb42de331a4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T04:55:33.781000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T11:06:53+00:00",
+      "first_seen_at": "2026-12-09T11:06:53+00:00"
+    },
+    {
+      "lead_id": "lead:b0e737905143ee98dbf7be75",
+      "title": "Cricket Australia will consider apologising for Sandpapergate punishments",
+      "urls": [
+        "https://www.aljazeera.com/sports/2026/12/9/cricket-australia-will-consider-apologising-for-sandpapergate-punishments?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bd83a1289f994c5b314e38e0c9ec1bd826ba16557b338f8162207460c11f48d6"
+      ],
+      "observations": [
+        {
+          "input_id": "6a76affbe48c0ba3d7a994f47b77f71691e5dd276ef112ad59cf85988e6893d6",
+          "version": "bd83a1289f994c5b314e38e0c9ec1bd826ba16557b338f8162207460c11f48d6",
+          "title": "Cricket Australia will consider apologising for Sandpapergate punishments",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "6a76affbe48c0ba3d7a994f47b77f71691e5dd276ef112ad59cf85988e6893d6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T04:55:33.781000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T11:06:53+00:00",
+      "first_seen_at": "2026-12-09T11:06:53+00:00"
     },
     {
       "lead_id": "lead:16f3d3a877968e7b19f88a86",

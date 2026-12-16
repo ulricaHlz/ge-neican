@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T11:30:59+00:00",
+  "generated_at": "2026-12-16T11:32:01+00:00",
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 54,
-      "pending": 11755,
-      "processed": 550,
+      "pending": 12221,
+      "processed": 549,
       "recheck_due": 73,
       "retry_due": 146,
-      "update_candidate": 25
+      "update_candidate": 26
     },
-    "generated_at": "2026-12-16T11:30:59+00:00",
+    "generated_at": "2026-12-16T11:32:01+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -464,14 +464,14 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-16T11:30:58+00:00",
+    "generated_at": "2026-12-16T11:32:01+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 5,
-      "ok": 27,
-      "error": 15,
-      "stale": 5,
-      "freshness_unknown": 14,
+      "ok": 28,
+      "error": 11,
+      "stale": 4,
+      "freshness_unknown": 18,
       "blocked": 4,
       "dated_index": 5
     },
@@ -488,13 +488,13 @@
       },
       {
         "source_id": "AO_CIPRA",
-        "status": "error",
+        "status": "freshness_unknown",
         "url": "https://cipra.gov.ao/noticias",
-        "error": "HTTPError: HTTP Error 429: Too Many Requests",
+        "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-16T03:40:42+00:00",
+        "last_attempt_at": "2026-12-16T11:31:13+00:00",
         "retry_after": null,
-        "consecutive_failures": 1
+        "consecutive_failures": 0
       },
       {
         "source_id": "AS_THAI",
@@ -512,9 +512,9 @@
         "url": "https://www.abs.gov.au/media-centre/media-releases",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-15T03:41:56+00:00",
-        "retry_after": "2026-12-16T03:41:56+00:00",
-        "consecutive_failures": 5
+        "last_attempt_at": "2026-12-16T11:31:13+00:00",
+        "retry_after": "2026-12-17T11:31:13+00:00",
+        "consecutive_failures": 6
       },
       {
         "source_id": "AU_FM",
@@ -542,7 +542,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-16T03:40:42+00:00",
+        "last_attempt_at": "2026-12-16T11:31:13+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -558,13 +558,13 @@
       },
       {
         "source_id": "CD_ACP",
-        "status": "error",
+        "status": "freshness_unknown",
         "url": "https://acp.cd/",
-        "error": "HTTPError: HTTP Error 403: Forbidden",
+        "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-16T03:40:42+00:00",
+        "last_attempt_at": "2026-12-16T11:31:13+00:00",
         "retry_after": null,
-        "consecutive_failures": 1
+        "consecutive_failures": 0
       },
       {
         "source_id": "CL_EMOL",
@@ -597,7 +597,7 @@
         "consecutive_failures": 0
       }
     ],
-    "remaining_attention": 35,
+    "remaining_attention": 34,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

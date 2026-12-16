@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:00:13+00:00",
+  "generated_at": "2026-12-16T05:01:21+00:00",
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -14,12 +14,12 @@
       "retry_due": 155,
       "update_candidate": 25
     },
-    "generated_at": "2026-12-16T05:00:13+00:00",
+    "generated_at": "2026-12-16T05:01:21+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 210,
+      "open": 211,
       "due": 203,
       "closed": 196
     },
@@ -297,19 +297,17 @@
     "remaining_due": 191
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261216-1250-formatfix-045939073.json",
-    "reviewed_at": "2026-12-16T04:59:39.073Z",
-    "stored_event_ids": [
-      "20261207-uk-crimea-platform-burnham-speech",
-      "20261215-cuba-pardon-announcement",
-      "20261215-kyiv-attack-heating-disruption",
-      "20261215-zelensky-conditional-step-aside",
-      "20261216-nz-pike-river-mine-manslaughter-charges",
-      "20261216-taipei-shanghai-city-forum"
-    ],
+    "audit_file": "data/editorial-runs/20261216-1250-africa-sourcecheck-050058042.json",
+    "reviewed_at": "2026-12-16T05:00:58.042Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 1
+    "held": [
+      {
+        "lead_id": "20261213-ecowas-aes-abuja-summit",
+        "reason": "实际核读最终公报第20至22条并查看第6页图像、利比里亚广播系统12月15日具体报道；公报确认2027年1月1日起承认区域生物识别身份卡作为旅行证件，黄热病证明仅研究放宽。两来源域名均未进入当前证据政策准入列表，且媒体转述同一公报，不能视为两份独立原始来源。保留原事件，不新增重复卡片。"
+      }
+    ],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-16",

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T04:59:18+00:00",
+  "generated_at": "2026-12-16T05:00:13+00:00",
   "counts": {
-    "held": 54,
-    "pending": 11763,
-    "processed": 529,
+    "held": 53,
+    "pending": 11762,
+    "processed": 531,
     "recheck_due": 77,
-    "retry_due": 156,
-    "update_candidate": 24
+    "retry_due": 155,
+    "update_candidate": 25
   },
   "entries": [
     {
@@ -4376,6 +4376,47 @@
       "retry_at": "2026-12-08T14:36:20+00:00",
       "related_event_ids": [
         "20261206-uk-ukraine-interflex-visit"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:aa9ede2cc50c2705258fc6c9",
+      "title": "PM Speech at the International Crimea Platform: 7 December 2026",
+      "urls": [
+        "https://www.gov.uk/government/speeches/pm-speech-at-the-international-crimea-platform-7-december-2026"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d22d93ed80f3527147dd8da8d4882fc277de73f3bc038434ccf99da9a103fe30"
+      ],
+      "observations": [
+        {
+          "input_id": "ee96b7df019012731e17f953b16d669b1cc9159cb2185944a8afbdfbf00f9138",
+          "version": "d22d93ed80f3527147dd8da8d4882fc277de73f3bc038434ccf99da9a103fe30",
+          "title": "PM Speech at the International Crimea Platform: 7 December 2026",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ee96b7df019012731e17f953b16d669b1cc9159cb2185944a8afbdfbf00f9138"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261207-uk-crimea-platform-burnham-speech"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -424595,45 +424636,6 @@
       "first_seen_at": "2026-12-07T17:24:59+00:00"
     },
     {
-      "lead_id": "lead:7fcd57c7d464b090f4d86c49",
-      "title": "Burnham: Russia Uses Repression to Create an ‘Orwellian Nightmare’ in Occupied Crimea",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/07/53326_burnham_russia_uses_repression.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cdc2298dde22d6c9fd173068a4fa67b9e1853dd413ad64f463bd59d89973a271"
-      ],
-      "observations": [
-        {
-          "input_id": "3f8bca2cbf67ad4c5c8b4d1475401b898502969bc32437803a933f804281fd94",
-          "version": "cdc2298dde22d6c9fd173068a4fa67b9e1853dd413ad64f463bd59d89973a271",
-          "title": "Burnham: Russia Uses Repression to Create an ‘Orwellian Nightmare’ in Occupied Crimea",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "3f8bca2cbf67ad4c5c8b4d1475401b898502969bc32437803a933f804281fd94"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "核读LB.ua 12月7日伦敦克里米亚平台峰会发言，媒体未登记，所引政治犯统计和严重指控须进一步核读英国政府或已登记媒体具体原文。",
-      "retry_at": "2026-12-12T22:51:42.553000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T17:24:59+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
-    },
-    {
       "lead_id": "lead:82dea3a7843f9ec2c3536853",
       "title": "New York Times to acquire film community platform Letterboxd for $330M US",
       "urls": [
@@ -431951,45 +431953,6 @@
       ],
       "candidate_ids": [
         "e2f9b3ec6850b2d8e8e3aa7b85d33db8015dad67fedaad632174bf9419f42c91"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:aa9ede2cc50c2705258fc6c9",
-      "title": "PM Speech at the International Crimea Platform: 7 December 2026",
-      "urls": [
-        "https://www.gov.uk/government/speeches/pm-speech-at-the-international-crimea-platform-7-december-2026"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d22d93ed80f3527147dd8da8d4882fc277de73f3bc038434ccf99da9a103fe30"
-      ],
-      "observations": [
-        {
-          "input_id": "ee96b7df019012731e17f953b16d669b1cc9159cb2185944a8afbdfbf00f9138",
-          "version": "d22d93ed80f3527147dd8da8d4882fc277de73f3bc038434ccf99da9a103fe30",
-          "title": "PM Speech at the International Crimea Platform: 7 December 2026",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ee96b7df019012731e17f953b16d669b1cc9159cb2185944a8afbdfbf00f9138"
       ],
       "channels": [
         "discovery"
@@ -469511,7 +469474,7 @@
           "version": "7b5de4d09d566908dff87a87af653662fc314a9fa4bec819a40f518f468ac000",
           "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -469520,9 +469483,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "France24直播链接不可访问；已查路透G20综述及半岛电视台峰会报道，未取得该具体袭击的独立正文。",
-      "retry_at": "2026-12-17T04:56:26.358000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T04:59:39.073000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -488546,7 +488509,7 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-17T04:58:54.522000+00:00",
+      "retry_at": "2026-12-17T04:59:39.073000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -491394,6 +491357,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-13T12:54:44.413000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T17:24:59+00:00",
+      "first_seen_at": "2026-12-07T17:24:59+00:00"
+    },
+    {
+      "lead_id": "lead:7fcd57c7d464b090f4d86c49",
+      "title": "Burnham: Russia Uses Repression to Create an ‘Orwellian Nightmare’ in Occupied Crimea",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/07/53326_burnham_russia_uses_repression.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cdc2298dde22d6c9fd173068a4fa67b9e1853dd413ad64f463bd59d89973a271"
+      ],
+      "observations": [
+        {
+          "input_id": "3f8bca2cbf67ad4c5c8b4d1475401b898502969bc32437803a933f804281fd94",
+          "version": "cdc2298dde22d6c9fd173068a4fa67b9e1853dd413ad64f463bd59d89973a271",
+          "title": "Burnham: Russia Uses Repression to Create an ‘Orwellian Nightmare’ in Occupied Crimea",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "3f8bca2cbf67ad4c5c8b4d1475401b898502969bc32437803a933f804281fd94"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-17T04:59:39.073000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

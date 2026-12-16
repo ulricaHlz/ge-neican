@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T19:36:22+00:00",
+  "generated_at": "2026-12-16T21:17:24+00:00",
   "counts": {
-    "held": 50,
+    "held": 41,
     "pending": 12556,
-    "processed": 542,
-    "recheck_due": 87,
-    "retry_due": 159,
+    "processed": 533,
+    "recheck_due": 96,
+    "retry_due": 168,
     "update_candidate": 29
   },
   "items": [
@@ -448,10 +448,10 @@
       "first_seen_at": "2026-12-16T01:52:07+00:00"
     },
     {
-      "lead_id": "lead:2e6c7850b3564560170ccdaf",
-      "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+      "lead_id": "lead:101c668f35dbdec74912bb4d",
+      "title": "Reports of empty shelves as Woolworths cyber attack drags on",
       "urls": [
-        "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss"
+        "https://www.rnz.co.nz/news/business/3223511/reports-of-empty-shelves-as-woolworths-cyber-attack-drags-on"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -459,38 +459,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fb8acb19ff080dfcebac4ab861fc505347d030315d863318ce13907c6f6258de"
+        "b272aef480dc553c72a4f2a6dbb4f42df7c81640003cedfc048a5ed49be4d92c"
       ],
       "observations": [
         {
-          "input_id": "5d05fe6443f953e345fb8c79061f0da4e45650a694ea68ee89200591db4d611f",
-          "version": "fb8acb19ff080dfcebac4ab861fc505347d030315d863318ce13907c6f6258de",
-          "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+          "input_id": "ad79438097c7dada17587767f61be90d7ac18c15b8c3607f1312a292b0e2554b",
+          "version": "b272aef480dc553c72a4f2a6dbb4f42df7c81640003cedfc048a5ed49be4d92c",
+          "title": "Reports of empty shelves as Woolworths cyber attack drags on",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "5d05fe6443f953e345fb8c79061f0da4e45650a694ea68ee89200591db4d611f"
+        "ad79438097c7dada17587767f61be90d7ac18c15b8c3607f1312a292b0e2554b"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "本轮实际打开具体候选URL，网页工具返回URL not accessible，未获取正文，不能确认报道范围和新增事实；保留后续换源核读。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "reason": "RNZ原文打不开且搜索域名被robots限制；核读美联社同事件12月15日报道，现有记录已覆盖供货中断，但无法确认RNZ有无新进展。",
+      "retry_at": "2026-12-16T20:53:40.485000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:44+00:00",
-      "first_seen_at": "2026-12-15T11:29:44+00:00"
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
     },
     {
-      "lead_id": "lead:0c42f6f18626332ccaafe094",
-      "title": "Photo Koretskyi: Overnight Russian Attack Causes Damage in 10 Regions, 11 Injured",
+      "lead_id": "lead:47918b7b04872aefb410c8bc",
+      "title": "Trump arch needed to protect US capital from attack: Justice Dept",
       "urls": [
-        "https://en.lb.ua/news/2026/12/15/54600_koretskyi_overnight_russian.html"
+        "https://www.dawn.com/news/2051437/trump-arch-needed-to-protect-us-capital-from-attack-justice-dept"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -498,38 +498,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2a679faf67efe51449c2a9210dff11f2ad0ee95e65a6ddb7304847c626600e4a"
+        "89e7f68aa8601bffb22aa30e0cdd72ef47ca866ca0a8879b3b6c8be9c0fbc63a"
       ],
       "observations": [
         {
-          "input_id": "c8a32881406d67a126f2642ff48e6082b32ba5a34a4dc4a804dcc21d9e2e663a",
-          "version": "2a679faf67efe51449c2a9210dff11f2ad0ee95e65a6ddb7304847c626600e4a",
-          "title": "Photo Koretskyi: Overnight Russian Attack Causes Damage in 10 Regions, 11 Injured",
+          "input_id": "fbf395b9d939a0af2d92b194b19535d1258019b1cd33048fd2b6400e8cbd9914",
+          "version": "89e7f68aa8601bffb22aa30e0cdd72ef47ca866ca0a8879b3b6c8be9c0fbc63a",
+          "title": "Trump arch needed to protect US capital from attack: Justice Dept",
           "needs_review": true,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "c8a32881406d67a126f2642ff48e6082b32ba5a34a4dc4a804dcc21d9e2e663a"
+        "fbf395b9d939a0af2d92b194b19535d1258019b1cd33048fd2b6400e8cbd9914"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "LB.ua直接打开失败；检索取得Ukrinform与Interfax乌总理通报，均未在当前登记媒体列表，未取得合规原始公告；不得把同一声明算独立证实。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:53:40.485000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-15T11:29:42+00:00"
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
     },
     {
-      "lead_id": "lead:261d4961799e7d5d0a959ad9",
-      "title": "Wike disputes Atiku attack claim, questions alleged deaths",
+      "lead_id": "lead:5008bf3626574b901a58d5d5",
+      "title": "Trump arch needed to protect US capital from attack: Justice Dept",
       "urls": [
-        "https://punchng.com/wike-disputes-atiku-attack-claim-questions-alleged-deaths/"
+        "https://www.channelnewsasia.com/world/trump-arch-needed-protect-us-capital-attack-justice-dept-6718506"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -537,38 +537,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "68b2e17eed2a2638d2a3dc8e71ae4920b4380465acfc7c8b69b2594ef294c906"
+        "cbfdd46eb1ee5e36f65fe90093aa817f639c8b3fc710d7243bebcb504fe4bcd5"
       ],
       "observations": [
         {
-          "input_id": "bb184577a8aac6791b74410a4cdcd6bbd6cd7907439ad44d1e7ab4a80955184e",
-          "version": "68b2e17eed2a2638d2a3dc8e71ae4920b4380465acfc7c8b69b2594ef294c906",
-          "title": "Wike disputes Atiku attack claim, questions alleged deaths",
+          "input_id": "fa6233089f9f8e12b7918533a7efdd091c8143b9562f40d9def910b9045edaf4",
+          "version": "cbfdd46eb1ee5e36f65fe90093aa817f639c8b3fc710d7243bebcb504fe4bcd5",
+          "title": "Trump arch needed to protect US capital from attack: Justice Dept",
           "needs_review": true,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "bb184577a8aac6791b74410a4cdcd6bbd6cd7907439ad44d1e7ab4a80955184e"
+        "fa6233089f9f8e12b7918533a7efdd091c8143b9562f40d9def910b9045edaf4"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "Punch直接打开失败；检索返回具名记者报道和部长否认的部分正文，但未打开完整原文，Punch未登记；尚需核对完整回应与原事件。",
-      "retry_at": "2026-12-16T12:50:44.138000+00:00",
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:53:40.485000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T11:29:42+00:00",
-      "first_seen_at": "2026-12-15T11:29:42+00:00"
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
     },
     {
-      "lead_id": "lead:46d5a3120c23a3061311feec",
-      "title": "Editorial: Security situation in KP remains serious, but Centre should make a sincere effort to restore elected rule",
+      "lead_id": "lead:761666c6f404b580c0773661",
+      "title": "UCL: Konsa backs Arsenal to end five-game winless run against Madrid",
       "urls": [
-        "https://www.dawn.com/news/2050205"
+        "https://punchng.com/ucl-konsa-backs-arsenal-to-end-five-game-winless-run-against-madrid/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -576,19 +576,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "45ca4eb8b2cea0aa02e15712a9a0b74b924a6ab2d3889d973bd05fabc1b78b67"
+        "df2c7fa708c56cf30508f49d706a922d99944df2c0cfbaf92193ba955a561333"
       ],
       "observations": [
         {
-          "input_id": "25773113e7ecf4eb182fd56a63d63c0a8516225b74a85fa24040d3dd4d1caaf2",
-          "version": "45ca4eb8b2cea0aa02e15712a9a0b74b924a6ab2d3889d973bd05fabc1b78b67",
-          "title": "Editorial: Security situation in KP remains serious, but Centre should make a sincere effort to restore elected rule",
+          "input_id": "21cc158db692fe9339e7e783d4d78774aee74b4cfe437ea5f5f26933bd06e60e",
+          "version": "df2c7fa708c56cf30508f49d706a922d99944df2c0cfbaf92193ba955a561333",
+          "title": "UCL: Konsa backs Arsenal to end five-game winless run against Madrid",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "25773113e7ecf4eb182fd56a63d63c0a8516225b74a85fa24040d3dd4d1caaf2"
+        "21cc158db692fe9339e7e783d4d78774aee74b4cfe437ea5f5f26933bd06e60e"
       ],
       "channels": [
         "discovery"
@@ -600,14 +600,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:46d8d16521a0e57fba73cde9",
-      "title": "ELCEN racordează un nou cazan de apă fierbinte la CET Sud pentru creșterea capacității de termoficare a capitalei",
+      "lead_id": "lead:761b03f2d4c971d8a590395a",
+      "title": "Media Statement: National Assembly Adopts Seven Reports on Magistrates’ Suspensions, Pay and Proposed Removals",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/elcen-racordeaza-un-nou-cazan-de-apa-fierbinte-la-cet-sud-pentru-cresterea-capacitatii-de-termoficare-a-capitalei-id238862.html"
+        "https://www.parliament.gov.za/press-releases/media-statement-national-assembly-adopts-seven-reports-magistrates-suspensions-pay-and-proposed-removals"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -615,19 +615,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e4d8655bbedc2339b1afcb2749704c89c38d83671b5daf23cb8a69c6e28eb07c"
+        "393cdbb02c66d17360a408540b446da37c220a5f88906454ccc54183f73ade43"
       ],
       "observations": [
         {
-          "input_id": "3ea8517c3c7c16a1ac69c78290c9a750193a13ee94607ca06d0ea02ecf11dbea",
-          "version": "e4d8655bbedc2339b1afcb2749704c89c38d83671b5daf23cb8a69c6e28eb07c",
-          "title": "ELCEN racordează un nou cazan de apă fierbinte la CET Sud pentru creșterea capacității de termoficare a capitalei",
+          "input_id": "fb66aae8591bacf1a739500016125b2fb01a44e59d626cee76a01aebdf9266c2",
+          "version": "393cdbb02c66d17360a408540b446da37c220a5f88906454ccc54183f73ade43",
+          "title": "Media Statement: National Assembly Adopts Seven Reports on Magistrates’ Suspensions, Pay and Proposed Removals",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "3ea8517c3c7c16a1ac69c78290c9a750193a13ee94607ca06d0ea02ecf11dbea"
+        "fb66aae8591bacf1a739500016125b2fb01a44e59d626cee76a01aebdf9266c2"
       ],
       "channels": [
         "discovery"
@@ -639,14 +639,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:47341754dc9583c017dcad25",
-      "title": "Producție Radio România, pe lista scurtă a competiţiei BBC Audio Drama Awards",
+      "lead_id": "lead:7642669b610f2b19a74e955f",
+      "title": "Why Carney's plan to get to net zero is like betting on 'wild cards'",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/cultura/productie-radio-romania-pe-lista-scurta-a-competitiei-bbc-audio-drama-awards-id238897.html"
+        "https://www.cbc.ca/news/carney-climate-change-9.7453284?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -654,19 +654,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "456f045f46e3eeaa7a3848ece1bf516f4b7885cdffd64105a659815b217d5a43"
+        "8813528415f5dc32e6bede14ff00bd6ad1c5d9bcf4340c25ae28d3fca7b7de55"
       ],
       "observations": [
         {
-          "input_id": "60597fa4c2b620e0bfff39b04b4ea3d8559bab6786239fbc7c6fd481ab17404a",
-          "version": "456f045f46e3eeaa7a3848ece1bf516f4b7885cdffd64105a659815b217d5a43",
-          "title": "Producție Radio România, pe lista scurtă a competiţiei BBC Audio Drama Awards",
+          "input_id": "bb654b1ae9662ef4530a9d6bf4f920247d223e97a427baa7f2717e36abed74a9",
+          "version": "8813528415f5dc32e6bede14ff00bd6ad1c5d9bcf4340c25ae28d3fca7b7de55",
+          "title": "Why Carney's plan to get to net zero is like betting on 'wild cards'",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "60597fa4c2b620e0bfff39b04b4ea3d8559bab6786239fbc7c6fd481ab17404a"
+        "bb654b1ae9662ef4530a9d6bf4f920247d223e97a427baa7f2717e36abed74a9"
       ],
       "channels": [
         "discovery"
@@ -678,14 +678,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:47cf2d035d35e7c18ee2c633",
-      "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+      "lead_id": "lead:77d7542c8d992dcb1e986155",
+      "title": "Groups train 754 Kano community leaders, gender champions to combat GBV",
       "urls": [
-        "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss"
+        "https://punchng.com/groups-train-754-kano-community-leaders-gender-champions-to-combat-gbv/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -693,19 +693,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fb35a4a92144a44ad1601d2f5845c4a0168fa889f80c6109c758c45985f3cece"
+        "33ba1fb8578b058d1301019c70cef7ec2dc2c87e08cb60d79fc521a39dcf2d27"
       ],
       "observations": [
         {
-          "input_id": "4d8c9fa2c2152238de652d954f9be4c7368868507d53309d869080f861a27235",
-          "version": "fb35a4a92144a44ad1601d2f5845c4a0168fa889f80c6109c758c45985f3cece",
-          "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+          "input_id": "b7e09fdb7b83a9476d75ff8558e98c6c42045a4b318e0a6577d45b6562323416",
+          "version": "33ba1fb8578b058d1301019c70cef7ec2dc2c87e08cb60d79fc521a39dcf2d27",
+          "title": "Groups train 754 Kano community leaders, gender champions to combat GBV",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4d8c9fa2c2152238de652d954f9be4c7368868507d53309d869080f861a27235"
+        "b7e09fdb7b83a9476d75ff8558e98c6c42045a4b318e0a6577d45b6562323416"
       ],
       "channels": [
         "discovery"
@@ -717,14 +717,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:48f5a186f8e8a1d674f63561",
-      "title": "Katsina strengthens fight against malnutrition with 11 treatment centres",
+      "lead_id": "lead:78afd6a64d19cd38a4be5ce3",
+      "title": "EU and UK condemn attacks on Baidoa, urge immediate de-escalation",
       "urls": [
-        "https://punchng.com/katsina-strengthens-fight-against-malnutrition-with-11-treatment-centres/"
+        "https://www.hiiraan.com/security4/2026/Dec/206957/eu_and_uk_condemn_attacks_on_baidoa_urge_immediate_deescalation.aspx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -732,19 +732,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "204923297e7b1f91cc81625f79e8d73149c23a39473792ed475b1cc5914c3c83"
+        "8f5e942c38e90ff9e028e0e78f6f8216166bdfc8ceb8e6d38c189ee5f961adc9"
       ],
       "observations": [
         {
-          "input_id": "706066b559089237baebc7149f01aabd75dfea7a9907e9a3e668fe4fae7b2f3b",
-          "version": "204923297e7b1f91cc81625f79e8d73149c23a39473792ed475b1cc5914c3c83",
-          "title": "Katsina strengthens fight against malnutrition with 11 treatment centres",
+          "input_id": "a00d7bf4941067ad137b7e1b45a51a9b7188c2754b4edd38f656a9dbb0efb567",
+          "version": "8f5e942c38e90ff9e028e0e78f6f8216166bdfc8ceb8e6d38c189ee5f961adc9",
+          "title": "EU and UK condemn attacks on Baidoa, urge immediate de-escalation",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "706066b559089237baebc7149f01aabd75dfea7a9907e9a3e668fe4fae7b2f3b"
+        "a00d7bf4941067ad137b7e1b45a51a9b7188c2754b4edd38f656a9dbb0efb567"
       ],
       "channels": [
         "discovery"
@@ -756,14 +756,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:495517921ddc4df07eaa7b6b",
-      "title": "Police arrest 10 suspected cultists, recover three motorcycles in Osun",
+      "lead_id": "lead:7a60861a54b4e0cc923f4abc",
+      "title": "FG makes NIN, BVN compulsory for Renewed Hope housing applicants",
       "urls": [
-        "https://punchng.com/police-arrest-10-suspected-cultists-recover-three-motorcycles-in-osun/"
+        "https://punchng.com/fg-makes-nin-bvn-compulsory-for-renewed-hope-housing-applicants/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -771,19 +771,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "16ba38c917c026bdc45dea5eeb69ba739a680cfe5a42dd253cf7a77817d454e2"
+        "d93be41952c992c3c959194a4ffbe1e489ec1ae260656682cef333935a5fd546"
       ],
       "observations": [
         {
-          "input_id": "8eef36b22e286260c8b7dd75a145af11bc1ea276320c0d6b6574979460bc3076",
-          "version": "16ba38c917c026bdc45dea5eeb69ba739a680cfe5a42dd253cf7a77817d454e2",
-          "title": "Police arrest 10 suspected cultists, recover three motorcycles in Osun",
+          "input_id": "7f74bbd29cc8fb8ca17bb8d6dc92315c09812f7801a987de23164622a2104839",
+          "version": "d93be41952c992c3c959194a4ffbe1e489ec1ae260656682cef333935a5fd546",
+          "title": "FG makes NIN, BVN compulsory for Renewed Hope housing applicants",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "8eef36b22e286260c8b7dd75a145af11bc1ea276320c0d6b6574979460bc3076"
+        "7f74bbd29cc8fb8ca17bb8d6dc92315c09812f7801a987de23164622a2104839"
       ],
       "channels": [
         "discovery"
@@ -795,11 +795,11 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
+      "latest_observed_at": "2026-12-09T11:15:14+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
     }
   ],
-  "remaining_actionable": 12811,
+  "remaining_actionable": 12829,
   "priority_item_ids": [
     "lead:187a154042012a0a19fe479b",
     "lead:1b910e9f20b2565e663918e0",
@@ -812,19 +812,19 @@
     "lead:caa9c0e215eecd51bf16a4ef",
     "lead:d882593a6100212923ce811a",
     "lead:3078bb7cf5d582c1a185cc08",
-    "lead:2e6c7850b3564560170ccdaf",
-    "lead:0c42f6f18626332ccaafe094",
-    "lead:261d4961799e7d5d0a959ad9"
+    "lead:101c668f35dbdec74912bb4d",
+    "lead:47918b7b04872aefb410c8bc",
+    "lead:5008bf3626574b901a58d5d5"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:46d5a3120c23a3061311feec",
-    "lead:46d8d16521a0e57fba73cde9",
-    "lead:47341754dc9583c017dcad25",
-    "lead:47cf2d035d35e7c18ee2c633",
-    "lead:48f5a186f8e8a1d674f63561",
-    "lead:495517921ddc4df07eaa7b6b"
+    "lead:761666c6f404b580c0773661",
+    "lead:761b03f2d4c971d8a590395a",
+    "lead:7642669b610f2b19a74e955f",
+    "lead:77d7542c8d992dcb1e986155",
+    "lead:78afd6a64d19cd38a4be5ce3",
+    "lead:7a60861a54b4e0cc923f4abc"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124822
+  "rotation_cycle": 124823
 }

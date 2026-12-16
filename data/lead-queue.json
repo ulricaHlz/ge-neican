@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T19:36:22+00:00",
+  "generated_at": "2026-12-16T21:17:24+00:00",
   "counts": {
-    "held": 50,
+    "held": 41,
     "pending": 12556,
-    "processed": 542,
-    "recheck_due": 87,
-    "retry_due": 159,
+    "processed": 533,
+    "recheck_due": 96,
+    "retry_due": 168,
     "update_candidate": 29
   },
   "entries": [
@@ -446,6 +446,439 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-16T11:31:13+00:00",
       "first_seen_at": "2026-12-16T01:52:07+00:00"
+    },
+    {
+      "lead_id": "lead:101c668f35dbdec74912bb4d",
+      "title": "Reports of empty shelves as Woolworths cyber attack drags on",
+      "urls": [
+        "https://www.rnz.co.nz/news/business/3223511/reports-of-empty-shelves-as-woolworths-cyber-attack-drags-on"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b272aef480dc553c72a4f2a6dbb4f42df7c81640003cedfc048a5ed49be4d92c"
+      ],
+      "observations": [
+        {
+          "input_id": "ad79438097c7dada17587767f61be90d7ac18c15b8c3607f1312a292b0e2554b",
+          "version": "b272aef480dc553c72a4f2a6dbb4f42df7c81640003cedfc048a5ed49be4d92c",
+          "title": "Reports of empty shelves as Woolworths cyber attack drags on",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ad79438097c7dada17587767f61be90d7ac18c15b8c3607f1312a292b0e2554b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "RNZ原文打不开且搜索域名被robots限制；核读美联社同事件12月15日报道，现有记录已覆盖供货中断，但无法确认RNZ有无新进展。",
+      "retry_at": "2026-12-16T20:53:40.485000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:47918b7b04872aefb410c8bc",
+      "title": "Trump arch needed to protect US capital from attack: Justice Dept",
+      "urls": [
+        "https://www.dawn.com/news/2051437/trump-arch-needed-to-protect-us-capital-from-attack-justice-dept"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "89e7f68aa8601bffb22aa30e0cdd72ef47ca866ca0a8879b3b6c8be9c0fbc63a"
+      ],
+      "observations": [
+        {
+          "input_id": "fbf395b9d939a0af2d92b194b19535d1258019b1cd33048fd2b6400e8cbd9914",
+          "version": "89e7f68aa8601bffb22aa30e0cdd72ef47ca866ca0a8879b3b6c8be9c0fbc63a",
+          "title": "Trump arch needed to protect US capital from attack: Justice Dept",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "fbf395b9d939a0af2d92b194b19535d1258019b1cd33048fd2b6400e8cbd9914"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:53:40.485000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:5008bf3626574b901a58d5d5",
+      "title": "Trump arch needed to protect US capital from attack: Justice Dept",
+      "urls": [
+        "https://www.channelnewsasia.com/world/trump-arch-needed-protect-us-capital-attack-justice-dept-6718506"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cbfdd46eb1ee5e36f65fe90093aa817f639c8b3fc710d7243bebcb504fe4bcd5"
+      ],
+      "observations": [
+        {
+          "input_id": "fa6233089f9f8e12b7918533a7efdd091c8143b9562f40d9def910b9045edaf4",
+          "version": "cbfdd46eb1ee5e36f65fe90093aa817f639c8b3fc710d7243bebcb504fe4bcd5",
+          "title": "Trump arch needed to protect US capital from attack: Justice Dept",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "fa6233089f9f8e12b7918533a7efdd091c8143b9562f40d9def910b9045edaf4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:53:40.485000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:79eb7ad988eb8483bb3325ea",
+      "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+      "urls": [
+        "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b0ddd81b49b89ed4e32a6471fded137d101bea2ec70cdd73a6369e630698dc69"
+      ],
+      "observations": [
+        {
+          "input_id": "68dc08e6fd987a3b8cf39584f031dd1d0484cbd5ad7f90b58f1e725fd4e5d0f2",
+          "version": "b0ddd81b49b89ed4e32a6471fded137d101bea2ec70cdd73a6369e630698dc69",
+          "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "68dc08e6fd987a3b8cf39584f031dd1d0484cbd5ad7f90b58f1e725fd4e5d0f2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:8b022a1b3dfb0a65b9d7616f",
+      "title": "International Criminal Court Urges EU to Help Keep It Operating Under US Sanctions",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/15/54656_international_criminal_court.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e7dc1cdce4fbc80d5c40f9617b9dcc3b48a228d6d059210d34056358b6d0b926"
+      ],
+      "observations": [
+        {
+          "input_id": "1c362bf6b728437a35803d0af19fbe6edbf662ec7e6d02c53786faffdff69f1c",
+          "version": "e7dc1cdce4fbc80d5c40f9617b9dcc3b48a228d6d059210d34056358b6d0b926",
+          "title": "International Criminal Court Urges EU to Help Keep It Operating Under US Sanctions",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1c362bf6b728437a35803d0af19fbe6edbf662ec7e6d02c53786faffdff69f1c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:957b78c185140d5be8fc5c4c",
+      "title": "US sanctions: ICC urges EU to act ‘now’ to protect it",
+      "urls": [
+        "https://www.thedailystar.net/news/world/news/us-sanctions-icc-urges-eu-act-now-protect-it-4361901"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ff85513fa8585a402c5ca2b1e1ea2632e8d0d1e308afd08ef18ad069df5ba265"
+      ],
+      "observations": [
+        {
+          "input_id": "0761f49ba67976d6a7b69544223c46a682c07f66a8655164e817aa0856d783ec",
+          "version": "ff85513fa8585a402c5ca2b1e1ea2632e8d0d1e308afd08ef18ad069df5ba265",
+          "title": "US sanctions: ICC urges EU to act ‘now’ to protect it",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "0761f49ba67976d6a7b69544223c46a682c07f66a8655164e817aa0856d783ec"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:ead0b98bc0ef637f95b6d80b",
+      "title": "ICC urges EU to act 'now' to protect it against US sanctions",
+      "urls": [
+        "https://www.channelnewsasia.com/world/icc-urges-eu-act-now-protect-it-against-us-sanctions-6717656"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4b6aa751541515af3b3fc0fed88457e10de75c11c025d5e95b41a2fdc14b777a"
+      ],
+      "observations": [
+        {
+          "input_id": "47da7a7fbe6f8aca231ae7607ad67c5aeca836fe354edbbd7053e6be4e838816",
+          "version": "4b6aa751541515af3b3fc0fed88457e10de75c11c025d5e95b41a2fdc14b777a",
+          "title": "ICC urges EU to act 'now' to protect it against US sanctions",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "47da7a7fbe6f8aca231ae7607ad67c5aeca836fe354edbbd7053e6be4e838816"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:ec6483fbcd4e488f65a2378b",
+      "title": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
+      "urls": [
+        "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8f8ef41999dcb93647d69c2367a97b429f8073acccad5c213ce752c1e23da7a5"
+      ],
+      "observations": [
+        {
+          "input_id": "97959b3e8e3e727369f611e8d71d968986be11debf7ee2fc7386b1937b799f0e",
+          "version": "8f8ef41999dcb93647d69c2367a97b429f8073acccad5c213ce752c1e23da7a5",
+          "title": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "97959b3e8e3e727369f611e8d71d968986be11debf7ee2fc7386b1937b799f0e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [
+        "20261215-pakistan-balochistan-reko-diq-resolution"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:37+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
+      "lead_id": "lead:21946f570c7d987758015498",
+      "title": "Turning Ukraine truces into ceasefire ‘is our goal,' says Italian premier",
+      "urls": [
+        "https://www.aa.com.tr/en/russia-ukraine-war/turning-ukraine-truces-into-ceasefire-is-our-goal-says-italian-premier/4160403"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "59ef0ccf1e0c008d17cec25a0607a9a815d2bba84343d3d7d93e5db49c942920"
+      ],
+      "observations": [
+        {
+          "input_id": "8a7c6e2b4651e43ab9e15281cd054c228bc11a8056877c1eae94d2faa564651c",
+          "version": "59ef0ccf1e0c008d17cec25a0607a9a815d2bba84343d3d7d93e5db49c942920",
+          "title": "Turning Ukraine truces into ceasefire ‘is our goal,' says Italian premier",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "8a7c6e2b4651e43ab9e15281cd054c228bc11a8056877c1eae94d2faa564651c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:52:37.514000+00:00",
+      "related_event_ids": [
+        "20261215-italy-ukraine-aid-decree-meloni"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:33+00:00",
+      "first_seen_at": "2026-12-15T19:43:33+00:00"
+    },
+    {
+      "lead_id": "lead:8ea2893494e3d525b4be51b6",
+      "title": "Gaza’s conjoined newborn twins need urgent evacuation",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d95e0533c557ef9457eebdcb511b8383ec769d3681f363bd13aff92af3e87847"
+      ],
+      "observations": [
+        {
+          "input_id": "ccd9de0d49ebcbc9f3fffa922f9b1f9881685aea32b9b12efb4f2c6d00520a4c",
+          "version": "d95e0533c557ef9457eebdcb511b8383ec769d3681f363bd13aff92af3e87847",
+          "title": "Gaza’s conjoined newborn twins need urgent evacuation",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ccd9de0d49ebcbc9f3fffa922f9b1f9881685aea32b9b12efb4f2c6d00520a4c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频URL及去追踪参数URL均返回不可访问，未获得正文或转录；纠正错误的ICC关联。",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:33+00:00",
+      "first_seen_at": "2026-12-15T19:43:33+00:00"
+    },
+    {
+      "lead_id": "lead:f83881b00e596280a3ea83ff",
+      "title": "EU moves to scrap proposed Horizon sanctions that threatened Israel's tech sector",
+      "urls": [
+        "https://www.ynetnews.com/article/rky511trx7l"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e3c662f3dae66f6052b7c3e0eafd9312ec54492852a9e6032e9e4b92df3bf424"
+      ],
+      "observations": [
+        {
+          "input_id": "6abe7228f1016c90ed691536acc5be7b42d576f3a145e0c7338992fa959f4f4c",
+          "version": "e3c662f3dae66f6052b7c3e0eafd9312ec54492852a9e6032e9e4b92df3bf424",
+          "title": "EU moves to scrap proposed Horizon sanctions that threatened Israel's tech sector",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6abe7228f1016c90ed691536acc5be7b42d576f3a145e0c7338992fa959f4f4c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读Ynet报道，卡拉斯拟启动撤回Horizon限制提案流程；EEAS公开讲话未确认此具体步骤，相关媒体对确认程度有差异，暂缓独立结论；纠正错误的ICC关联。",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T19:43:33+00:00",
+      "first_seen_at": "2026-12-15T19:43:33+00:00"
     },
     {
       "lead_id": "lead:2e6c7850b3564560170ccdaf",
@@ -916,6 +1349,123 @@
       "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
+      "lead_id": "lead:85f808791160c29ceb1f7dec",
+      "title": "Rivers attack: Wike demands identities of two slain ADC supporters",
+      "urls": [
+        "https://punchng.com/rivers-attack-wike-demands-identities-of-two-slain-adc-supporters/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e5eb1defe409cfe7fcde87884c7816659d8a9c7153af4c7eade353bf056bf842"
+      ],
+      "observations": [
+        {
+          "input_id": "9070a93fb716a38e9336db7e9b27411e2a692fc413184de1b1a444d2a44a303f",
+          "version": "e5eb1defe409cfe7fcde87884c7816659d8a9c7153af4c7eade353bf056bf842",
+          "title": "Rivers attack: Wike demands identities of two slain ADC supporters",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "9070a93fb716a38e9336db7e9b27411e2a692fc413184de1b1a444d2a44a303f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读Punch 12月14日部长质疑相关伤亡主张，反对党表示愿保密提交证据；来源未登记，待换源并关联既有尼日利亚竞选事件。纠正上一批错误的Dawn映射。",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:40:35+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:61f6bcfced3dc4139694c361",
+      "title": "La Fuerza Aérea y la Marina Guerra del Perú intensificaron sus operaciones de evacuación aeromédica en el norte del país para garantizar el traslado oportuno de pacientes que requieren atención especializada ante las emergencias ocasionadas por el fenómeno El Niño.",
+      "urls": [
+        "https://elperuano.pe/noticia/310937-fap-y-marina-refuerzan-puentes-aereos-para-trasladar-a-pacientes-que-necesitan-atencion-medica"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2bcdb19e9a3b00c18c991838edda3b9a4027382560cb7ddc2083bd0a3a8218a7"
+      ],
+      "observations": [
+        {
+          "input_id": "1fe9c5c4b4bc0cf38084c540b8e12c77332607a283aa331f0ab6435943baa02a",
+          "version": "2bcdb19e9a3b00c18c991838edda3b9a4027382560cb7ddc2083bd0a3a8218a7",
+          "title": "La Fuerza Aérea y la Marina Guerra del Perú intensificaron sus operaciones de evacuación aeromédica en el norte del país para garantizar el traslado oportuno de pacientes que requieren atención especializada ante las emergencias ocasionadas por el fenómeno El Niño.",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1fe9c5c4b4bc0cf38084c540b8e12c77332607a283aa331f0ab6435943baa02a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读El Peruano 12月14日07:45报道，秘鲁军方加强灾害医疗转运；具体媒体尚未登记，待替代官方原文核验。",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:8b69cc5537e8f8eb03197ae3",
+      "title": "Rivers attack: ADC withholds identities of two slain supporters, demands probe",
+      "urls": [
+        "https://punchng.com/rivers-attack-adc-withholds-identities-of-two-slain-supporters-demands-probe/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "920507fb40602213a70306a6b10f3562443f56150ef58e5cde6054a10374d610"
+      ],
+      "observations": [
+        {
+          "input_id": "506d913af16753a7a63313fa773272199d81ad34f29f6de9c1b28a5f1a0867d2",
+          "version": "920507fb40602213a70306a6b10f3562443f56150ef58e5cde6054a10374d610",
+          "title": "Rivers attack: ADC withholds identities of two slain supporters, demands probe",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "506d913af16753a7a63313fa773272199d81ad34f29f6de9c1b28a5f1a0867d2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读Punch 12月14日反对党声明，身份按家属请求不公开，可向调查方保密提交；该媒体未登记，待换已登记地区媒体。",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
       "lead_id": "lead:92488e42265c479f8732f982",
       "title": "RSF drone attack kills 1, injures several in Sudanese capital: Medics",
       "urls": [
@@ -1076,6 +1626,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-14T12:28:45+00:00",
       "first_seen_at": "2026-12-14T12:28:45+00:00"
+    },
+    {
+      "lead_id": "lead:a7b58680d3adf37fb149658e",
+      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168993"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219"
+      ],
+      "observations": [
+        {
+          "input_id": "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee",
+          "version": "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219",
+          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "联合国简报原URL无法打开，尚未核清各段实际内容及日期。",
+      "retry_at": "2026-12-16T20:52:37.514000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-14T12:28:45+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
       "lead_id": "lead:bfd49dcd10981474027f4452",
@@ -281771,6 +282360,123 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
+      "lead_id": "lead:2a7f7f83a9ed0c540c26054d",
+      "title": "Media advisory - Environment Council of 11 December 2026",
+      "urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/media-advisory-environment-council-of-11-december-2026/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "579d7d5bbc3f00a57665fe2af1e46b81856295a0f60e81740883cf16f7adaf19"
+      ],
+      "observations": [
+        {
+          "input_id": "7ccc2739c8ff82d677614e38b29b9a1239b7f297363e04d4d812e4d8b7120b14",
+          "version": "579d7d5bbc3f00a57665fe2af1e46b81856295a0f60e81740883cf16f7adaf19",
+          "title": "Media advisory - Environment Council of 11 December 2026",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7ccc2739c8ff82d677614e38b29b9a1239b7f297363e04d4d812e4d8b7120b14"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "欧盟议程预告具体URL打开失败，不能确认议程或会议结果。",
+      "retry_at": "2026-12-16T20:52:37.514000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:2b1d9f0954264f1cfb141907",
+      "title": "NUC warns Nigerians against enrolling in seven institutions flagged in Ghana",
+      "urls": [
+        "https://nairametrics.com/2026/12/10/nuc-warns-nigerians-against-enrolling-in-seven-institutions-flagged-in-ghana/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c7616f10ebf1f0b3b41eeb95b219232ed7aaec8a194c426d934f0b1082a2400a"
+      ],
+      "observations": [
+        {
+          "input_id": "1962875ef15628980092f747dd243867a0b64ea0bdd39218b9ef56351302a35e",
+          "version": "c7616f10ebf1f0b3b41eeb95b219232ed7aaec8a194c426d934f0b1082a2400a",
+          "title": "NUC warns Nigerians against enrolling in seven institutions flagged in Ghana",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1962875ef15628980092f747dd243867a0b64ea0bdd39218b9ef56351302a35e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-16T20:58:23.620000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:2c6ec68b78f5aab6e253a3ea",
+      "title": "'Graveyard for airlines': SpiceJet woes reveal risks of operating in India",
+      "urls": [
+        "https://www.dawn.com/news/2050311/graveyard-for-airlines-spicejet-woes-reveal-risks-of-operating-in-india"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4380a45da8126f9db63ac10caa7a886caad42799eec80b5ff685c592798b1c24"
+      ],
+      "observations": [
+        {
+          "input_id": "cfb7ff78afbdd81803b8d13bf7ee16ed53407cebe1df899257e1695a26cb99ba",
+          "version": "4380a45da8126f9db63ac10caa7a886caad42799eec80b5ff685c592798b1c24",
+          "title": "'Graveyard for airlines': SpiceJet woes reveal risks of operating in India",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "cfb7ff78afbdd81803b8d13bf7ee16ed53407cebe1df899257e1695a26cb99ba"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Dawn具体报道URL无法打开，尚未核实SpiceJet财务与运营事实。",
+      "retry_at": "2026-12-16T20:52:37.514000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
       "lead_id": "lead:2e17356c46353a28925d533f",
       "title": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
       "urls": [
@@ -501672,240 +502378,6 @@
       "first_seen_at": "2026-12-16T01:51:58+00:00"
     },
     {
-      "lead_id": "lead:101c668f35dbdec74912bb4d",
-      "title": "Reports of empty shelves as Woolworths cyber attack drags on",
-      "urls": [
-        "https://www.rnz.co.nz/news/business/3223511/reports-of-empty-shelves-as-woolworths-cyber-attack-drags-on"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b272aef480dc553c72a4f2a6dbb4f42df7c81640003cedfc048a5ed49be4d92c"
-      ],
-      "observations": [
-        {
-          "input_id": "ad79438097c7dada17587767f61be90d7ac18c15b8c3607f1312a292b0e2554b",
-          "version": "b272aef480dc553c72a4f2a6dbb4f42df7c81640003cedfc048a5ed49be4d92c",
-          "title": "Reports of empty shelves as Woolworths cyber attack drags on",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ad79438097c7dada17587767f61be90d7ac18c15b8c3607f1312a292b0e2554b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "RNZ原文打不开且搜索域名被robots限制；核读美联社同事件12月15日报道，现有记录已覆盖供货中断，但无法确认RNZ有无新进展。",
-      "retry_at": "2026-12-16T20:53:40.485000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:47918b7b04872aefb410c8bc",
-      "title": "Trump arch needed to protect US capital from attack: Justice Dept",
-      "urls": [
-        "https://www.dawn.com/news/2051437/trump-arch-needed-to-protect-us-capital-from-attack-justice-dept"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "89e7f68aa8601bffb22aa30e0cdd72ef47ca866ca0a8879b3b6c8be9c0fbc63a"
-      ],
-      "observations": [
-        {
-          "input_id": "fbf395b9d939a0af2d92b194b19535d1258019b1cd33048fd2b6400e8cbd9914",
-          "version": "89e7f68aa8601bffb22aa30e0cdd72ef47ca866ca0a8879b3b6c8be9c0fbc63a",
-          "title": "Trump arch needed to protect US capital from attack: Justice Dept",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "fbf395b9d939a0af2d92b194b19535d1258019b1cd33048fd2b6400e8cbd9914"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:53:40.485000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:5008bf3626574b901a58d5d5",
-      "title": "Trump arch needed to protect US capital from attack: Justice Dept",
-      "urls": [
-        "https://www.channelnewsasia.com/world/trump-arch-needed-protect-us-capital-attack-justice-dept-6718506"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cbfdd46eb1ee5e36f65fe90093aa817f639c8b3fc710d7243bebcb504fe4bcd5"
-      ],
-      "observations": [
-        {
-          "input_id": "fa6233089f9f8e12b7918533a7efdd091c8143b9562f40d9def910b9045edaf4",
-          "version": "cbfdd46eb1ee5e36f65fe90093aa817f639c8b3fc710d7243bebcb504fe4bcd5",
-          "title": "Trump arch needed to protect US capital from attack: Justice Dept",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "fa6233089f9f8e12b7918533a7efdd091c8143b9562f40d9def910b9045edaf4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:53:40.485000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:79eb7ad988eb8483bb3325ea",
-      "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
-      "urls": [
-        "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b0ddd81b49b89ed4e32a6471fded137d101bea2ec70cdd73a6369e630698dc69"
-      ],
-      "observations": [
-        {
-          "input_id": "68dc08e6fd987a3b8cf39584f031dd1d0484cbd5ad7f90b58f1e725fd4e5d0f2",
-          "version": "b0ddd81b49b89ed4e32a6471fded137d101bea2ec70cdd73a6369e630698dc69",
-          "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "68dc08e6fd987a3b8cf39584f031dd1d0484cbd5ad7f90b58f1e725fd4e5d0f2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:8b022a1b3dfb0a65b9d7616f",
-      "title": "International Criminal Court Urges EU to Help Keep It Operating Under US Sanctions",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/15/54656_international_criminal_court.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e7dc1cdce4fbc80d5c40f9617b9dcc3b48a228d6d059210d34056358b6d0b926"
-      ],
-      "observations": [
-        {
-          "input_id": "1c362bf6b728437a35803d0af19fbe6edbf662ec7e6d02c53786faffdff69f1c",
-          "version": "e7dc1cdce4fbc80d5c40f9617b9dcc3b48a228d6d059210d34056358b6d0b926",
-          "title": "International Criminal Court Urges EU to Help Keep It Operating Under US Sanctions",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "1c362bf6b728437a35803d0af19fbe6edbf662ec7e6d02c53786faffdff69f1c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:957b78c185140d5be8fc5c4c",
-      "title": "US sanctions: ICC urges EU to act ‘now’ to protect it",
-      "urls": [
-        "https://www.thedailystar.net/news/world/news/us-sanctions-icc-urges-eu-act-now-protect-it-4361901"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ff85513fa8585a402c5ca2b1e1ea2632e8d0d1e308afd08ef18ad069df5ba265"
-      ],
-      "observations": [
-        {
-          "input_id": "0761f49ba67976d6a7b69544223c46a682c07f66a8655164e817aa0856d783ec",
-          "version": "ff85513fa8585a402c5ca2b1e1ea2632e8d0d1e308afd08ef18ad069df5ba265",
-          "title": "US sanctions: ICC urges EU to act ‘now’ to protect it",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "0761f49ba67976d6a7b69544223c46a682c07f66a8655164e817aa0856d783ec"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
       "lead_id": "lead:e1b17868835ba3fc13d20253",
       "title": "'Not on Mahama's watch': Ablakwa rules out foreign military bases in Ghana",
       "urls": [
@@ -501945,205 +502417,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-15T19:43:37+00:00",
       "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:ead0b98bc0ef637f95b6d80b",
-      "title": "ICC urges EU to act 'now' to protect it against US sanctions",
-      "urls": [
-        "https://www.channelnewsasia.com/world/icc-urges-eu-act-now-protect-it-against-us-sanctions-6717656"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4b6aa751541515af3b3fc0fed88457e10de75c11c025d5e95b41a2fdc14b777a"
-      ],
-      "observations": [
-        {
-          "input_id": "47da7a7fbe6f8aca231ae7607ad67c5aeca836fe354edbbd7053e6be4e838816",
-          "version": "4b6aa751541515af3b3fc0fed88457e10de75c11c025d5e95b41a2fdc14b777a",
-          "title": "ICC urges EU to act 'now' to protect it against US sanctions",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "47da7a7fbe6f8aca231ae7607ad67c5aeca836fe354edbbd7053e6be4e838816"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:ec6483fbcd4e488f65a2378b",
-      "title": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
-      "urls": [
-        "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8f8ef41999dcb93647d69c2367a97b429f8073acccad5c213ce752c1e23da7a5"
-      ],
-      "observations": [
-        {
-          "input_id": "97959b3e8e3e727369f611e8d71d968986be11debf7ee2fc7386b1937b799f0e",
-          "version": "8f8ef41999dcb93647d69c2367a97b429f8073acccad5c213ce752c1e23da7a5",
-          "title": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "97959b3e8e3e727369f611e8d71d968986be11debf7ee2fc7386b1937b799f0e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [
-        "20261215-pakistan-balochistan-reko-diq-resolution"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:37+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:21946f570c7d987758015498",
-      "title": "Turning Ukraine truces into ceasefire ‘is our goal,' says Italian premier",
-      "urls": [
-        "https://www.aa.com.tr/en/russia-ukraine-war/turning-ukraine-truces-into-ceasefire-is-our-goal-says-italian-premier/4160403"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "59ef0ccf1e0c008d17cec25a0607a9a815d2bba84343d3d7d93e5db49c942920"
-      ],
-      "observations": [
-        {
-          "input_id": "8a7c6e2b4651e43ab9e15281cd054c228bc11a8056877c1eae94d2faa564651c",
-          "version": "59ef0ccf1e0c008d17cec25a0607a9a815d2bba84343d3d7d93e5db49c942920",
-          "title": "Turning Ukraine truces into ceasefire ‘is our goal,' says Italian premier",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "8a7c6e2b4651e43ab9e15281cd054c228bc11a8056877c1eae94d2faa564651c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:52:37.514000+00:00",
-      "related_event_ids": [
-        "20261215-italy-ukraine-aid-decree-meloni"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:33+00:00",
-      "first_seen_at": "2026-12-15T19:43:33+00:00"
-    },
-    {
-      "lead_id": "lead:8ea2893494e3d525b4be51b6",
-      "title": "Gaza’s conjoined newborn twins need urgent evacuation",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d95e0533c557ef9457eebdcb511b8383ec769d3681f363bd13aff92af3e87847"
-      ],
-      "observations": [
-        {
-          "input_id": "ccd9de0d49ebcbc9f3fffa922f9b1f9881685aea32b9b12efb4f2c6d00520a4c",
-          "version": "d95e0533c557ef9457eebdcb511b8383ec769d3681f363bd13aff92af3e87847",
-          "title": "Gaza’s conjoined newborn twins need urgent evacuation",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ccd9de0d49ebcbc9f3fffa922f9b1f9881685aea32b9b12efb4f2c6d00520a4c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台视频URL及去追踪参数URL均返回不可访问，未获得正文或转录；纠正错误的ICC关联。",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:33+00:00",
-      "first_seen_at": "2026-12-15T19:43:33+00:00"
-    },
-    {
-      "lead_id": "lead:f83881b00e596280a3ea83ff",
-      "title": "EU moves to scrap proposed Horizon sanctions that threatened Israel's tech sector",
-      "urls": [
-        "https://www.ynetnews.com/article/rky511trx7l"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e3c662f3dae66f6052b7c3e0eafd9312ec54492852a9e6032e9e4b92df3bf424"
-      ],
-      "observations": [
-        {
-          "input_id": "6abe7228f1016c90ed691536acc5be7b42d576f3a145e0c7338992fa959f4f4c",
-          "version": "e3c662f3dae66f6052b7c3e0eafd9312ec54492852a9e6032e9e4b92df3bf424",
-          "title": "EU moves to scrap proposed Horizon sanctions that threatened Israel's tech sector",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6abe7228f1016c90ed691536acc5be7b42d576f3a145e0c7338992fa959f4f4c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际核读Ynet报道，卡拉斯拟启动撤回Horizon限制提案流程；EEAS公开讲话未确认此具体步骤，相关媒体对确认程度有差异，暂缓独立结论；纠正错误的ICC关联。",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T19:43:33+00:00",
-      "first_seen_at": "2026-12-15T19:43:33+00:00"
     },
     {
       "lead_id": "lead:25571f49a8e2a80af6ba70d0",
@@ -502821,45 +503094,6 @@
       "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:85f808791160c29ceb1f7dec",
-      "title": "Rivers attack: Wike demands identities of two slain ADC supporters",
-      "urls": [
-        "https://punchng.com/rivers-attack-wike-demands-identities-of-two-slain-adc-supporters/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e5eb1defe409cfe7fcde87884c7816659d8a9c7153af4c7eade353bf056bf842"
-      ],
-      "observations": [
-        {
-          "input_id": "9070a93fb716a38e9336db7e9b27411e2a692fc413184de1b1a444d2a44a303f",
-          "version": "e5eb1defe409cfe7fcde87884c7816659d8a9c7153af4c7eade353bf056bf842",
-          "title": "Rivers attack: Wike demands identities of two slain ADC supporters",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "9070a93fb716a38e9336db7e9b27411e2a692fc413184de1b1a444d2a44a303f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际核读Punch 12月14日部长质疑相关伤亡主张，反对党表示愿保密提交证据；来源未登记，待换源并关联既有尼日利亚竞选事件。纠正上一批错误的Dawn映射。",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:40:35+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
       "lead_id": "lead:0117e5a2fea559368fbc3b6b",
       "title": "Players attack referee at a Uganda match over a decision dispute",
       "urls": [
@@ -503256,45 +503490,6 @@
       "first_seen_at": "2026-12-14T19:37:06+00:00"
     },
     {
-      "lead_id": "lead:61f6bcfced3dc4139694c361",
-      "title": "La Fuerza Aérea y la Marina Guerra del Perú intensificaron sus operaciones de evacuación aeromédica en el norte del país para garantizar el traslado oportuno de pacientes que requieren atención especializada ante las emergencias ocasionadas por el fenómeno El Niño.",
-      "urls": [
-        "https://elperuano.pe/noticia/310937-fap-y-marina-refuerzan-puentes-aereos-para-trasladar-a-pacientes-que-necesitan-atencion-medica"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2bcdb19e9a3b00c18c991838edda3b9a4027382560cb7ddc2083bd0a3a8218a7"
-      ],
-      "observations": [
-        {
-          "input_id": "1fe9c5c4b4bc0cf38084c540b8e12c77332607a283aa331f0ab6435943baa02a",
-          "version": "2bcdb19e9a3b00c18c991838edda3b9a4027382560cb7ddc2083bd0a3a8218a7",
-          "title": "La Fuerza Aérea y la Marina Guerra del Perú intensificaron sus operaciones de evacuación aeromédica en el norte del país para garantizar el traslado oportuno de pacientes que requieren atención especializada ante las emergencias ocasionadas por el fenómeno El Niño.",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "1fe9c5c4b4bc0cf38084c540b8e12c77332607a283aa331f0ab6435943baa02a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际核读El Peruano 12月14日07:45报道，秘鲁军方加强灾害医疗转运；具体媒体尚未登记，待替代官方原文核验。",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
       "lead_id": "lead:8a878d3a6b40d632db37f418",
       "title": "Former German Chancellor Schröder Hit by EU’s 22nd Sanctions Package Against Russia",
       "urls": [
@@ -503326,45 +503521,6 @@
       "status": "held",
       "reason": "LB.ua具体原文无法访问，尚不能核对前总理是否列名及最终法规。",
       "retry_at": "2026-12-16T22:51:36.704000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:8b69cc5537e8f8eb03197ae3",
-      "title": "Rivers attack: ADC withholds identities of two slain supporters, demands probe",
-      "urls": [
-        "https://punchng.com/rivers-attack-adc-withholds-identities-of-two-slain-supporters-demands-probe/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "920507fb40602213a70306a6b10f3562443f56150ef58e5cde6054a10374d610"
-      ],
-      "observations": [
-        {
-          "input_id": "506d913af16753a7a63313fa773272199d81ad34f29f6de9c1b28a5f1a0867d2",
-          "version": "920507fb40602213a70306a6b10f3562443f56150ef58e5cde6054a10374d610",
-          "title": "Rivers attack: ADC withholds identities of two slain supporters, demands probe",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "506d913af16753a7a63313fa773272199d81ad34f29f6de9c1b28a5f1a0867d2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际核读Punch 12月14日反对党声明，身份按家属请求不公开，可向调查方保密提交；该媒体未登记，待换已登记地区媒体。",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -504079,45 +504235,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-14T12:28:45+00:00",
       "first_seen_at": "2026-12-14T12:28:45+00:00"
-    },
-    {
-      "lead_id": "lead:a7b58680d3adf37fb149658e",
-      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-      "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168993"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219"
-      ],
-      "observations": [
-        {
-          "input_id": "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee",
-          "version": "692f74736996c870025055714f3778ca407d406cd91dbd87abde3d31800d0219",
-          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "fb2f0cdf528044baa82620581e539171dc7ef4117089715ab7c56f49290dd5ee"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "联合国简报原URL无法打开，尚未核清各段实际内容及日期。",
-      "retry_at": "2026-12-16T20:52:37.514000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
       "lead_id": "lead:beda9f4d5b87dd555f072462",
@@ -519182,45 +519299,6 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
-      "lead_id": "lead:2a7f7f83a9ed0c540c26054d",
-      "title": "Media advisory - Environment Council of 11 December 2026",
-      "urls": [
-        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/media-advisory-environment-council-of-11-december-2026/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "579d7d5bbc3f00a57665fe2af1e46b81856295a0f60e81740883cf16f7adaf19"
-      ],
-      "observations": [
-        {
-          "input_id": "7ccc2739c8ff82d677614e38b29b9a1239b7f297363e04d4d812e4d8b7120b14",
-          "version": "579d7d5bbc3f00a57665fe2af1e46b81856295a0f60e81740883cf16f7adaf19",
-          "title": "Media advisory - Environment Council of 11 December 2026",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7ccc2739c8ff82d677614e38b29b9a1239b7f297363e04d4d812e4d8b7120b14"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "欧盟议程预告具体URL打开失败，不能确认议程或会议结果。",
-      "retry_at": "2026-12-16T20:52:37.514000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
       "lead_id": "lead:2afed3a06ab71e94c1837187",
       "title": "Israel: Gadi Eisenkot are şanse mari să devină premier",
       "urls": [
@@ -519252,84 +519330,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:2b1d9f0954264f1cfb141907",
-      "title": "NUC warns Nigerians against enrolling in seven institutions flagged in Ghana",
-      "urls": [
-        "https://nairametrics.com/2026/12/10/nuc-warns-nigerians-against-enrolling-in-seven-institutions-flagged-in-ghana/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c7616f10ebf1f0b3b41eeb95b219232ed7aaec8a194c426d934f0b1082a2400a"
-      ],
-      "observations": [
-        {
-          "input_id": "1962875ef15628980092f747dd243867a0b64ea0bdd39218b9ef56351302a35e",
-          "version": "c7616f10ebf1f0b3b41eeb95b219232ed7aaec8a194c426d934f0b1082a2400a",
-          "title": "NUC warns Nigerians against enrolling in seven institutions flagged in Ghana",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "1962875ef15628980092f747dd243867a0b64ea0bdd39218b9ef56351302a35e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-16T20:58:23.620000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:2c6ec68b78f5aab6e253a3ea",
-      "title": "'Graveyard for airlines': SpiceJet woes reveal risks of operating in India",
-      "urls": [
-        "https://www.dawn.com/news/2050311/graveyard-for-airlines-spicejet-woes-reveal-risks-of-operating-in-india"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4380a45da8126f9db63ac10caa7a886caad42799eec80b5ff685c592798b1c24"
-      ],
-      "observations": [
-        {
-          "input_id": "cfb7ff78afbdd81803b8d13bf7ee16ed53407cebe1df899257e1695a26cb99ba",
-          "version": "4380a45da8126f9db63ac10caa7a886caad42799eec80b5ff685c592798b1c24",
-          "title": "'Graveyard for airlines': SpiceJet woes reveal risks of operating in India",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "cfb7ff78afbdd81803b8d13bf7ee16ed53407cebe1df899257e1695a26cb99ba"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Dawn具体报道URL无法打开，尚未核实SpiceJet财务与运营事实。",
-      "retry_at": "2026-12-16T20:52:37.514000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

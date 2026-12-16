@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T23:33:27+00:00",
+  "generated_at": "2026-12-16T00:47:24+00:00",
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 58,
+      "held": 54,
       "pending": 11359,
-      "processed": 510,
-      "recheck_due": 71,
-      "retry_due": 157,
+      "processed": 513,
+      "recheck_due": 70,
+      "retry_due": 159,
       "update_candidate": 24
     },
-    "generated_at": "2026-12-15T23:33:27+00:00",
+    "generated_at": "2026-12-16T00:47:24+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 217,
-      "due": 196,
-      "closed": 176
+      "open": 215,
+      "due": 194,
+      "closed": 178
     },
     "due_items": [
       {
@@ -294,33 +294,35 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 184
+    "remaining_due": 182
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261216-0650-morning-e-1797375490388.json",
-    "reviewed_at": "2026-12-15T22:58:10.388Z",
+    "audit_file": "data/editorial-runs/20261216-0850-a-004700459.json",
+    "reviewed_at": "2026-12-16T00:47:00.459Z",
     "stored_event_ids": [
-      "20261215-ukraine-imf-board-review-dec22"
+      "20261214-iran-blockade-breaking-order",
+      "20261214-qatar-al-kharsaah-lng-incident",
+      "20261215-fiji-household-financial-resilience"
     ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 2
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-16",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 9,
-        "recent_new_events": 9,
+        "new_publications": 11,
+        "recent_new_events": 11,
         "older_backfills": 0,
-        "earlier_event_dates": 9,
+        "earlier_event_dates": 11,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "欧洲": {
         "new_publications": 6,
@@ -359,16 +361,16 @@
         "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       }
     },
     "unknown_first_publication_count": 113,
@@ -392,13 +394,15 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20261214-iran-blockade-breaking-order",
+        "20261214-qatar-al-kharsaah-lng-incident",
         "20261215-iran-us-islamabad-deal-hormuz-conditional",
         "20261215-iraq-basra-pure-point-tanker-incident",
         "20261215-iraq-militia-disband-order"
       ],
-      "distinct_events": 3,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [

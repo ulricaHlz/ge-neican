@@ -13,7 +13,7 @@ def aware(value):
     return stamp
 
 
-def decide(*, now, reviewed_at, inbox_at, original_state, publication_active):
+def decide(*, now, reviewed_at, inbox_at, original_state, publication_active, recovery_mode=False):
     try:
         current, reviewed, inbox = map(aware, (now, reviewed_at, inbox_at))
         if reviewed > current or inbox > current:
@@ -24,11 +24,13 @@ def decide(*, now, reviewed_at, inbox_at, original_state, publication_active):
         return dict(action='blocked', reason='unknown_original_state')
     if original_state == 'active' or publication_active:
         return dict(action='skip', reason='editor_or_publisher_active')
-    if (current - reviewed).total_seconds() < 8 * 3600:
+    threshold = 2 if recovery_mode and original_state == 'unavailable' else 8
+    if (current - reviewed).total_seconds() < threshold * 3600:
         return dict(action='skip', reason='editor_current')
     if (current - inbox).total_seconds() < 2 * 3600:
         return dict(action='skip', reason='recent_handoff_wait_for_processing')
-    return dict(action='recover', reason='editor_stale_no_active_publication',
+    return dict(action='recover', reason=('continue_existing_recovery' if threshold == 2
+                else 'editor_stale_no_active_publication'),
                 max_items=6, notice='Eligibility only. Read actual sources, retain private holds, '
                 'use existing editorial-inbox and recheck the evidence before committing.')
 
@@ -45,6 +47,14 @@ def check(repo, original_state):
     head = api(repo, 'git/ref/heads/main')['object']['sha']
     file = api(repo, 'contents/data/workflow-status.json?ref=' + head)
     status = json.loads(base64.b64decode(file['content']))
+    audit_path = status.get('latest_editorial', {}).get('audit_file')
+    if not audit_path or not audit_path.startswith('data/editorial-runs/') or '..' in audit_path:
+        return dict(action='blocked', reason='missing_editorial_audit')
+    audit = json.loads(base64.b64decode(api(repo, 'contents/' + audit_path + '?ref=' + head)['content']))
+    recovery_mode = audit.get('reviewed_by') in {
+        'Codex自动模型编辑（用户授权恢复及积压补核）',
+        'Codex自动模型编辑（同轮积压恢复续批）',
+        'Codex自动模型编辑（编辑失联恢复）'}
     inbox = api(repo, 'commits?path=data/editorial-inbox&per_page=1')
     if not inbox:
         return dict(action='blocked', reason='missing_inbox_history')
@@ -53,7 +63,8 @@ def check(repo, original_state):
     result = decide(now=datetime.now(timezone.utc).isoformat(),
                     reviewed_at=status.get('latest_editorial', {}).get('reviewed_at'),
                     inbox_at=inbox[0]['commit']['committer']['date'],
-                    original_state=original_state, publication_active=active)
+                    original_state=original_state, publication_active=active,
+                    recovery_mode=recovery_mode)
     result.update(revision=head, audit=status.get('latest_editorial', {}).get('audit_file'),
                   inbox_commit=inbox[0]['sha'])
     return result

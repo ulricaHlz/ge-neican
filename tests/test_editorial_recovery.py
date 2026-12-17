@@ -39,3 +39,13 @@ class RecoveryTests(unittest.TestCase):
     def test_naive_timestamp_blocks(self):
         self.args['reviewed_at'] = '2026-12-16T12:00:00'
         self.assertEqual(decide(**self.args)['action'], 'blocked')
+
+    def test_recovery_continues_on_next_four_hour_round(self):
+        self.args.update(reviewed_at='2026-12-17T20:00:00+00:00',
+                         inbox_at='2026-12-17T20:00:00+00:00', recovery_mode=True)
+        self.assertEqual(decide(**self.args)['action'], 'recover')
+
+    def test_continuation_waits_for_recent_handoff(self):
+        self.args.update(reviewed_at='2026-12-17T23:30:00+00:00',
+                         inbox_at='2026-12-17T23:30:00+00:00', recovery_mode=True)
+        self.assertEqual(decide(**self.args)['action'], 'skip')

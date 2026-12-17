@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:34:43+00:00",
+  "generated_at": "2026-12-17T11:27:13+00:00",
   "counts": {
-    "held": 16,
+    "held": 13,
     "pending": 13364,
-    "processed": 518,
-    "recheck_due": 111,
-    "retry_due": 193,
+    "processed": 515,
+    "recheck_due": 114,
+    "retry_due": 196,
     "update_candidate": 29
   },
   "entries": [
@@ -2441,6 +2441,162 @@
       "first_seen_at": "2026-12-15T04:58:07+00:00"
     },
     {
+      "lead_id": "lead:25571f49a8e2a80af6ba70d0",
+      "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
+      "urls": [
+        "https://www.cbc.ca/news/world/gaza-baby-survives-strike-in-mother-womb-9.7461380?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fe4bb8ef9540c069a3c635b824a1f0ed3f4ea58643338d6365443435701d2fb4"
+      ],
+      "observations": [
+        {
+          "input_id": "84ab31944b84fa2917601bd6614cfae1ed43e400bdf0ef678cf44f0391a15ed4",
+          "version": "fe4bb8ef9540c069a3c635b824a1f0ed3f4ea58643338d6365443435701d2fb4",
+          "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "84ab31944b84fa2917601bd6614cfae1ed43e400bdf0ef678cf44f0391a15ed4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "CBC正文访问失败；CBS转载美联社报道可核对既有病例，但无法确认CBC所述最新健康状况，不据摘要更新。",
+      "retry_at": "2026-12-17T08:55:53.425000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:3025ee6097c8500a1585ea06",
+      "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
+      "urls": [
+        "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "41b756f0d86c9fede73afb61cbe635fccfac6d946368a918e83a30741e471441"
+      ],
+      "observations": [
+        {
+          "input_id": "5abbb1bee00447ed78a59cc10ff8d6d8b5cd1301fb46fc1f0564afb36480e91f",
+          "version": "41b756f0d86c9fede73afb61cbe635fccfac6d946368a918e83a30741e471441",
+          "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "5abbb1bee00447ed78a59cc10ff8d6d8b5cd1301fb46fc1f0564afb36480e91f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-17T08:55:53.425000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:6c5aad0ef6f045f2261796d2",
+      "title": "PREMIUM Samoa Government Australia remembers Bondi victims in terror attack 15 December 2026, 11:00AM",
+      "urls": [
+        "https://www.samoaobserver.ws/category/samoa/123628"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f71020898a328142f9a62976b146d4d7e3f61ff002503dfc6735157050b78d74"
+      ],
+      "observations": [
+        {
+          "input_id": "b3d40fecbea8953b3d18d52b38ed807f3a9d70a0cf597e4cb1f328e65663351f",
+          "version": "f71020898a328142f9a62976b146d4d7e3f61ff002503dfc6735157050b78d74",
+          "title": "PREMIUM Samoa Government Australia remembers Bondi victims in terror attack 15 December 2026, 11:00AM",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b3d40fecbea8953b3d18d52b38ed807f3a9d70a0cf597e4cb1f328e65663351f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Samoa Observer付费/访问限制，替代检索仅找到澳洲纪念活动旧公告，无法核对该报道是否有萨摩亚政府新行动。",
+      "retry_at": "2026-12-17T08:55:53.425000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:a66631d6fce29e320f16b7ab",
+      "title": "G20 Summit: Macron Says Sanctions on Russia Will Be Lifted Only If It Ends the War Against Ukraine",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/14/54560_g20_summit_macron_says_sanctions.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d326b78bb5ee3315f5f42f592a2a58f43c042a2fe31c8aae43c90682a2e917df"
+      ],
+      "observations": [
+        {
+          "input_id": "dbaf5fef541733651306b479f8d5435d872ec411f7971cec00e997177553c851",
+          "version": "d326b78bb5ee3315f5f42f592a2a58f43c042a2fe31c8aae43c90682a2e917df",
+          "title": "G20 Summit: Macron Says Sanctions on Russia Will Be Lifted Only If It Ends the War Against Ukraine",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "dbaf5fef541733651306b479f8d5435d872ec411f7971cec00e997177553c851"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-17T08:55:53.425000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
       "lead_id": "lead:e4b339acb5a00c452831cf80",
       "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
       "urls": [
@@ -3623,6 +3779,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-13T07:36:57+00:00",
       "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:a599a1e587000501108894ff",
+      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176"
+      ],
+      "observations": [
+        {
+          "input_id": "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac",
+          "version": "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176",
+          "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "视频页面仅提供简短说明，未取得完整转录，无法核对平台声明与具体责任，不发布。",
+      "retry_at": "2026-12-17T08:55:53.425000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-13T07:36:56+00:00",
+      "first_seen_at": "2026-12-13T07:36:56+00:00"
     },
     {
       "lead_id": "lead:8a8f3765f8ee119f53d76bd7",
@@ -371327,6 +371522,45 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
+      "lead_id": "lead:b5989a7ed8a2b9ad42eb7e23",
+      "title": "Trump admin to hire AI-savvy cybersecurity engineers",
+      "urls": [
+        "https://www.thedailystar.net/news/technology/news/trump-admin-hire-ai-savvy-cybersecurity-engineers-4356651"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "05b4f5bb4a832087f44dbc564134dca3ffe7cacc4b5cac0b7ba77993a36e55d4"
+      ],
+      "observations": [
+        {
+          "input_id": "84638561faf08f5d3e803bc4726fb5d65ee1c213c90fe667e5bd453e8b7c240b",
+          "version": "05b4f5bb4a832087f44dbc564134dca3ffe7cacc4b5cac0b7ba77993a36e55d4",
+          "title": "Trump admin to hire AI-savvy cybersecurity engineers",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "84638561faf08f5d3e803bc4726fb5d65ee1c213c90fe667e5bd453e8b7c240b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-17T08:55:53.425000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
       "lead_id": "lead:b70d99ca0385e4c1359e8342",
       "title": "North Korea fires multiple ballistic missiles: Seoul",
       "urls": [
@@ -535226,45 +535460,6 @@
       "first_seen_at": "2026-12-15T19:43:37+00:00"
     },
     {
-      "lead_id": "lead:25571f49a8e2a80af6ba70d0",
-      "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
-      "urls": [
-        "https://www.cbc.ca/news/world/gaza-baby-survives-strike-in-mother-womb-9.7461380?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fe4bb8ef9540c069a3c635b824a1f0ed3f4ea58643338d6365443435701d2fb4"
-      ],
-      "observations": [
-        {
-          "input_id": "84ab31944b84fa2917601bd6614cfae1ed43e400bdf0ef678cf44f0391a15ed4",
-          "version": "fe4bb8ef9540c069a3c635b824a1f0ed3f4ea58643338d6365443435701d2fb4",
-          "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "84ab31944b84fa2917601bd6614cfae1ed43e400bdf0ef678cf44f0391a15ed4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "CBC正文访问失败；CBS转载美联社报道可核对既有病例，但无法确认CBC所述最新健康状况，不据摘要更新。",
-      "retry_at": "2026-12-17T08:55:53.425000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
       "lead_id": "lead:2632a0f6275f3e0792069297",
       "title": "Zelenskyy Says Ceasefire Agreed for Three Holiday Periods, Ukraine Ready to Uphold It",
       "urls": [
@@ -535341,45 +535536,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:3025ee6097c8500a1585ea06",
-      "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
-      "urls": [
-        "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "41b756f0d86c9fede73afb61cbe635fccfac6d946368a918e83a30741e471441"
-      ],
-      "observations": [
-        {
-          "input_id": "5abbb1bee00447ed78a59cc10ff8d6d8b5cd1301fb46fc1f0564afb36480e91f",
-          "version": "41b756f0d86c9fede73afb61cbe635fccfac6d946368a918e83a30741e471441",
-          "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "5abbb1bee00447ed78a59cc10ff8d6d8b5cd1301fb46fc1f0564afb36480e91f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-17T08:55:53.425000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-15T03:41:56+00:00",
       "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
@@ -535492,45 +535648,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-17T08:55:53.425000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:6c5aad0ef6f045f2261796d2",
-      "title": "PREMIUM Samoa Government Australia remembers Bondi victims in terror attack 15 December 2026, 11:00AM",
-      "urls": [
-        "https://www.samoaobserver.ws/category/samoa/123628"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f71020898a328142f9a62976b146d4d7e3f61ff002503dfc6735157050b78d74"
-      ],
-      "observations": [
-        {
-          "input_id": "b3d40fecbea8953b3d18d52b38ed807f3a9d70a0cf597e4cb1f328e65663351f",
-          "version": "f71020898a328142f9a62976b146d4d7e3f61ff002503dfc6735157050b78d74",
-          "title": "PREMIUM Samoa Government Australia remembers Bondi victims in terror attack 15 December 2026, 11:00AM",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b3d40fecbea8953b3d18d52b38ed807f3a9d70a0cf597e4cb1f328e65663351f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Samoa Observer付费/访问限制，替代检索仅找到澳洲纪念活动旧公告，无法核对该报道是否有萨摩亚政府新行动。",
       "retry_at": "2026-12-17T08:55:53.425000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -535767,45 +535884,6 @@
       ],
       "candidate_ids": [
         "bbf72018d070b69400c2c86f0ff6fa3729f140652b820bef9bbb6cedfde0e915"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-17T08:55:53.425000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:a66631d6fce29e320f16b7ab",
-      "title": "G20 Summit: Macron Says Sanctions on Russia Will Be Lifted Only If It Ends the War Against Ukraine",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/14/54560_g20_summit_macron_says_sanctions.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d326b78bb5ee3315f5f42f592a2a58f43c042a2fe31c8aae43c90682a2e917df"
-      ],
-      "observations": [
-        {
-          "input_id": "dbaf5fef541733651306b479f8d5435d872ec411f7971cec00e997177553c851",
-          "version": "d326b78bb5ee3315f5f42f592a2a58f43c042a2fe31c8aae43c90682a2e917df",
-          "title": "G20 Summit: Macron Says Sanctions on Russia Will Be Lifted Only If It Ends the War Against Ukraine",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "dbaf5fef541733651306b479f8d5435d872ec411f7971cec00e997177553c851"
       ],
       "channels": [
         "discovery"
@@ -539294,45 +539372,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-13T07:36:56+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
-    },
-    {
-      "lead_id": "lead:a599a1e587000501108894ff",
-      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176"
-      ],
-      "observations": [
-        {
-          "input_id": "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac",
-          "version": "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176",
-          "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "视频页面仅提供简短说明，未取得完整转录，无法核对平台声明与具体责任，不发布。",
-      "retry_at": "2026-12-17T08:55:53.425000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-13T07:36:56+00:00",
       "first_seen_at": "2026-12-13T07:36:56+00:00"
     },
@@ -552090,45 +552129,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-17T08:51:17.899000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:b5989a7ed8a2b9ad42eb7e23",
-      "title": "Trump admin to hire AI-savvy cybersecurity engineers",
-      "urls": [
-        "https://www.thedailystar.net/news/technology/news/trump-admin-hire-ai-savvy-cybersecurity-engineers-4356651"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "05b4f5bb4a832087f44dbc564134dca3ffe7cacc4b5cac0b7ba77993a36e55d4"
-      ],
-      "observations": [
-        {
-          "input_id": "84638561faf08f5d3e803bc4726fb5d65ee1c213c90fe667e5bd453e8b7c240b",
-          "version": "05b4f5bb4a832087f44dbc564134dca3ffe7cacc4b5cac0b7ba77993a36e55d4",
-          "title": "Trump admin to hire AI-savvy cybersecurity engineers",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "84638561faf08f5d3e803bc4726fb5d65ee1c213c90fe667e5bd453e8b7c240b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-17T08:55:53.425000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

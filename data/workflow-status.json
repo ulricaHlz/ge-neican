@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T16:50:55+00:00",
+  "generated_at": "2026-12-17T16:54:09+00:00",
   "date": "2026-12-18",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "pending": 14078,
-      "processed": 517,
+      "pending": 14076,
+      "processed": 519,
       "recheck_due": 118,
       "retry_due": 209,
       "update_candidate": 29
     },
-    "generated_at": "2026-12-17T16:50:55+00:00",
+    "generated_at": "2026-12-17T16:54:09+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -296,13 +296,11 @@
     "remaining_due": 200
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261218-editor-recovery-a-164809.json",
-    "reviewed_at": "2026-12-17T16:48:08.488956+00:00",
+    "audit_file": "data/editorial-runs/20261218-editor-recovery-b-165247.json",
+    "reviewed_at": "2026-12-17T16:52:47.225794+00:00",
     "stored_event_ids": [
-      "20261210-yemen-government-fighting-statement",
-      "20261214-eu-russia-22nd-sanctions-package-agreement",
-      "20261217-boe-rate-hold",
-      "20261217-ecb-rate-increase"
+      "20261215-canada-brazil-mexico-trade-framework",
+      "20261217-australia-november-labour-force"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -337,16 +335,16 @@
         "target_gap": 8
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
         "new_publications": 0,
@@ -361,16 +359,16 @@
         "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,

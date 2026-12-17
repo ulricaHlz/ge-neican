@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T16:50:55+00:00",
+  "generated_at": "2026-12-17T16:54:09+00:00",
   "counts": {
-    "pending": 14078,
-    "processed": 517,
+    "pending": 14076,
+    "processed": 519,
     "recheck_due": 118,
     "retry_due": 209,
     "update_candidate": 29
@@ -27001,45 +27001,6 @@
       ],
       "candidate_ids": [
         "083bf106b032f5f4919a9c88ae2c861a69e748121112462937e65b13bd35bdc4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:2578c38abbbe6fc41bb777d0",
-      "title": "Unemployment rate falls to 4.8%",
-      "urls": [
-        "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7ad7dda9384055cadc9492d68834b517367a6424d3dce94ba22ba9ae58552354"
-      ],
-      "observations": [
-        {
-          "input_id": "f61f4742521e95abf757c7d701e1eb2349c1638e340d545fa60cc544c43707cc",
-          "version": "7ad7dda9384055cadc9492d68834b517367a6424d3dce94ba22ba9ae58552354",
-          "title": "Unemployment rate falls to 4.8%",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f61f4742521e95abf757c7d701e1eb2349c1638e340d545fa60cc544c43707cc"
       ],
       "channels": [
         "discovery"
@@ -112684,45 +112645,6 @@
       ],
       "candidate_ids": [
         "a0a0edde7aa988c18e2725cb135dc418d0e0442f6cc9d2ed4a0022692485ade4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-16T01:52:07+00:00",
-      "first_seen_at": "2026-12-16T01:52:07+00:00"
-    },
-    {
-      "lead_id": "lead:653f6827b85ad6d3f11f8448",
-      "title": "Canada, Brazil, Mexico to deepen trade ties after G20",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1881685-20261216.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "50b13134cc87a5696961e1d928b7fabe15e03aa77149691a55f09849abe828bd"
-      ],
-      "observations": [
-        {
-          "input_id": "409a5189553d19bfe50c4ff7b456b7b8bcc4f43b2042495de2f2df81aa47081d",
-          "version": "50b13134cc87a5696961e1d928b7fabe15e03aa77149691a55f09849abe828bd",
-          "title": "Canada, Brazil, Mexico to deepen trade ties after G20",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "409a5189553d19bfe50c4ff7b456b7b8bcc4f43b2042495de2f2df81aa47081d"
       ],
       "channels": [
         "discovery"
@@ -563712,6 +563634,47 @@
       "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
+      "lead_id": "lead:2578c38abbbe6fc41bb777d0",
+      "title": "Unemployment rate falls to 4.8%",
+      "urls": [
+        "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7ad7dda9384055cadc9492d68834b517367a6424d3dce94ba22ba9ae58552354"
+      ],
+      "observations": [
+        {
+          "input_id": "f61f4742521e95abf757c7d701e1eb2349c1638e340d545fa60cc544c43707cc",
+          "version": "7ad7dda9384055cadc9492d68834b517367a6424d3dce94ba22ba9ae58552354",
+          "title": "Unemployment rate falls to 4.8%",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "f61f4742521e95abf757c7d701e1eb2349c1638e340d545fa60cc544c43707cc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-18T16:52:47.225794+00:00",
+      "related_event_ids": [
+        "20261217-australia-november-labour-force"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
+    },
+    {
       "lead_id": "lead:1b092ea7d8ac3c5abb492d0c",
       "title": "PNG statistical system faces major gaps, UN review finds",
       "urls": [
@@ -563751,6 +563714,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-16T11:31:13+00:00",
       "first_seen_at": "2026-12-16T11:31:13+00:00"
+    },
+    {
+      "lead_id": "lead:653f6827b85ad6d3f11f8448",
+      "title": "Canada, Brazil, Mexico to deepen trade ties after G20",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1881685-20261216.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "50b13134cc87a5696961e1d928b7fabe15e03aa77149691a55f09849abe828bd"
+      ],
+      "observations": [
+        {
+          "input_id": "409a5189553d19bfe50c4ff7b456b7b8bcc4f43b2042495de2f2df81aa47081d",
+          "version": "50b13134cc87a5696961e1d928b7fabe15e03aa77149691a55f09849abe828bd",
+          "title": "Canada, Brazil, Mexico to deepen trade ties after G20",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "409a5189553d19bfe50c4ff7b456b7b8bcc4f43b2042495de2f2df81aa47081d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-18T16:52:47.225794+00:00",
+      "related_event_ids": [
+        "20261215-canada-brazil-mexico-trade-framework"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-16T01:52:07+00:00",
+      "first_seen_at": "2026-12-16T01:52:07+00:00"
     },
     {
       "lead_id": "lead:e1b17868835ba3fc13d20253",

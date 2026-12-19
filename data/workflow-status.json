@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:37:07+00:00",
+  "generated_at": "2026-12-19T00:40:33+00:00",
   "date": "2026-12-19",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "pending": 15953,
-      "processed": 526,
+      "pending": 15949,
+      "processed": 530,
       "recheck_due": 129,
       "retry_due": 209,
       "update_candidate": 29
     },
-    "generated_at": "2026-12-19T00:37:07+00:00",
+    "generated_at": "2026-12-19T00:40:33+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 217,
+      "open": 212,
       "due": 212,
-      "closed": 206
+      "closed": 211
     },
     "due_items": [
       {
@@ -296,32 +296,17 @@
     "remaining_due": 200
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261219-editor-recovery-0826-003607.json",
-    "reviewed_at": "2026-12-19T00:36:07.162047+00:00",
-    "stored_event_ids": [],
-    "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "20261206-japan-nonnuclear-emergency-debate",
-        "reason": "Publication gate: editorial-dd0fb8ea63c128a51abd1910.json: review record required"
-      },
-      {
-        "lead_id": "20261218-us-farm-bill-senate-passage",
-        "reason": "Publication gate: editorial-3d07deaa9decbc6607494df8.json: review record required"
-      },
-      {
-        "lead_id": "20261218-us-iran-petroleum-sanctions",
-        "reason": "Publication gate: editorial-15fa1a7e15c1e35ff8feaa69.json: review record required"
-      },
-      {
-        "lead_id": "20261212-us-china-g20-dinner-plan",
-        "reason": "Publication gate: editorial-2ed5dec6239641234553ab3d.json: review record required"
-      },
-      {
-        "lead_id": "20261216-pif-partnership-streams-taiwan",
-        "reason": "Publication gate: editorial-deb7f5d45077f064d5ec86bf.json: review record required"
-      }
+    "audit_file": "data/editorial-runs/20261219-editor-recovery-0826-review-record-correction.json",
+    "reviewed_at": "2026-12-19T00:39:31.899448+00:00",
+    "stored_event_ids": [
+      "20261206-japan-nonnuclear-emergency-debate",
+      "20261212-us-china-g20-dinner-plan",
+      "20261216-pif-partnership-streams-taiwan",
+      "20261218-us-farm-bill-senate-passage",
+      "20261218-us-iran-petroleum-sanctions"
     ],
+    "approved_not_stored": [],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -333,7 +318,7 @@
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -353,16 +338,16 @@
         "target_gap": 8
       },
       "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
-        "updated_events": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "非洲": {
         "new_publications": 1,
@@ -377,16 +362,16 @@
         "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,
@@ -408,11 +393,12 @@
     "美以伊战区": {
       "event_ids": [
         "20261216-unifil-withdrawal-revised-draft",
-        "20261218-berlin-e4-r4-maritime-diplomacy"
+        "20261218-berlin-e4-r4-maritime-diplomacy",
+        "20261218-us-iran-petroleum-sanctions"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "胡塞沙特战区": {
       "event_ids": [

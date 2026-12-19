@@ -1,0 +1,47 @@
+{
+  "run_id": "20261219-editor-recovery-0826-review-record-correction",
+  "input_file": "20261219-editor-recovery-0826-review-record-correction.json",
+  "input_hash": "909909da0e24cfbde6387bf443952746ef3358ee92d749172505519a1b41dd9f",
+  "reviewed_by": "Codex自动模型编辑（编辑失联恢复）",
+  "reviewed_at": "2026-12-19T00:39:31.899448+00:00",
+  "processed_at": "2026-12-19T00:40:26+00:00",
+  "coverage_notes": "同轮技术更正：仅补齐五项已核读新闻缺失的evidence_notes字段，不增加事件，不修改门禁或调度。首批五项均因审核记录缺字段未入库，本次重试仍须完整门禁与上线验收。",
+  "decisions": [
+    {
+      "lead_id": "20261206-japan-nonnuclear-emergency-debate",
+      "title": "日本安全政策：内阁批准三份战略文件，无核原则例外此前被搁置",
+      "decision": "approved",
+      "reason": "同一安全政策审议从待内阁批准进入正式决定，保留原事件ID和日期，并区别多种五年财政口径。",
+      "approval_file": "editorial-fad28975352bb5409512022d.json"
+    },
+    {
+      "lead_id": "20261218-us-farm-bill-senate-passage",
+      "title": "美国参议院通过农业法案，送交总统签署",
+      "decision": "approved",
+      "reason": "农业贸易、食品供应和生物安全的具体立法进展，区分通过与签署。",
+      "approval_file": "editorial-fce1910d8ca815179b242f99.json"
+    },
+    {
+      "lead_id": "20261218-us-iran-petroleum-sanctions",
+      "title": "路透社：美国新增对伊朗石油及石化贸易相关制裁",
+      "decision": "approved",
+      "reason": "制裁落实到具体航运与贸易环节的新政策行动，不与此前不同日期的制裁批次混同。",
+      "approval_file": "editorial-0070fa2ad9eb68fb4a27acb7.json"
+    },
+    {
+      "lead_id": "20261212-us-china-g20-dinner-plan",
+      "title": "中美G20晚宴后续：美方质疑中方涉台引述，称对台政策未变",
+      "decision": "approved",
+      "reason": "同一双边晚宴的实质后续，合并到原事件而非另造一次会面；清楚区分双方公开说法与未公开会谈实录。",
+      "approval_file": "editorial-71c75f169645d78d5cef1d92.json"
+    },
+    {
+      "lead_id": "20261216-pif-partnership-streams-taiwan",
+      "title": "PINA：台湾未列入太平洋岛国论坛两类新伙伴名单，发展合作关系仍保留",
+      "decision": "approved",
+      "reason": "区域伙伴制度调整及台湾实际参与层级，区别名单分类、发展合作和政治归因。",
+      "approval_file": "editorial-9fc00a06a658b0a0f7b22917.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

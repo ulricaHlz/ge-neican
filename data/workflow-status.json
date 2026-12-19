@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T22:56:01+00:00",
+  "generated_at": "2026-12-19T22:56:50+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,20 +8,20 @@
   "queue": {
     "counts": {
       "held": 16,
-      "pending": 16967,
-      "processed": 539,
-      "recheck_due": 140,
+      "pending": 16964,
+      "processed": 543,
+      "recheck_due": 139,
       "retry_due": 209,
       "update_candidate": 32
     },
-    "generated_at": "2026-12-19T22:56:01+00:00",
+    "generated_at": "2026-12-19T22:56:50+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 231,
+      "open": 228,
       "due": 212,
-      "closed": 215
+      "closed": 218
     },
     "due_items": [
       {
@@ -297,13 +297,12 @@
     "remaining_due": 200
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-0650-cloud-gatefix-225547942.json",
-    "reviewed_at": "2026-12-19T22:55:47.942Z",
+    "audit_file": "data/editorial-runs/20261220-0650-cloud-gatefix2-225633042.json",
+    "reviewed_at": "2026-12-19T22:56:33.042Z",
     "stored_event_ids": [
-      "20261218-argentina-q3-unemployment",
-      "20261218-colombia-central-bank-rate-125",
-      "20261218-fiji-drought-disaster-extension",
-      "20261218-fiji-nfp-mps-constitutional-vote"
+      "20261217-eu-22nd-russia-sanctions-package",
+      "20261218-australia-bondi-royal-commission-final-report",
+      "20261218-cuba-gdp-estimate-and-us-sanctions"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -326,28 +325,28 @@
         "target_gap": 8
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
-      },
-      "美洲": {
         "new_publications": 3,
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 1,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 2,
         "target_gap": 7
+      },
+      "美洲": {
+        "new_publications": 4,
+        "recent_new_events": 4,
+        "older_backfills": 0,
+        "earlier_event_dates": 4,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "非洲": {
         "new_publications": 1,
@@ -362,16 +361,16 @@
         "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       }
     },
     "unknown_first_publication_count": 113,
@@ -383,12 +382,13 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261217-eu-22nd-russia-sanctions-package",
         "20261218-romania-black-sea-commercial-ships-attacks",
         "20261219-japan-ukraine-budget-support-35b"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "美以伊战区": {
       "event_ids": [

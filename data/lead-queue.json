@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:36:02+00:00",
+  "generated_at": "2026-12-19T19:34:54+00:00",
   "counts": {
     "pending": 16758,
-    "processed": 537,
-    "recheck_due": 136,
+    "processed": 536,
+    "recheck_due": 137,
     "retry_due": 209,
     "update_candidate": 29
   },
@@ -1293,6 +1293,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:24832e3e0147e95d4963c9b2",
+      "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
+      "urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "55f247f63b2d59ef7928b6733ff67c5388ae797f00e281a3f536d712a8c75064"
+      ],
+      "observations": [
+        {
+          "input_id": "4afe1e003db88912240cdce1074f012e0a6dbb119285ceec86ddc3dce107d731",
+          "version": "55f247f63b2d59ef7928b6733ff67c5388ae797f00e281a3f536d712a8c75064",
+          "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4afe1e003db88912240cdce1074f012e0a6dbb119285ceec86ddc3dce107d731"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-19T16:40:51.781290+00:00",
+      "related_event_ids": [
+        "20261218-eu-ukraine-all-accession-clusters-open"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-18T11:29:42+00:00",
       "first_seen_at": "2026-12-18T11:29:42+00:00"
     },
@@ -669362,47 +669403,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-18T20:28:32+00:00",
       "first_seen_at": "2026-12-18T20:28:32+00:00"
-    },
-    {
-      "lead_id": "lead:24832e3e0147e95d4963c9b2",
-      "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
-      "urls": [
-        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "55f247f63b2d59ef7928b6733ff67c5388ae797f00e281a3f536d712a8c75064"
-      ],
-      "observations": [
-        {
-          "input_id": "4afe1e003db88912240cdce1074f012e0a6dbb119285ceec86ddc3dce107d731",
-          "version": "55f247f63b2d59ef7928b6733ff67c5388ae797f00e281a3f536d712a8c75064",
-          "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "4afe1e003db88912240cdce1074f012e0a6dbb119285ceec86ddc3dce107d731"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-19T16:40:51.781290+00:00",
-      "related_event_ids": [
-        "20261218-eu-ukraine-all-accession-clusters-open"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-18T11:29:42+00:00",
-      "first_seen_at": "2026-12-18T11:29:42+00:00"
     },
     {
       "lead_id": "lead:f4535473cca3c371bd2fec0c",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T22:57:29+00:00",
+  "generated_at": "2026-12-19T22:58:16+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,12 +9,12 @@
     "counts": {
       "held": 16,
       "pending": 16964,
-      "processed": 543,
+      "processed": 544,
       "recheck_due": 139,
       "retry_due": 209,
-      "update_candidate": 32
+      "update_candidate": 31
     },
-    "generated_at": "2026-12-19T22:57:29+00:00",
+    "generated_at": "2026-12-19T22:58:16+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -297,32 +297,31 @@
     "remaining_due": 200
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-0650-cloud-gatefix2-225633042.json",
-    "reviewed_at": "2026-12-19T22:56:33.042Z",
+    "audit_file": "data/editorial-runs/20261220-0650-cloud-theater-225743716.json",
+    "reviewed_at": "2026-12-19T22:57:43.716Z",
     "stored_event_ids": [
-      "20261217-eu-22nd-russia-sanctions-package",
-      "20261218-australia-bondi-royal-commission-final-report",
-      "20261218-cuba-gdp-estimate-and-us-sanctions"
+      "20261219-yemen-sanaa-saudi-airstrike-claim",
+      "20261219-yemen-taiz-humanitarian-access-appeal"
     ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 0
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-20",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "欧洲": {
         "new_publications": 3,
@@ -401,11 +400,13 @@
     },
     "胡塞沙特战区": {
       "event_ids": [
-        "20261218-saudi-jazan-al-madaya-power-station-claim"
+        "20261218-saudi-jazan-al-madaya-power-station-claim",
+        "20261219-yemen-sanaa-saudi-airstrike-claim",
+        "20261219-yemen-taiz-humanitarian-access-appeal"
       ],
-      "distinct_events": 1,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 2
     }
   },
   "audio": {

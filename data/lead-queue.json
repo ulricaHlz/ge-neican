@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T19:55:13+00:00",
+  "generated_at": "2026-12-19T20:33:54+00:00",
   "counts": {
-    "pending": 16991,
+    "pending": 16990,
     "processed": 536,
     "recheck_due": 137,
     "retry_due": 209,
-    "update_candidate": 30
+    "update_candidate": 31
   },
   "entries": [
     {
@@ -398,6 +398,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T14:03:08+00:00",
+      "first_seen_at": "2026-12-19T14:03:08+00:00"
+    },
+    {
+      "lead_id": "lead:ddcf8653ccd949ef248dacd0",
+      "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/us-notifies-congress-of-proposed-7b-arms-sale-to-israel-report/4164579"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c6313c5e81e297f7121251503d2690ff766855924c0479a67555a726a5e753e4"
+      ],
+      "observations": [
+        {
+          "input_id": "1f303b109cfe8e0e461fce1c55ce5ba211ca6c50b016a665e35b6990da37c89b",
+          "version": "c6313c5e81e297f7121251503d2690ff766855924c0479a67555a726a5e753e4",
+          "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "1f303b109cfe8e0e461fce1c55ce5ba211ca6c50b016a665e35b6990da37c89b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261218-us-israel-proposed-arms-transfer"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-19T14:03:08+00:00",
       "first_seen_at": "2026-12-19T14:03:08+00:00"
     },
@@ -27138,45 +27179,6 @@
       ],
       "candidate_ids": [
         "985ef15c320beb67f219e192706f2ccff928c967dd2c388e733003d7f7f44f04"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-19T14:03:08+00:00",
-      "first_seen_at": "2026-12-19T14:03:08+00:00"
-    },
-    {
-      "lead_id": "lead:ddcf8653ccd949ef248dacd0",
-      "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/us-notifies-congress-of-proposed-7b-arms-sale-to-israel-report/4164579"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c6313c5e81e297f7121251503d2690ff766855924c0479a67555a726a5e753e4"
-      ],
-      "observations": [
-        {
-          "input_id": "1f303b109cfe8e0e461fce1c55ce5ba211ca6c50b016a665e35b6990da37c89b",
-          "version": "c6313c5e81e297f7121251503d2690ff766855924c0479a67555a726a5e753e4",
-          "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1f303b109cfe8e0e461fce1c55ce5ba211ca6c50b016a665e35b6990da37c89b"
       ],
       "channels": [
         "discovery"

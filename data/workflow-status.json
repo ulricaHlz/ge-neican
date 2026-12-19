@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T03:31:53+00:00",
+  "generated_at": "2026-12-19T04:42:27+00:00",
   "date": "2026-12-19",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "pending": 16266,
-      "processed": 527,
+      "pending": 16263,
+      "processed": 530,
       "recheck_due": 132,
       "retry_due": 209,
       "update_candidate": 29
     },
-    "generated_at": "2026-12-19T03:31:53+00:00",
+    "generated_at": "2026-12-19T04:42:27+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -296,14 +296,12 @@
     "remaining_due": 200
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261219-editor-recovery-0826-review-record-correction.json",
-    "reviewed_at": "2026-12-19T00:39:31.899448+00:00",
+    "audit_file": "data/editorial-runs/20261219-editor-recovery-1235-044120.json",
+    "reviewed_at": "2026-12-19T04:41:20.130263+00:00",
     "stored_event_ids": [
-      "20261206-japan-nonnuclear-emergency-debate",
-      "20261212-us-china-g20-dinner-plan",
-      "20261216-pif-partnership-streams-taiwan",
-      "20261218-us-farm-bill-senate-passage",
-      "20261218-us-iran-petroleum-sanctions"
+      "20261208-us-russia-prisoner-exchange-talks",
+      "20261210-yemen-government-fighting-statement",
+      "20261218-sweden-ukraine-military-fund-package"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -318,7 +316,7 @@
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -326,16 +324,16 @@
         "target_gap": 9
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
         "new_publications": 3,
@@ -383,12 +381,14 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261208-us-russia-prisoner-exchange-talks",
         "20261218-berlin-e4-r4-maritime-diplomacy",
-        "20261218-eu-ukraine-all-accession-clusters-open"
+        "20261218-eu-ukraine-all-accession-clusters-open",
+        "20261218-sweden-ukraine-military-fund-package"
       ],
-      "distinct_events": 2,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 1
     },
     "美以伊战区": {
       "event_ids": [
@@ -402,12 +402,13 @@
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261210-yemen-government-fighting-statement",
         "20261218-berlin-e4-r4-maritime-diplomacy",
         "20261218-saudi-jazan-al-madaya-power-station-claim"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     }
   },
   "audio": {

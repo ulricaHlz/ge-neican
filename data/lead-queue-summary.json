@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T20:33:54+00:00",
+  "generated_at": "2026-12-19T22:49:21+00:00",
   "counts": {
-    "pending": 16990,
-    "processed": 536,
-    "recheck_due": 137,
+    "pending": 16989,
+    "processed": 532,
+    "recheck_due": 144,
     "retry_due": 209,
-    "update_candidate": 31
+    "update_candidate": 29
   },
   "items": [
     {
@@ -166,45 +166,6 @@
       "first_seen_at": "2026-12-19T19:46:40+00:00"
     },
     {
-      "lead_id": "lead:ba545a1bc20298b6bff56834",
-      "title": "Von der Leyen Condemns Russian Attack on Ships off Romania and Announces €70m in Aid",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/19/55376_von_der_leyen_condemns_russian.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3771d1f6930bc1542a35dbf9a9f7bedbfb63d12bcc5754cac723ab98f8f18307"
-      ],
-      "observations": [
-        {
-          "input_id": "8e3c8f1ef7598bc0973961ea4542b6272d3066253440cea84f8a76d5107eaea2",
-          "version": "3771d1f6930bc1542a35dbf9a9f7bedbfb63d12bcc5754cac723ab98f8f18307",
-          "title": "Von der Leyen Condemns Russian Attack on Ships off Romania and Announces €70m in Aid",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8e3c8f1ef7598bc0973961ea4542b6272d3066253440cea84f8a76d5107eaea2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T19:46:40+00:00",
-      "first_seen_at": "2026-12-19T19:46:40+00:00"
-    },
-    {
       "lead_id": "lead:e63c999d85f77909f59e4f5a",
       "title": "Photo Man Injured in Russian Drone Attack on Odesa Region",
       "urls": [
@@ -283,10 +244,10 @@
       "first_seen_at": "2026-12-19T19:46:24+00:00"
     },
     {
-      "lead_id": "lead:364835796022d74a1bedcab2",
-      "title": "Houthis claim attacks on 3 power stations in southwestern Saudi Arabia",
+      "lead_id": "lead:87b83cdc1cd43faeb2d4929e",
+      "title": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia/4164681"
+        "https://aa.com.tr/en/middle-east/houthis-attack-electricity-distribution-station-in-saudi-arabia-s-jazan-coalition/4164216"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -294,34 +255,34 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "719d6c428900b40bd53e595a5e53152e1a8ec262e21ee1ffdf21865c684c7ace"
+        "99cb69c9ab35381ab00be7c06bd2e7b3227e43984f777a35edfaa1cded64ad79"
       ],
       "observations": [
         {
-          "input_id": "6207f62c6a46689b867305d0c3bb153d4cc27cc1e5b293ce1b1cc2647e636470",
-          "version": "719d6c428900b40bd53e595a5e53152e1a8ec262e21ee1ffdf21865c684c7ace",
-          "title": "Houthis claim attacks on 3 power stations in southwestern Saudi Arabia",
+          "input_id": "aa6620ae99bed9ac90259922ead72a978115fb4c77d714c72895aa259d38bea0",
+          "version": "99cb69c9ab35381ab00be7c06bd2e7b3227e43984f777a35edfaa1cded64ad79",
+          "title": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "6207f62c6a46689b867305d0c3bb153d4cc27cc1e5b293ce1b1cc2647e636470"
+        "aa6620ae99bed9ac90259922ead72a978115fb4c77d714c72895aa259d38bea0"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-19T20:36:16.973290+00:00",
       "related_event_ids": [
         "20261218-saudi-jazan-al-madaya-power-station-claim"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-19T19:46:24+00:00",
-      "first_seen_at": "2026-12-19T19:46:24+00:00"
+      "first_seen_at": "2026-12-18T20:28:35+00:00"
     },
     {
       "lead_id": "lead:8729b43fd71e8afac42f89ce",
@@ -398,47 +359,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T14:03:08+00:00",
-      "first_seen_at": "2026-12-19T14:03:08+00:00"
-    },
-    {
-      "lead_id": "lead:ddcf8653ccd949ef248dacd0",
-      "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/us-notifies-congress-of-proposed-7b-arms-sale-to-israel-report/4164579"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c6313c5e81e297f7121251503d2690ff766855924c0479a67555a726a5e753e4"
-      ],
-      "observations": [
-        {
-          "input_id": "1f303b109cfe8e0e461fce1c55ce5ba211ca6c50b016a665e35b6990da37c89b",
-          "version": "c6313c5e81e297f7121251503d2690ff766855924c0479a67555a726a5e753e4",
-          "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1f303b109cfe8e0e461fce1c55ce5ba211ca6c50b016a665e35b6990da37c89b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261218-us-israel-proposed-arms-transfer"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-19T14:03:08+00:00",
       "first_seen_at": "2026-12-19T14:03:08+00:00"
     },
@@ -560,10 +480,10 @@
       "first_seen_at": "2026-12-19T14:02:48+00:00"
     },
     {
-      "lead_id": "lead:c57aee30bbd92408c6f38230",
-      "title": "存贷款将迎哪些新变化",
+      "lead_id": "lead:c052a57d5db4c4d32b96598d",
+      "title": "Civilians Injured in Russian Drone Attack in Mykolaiv Region",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1208/c1004-40847293.html"
+        "https://en.lb.ua/news/2026/12/19/55352_civilians_injured_russian_drone.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -571,19 +491,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a88baecc02728df8b71641dd312ae8e2442e3acb64afd74c8ab027b0082d3233"
+        "3cfaf5d1c557ad1b9d06852eb1c768f3b506413cd0e09535384dc3b2093cfe22"
       ],
       "observations": [
         {
-          "input_id": "583a8dbef943e404d270b3f8224ac5c189016a326b36d036b5e5468067d1af13",
-          "version": "a88baecc02728df8b71641dd312ae8e2442e3acb64afd74c8ab027b0082d3233",
-          "title": "存贷款将迎哪些新变化",
+          "input_id": "e9980c88f1781fd0024d7b08638e13825008c2d14abaa89f38990a6b21d2d07a",
+          "version": "3cfaf5d1c557ad1b9d06852eb1c768f3b506413cd0e09535384dc3b2093cfe22",
+          "title": "Civilians Injured in Russian Drone Attack in Mykolaiv Region",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "583a8dbef943e404d270b3f8224ac5c189016a326b36d036b5e5468067d1af13"
+        "e9980c88f1781fd0024d7b08638e13825008c2d14abaa89f38990a6b21d2d07a"
       ],
       "channels": [
         "discovery"
@@ -593,16 +513,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T14:02:48+00:00",
+      "first_seen_at": "2026-12-19T14:02:48+00:00"
     },
     {
-      "lead_id": "lead:c58fe77c9161a000401160a2",
-      "title": "阿拉丁控股集团赴重庆长寿区考察 拟布局西部工业农业创新总部基地",
+      "lead_id": "lead:c8c182923a8ba4c7506cd468",
+      "title": "Ukrainian StarGate Drone Evacuates Soldier With Severe Frostbite From Battlefield",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1208/c1004-40847720.html"
+        "https://en.lb.ua/news/2026/12/19/55334_ukrainian_stargate_drone.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -610,19 +530,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f96f92d2da301a689954bb13187504cfc0248ce0c164ce92d8323893df62e7bc"
+        "8caa8fc93859e330f7d81641a48034f269e6231945fab26ca2f5d9aa9eb6bd8f"
       ],
       "observations": [
         {
-          "input_id": "aa93532346ac7d5f29f3e900f643ad995d6fe209484d5867d50a557b060965b2",
-          "version": "f96f92d2da301a689954bb13187504cfc0248ce0c164ce92d8323893df62e7bc",
-          "title": "阿拉丁控股集团赴重庆长寿区考察 拟布局西部工业农业创新总部基地",
+          "input_id": "96f86943462c136e9913722a6bf2e0581c617ec8922a08fb459899ebacf934c0",
+          "version": "8caa8fc93859e330f7d81641a48034f269e6231945fab26ca2f5d9aa9eb6bd8f",
+          "title": "Ukrainian StarGate Drone Evacuates Soldier With Severe Frostbite From Battlefield",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "aa93532346ac7d5f29f3e900f643ad995d6fe209484d5867d50a557b060965b2"
+        "96f86943462c136e9913722a6bf2e0581c617ec8922a08fb459899ebacf934c0"
       ],
       "channels": [
         "discovery"
@@ -632,16 +552,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T14:02:48+00:00",
+      "first_seen_at": "2026-12-19T14:02:48+00:00"
     },
     {
-      "lead_id": "lead:c62a796e7f46a04b8cb3abed",
-      "title": "Bangladesh acusa a India de violar su espacio aéreo tras detectar la entrada de nueve drones",
+      "lead_id": "lead:c76cec3ec4de5d32ea5c7179",
+      "title": "African startups raise $212.88 million in November as top 10 capture 91.7% of funding",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-bangladesh-acusa-india-violar-espacio-aereo-detectar-entrada-nueve-drones-20261208005033.html"
+        "https://nairametrics.com/2026/12/08/african-startups-raise-212-88-million-in-november-as-top-10-capture-91-7-of-funding/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -649,19 +569,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "67074d539050132d70615fa80e21719067338fbce5588b02776de60658d603b8"
+        "085ec1ea0fe61394d6bf82f26044dc638eff3b578636a572db4cb012fc79e352"
       ],
       "observations": [
         {
-          "input_id": "a231fdc347d9e426ef3308bdf5db18786aa7e3661720cb3c0ec45aaf5b765bef",
-          "version": "67074d539050132d70615fa80e21719067338fbce5588b02776de60658d603b8",
-          "title": "Bangladesh acusa a India de violar su espacio aéreo tras detectar la entrada de nueve drones",
+          "input_id": "e07a8db1e80c08e79e2784cb962187339cbae3dee27ec6959219c1ea5c0b3ee3",
+          "version": "085ec1ea0fe61394d6bf82f26044dc638eff3b578636a572db4cb012fc79e352",
+          "title": "African startups raise $212.88 million in November as top 10 capture 91.7% of funding",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a231fdc347d9e426ef3308bdf5db18786aa7e3661720cb3c0ec45aaf5b765bef"
+        "e07a8db1e80c08e79e2784cb962187339cbae3dee27ec6959219c1ea5c0b3ee3"
       ],
       "channels": [
         "discovery"
@@ -673,14 +593,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
     },
     {
-      "lead_id": "lead:c6a14fffcabcb50c176166ed",
-      "title": "探“班”新国企 | 三峡踏浪千帆过，黄金水道护航人",
+      "lead_id": "lead:c7e127ebcfda68da5d3f66b2",
+      "title": "UN calls on all states to respect each other's airspace",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1208/c1004-40847649.html"
+        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/un-calls-all-states-respect-each-others-airspace-4355511"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -688,19 +608,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b193764b61f919b51a50725705464a6f845b4200c1acff0a29e06a94bf0cfc26"
+        "661402bb06841672c1ffc9e4baa5f27cc39ca7bffe2faeaa22ec14a3f8f10f4d"
       ],
       "observations": [
         {
-          "input_id": "86e3f5e04ed8574c330c3d7988bbbf4a7bd8062d9c5672e443a068827424865c",
-          "version": "b193764b61f919b51a50725705464a6f845b4200c1acff0a29e06a94bf0cfc26",
-          "title": "探“班”新国企 | 三峡踏浪千帆过，黄金水道护航人",
+          "input_id": "ea1d85665d87afb9829c5974835b025f5c8f18a30d4048ffd638171e529b5581",
+          "version": "661402bb06841672c1ffc9e4baa5f27cc39ca7bffe2faeaa22ec14a3f8f10f4d",
+          "title": "UN calls on all states to respect each other's airspace",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "86e3f5e04ed8574c330c3d7988bbbf4a7bd8062d9c5672e443a068827424865c"
+        "ea1d85665d87afb9829c5974835b025f5c8f18a30d4048ffd638171e529b5581"
       ],
       "channels": [
         "discovery"
@@ -712,14 +632,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
     },
     {
-      "lead_id": "lead:c9c6eff3548f0ca0ef7e425c",
-      "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa",
+      "lead_id": "lead:c8dd2a7fd8edf67feb038ff5",
+      "title": "Kulsoom Abdullah, Pakistan's first woman weightlifter, helps open doors for other Muslim women",
       "urls": [
-        "https://www.hiiraan.com/news4/2026/Dec/206936/hospital_hit_during_heavy_fighting_in_southern_somali_city_of_baidoa.aspx"
+        "https://www.dawn.com/news/2049311/weightlifting-the-strength-within"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -727,19 +647,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "99c81903c76cdac136567e04c624cb4b1e909f5f2c09d5338ffbce730a73ba3a"
+        "650f5834fe36eea1ab8e815cba2d166331919ec01f639427a040dc06a23b5265"
       ],
       "observations": [
         {
-          "input_id": "5f0e76c060d40b8fca7d9b495bb40a039636e9d4aa01412665146977874131b5",
-          "version": "99c81903c76cdac136567e04c624cb4b1e909f5f2c09d5338ffbce730a73ba3a",
-          "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa",
+          "input_id": "1f81b4927c471f8fa85f28114612f7cfad6a581cfccfaa17fd7b69cb23d89470",
+          "version": "650f5834fe36eea1ab8e815cba2d166331919ec01f639427a040dc06a23b5265",
+          "title": "Kulsoom Abdullah, Pakistan's first woman weightlifter, helps open doors for other Muslim women",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "5f0e76c060d40b8fca7d9b495bb40a039636e9d4aa01412665146977874131b5"
+        "1f81b4927c471f8fa85f28114612f7cfad6a581cfccfaa17fd7b69cb23d89470"
       ],
       "channels": [
         "discovery"
@@ -751,14 +671,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
     },
     {
-      "lead_id": "lead:c9fc44574d9ecb414ccfd2a6",
-      "title": "Somali prime minister dismisses state minister over alleged gun controversy",
+      "lead_id": "lead:ca64ea0282aa705e8706aa42",
+      "title": "Read more",
       "urls": [
-        "https://www.hiiraan.com/news4/2026/Dec/206946/somali_prime_minister_dismisses_state_minister_over_alleged_gun_controversy.aspx"
+        "https://matangitonga.to/2026/12/08/tonga-reaffirms-commitment-nuclear-free-pacific"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -766,19 +686,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "534ae3bb39835080f03ba936baebb2d36d36380c7d4c70e277586edb8249817a"
+        "666ab548e090e8ec6563a862d6218d0cc09c02120f2b01514fb165acdc43fbbb"
       ],
       "observations": [
         {
-          "input_id": "d87226b21156e228417bc7f21cc0f9a9a8e942ef5f93b2f13bab4424cea83cb1",
-          "version": "534ae3bb39835080f03ba936baebb2d36d36380c7d4c70e277586edb8249817a",
-          "title": "Somali prime minister dismisses state minister over alleged gun controversy",
+          "input_id": "a9ccdf0d60b9f156dd13543632d0f3d3ee4182c42c785bf653ea4180a1cfff7d",
+          "version": "666ab548e090e8ec6563a862d6218d0cc09c02120f2b01514fb165acdc43fbbb",
+          "title": "Read more",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d87226b21156e228417bc7f21cc0f9a9a8e942ef5f93b2f13bab4424cea83cb1"
+        "a9ccdf0d60b9f156dd13543632d0f3d3ee4182c42c785bf653ea4180a1cfff7d"
       ],
       "channels": [
         "discovery"
@@ -790,35 +710,113 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:ccb9b3710c0f9d0d00f70441",
+      "title": "Cummins happy to be booed for a big crowd, Clayton set for Test debut",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-08/pat-cummins-happy-to-be-booed-jack-clayton-debut/107476806"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "901f0bd07d5d71a3f95e42d62220eaf967addadc127a190e8db0a557aef3b385"
+      ],
+      "observations": [
+        {
+          "input_id": "f525fd678d7a01d46ee33087a8342df7bc4d51cf261912c02c202341e3d1e269",
+          "version": "901f0bd07d5d71a3f95e42d62220eaf967addadc127a190e8db0a557aef3b385",
+          "title": "Cummins happy to be booed for a big crowd, Clayton set for Test debut",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "f525fd678d7a01d46ee33087a8342df7bc4d51cf261912c02c202341e3d1e269"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:d142bea966bdc69be1cc2416",
+      "title": "Read more",
+      "urls": [
+        "https://matangitonga.to/2026/12/08/folaha-named-premier-mens-major-league-football-champions-2026"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8cefd7d12d36c81955c258f591a6adcc4922cd15fc365df16f67158b4082a458"
+      ],
+      "observations": [
+        {
+          "input_id": "ee17dc7e7b9ceaa9564134f56af5a4f44f30585bd7718a3740a7b5f839fdf8ee",
+          "version": "8cefd7d12d36c81955c258f591a6adcc4922cd15fc365df16f67158b4082a458",
+          "title": "Read more",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ee17dc7e7b9ceaa9564134f56af5a4f44f30585bd7718a3740a7b5f839fdf8ee"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
     }
   ],
-  "remaining_actionable": 17347,
+  "remaining_actionable": 17351,
   "priority_item_ids": [
     "lead:5cb7362c5e822ec50f1e8915",
     "lead:5b16a5b13304f95ec448542c",
     "lead:77fc1ecf24c8288a2d212673",
     "lead:81563e5a7400f95528bcfb98",
-    "lead:ba545a1bc20298b6bff56834",
     "lead:e63c999d85f77909f59e4f5a",
     "lead:30f56dc70b1dac111133b65b",
-    "lead:364835796022d74a1bedcab2",
+    "lead:87b83cdc1cd43faeb2d4929e",
     "lead:8729b43fd71e8afac42f89ce",
     "lead:9615fa3f2d9cb335a63833e7",
-    "lead:ddcf8653ccd949ef248dacd0",
     "lead:1b59b3c33b30f01a89af2b2c",
     "lead:58b7d1bbe34726d061ca73c1",
-    "lead:695e990e0584f7ff5a054671"
+    "lead:695e990e0584f7ff5a054671",
+    "lead:c052a57d5db4c4d32b96598d",
+    "lead:c8c182923a8ba4c7506cd468"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:c57aee30bbd92408c6f38230",
-    "lead:c58fe77c9161a000401160a2",
-    "lead:c62a796e7f46a04b8cb3abed",
-    "lead:c6a14fffcabcb50c176166ed",
-    "lead:c9c6eff3548f0ca0ef7e425c",
-    "lead:c9fc44574d9ecb414ccfd2a6"
+    "lead:c76cec3ec4de5d32ea5c7179",
+    "lead:c7e127ebcfda68da5d3f66b2",
+    "lead:c8dd2a7fd8edf67feb038ff5",
+    "lead:ca64ea0282aa705e8706aa42",
+    "lead:ccb9b3710c0f9d0d00f70441",
+    "lead:d142bea966bdc69be1cc2416"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124841

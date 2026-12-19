@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T22:52:24+00:00",
+  "generated_at": "2026-12-19T22:56:01+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 14,
-      "pending": 16971,
-      "processed": 535,
-      "recheck_due": 144,
+      "held": 16,
+      "pending": 16967,
+      "processed": 539,
+      "recheck_due": 140,
       "retry_due": 209,
-      "update_candidate": 30
+      "update_candidate": 32
     },
-    "generated_at": "2026-12-19T22:52:24+00:00",
+    "generated_at": "2026-12-19T22:56:01+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 230,
+      "open": 231,
       "due": 212,
-      "closed": 211
+      "closed": 215
     },
     "due_items": [
       {
@@ -297,58 +297,16 @@
     "remaining_due": 200
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-0650-cloud-regions-225143266.json",
-    "reviewed_at": "2026-12-19T22:51:43.266Z",
+    "audit_file": "data/editorial-runs/20261220-0650-cloud-gatefix-225547942.json",
+    "reviewed_at": "2026-12-19T22:55:47.942Z",
     "stored_event_ids": [
-      "20261219-ghana-ndc-national-executive-congress"
+      "20261218-argentina-q3-unemployment",
+      "20261218-colombia-central-bank-rate-125",
+      "20261218-fiji-drought-disaster-extension",
+      "20261218-fiji-nfp-mps-constitutional-vote"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:5b16a5b13304f95ec448542c",
-        "reason": "本轮实际打开该具体URL，网页工具返回not accessible；未取得正文，无法核对日期、主张范围或是否存在实质新增。"
-      },
-      {
-        "lead_id": "lead:77fc1ecf24c8288a2d212673",
-        "reason": "本轮实际打开该具体URL，网页工具返回not accessible；未取得正文，无法核对日期、主张范围或是否存在实质新增。"
-      },
-      {
-        "lead_id": "lead:e63c999d85f77909f59e4f5a",
-        "reason": "本轮实际打开该具体URL，网页工具返回not accessible；未取得正文，无法核对日期、主张范围或是否存在实质新增。"
-      },
-      {
-        "lead_id": "lead:30f56dc70b1dac111133b65b",
-        "reason": "本轮实际打开该具体URL，网页工具返回not accessible；未取得正文，无法核对日期、主张范围或是否存在实质新增。"
-      },
-      {
-        "lead_id": "lead:8729b43fd71e8afac42f89ce",
-        "reason": "本轮实际打开该具体URL，网页工具返回not accessible；未取得正文，无法核对日期、主张范围或是否存在实质新增。"
-      },
-      {
-        "lead_id": "lead:58b7d1bbe34726d061ca73c1",
-        "reason": "本轮实际打开该具体URL，网页工具返回not accessible；未取得正文，无法核对日期、主张范围或是否存在实质新增。"
-      },
-      {
-        "lead_id": "lead:695e990e0584f7ff5a054671",
-        "reason": "本轮实际打开该具体URL，网页工具返回not accessible；未取得正文，无法核对日期、主张范围或是否存在实质新增。"
-      },
-      {
-        "lead_id": "20261218-argentina-q3-unemployment",
-        "reason": "Publication gate: editorial-a4c2adb22ae1076dddfb2e0f.json: display level does not match scores"
-      },
-      {
-        "lead_id": "20261218-fiji-nfp-mps-constitutional-vote",
-        "reason": "Publication gate: editorial-5c1f74f1f3ccf119d4b1cdf4.json: display level does not match scores"
-      },
-      {
-        "lead_id": "20261218-fiji-drought-disaster-extension",
-        "reason": "Publication gate: editorial-8448f9e66063fe4cdf11c629.json: display level does not match scores"
-      },
-      {
-        "lead_id": "20261218-colombia-central-bank-rate-125",
-        "reason": "Publication gate: editorial-ecd5fa636f0735156d22a514.json: display level does not match scores"
-      }
-    ],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -380,16 +338,16 @@
         "target_gap": 8
       },
       "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "非洲": {
         "new_publications": 1,
@@ -404,16 +362,16 @@
         "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
       }
     },
     "unknown_first_publication_count": 113,

@@ -1,0 +1,41 @@
+{
+  "run_id": "20261220-1250-midday-fix-045641300",
+  "input_file": "20261220-1250-midday-fix-045641300.json",
+  "input_hash": "6dc14b510e632af3087ae5c06b279b93055c33690bc17456d0e5a146012c820f",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-20T04:56:41.300Z",
+  "processed_at": "2026-12-20T04:57:11+00:00",
+  "coverage_notes": {
+    "summary": "第三批程序门禁明确提示claim_type及source_kind不符合归属报道枚举；据已核读ACP原文和登记政策修正为policy_announcement/news_media，不变更事实、证据等级、来源独立性及原读时。另结清刷新后同一AA已审URL。"
+  },
+  "decisions": [
+    {
+      "lead_id": "lead:30d055dd17b9fcf6de450905",
+      "title": "Russia, Ukraine overnight strikes kill 1, injure 16",
+      "reason": "本轮首批已经实际核读同一AA URL并发布原事件，刷新队列出现该条关联候选；比较公开正文与原文，未发现独立新增，结清此输入，不刷新日期。",
+      "sources": [
+        {
+          "name": "阿纳多卢通讯社",
+          "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-overnight-strikes-kill-1-injure-16/4164388"
+        }
+      ],
+      "candidate_ids": [
+        "lead:30d055dd17b9fcf6de450905",
+        "bb907904098ab978922c7b26d5d4279839b7bfcb2c76c12c9474ff1eef3a2265"
+      ],
+      "lead_versions": [
+        "17539c6dea2752ae80802152e9ac184ce19d98846ab9dd249112b56ff8e86059"
+      ],
+      "related_event_id": "20261219-russia-ukraine-overnight-strikes-statements",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261218-drc-electricity-investment-strategy-directive",
+      "title": "刚果通讯社：刚果（金）总统要求制定电力行业投资环境国家战略",
+      "decision": "approved",
+      "reason": "全国性能源投资制度改革指令，具有经济长期观察价值。实际打开刚果通讯社两篇12月19日报道，均依据第105次内阁会议通报，属于同一原始来源，不算独立双证；18日为星期五，通报当日播出。指令和拟议改革方向明确，未声称政策已制定或投资已落实。",
+      "approval_file": "editorial-20bc4997af6ea2d9604f13a2.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

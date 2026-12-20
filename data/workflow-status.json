@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:40:04+00:00",
+  "generated_at": "2026-12-20T19:58:27+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 54,
-      "pending": 17649,
+      "pending": 17892,
       "processed": 583,
       "recheck_due": 155,
       "retry_due": 197,
       "update_candidate": 33
     },
-    "generated_at": "2026-12-20T19:40:04+00:00",
+    "generated_at": "2026-12-20T19:58:27+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -445,14 +445,14 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-20T19:40:04+00:00",
+    "generated_at": "2026-12-20T19:58:26+00:00",
     "counts": {
       "manual_pending": 4,
-      "empty": 6,
-      "error": 11,
-      "ok": 28,
+      "empty": 5,
+      "ok": 29,
+      "error": 12,
       "stale": 2,
-      "freshness_unknown": 18,
+      "freshness_unknown": 17,
       "blocked": 4,
       "dated_index": 6
     },
@@ -469,13 +469,13 @@
       },
       {
         "source_id": "AO_CIPRA",
-        "status": "freshness_unknown",
+        "status": "error",
         "url": "https://cipra.gov.ao/noticias",
-        "error": null,
+        "error": "HTTPError: HTTP Error 429: Too Many Requests",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T14:24:29+00:00",
+        "last_attempt_at": "2026-12-20T19:57:47+00:00",
         "retry_after": null,
-        "consecutive_failures": 0
+        "consecutive_failures": 1
       },
       {
         "source_id": "AS_THAI",
@@ -513,7 +513,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T14:24:29+00:00",
+        "last_attempt_at": "2026-12-20T19:57:47+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -533,7 +533,7 @@
         "url": "https://acp.cd/",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T14:24:29+00:00",
+        "last_attempt_at": "2026-12-20T19:57:47+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -573,12 +573,12 @@
         "url": "https://www.europapress.es/internacional/",
         "error": "HTTPError: HTTP Error 403: Forbidden",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T14:24:29+00:00",
+        "last_attempt_at": "2026-12-20T19:57:47+00:00",
         "retry_after": null,
-        "consecutive_failures": 1
+        "consecutive_failures": 2
       }
     ],
-    "remaining_attention": 33,
+    "remaining_attention": 32,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

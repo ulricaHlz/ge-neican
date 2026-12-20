@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T20:13:05+00:00",
+  "generated_at": "2026-12-20T20:56:46+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 54,
-      "pending": 17892,
-      "processed": 583,
+      "pending": 17889,
+      "processed": 586,
       "recheck_due": 155,
       "retry_due": 197,
       "update_candidate": 33
     },
-    "generated_at": "2026-12-20T20:13:05+00:00",
+    "generated_at": "2026-12-20T20:56:46+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -293,35 +293,31 @@
     "remaining_due": 232
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-0050-due-165845304.json",
-    "reviewed_at": "2026-12-20T16:58:45.304Z",
+    "audit_file": "data/editorial-runs/20261221-0450-priority-205611945.json",
+    "reviewed_at": "2026-12-20T20:56:11.945Z",
     "stored_event_ids": [
-      "20261207-gaza-sheikh-radwan-strike-report"
+      "20261219-drc-who-bunia-humanitarian-truce-visit",
+      "20261220-pakistan-iran-nationals-attack-statement"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:8a00229d54abbc93f8fda15c",
-        "reason": "原Hiiraan链接与hiiraan.net镜像具体页及路透社12月7日具体页均实际打开失败。搜索发现多种口径但未取得可核读正文，不将搜索摘要当原文；与12月8日停火呼吁及土耳其否认事件分别保留。"
-      }
-    ],
-    "rejected_count": 3
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-21",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 2,
         "older_backfills": 1,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "欧洲": {
         "new_publications": 1,
@@ -348,16 +344,16 @@
         "target_gap": 9
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "大洋洲": {
         "new_publications": 1,

@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T15:27:42+00:00",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-20T16:52:36+00:00",
+  "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 43,
-      "pending": 17668,
+      "held": 44,
+      "pending": 17664,
       "processed": 572,
-      "recheck_due": 154,
+      "recheck_due": 157,
       "retry_due": 199,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-20T15:27:42+00:00",
+    "generated_at": "2026-12-20T16:52:36+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 247,
+      "open": 248,
       "due": 238,
       "closed": 226
     },
@@ -293,91 +293,83 @@
     "remaining_due": 226
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-2050-rotation-d.json",
-    "reviewed_at": "2026-12-20T12:58:42.784Z",
+    "audit_file": "data/editorial-runs/20261221-0050-priority-165158234.json",
+    "reviewed_at": "2026-12-20T16:51:58.234Z",
     "stored_event_ids": [
-      "20261216-france-le-pen-constitutional-referral",
-      "20261216-uk-bbc-funding-reform",
-      "20261216-us-bahamas-sanctions",
-      "20261216-us-supreme-court-nj-magazine-law-review",
-      "20261220-south-sudan-famine-projection"
+      "20261220-us-senate-ambassador-nominations"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:02089c84fb094b403c169d48",
-        "reason": "核读Ynet具体全文，提名仍待政府批准；补查Times of Israel及Jerusalem Post线索，但未获登记域名的可核读报道或政府原始公告。保持待核。"
-      },
-      {
-        "lead_id": "lead:82dea3a7843f9ec2c3536853",
-        "reason": "到期暂缓复查：核读卖方Tiny 12月7日公告，确认3.3亿美元签约；原CBC报道仍未核读，尚不能确认12月11日是否实际完成交易，保留原候选并继续核对交割公告。"
+        "lead_id": "lead:99aa02ab2a01cb45d09e4687",
+        "reason": "实际打开原链接仅返回导航和另一更新标题，原三艘说法正文未取得；既有霍尔木兹事件已记录多次不同口径，不能认定该版本无新增。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 3
   },
   "daily_coverage": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 13,
-        "recent_new_events": 13,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 10,
-        "updated_events": 3,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "欧洲": {
-        "new_publications": 10,
-        "recent_new_events": 7,
-        "older_backfills": 3,
-        "earlier_event_dates": 9,
-        "updated_events": 1,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "美洲": {
-        "new_publications": 9,
-        "recent_new_events": 7,
-        "older_backfills": 2,
-        "earlier_event_dates": 9,
-        "updated_events": 1,
+        "new_publications": 1,
+        "recent_new_events": 1,
+        "older_backfills": 0,
+        "earlier_event_dates": 1,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
-        "new_publications": 8,
-        "recent_new_events": 8,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 7,
-        "updated_events": 1,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 2
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 8,
-        "recent_new_events": 8,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 2,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 2
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,
@@ -388,45 +380,22 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261217-eu-22nd-russia-sanctions-package",
-        "20261218-romania-black-sea-commercial-ships-attacks",
-        "20261218-ukraine-abu-dhabi-talks-proposal",
-        "20261219-japan-ukraine-budget-support-35b",
-        "20261219-poland-air-security-alert-lifted",
-        "20261219-russia-ukraine-overnight-strikes-statements",
-        "20261220-ukraine-weekly-attack-assessment"
-      ],
-      "distinct_events": 7,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [
-        "20261216-undof-nepal-peacekeepers-strike",
-        "20261218-unifil-security-council-withdrawal-resolution",
-        "20261218-us-israel-proposed-arms-transfer",
-        "20261219-gaza-ceasefire-eisenkot-hamas-dispute",
-        "20261219-iran-brics-sanctions-proposals",
-        "20261220-iran-oil-minister-confidence"
-      ],
-      "distinct_events": 6,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [
-        "20261218-saudi-jazan-al-madaya-power-station-claim",
-        "20261219-gaza-ceasefire-eisenkot-hamas-dispute",
-        "20261219-saudi-riyadh-interception-statement",
-        "20261219-yemen-ras-isa-coalition-vessels-statement",
-        "20261219-yemen-sanaa-saudi-airstrike-claim",
-        "20261219-yemen-taiz-humanitarian-access-appeal",
-        "20261220-saudi-jeddah-gas-facility-statement"
-      ],
-      "distinct_events": 7,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     }
   },
   "audio": {

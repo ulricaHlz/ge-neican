@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:41:11+00:00",
+  "generated_at": "2026-12-20T00:52:37+00:00",
   "counts": {
-    "open": 228,
+    "open": 230,
     "due": 212,
     "closed": 218
   },
@@ -5440,6 +5440,59 @@
       ],
       "audit_file": "data/editorial-runs/20261220-0650-cloud-backlog-225528053.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:2d0c3797e455d909165e6811",
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "reason": "原半岛链接及AP具体链接均不可访问。替代AA同一文章编号出现不同版本，父亲死亡/复苏及女儿年龄口径有变化；待核读最新具体全文后仅发布可明确归属的事实。",
+      "last_reviewed_at": "2026-12-20T00:51:47.670Z",
+      "retry_at": "2026-12-20T04:50:00+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
+        },
+        {
+          "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386"
+        }
+      ],
+      "lead_versions": [
+        "4daee9e5575cfd46d59029918fcd4c1d34ca020431a91044705379f381596cc4"
+      ],
+      "candidate_ids": [
+        "lead:2d0c3797e455d909165e6811",
+        "3b7fd407178c1f5b936994d9c6df4c8ae016dbf6f8d7235005392e456303ac6e"
+      ],
+      "audit_file": "data/editorial-runs/20261220-0850-cloud-a-0051.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:690f38778507319c69aee94c",
+      "title": "One-year T-bill yield hits 17.85%, highest since January",
+      "reason": "实际核读Punch正文及尼央行证券数据搜索结果；央行具体页面打开只显示表头，Punch与cbn.gov.ng未在当前登记门禁内，暂不公开；实际拍卖日为12月16日，属较早补录。",
+      "last_reviewed_at": "2026-12-20T00:51:47.670Z",
+      "retry_at": "2026-12-20T04:50:00+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://punchng.com/one-year-t-bill-yield-hits-17-85-highest-since-january/"
+        },
+        {
+          "url": "https://www.cbn.gov.ng/rates/GovtSecuritiesDrillDown.html?market=NTB"
+        }
+      ],
+      "lead_versions": [
+        "11a2da147ed15c5a704619371dc51e2c6d78f23dce15f21196e31b48ca35da68"
+      ],
+      "candidate_ids": [
+        "lead:690f38778507319c69aee94c",
+        "2012462a8501759e66d1c2f0362fbad47eff6c9f470b572853ff07dfdcedf3c5"
+      ],
+      "audit_file": "data/editorial-runs/20261220-0850-cloud-a-0051.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "closed_items": [
@@ -6899,28 +6952,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
+        "new_publications": 5,
+        "recent_new_events": 5,
+        "older_backfills": 0,
+        "earlier_event_dates": 5,
+        "updated_events": 2,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 5
+      },
+      "欧洲": {
         "new_publications": 4,
         "recent_new_events": 4,
         "older_backfills": 0,
         "earlier_event_dates": 4,
-        "updated_events": 2,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 1,
         "target_gap": 6
-      },
-      "欧洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
-        "older_backfills": 0,
-        "earlier_event_dates": 3,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
       },
       "美洲": {
         "new_publications": 4,
@@ -6935,16 +6988,16 @@
         "target_gap": 6
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "大洋洲": {
         "new_publications": 3,

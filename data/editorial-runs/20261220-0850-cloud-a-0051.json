@@ -1,0 +1,94 @@
+{
+  "run_id": "20261220-0850-cloud-a-0051",
+  "input_file": "20261220-0850-cloud-a-0051.json",
+  "input_hash": "9630e255141b23144d4940d4e3b759b1625d3e6250fe7c0d00a1b9e3d7398da0",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-20T00:51:47.670Z",
+  "processed_at": "2026-12-20T00:52:32+00:00",
+  "coverage_notes": "12月20日08:50补漏。08:30中转尚无新成功回执，两个输入最后成功仍为12月9日；本轮直接检索非洲、欧洲、亚洲和大洋洲。先对照12月16—19日公开档，核读上述5项。俄乌：AA波兰警报；胡塞沙特：Reuters拉斯伊萨；美以伊：加沙原文及AP打开失败，同AA编号多个更新版本待进一步核读；上轮工作流三战区3/2/3。非洲先补3项。队列source_resolution_ids为空。另有旧待办Punch具体阅读、CBC与LB原链接访问失败，仍继续分批。未覆盖其余队列不计审核。",
+  "decisions": [
+    {
+      "lead_id": "lead:690f38778507319c69aee94c",
+      "title": "One-year T-bill yield hits 17.85%, highest since January",
+      "reason": "实际核读Punch正文及尼央行证券数据搜索结果；央行具体页面打开只显示表头，Punch与cbn.gov.ng未在当前登记门禁内，暂不公开；实际拍卖日为12月16日，属较早补录。",
+      "sources": [
+        {
+          "url": "https://punchng.com/one-year-t-bill-yield-hits-17-85-highest-since-january/"
+        },
+        {
+          "url": "https://www.cbn.gov.ng/rates/GovtSecuritiesDrillDown.html?market=NTB"
+        }
+      ],
+      "candidate_ids": [
+        "lead:690f38778507319c69aee94c",
+        "2012462a8501759e66d1c2f0362fbad47eff6c9f470b572853ff07dfdcedf3c5"
+      ],
+      "lead_versions": [
+        "11a2da147ed15c5a704619371dc51e2c6d78f23dce15f21196e31b48ca35da68"
+      ],
+      "retry_at": "2026-12-20T04:50:00Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:2d0c3797e455d909165e6811",
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "reason": "原半岛链接及AP具体链接均不可访问。替代AA同一文章编号出现不同版本，父亲死亡/复苏及女儿年龄口径有变化；待核读最新具体全文后仅发布可明确归属的事实。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
+        },
+        {
+          "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386"
+        }
+      ],
+      "candidate_ids": [
+        "lead:2d0c3797e455d909165e6811",
+        "3b7fd407178c1f5b936994d9c6df4c8ae016dbf6f8d7235005392e456303ac6e"
+      ],
+      "lead_versions": [
+        "4daee9e5575cfd46d59029918fcd4c1d34ca020431a91044705379f381596cc4"
+      ],
+      "retry_at": "2026-12-20T04:50:00Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261217-nigeria-revised-budget-implementation",
+      "title": "Premium Times：尼日利亚财政部宣布准备实施66.45万亿奈拉修订预算",
+      "decision": "approved",
+      "reason": "全国财政规模与债务支出结构变化",
+      "approval_file": "editorial-2788a308b6b1af3866d6d4ea.json"
+    },
+    {
+      "lead_id": "20261218-nigeria-ndc-registration-supreme-court",
+      "title": "Premium Times：尼日利亚最高法院维持NDC政党登记资格",
+      "decision": "approved",
+      "reason": "影响2027年全国选举竞争资格",
+      "approval_file": "editorial-fe2e50f93f78f6affa9bc577.json"
+    },
+    {
+      "lead_id": "20261219-sudan-blue-nile-displacement-medical-appeal",
+      "title": "阿纳多卢通讯社：苏丹医生网络呼吁紧急援助青尼罗州流离失所者",
+      "decision": "approved",
+      "reason": "苏丹冲突人道需求具体增量",
+      "approval_file": "editorial-5ec58eb13588eb63623567c5.json"
+    },
+    {
+      "lead_id": "20261219-poland-air-security-alert-lifted",
+      "title": "阿纳多卢通讯社：波兰解除因乌克兰遭袭触发的空中安全警报",
+      "decision": "approved",
+      "reason": "俄乌战事与北约邻国防空安全",
+      "approval_file": "editorial-71bd7ad1e0900ef24339dfc2.json"
+    },
+    {
+      "lead_id": "20261219-yemen-ras-isa-coalition-vessels-statement",
+      "title": "路透社：沙特主导联军称在也门拉斯伊萨港采取行动",
+      "decision": "approved",
+      "reason": "红海航运相关军事声明的新事件；不重复计港口警告",
+      "approval_file": "editorial-0a295949fd9a0ff14e9828aa.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

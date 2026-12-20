@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:41:11+00:00",
+  "generated_at": "2026-12-20T00:52:37+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 15,
-      "pending": 17112,
-      "processed": 545,
-      "recheck_due": 139,
+      "held": 17,
+      "pending": 17110,
+      "processed": 541,
+      "recheck_due": 143,
       "retry_due": 209,
       "update_candidate": 31
     },
-    "generated_at": "2026-12-19T23:41:11+00:00",
+    "generated_at": "2026-12-20T00:52:37+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 228,
+      "open": 230,
       "due": 212,
       "closed": 218
     },
@@ -297,13 +297,26 @@
     "remaining_due": 200
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-0650-cloud-finalincrement-225953299.json",
-    "reviewed_at": "2026-12-19T22:59:53.299Z",
+    "audit_file": "data/editorial-runs/20261220-0850-cloud-a-0051.json",
+    "reviewed_at": "2026-12-20T00:51:47.670Z",
     "stored_event_ids": [
-      "20261218-saudi-jazan-al-madaya-power-station-claim"
+      "20261217-nigeria-revised-budget-implementation",
+      "20261218-nigeria-ndc-registration-supreme-court",
+      "20261219-poland-air-security-alert-lifted",
+      "20261219-sudan-blue-nile-displacement-medical-appeal",
+      "20261219-yemen-ras-isa-coalition-vessels-statement"
     ],
     "approved_not_stored": [],
-    "held": [],
+    "held": [
+      {
+        "lead_id": "lead:690f38778507319c69aee94c",
+        "reason": "实际核读Punch正文及尼央行证券数据搜索结果；央行具体页面打开只显示表头，Punch与cbn.gov.ng未在当前登记门禁内，暂不公开；实际拍卖日为12月16日，属较早补录。"
+      },
+      {
+        "lead_id": "lead:2d0c3797e455d909165e6811",
+        "reason": "原半岛链接及AP具体链接均不可访问。替代AA同一文章编号出现不同版本，父亲死亡/复苏及女儿年龄口径有变化；待核读最新具体全文后仅发布可明确归属的事实。"
+      }
+    ],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -311,28 +324,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
+        "new_publications": 5,
+        "recent_new_events": 5,
+        "older_backfills": 0,
+        "earlier_event_dates": 5,
+        "updated_events": 2,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 5
+      },
+      "欧洲": {
         "new_publications": 4,
         "recent_new_events": 4,
         "older_backfills": 0,
         "earlier_event_dates": 4,
-        "updated_events": 2,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 1,
         "target_gap": 6
-      },
-      "欧洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
-        "older_backfills": 0,
-        "earlier_event_dates": 3,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
       },
       "美洲": {
         "new_publications": 4,
@@ -347,16 +360,16 @@
         "target_gap": 6
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "大洋洲": {
         "new_publications": 3,
@@ -382,11 +395,12 @@
       "event_ids": [
         "20261217-eu-22nd-russia-sanctions-package",
         "20261218-romania-black-sea-commercial-ships-attacks",
-        "20261219-japan-ukraine-budget-support-35b"
+        "20261219-japan-ukraine-budget-support-35b",
+        "20261219-poland-air-security-alert-lifted"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     },
     "美以伊战区": {
       "event_ids": [
@@ -400,12 +414,13 @@
     "胡塞沙特战区": {
       "event_ids": [
         "20261218-saudi-jazan-al-madaya-power-station-claim",
+        "20261219-yemen-ras-isa-coalition-vessels-statement",
         "20261219-yemen-sanaa-saudi-airstrike-claim",
         "20261219-yemen-taiz-humanitarian-access-appeal"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     }
   },
   "audio": {

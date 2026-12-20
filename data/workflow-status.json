@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T20:56:46+00:00",
+  "generated_at": "2026-12-20T20:59:23+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 54,
-      "pending": 17889,
-      "processed": 586,
+      "held": 62,
+      "pending": 17873,
+      "processed": 595,
       "recheck_due": 155,
       "retry_due": 197,
-      "update_candidate": 33
+      "update_candidate": 32
     },
-    "generated_at": "2026-12-20T20:56:46+00:00",
+    "generated_at": "2026-12-20T20:59:23+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 256,
+      "open": 264,
       "due": 244,
       "closed": 227
     },
@@ -293,43 +293,79 @@
     "remaining_due": 232
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-0450-priority-205611945.json",
-    "reviewed_at": "2026-12-20T20:56:11.945Z",
+    "audit_file": "data/editorial-runs/20261221-0450-rotation-205848605.json",
+    "reviewed_at": "2026-12-20T20:58:48.605Z",
     "stored_event_ids": [
-      "20261219-drc-who-bunia-humanitarian-truce-visit",
-      "20261220-pakistan-iran-nationals-attack-statement"
+      "20261219-israel-tel-aviv-anti-government-rally",
+      "20261220-china-gallium-us-customs-data",
+      "20261220-crimea-bridge-traffic-suspension",
+      "20261220-gaza-winter-shelter-health-warning",
+      "20261220-yemen-hodeida-airstrike-health-statement"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:0c4f51f586cc13085222ac4b",
+        "reason": "FBC具体URL实际打开失败；未核读具体正文，标题为地方刑事案件，暂不作为重要公开新闻。"
+      },
+      {
+        "lead_id": "lead:ea9dc2ac54ac4a473d423b37",
+        "reason": "LB.ua具体URL返回not accessible，未获得正文，无法确认与已入库俄乌通报相比的实质增量；域名未登记。"
+      },
+      {
+        "lead_id": "lead:c052a57d5db4c4d32b96598d",
+        "reason": "LB.ua具体URL返回not accessible，未能核对日期、当地通报与已有事件的关系。"
+      },
+      {
+        "lead_id": "lead:c8c182923a8ba4c7506cd468",
+        "reason": "LB.ua具体URL返回not accessible，无法核读具体救援事实或判断是否具全国影响。"
+      },
+      {
+        "lead_id": "lead:fcfe47d7244f165cf586e9f2",
+        "reason": "DW纪念活动具体页面打不开，不能核读正文或判断是否有超出历史纪念的新增政策。"
+      },
+      {
+        "lead_id": "lead:a6e4faf491a4387e0cbe2700",
+        "reason": "原DW地址失败，实际打开AMP版并读到12月2日针对卢旺达遣返中心试点的争议报道；DW目前未登记，需寻找合格原始政府或可靠登记媒体，且须核对试点尚未实施。"
+      },
+      {
+        "lead_id": "lead:a8db9fb2e89e7dc8cd74796c",
+        "reason": "UN News feed具体文章打不开，规范化文章检索亦被robots限制；无法核对综合稿中莫桑比克、粮食及加沙各主张，不按标题发布。"
+      },
+      {
+        "lead_id": "lead:a92fcb1f8ec933204a8b4381",
+        "reason": "欧盟理事会媒体通知原链接打不开，替代检索仅取得会前日程，未核读具体会议结果，不将日程当作决议。"
+      }
+    ],
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2026-12-21",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 3,
-        "recent_new_events": 2,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
-        "earlier_event_dates": 3,
-        "updated_events": 0,
+        "earlier_event_dates": 6,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "欧洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 1,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "美洲": {
         "new_publications": 1,
@@ -377,26 +413,31 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261220-crimea-bridge-traffic-suspension",
         "20261220-sloviansk-holiday-evacuation-appeal",
         "20261220-ukraine-weekly-attack-assessment"
+      ],
+      "distinct_events": 3,
+      "minimum_goal": 5,
+      "minimum_gap": 2
+    },
+    "美以伊战区": {
+      "event_ids": [
+        "20261220-gaza-winter-shelter-health-warning",
+        "20261220-iraq-sht2-tanker-incident"
       ],
       "distinct_events": 2,
       "minimum_goal": 5,
       "minimum_gap": 3
     },
-    "美以伊战区": {
-      "event_ids": [
-        "20261220-iraq-sht2-tanker-incident"
-      ],
-      "distinct_events": 1,
-      "minimum_goal": 5,
-      "minimum_gap": 4
-    },
     "胡塞沙特战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261220-gaza-winter-shelter-health-warning",
+        "20261220-yemen-hodeida-airstrike-health-statement"
+      ],
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 3
     }
   },
   "audio": {

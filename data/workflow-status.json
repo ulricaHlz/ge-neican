@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T08:58:00+00:00",
+  "generated_at": "2026-12-20T09:01:39+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 35,
-      "pending": 17285,
-      "processed": 559,
+      "pending": 17282,
+      "processed": 562,
       "recheck_due": 150,
       "retry_due": 200,
       "update_candidate": 34
     },
-    "generated_at": "2026-12-20T08:58:00+00:00",
+    "generated_at": "2026-12-20T09:01:39+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -293,43 +293,16 @@
     "remaining_due": 221
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-1650-rotation-085732737.json",
-    "reviewed_at": "2026-12-20T08:57:32.737Z",
+    "audit_file": "data/editorial-runs/20261220-1650-followup-090104872.json",
+    "reviewed_at": "2026-12-20T09:01:04.872Z",
     "stored_event_ids": [
-      "20261211-poland-night-alcohol-sales-law",
-      "20261211-syria-un-humanitarian-needs-briefing",
-      "20261217-frld-first-climate-loss-damage-funding",
-      "20261220-australia-nauru-detention-payment-disclosure",
-      "20261220-australia-qantaslink-industrial-action"
+      "20261218-fiji-drought-disaster-extension",
+      "20261218-romania-black-sea-commercial-ships-attacks",
+      "20261218-ukraine-abu-dhabi-talks-proposal"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:a82ba9a791d0b0f145884a40",
-        "reason": "实际打开Daily Star具体链接失败，另检索12月11日莫迪访加多伦多集会未获该文全文；既有12月12日自贸协定谈判完成事件，不凭标题断定旧访问信息重复。"
-      },
-      {
-        "lead_id": "lead:a85cb7fa0ae42f81ba5f6ea8",
-        "reason": "实际打开DW具体链接失败，另检索克林拜尔辞去党魁的12月11日至12日消息未取得具体可靠正文；不能判定辞职是否已经发生。"
-      },
-      {
-        "lead_id": "lead:a90bb5a6cf1d6061dbda3cd8",
-        "reason": "实际打开罗马尼亚广播电台文章失败；检索学生每模块操行评分规定未取得对应正文，不能判断政策阶段。"
-      },
-      {
-        "lead_id": "lead:84b8c01a7c9a494f21b9c128",
-        "reason": "Agência Brasil具体URL仍无法打开；实际核读尼日利亚疾控中心12月11日致谢公告，42天无继发感染为旧事件，未取得原候选报道全文以比较增量；WHO和Africa CDC发布日期也存在差异，不改变原日期。"
-      },
-      {
-        "lead_id": "lead:f3de6fd3936d8628d76a69af",
-        "reason": "实际打开LB.ua具体URL失败；已知原黑海商船事件有公开记录，但未读到乌外长具体声明，不把标题当增量。"
-      },
-      {
-        "lead_id": "lead:a96b1779e0ae304cac195314",
-        "reason": "实际打开ABC具体链接失败，未核读慈善机构捐赠与Woolworths网络事件的关系，未确认是否构成新事实。"
-      }
-    ],
-    "rejected_count": 4
+    "held": [],
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-20",
@@ -348,16 +321,16 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 6,
         "older_backfills": 1,
-        "earlier_event_dates": 6,
-        "updated_events": 0,
+        "earlier_event_dates": 7,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "美洲": {
         "new_publications": 7,
@@ -388,7 +361,7 @@
         "recent_new_events": 7,
         "older_backfills": 0,
         "earlier_event_dates": 4,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -407,11 +380,12 @@
       "event_ids": [
         "20261217-eu-22nd-russia-sanctions-package",
         "20261218-romania-black-sea-commercial-ships-attacks",
+        "20261218-ukraine-abu-dhabi-talks-proposal",
         "20261219-japan-ukraine-budget-support-35b",
         "20261219-poland-air-security-alert-lifted",
         "20261219-russia-ukraine-overnight-strikes-statements"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

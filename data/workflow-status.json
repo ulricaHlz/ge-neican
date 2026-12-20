@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T04:49:13+00:00",
+  "generated_at": "2026-12-20T04:50:54+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 20,
-      "pending": 17317,
-      "processed": 542,
+      "held": 24,
+      "pending": 17309,
+      "processed": 547,
       "recheck_due": 146,
       "retry_due": 205,
-      "update_candidate": 33
+      "update_candidate": 32
     },
-    "generated_at": "2026-12-20T04:49:13+00:00",
+    "generated_at": "2026-12-20T04:50:54+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 230,
-      "due": 224,
+      "open": 234,
+      "due": 227,
       "closed": 221
     },
     "due_items": [
@@ -294,37 +294,35 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 212
+    "remaining_due": 215
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-0850-cloud-b-0053.json",
-    "reviewed_at": "2026-12-20T00:53:37.919Z",
+    "audit_file": "data/editorial-runs/20261220-1250-midday-045023177.json",
+    "reviewed_at": "2026-12-20T04:50:23.177Z",
     "stored_event_ids": [
-      "20261217-canada-bc-eby-planned-departure",
-      "20261218-unifil-security-council-withdrawal-resolution",
-      "20261219-ghana-ndc-national-executive-congress",
-      "20261219-saudi-riyadh-interception-statement"
+      "20261217-us-lutnick-nvidia-export-control-hearing",
+      "20261219-russia-ukraine-overnight-strikes-statements"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:e362b4c33e5126dec84be205",
-        "reason": "LB原文不可访问；替代ERR检索命中9月、10月及12月4日旧评估，无法支持19日新增情报评估。"
+        "lead_id": "lead:78920c3901c89ba1d923c6de",
+        "reason": "LB具体文章打开失败；AA同日综述不能确认该住宅区具体主张，未合并。"
       },
       {
-        "lead_id": "lead:69156d3280b6309abb186460",
-        "reason": "RNZ具体原文返回不可访问，未取得地方工厂的实际决策与影响范围。"
+        "lead_id": "lead:c142a9af32da494f7a8ae1ec",
+        "reason": "RNZ具体链接因robots限制不可访问，未取得正文。"
       },
       {
-        "lead_id": "lead:3569b816824a8558743e2499",
-        "reason": "具体BBC链接再次返回不可访问，未取得访谈新增事实。"
+        "lead_id": "lead:bfaadfb74752c250ebcd5a29",
+        "reason": "Samoa Observer具体链接打开失败，未取得正文。"
       },
       {
-        "lead_id": "lead:a2d0ac0fac2d744cdca199c6",
-        "reason": "AA 18日正文已核读，明确为非最终正式路线图的潜在机制；尚无已达成正式协议的证据，留待确认实质外交进展，不把推演当事实。"
+        "lead_id": "lead:ca78ed14f8b2ae61632cfc6f",
+        "reason": "已读AllAfrica转载The Conversation分析，涉及秘书长候选人及英方立场的核心事实来自其他报道；尚未核读原始外交报道，且评论不作为事实确认。"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-20",
@@ -343,28 +341,28 @@
         "target_gap": 3
       },
       "欧洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
-        "older_backfills": 0,
-        "earlier_event_dates": 4,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
-      },
-      "美洲": {
         "new_publications": 5,
         "recent_new_events": 5,
         "older_backfills": 0,
         "earlier_event_dates": 5,
-        "updated_events": 1,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
         "target_gap": 5
+      },
+      "美洲": {
+        "new_publications": 6,
+        "recent_new_events": 6,
+        "older_backfills": 0,
+        "earlier_event_dates": 6,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "非洲": {
         "new_publications": 4,
@@ -403,11 +401,12 @@
         "20261217-eu-22nd-russia-sanctions-package",
         "20261218-romania-black-sea-commercial-ships-attacks",
         "20261219-japan-ukraine-budget-support-35b",
-        "20261219-poland-air-security-alert-lifted"
+        "20261219-poland-air-security-alert-lifted",
+        "20261219-russia-ukraine-overnight-strikes-statements"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [

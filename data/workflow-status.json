@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:50:09+00:00",
+  "generated_at": "2026-12-20T12:54:16+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 35,
-      "pending": 17562,
-      "processed": 560,
+      "held": 41,
+      "pending": 17549,
+      "processed": 567,
       "recheck_due": 154,
       "retry_due": 200,
       "update_candidate": 34
     },
-    "generated_at": "2026-12-20T12:50:09+00:00",
+    "generated_at": "2026-12-20T12:54:16+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 240,
+      "open": 247,
       "due": 233,
       "closed": 225
     },
@@ -293,14 +293,47 @@
     "remaining_due": 221
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-2050-ghana-results-a.json",
-    "reviewed_at": "2026-12-20T12:49:39.531Z",
+    "audit_file": "data/editorial-runs/20261220-2050-evening-b.json",
+    "reviewed_at": "2026-12-20T12:53:36.840Z",
     "stored_event_ids": [
-      "20261219-ghana-ndc-national-executive-congress"
+      "20261216-undof-nepal-peacekeepers-strike",
+      "20261217-pacific-high-seas-transshipment-reform-report",
+      "20261218-ghana-5g-live-test-directive",
+      "20261220-australia-home-affairs-cyber-incident",
+      "20261220-ukraine-weekly-attack-assessment"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:1c4d38cf85552c84ec2f6fa2",
+        "reason": "核读秘鲁官方报刊17日法律汇总；含选举结案和劳动规则征求意见等不同决定。具体JNE决议页已打开但未取得可核读完整法条；该域名未列现行登记，待补官方决议及来源。"
+      },
+      {
+        "lead_id": "lead:1d44fbaf1c8e7a73e765d57f",
+        "reason": "France24具体视频页不可访问；找到官方YouTube简介但未取得完整视频正文。"
+      },
+      {
+        "lead_id": "lead:1d911eb7a3a885bda116c722",
+        "reason": "CBC原视频页不可访问；搜索仅取得第三方转述及简介，未取得原视频正文。"
+      },
+      {
+        "lead_id": "lead:1e252ce9f2de58c3943c7521",
+        "reason": "核读CNA转引AFP，王毅表态实际日期16日；需继续比对中美双边会谈既有条目和中方原文，避免与G20已有记录重复，不认定贸易休战已经延长。"
+      },
+      {
+        "lead_id": "lead:089c257f28ae56837a3fa9c4",
+        "reason": "Anadolu具体链接不可访问，九人标题与已收录路透口径不同，需核对完整新报道。"
+      },
+      {
+        "lead_id": "lead:3e1dca5a6da344fc50a9719a",
+        "reason": "LB.ua具体链接不可访问，已读同日Anadolu周度评估并交接；不能确认该候选是否含额外内容。"
+      },
+      {
+        "lead_id": "20261220-iran-oil-minister-confidence",
+        "reason": "Publication gate: editorial-36d407abc124daac93103d74.json: display level does not match scores"
+      }
+    ],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-20",
@@ -319,8 +352,8 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
+        "new_publications": 8,
+        "recent_new_events": 7,
         "older_backfills": 1,
         "earlier_event_dates": 7,
         "updated_events": 1,
@@ -328,7 +361,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
         "new_publications": 7,
@@ -343,28 +376,28 @@
         "target_gap": 3
       },
       "非洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
-        "older_backfills": 0,
-        "earlier_event_dates": 6,
-        "updated_events": 1,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 4
-      },
-      "大洋洲": {
         "new_publications": 7,
         "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 7,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
         "target_gap": 3
+      },
+      "大洋洲": {
+        "new_publications": 8,
+        "recent_new_events": 8,
+        "older_backfills": 0,
+        "earlier_event_dates": 5,
+        "updated_events": 2,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 2
       }
     },
     "unknown_first_publication_count": 113,
@@ -381,9 +414,10 @@
         "20261218-ukraine-abu-dhabi-talks-proposal",
         "20261219-japan-ukraine-budget-support-35b",
         "20261219-poland-air-security-alert-lifted",
-        "20261219-russia-ukraine-overnight-strikes-statements"
+        "20261219-russia-ukraine-overnight-strikes-statements",
+        "20261220-ukraine-weekly-attack-assessment"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

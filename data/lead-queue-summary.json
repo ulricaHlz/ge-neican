@@ -1,97 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T07:35:28+00:00",
+  "generated_at": "2026-12-20T08:55:21+00:00",
   "counts": {
     "held": 29,
     "pending": 17297,
-    "processed": 555,
-    "recheck_due": 146,
+    "processed": 553,
+    "recheck_due": 150,
     "retry_due": 202,
-    "update_candidate": 34
+    "update_candidate": 32
   },
   "items": [
-    {
-      "lead_id": "lead:d0385f85d9dc8a6db45d9bc5",
-      "title": "RDC: le gouvernement enjoint d’élaborer une stratégie nationale dans le secteur de l’électricité (Conseildesministres)",
-      "urls": [
-        "https://acp.cd/economie/rdc-le-gouvernement-enjoint-delaborer-une-strategie-nationale-dans-le-secteur-de-lelectricite-conseildesministres/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fd20340129b6b7bfbdf8090d901911ddd837a400b49b25a449dee88ac2108870"
-      ],
-      "observations": [
-        {
-          "input_id": "34a2c08ec96feff4a376498fa8b854a423b24b599812221b5a924e395c5437cc",
-          "version": "fd20340129b6b7bfbdf8090d901911ddd837a400b49b25a449dee88ac2108870",
-          "title": "RDC: le gouvernement enjoint d’élaborer une stratégie nationale dans le secteur de l’électricité (Conseildesministres)",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "34a2c08ec96feff4a376498fa8b854a423b24b599812221b5a924e395c5437cc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261218-drc-electricity-investment-strategy-directive"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-19T22:57:34+00:00",
-      "first_seen_at": "2026-12-19T22:57:34+00:00"
-    },
-    {
-      "lead_id": "lead:87c35939815f70a5e1b88cea",
-      "title": "Électricité : le Gouvernement instruit d’élaborer une stratégie pour attirer davantage d’investissements privés (Président...",
-      "urls": [
-        "https://acp.cd/nation/electricite-le-gouvernement-instruit-delaborer-une-strategie-pour-attirer-davantage-dinvestissements-prives-president-tshisekedi/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "589e6c8f7f3912f4910326850ee5d4289c8ffdb5b79c37a1a661871e1ea3c078"
-      ],
-      "observations": [
-        {
-          "input_id": "031220e905f1b8dac37972c20b17995d91b21409da2339f3ee5d753161ce0c26",
-          "version": "589e6c8f7f3912f4910326850ee5d4289c8ffdb5b79c37a1a661871e1ea3c078",
-          "title": "Électricité : le Gouvernement instruit d’élaborer une stratégie pour attirer davantage d’investissements privés (Président...",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "031220e905f1b8dac37972c20b17995d91b21409da2339f3ee5d753161ce0c26"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261218-drc-electricity-investment-strategy-directive"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-19T14:02:48+00:00",
-      "first_seen_at": "2026-12-19T14:02:48+00:00"
-    },
     {
       "lead_id": "lead:c052a57d5db4c4d32b96598d",
       "title": "Civilians Injured in Russian Drone Attack in Mykolaiv Region",
@@ -327,6 +245,88 @@
       "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
     {
+      "lead_id": "lead:e6984d6595d2e2b87a88cb5c",
+      "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+      "urls": [
+        "https://www.channelnewsasia.com/business/australia-kmart-apologises-cyberattack-yotpo-6726686"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "baef7359a49067287241646a9fc5e59c4603b533da149d537bb9d850ca2603d7"
+      ],
+      "observations": [
+        {
+          "input_id": "a997cd74971238ff5e27d3d255e4c154a5ebb2248005bc3b3b1b1f01a8d8680f",
+          "version": "baef7359a49067287241646a9fc5e59c4603b533da149d537bb9d850ca2603d7",
+          "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a997cd74971238ff5e27d3d255e4c154a5ebb2248005bc3b3b1b1f01a8d8680f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-20T08:30:34.709691+00:00",
+      "related_event_ids": [
+        "20261219-kmart-yotpo-customer-data-disclosure"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-19T04:58:07+00:00",
+      "first_seen_at": "2026-12-19T04:58:07+00:00"
+    },
+    {
+      "lead_id": "lead:45e988d2c2d3765f290e6045",
+      "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights",
+      "urls": [
+        "https://www.aa.com.tr/en/world/un-security-council-condemns-israeli-strike-that-killed-4-nepali-peacekeepers-in-syrias-golan-heights/4164353"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "22ef25372c035af3ee802ed2f4289981b98b3e2c9c02bb47b206460626dc57ab"
+      ],
+      "observations": [
+        {
+          "input_id": "01e16d28321445c5209089709e1757d45a22c62d7a3428d8917ff814cc8ead74",
+          "version": "22ef25372c035af3ee802ed2f4289981b98b3e2c9c02bb47b206460626dc57ab",
+          "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "01e16d28321445c5209089709e1757d45a22c62d7a3428d8917ff814cc8ead74"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-20T08:30:34.709691+00:00",
+      "related_event_ids": [
+        "20261216-undof-nepal-peacekeepers-strike"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-19T03:30:57+00:00",
+      "first_seen_at": "2026-12-19T03:30:57+00:00"
+    },
+    {
       "lead_id": "lead:1a02a969ebba772b0373e6fa",
       "title": "Yemen’s Houthis Attack Energy Facilities in Saudi Arabia",
       "urls": [
@@ -362,6 +362,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T03:30:33+00:00",
+      "first_seen_at": "2026-12-19T03:30:33+00:00"
+    },
+    {
+      "lead_id": "lead:7b8f2365bb72087a0dee43bd",
+      "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+      "urls": [
+        "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9757d4c4711f6486d6f855cd09afe50320dea3a69fa6ecd7f530a4ba46452824"
+      ],
+      "observations": [
+        {
+          "input_id": "41c75c46dfe69af13085795992762d65663f6d2cb684a30fd6a82c01cf9018e4",
+          "version": "9757d4c4711f6486d6f855cd09afe50320dea3a69fa6ecd7f530a4ba46452824",
+          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "41c75c46dfe69af13085795992762d65663f6d2cb684a30fd6a82c01cf9018e4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-20T08:30:34.709691+00:00",
+      "related_event_ids": [
+        "20261212-israel-gaza-targeted-strike-policy-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-19T03:30:33+00:00",
       "first_seen_at": "2026-12-19T03:30:33+00:00"
     },
@@ -522,10 +563,10 @@
       "first_seen_at": "2026-12-19T03:30:33+00:00"
     },
     {
-      "lead_id": "lead:c798d5eed6eaae18f36bf439",
-      "title": "【财经分析】日本央行年内三次加息 抑通胀与保增长仍面临考验",
+      "lead_id": "lead:8d724b91939c978b04281c1e",
+      "title": "Why single out Jamaat over its 1971 role? Questions Shafiqur",
       "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261219/4511380_1.html"
+        "https://www.thedailystar.net/news/politics/news/why-single-out-jamaat-over-its-1971-role-questions-shafiqur-4358716"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -533,58 +574,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8d4236bcb9ed0da351d24437a57de4766271e925fcd42ae64bc1fa9402191a05"
+        "2354c1df754f93356e6e9cb2081dbcd18df3ecc4d7f4265a39902ecbbdae4078"
       ],
       "observations": [
         {
-          "input_id": "b003ef0418bfc9eb4ca6a7f1605da6e45cb03bb48f31e2bc0e616ee1fdb16fb7",
-          "version": "8d4236bcb9ed0da351d24437a57de4766271e925fcd42ae64bc1fa9402191a05",
-          "title": "【财经分析】日本央行年内三次加息 抑通胀与保增长仍面临考验",
+          "input_id": "81858fa5f468752bd3aeb5af273a2bc80bbdf8064977918cdc87ca3f83312f60",
+          "version": "2354c1df754f93356e6e9cb2081dbcd18df3ecc4d7f4265a39902ecbbdae4078",
+          "title": "Why single out Jamaat over its 1971 role? Questions Shafiqur",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b003ef0418bfc9eb4ca6a7f1605da6e45cb03bb48f31e2bc0e616ee1fdb16fb7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T03:30:33+00:00",
-      "first_seen_at": "2026-12-19T03:30:33+00:00"
-    },
-    {
-      "lead_id": "lead:a724b7e53ec360ddfcabf4be",
-      "title": "Kenya: Identical Twins Score Exactly 69 Points in KJSEA, Match Marks in All Subjects",
-      "urls": [
-        "https://allafrica.com/stories/202612110297.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5520a9207f3a8f21762d852f8e0a0085ab29fac5d700c5dbff8e1ba1452046ba"
-      ],
-      "observations": [
-        {
-          "input_id": "ecff1a79ecd5faf949ef9d162f11a8737ed5173c938c092b9b9c1fd2bbc61f37",
-          "version": "5520a9207f3a8f21762d852f8e0a0085ab29fac5d700c5dbff8e1ba1452046ba",
-          "title": "Kenya: Identical Twins Score Exactly 69 Points in KJSEA, Match Marks in All Subjects",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ecff1a79ecd5faf949ef9d162f11a8737ed5173c938c092b9b9c1fd2bbc61f37"
+        "81858fa5f468752bd3aeb5af273a2bc80bbdf8064977918cdc87ca3f83312f60"
       ],
       "channels": [
         "discovery"
@@ -600,10 +602,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:a82ba9a791d0b0f145884a40",
-      "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
+      "lead_id": "lead:8d9ddad7286a15bc52d9e2c7",
+      "title": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
       "urls": [
-        "https://www.thedailystar.net/news/world/news/modi-kicks-trip-repair-canada-ties-boost-trade-toronto-mega-rally-4358811"
+        "https://www.pbs.org/newshour/politics/senate-democrats-are-investigating-the-use-of-tiktok-settlement-money-to-fund-trumps-dc-projects"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -611,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2db128e08c50a27351ff00fccb454e6d0c1c7497ff1b47e17fe9e00b77d331a2"
+        "f049560b2ed757577321994d7730c26aa5cc10c6be48fbe1fbebd58e24fa2f1b"
       ],
       "observations": [
         {
-          "input_id": "350d570c686f0f185de83c4fcd17b260e0c465a56b55840ff4257fcdac9eb2cd",
-          "version": "2db128e08c50a27351ff00fccb454e6d0c1c7497ff1b47e17fe9e00b77d331a2",
-          "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
+          "input_id": "89fb25f60d170bb8d7bfd3fbc6ed913e6dbe333afed178b626ba6f37f4639005",
+          "version": "f049560b2ed757577321994d7730c26aa5cc10c6be48fbe1fbebd58e24fa2f1b",
+          "title": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "350d570c686f0f185de83c4fcd17b260e0c465a56b55840ff4257fcdac9eb2cd"
+        "89fb25f60d170bb8d7bfd3fbc6ed913e6dbe333afed178b626ba6f37f4639005"
       ],
       "channels": [
         "discovery"
@@ -639,10 +641,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:a85cb7fa0ae42f81ba5f6ea8",
-      "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
+      "lead_id": "lead:8eb98c202dec2f3a50c43d12",
+      "title": "国家发展改革委部署深入实施扩大内需战略等明年工作",
       "urls": [
-        "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf"
+        "https://www.cnfin.com/yw-lb/detail/20261212/4508168_1.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -650,19 +652,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "42b8d06a297799e2c7e97c78805673a02b377c027335c5855388f855043b7971"
+        "bcf297082e3b40c582e33db58881b6e7c3cd3bc12fb6c2e5f055a84df74f06b3"
       ],
       "observations": [
         {
-          "input_id": "7c70dc73127540a3c1372739716c68474ec411c3e70cac93c5fc9bcea563661e",
-          "version": "42b8d06a297799e2c7e97c78805673a02b377c027335c5855388f855043b7971",
-          "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
+          "input_id": "db7da1660a8f38580a336a2636395aa0c786ba6f7687894fa085a5ba6b2b2d1a",
+          "version": "bcf297082e3b40c582e33db58881b6e7c3cd3bc12fb6c2e5f055a84df74f06b3",
+          "title": "国家发展改革委部署深入实施扩大内需战略等明年工作",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7c70dc73127540a3c1372739716c68474ec411c3e70cac93c5fc9bcea563661e"
+        "db7da1660a8f38580a336a2636395aa0c786ba6f7687894fa085a5ba6b2b2d1a"
       ],
       "channels": [
         "discovery"
@@ -678,10 +680,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:a90bb5a6cf1d6061dbda3cd8",
-      "title": "Elevii trebuie să aibă o notă la purtare pe fiecare Modul",
+      "lead_id": "lead:8eec3840ec2ca5cde4777bd2",
+      "title": "25 activists held in Dir for protesting Fazl’s ‘detention’",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/elevii-trebuie-sa-aiba-o-nota-la-purtare-pe-fiecare-modul-id238964.html"
+        "https://www.dawn.com/news/2050624/25-activists-held-in-dir-for-protesting-fazls-detention"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -689,19 +691,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d6b8631a50f36f74d9e32e8e95342b3e30df33f0fb5b7f848030fca3c6b84d91"
+        "6d47f6603f23daccad8b4e4372f8660c37ffe1de0d41bc084e8f8d0fc20b2f87"
       ],
       "observations": [
         {
-          "input_id": "04416296bd489e4fffd59bc9d08d38e04fb3cdba8f0d16955d18f875313209f6",
-          "version": "d6b8631a50f36f74d9e32e8e95342b3e30df33f0fb5b7f848030fca3c6b84d91",
-          "title": "Elevii trebuie să aibă o notă la purtare pe fiecare Modul",
+          "input_id": "f3374a5535b8663fb8aff916e0172618597448b4e5222341a1990dff73318aa6",
+          "version": "6d47f6603f23daccad8b4e4372f8660c37ffe1de0d41bc084e8f8d0fc20b2f87",
+          "title": "25 activists held in Dir for protesting Fazl’s ‘detention’",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "04416296bd489e4fffd59bc9d08d38e04fb3cdba8f0d16955d18f875313209f6"
+        "f3374a5535b8663fb8aff916e0172618597448b4e5222341a1990dff73318aa6"
       ],
       "channels": [
         "discovery"
@@ -717,10 +719,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:a92648aaa32bf32c981bdb06",
-      "title": "Con ocasión de conmemorarse el Día Internacional de los Derechos Humanos, el Ministerio de Cultura presentará la Pasarela Red MIA, un espacio que reunirá el arte tradicional, la moda y la creatividad de mujeres indígenas u originarias y afroperuanas.",
+      "lead_id": "lead:8f870304612a455ae2c3f51e",
+      "title": "Country Life: A new generation takes the wheel on Hawke's Bay farm",
       "urls": [
-        "https://elperuano.pe/noticia/310828-arte-ancestral-en-pasarela-red-mia-expone-el-talento-e-identidad-de-las-mujeres-indigenas-y-afroperuanas"
+        "https://www.rnz.co.nz/news/country/3173489/country-life-a-new-generation-takes-the-wheel-on-hawke-s-bay-farm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -728,19 +730,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fd04f36ee7dabefc3d6c8f8fe2cfab0d97f29435d1142bdd41060ec72cac335a"
+        "59cba73bcf6e5120e218941a92ea7559708f017bc687c951c25227ab4adbecc2"
       ],
       "observations": [
         {
-          "input_id": "4f839dc2f4009c4bf7561356a0e8101ba2ce893277cd45b08b127c55f66a67f8",
-          "version": "fd04f36ee7dabefc3d6c8f8fe2cfab0d97f29435d1142bdd41060ec72cac335a",
-          "title": "Con ocasión de conmemorarse el Día Internacional de los Derechos Humanos, el Ministerio de Cultura presentará la Pasarela Red MIA, un espacio que reunirá el arte tradicional, la moda y la creatividad de mujeres indígenas u originarias y afroperuanas.",
+          "input_id": "4d330f870dca1409c4c5c42e77e648aad526fa10ee6f15232fe5cebb6b89a2a9",
+          "version": "59cba73bcf6e5120e218941a92ea7559708f017bc687c951c25227ab4adbecc2",
+          "title": "Country Life: A new generation takes the wheel on Hawke's Bay farm",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4f839dc2f4009c4bf7561356a0e8101ba2ce893277cd45b08b127c55f66a67f8"
+        "4d330f870dca1409c4c5c42e77e648aad526fa10ee6f15232fe5cebb6b89a2a9"
       ],
       "channels": [
         "discovery"
@@ -756,10 +758,10 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
-      "lead_id": "lead:a92a5f3f65196f92d286510c",
-      "title": "Poland bans nighttime sale of alcohol",
+      "lead_id": "lead:8fa5e7509b7cb8e0f967b3ff",
+      "title": "Vizită în România a președintelui Portugaliei",
       "urls": [
-        "https://www.channelnewsasia.com/world/poland-alcohol-ban-sale-night-law-nawrocki-6711176"
+        "https://www.romania-actualitati.ro/stiri/romania/vizita-in-romania-a-presedintelui-portugaliei-id238936.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -767,19 +769,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6082ff1750618a81c13783835bd1adb41cdbc232b425ded0893c67d6fb3e1021"
+        "f30cb3b9e7d2d1e9840abdb51871ecc512bcd91aa18d7b6861bb6462971879b9"
       ],
       "observations": [
         {
-          "input_id": "d530a89a77f611d0d6692b21a7f028f540d8d12cc75bfb8e26cb227bef4fd243",
-          "version": "6082ff1750618a81c13783835bd1adb41cdbc232b425ded0893c67d6fb3e1021",
-          "title": "Poland bans nighttime sale of alcohol",
+          "input_id": "c10faa4205d77013c21f0bafa5e3f6864144a1d5bbe7ee5c44901394f9574c2f",
+          "version": "f30cb3b9e7d2d1e9840abdb51871ecc512bcd91aa18d7b6861bb6462971879b9",
+          "title": "Vizită în România a președintelui Portugaliei",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d530a89a77f611d0d6692b21a7f028f540d8d12cc75bfb8e26cb227bef4fd243"
+        "c10faa4205d77013c21f0bafa5e3f6864144a1d5bbe7ee5c44901394f9574c2f"
       ],
       "channels": [
         "discovery"
@@ -795,32 +797,32 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     }
   ],
-  "remaining_actionable": 17659,
+  "remaining_actionable": 17661,
   "priority_item_ids": [
-    "lead:d0385f85d9dc8a6db45d9bc5",
-    "lead:87c35939815f70a5e1b88cea",
     "lead:c052a57d5db4c4d32b96598d",
     "lead:c8c182923a8ba4c7506cd468",
     "lead:2f23f9cef8ef8292e4de66e3",
     "lead:3efa968f5f0dfd93400c3e05",
     "lead:f3de6fd3936d8628d76a69af",
     "lead:fcfe47d7244f165cf586e9f2",
+    "lead:e6984d6595d2e2b87a88cb5c",
+    "lead:45e988d2c2d3765f290e6045",
     "lead:1a02a969ebba772b0373e6fa",
+    "lead:7b8f2365bb72087a0dee43bd",
     "lead:8fd6344c6630ab6b6c3795ef",
     "lead:95b2eab71ae0eed258d78867",
     "lead:9ee3d7b42105369509f4fa56",
-    "lead:a96b1779e0ae304cac195314",
-    "lead:c798d5eed6eaae18f36bf439"
+    "lead:a96b1779e0ae304cac195314"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:a724b7e53ec360ddfcabf4be",
-    "lead:a82ba9a791d0b0f145884a40",
-    "lead:a85cb7fa0ae42f81ba5f6ea8",
-    "lead:a90bb5a6cf1d6061dbda3cd8",
-    "lead:a92648aaa32bf32c981bdb06",
-    "lead:a92a5f3f65196f92d286510c"
+    "lead:8d724b91939c978b04281c1e",
+    "lead:8d9ddad7286a15bc52d9e2c7",
+    "lead:8eb98c202dec2f3a50c43d12",
+    "lead:8eec3840ec2ca5cde4777bd2",
+    "lead:8f870304612a455ae2c3f51e",
+    "lead:8fa5e7509b7cb8e0f967b3ff"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124843
+  "rotation_cycle": 124844
 }

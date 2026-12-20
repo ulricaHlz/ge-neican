@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:59:20+00:00",
+  "generated_at": "2026-12-20T14:25:09+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 43,
-      "pending": 17543,
+      "pending": 17668,
       "processed": 572,
       "recheck_due": 154,
       "retry_due": 199,
-      "update_candidate": 34
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-20T12:59:20+00:00",
+    "generated_at": "2026-12-20T14:25:09+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -471,14 +471,14 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-20T11:33:59+00:00",
+    "generated_at": "2026-12-20T14:25:09+00:00",
     "counts": {
       "manual_pending": 4,
-      "empty": 5,
-      "ok": 30,
-      "error": 12,
-      "stale": 1,
-      "freshness_unknown": 17,
+      "empty": 6,
+      "error": 11,
+      "ok": 28,
+      "stale": 2,
+      "freshness_unknown": 18,
       "blocked": 4,
       "dated_index": 6
     },
@@ -499,7 +499,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T11:33:05+00:00",
+        "last_attempt_at": "2026-12-20T14:24:29+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -539,7 +539,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T11:33:05+00:00",
+        "last_attempt_at": "2026-12-20T14:24:29+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -559,7 +559,7 @@
         "url": "https://acp.cd/",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T11:33:05+00:00",
+        "last_attempt_at": "2026-12-20T14:24:29+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -594,17 +594,17 @@
         "consecutive_failures": 0
       },
       {
-        "source_id": "FJ_FBC",
-        "status": "freshness_unknown",
-        "url": "https://www.fbcnews.com.fj/news/",
-        "error": null,
+        "source_id": "ES_EP",
+        "status": "error",
+        "url": "https://www.europapress.es/internacional/",
+        "error": "HTTPError: HTTP Error 403: Forbidden",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T11:33:05+00:00",
+        "last_attempt_at": "2026-12-20T14:24:29+00:00",
         "retry_after": null,
-        "consecutive_failures": 0
+        "consecutive_failures": 1
       }
     ],
-    "remaining_attention": 31,
+    "remaining_attention": 33,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

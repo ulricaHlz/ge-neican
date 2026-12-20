@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:57:01+00:00",
+  "generated_at": "2026-12-20T12:59:20+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 41,
-      "pending": 17549,
-      "processed": 567,
+      "held": 43,
+      "pending": 17543,
+      "processed": 572,
       "recheck_due": 154,
-      "retry_due": 200,
+      "retry_due": 199,
       "update_candidate": 34
     },
-    "generated_at": "2026-12-20T12:57:01+00:00",
+    "generated_at": "2026-12-20T12:59:20+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 246,
-      "due": 233,
+      "open": 247,
+      "due": 238,
       "closed": 226
     },
     "due_items": [
@@ -88,28 +88,6 @@
           "889786e801684b0ddbc183a548797c48c5581a72b6819dcd7599bdfa6d77adc3"
         ],
         "audit_file": "data/editorial-runs/20261212-0050-second-164828354.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:82dea3a7843f9ec2c3536853",
-        "title": "New York Times to acquire film community platform Letterboxd for $330M US",
-        "reason": "CBC具体URL返回not accessible，不能验证交易阶段与金额。",
-        "last_reviewed_at": "2026-12-11T22:51:42.553Z",
-        "retry_at": "2026-12-12T02:51:42+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.cbc.ca/news/entertainment/nyt-letterboxd-acquisition-deal-finalized-330m-9.7450815?cmp=rss"
-          }
-        ],
-        "lead_versions": [
-          "50507cb33401d13d9499ee8644547faafb51159da3d7f0257c3ebc2044ffe5e9"
-        ],
-        "candidate_ids": [
-          "lead:82dea3a7843f9ec2c3536853",
-          "d9501201f7ebcdbc3a7c27f193fd0ebdfce8bcbf3f5e302b98506f755e5866c0"
-        ],
-        "audit_file": "data/editorial-runs/20261212-0650-morning-b-225142553.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
@@ -288,19 +266,54 @@
         ],
         "audit_file": "data/editorial-runs/20261212-2050-evening-a-125345.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:5a5f313064e986f1f0ab7097",
+        "title": "Pakistan says more than three dozen 'terrorists' killed after Barrick mine attack",
+        "reason": "Daily Star具体链接返回URL not accessible，无法判断与已发布巴阿跨境行动相比是否有增量。",
+        "last_reviewed_at": "2026-12-12T12:54:44.413Z",
+        "retry_at": "2026-12-12T16:54:44+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.thedailystar.net/news/world/news/pakistan-says-more-three-dozen-terrorists-killed-after-barrick-mine-attack-4355686"
+          }
+        ],
+        "lead_versions": [
+          "4b8bd37d360624ab25d90c42d767cc966c53765c3d8868988f0b16387e2541de"
+        ],
+        "candidate_ids": [
+          "lead:5a5f313064e986f1f0ab7097",
+          "e2dd52771bade0df8fddb642c2fdc33f383caeda7a7f5394ba96ee7f17c5b739"
+        ],
+        "audit_file": "data/editorial-runs/20261212-2050-evening-a-125345.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 221
+    "remaining_due": 226
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-2050-iran-display-fix-c.json",
-    "reviewed_at": "2026-12-20T12:56:24.783Z",
+    "audit_file": "data/editorial-runs/20261220-2050-rotation-d.json",
+    "reviewed_at": "2026-12-20T12:58:42.784Z",
     "stored_event_ids": [
-      "20261220-iran-oil-minister-confidence"
+      "20261216-france-le-pen-constitutional-referral",
+      "20261216-uk-bbc-funding-reform",
+      "20261216-us-bahamas-sanctions",
+      "20261216-us-supreme-court-nj-magazine-law-review",
+      "20261220-south-sudan-famine-projection"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:02089c84fb094b403c169d48",
+        "reason": "核读Ynet具体全文，提名仍待政府批准；补查Times of Israel及Jerusalem Post线索，但未获登记域名的可核读报道或政府原始公告。保持待核。"
+      },
+      {
+        "lead_id": "lead:82dea3a7843f9ec2c3536853",
+        "reason": "到期暂缓复查：核读卖方Tiny 12月7日公告，确认3.3亿美元签约；原CBC报道仍未核读，尚不能确认12月11日是否实际完成交易，保留原候选并继续核对交割公告。"
+      }
+    ],
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-20",
@@ -319,10 +332,10 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 8,
+        "new_publications": 10,
         "recent_new_events": 7,
-        "older_backfills": 1,
-        "earlier_event_dates": 7,
+        "older_backfills": 3,
+        "earlier_event_dates": 9,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -331,10 +344,10 @@
         "target_gap": 3
       },
       "美洲": {
-        "new_publications": 7,
+        "new_publications": 9,
         "recent_new_events": 7,
-        "older_backfills": 0,
-        "earlier_event_dates": 7,
+        "older_backfills": 2,
+        "earlier_event_dates": 9,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -343,8 +356,8 @@
         "target_gap": 3
       },
       "非洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
         "earlier_event_dates": 7,
         "updated_events": 1,
@@ -352,7 +365,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "大洋洲": {
         "new_publications": 8,

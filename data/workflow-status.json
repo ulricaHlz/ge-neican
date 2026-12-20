@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T22:56:52+00:00",
+  "generated_at": "2026-12-20T23:01:35+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 52,
-      "pending": 17862,
-      "processed": 604,
-      "recheck_due": 150,
+      "held": 54,
+      "pending": 17854,
+      "processed": 609,
+      "recheck_due": 151,
       "retry_due": 210,
       "update_candidate": 36
     },
-    "generated_at": "2026-12-20T22:56:52+00:00",
+    "generated_at": "2026-12-20T23:01:35+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 267,
+      "open": 270,
       "due": 243,
       "closed": 228
     },
@@ -293,62 +293,59 @@
     "remaining_due": 231
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-0650-morning-a-225615632.json",
-    "reviewed_at": "2026-12-20T22:56:15.632Z",
+    "audit_file": "data/editorial-runs/20261221-0650-morning-b-230058202.json",
+    "reviewed_at": "2026-12-20T23:00:58.202Z",
     "stored_event_ids": [
-      "20261217-fiji-constitution-referendum-bill",
-      "20261218-lebanon-nna-ceasefire-attack-report",
-      "20261219-us-caribbean-vessel-strike",
-      "20261220-lebanon-hezbollah-judicial-referral-protest"
+      "20261218-pacific-bbnj-data-governance-proposal",
+      "20261219-drc-tunisia-trade-platform-mou",
+      "20261220-iran-hormuz-tanker-fire-claim",
+      "20261220-saudi-jazan-civil-defense-alerts",
+      "20261220-ukraine-germany-air-defense-delivery-claim"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:8fd6344c6630ab6b6c3795ef",
-        "reason": "实际读到LB.ua具体地方当局通报；该域名未列可靠媒体门禁，需查登记来源或官方原文，且须与18—19日已有袭击综述比较。"
+        "lead_id": "lead:dd15eaf02e8ed868fefc0e04",
+        "reason": "实际核读Europa Press 12月6日正文，涉及全国厄尔尼诺灾情及地方山体滑坡，但该域名不在登记清单，需核对厄瓜多尔风险管理部门具体公告；旧闻不算今日新增。"
       },
       {
-        "lead_id": "lead:95b2eab71ae0eed258d78867",
-        "reason": "实际读到LB.ua具体地方当局通报；该域名未列可靠媒体门禁，需查登记来源或官方原文，且须与18—19日已有袭击综述比较。"
+        "lead_id": "lead:deebbe5bf4d114f77c2c7956",
+        "reason": "实际打开RNZ具体URL返回不可访问，未取得正文，不能仅据标题排除。"
       },
       {
-        "lead_id": "lead:9ee3d7b42105369509f4fa56",
-        "reason": "实际读到LB.ua具体地方当局通报；该域名未列可靠媒体门禁，需查登记来源或官方原文，且须与18—19日已有袭击综述比较。"
-      },
-      {
-        "lead_id": "lead:65138e1e01015d8f0095b54f",
-        "reason": "RNZ具体原文返回URL not accessible，尚未核定影响规模及增量。"
+        "lead_id": "20261218-ecuador-korea-seca-entry-prospect",
+        "reason": "Publication gate: editorial-76ebf1c83af58d9b500e42d5.json: independent evidence review or eligible attributed report required; attributed report requires B evidence and an eligible claim type"
       }
     ],
-    "rejected_count": 9
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-21",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 8,
-        "recent_new_events": 7,
+        "new_publications": 10,
+        "recent_new_events": 9,
         "older_backfills": 1,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 10,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 1
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 1,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
         "new_publications": 3,
@@ -363,28 +360,28 @@
         "target_gap": 7
       },
       "非洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 2,
+        "target_gap": 7
+      },
+      "大洋洲": {
+        "new_publications": 4,
+        "recent_new_events": 2,
+        "older_backfills": 2,
+        "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 3,
         "target_gap": 8
-      },
-      "大洋洲": {
-        "new_publications": 3,
-        "recent_new_events": 1,
-        "older_backfills": 2,
-        "earlier_event_dates": 3,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,
@@ -398,30 +395,33 @@
       "event_ids": [
         "20261220-crimea-bridge-traffic-suspension",
         "20261220-sloviansk-holiday-evacuation-appeal",
+        "20261220-ukraine-germany-air-defense-delivery-claim",
         "20261220-ukraine-weekly-attack-assessment"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     },
     "美以伊战区": {
       "event_ids": [
         "20261218-lebanon-nna-ceasefire-attack-report",
         "20261220-gaza-winter-shelter-health-warning",
+        "20261220-iran-hormuz-tanker-fire-claim",
         "20261220-iraq-sht2-tanker-incident"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     },
     "胡塞沙特战区": {
       "event_ids": [
         "20261220-gaza-winter-shelter-health-warning",
+        "20261220-saudi-jazan-civil-defense-alerts",
         "20261220-yemen-hodeida-airstrike-health-statement"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     }
   },
   "audio": {

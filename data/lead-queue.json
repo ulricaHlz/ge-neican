@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T22:56:52+00:00",
+  "generated_at": "2026-12-20T23:01:35+00:00",
   "counts": {
-    "held": 52,
-    "pending": 17862,
-    "processed": 604,
-    "recheck_due": 150,
+    "held": 54,
+    "pending": 17854,
+    "processed": 609,
+    "recheck_due": 151,
     "retry_due": 210,
     "update_candidate": 36
   },
@@ -50,47 +50,6 @@
       "first_seen_at": "2026-12-17T15:01:25+00:00"
     },
     {
-      "lead_id": "lead:c3e7586be34650eacc1518bd",
-      "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eee5941bb1956b3573a5bc127776495a8accbebae0d5a8cf5f089b5b13a02732"
-      ],
-      "observations": [
-        {
-          "input_id": "d628cc3e462ace60b9db84280077fd89b3715f7fe45c7cd0a3e6f050581a6c16",
-          "version": "eee5941bb1956b3573a5bc127776495a8accbebae0d5a8cf5f089b5b13a02732",
-          "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d628cc3e462ace60b9db84280077fd89b3715f7fe45c7cd0a3e6f050581a6c16"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261219-us-caribbean-vessel-strike"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T19:57:45+00:00",
-      "first_seen_at": "2026-12-20T19:57:45+00:00"
-    },
-    {
       "lead_id": "lead:30f56dc70b1dac111133b65b",
       "title": "Palestinian child suffers fractured hand in Israeli occupier attack in northern West Bank",
       "urls": [
@@ -130,10 +89,10 @@
       "first_seen_at": "2026-12-19T19:46:24+00:00"
     },
     {
-      "lead_id": "lead:9ebf4350462028ad46ec6e57",
-      "title": "News No separate voter registration for referendum Registered voters will not need to register separately for Fiji’s first-ever national referendum, with their existing voter cards valid for both the referendum and the 2027 General Election. December 20, 2026 5:10 pm",
+      "lead_id": "lead:ea3626bf46b3c6f07ebeeda3",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "urls": [
-        "https://www.fbcnews.com.fj/news/no-separate-voter-registration-for-referendum/"
+        "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -141,19 +100,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "efdc32440a25e15699c4c412446b5ca041b31f1a2a3b7e4ec3b60282c6d63c0f"
+        "3eb922aa3f1cb626bdb0e13938a2a8ad4918ab42413d94e48417de567c64224c"
       ],
       "observations": [
         {
-          "input_id": "0a133d1b3db6cb1cb25ffcc56cf20fb151fcc9c9c49388795ead22eccfcc9a64",
-          "version": "efdc32440a25e15699c4c412446b5ca041b31f1a2a3b7e4ec3b60282c6d63c0f",
-          "title": "News No separate voter registration for referendum Registered voters will not need to register separately for Fiji’s first-ever national referendum, with their existing voter cards valid for both the referendum and the 2027 General Election. December 20, 2026 5:10 pm",
+          "input_id": "ebbd9f84d90dd5e3098dfb0b27f9ef8f368c42054f677bafb94bd091964a5a4f",
+          "version": "3eb922aa3f1cb626bdb0e13938a2a8ad4918ab42413d94e48417de567c64224c",
+          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ebbd9f84d90dd5e3098dfb0b27f9ef8f368c42054f677bafb94bd091964a5a4f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-20T22:59:53.299000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T22:57:35+00:00",
+      "first_seen_at": "2026-12-19T22:57:35+00:00"
+    },
+    {
+      "lead_id": "lead:dffcc765fea0363cbc471c0a",
+      "title": "RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce",
+      "urls": [
+        "https://acp.cd/economie/rdc-tunisie-signature-dun-memorandum-dentente-portant-sur-linstauration-du-hub-national-du-commerce/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b3cb6f41809057c010e6425d288b75e12510d93ebaa80457858723e1f37f0dd5"
+      ],
+      "observations": [
+        {
+          "input_id": "c3ee8629c4a2ad09707fa0023edf9442a1abc5e25f7d272a08d7ab1fd28de390",
+          "version": "b3cb6f41809057c010e6425d288b75e12510d93ebaa80457858723e1f37f0dd5",
+          "title": "RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0a133d1b3db6cb1cb25ffcc56cf20fb151fcc9c9c49388795ead22eccfcc9a64"
+        "c3ee8629c4a2ad09707fa0023edf9442a1abc5e25f7d272a08d7ab1fd28de390"
       ],
       "channels": [
         "discovery"
@@ -162,13 +160,13 @@
       "reason": "",
       "retry_at": null,
       "related_event_ids": [
-        "20261217-fiji-constitution-referendum-bill"
+        "20261219-drc-tunisia-trade-platform-mou"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T11:33:05+00:00",
-      "first_seen_at": "2026-12-20T11:33:05+00:00"
+      "latest_observed_at": "2026-12-19T22:57:34+00:00",
+      "first_seen_at": "2026-12-19T22:57:34+00:00"
     },
     {
       "lead_id": "lead:5b16a5b13304f95ec448542c",
@@ -871,6 +869,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:4794140d51bb842576c969dc",
+      "title": "BBNJ mechanism must protect Pacific access to ocean data",
+      "urls": [
+        "https://pina.com.fj/2026/12/18/bbnj-mechanism-must-protect-pacific-access-to-ocean-data/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c14a39d448a5b313e8a764f621c0004b10d8cd459fd7e6854787724cf925985b"
+      ],
+      "observations": [
+        {
+          "input_id": "2aefba2e4edeef57f7b8bf415f4d0569d124dce4dacd7352134483286f7fcd7a",
+          "version": "c14a39d448a5b313e8a764f621c0004b10d8cd459fd7e6854787724cf925985b",
+          "title": "BBNJ mechanism must protect Pacific access to ocean data",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2aefba2e4edeef57f7b8bf415f4d0569d124dce4dacd7352134483286f7fcd7a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261218-pacific-bbnj-data-governance-proposal"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-18T11:29:42+00:00",
       "first_seen_at": "2026-12-18T11:29:42+00:00"
     },
@@ -54769,45 +54808,6 @@
       ],
       "candidate_ids": [
         "bdf5e1e334c7b27025f89f20edfdca24a94a55b8a369d3b4645924a4b26d78f1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-19T22:57:34+00:00",
-      "first_seen_at": "2026-12-19T22:57:34+00:00"
-    },
-    {
-      "lead_id": "lead:dffcc765fea0363cbc471c0a",
-      "title": "RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce",
-      "urls": [
-        "https://acp.cd/economie/rdc-tunisie-signature-dun-memorandum-dentente-portant-sur-linstauration-du-hub-national-du-commerce/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b3cb6f41809057c010e6425d288b75e12510d93ebaa80457858723e1f37f0dd5"
-      ],
-      "observations": [
-        {
-          "input_id": "c3ee8629c4a2ad09707fa0023edf9442a1abc5e25f7d272a08d7ab1fd28de390",
-          "version": "b3cb6f41809057c010e6425d288b75e12510d93ebaa80457858723e1f37f0dd5",
-          "title": "RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "c3ee8629c4a2ad09707fa0023edf9442a1abc5e25f7d272a08d7ab1fd28de390"
       ],
       "channels": [
         "discovery"
@@ -123331,45 +123331,6 @@
       ],
       "candidate_ids": [
         "463c8374022d00927ffe07fb165e0dcb42341b718e2e7165077c1780f1699648"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:29:42+00:00",
-      "first_seen_at": "2026-12-18T11:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:4794140d51bb842576c969dc",
-      "title": "BBNJ mechanism must protect Pacific access to ocean data",
-      "urls": [
-        "https://pina.com.fj/2026/12/18/bbnj-mechanism-must-protect-pacific-access-to-ocean-data/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c14a39d448a5b313e8a764f621c0004b10d8cd459fd7e6854787724cf925985b"
-      ],
-      "observations": [
-        {
-          "input_id": "2aefba2e4edeef57f7b8bf415f4d0569d124dce4dacd7352134483286f7fcd7a",
-          "version": "c14a39d448a5b313e8a764f621c0004b10d8cd459fd7e6854787724cf925985b",
-          "title": "BBNJ mechanism must protect Pacific access to ocean data",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2aefba2e4edeef57f7b8bf415f4d0569d124dce4dacd7352134483286f7fcd7a"
       ],
       "channels": [
         "discovery"
@@ -648685,45 +648646,6 @@
       "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:e00b67c66ffab44cff81b20f",
-      "title": "Zelenski cuestiona su no invitación al G20 de Florida cuando Trump sí ha invitado a Putin",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-zelenski-cuestiona-no-invitacion-g20-florida-cuando-trump-si-invitado-putin-20261206143810.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a72bc20fd2a6b094582d737eb87c9154de7702a371ab1887b032eff0fcdf8c3c"
-      ],
-      "observations": [
-        {
-          "input_id": "df06bd3eb03b50151609cc00d8bfe9d9a478a886d65db48a8e1205ba3b39253d",
-          "version": "a72bc20fd2a6b094582d737eb87c9154de7702a371ab1887b032eff0fcdf8c3c",
-          "title": "Zelenski cuestiona su no invitación al G20 de Florida cuando Trump sí ha invitado a Putin",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "df06bd3eb03b50151609cc00d8bfe9d9a478a886d65db48a8e1205ba3b39253d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T07:53:53+00:00"
-    },
-    {
       "lead_id": "lead:e033260d9845642230a16e97",
       "title": "Former building commissioner considered CFMEU organiser his 'boss', inquiry hears",
       "urls": [
@@ -670759,45 +670681,6 @@
       "first_seen_at": "2026-12-07T14:28:09+00:00"
     },
     {
-      "lead_id": "lead:ded572db145802dbb5d2d26f",
-      "title": "Eisenkot faces renewed ultra-Orthodox pressure as crucial Knesset confidence vote looms",
-      "urls": [
-        "https://www.ynetnews.com/article/skqajrmgql"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fad69571f237c3ba51ff7addbbb64f876a15c86371a5e9bd117ad41aa5a8e7b2"
-      ],
-      "observations": [
-        {
-          "input_id": "6ef6206b5f22743e3f91c4901d67599e15e2e12b213ff573f84e34c97975bb75",
-          "version": "fad69571f237c3ba51ff7addbbb64f876a15c86371a5e9bd117ad41aa5a8e7b2",
-          "title": "Eisenkot faces renewed ultra-Orthodox pressure as crucial Knesset confidence vote looms",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "6ef6206b5f22743e3f91c4901d67599e15e2e12b213ff573f84e34c97975bb75"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T14:28:09+00:00",
-      "first_seen_at": "2026-12-07T07:53:53+00:00"
-    },
-    {
       "lead_id": "lead:e6cf0b6434c31366eb21d360",
       "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
       "urls": [
@@ -681898,162 +681781,6 @@
       ],
       "candidate_ids": [
         "3f48a4450ef0134b8d9effdc67fbca5eaf65097833878852dc43eb8a015a7bc5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T07:53:53+00:00",
-      "first_seen_at": "2026-12-07T07:53:53+00:00"
-    },
-    {
-      "lead_id": "lead:dd15eaf02e8ed868fefc0e04",
-      "title": "Mueren cinco niños tras un deslizamiento de tierra durante las tormentas en Ecuador",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-mueren-cinco-ninos-deslizamiento-tierra-tormentas-ecuador-20261206212934.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d55626123be6a0b1482952f064e940b8ad7787eb1759eda72d58268250bdf7b6"
-      ],
-      "observations": [
-        {
-          "input_id": "57f31969b651ea3f1be99077e4f2ef68d8e52c9b77bdf36e017c08be99959271",
-          "version": "d55626123be6a0b1482952f064e940b8ad7787eb1759eda72d58268250bdf7b6",
-          "title": "Mueren cinco niños tras un deslizamiento de tierra durante las tormentas en Ecuador",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "57f31969b651ea3f1be99077e4f2ef68d8e52c9b77bdf36e017c08be99959271"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T07:53:53+00:00",
-      "first_seen_at": "2026-12-07T07:53:53+00:00"
-    },
-    {
-      "lead_id": "lead:ddf8078b2ab264edb4ce6e41",
-      "title": "Ascienden a 80 los muertos en una oleada de ataques de individuos armados en el centro de Nigeria",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-ascienden-80-muertos-oleada-ataques-individuos-armados-centro-nigeria-20261206152731.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3e8fa74304b71daee06314ab6ff15f760b0384dc4d99030e9028044238dc5aa5"
-      ],
-      "observations": [
-        {
-          "input_id": "87c9a091a984a2f2c077c09b19b97818459c68d654639c0ec6191067072d3f08",
-          "version": "3e8fa74304b71daee06314ab6ff15f760b0384dc4d99030e9028044238dc5aa5",
-          "title": "Ascienden a 80 los muertos en una oleada de ataques de individuos armados en el centro de Nigeria",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "87c9a091a984a2f2c077c09b19b97818459c68d654639c0ec6191067072d3f08"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T07:53:53+00:00",
-      "first_seen_at": "2026-12-07T07:53:53+00:00"
-    },
-    {
-      "lead_id": "lead:deebbe5bf4d114f77c2c7956",
-      "title": "Dunedin motorway reopens after incident",
-      "urls": [
-        "https://www.rnz.co.nz/news/regions_otago/3074804/dunedin-motorway-reopens-after-incident"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3078463ca519a7acf7f9e2ab94b265f2d22dddf938b4e0a81dc50c2e28139d0c"
-      ],
-      "observations": [
-        {
-          "input_id": "162555233a8ed61280b49aaceacb2e16bbe3aec0020dcebbaeaece6dc7fa0e90",
-          "version": "3078463ca519a7acf7f9e2ab94b265f2d22dddf938b4e0a81dc50c2e28139d0c",
-          "title": "Dunedin motorway reopens after incident",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "162555233a8ed61280b49aaceacb2e16bbe3aec0020dcebbaeaece6dc7fa0e90"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T07:53:53+00:00",
-      "first_seen_at": "2026-12-07T07:53:53+00:00"
-    },
-    {
-      "lead_id": "lead:defd03d20a5c0b2aaa3cc895",
-      "title": "Malaysia sends migrants back to war-torn Myanmar",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "636a76e75a13ad0bda2b83d7f8e11498854fb4e2e774116f04188351df5f202d"
-      ],
-      "observations": [
-        {
-          "input_id": "4faf0692cc11f16aaea1af645d8ca7ddd2e6e98df5d5162e6344f9a36a230aef",
-          "version": "636a76e75a13ad0bda2b83d7f8e11498854fb4e2e774116f04188351df5f202d",
-          "title": "Malaysia sends migrants back to war-torn Myanmar",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4faf0692cc11f16aaea1af645d8ca7ddd2e6e98df5d5162e6344f9a36a230aef"
       ],
       "channels": [
         "discovery"
@@ -713082,6 +712809,47 @@
       "first_seen_at": "2026-12-20T19:57:45+00:00"
     },
     {
+      "lead_id": "lead:c3e7586be34650eacc1518bd",
+      "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eee5941bb1956b3573a5bc127776495a8accbebae0d5a8cf5f089b5b13a02732"
+      ],
+      "observations": [
+        {
+          "input_id": "d628cc3e462ace60b9db84280077fd89b3715f7fe45c7cd0a3e6f050581a6c16",
+          "version": "eee5941bb1956b3573a5bc127776495a8accbebae0d5a8cf5f089b5b13a02732",
+          "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "d628cc3e462ace60b9db84280077fd89b3715f7fe45c7cd0a3e6f050581a6c16"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-21T23:00:58.202000+00:00",
+      "related_event_ids": [
+        "20261219-us-caribbean-vessel-strike"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-20T19:57:45+00:00",
+      "first_seen_at": "2026-12-20T19:57:45+00:00"
+    },
+    {
       "lead_id": "lead:56bfe765eba9c31343402192",
       "title": "Ucraina: Armistițiul de Crăciun, șansă de evacuare pentru locuitorii din Sloviansk",
       "urls": [
@@ -713755,6 +713523,47 @@
       "first_seen_at": "2026-12-20T11:33:05+00:00"
     },
     {
+      "lead_id": "lead:9ebf4350462028ad46ec6e57",
+      "title": "News No separate voter registration for referendum Registered voters will not need to register separately for Fiji’s first-ever national referendum, with their existing voter cards valid for both the referendum and the 2027 General Election. December 20, 2026 5:10 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/no-separate-voter-registration-for-referendum/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "efdc32440a25e15699c4c412446b5ca041b31f1a2a3b7e4ec3b60282c6d63c0f"
+      ],
+      "observations": [
+        {
+          "input_id": "0a133d1b3db6cb1cb25ffcc56cf20fb151fcc9c9c49388795ead22eccfcc9a64",
+          "version": "efdc32440a25e15699c4c412446b5ca041b31f1a2a3b7e4ec3b60282c6d63c0f",
+          "title": "News No separate voter registration for referendum Registered voters will not need to register separately for Fiji’s first-ever national referendum, with their existing voter cards valid for both the referendum and the 2027 General Election. December 20, 2026 5:10 pm",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "0a133d1b3db6cb1cb25ffcc56cf20fb151fcc9c9c49388795ead22eccfcc9a64"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-21T23:00:58.202000+00:00",
+      "related_event_ids": [
+        "20261217-fiji-constitution-referendum-bill"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-20T11:33:05+00:00",
+      "first_seen_at": "2026-12-20T11:33:05+00:00"
+    },
+    {
       "lead_id": "lead:a14ce1a4146c96d8b4356d27",
       "title": "Cyber attack hits Australia’s Home Affairs department",
       "urls": [
@@ -714350,45 +714159,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-20T04:48:11+00:00",
       "first_seen_at": "2026-12-20T04:48:11+00:00"
-    },
-    {
-      "lead_id": "lead:ea3626bf46b3c6f07ebeeda3",
-      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3eb922aa3f1cb626bdb0e13938a2a8ad4918ab42413d94e48417de567c64224c"
-      ],
-      "observations": [
-        {
-          "input_id": "ebbd9f84d90dd5e3098dfb0b27f9ef8f368c42054f677bafb94bd091964a5a4f",
-          "version": "3eb922aa3f1cb626bdb0e13938a2a8ad4918ab42413d94e48417de567c64224c",
-          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ebbd9f84d90dd5e3098dfb0b27f9ef8f368c42054f677bafb94bd091964a5a4f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-20T22:59:53.299000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T22:57:35+00:00",
-      "first_seen_at": "2026-12-19T22:57:35+00:00"
     },
     {
       "lead_id": "lead:00493b1794e416b97e2f9bb6",
@@ -736693,6 +736463,45 @@
       "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
+      "lead_id": "lead:e00b67c66ffab44cff81b20f",
+      "title": "Zelenski cuestiona su no invitación al G20 de Florida cuando Trump sí ha invitado a Putin",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-zelenski-cuestiona-no-invitacion-g20-florida-cuando-trump-si-invitado-putin-20261206143810.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a72bc20fd2a6b094582d737eb87c9154de7702a371ab1887b032eff0fcdf8c3c"
+      ],
+      "observations": [
+        {
+          "input_id": "df06bd3eb03b50151609cc00d8bfe9d9a478a886d65db48a8e1205ba3b39253d",
+          "version": "a72bc20fd2a6b094582d737eb87c9154de7702a371ab1887b032eff0fcdf8c3c",
+          "title": "Zelenski cuestiona su no invitación al G20 de Florida cuando Trump sí ha invitado a Putin",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "df06bd3eb03b50151609cc00d8bfe9d9a478a886d65db48a8e1205ba3b39253d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-21T23:00:58.202000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T07:53:53+00:00"
+    },
+    {
       "lead_id": "lead:f35512a39efa59cb0d06989e",
       "title": "Fish inspectors see export processing first-hand at Golden Ocean",
       "urls": [
@@ -737707,6 +737516,45 @@
       "first_seen_at": "2026-12-07T14:28:09+00:00"
     },
     {
+      "lead_id": "lead:ded572db145802dbb5d2d26f",
+      "title": "Eisenkot faces renewed ultra-Orthodox pressure as crucial Knesset confidence vote looms",
+      "urls": [
+        "https://www.ynetnews.com/article/skqajrmgql"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fad69571f237c3ba51ff7addbbb64f876a15c86371a5e9bd117ad41aa5a8e7b2"
+      ],
+      "observations": [
+        {
+          "input_id": "6ef6206b5f22743e3f91c4901d67599e15e2e12b213ff573f84e34c97975bb75",
+          "version": "fad69571f237c3ba51ff7addbbb64f876a15c86371a5e9bd117ad41aa5a8e7b2",
+          "title": "Eisenkot faces renewed ultra-Orthodox pressure as crucial Knesset confidence vote looms",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "6ef6206b5f22743e3f91c4901d67599e15e2e12b213ff573f84e34c97975bb75"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-21T23:00:58.202000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T14:28:09+00:00",
+      "first_seen_at": "2026-12-07T07:53:53+00:00"
+    },
+    {
       "lead_id": "lead:3e41dfd172ccec029b2c457f",
       "title": "The Odyssey leads Golden Globes field with nine nominations",
       "urls": [
@@ -738056,6 +737904,162 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-07T07:53:53+00:00",
       "first_seen_at": "2026-12-07T06:06:31+00:00"
+    },
+    {
+      "lead_id": "lead:dd15eaf02e8ed868fefc0e04",
+      "title": "Mueren cinco niños tras un deslizamiento de tierra durante las tormentas en Ecuador",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-mueren-cinco-ninos-deslizamiento-tierra-tormentas-ecuador-20261206212934.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d55626123be6a0b1482952f064e940b8ad7787eb1759eda72d58268250bdf7b6"
+      ],
+      "observations": [
+        {
+          "input_id": "57f31969b651ea3f1be99077e4f2ef68d8e52c9b77bdf36e017c08be99959271",
+          "version": "d55626123be6a0b1482952f064e940b8ad7787eb1759eda72d58268250bdf7b6",
+          "title": "Mueren cinco niños tras un deslizamiento de tierra durante las tormentas en Ecuador",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "57f31969b651ea3f1be99077e4f2ef68d8e52c9b77bdf36e017c08be99959271"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际核读Europa Press 12月6日正文，涉及全国厄尔尼诺灾情及地方山体滑坡，但该域名不在登记清单，需核对厄瓜多尔风险管理部门具体公告；旧闻不算今日新增。",
+      "retry_at": "2026-12-21T23:00:58.202000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T07:53:53+00:00",
+      "first_seen_at": "2026-12-07T07:53:53+00:00"
+    },
+    {
+      "lead_id": "lead:ddf8078b2ab264edb4ce6e41",
+      "title": "Ascienden a 80 los muertos en una oleada de ataques de individuos armados en el centro de Nigeria",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-ascienden-80-muertos-oleada-ataques-individuos-armados-centro-nigeria-20261206152731.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3e8fa74304b71daee06314ab6ff15f760b0384dc4d99030e9028044238dc5aa5"
+      ],
+      "observations": [
+        {
+          "input_id": "87c9a091a984a2f2c077c09b19b97818459c68d654639c0ec6191067072d3f08",
+          "version": "3e8fa74304b71daee06314ab6ff15f760b0384dc4d99030e9028044238dc5aa5",
+          "title": "Ascienden a 80 los muertos en una oleada de ataques de individuos armados en el centro de Nigeria",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "87c9a091a984a2f2c077c09b19b97818459c68d654639c0ec6191067072d3f08"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-21T23:00:58.202000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T07:53:53+00:00",
+      "first_seen_at": "2026-12-07T07:53:53+00:00"
+    },
+    {
+      "lead_id": "lead:deebbe5bf4d114f77c2c7956",
+      "title": "Dunedin motorway reopens after incident",
+      "urls": [
+        "https://www.rnz.co.nz/news/regions_otago/3074804/dunedin-motorway-reopens-after-incident"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3078463ca519a7acf7f9e2ab94b265f2d22dddf938b4e0a81dc50c2e28139d0c"
+      ],
+      "observations": [
+        {
+          "input_id": "162555233a8ed61280b49aaceacb2e16bbe3aec0020dcebbaeaece6dc7fa0e90",
+          "version": "3078463ca519a7acf7f9e2ab94b265f2d22dddf938b4e0a81dc50c2e28139d0c",
+          "title": "Dunedin motorway reopens after incident",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "162555233a8ed61280b49aaceacb2e16bbe3aec0020dcebbaeaece6dc7fa0e90"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开RNZ具体URL返回不可访问，未取得正文，不能仅据标题排除。",
+      "retry_at": "2026-12-21T23:00:58.202000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T07:53:53+00:00",
+      "first_seen_at": "2026-12-07T07:53:53+00:00"
+    },
+    {
+      "lead_id": "lead:defd03d20a5c0b2aaa3cc895",
+      "title": "Malaysia sends migrants back to war-torn Myanmar",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "636a76e75a13ad0bda2b83d7f8e11498854fb4e2e774116f04188351df5f202d"
+      ],
+      "observations": [
+        {
+          "input_id": "4faf0692cc11f16aaea1af645d8ca7ddd2e6e98df5d5162e6344f9a36a230aef",
+          "version": "636a76e75a13ad0bda2b83d7f8e11498854fb4e2e774116f04188351df5f202d",
+          "title": "Malaysia sends migrants back to war-torn Myanmar",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "4faf0692cc11f16aaea1af645d8ca7ddd2e6e98df5d5162e6344f9a36a230aef"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-21T23:00:58.202000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T07:53:53+00:00",
+      "first_seen_at": "2026-12-07T07:53:53+00:00"
     },
     {
       "lead_id": "lead:2f4301444758718126539159",

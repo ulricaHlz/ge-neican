@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T22:56:52+00:00",
+  "generated_at": "2026-12-20T23:01:35+00:00",
   "counts": {
-    "held": 52,
-    "pending": 17862,
-    "processed": 604,
-    "recheck_due": 150,
+    "held": 54,
+    "pending": 17854,
+    "processed": 609,
+    "recheck_due": 151,
     "retry_due": 210,
     "update_candidate": 36
   },
@@ -50,47 +50,6 @@
       "first_seen_at": "2026-12-17T15:01:25+00:00"
     },
     {
-      "lead_id": "lead:c3e7586be34650eacc1518bd",
-      "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eee5941bb1956b3573a5bc127776495a8accbebae0d5a8cf5f089b5b13a02732"
-      ],
-      "observations": [
-        {
-          "input_id": "d628cc3e462ace60b9db84280077fd89b3715f7fe45c7cd0a3e6f050581a6c16",
-          "version": "eee5941bb1956b3573a5bc127776495a8accbebae0d5a8cf5f089b5b13a02732",
-          "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d628cc3e462ace60b9db84280077fd89b3715f7fe45c7cd0a3e6f050581a6c16"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261219-us-caribbean-vessel-strike"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T19:57:45+00:00",
-      "first_seen_at": "2026-12-20T19:57:45+00:00"
-    },
-    {
       "lead_id": "lead:30f56dc70b1dac111133b65b",
       "title": "Palestinian child suffers fractured hand in Israeli occupier attack in northern West Bank",
       "urls": [
@@ -130,10 +89,10 @@
       "first_seen_at": "2026-12-19T19:46:24+00:00"
     },
     {
-      "lead_id": "lead:9ebf4350462028ad46ec6e57",
-      "title": "News No separate voter registration for referendum Registered voters will not need to register separately for Fiji’s first-ever national referendum, with their existing voter cards valid for both the referendum and the 2027 General Election. December 20, 2026 5:10 pm",
+      "lead_id": "lead:ea3626bf46b3c6f07ebeeda3",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "urls": [
-        "https://www.fbcnews.com.fj/news/no-separate-voter-registration-for-referendum/"
+        "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -141,19 +100,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "efdc32440a25e15699c4c412446b5ca041b31f1a2a3b7e4ec3b60282c6d63c0f"
+        "3eb922aa3f1cb626bdb0e13938a2a8ad4918ab42413d94e48417de567c64224c"
       ],
       "observations": [
         {
-          "input_id": "0a133d1b3db6cb1cb25ffcc56cf20fb151fcc9c9c49388795ead22eccfcc9a64",
-          "version": "efdc32440a25e15699c4c412446b5ca041b31f1a2a3b7e4ec3b60282c6d63c0f",
-          "title": "News No separate voter registration for referendum Registered voters will not need to register separately for Fiji’s first-ever national referendum, with their existing voter cards valid for both the referendum and the 2027 General Election. December 20, 2026 5:10 pm",
+          "input_id": "ebbd9f84d90dd5e3098dfb0b27f9ef8f368c42054f677bafb94bd091964a5a4f",
+          "version": "3eb922aa3f1cb626bdb0e13938a2a8ad4918ab42413d94e48417de567c64224c",
+          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ebbd9f84d90dd5e3098dfb0b27f9ef8f368c42054f677bafb94bd091964a5a4f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-20T22:59:53.299000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T22:57:35+00:00",
+      "first_seen_at": "2026-12-19T22:57:35+00:00"
+    },
+    {
+      "lead_id": "lead:dffcc765fea0363cbc471c0a",
+      "title": "RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce",
+      "urls": [
+        "https://acp.cd/economie/rdc-tunisie-signature-dun-memorandum-dentente-portant-sur-linstauration-du-hub-national-du-commerce/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b3cb6f41809057c010e6425d288b75e12510d93ebaa80457858723e1f37f0dd5"
+      ],
+      "observations": [
+        {
+          "input_id": "c3ee8629c4a2ad09707fa0023edf9442a1abc5e25f7d272a08d7ab1fd28de390",
+          "version": "b3cb6f41809057c010e6425d288b75e12510d93ebaa80457858723e1f37f0dd5",
+          "title": "RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0a133d1b3db6cb1cb25ffcc56cf20fb151fcc9c9c49388795ead22eccfcc9a64"
+        "c3ee8629c4a2ad09707fa0023edf9442a1abc5e25f7d272a08d7ab1fd28de390"
       ],
       "channels": [
         "discovery"
@@ -162,13 +160,13 @@
       "reason": "",
       "retry_at": null,
       "related_event_ids": [
-        "20261217-fiji-constitution-referendum-bill"
+        "20261219-drc-tunisia-trade-platform-mou"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T11:33:05+00:00",
-      "first_seen_at": "2026-12-20T11:33:05+00:00"
+      "latest_observed_at": "2026-12-19T22:57:34+00:00",
+      "first_seen_at": "2026-12-19T22:57:34+00:00"
     },
     {
       "lead_id": "lead:5b16a5b13304f95ec448542c",
@@ -563,10 +561,10 @@
       "first_seen_at": "2026-12-19T03:30:33+00:00"
     },
     {
-      "lead_id": "lead:dea21402bdf51635843f05ca",
-      "title": "Prime Minister Wale welcomes Leokana to GREAT Coalition",
+      "lead_id": "lead:0f73a8b4bb72e9ec7392cdf2",
+      "title": "South Africa: Eastern Cape Initiation Death Toll Climbs to 12",
       "urls": [
-        "https://sibconline.com.sb/prime-minister-wale-welcomes-leokana-to-great-coalition/"
+        "https://allafrica.com/stories/202612070288.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -574,19 +572,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b30414af946ae2c076b8233f7795ca78cd44df0b67df374cc5361ec6f34d6288"
+        "320e23f72ef5af8e4c5ea14055d5113428b85e370ef4bafbdc33665fad022779"
       ],
       "observations": [
         {
-          "input_id": "35f3ab77d47b12f21480ea1a5dd0bceefd5e5733b7bba22273011032f1a9e5d8",
-          "version": "b30414af946ae2c076b8233f7795ca78cd44df0b67df374cc5361ec6f34d6288",
-          "title": "Prime Minister Wale welcomes Leokana to GREAT Coalition",
+          "input_id": "78eae96a053a2097df925a8162a9541de037016ea4d0cc63621279fa3568be7a",
+          "version": "320e23f72ef5af8e4c5ea14055d5113428b85e370ef4bafbdc33665fad022779",
+          "title": "South Africa: Eastern Cape Initiation Death Toll Climbs to 12",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "35f3ab77d47b12f21480ea1a5dd0bceefd5e5733b7bba22273011032f1a9e5d8"
+        "78eae96a053a2097df925a8162a9541de037016ea4d0cc63621279fa3568be7a"
       ],
       "channels": [
         "discovery"
@@ -599,13 +597,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:dea9b00d74ca1a329d16b7a2",
-      "title": "Fotbal: România şi-a aflat adversarele în preliminariile Euro 2028: Norvegia sau Anglia, Suedia şi Belarus",
+      "lead_id": "lead:100916027d01cc461be74c64",
+      "title": "Chinese foreign interference prosecution could collapse after RCMP repeatedly bungles records",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/sport/fotbal-romania-si-a-aflat-adversarele-in-preliminariile-euro-2028-norvegia-sau-anglia-suedia-si-belarus-id238644.html"
+        "https://www.cbc.ca/news/canada/ottawa/chinese-foreign-interference-prosecution-could-collapse-after-rcmp-repeatedly-bungles-records-9.7442234?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +611,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3a39990161c819d817c958d8dd045a2a317aa5f5113b3e2d3b78db32232f92c4"
+        "d803e09a2aab19e1b77762a2b4f42f7c8569ed2345e3dfe58bcd010e6b581971"
       ],
       "observations": [
         {
-          "input_id": "26bfffa8b9134eddabc64e97b2bc21736058976261ca3c4a0651c3511659152e",
-          "version": "3a39990161c819d817c958d8dd045a2a317aa5f5113b3e2d3b78db32232f92c4",
-          "title": "Fotbal: România şi-a aflat adversarele în preliminariile Euro 2028: Norvegia sau Anglia, Suedia şi Belarus",
+          "input_id": "29dd161115705c0a12577d29216e1e7548ef04b689daafdaa809c0ab7e6e1983",
+          "version": "d803e09a2aab19e1b77762a2b4f42f7c8569ed2345e3dfe58bcd010e6b581971",
+          "title": "Chinese foreign interference prosecution could collapse after RCMP repeatedly bungles records",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "26bfffa8b9134eddabc64e97b2bc21736058976261ca3c4a0651c3511659152e"
+        "29dd161115705c0a12577d29216e1e7548ef04b689daafdaa809c0ab7e6e1983"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T21:47:22+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:123ad2fc6f6e1e4c3065a5ce",
+      "title": "Samoa PM announces lifting of Covid-19 State of Emergency after two long years",
+      "urls": [
+        "https://pina.com.fj/2022/07/27/samoa-pm-announces-lifting-of-covid-19-state-of-emergency-after-two-long-years/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c00b87750dfe64eb3dd29cc97235d5f03d4745dab3a51190b63da1162587518b"
+      ],
+      "observations": [
+        {
+          "input_id": "42c378289762501a01e11cde8138fbc61f73cacfd35fbd3c5eb7c398a3bc26a0",
+          "version": "c00b87750dfe64eb3dd29cc97235d5f03d4745dab3a51190b63da1162587518b",
+          "title": "Samoa PM announces lifting of Covid-19 State of Emergency after two long years",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "42c378289762501a01e11cde8138fbc61f73cacfd35fbd3c5eb7c398a3bc26a0"
       ],
       "channels": [
         "discovery"
@@ -638,13 +675,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-07T14:28:03+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:deb20ad2755a3962091f3517",
-      "title": "Morning recap: 32 states spend N77bn on foreign trips, Shettima tackles Atiku, Obi, other top stories",
+      "lead_id": "lead:1351daee106e2c4b3e99d38c",
+      "title": "Board Appointments to The National Lottery Community Fund",
       "urls": [
-        "https://punchng.com/morning-recap-32-states-spend-n77bn-on-foreign-trips-shettima-tackles-atiku-obi-other-top-stories/"
+        "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +689,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bc8c86b229d7f8139edc29bb53dcc4e8bd387703c3b65a5af12890eb43813e43"
+        "078b8e35442817a72ad81cae8a9d97c0c2e7ac2d7d780dc613d234bcb542859c"
       ],
       "observations": [
         {
-          "input_id": "37fbe62a2a5cbc8cd843cec25cb87e57636535b1077a34ff23be6c5435b3f0ae",
-          "version": "bc8c86b229d7f8139edc29bb53dcc4e8bd387703c3b65a5af12890eb43813e43",
-          "title": "Morning recap: 32 states spend N77bn on foreign trips, Shettima tackles Atiku, Obi, other top stories",
+          "input_id": "9cfeb959a91265ab4437f23f9f7426105454be42169218ee0f1f83e86dd5473b",
+          "version": "078b8e35442817a72ad81cae8a9d97c0c2e7ac2d7d780dc613d234bcb542859c",
+          "title": "Board Appointments to The National Lottery Community Fund",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "37fbe62a2a5cbc8cd843cec25cb87e57636535b1077a34ff23be6c5435b3f0ae"
+        "9cfeb959a91265ab4437f23f9f7426105454be42169218ee0f1f83e86dd5473b"
       ],
       "channels": [
         "discovery"
@@ -676,14 +713,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "latest_observed_at": "2026-12-07T14:28:03+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:df4435d7bb3af33c532dfb60",
-      "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+      "lead_id": "lead:14e4db3ff910a8f1daac3a53",
+      "title": "Africa: Africa's Food Security Now Hinges On Troubled Sea Lanes",
       "urls": [
-        "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
+        "https://allafrica.com/stories/202612070283.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,58 +728,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e549d64061d30e306e1dfcc3978a70451d743cc10a0ee54acacaa616cdd96b40"
+        "a911c073d76fd882ab538d96a8ed8b89c74117b36a798bc236e3f65fa1f65a35"
       ],
       "observations": [
         {
-          "input_id": "dafa27f5b3a468872f28e63b6b08422f2db81d25c0ceca8ef654cedde5315d25",
-          "version": "e549d64061d30e306e1dfcc3978a70451d743cc10a0ee54acacaa616cdd96b40",
-          "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+          "input_id": "2dd03ebe550aa7cc516898c32e373a5a3794a8a8d57eadbfc8683a1a77840dac",
+          "version": "a911c073d76fd882ab538d96a8ed8b89c74117b36a798bc236e3f65fa1f65a35",
+          "title": "Africa: Africa's Food Security Now Hinges On Troubled Sea Lanes",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "dafa27f5b3a468872f28e63b6b08422f2db81d25c0ceca8ef654cedde5315d25"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
-      "lead_id": "lead:df462d7a1bbbe6e214092139",
-      "title": "Fire breaks out at Sylhet shopping mall, at least five injured",
-      "urls": [
-        "https://www.thedailystar.net/news/accidents-and-fires/news/fire-breaks-out-sylhet-shopping-mall-least-five-injured-4339316"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8d592c2a559da6f2b0355b0a9f9ad7a8acda88ea4aaed126581ca373b5f739d2"
-      ],
-      "observations": [
-        {
-          "input_id": "49b6c96c217dfefc8bbe84c14ad89778aea6ce909550149edcf479aa0a04a26e",
-          "version": "8d592c2a559da6f2b0355b0a9f9ad7a8acda88ea4aaed126581ca373b5f739d2",
-          "title": "Fire breaks out at Sylhet shopping mall, at least five injured",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "49b6c96c217dfefc8bbe84c14ad89778aea6ce909550149edcf479aa0a04a26e"
+        "2dd03ebe550aa7cc516898c32e373a5a3794a8a8d57eadbfc8683a1a77840dac"
       ],
       "channels": [
         "discovery"
@@ -755,13 +753,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
-      "lead_id": "lead:e0608843d128d7b045003201",
-      "title": "Premierul Luca Niculescu a preluat interimatul la Ministerul Energiei",
+      "lead_id": "lead:151ec93cc5c59b7e914f2553",
+      "title": "Prabowo pushes ASEAN-India cooperation on health, disaster mitigation",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/politica/premierul-luca-niculescu-a-preluat-interimatul-la-ministerul-energiei-id238649.html"
+        "https://en.antaranews.com/news/443267/prabowo-pushes-asean-india-cooperation-on-health-disaster-mitigation"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +767,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2473a965c0dbc1c12eadd4dbd8cd15be1dd723d823a7a94a5956bfdb0bc28c26"
+        "c3741271072739e63fb336246c67f76a192b4621425138324fa1a4be1776a88a"
       ],
       "observations": [
         {
-          "input_id": "fc9fe39ee17e6c4075c1820842f6aeb4996199c613d66bd921726a5f8efc63d2",
-          "version": "2473a965c0dbc1c12eadd4dbd8cd15be1dd723d823a7a94a5956bfdb0bc28c26",
-          "title": "Premierul Luca Niculescu a preluat interimatul la Ministerul Energiei",
+          "input_id": "88acee3ac485de55978bb7d0cf9eecf37d786c50a567df2f1ce276536dc5adde",
+          "version": "c3741271072739e63fb336246c67f76a192b4621425138324fa1a4be1776a88a",
+          "title": "Prabowo pushes ASEAN-India cooperation on health, disaster mitigation",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "fc9fe39ee17e6c4075c1820842f6aeb4996199c613d66bd921726a5f8efc63d2"
+        "88acee3ac485de55978bb7d0cf9eecf37d786c50a567df2f1ce276536dc5adde"
       ],
       "channels": [
         "discovery"
@@ -793,16 +791,16 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T06:06:30+00:00",
-      "first_seen_at": "2026-12-07T06:06:30+00:00"
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
     }
   ],
-  "remaining_actionable": 18238,
+  "remaining_actionable": 18231,
   "priority_item_ids": [
     "lead:5cb7362c5e822ec50f1e8915",
-    "lead:c3e7586be34650eacc1518bd",
     "lead:30f56dc70b1dac111133b65b",
-    "lead:9ebf4350462028ad46ec6e57",
+    "lead:ea3626bf46b3c6f07ebeeda3",
+    "lead:dffcc765fea0363cbc471c0a",
     "lead:5b16a5b13304f95ec448542c",
     "lead:77fc1ecf24c8288a2d212673",
     "lead:ba545a1bc20298b6bff56834",
@@ -816,12 +814,12 @@
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:dea21402bdf51635843f05ca",
-    "lead:dea9b00d74ca1a329d16b7a2",
-    "lead:deb20ad2755a3962091f3517",
-    "lead:df4435d7bb3af33c532dfb60",
-    "lead:df462d7a1bbbe6e214092139",
-    "lead:e0608843d128d7b045003201"
+    "lead:0f73a8b4bb72e9ec7392cdf2",
+    "lead:100916027d01cc461be74c64",
+    "lead:123ad2fc6f6e1e4c3065a5ce",
+    "lead:1351daee106e2c4b3e99d38c",
+    "lead:14e4db3ff910a8f1daac3a53",
+    "lead:151ec93cc5c59b7e914f2553"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124847

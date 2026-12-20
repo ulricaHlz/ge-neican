@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T04:50:54+00:00",
+  "generated_at": "2026-12-20T04:52:52+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 24,
-      "pending": 17309,
-      "processed": 547,
+      "held": 28,
+      "pending": 17299,
+      "processed": 552,
       "recheck_due": 146,
       "retry_due": 205,
-      "update_candidate": 32
+      "update_candidate": 33
     },
-    "generated_at": "2026-12-20T04:50:54+00:00",
+    "generated_at": "2026-12-20T04:52:52+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 234,
+      "open": 238,
       "due": 227,
       "closed": 221
     },
@@ -297,48 +297,52 @@
     "remaining_due": 215
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261220-1250-midday-045023177.json",
-    "reviewed_at": "2026-12-20T04:50:23.177Z",
+    "audit_file": "data/editorial-runs/20261220-1250-midday-b-045217540.json",
+    "reviewed_at": "2026-12-20T04:52:17.540Z",
     "stored_event_ids": [
-      "20261217-us-lutnick-nvidia-export-control-hearing",
-      "20261219-russia-ukraine-overnight-strikes-statements"
+      "20261216-undof-nepal-peacekeepers-strike",
+      "20261218-cook-islands-mangaia-mps-mou",
+      "20261219-gaza-ceasefire-eisenkot-hamas-dispute",
+      "20261219-iran-brics-sanctions-proposals",
+      "20261220-australia-home-affairs-cyber-incident",
+      "20261220-jordan-terrorism-case-executions"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:78920c3901c89ba1d923c6de",
-        "reason": "LB具体文章打开失败；AA同日综述不能确认该住宅区具体主张，未合并。"
+        "lead_id": "lead:7d6ffee822cbf33c7c67c4d3",
+        "reason": "RTHK原文打不开；AFP同主题报道已按归属交接，不对未读来源销账。"
       },
       {
-        "lead_id": "lead:c142a9af32da494f7a8ae1ec",
-        "reason": "RNZ具体链接因robots限制不可访问，未取得正文。"
+        "lead_id": "lead:8228f175858852f871c3cd1d",
+        "reason": "新华财经具体链接打不开；原档已含同主题港口警告，但未能比较这份来源是否另有增量。"
       },
       {
-        "lead_id": "lead:bfaadfb74752c250ebcd5a29",
-        "reason": "Samoa Observer具体链接打开失败，未取得正文。"
+        "lead_id": "lead:b8ab1139bc083fefa21edfef",
+        "reason": "Daily Star具体链接打不开；CNA/AFP相同标题已交接，不宣称核读此版本。"
       },
       {
-        "lead_id": "lead:ca78ed14f8b2ae61632cfc6f",
-        "reason": "已读AllAfrica转载The Conversation分析，涉及秘书长候选人及英方立场的核心事实来自其他报道；尚未核读原始外交报道，且评论不作为事实确认。"
+        "lead_id": "lead:868760faa26d947f62a42f9f",
+        "reason": "AA具体原文打不开；未能确认议长事件与抗议活动完整脉络。"
       }
     ],
-    "rejected_count": 4
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-20",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 10,
+        "recent_new_events": 10,
         "older_backfills": 0,
-        "earlier_event_dates": 7,
+        "earlier_event_dates": 9,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 0
       },
       "欧洲": {
         "new_publications": 5,
@@ -377,16 +381,16 @@
         "target_gap": 6
       },
       "大洋洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       }
     },
     "unknown_first_publication_count": 113,
@@ -412,21 +416,24 @@
       "event_ids": [
         "20261216-undof-nepal-peacekeepers-strike",
         "20261218-unifil-security-council-withdrawal-resolution",
-        "20261218-us-israel-proposed-arms-transfer"
+        "20261218-us-israel-proposed-arms-transfer",
+        "20261219-gaza-ceasefire-eisenkot-hamas-dispute",
+        "20261219-iran-brics-sanctions-proposals"
       ],
-      "distinct_events": 3,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [
         "20261218-saudi-jazan-al-madaya-power-station-claim",
+        "20261219-gaza-ceasefire-eisenkot-hamas-dispute",
         "20261219-saudi-riyadh-interception-statement",
         "20261219-yemen-ras-isa-coalition-vessels-statement",
         "20261219-yemen-sanaa-saudi-airstrike-claim",
         "20261219-yemen-taiz-humanitarian-access-appeal"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

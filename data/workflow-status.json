@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T11:32:58+00:00",
+  "generated_at": "2026-12-20T11:33:59+00:00",
   "date": "2026-12-20",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 35,
-      "pending": 17282,
-      "processed": 564,
+      "pending": 17563,
+      "processed": 563,
       "recheck_due": 150,
       "retry_due": 200,
-      "update_candidate": 32
+      "update_candidate": 34
     },
-    "generated_at": "2026-12-20T11:32:58+00:00",
+    "generated_at": "2026-12-20T11:33:59+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -454,7 +454,7 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-20T11:32:58+00:00",
+    "generated_at": "2026-12-20T11:33:59+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 5,
@@ -482,7 +482,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T04:48:29+00:00",
+        "last_attempt_at": "2026-12-20T11:33:05+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -522,7 +522,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T04:48:29+00:00",
+        "last_attempt_at": "2026-12-20T11:33:05+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -542,7 +542,7 @@
         "url": "https://acp.cd/",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T04:48:29+00:00",
+        "last_attempt_at": "2026-12-20T11:33:05+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -577,14 +577,14 @@
         "consecutive_failures": 0
       },
       {
-        "source_id": "ES_EP",
-        "status": "error",
-        "url": "https://www.europapress.es/internacional/",
-        "error": "HTTPError: HTTP Error 403: Forbidden",
+        "source_id": "FJ_FBC",
+        "status": "freshness_unknown",
+        "url": "https://www.fbcnews.com.fj/news/",
+        "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-20T04:48:29+00:00",
+        "last_attempt_at": "2026-12-20T11:33:05+00:00",
         "retry_after": null,
-        "consecutive_failures": 1
+        "consecutive_failures": 0
       }
     ],
     "remaining_attention": 31,

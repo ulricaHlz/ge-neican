@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T20:59:23+00:00",
+  "generated_at": "2026-12-20T21:01:18+00:00",
   "counts": {
-    "open": 264,
-    "due": 244,
-    "closed": 227
+    "open": 263,
+    "due": 243,
+    "closed": 228
   },
   "due_items": [
     {
@@ -93,28 +93,6 @@
         "61f51e2904bb9f54fed5618f1124ca9093fd8fe56296a32df258621a6b3524ca"
       ],
       "audit_file": "data/editorial-runs/20261212-0650-morning-b-225142553.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:204f7dec0b86cbc546eaab46",
-      "title": "Pakistan attacks Afghan site after terror attack on mine project",
-      "reason": "DW去RSS参数具体链接仍无法访问；检索发现其他报道，但候选是否有新增事实无法确定。",
-      "last_reviewed_at": "2026-12-12T04:56:25.051Z",
-      "retry_at": "2026-12-12T08:56:25+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "lead_versions": [
-        "c2fb9a1f799f065846ee70186f5dd14d0144d5382a95e54ba56cca9f20e619aa"
-      ],
-      "candidate_ids": [
-        "lead:204f7dec0b86cbc546eaab46",
-        "eb7cf08287af681f1eb475bee54a5c8bbe2cf771ff60ada89df0015ad3948736"
-      ],
-      "audit_file": "data/editorial-runs/20261212-1250-priority-b.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -271,9 +249,31 @@
       ],
       "audit_file": "data/editorial-runs/20261212-2050-evening-a-125345.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:fa7d4bab13b1e7631e30767d",
+      "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
+      "reason": "RNZ具体原文返回URL not accessible，未取得研究设计或预测限定条件。",
+      "last_reviewed_at": "2026-12-12T12:54:44.413Z",
+      "retry_at": "2026-12-12T16:54:44+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.rnz.co.nz/life/wellbeing/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-study-finds"
+        }
+      ],
+      "lead_versions": [
+        "715f7eab353349facb9cc6b3518b68140264f5cfd5cced0be14bcad7e7342fef"
+      ],
+      "candidate_ids": [
+        "lead:fa7d4bab13b1e7631e30767d",
+        "aa8a27f70bb644396ff340dbe94d2c3a66bfb3ba4e80c1ce42acedc53616d1ce"
+      ],
+      "audit_file": "data/editorial-runs/20261212-2050-evening-a-125345.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 232,
+  "remaining_due": 231,
   "model_calls": 0,
   "notice": "Work status only. No source read, factual approval or deployment verification is implied.",
   "daily_coverage": {
@@ -305,16 +305,16 @@
         "target_gap": 8
       },
       "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "非洲": {
         "new_publications": 2,
@@ -329,10 +329,10 @@
         "target_gap": 8
       },
       "大洋洲": {
-        "new_publications": 1,
+        "new_publications": 2,
         "recent_new_events": 1,
-        "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "older_backfills": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,

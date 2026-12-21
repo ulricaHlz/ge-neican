@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T11:31:27+00:00",
+  "generated_at": "2026-12-21T12:51:34+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 72,
-      "pending": 18576,
-      "processed": 656,
-      "recheck_due": 148,
+      "held": 77,
+      "pending": 18568,
+      "processed": 658,
+      "recheck_due": 149,
       "retry_due": 207,
       "update_candidate": 37
     },
-    "generated_at": "2026-12-21T11:31:27+00:00",
+    "generated_at": "2026-12-21T12:51:34+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 285,
-      "due": 261,
+      "open": 289,
+      "due": 260,
       "closed": 243
     },
     "due_items": [
@@ -295,20 +295,39 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 249
+    "remaining_due": 248
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-1650-late-d-090233159.json",
-    "reviewed_at": "2026-12-21T09:02:33.159Z",
+    "audit_file": "data/editorial-runs/20261221-2050-evening-a-verified.json",
+    "reviewed_at": "2026-12-21T12:50:54.863Z",
     "stored_event_ids": [
-      "20261218-fiji-marine-conservation-plans",
-      "20261220-palau-japan-palm11-cooperation"
+      "20261205-reko-diq",
+      "20261208-woolworths-second-cyber-incident",
+      "20261218-cameroon-kamto-legislative-list-disqualification",
+      "20261220-us-senate-advanced-chip-export-bills",
+      "20261220-west-bank-burin-settler-violence"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "20261221-poland-announces-sabotage-case",
-        "reason": "Publication gate: editorial-431e43ea2262900aba533365.json: display level does not match scores"
+        "lead_id": "lead:1307694aa720e6c80f9509a4",
+        "reason": "原LB.ua链接无法打开；检索到切尔卡瑟州政府通报，但尚需核对登记官方来源及事件是否已有覆盖。"
+      },
+      {
+        "lead_id": "lead:1f7101ff6c67edf43b1b86fb",
+        "reason": "ABC具体链接返回不可访问，未读取正文，不按标题推定庭审结果。"
+      },
+      {
+        "lead_id": "lead:66b2209c3d9a30abf270b7c9",
+        "reason": "France24具体原文及AP具体链接访问失败；独立报可见AP转载但域名未登记，尚缺已登记可核读来源。"
+      },
+      {
+        "lead_id": "lead:7385c2e1df932c72bbc271ae",
+        "reason": "LB.ua具体URL不可访问，未核准苏梅地区具体通报范围。"
+      },
+      {
+        "lead_id": "lead:fdfc21d48b7e7bfb8c79d72e",
+        "reason": "LB.ua具体URL不可访问，未核读FT原始调查，不能发布严重指控。"
       }
     ],
     "rejected_count": 0
@@ -318,11 +337,11 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 17,
-        "recent_new_events": 15,
+        "new_publications": 18,
+        "recent_new_events": 16,
         "older_backfills": 2,
-        "earlier_event_dates": 14,
-        "updated_events": 2,
+        "earlier_event_dates": 15,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -342,8 +361,20 @@
         "target_gap": 4
       },
       "美洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 8,
+        "recent_new_events": 8,
+        "older_backfills": 0,
+        "earlier_event_dates": 8,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 2
+      },
+      "非洲": {
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
         "earlier_event_dates": 7,
         "updated_events": 1,
@@ -351,26 +382,14 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
-      },
-      "非洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
-        "older_backfills": 0,
-        "earlier_event_dates": 6,
-        "updated_events": 1,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "大洋洲": {
         "new_publications": 10,
         "recent_new_events": 7,
         "older_backfills": 3,
         "earlier_event_dates": 10,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

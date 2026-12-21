@@ -1,73 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:59:49+00:00",
+  "generated_at": "2026-12-21T17:04:50+00:00",
   "date": "2026-12-22",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 66,
-      "pending": 18548,
-      "processed": 668,
-      "recheck_due": 157,
-      "retry_due": 219,
-      "update_candidate": 38
+      "held": 71,
+      "pending": 18543,
+      "processed": 676,
+      "recheck_due": 155,
+      "retry_due": 217,
+      "update_candidate": 34
     },
-    "generated_at": "2026-12-21T16:59:49+00:00",
+    "generated_at": "2026-12-21T17:04:50+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 290,
-      "due": 269,
+      "open": 293,
+      "due": 267,
       "closed": 249
     },
     "due_items": [
-      {
-        "lead_id": "lead:198a8ff45129ef6c41ff2509",
-        "title": "‘Hasina's Bangladesh died a long time ago’",
-        "reason": "Daily Star具体链接返回URL not accessible，未读取引语上下文，不按标题作事实或价值判断。",
-        "last_reviewed_at": "2026-12-12T12:54:44.413Z",
-        "retry_at": "2026-12-12T16:54:44+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/hasinas-bangladesh-died-long-time-ago-4355026"
-          }
-        ],
-        "lead_versions": [
-          "4da6bc67eca200e62bc8b13420ac519dd3eeca74dcd2cf43f02a41c4732bee70"
-        ],
-        "candidate_ids": [
-          "lead:198a8ff45129ef6c41ff2509",
-          "ea5e95b67476a4da5440cc0b05d0d9a24b04c596ccfa39851e208a50fc593237"
-        ],
-        "audit_file": "data/editorial-runs/20261212-2050-evening-a-125345.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:84516bd38323924953a56c64",
-        "title": "Russians Attack Kyiv–Chop Highway in Zhytomyr Region",
-        "reason": "已重读LB.ua 12月8日地方军政部门通报，媒体域名尚未登记；伤亡、归责未独立核实，需合格具体来源。",
-        "last_reviewed_at": "2026-12-12T12:54:44.413Z",
-        "retry_at": "2026-12-12T16:54:44+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://en.lb.ua/news/2026/12/08/53492_russians_attack_kyivchop_highway.html"
-          }
-        ],
-        "lead_versions": [
-          "d7e37b0dbea009d723f987f9f96a6ba3b94d9dd3959a31dcf41362c379f9cfed"
-        ],
-        "candidate_ids": [
-          "lead:84516bd38323924953a56c64",
-          "0aab88997986730ce55d69e7feec5fca23f70aca9032f47a6290531a06490861"
-        ],
-        "audit_file": "data/editorial-runs/20261212-2050-evening-a-125345.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
       {
         "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
         "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
@@ -293,33 +249,82 @@
         ],
         "audit_file": "data/editorial-runs/20261213-0450-increment-c-205144871.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:f8831a0ae307c5298af7e8b5",
+        "title": "Israel’s new government holds first Cabinet meeting as Eisenkot pledges to serve all Israelis",
+        "reason": "实际核读Ynet首次内阁会议及安全内阁组成，存在实质新信息，但Ynet尚未登记来源；未完成身份准入及同类官方公告核验，不以未知来源绕过门禁。",
+        "last_reviewed_at": "2026-12-12T20:51:44.871Z",
+        "retry_at": "2026-12-13T00:51:44+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.ynetnews.com/article/bjvnwi00lql"
+          }
+        ],
+        "lead_versions": [
+          "e9bdc58167ea40202e252cc6acfdfd11fa8b8f5c7e3c679a9eb81752ce7ad7fb"
+        ],
+        "candidate_ids": [
+          "lead:f8831a0ae307c5298af7e8b5",
+          "5214859fe84ae0636f58ccf615a989231a68c7e11964d23eac55c4f8ac282fa6"
+        ],
+        "audit_file": "data/editorial-runs/20261213-0450-increment-c-205144871.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:fbe9af43e9f28a0f452398a8",
+        "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+        "reason": "Al Jazeera具体URL不可访问，未取得实际访谈及其技术判断的限定条件。",
+        "last_reviewed_at": "2026-12-12T20:51:44.871Z",
+        "retry_at": "2026-12-13T00:51:44+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss"
+          }
+        ],
+        "lead_versions": [
+          "b9223b127ee84b54b3810fcf16ef64ca51671862fba810beca5d3f77db05940b"
+        ],
+        "candidate_ids": [
+          "lead:fbe9af43e9f28a0f452398a8",
+          "7ba19fb948c9e625263ff568504157558a7672c1745f60db8a6c7b0e3b51468f"
+        ],
+        "audit_file": "data/editorial-runs/20261213-0450-increment-c-205144871.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 257
+    "remaining_due": 255
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261222-0057-midnight-b-005720.json",
-    "reviewed_at": "2026-12-22T00:57:20+08:00",
-    "stored_event_ids": [
-      "20261215-un-ukraine-child-protection-briefing",
-      "20261215-us-syria-isis-capture-statement",
-      "20261216-bougainville-independence-roadmap-resolutions",
-      "20261221-argentina-china-swap-liquidity-disclosure",
-      "20261221-lebanon-beirut-port-blast-indictment",
-      "20261221-pacific-bbnj-indigenous-advisory-proposal"
-    ],
+    "audit_file": "data/editorial-runs/20261222-0102-midnight-c-links-010241.json",
+    "reviewed_at": "2026-12-22T01:02:41+08:00",
+    "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:4528a620b8433d256877cb88",
-        "reason": "France24具体链接本轮返回URL not accessible；CNA转路透已核读且现有皇家委员会报告已入库，但无法确认France24是否含不同新增材料。"
+        "lead_id": "lead:6b6527d328edd5baf8d0da57",
+        "reason": "核读地方媒体，标题副标题与更新正文须厘清，域名未登记，检索登记来源未获得具体对应原文。"
       },
       {
-        "lead_id": "lead:6e677ab9f334508bdedae79a",
-        "reason": "DW具体链接本轮返回URL not accessible；替代CNA报道与已有结论一致，不能认定DW正文完全重复。"
+        "lead_id": "lead:7e3b28d6b1b8d78dc6eaf332",
+        "reason": "RNZ具体链接无法读取，robots.txt限制，无法核实火情影响。"
+      },
+      {
+        "lead_id": "lead:7ea095c277a84f21c31b10f3",
+        "reason": "实际核读CIPRA及工业商业部原文，活动日期口径待厘清，来源未登记，不绕过门禁。"
+      },
+      {
+        "lead_id": "lead:198a8ff45129ef6c41ff2509",
+        "reason": "到期复查具体原文仍返回not accessible，不能确认引语语境和新行动。"
+      },
+      {
+        "lead_id": "lead:84516bd38323924953a56c64",
+        "reason": "到期复读LB.ua 8日报道，地区军政当局初步伤情通报；媒体域名未登记，未获登记来源的同一具体原文。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 8
   },
   "daily_coverage": {
     "date": "2026-12-22",

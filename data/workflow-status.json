@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T17:06:07+00:00",
+  "generated_at": "2026-12-21T17:51:58+00:00",
   "date": "2026-12-22",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 71,
-      "pending": 18543,
+      "pending": 18959,
       "processed": 679,
       "recheck_due": 153,
       "retry_due": 216,
       "update_candidate": 34
     },
-    "generated_at": "2026-12-21T17:06:07+00:00",
+    "generated_at": "2026-12-21T17:51:58+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -445,28 +445,18 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-21T15:32:18+00:00",
+    "generated_at": "2026-12-21T17:51:58+00:00",
     "counts": {
       "manual_pending": 4,
-      "error": 17,
-      "ok": 24,
-      "stale": 4,
+      "error": 14,
+      "ok": 25,
+      "stale": 5,
       "empty": 5,
-      "freshness_unknown": 15,
+      "freshness_unknown": 16,
       "blocked": 4,
       "dated_index": 6
     },
     "attention": [
-      {
-        "source_id": "AF_ALL",
-        "status": "error",
-        "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
-        "error": "URLError: <urlopen error [Errno 111] Connection refused>",
-        "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-21T11:30:13+00:00",
-        "retry_after": null,
-        "consecutive_failures": 2
-      },
       {
         "source_id": "AF_AN",
         "status": "empty",
@@ -483,7 +473,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-21T11:30:13+00:00",
+        "last_attempt_at": "2026-12-21T17:51:10+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -503,9 +493,9 @@
         "url": "https://www.abs.gov.au/media-centre/media-releases",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-21T11:30:13+00:00",
-        "retry_after": null,
-        "consecutive_failures": 2
+        "last_attempt_at": "2026-12-21T17:51:10+00:00",
+        "retry_after": "2026-12-22T01:51:10+00:00",
+        "consecutive_failures": 3
       },
       {
         "source_id": "AU_FM",
@@ -533,7 +523,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-21T11:30:13+00:00",
+        "last_attempt_at": "2026-12-21T17:51:10+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -576,9 +566,19 @@
         "last_attempt_at": "2026-12-21T05:22:19+00:00",
         "retry_after": "2026-12-22T05:22:19+00:00",
         "consecutive_failures": 15
+      },
+      {
+        "source_id": "CN",
+        "status": "manual_pending",
+        "url": "https://www.mfa.gov.cn/",
+        "error": null,
+        "environment": "GitHub Actions",
+        "last_attempt_at": null,
+        "retry_after": null,
+        "consecutive_failures": 0
       }
     ],
-    "remaining_attention": 37,
+    "remaining_attention": 36,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

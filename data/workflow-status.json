@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T08:55:27+00:00",
+  "generated_at": "2026-12-21T08:57:26+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 69,
-      "pending": 18248,
-      "processed": 643,
+      "held": 77,
+      "pending": 18235,
+      "processed": 654,
       "recheck_due": 148,
       "retry_due": 203,
-      "update_candidate": 39
+      "update_candidate": 33
     },
-    "generated_at": "2026-12-21T08:55:27+00:00",
+    "generated_at": "2026-12-21T08:57:26+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 276,
+      "open": 284,
       "due": 263,
       "closed": 242
     },
@@ -297,15 +297,47 @@
     "remaining_due": 251
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-1650-regional-a-085448001.json",
-    "reviewed_at": "2026-12-21T08:54:48.001Z",
+    "audit_file": "data/editorial-runs/20261221-1650-priority-b-085649072.json",
+    "reviewed_at": "2026-12-21T08:56:49.072Z",
     "stored_event_ids": [
-      "20261219-chile-los-bronces-mine-spill",
-      "20261219-libya-state-websites-cyberattack"
+      "20261220-colombia-risaralda-public-security-response"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 1
+    "held": [
+      {
+        "lead_id": "lead:8828423afde0796c8fcf1db1",
+        "reason": "ABC具体链接不可访问，替代标题检索未取得完整文章，未核定是否包含新的金融监管或安全措施。"
+      },
+      {
+        "lead_id": "lead:8c68ae95fc0968dc358b597c",
+        "reason": "ABC具体链接不可访问，替代搜索仅获ABC新闻索引中的撤离报道摘要，未读全文。"
+      },
+      {
+        "lead_id": "lead:4990798d9b734d1dd2a1de72",
+        "reason": "半岛直播页经搜索及打开后内容版本改变，原标题外交部长表态与后续军事声明并非同一主张；仅部分条目可核读，待具体独立稿核对新事件。"
+      },
+      {
+        "lead_id": "lead:460722c1e4f449c4692a3653",
+        "reason": "AllAfrica实际打开为Addis Standard分析，关于拜多阿空袭责任的指控仍有争议，该转载及原机构不在登记清单，尚无可限定归属的已登记具体原文。"
+      },
+      {
+        "lead_id": "lead:4794140d51bb842576c969dc",
+        "reason": "PINA打开返回导航，后续定位正文时不可访问；原事件已有同URL及研究建议，但未核准当前正文是否变化，不能假作本次完整核读。"
+      },
+      {
+        "lead_id": "lead:8b7c92e9f3e077ba462a5a69",
+        "reason": "实际核读RTHK委员会报道，主体为已公开12月18日皇家委员会报告；仍需核对是否有可独立表述的重要新建议，不重复报道同一报告。"
+      },
+      {
+        "lead_id": "lead:855a6b7aaef58b34412fca97",
+        "reason": "PINA原页打开仅取得导航及标题；再次定位正文失败，搜索获得研究预测部分，未取得完整论文或原始研究机构正文，旧研究暂缓。"
+      },
+      {
+        "lead_id": "lead:85bd5bdb0a577eb77ab84b46",
+        "reason": "核读Punch 9日旧判决，另检索到Channels及Guardian后续称当事人12日在羁押中死亡、狱政机构调查；这些域名未登记，尚无合格登记来源支撑最新结果，不单发已过时判决。"
+      }
+    ],
+    "rejected_count": 10
   },
   "daily_coverage": {
     "date": "2026-12-21",
@@ -336,16 +368,16 @@
         "target_gap": 4
       },
       "美洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "非洲": {
         "new_publications": 7,

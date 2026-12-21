@@ -1,0 +1,64 @@
+{
+  "run_id": "20261222-0104-midnight-d-updates-010451",
+  "input_file": "20261222-0104-midnight-d-updates-010451.json",
+  "input_hash": "4f731f116ba813f4fc6b0587de7f2d4bd8ba8f0f7f6056f9a731d858b1904626",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-22T01:04:51+08:00",
+  "processed_at": "2026-12-21T17:06:00+00:00",
+  "coverage_notes": "首批验收后复读队列增量并核读3条候选、直接核读沙特能源部转述。2项实质更新，2项重复关联；其余未选定事项留队。直接站点release.json读取失败，需核对实际Pages日志。",
+  "decisions": [
+    {
+      "lead_id": "lead:97f6af19e5eed8520d412986",
+      "title": "Syria hails UN Security Council condemnation of Israeli attack on peacekeepers",
+      "reason": "核读20日具体正文，叙外交部表态及安理会要求已包含在原事件，无新进展。",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/syria-hails-un-security-council-condemnation-of-israeli-attack-on-peacekeepers/4164880"
+        }
+      ],
+      "candidate_ids": [
+        "lead:97f6af19e5eed8520d412986",
+        "7e1ad613bd5d8f8f225ace76103b66f56876443a00798b060bf16ce5bf887397"
+      ],
+      "lead_versions": [
+        "3b59fed7828b8b5b778f28acd0f2c55c381779f672bff290cbeea2ab2d4feeb8"
+      ],
+      "related_event_id": "20261216-undof-nepal-peacekeepers-strike",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:56bfe765eba9c31343402192",
+      "title": "Ucraina: Armistițiul de Crăciun, șansă de evacuare pentru locuitorii din Sloviansk",
+      "reason": "核读罗马尼亚公共广播20日正文，与原地方负责人撤离呼吁同一事件，未见停火已经开始或撤离完成。",
+      "sources": [
+        {
+          "url": "https://www.romania-actualitati.ro/stiri/in-lume/ucraina-armistitiul-de-craciun-sansa-de-evacuare-pentru-locuitorii-din-sloviansk-id239383.html"
+        }
+      ],
+      "candidate_ids": [
+        "lead:56bfe765eba9c31343402192",
+        "0efe060cf0eb9cdcecb2a49856d1407332a0890e5b000fe64a5f9b25b33c60eb"
+      ],
+      "lead_versions": [
+        "b8750f4d14cb7453f65a3a5efe80a090530ef81ca4ce806696dbcc9205f7a1f9"
+      ],
+      "related_event_id": "20261220-sloviansk-holiday-evacuation-appeal",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261221-saudi-jazan-industrial-port-coalition-statement",
+      "title": "路透社：沙特主导联军称吉赞工业港码头遭胡塞方面袭击",
+      "decision": "approved",
+      "reason": "沙特能源部补充人员及运营影响和实际事件日期，更新原联军声明事件。",
+      "approval_file": "editorial-09c2e926b4c1372f6c97ddfb.json"
+    },
+    {
+      "lead_id": "20261220-sudan-south-darfur-civilian-attack-claim",
+      "title": "美联社：苏丹人权组织称南达尔富尔发生袭击，平民受到伤害",
+      "decision": "approved",
+      "reason": "补充医疗机构和联合国人道机构口径，非另一独立事件。",
+      "approval_file": "editorial-80411b1c82e418bbb07c01e3.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

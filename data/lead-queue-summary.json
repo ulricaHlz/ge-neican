@@ -1,15 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:35:20+00:00",
+  "generated_at": "2026-12-21T23:35:16+00:00",
   "counts": {
-    "held": 71,
+    "held": 56,
     "pending": 18959,
-    "processed": 679,
-    "recheck_due": 153,
-    "retry_due": 216,
+    "processed": 673,
+    "recheck_due": 159,
+    "retry_due": 231,
     "update_candidate": 34
   },
   "items": [
+    {
+      "lead_id": "lead:5cb7362c5e822ec50f1e8915",
+      "title": "El Indecopi emite un nuevo precedente de observancia obligatoria que brinda mayor certeza jurídica a los consumidores y evita retrasos innecesarios en la resolución de sus denuncias. A partir de hoy, cuando un proveedor se allana, es decir acepta su responsabilidad frente a hechos denunciados, no podrá retractarse posteriormente.",
+      "urls": [
+        "https://elperuano.pe/noticia/311284-indecopi-agilizara-denuncias-de-consumo-empresas-no-podran-desconocer-su-aceptacion-de-responsabilidad"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "db46b6543c2339f90650a4d6527b6204bb15220455c259b6a1f2e80012bf77b1"
+      ],
+      "observations": [
+        {
+          "input_id": "f1c0331545cfe2fae8330630300bb77a2486a2ad92bbaba7a72989295712e362",
+          "version": "db46b6543c2339f90650a4d6527b6204bb15220455c259b6a1f2e80012bf77b1",
+          "title": "El Indecopi emite un nuevo precedente de observancia obligatoria que brinda mayor certeza jurídica a los consumidores y evita retrasos innecesarios en la resolución de sus denuncias. A partir de hoy, cuando un proveedor se allana, es decir acepta su responsabilidad frente a hechos denunciados, no podrá retractarse posteriormente.",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f1c0331545cfe2fae8330630300bb77a2486a2ad92bbaba7a72989295712e362"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮重新打开El Peruano具体正文，确认12月17日及决议编号3766-2026/SPC-INDECOPI；定向检索gob.pe未返回对应决议原文或登记媒体，来源门禁仍未满足。",
+      "retry_at": "2026-12-21T23:04:18.660000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 3,
+      "priority_reason": "correction_hint",
+      "latest_observed_at": "2026-12-17T15:01:25+00:00",
+      "first_seen_at": "2026-12-17T15:01:25+00:00"
+    },
     {
       "lead_id": "lead:602a895daef14b99a4221bc8",
       "title": "Atiku visits Benue attack victims, urges FG to prioritise security",
@@ -366,10 +405,10 @@
       "first_seen_at": "2026-12-20T23:25:33+00:00"
     },
     {
-      "lead_id": "lead:62d61dda2166e16ccc04800b",
-      "title": "Plateau farmer seeks scholarship for son who lost hand, two fingers in attack",
+      "lead_id": "lead:0c4f51f586cc13085222ac4b",
+      "title": "News Police search for suspect in hot water attack Police are searching for a 19-year-old woman who allegedly poured hot water on a victim during a domestic incident in Namaka, leaving the victim with burn injuries. December 21, 2026 6:05 am",
       "urls": [
-        "https://punchng.com/plateau-farmer-seeks-scholarship-for-son-who-lost-hand-two-fingers-in-attack/"
+        "https://www.fbcnews.com.fj/news/police-search-for-suspect-in-hot-water-attack/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -377,38 +416,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "68bb33543eb839505cea646c0b22deec9fb49c008b5010933c364951a409ee6a"
+        "01ab3eed5e1e86903f4e46cc8ffff85c8becd134fec409435371b96c78bfbcb6"
       ],
       "observations": [
         {
-          "input_id": "bf1a23569e50aeb1d8960b1189ddc1a303ddd953d4ac1421eebdf301e8096c66",
-          "version": "68bb33543eb839505cea646c0b22deec9fb49c008b5010933c364951a409ee6a",
-          "title": "Plateau farmer seeks scholarship for son who lost hand, two fingers in attack",
+          "input_id": "c18f608e6ba3c7929b1e730ccdf67e0546027d878a1dabdd09f3586be1e49900",
+          "version": "01ab3eed5e1e86903f4e46cc8ffff85c8becd134fec409435371b96c78bfbcb6",
+          "title": "News Police search for suspect in hot water attack Police are searching for a 19-year-old woman who allegedly poured hot water on a victim during a domestic incident in Namaka, leaving the victim with burn injuries. December 21, 2026 6:05 am",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "bf1a23569e50aeb1d8960b1189ddc1a303ddd953d4ac1421eebdf301e8096c66"
+        "c18f608e6ba3c7929b1e730ccdf67e0546027d878a1dabdd09f3586be1e49900"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "实际打开Punch具体报道返回URL不可访问，未取得正文；不根据标题中的伤害描述认定事实或全国性价值。",
-      "retry_at": "2026-12-21T16:55:28.320000+00:00",
+      "reason": "FBC具体URL实际打开失败；未核读具体正文，标题为地方刑事案件，暂不作为重要公开新闻。",
+      "retry_at": "2026-12-21T20:58:48.605000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T14:24:29+00:00",
-      "first_seen_at": "2026-12-20T14:24:29+00:00"
+      "latest_observed_at": "2026-12-20T19:57:47+00:00",
+      "first_seen_at": "2026-12-20T19:57:47+00:00"
     },
     {
-      "lead_id": "lead:78213cbf0e572739ded949a6",
-      "title": "Russian Mass Attack Damages Children's Sanatorium Boiler House and Shop in Southern Odesa Region",
+      "lead_id": "lead:56b2ce1afef68477b5c1b34f",
+      "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
       "urls": [
-        "https://en.lb.ua/news/2026/12/20/55462_russian_mass_attack_damages.html"
+        "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -416,155 +455,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0bb3caec207448089a87fc50e9a3353df62c5c2adddfca8d1296ea71362099f6"
+        "391f4f28d3001e07dc93f7abdc0282b736993603835ed6a20dc4d28c15953b51"
       ],
       "observations": [
         {
-          "input_id": "6736a908da388f78cf62868393ce6ad35e178c66dd409fc24c178f5e5df341f4",
-          "version": "0bb3caec207448089a87fc50e9a3353df62c5c2adddfca8d1296ea71362099f6",
-          "title": "Russian Mass Attack Damages Children's Sanatorium Boiler House and Shop in Southern Odesa Region",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6736a908da388f78cf62868393ce6ad35e178c66dd409fc24c178f5e5df341f4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua原文无法访问；另核读美联社乌克兰报道，但未获此特定敖德萨民用设施信息，不能将其他地区事件套用。",
-      "retry_at": "2026-12-21T16:55:28.320000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T14:24:29+00:00",
-      "first_seen_at": "2026-12-20T14:24:29+00:00"
-    },
-    {
-      "lead_id": "lead:05d3474be9a7e7e4e5cdf7bc",
-      "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-      "urls": [
-        "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "11f6cf7f3548f360128d9ba72312768e13bcbb57eccf63cf3a61aeec3a2f698a"
-      ],
-      "observations": [
-        {
-          "input_id": "4fdfa0eabe140c629c715b529641f0545b9564a4fe6befdbade6f7cabad6a060",
-          "version": "11f6cf7f3548f360128d9ba72312768e13bcbb57eccf63cf3a61aeec3a2f698a",
-          "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4fdfa0eabe140c629c715b529641f0545b9564a4fe6befdbade6f7cabad6a060"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "DW具体链接不可访问；未核读周年报道正文。",
-      "retry_at": "2026-12-21T16:55:28.320000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T11:33:05+00:00",
-      "first_seen_at": "2026-12-20T11:33:05+00:00"
-    },
-    {
-      "lead_id": "lead:2a0a06331df999ac99c1c2ba",
-      "title": "'A lot of healing to go' as hundreds paddle out for shark attack victim",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "62ae5f6a0244dff3b8ef03c95b6b97e4b1bca55690b8fe7af0792850d8820059"
-      ],
-      "observations": [
-        {
-          "input_id": "50e332af1f024f2c61f5088cf3c545a365138db69a423838abfbcf88c87cab78",
-          "version": "62ae5f6a0244dff3b8ef03c95b6b97e4b1bca55690b8fe7af0792850d8820059",
-          "title": "'A lot of healing to go' as hundreds paddle out for shark attack victim",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "50e332af1f024f2c61f5088cf3c545a365138db69a423838abfbcf88c87cab78"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "澳大利亚广播公司具体链接不可访问，未能核读纪念活动正文。",
-      "retry_at": "2026-12-21T16:55:28.320000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T11:33:05+00:00",
-      "first_seen_at": "2026-12-20T11:33:05+00:00"
-    },
-    {
-      "lead_id": "lead:510c1fdf992fd6010ea967bf",
-      "title": "Families in Sloviansk Urged to Evacuate During Christmas Ceasefire",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/20/55438_families_sloviansk_urged.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0b172c5464f5ed2996f67ed9444f52e3a19c1c8b59572e9bf84f62f86a8b590b"
-      ],
-      "observations": [
-        {
-          "input_id": "c528857a2fcaa66555339b9ced56b50abaaad146e843d151af5c65c9baf13215",
-          "version": "0b172c5464f5ed2996f67ed9444f52e3a19c1c8b59572e9bf84f62f86a8b590b",
-          "title": "Families in Sloviansk Urged to Evacuate During Christmas Ceasefire",
+          "input_id": "257ed83f1f0b5148c45874eeaa9d66d9db042cdc8e9f2f0115c46112418883db",
+          "version": "391f4f28d3001e07dc93f7abdc0282b736993603835ed6a20dc4d28c15953b51",
+          "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "c528857a2fcaa66555339b9ced56b50abaaad146e843d151af5c65c9baf13215"
+        "257ed83f1f0b5148c45874eeaa9d66d9db042cdc8e9f2f0115c46112418883db"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-21T16:55:28.320000+00:00",
+      "retry_at": "2026-12-21T20:56:11.945000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T11:33:05+00:00",
-      "first_seen_at": "2026-12-20T11:33:05+00:00"
+      "latest_observed_at": "2026-12-20T19:57:47+00:00",
+      "first_seen_at": "2026-12-20T19:57:47+00:00"
     },
     {
-      "lead_id": "lead:6ea294247a0b185961fe9bd2",
-      "title": "Proforce Expands Security Capabilities Through Defence Manufacturing and Cybersecurity Training",
+      "lead_id": "lead:cfde62c99270b90e838e13da",
+      "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
       "urls": [
-        "https://nairametrics.com/2026/12/17/proforce-expands-security-capabilities-through-defence-manufacturing-and-cybersecurity-training/"
+        "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -572,19 +494,97 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7ccc1cec7a8f9bc4507e5601103614bf3956063b2b4b31c485931c55daab3e71"
+        "0d28325b12cc289030fd3733f1ff662bfd698009c0740c725329793e42ef307c"
       ],
       "observations": [
         {
-          "input_id": "57c3acf9a42eb063f9e3eed64a8dc65450ea50f0d740944b05d67a08bd696236",
-          "version": "7ccc1cec7a8f9bc4507e5601103614bf3956063b2b4b31c485931c55daab3e71",
-          "title": "Proforce Expands Security Capabilities Through Defence Manufacturing and Cybersecurity Training",
+          "input_id": "6d2b35fe7ed31ed5ca478f06f813d5f2ba63823a2d6aeb652d00c04f156553ea",
+          "version": "0d28325b12cc289030fd3733f1ff662bfd698009c0740c725329793e42ef307c",
+          "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "6d2b35fe7ed31ed5ca478f06f813d5f2ba63823a2d6aeb652d00c04f156553ea"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T20:58:48.605000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T19:57:47+00:00",
+      "first_seen_at": "2026-12-20T19:57:47+00:00"
+    },
+    {
+      "lead_id": "lead:ea9dc2ac54ac4a473d423b37",
+      "title": "Russian Drone Attack Injures Man in Novovorontsovka, Kherson Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/20/55510_russian_drone_attack_injures_man.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bc79e80251fd7d7ce3d80f3911d9d0959cc6014720faea685a46bc82f9a8a582"
+      ],
+      "observations": [
+        {
+          "input_id": "10310cff0fbdb144838db2bac560efeb63923618fa77ee1e076e6c4035051dde",
+          "version": "bc79e80251fd7d7ce3d80f3911d9d0959cc6014720faea685a46bc82f9a8a582",
+          "title": "Russian Drone Attack Injures Man in Novovorontsovka, Kherson Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "10310cff0fbdb144838db2bac560efeb63923618fa77ee1e076e6c4035051dde"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体URL返回not accessible，未获得正文，无法确认与已入库俄乌通报相比的实质增量；域名未登记。",
+      "retry_at": "2026-12-21T20:58:48.605000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T19:57:47+00:00",
+      "first_seen_at": "2026-12-20T19:57:47+00:00"
+    },
+    {
+      "lead_id": "lead:942bb3013bc60d16f70fa116",
+      "title": "Shocking video of farmed Norwegian salmon prompts call for ban",
+      "urls": [
+        "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "894050ada41b9365b3fd37b155850be3775893c962f3f74a59c347012e02f63b"
+      ],
+      "observations": [
+        {
+          "input_id": "3c1047d91db8addf0db0992d4ff0355c3019d3c8e221a52d95a6f879e4b78b35",
+          "version": "894050ada41b9365b3fd37b155850be3775893c962f3f74a59c347012e02f63b",
+          "title": "Shocking video of farmed Norwegian salmon prompts call for ban",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "57c3acf9a42eb063f9e3eed64a8dc65450ea50f0d740944b05d67a08bd696236"
+        "3c1047d91db8addf0db0992d4ff0355c3019d3c8e221a52d95a6f879e4b78b35"
       ],
       "channels": [
         "discovery"
@@ -596,14 +596,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-16T22:33:35+00:00",
+      "first_seen_at": "2026-12-16T22:33:35+00:00"
     },
     {
-      "lead_id": "lead:6eb5fc60e4176adca07c9852",
-      "title": "India mine blast kills 36, prospects dim for about two dozen trapped miners",
+      "lead_id": "lead:947e5026af7f7216b88f60a0",
+      "title": "Las personas jurídicas (empresas) que durante el año 2024 hayan declarado ingresos netos de hasta 10 Unidades Impositivas Tributarias (UIT) deberán presentar la Declaración del Beneficiario Final, correspondiente al quinto y último tramo del cronograma establecido por la Sunat.",
       "urls": [
-        "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-dozens-trapped-6722036"
+        "https://elperuano.pe/noticia/311199-sunat-inicia-vencimientos-de-ultimo-tramo-para-presentar-declaracion-del-beneficiario-final"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -611,19 +611,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "846f378b0a972eba821f7a8d253ff5a50082ba2bd09503729b04e0f72969cde9"
+        "25d216640dbc42041e49342dd0187d95b728da3826d2e99448f0a5f8d18e47a0"
       ],
       "observations": [
         {
-          "input_id": "e728b6383e7538c09a4e69f1189677d01e402e9bcc4634120a116839dd20ea3a",
-          "version": "846f378b0a972eba821f7a8d253ff5a50082ba2bd09503729b04e0f72969cde9",
-          "title": "India mine blast kills 36, prospects dim for about two dozen trapped miners",
+          "input_id": "c0ba9c20a1d5000be8125ed31bad2b5968a72045262e5d5cb92091baff089f57",
+          "version": "25d216640dbc42041e49342dd0187d95b728da3826d2e99448f0a5f8d18e47a0",
+          "title": "Las personas jurídicas (empresas) que durante el año 2024 hayan declarado ingresos netos de hasta 10 Unidades Impositivas Tributarias (UIT) deberán presentar la Declaración del Beneficiario Final, correspondiente al quinto y último tramo del cronograma establecido por la Sunat.",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "e728b6383e7538c09a4e69f1189677d01e402e9bcc4634120a116839dd20ea3a"
+        "c0ba9c20a1d5000be8125ed31bad2b5968a72045262e5d5cb92091baff089f57"
       ],
       "channels": [
         "discovery"
@@ -635,14 +635,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T20:30:52+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-16T22:33:35+00:00",
+      "first_seen_at": "2026-12-16T22:33:35+00:00"
     },
     {
-      "lead_id": "lead:6f546db9d8ecfce0976af842",
-      "title": "EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth",
+      "lead_id": "lead:9586005eb86c188e47ceabee",
+      "title": "Cyclone Yani loses strength but Nothern Cook Islands remain on alert",
       "urls": [
-        "https://en.antaranews.com/news/450434/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth"
+        "https://www.rnz.co.nz/news/pacific/3243585/cyclone-yani-loses-strength-but-nothern-cook-islands-remain-on-alert"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -650,19 +650,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "97a622e72cb8abc2ebf4b6701dc05864d278a6041f75393ca6bb1dd4fffbe468"
+        "4a5328db61b088c858f9e967ade8b6018a85b2df965f222cc2aa0a0c99353667"
       ],
       "observations": [
         {
-          "input_id": "6df791cffef157dfcf13ec2ef7210d9e30e593f6241e06a00ad856d9ed25b87b",
-          "version": "97a622e72cb8abc2ebf4b6701dc05864d278a6041f75393ca6bb1dd4fffbe468",
-          "title": "EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth",
+          "input_id": "5bd1b1c3a1f1cd57f83a79eec5435caaad06cedc98cff8df6f154e48bcc52dc5",
+          "version": "4a5328db61b088c858f9e967ade8b6018a85b2df965f222cc2aa0a0c99353667",
+          "title": "Cyclone Yani loses strength but Nothern Cook Islands remain on alert",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "6df791cffef157dfcf13ec2ef7210d9e30e593f6241e06a00ad856d9ed25b87b"
+        "5bd1b1c3a1f1cd57f83a79eec5435caaad06cedc98cff8df6f154e48bcc52dc5"
       ],
       "channels": [
         "discovery"
@@ -674,14 +674,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-16T22:33:35+00:00",
+      "first_seen_at": "2026-12-16T22:33:35+00:00"
     },
     {
-      "lead_id": "lead:6fd341745f09743a113f7c2f",
-      "title": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection",
+      "lead_id": "lead:95cef98d421408718ee2d68e",
+      "title": "NZ chances of keeping first Paris Agreement promise slipping away - report",
       "urls": [
-        "https://www.france24.com/en/video/20261217-france-s-far-right-to-attend-auschwitz-survivor-tribute-despite-family-s-objection"
+        "https://www.rnz.co.nz/news/environment_climate/3243191/nz-chances-of-keeping-first-paris-agreement-promise-slipping-away-report"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -689,19 +689,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c8cac7169d335b3bbdb6b077f24b33864f8d7ae0f5d2fea2f7761440f613fd13"
+        "ff49192a53dd61cad77898a6184ed1307bfcfda67e9b843554dd97d3c69bdd7c"
       ],
       "observations": [
         {
-          "input_id": "dab6e9b7e1b759326ec3fd8e0accf9713547a8c4262f7fee4a52b7a63ed2b734",
-          "version": "c8cac7169d335b3bbdb6b077f24b33864f8d7ae0f5d2fea2f7761440f613fd13",
-          "title": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection",
+          "input_id": "4d8230169c6ca31bf688477c566f9fed9c4ff86b099a6d6f58563872a0bf3fe2",
+          "version": "ff49192a53dd61cad77898a6184ed1307bfcfda67e9b843554dd97d3c69bdd7c",
+          "title": "NZ chances of keeping first Paris Agreement promise slipping away - report",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "dab6e9b7e1b759326ec3fd8e0accf9713547a8c4262f7fee4a52b7a63ed2b734"
+        "4d8230169c6ca31bf688477c566f9fed9c4ff86b099a6d6f58563872a0bf3fe2"
       ],
       "channels": [
         "discovery"
@@ -713,14 +713,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-16T22:33:35+00:00",
+      "first_seen_at": "2026-12-16T22:33:35+00:00"
     },
     {
-      "lead_id": "lead:71338534462b3caf6f8e502e",
-      "title": "Vice President Amran meets China's NPC Chairman Zhao Leji",
+      "lead_id": "lead:966e15dc1d5ab71395449c93",
+      "title": "Why 2027 may be the year you move house",
       "urls": [
-        "https://en.antaranews.com/news/450407/vice-president-amran-meets-chinas-npc-chairman-zhao-leji"
+        "https://www.rnz.co.nz/news/personal-finance/3243193/why-2027-may-be-the-year-you-move-house"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -728,19 +728,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9a1d91448d2c10f3c954a1b55f51a7d3de5a0e189dc2119e30650f3bcbbe4325"
+        "254ace3d1cd92cf4f17559c40223fa8332670b91fbe09668d3877f4a8a5cfac8"
       ],
       "observations": [
         {
-          "input_id": "b3f6d4d3e91a8a923fc0fbcb990a422651f3528040b679345e6c9252020fa2f5",
-          "version": "9a1d91448d2c10f3c954a1b55f51a7d3de5a0e189dc2119e30650f3bcbbe4325",
-          "title": "Vice President Amran meets China's NPC Chairman Zhao Leji",
+          "input_id": "d318d68b309c10c4d5650fe7802346755f12ff9068aa7df867df164ae7e2fdc0",
+          "version": "254ace3d1cd92cf4f17559c40223fa8332670b91fbe09668d3877f4a8a5cfac8",
+          "title": "Why 2027 may be the year you move house",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b3f6d4d3e91a8a923fc0fbcb990a422651f3528040b679345e6c9252020fa2f5"
+        "d318d68b309c10c4d5650fe7802346755f12ff9068aa7df867df164ae7e2fdc0"
       ],
       "channels": [
         "discovery"
@@ -752,14 +752,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-16T22:33:35+00:00",
+      "first_seen_at": "2026-12-16T22:33:35+00:00"
     },
     {
-      "lead_id": "lead:714d56b724bb1d20ba51d034",
-      "title": "Keeping dialogue alive in a more dangerous Europe: UK statement to the OSCE",
+      "lead_id": "lead:975853dcfd1807f257a61bea",
+      "title": "Press remarks by President António Costa ahead of the EU-India Leaders’ meeting",
       "urls": [
-        "https://www.gov.uk/government/speeches/keeping-dialogue-alive-in-a-more-dangerous-europe-uk-statement-to-the-osce"
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -767,19 +767,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bab2a9be4dd71891d59119c30f1fc0c37ed2fe01805b56c1ea26a09909734b83"
+        "a17f5910d4a217fb24a508566bc627f772aa741bda8cd05096f41b91e0d6bc5e"
       ],
       "observations": [
         {
-          "input_id": "1568a13640886e5b51390b290a4d7edb28dc5b35b1c6e949e18e27a695bf1a2d",
-          "version": "bab2a9be4dd71891d59119c30f1fc0c37ed2fe01805b56c1ea26a09909734b83",
-          "title": "Keeping dialogue alive in a more dangerous Europe: UK statement to the OSCE",
+          "input_id": "91c55453625df6582003cd11c76609f13d85567bd1b0f8d91aed15f40960c7f6",
+          "version": "a17f5910d4a217fb24a508566bc627f772aa741bda8cd05096f41b91e0d6bc5e",
+          "title": "Press remarks by President António Costa ahead of the EU-India Leaders’ meeting",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1568a13640886e5b51390b290a4d7edb28dc5b35b1c6e949e18e27a695bf1a2d"
+        "91c55453625df6582003cd11c76609f13d85567bd1b0f8d91aed15f40960c7f6"
       ],
       "channels": [
         "discovery"
@@ -791,12 +791,13 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-16T22:33:35+00:00",
+      "first_seen_at": "2026-12-16T22:33:35+00:00"
     }
   ],
-  "remaining_actionable": 19342,
+  "remaining_actionable": 19363,
   "priority_item_ids": [
+    "lead:5cb7362c5e822ec50f1e8915",
     "lead:602a895daef14b99a4221bc8",
     "lead:58b596f75347e7ed625d2c3f",
     "lead:6ddfd8120ac57a6e5d40a556",
@@ -806,21 +807,20 @@
     "lead:96c8102af7e9ddae019f3713",
     "lead:ee7ee1f76002522d7f39f602",
     "lead:3c3f4c7c73c0d08b46440272",
-    "lead:62d61dda2166e16ccc04800b",
-    "lead:78213cbf0e572739ded949a6",
-    "lead:05d3474be9a7e7e4e5cdf7bc",
-    "lead:2a0a06331df999ac99c1c2ba",
-    "lead:510c1fdf992fd6010ea967bf"
+    "lead:0c4f51f586cc13085222ac4b",
+    "lead:56b2ce1afef68477b5c1b34f",
+    "lead:cfde62c99270b90e838e13da",
+    "lead:ea9dc2ac54ac4a473d423b37"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:6ea294247a0b185961fe9bd2",
-    "lead:6eb5fc60e4176adca07c9852",
-    "lead:6f546db9d8ecfce0976af842",
-    "lead:6fd341745f09743a113f7c2f",
-    "lead:71338534462b3caf6f8e502e",
-    "lead:714d56b724bb1d20ba51d034"
+    "lead:942bb3013bc60d16f70fa116",
+    "lead:947e5026af7f7216b88f60a0",
+    "lead:9586005eb86c188e47ceabee",
+    "lead:95cef98d421408718ee2d68e",
+    "lead:966e15dc1d5ab71395449c93",
+    "lead:975853dcfd1807f257a61bea"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124852
+  "rotation_cycle": 124853
 }

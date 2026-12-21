@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:58:31+00:00",
+  "generated_at": "2026-12-21T16:59:49+00:00",
   "counts": {
-    "open": 288,
+    "open": 290,
     "due": 269,
     "closed": 249
   },
@@ -6785,6 +6785,50 @@
       ],
       "audit_file": "data/editorial-runs/20261222-0055-midnight-a-005553.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:4528a620b8433d256877cb88",
+      "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+      "reason": "France24具体链接本轮返回URL not accessible；CNA转路透已核读且现有皇家委员会报告已入库，但无法确认France24是否含不同新增材料。",
+      "last_reviewed_at": "2026-12-22T00:57:20+08:00",
+      "retry_at": "2026-12-23T00:57:20+08:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack"
+        }
+      ],
+      "lead_versions": [
+        "591a051420d0c4ecb2bf5f218d84e7eb31630bbf4f2800127135a35c11ed296e"
+      ],
+      "candidate_ids": [
+        "lead:4528a620b8433d256877cb88",
+        "15b8b2ec7be37ca4a1205583cf1dd8f45653edb12556e75105e5b6a9c8cd2148"
+      ],
+      "audit_file": "data/editorial-runs/20261222-0057-midnight-b-005720.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:6e677ab9f334508bdedae79a",
+      "title": "Bondi attack may not have been preventable, Australia inquiry says",
+      "reason": "DW具体链接本轮返回URL not accessible；替代CNA报道与已有结论一致，不能认定DW正文完全重复。",
+      "last_reviewed_at": "2026-12-22T00:57:20+08:00",
+      "retry_at": "2026-12-23T00:57:20+08:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "lead_versions": [
+        "83f6de05c3b2e3a481d49ae745c6e1c456e89e8747d84efdc41e65817951e15f"
+      ],
+      "candidate_ids": [
+        "lead:6e677ab9f334508bdedae79a",
+        "908f890a667986c7fa181150520b7f3988fd311aa484dd146458340be4b3f9e3"
+      ],
+      "audit_file": "data/editorial-runs/20261222-0057-midnight-b-005720.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "closed_items": [
@@ -8440,18 +8484,30 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "new_publications": 2,
+        "recent_new_events": 1,
+        "older_backfills": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "欧洲": {
+        "new_publications": 2,
+        "recent_new_events": 1,
+        "older_backfills": 1,
+        "earlier_event_dates": 2,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 4,
+        "target_gap": 9
+      },
+      "美洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
@@ -8462,18 +8518,6 @@
         "target_goal": 10,
         "minimum_gap": 4,
         "target_gap": 9
-      },
-      "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
       },
       "非洲": {
         "new_publications": 1,
@@ -8488,16 +8532,16 @@
         "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "new_publications": 2,
+        "recent_new_events": 1,
+        "older_backfills": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,

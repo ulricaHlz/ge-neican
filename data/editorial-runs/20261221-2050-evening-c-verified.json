@@ -1,0 +1,152 @@
+{
+  "run_id": "20261221-2050-evening-c-verified",
+  "input_file": "20261221-2050-evening-c-verified.json",
+  "input_hash": "a439ab00dff7e232f8fd62c3a7ee528ad6879a2900be6a5ccca93b0603f4828f",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-21T12:58:13.687Z",
+  "processed_at": "2026-12-21T12:58:40+00:00",
+  "coverage_notes": "首批验收后读取队列增量，继续核读旧到期暂缓与重要新进展；新查巴里克公司公告和路透正文，更新原矿区事件；ABC慈善与供货报道合并原事件；刚果财政政策及澳洲消费者信心为12月14、15日较早补录，不计今日近期新增。胡塞声明已在第二批入库，同URL候选作重复结清。其余未开始核读候选保留队列。source_resolution_ids为空。",
+  "decisions": [
+    {
+      "lead_id": "lead:1aa71dcfcb069eca752925c7",
+      "title": "Mueren cerca de diez civiles en RDC en un nuevo ataque achacado a un grupo vinculado a Estado Islámico",
+      "reason": "已打开Europa Press正文，能辨认当地消息来源，但该域名未登记，且同区其他事件报道易混淆；暂未找到登记媒体或政府原文核实该具体村庄事件。",
+      "sources": [
+        {
+          "url": "https://www.europapress.es/internacional/noticia-mueren-cerca-diez-civiles-rdc-nuevo-ataque-achacado-grupo-vinculado-estado-islamico-20261207142101.html"
+        }
+      ],
+      "candidate_ids": [
+        "lead:1aa71dcfcb069eca752925c7",
+        "7e6e65d17aac012e29ff9734ac4392c4d2e75805300b693e9f4e154a5bd3add2"
+      ],
+      "lead_versions": [
+        "9028d052076f0756c206effaf82321060a565f745a14905d933c837a4af05c78"
+      ],
+      "retry_at": "2026-12-21T20:58:14.290Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:1e865145c8c7e61963b6616e",
+      "title": "Carney tells Trump about all the trade deals he's signed with other partners",
+      "reason": "CBC具体URL无法打开；暂缺可核读正文与明确时间及协议细节，不据标题判定实际新增。",
+      "sources": [
+        {
+          "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss"
+        }
+      ],
+      "candidate_ids": [
+        "lead:1e865145c8c7e61963b6616e",
+        "8a30842779f1d1e0b518dfac13637faf1adccf2c8143c8a91b07e2d51a836790"
+      ],
+      "lead_versions": [
+        "91635d217c6b9166c091a6fc36433f3a4d0e28103d0e75cdd16840f8cdd17337"
+      ],
+      "retry_at": "2026-12-21T20:58:14.290Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:f91c730c8ca96d9a194aac0b",
+      "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
+      "reason": "已核读AA全文，第二批已将对吉达事件的胡塞方声明合入同一事件；本次候选与该具体URL相同，不重复发布。",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
+        }
+      ],
+      "candidate_ids": [
+        "lead:f91c730c8ca96d9a194aac0b",
+        "47a5346c129d9090dce6b10550eedc2d2d905e277ce77272cb9c3cffa863ba55"
+      ],
+      "lead_versions": [
+        "913698bcd3c0f85502066c93f0f1892ac2aff4522bd4becd080dec83c6c79c43"
+      ],
+      "related_event_id": "20261220-saudi-jeddah-gas-facility-statement",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:5a5f313064e986f1f0ab7097",
+      "title": "Pakistan says more than three dozen 'terrorists' killed after Barrick mine attack",
+      "reason": "已核读路透12月8日原文，与已发布尼姆鲁兹跨境行动中巴方声明、阿方不同说法为同一事件；现有报道已覆盖核心事实，排除重复。",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:5a5f313064e986f1f0ab7097",
+        "e2dd52771bade0df8fddb642c2fdc33f383caeda7a7f5394ba96ee7f17c5b739"
+      ],
+      "lead_versions": [
+        "4b8bd37d360624ab25d90c42d767cc966c53765c3d8868988f0b16387e2541de"
+      ],
+      "related_event_id": "20261208-nimroz-airstrike-statements",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:0f830dfd5dea497c285425b2",
+      "title": "Italy urges Israel to combat occupier violence in West Bank, accelerate Gaza peace plan",
+      "reason": "已核读AA正文，为12月14日意以外长通话与既有和平计划的政策呼吁，无新协议或实施措施；在当前有界批次按较早且实质进展有限排除。",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/italy-urges-israel-to-combat-occupier-violence-in-west-bank-accelerate-gaza-peace-plan/4158013"
+        }
+      ],
+      "candidate_ids": [
+        "lead:0f830dfd5dea497c285425b2",
+        "1dd399c1a25747839391f2239aa3767a652372842bb6ff7019c5a36955db0c4f"
+      ],
+      "lead_versions": [
+        "9745a57c7682697f7a93b212777692a6b6170b909b825557e81fba59c593c551"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:147f2a31a313d381e67bbf6e",
+      "title": "Oman, EU discuss bilateral ties, regional security in Brussels",
+      "reason": "已核读AA正文，为12月14日欧盟海合会会议期间的外交沟通，未报告新协议或落实措施，较早且价值有限，排除。",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/oman-eu-discuss-bilateral-ties-regional-security-in-brussels/4157869"
+        }
+      ],
+      "candidate_ids": [
+        "lead:147f2a31a313d381e67bbf6e",
+        "25812d82edab118517576c7888207209a053b3767c18ecde3cd0fe1b7f3241be"
+      ],
+      "lead_versions": [
+        "bd56a37ba48cf14e826ed176bf0554b410d4c1c2bbdae70a08145a6746a8eba8"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261205-reko-diq",
+      "title": "路透社：雷科迪克矿区袭击后巴里克发出不可抗力通知，项目持续停工",
+      "decision": "approved",
+      "reason": "涉及政策、产业或公共影响的可核验新增信息",
+      "approval_file": "editorial-86a779f388a52aeae63517be.json"
+    },
+    {
+      "lead_id": "20261208-woolworths-second-cyber-incident",
+      "title": "澳大利亚广播公司：Woolworths网络事件持续扰乱食品供应与配送",
+      "decision": "approved",
+      "reason": "涉及政策、产业或公共影响的可核验新增信息",
+      "approval_file": "editorial-c31d4bdace1381e66ba898e7.json"
+    },
+    {
+      "lead_id": "20261214-drc-fiscal-monetary-coordination",
+      "title": "刚果通讯社：刚果（金）总统要求协调财政与货币政策",
+      "decision": "approved",
+      "reason": "涉及政策、产业或公共影响的可核验新增信息",
+      "approval_file": "editorial-954167d7f5893cd8e3297311.json"
+    },
+    {
+      "lead_id": "20261215-australia-consumer-confidence-westpac",
+      "title": "新华财经：澳大利亚12月消费者信心指数回升但仍低于中性水平",
+      "decision": "approved",
+      "reason": "涉及政策、产业或公共影响的可核验新增信息",
+      "approval_file": "editorial-e13d43b727b8b760c4f0fa31.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

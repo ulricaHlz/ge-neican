@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:32:18+00:00",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:57:09+00:00",
+  "date": "2026-12-22",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 73,
+      "held": 65,
       "pending": 18554,
-      "processed": 667,
+      "processed": 668,
       "recheck_due": 156,
-      "retry_due": 211,
+      "retry_due": 218,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-21T15:32:18+00:00",
+    "generated_at": "2026-12-21T16:57:09+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 289,
-      "due": 267,
-      "closed": 246
+      "open": 290,
+      "due": 269,
+      "closed": 247
     },
     "due_items": [
       {
@@ -295,93 +295,92 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 255
+    "remaining_due": 257
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-2050-evening-c-verified.json",
-    "reviewed_at": "2026-12-21T12:58:13.687Z",
-    "stored_event_ids": [
-      "20261205-reko-diq",
-      "20261208-woolworths-second-cyber-incident",
-      "20261214-drc-fiscal-monetary-coordination",
-      "20261215-australia-consumer-confidence-westpac"
-    ],
+    "audit_file": "data/editorial-runs/20261222-0055-midnight-a-005553.json",
+    "reviewed_at": "2026-12-22T00:55:53+08:00",
+    "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:1aa71dcfcb069eca752925c7",
-        "reason": "已打开Europa Press正文，能辨认当地消息来源，但该域名未登记，且同区其他事件报道易混淆；暂未找到登记媒体或政府原文核实该具体村庄事件。"
+        "lead_id": "lead:3e1dca5a6da344fc50a9719a",
+        "reason": "本轮实际打开LB.ua原链接，工具返回URL not accessible，无法确认是否有独立于既有周度通报的新增内容。"
       },
       {
-        "lead_id": "lead:1e865145c8c7e61963b6616e",
-        "reason": "CBC具体URL无法打开；暂缺可核读正文与明确时间及协议细节，不据标题判定实际新增。"
+        "lead_id": "20261221-ukraine-eastern-territorial-claim",
+        "reason": "Publication gate: editorial-d6d9f702fdfa1199c0be64da.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts; attributed report requires an actually-read registered newsroom, research report or official document"
+      },
+      {
+        "lead_id": "20261221-drc-december-treasury-deficit-plan",
+        "reason": "Publication gate: editorial-39eb08556fb523ecf906130f.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts; attributed report requires an actually-read registered newsroom, research report or official document"
       }
     ],
-    "rejected_count": 4
+    "rejected_count": 5
   },
   "daily_coverage": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 18,
-        "recent_new_events": 16,
-        "older_backfills": 2,
-        "earlier_event_dates": 15,
-        "updated_events": 4,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "欧洲": {
-        "new_publications": 10,
-        "recent_new_events": 7,
-        "older_backfills": 3,
-        "earlier_event_dates": 10,
-        "updated_events": 3,
-        "history_enriched_events": 1,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "美洲": {
-        "new_publications": 8,
-        "recent_new_events": 8,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 8,
-        "updated_events": 1,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 2
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "非洲": {
-        "new_publications": 9,
-        "recent_new_events": 8,
-        "older_backfills": 1,
-        "earlier_event_dates": 8,
-        "updated_events": 1,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 2
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 11,
-        "recent_new_events": 7,
-        "older_backfills": 4,
-        "earlier_event_dates": 11,
-        "updated_events": 3,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 3
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,
@@ -392,46 +391,22 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261220-crimea-bridge-traffic-suspension",
-        "20261220-russia-moscow-missile-interception-statement",
-        "20261220-sloviansk-holiday-evacuation-appeal",
-        "20261220-ukraine-germany-air-defense-delivery-claim",
-        "20261220-ukraine-weekly-attack-assessment"
-      ],
-      "distinct_events": 5,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [
-        "20261218-lebanon-nna-ceasefire-attack-report",
-        "20261219-gaza-maghazi-medical-report",
-        "20261220-gaza-medical-sources-strike-report",
-        "20261220-gaza-winter-shelter-health-warning",
-        "20261220-iran-hormuz-tanker-fire-claim",
-        "20261220-iraq-sht2-tanker-incident",
-        "20261221-gaza-governance-disarmament-talks"
-      ],
-      "distinct_events": 7,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [
-        "20261219-gaza-maghazi-medical-report",
-        "20261220-gaza-medical-sources-strike-report",
-        "20261220-gaza-winter-shelter-health-warning",
-        "20261220-saudi-jazan-civil-defense-alerts",
-        "20261220-saudi-jeddah-gas-facility-statement",
-        "20261220-yemen-army-operation-statement",
-        "20261220-yemen-hodeida-airstrike-health-statement",
-        "20261221-gaza-governance-disarmament-talks",
-        "20261221-saudi-jazan-industrial-port-coalition-statement"
-      ],
-      "distinct_events": 9,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     }
   },
   "audio": {

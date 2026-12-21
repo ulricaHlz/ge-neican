@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T03:37:05+00:00",
+  "generated_at": "2026-12-21T04:50:29+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 65,
+      "held": 64,
       "pending": 18003,
-      "processed": 623,
-      "recheck_due": 150,
-      "retry_due": 209,
-      "update_candidate": 38
+      "processed": 629,
+      "recheck_due": 149,
+      "retry_due": 208,
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-21T03:37:05+00:00",
+    "generated_at": "2026-12-21T04:50:29+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 279,
-      "due": 261,
-      "closed": 233
+      "open": 277,
+      "due": 257,
+      "closed": 235
     },
     "due_items": [
       {
@@ -290,27 +290,40 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 249
+    "remaining_due": 245
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-0850-supplement-d-005557764.json",
-    "reviewed_at": "2026-12-21T00:55:57.764Z",
+    "audit_file": "data/editorial-runs/20261221-1250-priority-a-044955141.json",
+    "reviewed_at": "2026-12-21T04:49:55.141Z",
     "stored_event_ids": [
-      "20261220-fiji-election-dissolution-advice"
+      "20261219-gaza-maghazi-medical-report"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 2
+    "held": [
+      {
+        "lead_id": "lead:58b7d1bbe34726d061ca73c1",
+        "reason": "本轮LB.ua正文可读，系Proliska人道组织负责人说法；该媒体不在登记名单，未取得登记媒体或官方原文，暂不发布。"
+      },
+      {
+        "lead_id": "lead:695e990e0584f7ff5a054671",
+        "reason": "DW具体URL本轮仍返回not accessible，未读到正文，不能判断是否有新政策。"
+      },
+      {
+        "lead_id": "lead:e362b4c33e5126dec84be205",
+        "reason": "LB.ua具体URL本轮仍返回not accessible，未获得19日评估正文。"
+      }
+    ],
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-21",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 13,
-        "recent_new_events": 11,
+        "new_publications": 14,
+        "recent_new_events": 12,
         "older_backfills": 2,
-        "earlier_event_dates": 12,
+        "earlier_event_dates": 13,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -389,24 +402,26 @@
     "美以伊战区": {
       "event_ids": [
         "20261218-lebanon-nna-ceasefire-attack-report",
+        "20261219-gaza-maghazi-medical-report",
         "20261220-gaza-medical-sources-strike-report",
         "20261220-gaza-winter-shelter-health-warning",
         "20261220-iran-hormuz-tanker-fire-claim",
         "20261220-iraq-sht2-tanker-incident"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261219-gaza-maghazi-medical-report",
         "20261220-gaza-medical-sources-strike-report",
         "20261220-gaza-winter-shelter-health-warning",
         "20261220-saudi-jazan-civil-defense-alerts",
         "20261220-yemen-hodeida-airstrike-health-statement",
         "20261221-saudi-jazan-industrial-port-coalition-statement"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

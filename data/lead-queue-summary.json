@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T12:51:34+00:00",
+  "generated_at": "2026-12-21T12:55:42+00:00",
   "counts": {
-    "held": 77,
-    "pending": 18568,
-    "processed": 658,
-    "recheck_due": 149,
-    "retry_due": 207,
-    "update_candidate": 37
+    "held": 73,
+    "pending": 18559,
+    "processed": 664,
+    "recheck_due": 152,
+    "retry_due": 212,
+    "update_candidate": 36
   },
   "items": [
     {
-      "lead_id": "lead:b69a067622a60909c4e9fbf9",
-      "title": "Ukraine stages new attack on Crimea bridge",
+      "lead_id": "lead:f91c730c8ca96d9a194aac0b",
+      "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
       "urls": [
-        "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146"
+        "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,38 +22,79 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340"
+        "913698bcd3c0f85502066c93f0f1892ac2aff4522bd4becd080dec83c6c79c43"
       ],
       "observations": [
         {
-          "input_id": "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f",
-          "version": "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340",
-          "title": "Ukraine stages new attack on Crimea bridge",
+          "input_id": "47a5346c129d9090dce6b10550eedc2d2d905e277ce77272cb9c3cffa863ba55",
+          "version": "913698bcd3c0f85502066c93f0f1892ac2aff4522bd4becd080dec83c6c79c43",
+          "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f"
+        "47a5346c129d9090dce6b10550eedc2d2d905e277ce77272cb9c3cffa863ba55"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
+      "status": "update_candidate",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [
+        "20261220-saudi-jeddah-gas-facility-statement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-20T23:25:16+00:00",
+      "first_seen_at": "2026-12-20T23:25:16+00:00"
+    },
+    {
+      "lead_id": "lead:089c257f28ae56837a3fa9c4",
+      "title": "Jordan executes 9 over terrorism offenses, including deadly church attack",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/jordan-executes-9-over-terrorism-offenses-including-deadly-church-attack/4164915"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b85fdf8afdee19339323f5a3fa40bdef440d176bc35e7a6c7f45b5ddac4315ee"
+      ],
+      "observations": [
+        {
+          "input_id": "816d5a70350f892695de99c8757044ab43ff6bb6d97474a489caecdd2dc255a4",
+          "version": "b85fdf8afdee19339323f5a3fa40bdef440d176bc35e7a6c7f45b5ddac4315ee",
+          "title": "Jordan executes 9 over terrorism offenses, including deadly church attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "816d5a70350f892695de99c8757044ab43ff6bb6d97474a489caecdd2dc255a4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Anadolu具体链接不可访问，九人标题与已收录路透口径不同，需核对完整新报道。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
+      "latest_observed_at": "2026-12-20T11:33:08+00:00",
+      "first_seen_at": "2026-12-20T11:33:08+00:00"
     },
     {
-      "lead_id": "lead:d0b4764901157e2f90ecaf59",
-      "title": "Fiji launches 10- year plans to protect turtles, sharks and rays",
+      "lead_id": "lead:9790e9d29ac5e753aa92d93d",
+      "title": "Nepalese foreign minister visits UN peacekeepers wounded in Israeli attack in southern Syria",
       "urls": [
-        "https://pina.com.fj/2026/12/21/fiji-launches-10-year-plans-to-protect-turtles-sharks-and-rays/"
+        "https://www.aa.com.tr/en/asia-pacific/nepalese-foreign-minister-visits-un-peacekeepers-wounded-in-israeli-attack-in-southern-syria/4165062"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,40 +102,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "612f7adc47346a4d4bc377055268653ee63124d73cfeef48495bc98b7d02c633"
+        "db73e1174991c10e72b1b9f490f387a583f60fe202aee418c22772f3e27f2208"
       ],
       "observations": [
         {
-          "input_id": "cb0ec0fa45e14077ddb76c9f2564a7f0f726a4795f80b6e59fb501691f90321e",
-          "version": "612f7adc47346a4d4bc377055268653ee63124d73cfeef48495bc98b7d02c633",
-          "title": "Fiji launches 10- year plans to protect turtles, sharks and rays",
+          "input_id": "452f13c0625358fbc248de254bcf60693a434917b28f70cb6840790dc6189519",
+          "version": "db73e1174991c10e72b1b9f490f387a583f60fe202aee418c22772f3e27f2208",
+          "title": "Nepalese foreign minister visits UN peacekeepers wounded in Israeli attack in southern Syria",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "cb0ec0fa45e14077ddb76c9f2564a7f0f726a4795f80b6e59fb501691f90321e"
+        "452f13c0625358fbc248de254bcf60693a434917b28f70cb6840790dc6189519"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [
-        "20261218-fiji-marine-conservation-plans"
+        "20261216-undof-nepal-peacekeepers-strike"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T23:25:33+00:00",
-      "first_seen_at": "2026-12-20T23:25:33+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T11:33:08+00:00",
+      "first_seen_at": "2026-12-20T11:33:08+00:00"
     },
     {
-      "lead_id": "lead:d7abbd95eb698785f1a28979",
-      "title": "Japan, Palau vow to strengthen ties ahead of PALM11",
+      "lead_id": "lead:f0016c93b9281339b34560bf",
+      "title": "Deadly Israeli attack on UN peacekeepers in Syria sets ‘dangerous precedent’: Foreign minister",
       "urls": [
-        "https://pina.com.fj/2026/12/21/japan-palau-vow-to-strengthen-ties-ahead-of-palm11/"
+        "https://aa.com.tr/en/middle-east/deadly-israeli-attack-on-un-peacekeepers-in-syria-sets-dangerous-precedent-foreign-minister/4164593"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -102,40 +143,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c464a69c99dc1db85a7fbeda363bb9cffeefe744ce0a4e437d5e766cf90eb054"
+        "54707d67381dd9cab53da3c7a30963f86bdf193fc8bd516d12bd1a3fbf74dbd9"
       ],
       "observations": [
         {
-          "input_id": "5df7480d8da124b4a586b916ae6e4b21be41dc0087cccf8353aacf1c2047e90a",
-          "version": "c464a69c99dc1db85a7fbeda363bb9cffeefe744ce0a4e437d5e766cf90eb054",
-          "title": "Japan, Palau vow to strengthen ties ahead of PALM11",
+          "input_id": "71a4d021ff52c6a83cce54fbc9db8e5536c82ec8dfdbcf7b81a92f2274a0efbe",
+          "version": "54707d67381dd9cab53da3c7a30963f86bdf193fc8bd516d12bd1a3fbf74dbd9",
+          "title": "Deadly Israeli attack on UN peacekeepers in Syria sets ‘dangerous precedent’: Foreign minister",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "5df7480d8da124b4a586b916ae6e4b21be41dc0087cccf8353aacf1c2047e90a"
+        "71a4d021ff52c6a83cce54fbc9db8e5536c82ec8dfdbcf7b81a92f2274a0efbe"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261220-palau-japan-palm11-cooperation"
-      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T23:25:33+00:00",
-      "first_seen_at": "2026-12-20T23:25:33+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T11:33:08+00:00",
+      "first_seen_at": "2026-12-20T11:33:08+00:00"
     },
     {
-      "lead_id": "lead:f7b0cdcef5c3904a8cc57723",
-      "title": "News Fiji launches plans to protect marine species Fiji has launched two national plans to protect sea turtles, sharks and rays amid growing threats to marine life. December 21, 2026 10:03 am",
+      "lead_id": "lead:3e1dca5a6da344fc50a9719a",
+      "title": "Russia Fired Around 2,200 Attack Drones and Over 1,000 Aerial Bombs at Ukraine in a Week",
       "urls": [
-        "https://www.fbcnews.com.fj/news/fiji-launches-plans-to-protect-marine-species/"
+        "https://en.lb.ua/news/2026/12/20/55436_russia_fired_around_2200_attack.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -143,34 +182,73 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5a3dc4e5657a5b51b34cedae729014c4be23041ba16eda28451979f0426f728b"
+        "3919933a1e5891fcd5b1b5bb941f9ce22a098097265d000bdad5b8009e9a7a59"
       ],
       "observations": [
         {
-          "input_id": "0bb25634d9f122f60abda2a2e47819898b537b875bbf6cf4459498567aaad789",
-          "version": "5a3dc4e5657a5b51b34cedae729014c4be23041ba16eda28451979f0426f728b",
-          "title": "News Fiji launches plans to protect marine species Fiji has launched two national plans to protect sea turtles, sharks and rays amid growing threats to marine life. December 21, 2026 10:03 am",
+          "input_id": "b6aece07a025d6d31e6abc71b9dc15d6dd761e909d39cbbfb51af307d09bb990",
+          "version": "3919933a1e5891fcd5b1b5bb941f9ce22a098097265d000bdad5b8009e9a7a59",
+          "title": "Russia Fired Around 2,200 Attack Drones and Over 1,000 Aerial Bombs at Ukraine in a Week",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "0bb25634d9f122f60abda2a2e47819898b537b875bbf6cf4459498567aaad789"
+        "b6aece07a025d6d31e6abc71b9dc15d6dd761e909d39cbbfb51af307d09bb990"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "LB.ua具体链接不可访问，已读同日Anadolu周度评估并交接；不能确认该候选是否含额外内容。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T11:33:05+00:00",
+      "first_seen_at": "2026-12-20T11:33:05+00:00"
+    },
+    {
+      "lead_id": "lead:496195bf8b394f4b76cca81d",
+      "title": "Cyber attack hits 'security focussed government agency'",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "54fc2f1967451c0f1c75335dad504af6020391dd2dfad1dea56e60624ed9b5a2"
+      ],
+      "observations": [
+        {
+          "input_id": "4f77b95ba9e49c2eb4a53a0df0598c9742fcf00b53921c75be01cf89230b6d8a",
+          "version": "54fc2f1967451c0f1c75335dad504af6020391dd2dfad1dea56e60624ed9b5a2",
+          "title": "Cyber attack hits 'security focussed government agency'",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4f77b95ba9e49c2eb4a53a0df0598c9742fcf00b53921c75be01cf89230b6d8a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [
-        "20261218-fiji-marine-conservation-plans"
+        "20261220-australia-home-affairs-cyber-incident"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T23:25:33+00:00",
-      "first_seen_at": "2026-12-20T23:25:33+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T11:33:05+00:00",
+      "first_seen_at": "2026-12-20T11:33:05+00:00"
     },
     {
       "lead_id": "lead:b365dd6f751e04efb0b22339",
@@ -212,86 +290,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-20T11:33:05+00:00",
       "first_seen_at": "2026-12-19T19:46:40+00:00"
-    },
-    {
-      "lead_id": "lead:3efa968f5f0dfd93400c3e05",
-      "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/19/55292_reuters_drones_attack_three.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29"
-      ],
-      "observations": [
-        {
-          "input_id": "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f",
-          "version": "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29",
-          "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-21T09:01:04.872000+00:00",
-      "related_event_ids": [
-        "20261218-romania-black-sea-commercial-ships-attacks"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T11:30:49+00:00",
-      "first_seen_at": "2026-12-19T11:30:49+00:00"
-    },
-    {
-      "lead_id": "lead:f3de6fd3936d8628d76a69af",
-      "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/19/55304_sybiga_condemns_russian_attack.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5"
-      ],
-      "observations": [
-        {
-          "input_id": "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643",
-          "version": "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5",
-          "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开LB.ua具体URL失败；已知原黑海商船事件有公开记录，但未读到乌外长具体声明，不把标题当增量。",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T11:30:49+00:00",
-      "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
     {
       "lead_id": "lead:a96b1779e0ae304cac195314",
@@ -573,10 +571,10 @@
       "first_seen_at": "2026-12-18T02:38:53+00:00"
     },
     {
-      "lead_id": "lead:0e8eb969d77dfa3c9c76a53d",
-      "title": "Galliani elected president of crisis-hit Italian Football Federation",
+      "lead_id": "lead:1b7cbb23c67cdb194de81f84",
+      "title": "前11个月，我国汽车出口1030.3万辆，年度出口量第一次站上千万辆台阶；与此同时，单车均价从2020年的1.45万美元，上升到2026年前10个月的1.74万美元。量上去的同时，价也上去了，中国汽车产业是如何做到的？ 扎实的技术是我国汽车出海的底气。",
       "urls": [
-        "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss"
+        "https://finance.people.com.cn/n1/2026/1215/c1004-40851815.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -584,19 +582,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4c7ce9398593aba148198f3b762e9f49f24258b96bca528e4dc3324d6c721712"
+        "345034a0a10b76b59ecd42b14b3a2545308c58f51232aa0ae2916cee47b74156"
       ],
       "observations": [
         {
-          "input_id": "c9887fe13b9ef81de741b79a26e4c6841d70ec49bdf64d61c318bffbf613b211",
-          "version": "4c7ce9398593aba148198f3b762e9f49f24258b96bca528e4dc3324d6c721712",
-          "title": "Galliani elected president of crisis-hit Italian Football Federation",
+          "input_id": "466716720cd2fdecc3f1f47b3af2b3a37145d3565b6040a96493e82c4d13d196",
+          "version": "345034a0a10b76b59ecd42b14b3a2545308c58f51232aa0ae2916cee47b74156",
+          "title": "前11个月，我国汽车出口1030.3万辆，年度出口量第一次站上千万辆台阶；与此同时，单车均价从2020年的1.45万美元，上升到2026年前10个月的1.74万美元。量上去的同时，价也上去了，中国汽车产业是如何做到的？ 扎实的技术是我国汽车出海的底气。",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "c9887fe13b9ef81de741b79a26e4c6841d70ec49bdf64d61c318bffbf613b211"
+        "466716720cd2fdecc3f1f47b3af2b3a37145d3565b6040a96493e82c4d13d196"
       ],
       "channels": [
         "discovery"
@@ -608,14 +606,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:0f830dfd5dea497c285425b2",
-      "title": "Italy urges Israel to combat occupier violence in West Bank, accelerate Gaza peace plan",
+      "lead_id": "lead:1c4534a057e848822113bcf9",
+      "title": "RDC : le gouvernement et la Banque centrale instruits à harmoniser leurs politiques budgétaires...",
       "urls": [
-        "https://aa.com.tr/en/middle-east/italy-urges-israel-to-combat-occupier-violence-in-west-bank-accelerate-gaza-peace-plan/4158013"
+        "https://acp.cd/economie/rdc-le-gouvernement-et-la-banque-centrale-instruits-a-harmoniser-leurs-politiques-budgetaires-president-de-la-republique/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -623,19 +621,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9745a57c7682697f7a93b212777692a6b6170b909b825557e81fba59c593c551"
+        "0937bdfe7bbe236804f05054e6586087167de112b778575a0315717d6d47e56a"
       ],
       "observations": [
         {
-          "input_id": "1dd399c1a25747839391f2239aa3767a652372842bb6ff7019c5a36955db0c4f",
-          "version": "9745a57c7682697f7a93b212777692a6b6170b909b825557e81fba59c593c551",
-          "title": "Italy urges Israel to combat occupier violence in West Bank, accelerate Gaza peace plan",
+          "input_id": "8d26d2230d4fcbac8d7f8eee6d34976fd403195b010e3b0c5c040b365b54e4a0",
+          "version": "0937bdfe7bbe236804f05054e6586087167de112b778575a0315717d6d47e56a",
+          "title": "RDC : le gouvernement et la Banque centrale instruits à harmoniser leurs politiques budgétaires...",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1dd399c1a25747839391f2239aa3767a652372842bb6ff7019c5a36955db0c4f"
+        "8d26d2230d4fcbac8d7f8eee6d34976fd403195b010e3b0c5c040b365b54e4a0"
       ],
       "channels": [
         "discovery"
@@ -647,14 +645,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:131c7c57aeb13a04bc9bc5af",
-      "title": "Will the West’s ‘reset’ with Israel mean any change?",
+      "lead_id": "lead:1d2bcf9199beec3118fb3c27",
+      "title": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
       "urls": [
-        "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss"
+        "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -662,19 +660,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "854910f60874458f18c7956803dcdcb1c37029e43539df88e32469bb6c732ecd"
+        "f796806488e1cc77bef126544a91b62e74a9c6b5f40bfae102cbad71f140ea90"
       ],
       "observations": [
         {
-          "input_id": "63b54d071a5bc12bddbb2137479f46f35c60e83ec1cec43260700a817bdd77ae",
-          "version": "854910f60874458f18c7956803dcdcb1c37029e43539df88e32469bb6c732ecd",
-          "title": "Will the West’s ‘reset’ with Israel mean any change?",
+          "input_id": "171d322003a918e186d536b4266bb54ad666e8cb6f2e64b3c02dc57287d5cf39",
+          "version": "f796806488e1cc77bef126544a91b62e74a9c6b5f40bfae102cbad71f140ea90",
+          "title": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "63b54d071a5bc12bddbb2137479f46f35c60e83ec1cec43260700a817bdd77ae"
+        "171d322003a918e186d536b4266bb54ad666e8cb6f2e64b3c02dc57287d5cf39"
       ],
       "channels": [
         "discovery"
@@ -686,14 +684,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:147f2a31a313d381e67bbf6e",
-      "title": "Oman, EU discuss bilateral ties, regional security in Brussels",
+      "lead_id": "lead:1e0e40ad07ff029179831963",
+      "title": "【环球财经】澳大利亚12月消费者信心指数回升 但仍深陷低迷",
       "urls": [
-        "https://aa.com.tr/en/middle-east/oman-eu-discuss-bilateral-ties-regional-security-in-brussels/4157869"
+        "https://www.cnfin.com/hg-lb/detail/20261215/4509089_1.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -701,19 +699,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bd56a37ba48cf14e826ed176bf0554b410d4c1c2bbdae70a08145a6746a8eba8"
+        "bfc9ab025d4d2d315e673f003098cbd3adeacd98c7fb4e83c9ee089fbe4fdd56"
       ],
       "observations": [
         {
-          "input_id": "25812d82edab118517576c7888207209a053b3767c18ecde3cd0fe1b7f3241be",
-          "version": "bd56a37ba48cf14e826ed176bf0554b410d4c1c2bbdae70a08145a6746a8eba8",
-          "title": "Oman, EU discuss bilateral ties, regional security in Brussels",
+          "input_id": "03963f2328ab443183aa0b747073ea529a58f45037d3ef92e93d007561e1c726",
+          "version": "bfc9ab025d4d2d315e673f003098cbd3adeacd98c7fb4e83c9ee089fbe4fdd56",
+          "title": "【环球财经】澳大利亚12月消费者信心指数回升 但仍深陷低迷",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "25812d82edab118517576c7888207209a053b3767c18ecde3cd0fe1b7f3241be"
+        "03963f2328ab443183aa0b747073ea529a58f45037d3ef92e93d007561e1c726"
       ],
       "channels": [
         "discovery"
@@ -725,14 +723,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:19977b5b5c09b06cc211872d",
-      "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+      "lead_id": "lead:1e865145c8c7e61963b6616e",
+      "title": "Carney tells Trump about all the trade deals he's signed with other partners",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss"
+        "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -740,19 +738,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3c7e4ecefe11facdbdfb8cf168a7abf4d8ff65e2f09c0a165119a3b13d46cfed"
+        "91635d217c6b9166c091a6fc36433f3a4d0e28103d0e75cdd16840f8cdd17337"
       ],
       "observations": [
         {
-          "input_id": "0e36d084bec1dd68a43d9c42e353858c1a27e1f19ba89d12b3717a1b16a3c561",
-          "version": "3c7e4ecefe11facdbdfb8cf168a7abf4d8ff65e2f09c0a165119a3b13d46cfed",
-          "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+          "input_id": "8a30842779f1d1e0b518dfac13637faf1adccf2c8143c8a91b07e2d51a836790",
+          "version": "91635d217c6b9166c091a6fc36433f3a4d0e28103d0e75cdd16840f8cdd17337",
+          "title": "Carney tells Trump about all the trade deals he's signed with other partners",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0e36d084bec1dd68a43d9c42e353858c1a27e1f19ba89d12b3717a1b16a3c561"
+        "8a30842779f1d1e0b518dfac13637faf1adccf2c8143c8a91b07e2d51a836790"
       ],
       "channels": [
         "discovery"
@@ -764,14 +762,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
-      "lead_id": "lead:23fd5a5fadeba065de4a8c99",
-      "title": "Egypt’s Sisi urges G20 to boost financial, technical support for African states",
+      "lead_id": "lead:1eff4b4e5dbaefd0386e6f2c",
+      "title": "CDS RUSI Lecture: Establishing reality and offering hope",
       "urls": [
-        "https://aa.com.tr/en/middle-east/egypt-s-sisi-urges-g20-to-boost-financial-technical-support-for-african-states/4158880"
+        "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -779,19 +777,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0e58311f8434a7bb58e63856257056fdc0c86950fc6402ae33aaf91c162b750d"
+        "c69f182a65268c5961310091841309bc4c32b0cb8a99920dfcc4681fce9770a1"
       ],
       "observations": [
         {
-          "input_id": "049c86452b780b7011024f5c27d07cf9b2728396946134fbe248744d809659ac",
-          "version": "0e58311f8434a7bb58e63856257056fdc0c86950fc6402ae33aaf91c162b750d",
-          "title": "Egypt’s Sisi urges G20 to boost financial, technical support for African states",
+          "input_id": "e641175df957a625a60429dcf018d37fb6201919a623c9a53ecdc2c71790451b",
+          "version": "c69f182a65268c5961310091841309bc4c32b0cb8a99920dfcc4681fce9770a1",
+          "title": "CDS RUSI Lecture: Establishing reality and offering hope",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "049c86452b780b7011024f5c27d07cf9b2728396946134fbe248744d809659ac"
+        "e641175df957a625a60429dcf018d37fb6201919a623c9a53ecdc2c71790451b"
       ],
       "channels": [
         "discovery"
@@ -803,19 +801,19 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-15T11:29:44+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     }
   ],
-  "remaining_actionable": 18941,
+  "remaining_actionable": 18939,
   "priority_item_ids": [
-    "lead:b69a067622a60909c4e9fbf9",
-    "lead:d0b4764901157e2f90ecaf59",
-    "lead:d7abbd95eb698785f1a28979",
-    "lead:f7b0cdcef5c3904a8cc57723",
+    "lead:f91c730c8ca96d9a194aac0b",
+    "lead:089c257f28ae56837a3fa9c4",
+    "lead:9790e9d29ac5e753aa92d93d",
+    "lead:f0016c93b9281339b34560bf",
+    "lead:3e1dca5a6da344fc50a9719a",
+    "lead:496195bf8b394f4b76cca81d",
     "lead:b365dd6f751e04efb0b22339",
-    "lead:3efa968f5f0dfd93400c3e05",
-    "lead:f3de6fd3936d8628d76a69af",
     "lead:a96b1779e0ae304cac195314",
     "lead:4528a620b8433d256877cb88",
     "lead:6e677ab9f334508bdedae79a",
@@ -826,12 +824,12 @@
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:0e8eb969d77dfa3c9c76a53d",
-    "lead:0f830dfd5dea497c285425b2",
-    "lead:131c7c57aeb13a04bc9bc5af",
-    "lead:147f2a31a313d381e67bbf6e",
-    "lead:19977b5b5c09b06cc211872d",
-    "lead:23fd5a5fadeba065de4a8c99"
+    "lead:1b7cbb23c67cdb194de81f84",
+    "lead:1c4534a057e848822113bcf9",
+    "lead:1d2bcf9199beec3118fb3c27",
+    "lead:1e0e40ad07ff029179831963",
+    "lead:1e865145c8c7e61963b6616e",
+    "lead:1eff4b4e5dbaefd0386e6f2c"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124851

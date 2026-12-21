@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T12:51:34+00:00",
+  "generated_at": "2026-12-21T12:55:42+00:00",
   "counts": {
-    "held": 77,
-    "pending": 18568,
-    "processed": 658,
-    "recheck_due": 149,
-    "retry_due": 207,
-    "update_candidate": 37
+    "held": 73,
+    "pending": 18559,
+    "processed": 664,
+    "recheck_due": 152,
+    "retry_due": 212,
+    "update_candidate": 36
   },
   "entries": [
     {
-      "lead_id": "lead:b69a067622a60909c4e9fbf9",
-      "title": "Ukraine stages new attack on Crimea bridge",
+      "lead_id": "lead:f91c730c8ca96d9a194aac0b",
+      "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
       "urls": [
-        "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146"
+        "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,38 +22,79 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340"
+        "913698bcd3c0f85502066c93f0f1892ac2aff4522bd4becd080dec83c6c79c43"
       ],
       "observations": [
         {
-          "input_id": "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f",
-          "version": "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340",
-          "title": "Ukraine stages new attack on Crimea bridge",
+          "input_id": "47a5346c129d9090dce6b10550eedc2d2d905e277ce77272cb9c3cffa863ba55",
+          "version": "913698bcd3c0f85502066c93f0f1892ac2aff4522bd4becd080dec83c6c79c43",
+          "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f"
+        "47a5346c129d9090dce6b10550eedc2d2d905e277ce77272cb9c3cffa863ba55"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
+      "status": "update_candidate",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [
+        "20261220-saudi-jeddah-gas-facility-statement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-20T23:25:16+00:00",
+      "first_seen_at": "2026-12-20T23:25:16+00:00"
+    },
+    {
+      "lead_id": "lead:089c257f28ae56837a3fa9c4",
+      "title": "Jordan executes 9 over terrorism offenses, including deadly church attack",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/jordan-executes-9-over-terrorism-offenses-including-deadly-church-attack/4164915"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b85fdf8afdee19339323f5a3fa40bdef440d176bc35e7a6c7f45b5ddac4315ee"
+      ],
+      "observations": [
+        {
+          "input_id": "816d5a70350f892695de99c8757044ab43ff6bb6d97474a489caecdd2dc255a4",
+          "version": "b85fdf8afdee19339323f5a3fa40bdef440d176bc35e7a6c7f45b5ddac4315ee",
+          "title": "Jordan executes 9 over terrorism offenses, including deadly church attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "816d5a70350f892695de99c8757044ab43ff6bb6d97474a489caecdd2dc255a4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Anadolu具体链接不可访问，九人标题与已收录路透口径不同，需核对完整新报道。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
+      "latest_observed_at": "2026-12-20T11:33:08+00:00",
+      "first_seen_at": "2026-12-20T11:33:08+00:00"
     },
     {
-      "lead_id": "lead:d0b4764901157e2f90ecaf59",
-      "title": "Fiji launches 10- year plans to protect turtles, sharks and rays",
+      "lead_id": "lead:9790e9d29ac5e753aa92d93d",
+      "title": "Nepalese foreign minister visits UN peacekeepers wounded in Israeli attack in southern Syria",
       "urls": [
-        "https://pina.com.fj/2026/12/21/fiji-launches-10-year-plans-to-protect-turtles-sharks-and-rays/"
+        "https://www.aa.com.tr/en/asia-pacific/nepalese-foreign-minister-visits-un-peacekeepers-wounded-in-israeli-attack-in-southern-syria/4165062"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,40 +102,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "612f7adc47346a4d4bc377055268653ee63124d73cfeef48495bc98b7d02c633"
+        "db73e1174991c10e72b1b9f490f387a583f60fe202aee418c22772f3e27f2208"
       ],
       "observations": [
         {
-          "input_id": "cb0ec0fa45e14077ddb76c9f2564a7f0f726a4795f80b6e59fb501691f90321e",
-          "version": "612f7adc47346a4d4bc377055268653ee63124d73cfeef48495bc98b7d02c633",
-          "title": "Fiji launches 10- year plans to protect turtles, sharks and rays",
+          "input_id": "452f13c0625358fbc248de254bcf60693a434917b28f70cb6840790dc6189519",
+          "version": "db73e1174991c10e72b1b9f490f387a583f60fe202aee418c22772f3e27f2208",
+          "title": "Nepalese foreign minister visits UN peacekeepers wounded in Israeli attack in southern Syria",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "cb0ec0fa45e14077ddb76c9f2564a7f0f726a4795f80b6e59fb501691f90321e"
+        "452f13c0625358fbc248de254bcf60693a434917b28f70cb6840790dc6189519"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [
-        "20261218-fiji-marine-conservation-plans"
+        "20261216-undof-nepal-peacekeepers-strike"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T23:25:33+00:00",
-      "first_seen_at": "2026-12-20T23:25:33+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T11:33:08+00:00",
+      "first_seen_at": "2026-12-20T11:33:08+00:00"
     },
     {
-      "lead_id": "lead:d7abbd95eb698785f1a28979",
-      "title": "Japan, Palau vow to strengthen ties ahead of PALM11",
+      "lead_id": "lead:f0016c93b9281339b34560bf",
+      "title": "Deadly Israeli attack on UN peacekeepers in Syria sets ‘dangerous precedent’: Foreign minister",
       "urls": [
-        "https://pina.com.fj/2026/12/21/japan-palau-vow-to-strengthen-ties-ahead-of-palm11/"
+        "https://aa.com.tr/en/middle-east/deadly-israeli-attack-on-un-peacekeepers-in-syria-sets-dangerous-precedent-foreign-minister/4164593"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -102,40 +143,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c464a69c99dc1db85a7fbeda363bb9cffeefe744ce0a4e437d5e766cf90eb054"
+        "54707d67381dd9cab53da3c7a30963f86bdf193fc8bd516d12bd1a3fbf74dbd9"
       ],
       "observations": [
         {
-          "input_id": "5df7480d8da124b4a586b916ae6e4b21be41dc0087cccf8353aacf1c2047e90a",
-          "version": "c464a69c99dc1db85a7fbeda363bb9cffeefe744ce0a4e437d5e766cf90eb054",
-          "title": "Japan, Palau vow to strengthen ties ahead of PALM11",
+          "input_id": "71a4d021ff52c6a83cce54fbc9db8e5536c82ec8dfdbcf7b81a92f2274a0efbe",
+          "version": "54707d67381dd9cab53da3c7a30963f86bdf193fc8bd516d12bd1a3fbf74dbd9",
+          "title": "Deadly Israeli attack on UN peacekeepers in Syria sets ‘dangerous precedent’: Foreign minister",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "5df7480d8da124b4a586b916ae6e4b21be41dc0087cccf8353aacf1c2047e90a"
+        "71a4d021ff52c6a83cce54fbc9db8e5536c82ec8dfdbcf7b81a92f2274a0efbe"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261220-palau-japan-palm11-cooperation"
-      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T23:25:33+00:00",
-      "first_seen_at": "2026-12-20T23:25:33+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T11:33:08+00:00",
+      "first_seen_at": "2026-12-20T11:33:08+00:00"
     },
     {
-      "lead_id": "lead:f7b0cdcef5c3904a8cc57723",
-      "title": "News Fiji launches plans to protect marine species Fiji has launched two national plans to protect sea turtles, sharks and rays amid growing threats to marine life. December 21, 2026 10:03 am",
+      "lead_id": "lead:3e1dca5a6da344fc50a9719a",
+      "title": "Russia Fired Around 2,200 Attack Drones and Over 1,000 Aerial Bombs at Ukraine in a Week",
       "urls": [
-        "https://www.fbcnews.com.fj/news/fiji-launches-plans-to-protect-marine-species/"
+        "https://en.lb.ua/news/2026/12/20/55436_russia_fired_around_2200_attack.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -143,34 +182,73 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5a3dc4e5657a5b51b34cedae729014c4be23041ba16eda28451979f0426f728b"
+        "3919933a1e5891fcd5b1b5bb941f9ce22a098097265d000bdad5b8009e9a7a59"
       ],
       "observations": [
         {
-          "input_id": "0bb25634d9f122f60abda2a2e47819898b537b875bbf6cf4459498567aaad789",
-          "version": "5a3dc4e5657a5b51b34cedae729014c4be23041ba16eda28451979f0426f728b",
-          "title": "News Fiji launches plans to protect marine species Fiji has launched two national plans to protect sea turtles, sharks and rays amid growing threats to marine life. December 21, 2026 10:03 am",
+          "input_id": "b6aece07a025d6d31e6abc71b9dc15d6dd761e909d39cbbfb51af307d09bb990",
+          "version": "3919933a1e5891fcd5b1b5bb941f9ce22a098097265d000bdad5b8009e9a7a59",
+          "title": "Russia Fired Around 2,200 Attack Drones and Over 1,000 Aerial Bombs at Ukraine in a Week",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "0bb25634d9f122f60abda2a2e47819898b537b875bbf6cf4459498567aaad789"
+        "b6aece07a025d6d31e6abc71b9dc15d6dd761e909d39cbbfb51af307d09bb990"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "LB.ua具体链接不可访问，已读同日Anadolu周度评估并交接；不能确认该候选是否含额外内容。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T11:33:05+00:00",
+      "first_seen_at": "2026-12-20T11:33:05+00:00"
+    },
+    {
+      "lead_id": "lead:496195bf8b394f4b76cca81d",
+      "title": "Cyber attack hits 'security focussed government agency'",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "54fc2f1967451c0f1c75335dad504af6020391dd2dfad1dea56e60624ed9b5a2"
+      ],
+      "observations": [
+        {
+          "input_id": "4f77b95ba9e49c2eb4a53a0df0598c9742fcf00b53921c75be01cf89230b6d8a",
+          "version": "54fc2f1967451c0f1c75335dad504af6020391dd2dfad1dea56e60624ed9b5a2",
+          "title": "Cyber attack hits 'security focussed government agency'",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4f77b95ba9e49c2eb4a53a0df0598c9742fcf00b53921c75be01cf89230b6d8a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [
-        "20261218-fiji-marine-conservation-plans"
+        "20261220-australia-home-affairs-cyber-incident"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T23:25:33+00:00",
-      "first_seen_at": "2026-12-20T23:25:33+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T11:33:05+00:00",
+      "first_seen_at": "2026-12-20T11:33:05+00:00"
     },
     {
       "lead_id": "lead:b365dd6f751e04efb0b22339",
@@ -212,86 +290,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-20T11:33:05+00:00",
       "first_seen_at": "2026-12-19T19:46:40+00:00"
-    },
-    {
-      "lead_id": "lead:3efa968f5f0dfd93400c3e05",
-      "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/19/55292_reuters_drones_attack_three.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29"
-      ],
-      "observations": [
-        {
-          "input_id": "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f",
-          "version": "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29",
-          "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-21T09:01:04.872000+00:00",
-      "related_event_ids": [
-        "20261218-romania-black-sea-commercial-ships-attacks"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T11:30:49+00:00",
-      "first_seen_at": "2026-12-19T11:30:49+00:00"
-    },
-    {
-      "lead_id": "lead:f3de6fd3936d8628d76a69af",
-      "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/19/55304_sybiga_condemns_russian_attack.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5"
-      ],
-      "observations": [
-        {
-          "input_id": "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643",
-          "version": "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5",
-          "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开LB.ua具体URL失败；已知原黑海商船事件有公开记录，但未读到乌外长具体声明，不把标题当增量。",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T11:30:49+00:00",
-      "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
     {
       "lead_id": "lead:a96b1779e0ae304cac195314",
@@ -1404,6 +1402,86 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-17T15:01:25+00:00",
       "first_seen_at": "2026-12-17T15:01:25+00:00"
+    },
+    {
+      "lead_id": "lead:1d44fbaf1c8e7a73e765d57f",
+      "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
+      "urls": [
+        "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8c6b64229e32a5c25f7713493701d7d0140c27ea1bf2361ce31434da7896b9e9"
+      ],
+      "observations": [
+        {
+          "input_id": "a587cd47751cf9b9b994d4fa06684e74cd1b3e05fa74878c33027e78ff7afc4a",
+          "version": "8c6b64229e32a5c25f7713493701d7d0140c27ea1bf2361ce31434da7896b9e9",
+          "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a587cd47751cf9b9b994d4fa06684e74cd1b3e05fa74878c33027e78ff7afc4a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24具体视频页不可访问；找到官方YouTube简介但未取得完整视频正文。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:1dc1b93041b1d8582d72e34b",
+      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+      "urls": [
+        "https://pina.com.fj/2026/12/17/the-loophole-fueling-overfishing-and-crew-abuse-at-sea/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b14d1837fa9a636ce3077257762f850f38e824d71753f1354c454ceb1f36ead0"
+      ],
+      "observations": [
+        {
+          "input_id": "edf4784f2859649c58f366d1b117d6ffd87a20f66da9db28f0ed38e56d0942e5",
+          "version": "b14d1837fa9a636ce3077257762f850f38e824d71753f1354c454ceb1f36ead0",
+          "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "edf4784f2859649c58f366d1b117d6ffd87a20f66da9db28f0ed38e56d0942e5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [
+        "20261217-pacific-high-seas-transshipment-reform-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
       "lead_id": "lead:2041da6bc7e3621de2934792",
@@ -4776,6 +4854,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-14T19:40:35+00:00",
       "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:eee9030bc9417e86877c2095",
+      "title": "ECB picks 'rivers and birds' design for new euro banknotes",
+      "urls": [
+        "https://www.aa.com.tr/en/economy/ecb-picks-rivers-and-birds-design-for-new-euro-banknotes/4158838"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c7727e929bff53c632748caa554c8d47bac372b7d29c185d1657587664a81c10"
+      ],
+      "observations": [
+        {
+          "input_id": "e4b3da72b1dc646341ff38dd9cb498875130f545c4a7cd0cda6b94f2183628e8",
+          "version": "c7727e929bff53c632748caa554c8d47bac372b7d29c185d1657587664a81c10",
+          "title": "ECB picks 'rivers and birds' design for new euro banknotes",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "e4b3da72b1dc646341ff38dd9cb498875130f545c4a7cd0cda6b94f2183628e8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261214-ecb-new-banknote-design-choice"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T19:37:08+00:00",
+      "first_seen_at": "2026-12-14T19:37:08+00:00"
     },
     {
       "lead_id": "lead:0c184872e7f9761a054e6a07",
@@ -46271,45 +46390,6 @@
       ],
       "candidate_ids": [
         "ae055b44276b61658986142f1e98633dfc51e339ba367b087bf4747ccba5492a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-20T23:25:16+00:00",
-      "first_seen_at": "2026-12-20T23:25:16+00:00"
-    },
-    {
-      "lead_id": "lead:f91c730c8ca96d9a194aac0b",
-      "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "913698bcd3c0f85502066c93f0f1892ac2aff4522bd4becd080dec83c6c79c43"
-      ],
-      "observations": [
-        {
-          "input_id": "47a5346c129d9090dce6b10550eedc2d2d905e277ce77272cb9c3cffa863ba55",
-          "version": "913698bcd3c0f85502066c93f0f1892ac2aff4522bd4becd080dec83c6c79c43",
-          "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "47a5346c129d9090dce6b10550eedc2d2d905e277ce77272cb9c3cffa863ba55"
       ],
       "channels": [
         "discovery"
@@ -206888,6 +206968,123 @@
       "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
+      "lead_id": "lead:1c4d38cf85552c84ec2f6fa2",
+      "title": "¿Sabes cuáles son las principales normas legales publicadas hoy en el Diario Oficial El Peruano y que tienen impacto directo en tu quehacer cotidiano? Revisa la siguiente nota informativa.",
+      "urls": [
+        "https://elperuano.pe/noticia/311267-el-peruano-te-informa-consulta-aqui-las-principales-normas-legales-para-hoy-jueves-17-de-diciembre-del-2026"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9c31bfdb193569092d58777e7527a360b81e64a90c3c37e9faf874082f497a01"
+      ],
+      "observations": [
+        {
+          "input_id": "8f4177c0ee27d5e35d0ae0f51ecacfb77b22ede6089552ea956ca686c35422b0",
+          "version": "9c31bfdb193569092d58777e7527a360b81e64a90c3c37e9faf874082f497a01",
+          "title": "¿Sabes cuáles son las principales normas legales publicadas hoy en el Diario Oficial El Peruano y que tienen impacto directo en tu quehacer cotidiano? Revisa la siguiente nota informativa.",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8f4177c0ee27d5e35d0ae0f51ecacfb77b22ede6089552ea956ca686c35422b0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读秘鲁官方报刊17日法律汇总；含选举结案和劳动规则征求意见等不同决定。具体JNE决议页已打开但未取得可核读完整法条；该域名未列现行登记，待补官方决议及来源。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:1d911eb7a3a885bda116c722",
+      "title": "Nunavut community brings youth together through dance | The Moment",
+      "urls": [
+        "https://www.cbc.ca/player/play/9.7465033?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3d4f07cfcc6460524192841028bdff2228fc948a88d93d4bd87628f83bd73333"
+      ],
+      "observations": [
+        {
+          "input_id": "109c671f5137d71db8fff411ce813292377c7412b50cdf8a9ce3ed0a0f44a21c",
+          "version": "3d4f07cfcc6460524192841028bdff2228fc948a88d93d4bd87628f83bd73333",
+          "title": "Nunavut community brings youth together through dance | The Moment",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "109c671f5137d71db8fff411ce813292377c7412b50cdf8a9ce3ed0a0f44a21c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "CBC原视频页不可访问；搜索仅取得第三方转述及简介，未取得原视频正文。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:1e252ce9f2de58c3943c7521",
+      "title": "China hails US ties after G20 talks, despite tensions",
+      "urls": [
+        "https://www.channelnewsasia.com/east-asia/china-hails-us-ties-after-g20-talks-6722426"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "90c85408892af05c2ae01210c15ab282a13d5a2d24eaba437cd1b0b118007d34"
+      ],
+      "observations": [
+        {
+          "input_id": "816c4b92146a2f9cd15ec1d58735e2c6c6bdcfab5346d979419fe24976096bab",
+          "version": "90c85408892af05c2ae01210c15ab282a13d5a2d24eaba437cd1b0b118007d34",
+          "title": "China hails US ties after G20 talks, despite tensions",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "816c4b92146a2f9cd15ec1d58735e2c6c6bdcfab5346d979419fe24976096bab"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读CNA转引AFP，王毅表态实际日期16日；需继续比对中美双边会谈既有条目和中方原文，避免与G20已有记录重复，不认定贸易休战已经延长。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
+    },
+    {
       "lead_id": "lead:1e702ea9eea707145539fc4e",
       "title": "Shahrez Khan: The man who trains for races he can't reach",
       "urls": [
@@ -355439,45 +355636,6 @@
       "first_seen_at": "2026-12-14T19:37:08+00:00"
     },
     {
-      "lead_id": "lead:eee9030bc9417e86877c2095",
-      "title": "ECB picks 'rivers and birds' design for new euro banknotes",
-      "urls": [
-        "https://www.aa.com.tr/en/economy/ecb-picks-rivers-and-birds-design-for-new-euro-banknotes/4158838"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c7727e929bff53c632748caa554c8d47bac372b7d29c185d1657587664a81c10"
-      ],
-      "observations": [
-        {
-          "input_id": "e4b3da72b1dc646341ff38dd9cb498875130f545c4a7cd0cda6b94f2183628e8",
-          "version": "c7727e929bff53c632748caa554c8d47bac372b7d29c185d1657587664a81c10",
-          "title": "ECB picks 'rivers and birds' design for new euro banknotes",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e4b3da72b1dc646341ff38dd9cb498875130f545c4a7cd0cda6b94f2183628e8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:08+00:00",
-      "first_seen_at": "2026-12-14T19:37:08+00:00"
-    },
-    {
       "lead_id": "lead:f5429cc8a82c12f5914c8fce",
       "title": "Saudi Civil Defense briefly issues emergency alert in southern Sharurah governorate",
       "urls": [
@@ -361547,240 +361705,6 @@
       ],
       "candidate_ids": [
         "16b5f7d33e2400fcf757170df2c7998ddd0b011104e3f1018809913132942345"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:5138c85a455f8151f992694d",
-      "title": "A PARTIR DE 2027 Diário da República Online vai disponibilizar segunda e terceira séries",
-      "urls": [
-        "https://cipra.gov.ao/noticias/3362/governo/a-partir-de-2027/diario-da-republica-online-vai-disponibilizar-segunda-e-terceira-series"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "62892b903ea02e74d789e41ef7b413ab714f17d56b886fa6efb15b85dc1a40f3"
-      ],
-      "observations": [
-        {
-          "input_id": "2359c0ba3cab580c52d532375459718c3ea1e0e445c931654fe132d2d4ab79aa",
-          "version": "62892b903ea02e74d789e41ef7b413ab714f17d56b886fa6efb15b85dc1a40f3",
-          "title": "A PARTIR DE 2027 Diário da República Online vai disponibilizar segunda e terceira séries",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2359c0ba3cab580c52d532375459718c3ea1e0e445c931654fe132d2d4ab79aa"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:514fb30301de7e9750208884",
-      "title": "ECB presents new euro banknotes",
-      "urls": [
-        "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7cddd3155f31260fc7e5f9080a45a8974fdcf7ab5a07cb18f53d68c80e50c43d"
-      ],
-      "observations": [
-        {
-          "input_id": "55f8db41cb5b109905af00321074f94a879faa31454857912d9c803f94f4b30d",
-          "version": "7cddd3155f31260fc7e5f9080a45a8974fdcf7ab5a07cb18f53d68c80e50c43d",
-          "title": "ECB presents new euro banknotes",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "55f8db41cb5b109905af00321074f94a879faa31454857912d9c803f94f4b30d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:51ea77d9571c35ca28a990b3",
-      "title": "Angajaţii combinatului siderurgic Liberty Galaţi ar urma să primească miercuri sau joi o parte din salariile restante",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/angajatii-combinatului-siderurgic-liberty-galati-ar-urma-sa-primeasca-miercuri-sau-joi-o-parte-din-salariile-restante-id239082.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1fc9d9a8cb0742de2b9778bd2fd732d4199e7ae1b6ea162deafd3eccdfbf6f4a"
-      ],
-      "observations": [
-        {
-          "input_id": "5fa7e6c62e067c0e6d09934564ccece36ae54f7cbb2f0766969fafa28e440ba0",
-          "version": "1fc9d9a8cb0742de2b9778bd2fd732d4199e7ae1b6ea162deafd3eccdfbf6f4a",
-          "title": "Angajaţii combinatului siderurgic Liberty Galaţi ar urma să primească miercuri sau joi o parte din salariile restante",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "5fa7e6c62e067c0e6d09934564ccece36ae54f7cbb2f0766969fafa28e440ba0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:54654e2789b3e4bd6ea7cc0e",
-      "title": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
-      "urls": [
-        "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4002add23e0a47b79fd8dc85670e17a3a64316b734d3dffb01a200360a79ac42"
-      ],
-      "observations": [
-        {
-          "input_id": "710be6946ac6715446b074cb7e264599459c6236215b276e7b582b8df7efbf9f",
-          "version": "4002add23e0a47b79fd8dc85670e17a3a64316b734d3dffb01a200360a79ac42",
-          "title": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "710be6946ac6715446b074cb7e264599459c6236215b276e7b582b8df7efbf9f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:55b41874dfa4a7279f477f5e",
-      "title": "Pre-Charge Engagement: FAQ",
-      "urls": [
-        "https://www.gov.uk/government/news/pre-charge-engagement-faq"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9b6a154321ed217d98353a3f9da2f101ce724da0cfef54517f29f1b92585c879"
-      ],
-      "observations": [
-        {
-          "input_id": "bce6b4d58de63a51e32459c514c6673edd274083b0b4903a9d4db5bb8ac9f167",
-          "version": "9b6a154321ed217d98353a3f9da2f101ce724da0cfef54517f29f1b92585c879",
-          "title": "Pre-Charge Engagement: FAQ",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "bce6b4d58de63a51e32459c514c6673edd274083b0b4903a9d4db5bb8ac9f167"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:56a163ccbf62c4b6b8e3e62a",
-      "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
-      "urls": [
-        "https://nairametrics.com/2026/12/14/fg-launches-phase-two-of-national-single-window-expands-digital-trade-platform/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eac8f76fde2824d44da89d97db864b3718627c5131f6c73f04f6af9f84713274"
-      ],
-      "observations": [
-        {
-          "input_id": "fbb049ca0b0a75cc56bfe4abed685bc96980d5889a77a4a6df1a3e31305d46e3",
-          "version": "eac8f76fde2824d44da89d97db864b3718627c5131f6c73f04f6af9f84713274",
-          "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "fbb049ca0b0a75cc56bfe4abed685bc96980d5889a77a4a6df1a3e31305d46e3"
       ],
       "channels": [
         "discovery"
@@ -740327,7 +740251,7 @@
           "version": "a794265b02c3905a037dd5f1bb17bd455b3fd5503e6cd74abc163f1c8df048f9",
           "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -740336,9 +740260,9 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "France24具体原文及AP具体链接访问失败；独立报可见AP转载但域名未登记，尚缺已登记可核读来源。",
-      "retry_at": "2026-12-22T12:50:54.863000+00:00",
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -740418,6 +740342,47 @@
       "reason": "",
       "retry_at": "2026-12-22T12:50:54.863000+00:00",
       "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-21T11:30:13+00:00"
+    },
+    {
+      "lead_id": "lead:b69a067622a60909c4e9fbf9",
+      "title": "Ukraine stages new attack on Crimea bridge",
+      "urls": [
+        "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340"
+      ],
+      "observations": [
+        {
+          "input_id": "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f",
+          "version": "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340",
+          "title": "Ukraine stages new attack on Crimea bridge",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [
+        "20261220-crimea-bridge-traffic-suspension"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -740942,6 +740907,88 @@
       "first_seen_at": "2026-12-20T23:25:33+00:00"
     },
     {
+      "lead_id": "lead:d0b4764901157e2f90ecaf59",
+      "title": "Fiji launches 10- year plans to protect turtles, sharks and rays",
+      "urls": [
+        "https://pina.com.fj/2026/12/21/fiji-launches-10-year-plans-to-protect-turtles-sharks-and-rays/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "612f7adc47346a4d4bc377055268653ee63124d73cfeef48495bc98b7d02c633"
+      ],
+      "observations": [
+        {
+          "input_id": "cb0ec0fa45e14077ddb76c9f2564a7f0f726a4795f80b6e59fb501691f90321e",
+          "version": "612f7adc47346a4d4bc377055268653ee63124d73cfeef48495bc98b7d02c633",
+          "title": "Fiji launches 10- year plans to protect turtles, sharks and rays",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "cb0ec0fa45e14077ddb76c9f2564a7f0f726a4795f80b6e59fb501691f90321e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [
+        "20261218-fiji-marine-conservation-plans"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-20T23:25:33+00:00",
+      "first_seen_at": "2026-12-20T23:25:33+00:00"
+    },
+    {
+      "lead_id": "lead:d7abbd95eb698785f1a28979",
+      "title": "Japan, Palau vow to strengthen ties ahead of PALM11",
+      "urls": [
+        "https://pina.com.fj/2026/12/21/japan-palau-vow-to-strengthen-ties-ahead-of-palm11/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c464a69c99dc1db85a7fbeda363bb9cffeefe744ce0a4e437d5e766cf90eb054"
+      ],
+      "observations": [
+        {
+          "input_id": "5df7480d8da124b4a586b916ae6e4b21be41dc0087cccf8353aacf1c2047e90a",
+          "version": "c464a69c99dc1db85a7fbeda363bb9cffeefe744ce0a4e437d5e766cf90eb054",
+          "title": "Japan, Palau vow to strengthen ties ahead of PALM11",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "5df7480d8da124b4a586b916ae6e4b21be41dc0087cccf8353aacf1c2047e90a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [
+        "20261220-palau-japan-palm11-cooperation"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-20T23:25:33+00:00",
+      "first_seen_at": "2026-12-20T23:25:33+00:00"
+    },
+    {
       "lead_id": "lead:db5baaccdf9fd42dc087d651",
       "title": "Four Pakistanis killed in attack in Iran's southeast: Foreign ministry",
       "urls": [
@@ -740979,6 +741026,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-20T23:25:33+00:00",
       "first_seen_at": "2026-12-20T19:57:47+00:00"
+    },
+    {
+      "lead_id": "lead:f7b0cdcef5c3904a8cc57723",
+      "title": "News Fiji launches plans to protect marine species Fiji has launched two national plans to protect sea turtles, sharks and rays amid growing threats to marine life. December 21, 2026 10:03 am",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/fiji-launches-plans-to-protect-marine-species/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5a3dc4e5657a5b51b34cedae729014c4be23041ba16eda28451979f0426f728b"
+      ],
+      "observations": [
+        {
+          "input_id": "0bb25634d9f122f60abda2a2e47819898b537b875bbf6cf4459498567aaad789",
+          "version": "5a3dc4e5657a5b51b34cedae729014c4be23041ba16eda28451979f0426f728b",
+          "title": "News Fiji launches plans to protect marine species Fiji has launched two national plans to protect sea turtles, sharks and rays amid growing threats to marine life. December 21, 2026 10:03 am",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "0bb25634d9f122f60abda2a2e47819898b537b875bbf6cf4459498567aaad789"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [
+        "20261218-fiji-marine-conservation-plans"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-20T23:25:33+00:00",
+      "first_seen_at": "2026-12-20T23:25:33+00:00"
     },
     {
       "lead_id": "lead:44774453a2df96633bde8c7a",
@@ -741890,166 +741978,6 @@
       "first_seen_at": "2026-12-20T14:24:25+00:00"
     },
     {
-      "lead_id": "lead:089c257f28ae56837a3fa9c4",
-      "title": "Jordan executes 9 over terrorism offenses, including deadly church attack",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/jordan-executes-9-over-terrorism-offenses-including-deadly-church-attack/4164915"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b85fdf8afdee19339323f5a3fa40bdef440d176bc35e7a6c7f45b5ddac4315ee"
-      ],
-      "observations": [
-        {
-          "input_id": "816d5a70350f892695de99c8757044ab43ff6bb6d97474a489caecdd2dc255a4",
-          "version": "b85fdf8afdee19339323f5a3fa40bdef440d176bc35e7a6c7f45b5ddac4315ee",
-          "title": "Jordan executes 9 over terrorism offenses, including deadly church attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "816d5a70350f892695de99c8757044ab43ff6bb6d97474a489caecdd2dc255a4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Anadolu具体链接不可访问，九人标题与已收录路透口径不同，需核对完整新报道。",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T11:33:08+00:00",
-      "first_seen_at": "2026-12-20T11:33:08+00:00"
-    },
-    {
-      "lead_id": "lead:68e4a8ce3b8f53968a79db88",
-      "title": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/houthi-drone-targets-gas-facility-in-jeddah-saudi-led-coalition/4164957"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b082b6fa7dfc4477f784fc240adc262693342b01a418e1a2d76b09f87ffa8079"
-      ],
-      "observations": [
-        {
-          "input_id": "226d8384f3fca0bf3d830a5152dcd0b8082f6bd32490905a19e96feb36a57e6d",
-          "version": "b082b6fa7dfc4477f784fc240adc262693342b01a418e1a2d76b09f87ffa8079",
-          "title": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition",
-          "needs_review": false,
-          "decision": "rejected"
-        }
-      ],
-      "candidate_ids": [
-        "226d8384f3fca0bf3d830a5152dcd0b8082f6bd32490905a19e96feb36a57e6d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [
-        "20261220-saudi-jeddah-gas-facility-statement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T11:33:08+00:00",
-      "first_seen_at": "2026-12-20T11:33:08+00:00"
-    },
-    {
-      "lead_id": "lead:9790e9d29ac5e753aa92d93d",
-      "title": "Nepalese foreign minister visits UN peacekeepers wounded in Israeli attack in southern Syria",
-      "urls": [
-        "https://www.aa.com.tr/en/asia-pacific/nepalese-foreign-minister-visits-un-peacekeepers-wounded-in-israeli-attack-in-southern-syria/4165062"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "db73e1174991c10e72b1b9f490f387a583f60fe202aee418c22772f3e27f2208"
-      ],
-      "observations": [
-        {
-          "input_id": "452f13c0625358fbc248de254bcf60693a434917b28f70cb6840790dc6189519",
-          "version": "db73e1174991c10e72b1b9f490f387a583f60fe202aee418c22772f3e27f2208",
-          "title": "Nepalese foreign minister visits UN peacekeepers wounded in Israeli attack in southern Syria",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "452f13c0625358fbc248de254bcf60693a434917b28f70cb6840790dc6189519"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [
-        "20261216-undof-nepal-peacekeepers-strike"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T11:33:08+00:00",
-      "first_seen_at": "2026-12-20T11:33:08+00:00"
-    },
-    {
-      "lead_id": "lead:f0016c93b9281339b34560bf",
-      "title": "Deadly Israeli attack on UN peacekeepers in Syria sets ‘dangerous precedent’: Foreign minister",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/deadly-israeli-attack-on-un-peacekeepers-in-syria-sets-dangerous-precedent-foreign-minister/4164593"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "54707d67381dd9cab53da3c7a30963f86bdf193fc8bd516d12bd1a3fbf74dbd9"
-      ],
-      "observations": [
-        {
-          "input_id": "71a4d021ff52c6a83cce54fbc9db8e5536c82ec8dfdbcf7b81a92f2274a0efbe",
-          "version": "54707d67381dd9cab53da3c7a30963f86bdf193fc8bd516d12bd1a3fbf74dbd9",
-          "title": "Deadly Israeli attack on UN peacekeepers in Syria sets ‘dangerous precedent’: Foreign minister",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "71a4d021ff52c6a83cce54fbc9db8e5536c82ec8dfdbcf7b81a92f2274a0efbe"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T11:33:08+00:00",
-      "first_seen_at": "2026-12-20T11:33:08+00:00"
-    },
-    {
       "lead_id": "lead:05d3474be9a7e7e4e5cdf7bc",
       "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
       "urls": [
@@ -742165,86 +742093,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-20T11:33:05+00:00",
-      "first_seen_at": "2026-12-20T11:33:05+00:00"
-    },
-    {
-      "lead_id": "lead:3e1dca5a6da344fc50a9719a",
-      "title": "Russia Fired Around 2,200 Attack Drones and Over 1,000 Aerial Bombs at Ukraine in a Week",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/20/55436_russia_fired_around_2200_attack.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3919933a1e5891fcd5b1b5bb941f9ce22a098097265d000bdad5b8009e9a7a59"
-      ],
-      "observations": [
-        {
-          "input_id": "b6aece07a025d6d31e6abc71b9dc15d6dd761e909d39cbbfb51af307d09bb990",
-          "version": "3919933a1e5891fcd5b1b5bb941f9ce22a098097265d000bdad5b8009e9a7a59",
-          "title": "Russia Fired Around 2,200 Attack Drones and Over 1,000 Aerial Bombs at Ukraine in a Week",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b6aece07a025d6d31e6abc71b9dc15d6dd761e909d39cbbfb51af307d09bb990"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体链接不可访问，已读同日Anadolu周度评估并交接；不能确认该候选是否含额外内容。",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-20T11:33:05+00:00",
-      "first_seen_at": "2026-12-20T11:33:05+00:00"
-    },
-    {
-      "lead_id": "lead:496195bf8b394f4b76cca81d",
-      "title": "Cyber attack hits 'security focussed government agency'",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "54fc2f1967451c0f1c75335dad504af6020391dd2dfad1dea56e60624ed9b5a2"
-      ],
-      "observations": [
-        {
-          "input_id": "4f77b95ba9e49c2eb4a53a0df0598c9742fcf00b53921c75be01cf89230b6d8a",
-          "version": "54fc2f1967451c0f1c75335dad504af6020391dd2dfad1dea56e60624ed9b5a2",
-          "title": "Cyber attack hits 'security focussed government agency'",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "4f77b95ba9e49c2eb4a53a0df0598c9742fcf00b53921c75be01cf89230b6d8a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [
-        "20261220-australia-home-affairs-cyber-incident"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-20T11:33:05+00:00",
       "first_seen_at": "2026-12-20T11:33:05+00:00"
     },
@@ -744168,6 +744016,47 @@
       "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
     {
+      "lead_id": "lead:3efa968f5f0dfd93400c3e05",
+      "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/19/55292_reuters_drones_attack_three.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29"
+      ],
+      "observations": [
+        {
+          "input_id": "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f",
+          "version": "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29",
+          "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [
+        "20261218-romania-black-sea-commercial-ships-attacks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T11:30:49+00:00",
+      "first_seen_at": "2026-12-19T11:30:49+00:00"
+    },
+    {
       "lead_id": "lead:dcc06afe71adfb14b99c669c",
       "title": "IMF announces $755M in support for DR Congo amid Ebola outbreak",
       "urls": [
@@ -744205,6 +744094,45 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-19T11:30:49+00:00",
+      "first_seen_at": "2026-12-19T11:30:49+00:00"
+    },
+    {
+      "lead_id": "lead:f3de6fd3936d8628d76a69af",
+      "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/19/55304_sybiga_condemns_russian_attack.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5"
+      ],
+      "observations": [
+        {
+          "input_id": "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643",
+          "version": "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5",
+          "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "LB.ua具体文章及乌外交部英乌文原始链接无法打开；检索摘要未替代原文，尚无实际读到的登记来源支撑该外交表态增量。",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-19T11:30:49+00:00",
       "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
@@ -745882,86 +745810,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-18T02:38:47+00:00",
       "first_seen_at": "2026-12-18T02:38:47+00:00"
-    },
-    {
-      "lead_id": "lead:1d44fbaf1c8e7a73e765d57f",
-      "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
-      "urls": [
-        "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8c6b64229e32a5c25f7713493701d7d0140c27ea1bf2361ce31434da7896b9e9"
-      ],
-      "observations": [
-        {
-          "input_id": "a587cd47751cf9b9b994d4fa06684e74cd1b3e05fa74878c33027e78ff7afc4a",
-          "version": "8c6b64229e32a5c25f7713493701d7d0140c27ea1bf2361ce31434da7896b9e9",
-          "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a587cd47751cf9b9b994d4fa06684e74cd1b3e05fa74878c33027e78ff7afc4a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "France24具体视频页不可访问；找到官方YouTube简介但未取得完整视频正文。",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:1dc1b93041b1d8582d72e34b",
-      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
-      "urls": [
-        "https://pina.com.fj/2026/12/17/the-loophole-fueling-overfishing-and-crew-abuse-at-sea/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b14d1837fa9a636ce3077257762f850f38e824d71753f1354c454ceb1f36ead0"
-      ],
-      "observations": [
-        {
-          "input_id": "edf4784f2859649c58f366d1b117d6ffd87a20f66da9db28f0ed38e56d0942e5",
-          "version": "b14d1837fa9a636ce3077257762f850f38e824d71753f1354c454ceb1f36ead0",
-          "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "edf4784f2859649c58f366d1b117d6ffd87a20f66da9db28f0ed38e56d0942e5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [
-        "20261217-pacific-high-seas-transshipment-reform-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
       "lead_id": "lead:2578c38abbbe6fc41bb777d0",
@@ -760444,6 +760292,45 @@
       "first_seen_at": null
     },
     {
+      "lead_id": "lead:68e4a8ce3b8f53968a79db88",
+      "title": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/houthi-drone-targets-gas-facility-in-jeddah-saudi-led-coalition/4164957"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b082b6fa7dfc4477f784fc240adc262693342b01a418e1a2d76b09f87ffa8079"
+      ],
+      "observations": [
+        {
+          "input_id": "226d8384f3fca0bf3d830a5152dcd0b8082f6bd32490905a19e96feb36a57e6d",
+          "version": "b082b6fa7dfc4477f784fc240adc262693342b01a418e1a2d76b09f87ffa8079",
+          "title": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "226d8384f3fca0bf3d830a5152dcd0b8082f6bd32490905a19e96feb36a57e6d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-20T11:33:08+00:00",
+      "first_seen_at": "2026-12-20T11:33:08+00:00"
+    },
+    {
       "lead_id": "lead:dfcd8230910c665679654f73",
       "title": "Zelenskyy says Russian attacks kill 4, injure 65 in past 24 hours",
       "urls": [
@@ -760561,84 +760448,6 @@
       "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:1c4d38cf85552c84ec2f6fa2",
-      "title": "¿Sabes cuáles son las principales normas legales publicadas hoy en el Diario Oficial El Peruano y que tienen impacto directo en tu quehacer cotidiano? Revisa la siguiente nota informativa.",
-      "urls": [
-        "https://elperuano.pe/noticia/311267-el-peruano-te-informa-consulta-aqui-las-principales-normas-legales-para-hoy-jueves-17-de-diciembre-del-2026"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9c31bfdb193569092d58777e7527a360b81e64a90c3c37e9faf874082f497a01"
-      ],
-      "observations": [
-        {
-          "input_id": "8f4177c0ee27d5e35d0ae0f51ecacfb77b22ede6089552ea956ca686c35422b0",
-          "version": "9c31bfdb193569092d58777e7527a360b81e64a90c3c37e9faf874082f497a01",
-          "title": "¿Sabes cuáles son las principales normas legales publicadas hoy en el Diario Oficial El Peruano y que tienen impacto directo en tu quehacer cotidiano? Revisa la siguiente nota informativa.",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8f4177c0ee27d5e35d0ae0f51ecacfb77b22ede6089552ea956ca686c35422b0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读秘鲁官方报刊17日法律汇总；含选举结案和劳动规则征求意见等不同决定。具体JNE决议页已打开但未取得可核读完整法条；该域名未列现行登记，待补官方决议及来源。",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:1d911eb7a3a885bda116c722",
-      "title": "Nunavut community brings youth together through dance | The Moment",
-      "urls": [
-        "https://www.cbc.ca/player/play/9.7465033?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3d4f07cfcc6460524192841028bdff2228fc948a88d93d4bd87628f83bd73333"
-      ],
-      "observations": [
-        {
-          "input_id": "109c671f5137d71db8fff411ce813292377c7412b50cdf8a9ce3ed0a0f44a21c",
-          "version": "3d4f07cfcc6460524192841028bdff2228fc948a88d93d4bd87628f83bd73333",
-          "title": "Nunavut community brings youth together through dance | The Moment",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "109c671f5137d71db8fff411ce813292377c7412b50cdf8a9ce3ed0a0f44a21c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "CBC原视频页不可访问；搜索仅取得第三方转述及简介，未取得原视频正文。",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
-    },
-    {
       "lead_id": "lead:1dc6e536f90cef15acd2199b",
       "title": "Canberra GPs given new powers to make 'life changing' ADHD diagnosis",
       "urls": [
@@ -760669,45 +760478,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-21T12:53:36.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
-    },
-    {
-      "lead_id": "lead:1e252ce9f2de58c3943c7521",
-      "title": "China hails US ties after G20 talks, despite tensions",
-      "urls": [
-        "https://www.channelnewsasia.com/east-asia/china-hails-us-ties-after-g20-talks-6722426"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "90c85408892af05c2ae01210c15ab282a13d5a2d24eaba437cd1b0b118007d34"
-      ],
-      "observations": [
-        {
-          "input_id": "816c4b92146a2f9cd15ec1d58735e2c6c6bdcfab5346d979419fe24976096bab",
-          "version": "90c85408892af05c2ae01210c15ab282a13d5a2d24eaba437cd1b0b118007d34",
-          "title": "China hails US ties after G20 talks, despite tensions",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "816c4b92146a2f9cd15ec1d58735e2c6c6bdcfab5346d979419fe24976096bab"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读CNA转引AFP，王毅表态实际日期16日；需继续比对中美双边会谈既有条目和中方原文，避免与G20已有记录重复，不认定贸易休战已经延长。",
       "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -761417,6 +761187,240 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-16T15:18:36+00:00",
       "first_seen_at": "2026-12-16T15:18:36+00:00"
+    },
+    {
+      "lead_id": "lead:5138c85a455f8151f992694d",
+      "title": "A PARTIR DE 2027 Diário da República Online vai disponibilizar segunda e terceira séries",
+      "urls": [
+        "https://cipra.gov.ao/noticias/3362/governo/a-partir-de-2027/diario-da-republica-online-vai-disponibilizar-segunda-e-terceira-series"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "62892b903ea02e74d789e41ef7b413ab714f17d56b886fa6efb15b85dc1a40f3"
+      ],
+      "observations": [
+        {
+          "input_id": "2359c0ba3cab580c52d532375459718c3ea1e0e445c931654fe132d2d4ab79aa",
+          "version": "62892b903ea02e74d789e41ef7b413ab714f17d56b886fa6efb15b85dc1a40f3",
+          "title": "A PARTIR DE 2027 Diário da República Online vai disponibilizar segunda e terceira séries",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2359c0ba3cab580c52d532375459718c3ea1e0e445c931654fe132d2d4ab79aa"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "已核读安哥拉CIPRA政府公告，涉及2027年政府公报开放计划，但该域名未列入现行官方证据门禁明确名单，尚未找到已登记替代原文。",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:514fb30301de7e9750208884",
+      "title": "ECB presents new euro banknotes",
+      "urls": [
+        "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7cddd3155f31260fc7e5f9080a45a8974fdcf7ab5a07cb18f53d68c80e50c43d"
+      ],
+      "observations": [
+        {
+          "input_id": "55f8db41cb5b109905af00321074f94a879faa31454857912d9c803f94f4b30d",
+          "version": "7cddd3155f31260fc7e5f9080a45a8974fdcf7ab5a07cb18f53d68c80e50c43d",
+          "title": "ECB presents new euro banknotes",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "55f8db41cb5b109905af00321074f94a879faa31454857912d9c803f94f4b30d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:51ea77d9571c35ca28a990b3",
+      "title": "Angajaţii combinatului siderurgic Liberty Galaţi ar urma să primească miercuri sau joi o parte din salariile restante",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/romania/angajatii-combinatului-siderurgic-liberty-galati-ar-urma-sa-primeasca-miercuri-sau-joi-o-parte-din-salariile-restante-id239082.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1fc9d9a8cb0742de2b9778bd2fd732d4199e7ae1b6ea162deafd3eccdfbf6f4a"
+      ],
+      "observations": [
+        {
+          "input_id": "5fa7e6c62e067c0e6d09934564ccece36ae54f7cbb2f0766969fafa28e440ba0",
+          "version": "1fc9d9a8cb0742de2b9778bd2fd732d4199e7ae1b6ea162deafd3eccdfbf6f4a",
+          "title": "Angajaţii combinatului siderurgic Liberty Galaţi ar urma să primească miercuri sau joi o parte din salariile restante",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "5fa7e6c62e067c0e6d09934564ccece36ae54f7cbb2f0766969fafa28e440ba0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:54654e2789b3e4bd6ea7cc0e",
+      "title": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
+      "urls": [
+        "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4002add23e0a47b79fd8dc85670e17a3a64316b734d3dffb01a200360a79ac42"
+      ],
+      "observations": [
+        {
+          "input_id": "710be6946ac6715446b074cb7e264599459c6236215b276e7b582b8df7efbf9f",
+          "version": "4002add23e0a47b79fd8dc85670e17a3a64316b734d3dffb01a200360a79ac42",
+          "title": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "710be6946ac6715446b074cb7e264599459c6236215b276e7b582b8df7efbf9f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:55b41874dfa4a7279f477f5e",
+      "title": "Pre-Charge Engagement: FAQ",
+      "urls": [
+        "https://www.gov.uk/government/news/pre-charge-engagement-faq"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9b6a154321ed217d98353a3f9da2f101ce724da0cfef54517f29f1b92585c879"
+      ],
+      "observations": [
+        {
+          "input_id": "bce6b4d58de63a51e32459c514c6673edd274083b0b4903a9d4db5bb8ac9f167",
+          "version": "9b6a154321ed217d98353a3f9da2f101ce724da0cfef54517f29f1b92585c879",
+          "title": "Pre-Charge Engagement: FAQ",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "bce6b4d58de63a51e32459c514c6673edd274083b0b4903a9d4db5bb8ac9f167"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:56a163ccbf62c4b6b8e3e62a",
+      "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
+      "urls": [
+        "https://nairametrics.com/2026/12/14/fg-launches-phase-two-of-national-single-window-expands-digital-trade-platform/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eac8f76fde2824d44da89d97db864b3718627c5131f6c73f04f6af9f84713274"
+      ],
+      "observations": [
+        {
+          "input_id": "fbb049ca0b0a75cc56bfe4abed685bc96980d5889a77a4a6df1a3e31305d46e3",
+          "version": "eac8f76fde2824d44da89d97db864b3718627c5131f6c73f04f6af9f84713274",
+          "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "fbb049ca0b0a75cc56bfe4abed685bc96980d5889a77a4a6df1a3e31305d46e3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "已读Nairametrics关于第二阶段数字贸易窗口的具体报道及尼日利亚出口促进委员会登记页面，二者域名不在当前证据通道名单，未核读到登记来源对该阶段启动的直接证据。",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
     },
     {
       "lead_id": "lead:22b24fd80da97ed9f4ebd986",

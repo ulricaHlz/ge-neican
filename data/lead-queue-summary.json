@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T08:57:26+00:00",
+  "generated_at": "2026-12-21T09:02:00+00:00",
   "counts": {
-    "held": 77,
-    "pending": 18235,
-    "processed": 654,
+    "held": 73,
+    "pending": 18232,
+    "processed": 656,
     "recheck_due": 148,
-    "retry_due": 203,
-    "update_candidate": 33
+    "retry_due": 207,
+    "update_candidate": 34
   },
   "items": [
     {
-      "lead_id": "lead:2ac2c46efca94783f2e68af7",
-      "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
+      "lead_id": "lead:3efa968f5f0dfd93400c3e05",
+      "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
       "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261218/4510910_1.html"
+        "https://en.lb.ua/news/2026/12/19/55292_reuters_drones_attack_three.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,32 +22,112 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "90491d7d467a99329fe3822f2435b54b3c18ed729e33b55a3eb271171db85f59"
+        "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29"
       ],
       "observations": [
         {
-          "input_id": "e8db7746176bcb92ae829dccb89ee15034e2a62d1c2409dc6a77c21c963bf7c9",
-          "version": "90491d7d467a99329fe3822f2435b54b3c18ed729e33b55a3eb271171db85f59",
-          "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
+          "input_id": "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f",
+          "version": "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29",
+          "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "e8db7746176bcb92ae829dccb89ee15034e2a62d1c2409dc6a77c21c963bf7c9"
+        "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-19T08:33:20.916133+00:00",
+      "retry_at": "2026-12-21T09:01:04.872000+00:00",
+      "related_event_ids": [
+        "20261218-romania-black-sea-commercial-ships-attacks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T11:30:49+00:00",
+      "first_seen_at": "2026-12-19T11:30:49+00:00"
+    },
+    {
+      "lead_id": "lead:f3de6fd3936d8628d76a69af",
+      "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/19/55304_sybiga_condemns_russian_attack.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5"
+      ],
+      "observations": [
+        {
+          "input_id": "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643",
+          "version": "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5",
+          "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开LB.ua具体URL失败；已知原黑海商船事件有公开记录，但未读到乌外长具体声明，不把标题当增量。",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-18T05:07:23+00:00",
-      "first_seen_at": "2026-12-18T05:07:23+00:00"
+      "latest_observed_at": "2026-12-19T11:30:49+00:00",
+      "first_seen_at": "2026-12-19T11:30:49+00:00"
+    },
+    {
+      "lead_id": "lead:a96b1779e0ae304cac195314",
+      "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf"
+      ],
+      "observations": [
+        {
+          "input_id": "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225",
+          "version": "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf",
+          "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开ABC具体链接失败，未核读慈善机构捐赠与Woolworths网络事件的关系，未确认是否构成新事实。",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T03:30:33+00:00",
+      "first_seen_at": "2026-12-19T03:30:33+00:00"
     },
     {
       "lead_id": "lead:4528a620b8433d256877cb88",
@@ -245,47 +325,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-18T05:07:23+00:00",
-      "first_seen_at": "2026-12-18T05:07:23+00:00"
-    },
-    {
-      "lead_id": "lead:f4535473cca3c371bd2fec0c",
-      "title": "Pacific Islands Forum defends exclusion of Taiwan",
-      "urls": [
-        "https://pina.com.fj/2026/12/18/pacific-islands-forum-defends-exclusion-of-taiwan/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "931cb4abade56c640ff211d06a25405b14c2f932a1986544b1ae6663226ffc0f"
-      ],
-      "observations": [
-        {
-          "input_id": "dcdab8d8406dd678c295832e905ec4ab8c9e53ca5dc2b56427866f53c1ce057e",
-          "version": "931cb4abade56c640ff211d06a25405b14c2f932a1986544b1ae6663226ffc0f",
-          "title": "Pacific Islands Forum defends exclusion of Taiwan",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "dcdab8d8406dd678c295832e905ec4ab8c9e53ca5dc2b56427866f53c1ce057e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-20T00:39:31.899448+00:00",
-      "related_event_ids": [
-        "20261216-pif-partnership-streams-taiwan"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-18T05:07:23+00:00",
       "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
@@ -530,10 +569,10 @@
       "first_seen_at": "2026-12-18T02:38:53+00:00"
     },
     {
-      "lead_id": "lead:cc03620707aa5c9ea9ffc02a",
-      "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+      "lead_id": "lead:2eb66be891d8f07b408c077d",
+      "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule",
       "urls": [
-        "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290"
+        "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -541,79 +580,194 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a665d9c2ad6051139e92c41d9d59cb7d224b4c27e60e2a6d8b2fa6c55a975a5b"
+        "98d1616627a4b88dc509d2e8f7e2823827aef46694dba3c9b215a7daa935039b"
       ],
       "observations": [
         {
-          "input_id": "ca50b325014e950ee18397a5afcbdcb66f82f607fbaeedd8613e90c1965433cc",
-          "version": "a665d9c2ad6051139e92c41d9d59cb7d224b4c27e60e2a6d8b2fa6c55a975a5b",
-          "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+          "input_id": "d5f4e6c28b98450637af8c5c274fb214735ce55bd1128a954d63d228570e600c",
+          "version": "98d1616627a4b88dc509d2e8f7e2823827aef46694dba3c9b215a7daa935039b",
+          "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule",
           "needs_review": true,
-          "decision": "approved"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "ca50b325014e950ee18397a5afcbdcb66f82f607fbaeedd8613e90c1965433cc"
+        "d5f4e6c28b98450637af8c5c274fb214735ce55bd1128a954d63d228570e600c"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-19T20:36:16.973290+00:00",
-      "related_event_ids": [
-        "20261206-drc-who-ebola-conflict-warning"
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:2f21002c5bd62d2d7b13a167",
+      "title": "Tenis: Novak Djokovic, la a 22-a participare (record) la Openul Australiei, în 2027",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/sport/tenis-novak-djokovic-la-a-22-a-participare-record-la-openul-australiei-in-2027-id238803.html"
       ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "449fe73027ed95ec3a5740ef0a4230945870137823bbcb642ba24f423d9791f3"
+      ],
+      "observations": [
+        {
+          "input_id": "bca69b66e5343ad07e01d57f0526a997b4dec6cee203c317b3f431d5b3836e9b",
+          "version": "449fe73027ed95ec3a5740ef0a4230945870137823bbcb642ba24f423d9791f3",
+          "title": "Tenis: Novak Djokovic, la a 22-a participare (record) la Openul Australiei, în 2027",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "bca69b66e5343ad07e01d57f0526a997b4dec6cee203c317b3f431d5b3836e9b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:2f6e53beaf39fbf8f9620f34",
+      "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
+      "urls": [
+        "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f50586fb2935f385f5b954dd0b89eab0562e02a98b6a742a949021a4b1404614"
+      ],
+      "observations": [
+        {
+          "input_id": "0d0a664f54e57dcafa353757b3a2069dbad1804b5cc4ca3d735bb5337ba266cd",
+          "version": "f50586fb2935f385f5b954dd0b89eab0562e02a98b6a742a949021a4b1404614",
+          "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "0d0a664f54e57dcafa353757b3a2069dbad1804b5cc4ca3d735bb5337ba266cd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:2faa31e9b7600c7177b8d01d",
+      "title": "Lagos instals 1,000ft mast to improve traffic radio",
+      "urls": [
+        "https://punchng.com/lagos-instals-1000ft-mast-to-improve-traffic-radio/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "53a2c7f72af1dd26cf51877c5132d1fc0926b6fe12ab38c41a1f079ec24e3759"
+      ],
+      "observations": [
+        {
+          "input_id": "31f58950c97ea88452e6194553c056a28fb95a68d49013b281248d3955b1fc26",
+          "version": "53a2c7f72af1dd26cf51877c5132d1fc0926b6fe12ab38c41a1f079ec24e3759",
+          "title": "Lagos instals 1,000ft mast to improve traffic radio",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "31f58950c97ea88452e6194553c056a28fb95a68d49013b281248d3955b1fc26"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:2fc7eb775e30e17091975718",
+      "title": "Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway",
+      "urls": [
+        "https://www.pbs.org/newshour/nation/asian-communities-from-u-s-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "91091be3f9a74f848d17212699bc7286259493587e6a9a305cfdebf6113f4eea"
+      ],
+      "observations": [
+        {
+          "input_id": "a38c15d53bf7285156eb31cee3a5008bcf99960d0e3487fbb2c2cc793167d438",
+          "version": "91091be3f9a74f848d17212699bc7286259493587e6a9a305cfdebf6113f4eea",
+          "title": "Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a38c15d53bf7285156eb31cee3a5008bcf99960d0e3487fbb2c2cc793167d438"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS原文及同标题AP替代原文均返回不可访问；检索摘要疑似已有地铁案社会反响，不能确认是否有新实质数据，保留未解决。",
+      "retry_at": "2026-12-14T04:49:39.932000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-18T02:38:47+00:00",
-      "first_seen_at": "2026-12-18T02:38:47+00:00"
-    },
-    {
-      "lead_id": "lead:4c208a148c94152ea76af1c1",
-      "title": "House Passes Moolenaar’s Bill to Ban Chinese Vehicles from the United States",
-      "urls": [
-        "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-s-bill-to-ban-chinese-vehicles-from-the-united-states"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f391775ded599c921ad40ec708c841d0a30e02b6e310f7b7ec15cbcbf5b7e71a"
-      ],
-      "observations": [
-        {
-          "input_id": "dca8ffe17c36af88272b9907aa5a0ac6807ad6a88c263af5eb7a90f9e2872999",
-          "version": "f391775ded599c921ad40ec708c841d0a30e02b6e310f7b7ec15cbcbf5b7e71a",
-          "title": "House Passes Moolenaar’s Bill to Ban Chinese Vehicles from the United States",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "dca8ffe17c36af88272b9907aa5a0ac6807ad6a88c263af5eb7a90f9e2872999"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-10T02:54:18+00:00",
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:4cc5dadcc264f3406abb7d31",
-      "title": "Zaporizhzhia Regional Administration Chief Says Orikhiv Has Not Been Captured by Russia",
+      "lead_id": "lead:300a89cea7ef58de5c75df11",
+      "title": "US stocks finish mixed as Fed raises interest rates",
       "urls": [
-        "https://en.lb.ua/news/2026/12/09/53730_zaporizhzhia_regional.html"
+        "https://www.aa.com.tr/en/americas/us-stocks-finish-mixed-as-fed-raises-interest-rates/4153741"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -621,175 +775,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "124a91f9beb560968d98e4e004ba4243a7a9ba9ae92394490969567ce0f37189"
+        "f251b014d41aace365bd45d2bbfaf16d2e5065622f839573d976290a2bef51bb"
       ],
       "observations": [
         {
-          "input_id": "1ffdfd45960da35a6ec458de86c459e02cfa0871aa954c403a73ff5a5da0afac",
-          "version": "124a91f9beb560968d98e4e004ba4243a7a9ba9ae92394490969567ce0f37189",
-          "title": "Zaporizhzhia Regional Administration Chief Says Orikhiv Has Not Been Captured by Russia",
+          "input_id": "cbc6e25060ce49c8ae0c3a533bea1df87ca0c54a48cccb1921eb7cd14ef2130a",
+          "version": "f251b014d41aace365bd45d2bbfaf16d2e5065622f839573d976290a2bef51bb",
+          "title": "US stocks finish mixed as Fed raises interest rates",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1ffdfd45960da35a6ec458de86c459e02cfa0871aa954c403a73ff5a5da0afac"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:4d232684a94c9e09315f4239",
-      "title": "India boasts growth in 2026 report card, but who benefits?",
-      "urls": [
-        "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "98edb8cfdbba8d5f227cbe2ba8562b1a9ec76b48ee9f16d88cde4884cabcf745"
-      ],
-      "observations": [
-        {
-          "input_id": "2da8bbf85c3a6c41d252c7ce1d052d16eb02d466c54eee893eb38b0be62b280c",
-          "version": "98edb8cfdbba8d5f227cbe2ba8562b1a9ec76b48ee9f16d88cde4884cabcf745",
-          "title": "India boasts growth in 2026 report card, but who benefits?",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2da8bbf85c3a6c41d252c7ce1d052d16eb02d466c54eee893eb38b0be62b280c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:4f2438489c03660348be7f91",
-      "title": "Moțiune simplă împotriva ministrului Agriculturii, la începutul săptămânii viitoare",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/motiune-simpla-impotriva-ministrului-agriculturii-la-inceputul-saptamanii-viitoare-id238826.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a6963d6117daaddf94f15a541b10a11ce2090a87bf2c7cb9f98fb5397ee7d664"
-      ],
-      "observations": [
-        {
-          "input_id": "9af9df3e58bf7f9cc14864757a63ea8d1feda3638d14d5aef552b8cfa1779758",
-          "version": "a6963d6117daaddf94f15a541b10a11ce2090a87bf2c7cb9f98fb5397ee7d664",
-          "title": "Moțiune simplă împotriva ministrului Agriculturii, la începutul săptămânii viitoare",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "9af9df3e58bf7f9cc14864757a63ea8d1feda3638d14d5aef552b8cfa1779758"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:4fd594c34d46d853675fe34c",
-      "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
-      "urls": [
-        "https://www.dawn.com/news/2050092/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "de6c1b26ecd03c3ee4e828eba7f45469c5033e5428784c7c752b0607c2fadd6d"
-      ],
-      "observations": [
-        {
-          "input_id": "e5c7e034669a47501fd7001dcd4bc875a61d3c683ef543125523f98ecc618a4f",
-          "version": "de6c1b26ecd03c3ee4e828eba7f45469c5033e5428784c7c752b0607c2fadd6d",
-          "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e5c7e034669a47501fd7001dcd4bc875a61d3c683ef543125523f98ecc618a4f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
-      "lead_id": "lead:50759874abc422ba8a1ee19d",
-      "title": "Government moves to recover stolen public wealth",
-      "urls": [
-        "https://www.sibconline.com.sb/government-moves-to-recover-stolen-public-wealth/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "384a49fff045abb21f2b77d8354e488efcf7228b94edaf05283a203dee9a9c5b"
-      ],
-      "observations": [
-        {
-          "input_id": "8436865814ed9c75d99af604665050eded044856ecbb0576f2835800759f9d57",
-          "version": "384a49fff045abb21f2b77d8354e488efcf7228b94edaf05283a203dee9a9c5b",
-          "title": "Government moves to recover stolen public wealth",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8436865814ed9c75d99af604665050eded044856ecbb0576f2835800759f9d57"
+        "cbc6e25060ce49c8ae0c3a533bea1df87ca0c54a48cccb1921eb7cd14ef2130a"
       ],
       "channels": [
         "discovery"
@@ -805,31 +803,31 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     }
   ],
-  "remaining_actionable": 18599,
+  "remaining_actionable": 18601,
   "priority_item_ids": [
-    "lead:2ac2c46efca94783f2e68af7",
+    "lead:3efa968f5f0dfd93400c3e05",
+    "lead:f3de6fd3936d8628d76a69af",
+    "lead:a96b1779e0ae304cac195314",
     "lead:4528a620b8433d256877cb88",
     "lead:6e677ab9f334508bdedae79a",
     "lead:8c40b5dc0d82cc72eef14e17",
     "lead:c233fe656337204934685f2a",
     "lead:ed1eee559847fe90b6d867e8",
-    "lead:f4535473cca3c371bd2fec0c",
     "lead:0951c084b481962ebf61cfbf",
     "lead:6b6527d328edd5baf8d0da57",
     "lead:7194b7a538325488426d702a",
     "lead:957c9c9359836c55d9393e88",
     "lead:d7b96f5006153893e52e1598",
-    "lead:f7174b2942f3f308cc5eca7e",
-    "lead:cc03620707aa5c9ea9ffc02a"
+    "lead:f7174b2942f3f308cc5eca7e"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:4c208a148c94152ea76af1c1",
-    "lead:4cc5dadcc264f3406abb7d31",
-    "lead:4d232684a94c9e09315f4239",
-    "lead:4f2438489c03660348be7f91",
-    "lead:4fd594c34d46d853675fe34c",
-    "lead:50759874abc422ba8a1ee19d"
+    "lead:2eb66be891d8f07b408c077d",
+    "lead:2f21002c5bd62d2d7b13a167",
+    "lead:2f6e53beaf39fbf8f9620f34",
+    "lead:2faa31e9b7600c7177b8d01d",
+    "lead:2fc7eb775e30e17091975718",
+    "lead:300a89cea7ef58de5c75df11"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124850

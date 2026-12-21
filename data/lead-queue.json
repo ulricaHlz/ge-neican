@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T08:57:26+00:00",
+  "generated_at": "2026-12-21T09:02:00+00:00",
   "counts": {
-    "held": 77,
-    "pending": 18235,
-    "processed": 654,
+    "held": 73,
+    "pending": 18232,
+    "processed": 656,
     "recheck_due": 148,
-    "retry_due": 203,
-    "update_candidate": 33
+    "retry_due": 207,
+    "update_candidate": 34
   },
   "entries": [
     {
-      "lead_id": "lead:2ac2c46efca94783f2e68af7",
-      "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
+      "lead_id": "lead:3efa968f5f0dfd93400c3e05",
+      "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
       "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261218/4510910_1.html"
+        "https://en.lb.ua/news/2026/12/19/55292_reuters_drones_attack_three.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,32 +22,112 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "90491d7d467a99329fe3822f2435b54b3c18ed729e33b55a3eb271171db85f59"
+        "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29"
       ],
       "observations": [
         {
-          "input_id": "e8db7746176bcb92ae829dccb89ee15034e2a62d1c2409dc6a77c21c963bf7c9",
-          "version": "90491d7d467a99329fe3822f2435b54b3c18ed729e33b55a3eb271171db85f59",
-          "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
+          "input_id": "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f",
+          "version": "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29",
+          "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "e8db7746176bcb92ae829dccb89ee15034e2a62d1c2409dc6a77c21c963bf7c9"
+        "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-19T08:33:20.916133+00:00",
+      "retry_at": "2026-12-21T09:01:04.872000+00:00",
+      "related_event_ids": [
+        "20261218-romania-black-sea-commercial-ships-attacks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T11:30:49+00:00",
+      "first_seen_at": "2026-12-19T11:30:49+00:00"
+    },
+    {
+      "lead_id": "lead:f3de6fd3936d8628d76a69af",
+      "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/19/55304_sybiga_condemns_russian_attack.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5"
+      ],
+      "observations": [
+        {
+          "input_id": "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643",
+          "version": "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5",
+          "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开LB.ua具体URL失败；已知原黑海商船事件有公开记录，但未读到乌外长具体声明，不把标题当增量。",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-18T05:07:23+00:00",
-      "first_seen_at": "2026-12-18T05:07:23+00:00"
+      "latest_observed_at": "2026-12-19T11:30:49+00:00",
+      "first_seen_at": "2026-12-19T11:30:49+00:00"
+    },
+    {
+      "lead_id": "lead:a96b1779e0ae304cac195314",
+      "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf"
+      ],
+      "observations": [
+        {
+          "input_id": "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225",
+          "version": "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf",
+          "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开ABC具体链接失败，未核读慈善机构捐赠与Woolworths网络事件的关系，未确认是否构成新事实。",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T03:30:33+00:00",
+      "first_seen_at": "2026-12-19T03:30:33+00:00"
     },
     {
       "lead_id": "lead:4528a620b8433d256877cb88",
@@ -245,47 +325,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-18T05:07:23+00:00",
-      "first_seen_at": "2026-12-18T05:07:23+00:00"
-    },
-    {
-      "lead_id": "lead:f4535473cca3c371bd2fec0c",
-      "title": "Pacific Islands Forum defends exclusion of Taiwan",
-      "urls": [
-        "https://pina.com.fj/2026/12/18/pacific-islands-forum-defends-exclusion-of-taiwan/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "931cb4abade56c640ff211d06a25405b14c2f932a1986544b1ae6663226ffc0f"
-      ],
-      "observations": [
-        {
-          "input_id": "dcdab8d8406dd678c295832e905ec4ab8c9e53ca5dc2b56427866f53c1ce057e",
-          "version": "931cb4abade56c640ff211d06a25405b14c2f932a1986544b1ae6663226ffc0f",
-          "title": "Pacific Islands Forum defends exclusion of Taiwan",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "dcdab8d8406dd678c295832e905ec4ab8c9e53ca5dc2b56427866f53c1ce057e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-20T00:39:31.899448+00:00",
-      "related_event_ids": [
-        "20261216-pif-partnership-streams-taiwan"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-18T05:07:23+00:00",
       "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
@@ -528,47 +567,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-18T02:38:53+00:00",
       "first_seen_at": "2026-12-18T02:38:53+00:00"
-    },
-    {
-      "lead_id": "lead:cc03620707aa5c9ea9ffc02a",
-      "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a665d9c2ad6051139e92c41d9d59cb7d224b4c27e60e2a6d8b2fa6c55a975a5b"
-      ],
-      "observations": [
-        {
-          "input_id": "ca50b325014e950ee18397a5afcbdcb66f82f607fbaeedd8613e90c1965433cc",
-          "version": "a665d9c2ad6051139e92c41d9d59cb7d224b4c27e60e2a6d8b2fa6c55a975a5b",
-          "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ca50b325014e950ee18397a5afcbdcb66f82f607fbaeedd8613e90c1965433cc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-19T20:36:16.973290+00:00",
-      "related_event_ids": [
-        "20261206-drc-who-ebola-conflict-warning"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-18T02:38:47+00:00",
-      "first_seen_at": "2026-12-18T02:38:47+00:00"
     },
     {
       "lead_id": "lead:f5e18acc20f32aa2eee8856a",
@@ -961,6 +959,47 @@
       "retry_at": "2026-12-19T02:41:07.240304+00:00",
       "related_event_ids": [
         "20261217-fed-regulatory-threshold-indexing-proposal"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-17T20:30:52+00:00",
+      "first_seen_at": "2026-12-17T20:30:52+00:00"
+    },
+    {
+      "lead_id": "lead:834bcdcf6198dac2ddda918c",
+      "title": "House and Senate Pass Moolenaar’s Ban on Chinese Autos",
+      "urls": [
+        "https://chinaselectcommittee.house.gov/media/press-releases/house-and-senate-pass-moolenaar-s-ban-on-chinese-autos"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4f702fe0b62d6ba7d649b2745aecf10b2fdda5085dcdce5e381dbf2f7fdba33f"
+      ],
+      "observations": [
+        {
+          "input_id": "5a07409a8fb7b66ac7f3122e24bda187c038e46e6f4c15d20d1fd0d1f86ef287",
+          "version": "4f702fe0b62d6ba7d649b2745aecf10b2fdda5085dcdce5e381dbf2f7fdba33f",
+          "title": "House and Senate Pass Moolenaar’s Ban on Chinese Autos",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "5a07409a8fb7b66ac7f3122e24bda187c038e46e6f4c15d20d1fd0d1f86ef287"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261209-us-connected-vehicle-security-act"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -6073,6 +6112,47 @@
       "first_seen_at": "2026-12-12T17:56:18+00:00"
     },
     {
+      "lead_id": "lead:aeaacc750bbd540ca9e4c0e0",
+      "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/un-warns-syria-s-transition-needs-greater-inclusion-accountability-and-economic-recovery/4156433"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846"
+      ],
+      "observations": [
+        {
+          "input_id": "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01",
+          "version": "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846",
+          "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
+      "related_event_ids": [
+        "20261211-syria-un-humanitarian-needs-briefing"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
+    },
+    {
       "lead_id": "lead:34a3827d0dec812bf2e6ff30",
       "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
       "urls": [
@@ -6225,6 +6305,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:a92a5f3f65196f92d286510c",
+      "title": "Poland bans nighttime sale of alcohol",
+      "urls": [
+        "https://www.channelnewsasia.com/world/poland-alcohol-ban-sale-night-law-nawrocki-6711176"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6082ff1750618a81c13783835bd1adb41cdbc232b425ded0893c67d6fb3e1021"
+      ],
+      "observations": [
+        {
+          "input_id": "d530a89a77f611d0d6692b21a7f028f540d8d12cc75bfb8e26cb227bef4fd243",
+          "version": "6082ff1750618a81c13783835bd1adb41cdbc232b425ded0893c67d6fb3e1021",
+          "title": "Poland bans nighttime sale of alcohol",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d530a89a77f611d0d6692b21a7f028f540d8d12cc75bfb8e26cb227bef4fd243"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
+      "related_event_ids": [
+        "20261211-poland-night-alcohol-sales-law"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-12T05:46:29+00:00",
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
@@ -7785,45 +7906,6 @@
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T11:08:51+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:155f2ba6005651cdf7ceb808",
-      "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
-      "urls": [
-        "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3d03971c156d38a72ee3740d2f93412694c2b909911d7feae1ac51bffbbde94a"
-      ],
-      "observations": [
-        {
-          "input_id": "b79a869d62508309737df3df8f2f4b232a9b1c57cd57a3edea835c0dfeb35116",
-          "version": "3d03971c156d38a72ee3740d2f93412694c2b909911d7feae1ac51bffbbde94a",
-          "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b79a869d62508309737df3df8f2f4b232a9b1c57cd57a3edea835c0dfeb35116"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "核读Dawn 12月8日巴方总理及新闻部长单方战果说法；原20261208-nimroz-airstrike-statements已记录双方相互矛盾的归责及行动。具体人数及行动对象的差异尚未核定，不能覆盖原事实。",
-      "retry_at": "2026-12-13T12:54:44.413000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
@@ -175819,45 +175901,6 @@
       ],
       "candidate_ids": [
         "b29fc34d26d49721195e6be3b550da88e95c4c6364441f968f8f60e8268d003f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T20:30:52+00:00",
-      "first_seen_at": "2026-12-17T20:30:52+00:00"
-    },
-    {
-      "lead_id": "lead:834bcdcf6198dac2ddda918c",
-      "title": "House and Senate Pass Moolenaar’s Ban on Chinese Autos",
-      "urls": [
-        "https://chinaselectcommittee.house.gov/media/press-releases/house-and-senate-pass-moolenaar-s-ban-on-chinese-autos"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4f702fe0b62d6ba7d649b2745aecf10b2fdda5085dcdce5e381dbf2f7fdba33f"
-      ],
-      "observations": [
-        {
-          "input_id": "5a07409a8fb7b66ac7f3122e24bda187c038e46e6f4c15d20d1fd0d1f86ef287",
-          "version": "4f702fe0b62d6ba7d649b2745aecf10b2fdda5085dcdce5e381dbf2f7fdba33f",
-          "title": "House and Senate Pass Moolenaar’s Ban on Chinese Autos",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "5a07409a8fb7b66ac7f3122e24bda187c038e46e6f4c15d20d1fd0d1f86ef287"
       ],
       "channels": [
         "discovery"
@@ -450238,45 +450281,6 @@
       "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:beef48cec364c76dc224c934",
-      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0"
-      ],
-      "observations": [
-        {
-          "input_id": "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6",
-          "version": "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0",
-          "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "半岛电视台视频具体页无法打开；标题疑似同已覆盖停火，但无法核对视频是否有额外主张。",
-      "retry_at": "2026-12-13T08:55:14.898000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T05:46:31+00:00",
-      "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
       "lead_id": "lead:c5c54d8041e35bcc27eddbb4",
       "title": "Anthony Joshua defeats Tyson Fury: WBA Heavyweight boxing fight – updates",
       "urls": [
@@ -467203,6 +467207,84 @@
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
+      "lead_id": "lead:a82ba9a791d0b0f145884a40",
+      "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
+      "urls": [
+        "https://www.thedailystar.net/news/world/news/modi-kicks-trip-repair-canada-ties-boost-trade-toronto-mega-rally-4358811"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2db128e08c50a27351ff00fccb454e6d0c1c7497ff1b47e17fe9e00b77d331a2"
+      ],
+      "observations": [
+        {
+          "input_id": "350d570c686f0f185de83c4fcd17b260e0c465a56b55840ff4257fcdac9eb2cd",
+          "version": "2db128e08c50a27351ff00fccb454e6d0c1c7497ff1b47e17fe9e00b77d331a2",
+          "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "350d570c686f0f185de83c4fcd17b260e0c465a56b55840ff4257fcdac9eb2cd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开Daily Star具体链接失败，另检索12月11日莫迪访加多伦多集会未获该文全文；既有12月12日自贸协定谈判完成事件，不凭标题断定旧访问信息重复。",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
+      "lead_id": "lead:a85cb7fa0ae42f81ba5f6ea8",
+      "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
+      "urls": [
+        "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "42b8d06a297799e2c7e97c78805673a02b377c027335c5855388f855043b7971"
+      ],
+      "observations": [
+        {
+          "input_id": "7c70dc73127540a3c1372739716c68474ec411c3e70cac93c5fc9bcea563661e",
+          "version": "42b8d06a297799e2c7e97c78805673a02b377c027335c5855388f855043b7971",
+          "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7c70dc73127540a3c1372739716c68474ec411c3e70cac93c5fc9bcea563661e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开DW具体链接失败，另检索克林拜尔辞去党魁的12月11日至12日消息未取得具体可靠正文；不能判定辞职是否已经发生。",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
+    },
+    {
       "lead_id": "lead:a8e110d1b2cbd1bc619e0666",
       "title": "China bleibt 25 Jahre nach WTO-Beitritt ein schwieriger Handelspartner",
       "urls": [
@@ -467240,6 +467322,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-12T05:46:29+00:00",
       "first_seen_at": "2026-12-11T10:08:58+00:00"
+    },
+    {
+      "lead_id": "lead:a90bb5a6cf1d6061dbda3cd8",
+      "title": "Elevii trebuie să aibă o notă la purtare pe fiecare Modul",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/romania/elevii-trebuie-sa-aiba-o-nota-la-purtare-pe-fiecare-modul-id238964.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d6b8631a50f36f74d9e32e8e95342b3e30df33f0fb5b7f848030fca3c6b84d91"
+      ],
+      "observations": [
+        {
+          "input_id": "04416296bd489e4fffd59bc9d08d38e04fb3cdba8f0d16955d18f875313209f6",
+          "version": "d6b8631a50f36f74d9e32e8e95342b3e30df33f0fb5b7f848030fca3c6b84d91",
+          "title": "Elevii trebuie să aibă o notă la purtare pe fiecare Modul",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "04416296bd489e4fffd59bc9d08d38e04fb3cdba8f0d16955d18f875313209f6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开罗马尼亚广播电台文章失败；检索学生每模块操行评分规定未取得对应正文，不能判断政策阶段。",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T05:46:29+00:00",
+      "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
     {
       "lead_id": "lead:aa946412bcc5c0f9767de5a0",
@@ -535219,45 +535340,6 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:4c208a148c94152ea76af1c1",
-      "title": "House Passes Moolenaar’s Bill to Ban Chinese Vehicles from the United States",
-      "urls": [
-        "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-s-bill-to-ban-chinese-vehicles-from-the-united-states"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f391775ded599c921ad40ec708c841d0a30e02b6e310f7b7ec15cbcbf5b7e71a"
-      ],
-      "observations": [
-        {
-          "input_id": "dca8ffe17c36af88272b9907aa5a0ac6807ad6a88c263af5eb7a90f9e2872999",
-          "version": "f391775ded599c921ad40ec708c841d0a30e02b6e310f7b7ec15cbcbf5b7e71a",
-          "title": "House Passes Moolenaar’s Bill to Ban Chinese Vehicles from the United States",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "dca8ffe17c36af88272b9907aa5a0ac6807ad6a88c263af5eb7a90f9e2872999"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
-    },
-    {
       "lead_id": "lead:4cc5dadcc264f3406abb7d31",
       "title": "Zaporizhzhia Regional Administration Chief Says Orikhiv Has Not Been Captured by Russia",
       "urls": [
@@ -535412,45 +535494,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-10T02:54:18+00:00",
       "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
-      "lead_id": "lead:4fd594c34d46d853675fe34c",
-      "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
-      "urls": [
-        "https://www.dawn.com/news/2050092/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "de6c1b26ecd03c3ee4e828eba7f45469c5033e5428784c7c752b0607c2fadd6d"
-      ],
-      "observations": [
-        {
-          "input_id": "e5c7e034669a47501fd7001dcd4bc875a61d3c683ef543125523f98ecc618a4f",
-          "version": "de6c1b26ecd03c3ee4e828eba7f45469c5033e5428784c7c752b0607c2fadd6d",
-          "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e5c7e034669a47501fd7001dcd4bc875a61d3c683ef543125523f98ecc618a4f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
       "lead_id": "lead:50759874abc422ba8a1ee19d",
@@ -682609,6 +682652,45 @@
       "first_seen_at": "2026-12-07T17:24:59+00:00"
     },
     {
+      "lead_id": "lead:84b8c01a7c9a494f21b9c128",
+      "title": "Após 42 dias sem novos casos, Nigéria se declara livre do ebola",
+      "urls": [
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/apos-42-dias-sem-novos-casos-nigeria-se-declara-livre-do-ebola"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8fc4e001e8be13165b0800747cd300a9712f560bef83166d9b8488c2e6b7a777"
+      ],
+      "observations": [
+        {
+          "input_id": "cb4f746e5800e9859ee33fb640d68c05e59064ecce671d0e9c1b1551670dc29b",
+          "version": "8fc4e001e8be13165b0800747cd300a9712f560bef83166d9b8488c2e6b7a777",
+          "title": "Após 42 dias sem novos casos, Nigéria se declara livre do ebola",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "cb4f746e5800e9859ee33fb640d68c05e59064ecce671d0e9c1b1551670dc29b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Agência Brasil具体URL仍无法打开；实际核读尼日利亚疾控中心12月11日致谢公告，42天无继发感染为旧事件，未取得原候选报道全文以比较增量；WHO和Africa CDC发布日期也存在差异，不改变原日期。",
+      "retry_at": "2026-12-21T08:57:32.737000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-07T17:24:59+00:00",
+      "first_seen_at": "2026-12-07T17:24:59+00:00"
+    },
+    {
       "lead_id": "lead:8527ef3e00018a7851734281",
       "title": "'Ukraine has to have its own, on-the-ground independent voice': The Kyiv Independent",
       "urls": [
@@ -730586,47 +730668,6 @@
       "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
     {
-      "lead_id": "lead:3efa968f5f0dfd93400c3e05",
-      "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/19/55292_reuters_drones_attack_three.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29"
-      ],
-      "observations": [
-        {
-          "input_id": "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f",
-          "version": "30c3acc25be820c6deb2798e4f491ac1c8fc89a5f1a529d595273e4f0b283d29",
-          "title": "Reuters: Drones Attack Three Merchant Ships off Romanian Coast",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ec3bde71fbfc7f8eecaea029b72fcc1812f3120fbe0fdb22e849e82ed4fbb60f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-21T09:01:04.872000+00:00",
-      "related_event_ids": [
-        "20261218-romania-black-sea-commercial-ships-attacks"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T11:30:49+00:00",
-      "first_seen_at": "2026-12-19T11:30:49+00:00"
-    },
-    {
       "lead_id": "lead:dcc06afe71adfb14b99c669c",
       "title": "IMF announces $755M in support for DR Congo amid Ebola outbreak",
       "urls": [
@@ -730664,45 +730705,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-19T11:30:49+00:00",
-      "first_seen_at": "2026-12-19T11:30:49+00:00"
-    },
-    {
-      "lead_id": "lead:f3de6fd3936d8628d76a69af",
-      "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/19/55304_sybiga_condemns_russian_attack.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5"
-      ],
-      "observations": [
-        {
-          "input_id": "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643",
-          "version": "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5",
-          "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开LB.ua具体URL失败；已知原黑海商船事件有公开记录，但未读到乌外长具体声明，不把标题当增量。",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-19T11:30:49+00:00",
       "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
@@ -731339,45 +731341,6 @@
       "status": "held",
       "reason": "实际读到LB.ua具体地方当局通报；该域名未列可靠媒体门禁，需查登记来源或官方原文，且须与18—19日已有袭击综述比较。",
       "retry_at": "2026-12-21T22:56:15.632000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T03:30:33+00:00",
-      "first_seen_at": "2026-12-19T03:30:33+00:00"
-    },
-    {
-      "lead_id": "lead:a96b1779e0ae304cac195314",
-      "title": "Charities welcome surge in food donations amid Woolies cyber attack",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf"
-      ],
-      "observations": [
-        {
-          "input_id": "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225",
-          "version": "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf",
-          "title": "Charities welcome surge in food donations amid Woolies cyber attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开ABC具体链接失败，未核读慈善机构捐赠与Woolworths网络事件的关系，未确认是否构成新事实。",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -732298,6 +732261,127 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-18T11:29:42+00:00",
       "first_seen_at": "2026-12-18T11:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:2ac2c46efca94783f2e68af7",
+      "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
+      "urls": [
+        "https://www.cnfin.com/yw-lb/detail/20261218/4510910_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "90491d7d467a99329fe3822f2435b54b3c18ed729e33b55a3eb271171db85f59"
+      ],
+      "observations": [
+        {
+          "input_id": "e8db7746176bcb92ae829dccb89ee15034e2a62d1c2409dc6a77c21c963bf7c9",
+          "version": "90491d7d467a99329fe3822f2435b54b3c18ed729e33b55a3eb271171db85f59",
+          "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "e8db7746176bcb92ae829dccb89ee15034e2a62d1c2409dc6a77c21c963bf7c9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T09:01:07.375000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
+    },
+    {
+      "lead_id": "lead:f4535473cca3c371bd2fec0c",
+      "title": "Pacific Islands Forum defends exclusion of Taiwan",
+      "urls": [
+        "https://pina.com.fj/2026/12/18/pacific-islands-forum-defends-exclusion-of-taiwan/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "931cb4abade56c640ff211d06a25405b14c2f932a1986544b1ae6663226ffc0f"
+      ],
+      "observations": [
+        {
+          "input_id": "dcdab8d8406dd678c295832e905ec4ab8c9e53ca5dc2b56427866f53c1ce057e",
+          "version": "931cb4abade56c640ff211d06a25405b14c2f932a1986544b1ae6663226ffc0f",
+          "title": "Pacific Islands Forum defends exclusion of Taiwan",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "dcdab8d8406dd678c295832e905ec4ab8c9e53ca5dc2b56427866f53c1ce057e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T09:01:07.375000+00:00",
+      "related_event_ids": [
+        "20261216-pif-partnership-streams-taiwan"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
+    },
+    {
+      "lead_id": "lead:cc03620707aa5c9ea9ffc02a",
+      "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a665d9c2ad6051139e92c41d9d59cb7d224b4c27e60e2a6d8b2fa6c55a975a5b"
+      ],
+      "observations": [
+        {
+          "input_id": "ca50b325014e950ee18397a5afcbdcb66f82f607fbaeedd8613e90c1965433cc",
+          "version": "a665d9c2ad6051139e92c41d9d59cb7d224b4c27e60e2a6d8b2fa6c55a975a5b",
+          "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "ca50b325014e950ee18397a5afcbdcb66f82f607fbaeedd8613e90c1965433cc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T09:01:07.375000+00:00",
+      "related_event_ids": [
+        "20261206-drc-who-ebola-conflict-warning"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-18T02:38:47+00:00",
+      "first_seen_at": "2026-12-18T02:38:47+00:00"
     },
     {
       "lead_id": "lead:1d44fbaf1c8e7a73e765d57f",
@@ -737898,47 +737982,6 @@
       "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
-      "lead_id": "lead:aeaacc750bbd540ca9e4c0e0",
-      "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/un-warns-syria-s-transition-needs-greater-inclusion-accountability-and-economic-recovery/4156433"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846"
-      ],
-      "observations": [
-        {
-          "input_id": "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01",
-          "version": "7bf60b794b88739d7da401d2afd88788d3289724583277bbc781b59d7db9e846",
-          "title": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "af7047988abdef16823f5c6216f97ef3fa4ef38c21a1aac9a578bdae97b28c01"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
-      "related_event_ids": [
-        "20261211-syria-un-humanitarian-needs-briefing"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-12T05:46:31+00:00",
-      "first_seen_at": "2026-12-12T05:46:31+00:00"
-    },
-    {
       "lead_id": "lead:c491527d1f24b82712b39e87",
       "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
       "urls": [
@@ -738296,47 +738339,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:a92a5f3f65196f92d286510c",
-      "title": "Poland bans nighttime sale of alcohol",
-      "urls": [
-        "https://www.channelnewsasia.com/world/poland-alcohol-ban-sale-night-law-nawrocki-6711176"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6082ff1750618a81c13783835bd1adb41cdbc232b425ded0893c67d6fb3e1021"
-      ],
-      "observations": [
-        {
-          "input_id": "d530a89a77f611d0d6692b21a7f028f540d8d12cc75bfb8e26cb227bef4fd243",
-          "version": "6082ff1750618a81c13783835bd1adb41cdbc232b425ded0893c67d6fb3e1021",
-          "title": "Poland bans nighttime sale of alcohol",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "d530a89a77f611d0d6692b21a7f028f540d8d12cc75bfb8e26cb227bef4fd243"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
-      "related_event_ids": [
-        "20261211-poland-night-alcohol-sales-law"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-12T05:46:29+00:00",
       "first_seen_at": "2026-12-12T05:46:29+00:00"
     },
@@ -744481,6 +744483,45 @@
       "first_seen_at": "2026-12-08T12:18:15.266000+00:00"
     },
     {
+      "lead_id": "lead:155f2ba6005651cdf7ceb808",
+      "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
+      "urls": [
+        "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3d03971c156d38a72ee3740d2f93412694c2b909911d7feae1ac51bffbbde94a"
+      ],
+      "observations": [
+        {
+          "input_id": "b79a869d62508309737df3df8f2f4b232a9b1c57cd57a3edea835c0dfeb35116",
+          "version": "3d03971c156d38a72ee3740d2f93412694c2b909911d7feae1ac51bffbbde94a",
+          "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "b79a869d62508309737df3df8f2f4b232a9b1c57cd57a3edea835c0dfeb35116"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T09:01:07.375000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
       "lead_id": "lead:2453807f71b53449409dcf46",
       "title": "Pakistan expects world support in fight against terrorism: PM addresses cabinet on Reko Diq attack",
       "urls": [
@@ -748976,6 +749017,45 @@
       "first_seen_at": "2026-12-12T05:46:31+00:00"
     },
     {
+      "lead_id": "lead:beef48cec364c76dc224c934",
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0"
+      ],
+      "observations": [
+        {
+          "input_id": "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6",
+          "version": "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0",
+          "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮打开视频页面文字说明并检索路透替代报道，但未获得完整视频内容或确定原档事件对应关系，暂不重复建立旧停火事件。",
+      "retry_at": "2026-12-22T09:01:07.375000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T05:46:31+00:00",
+      "first_seen_at": "2026-12-12T05:46:31+00:00"
+    },
+    {
       "lead_id": "lead:c329d01d54c138f5de769b91",
       "title": "USCG Details Removal Plan for River Cruise Ship American Heritage",
       "urls": [
@@ -749045,123 +749125,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:a82ba9a791d0b0f145884a40",
-      "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
-      "urls": [
-        "https://www.thedailystar.net/news/world/news/modi-kicks-trip-repair-canada-ties-boost-trade-toronto-mega-rally-4358811"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2db128e08c50a27351ff00fccb454e6d0c1c7497ff1b47e17fe9e00b77d331a2"
-      ],
-      "observations": [
-        {
-          "input_id": "350d570c686f0f185de83c4fcd17b260e0c465a56b55840ff4257fcdac9eb2cd",
-          "version": "2db128e08c50a27351ff00fccb454e6d0c1c7497ff1b47e17fe9e00b77d331a2",
-          "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "350d570c686f0f185de83c4fcd17b260e0c465a56b55840ff4257fcdac9eb2cd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开Daily Star具体链接失败，另检索12月11日莫迪访加多伦多集会未获该文全文；既有12月12日自贸协定谈判完成事件，不凭标题断定旧访问信息重复。",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:a85cb7fa0ae42f81ba5f6ea8",
-      "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
-      "urls": [
-        "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "42b8d06a297799e2c7e97c78805673a02b377c027335c5855388f855043b7971"
-      ],
-      "observations": [
-        {
-          "input_id": "7c70dc73127540a3c1372739716c68474ec411c3e70cac93c5fc9bcea563661e",
-          "version": "42b8d06a297799e2c7e97c78805673a02b377c027335c5855388f855043b7971",
-          "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7c70dc73127540a3c1372739716c68474ec411c3e70cac93c5fc9bcea563661e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开DW具体链接失败，另检索克林拜尔辞去党魁的12月11日至12日消息未取得具体可靠正文；不能判定辞职是否已经发生。",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T05:46:29+00:00",
-      "first_seen_at": "2026-12-12T05:46:29+00:00"
-    },
-    {
-      "lead_id": "lead:a90bb5a6cf1d6061dbda3cd8",
-      "title": "Elevii trebuie să aibă o notă la purtare pe fiecare Modul",
-      "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/elevii-trebuie-sa-aiba-o-nota-la-purtare-pe-fiecare-modul-id238964.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d6b8631a50f36f74d9e32e8e95342b3e30df33f0fb5b7f848030fca3c6b84d91"
-      ],
-      "observations": [
-        {
-          "input_id": "04416296bd489e4fffd59bc9d08d38e04fb3cdba8f0d16955d18f875313209f6",
-          "version": "d6b8631a50f36f74d9e32e8e95342b3e30df33f0fb5b7f848030fca3c6b84d91",
-          "title": "Elevii trebuie să aibă o notă la purtare pe fiecare Modul",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "04416296bd489e4fffd59bc9d08d38e04fb3cdba8f0d16955d18f875313209f6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开罗马尼亚广播电台文章失败；检索学生每模块操行评分规定未取得对应正文，不能判断政策阶段。",
       "retry_at": "2026-12-21T08:57:32.737000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -750567,6 +750530,84 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-14T20:55:31.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:4c208a148c94152ea76af1c1",
+      "title": "House Passes Moolenaar’s Bill to Ban Chinese Vehicles from the United States",
+      "urls": [
+        "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-s-bill-to-ban-chinese-vehicles-from-the-united-states"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f391775ded599c921ad40ec708c841d0a30e02b6e310f7b7ec15cbcbf5b7e71a"
+      ],
+      "observations": [
+        {
+          "input_id": "dca8ffe17c36af88272b9907aa5a0ac6807ad6a88c263af5eb7a90f9e2872999",
+          "version": "f391775ded599c921ad40ec708c841d0a30e02b6e310f7b7ec15cbcbf5b7e71a",
+          "title": "House Passes Moolenaar’s Bill to Ban Chinese Vehicles from the United States",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "dca8ffe17c36af88272b9907aa5a0ac6807ad6a88c263af5eb7a90f9e2872999"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-22T09:01:07.375000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-10T02:54:18+00:00"
+    },
+    {
+      "lead_id": "lead:4fd594c34d46d853675fe34c",
+      "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
+      "urls": [
+        "https://www.dawn.com/news/2050092/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "de6c1b26ecd03c3ee4e828eba7f45469c5033e5428784c7c752b0607c2fadd6d"
+      ],
+      "observations": [
+        {
+          "input_id": "e5c7e034669a47501fd7001dcd4bc875a61d3c683ef543125523f98ecc618a4f",
+          "version": "de6c1b26ecd03c3ee4e828eba7f45469c5033e5428784c7c752b0607c2fadd6d",
+          "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e5c7e034669a47501fd7001dcd4bc875a61d3c683ef543125523f98ecc618a4f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "已读Dawn12月9日转述谈判使节提出投资承诺与市场准入条件，属于谈判立场；未查得本轮新协议或确定后续结果，待核实进展后决定是否补录。",
+      "retry_at": "2026-12-22T09:01:07.375000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -754311,45 +754352,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-12T22:51:42.553000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-07T17:24:59+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
-    },
-    {
-      "lead_id": "lead:84b8c01a7c9a494f21b9c128",
-      "title": "Após 42 dias sem novos casos, Nigéria se declara livre do ebola",
-      "urls": [
-        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/apos-42-dias-sem-novos-casos-nigeria-se-declara-livre-do-ebola"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8fc4e001e8be13165b0800747cd300a9712f560bef83166d9b8488c2e6b7a777"
-      ],
-      "observations": [
-        {
-          "input_id": "cb4f746e5800e9859ee33fb640d68c05e59064ecce671d0e9c1b1551670dc29b",
-          "version": "8fc4e001e8be13165b0800747cd300a9712f560bef83166d9b8488c2e6b7a777",
-          "title": "Após 42 dias sem novos casos, Nigéria se declara livre do ebola",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "cb4f746e5800e9859ee33fb640d68c05e59064ecce671d0e9c1b1551670dc29b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Agência Brasil具体URL仍无法打开；实际核读尼日利亚疾控中心12月11日致谢公告，42天无继发感染为旧事件，未取得原候选报道全文以比较增量；WHO和Africa CDC发布日期也存在差异，不改变原日期。",
-      "retry_at": "2026-12-21T08:57:32.737000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

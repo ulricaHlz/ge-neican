@@ -1,0 +1,145 @@
+{
+  "run_id": "20261221-1650-followup-c-090107375",
+  "input_file": "20261221-1650-followup-c-090107375.json",
+  "input_hash": "e78981b06209c3957fe541336884cf80e725a7d22c99da5f8eb61fcbca9b7132",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-21T09:01:07.375Z",
+  "processed_at": "2026-12-21T09:01:55+00:00",
+  "coverage_notes": "追加处理刷新队列中的5项及2项旧到期暂缓，并直接核读塞尔维亚事件新来源。只对选中且已实际尝试核读项目交接，其余刷新项保留待办。美国汽车法案与塞尔维亚爆炸均合并原ID。",
+  "decisions": [
+    {
+      "lead_id": "lead:beef48cec364c76dc224c934",
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+      "candidate_ids": [
+        "lead:beef48cec364c76dc224c934",
+        "4d8b5d0338dec4832b0a2de27191d6b58127500bfebc4f88cdc54b5dd43c57c6"
+      ],
+      "lead_versions": [
+        "70a9e43a09db1732f9ff636121ea2a9d366b9602f8ffb087aad20c5ee95063b0"
+      ],
+      "sources": [
+        {
+          "name": "原候选来源",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+        }
+      ],
+      "reason": "本轮打开视频页面文字说明并检索路透替代报道，但未获得完整视频内容或确定原档事件对应关系，暂不重复建立旧停火事件。",
+      "retry_at": "2026-12-21T13:01:07.375Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:4fd594c34d46d853675fe34c",
+      "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
+      "candidate_ids": [
+        "lead:4fd594c34d46d853675fe34c",
+        "e5c7e034669a47501fd7001dcd4bc875a61d3c683ef543125523f98ecc618a4f"
+      ],
+      "lead_versions": [
+        "de6c1b26ecd03c3ee4e828eba7f45469c5033e5428784c7c752b0607c2fadd6d"
+      ],
+      "sources": [
+        {
+          "name": "候选原来源",
+          "url": "https://www.dawn.com/news/2050092/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says"
+        }
+      ],
+      "reason": "已读Dawn12月9日转述谈判使节提出投资承诺与市场准入条件，属于谈判立场；未查得本轮新协议或确定后续结果，待核实进展后决定是否补录。",
+      "retry_at": "2026-12-21T13:01:07.375Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:2ac2c46efca94783f2e68af7",
+      "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
+      "candidate_ids": [
+        "lead:2ac2c46efca94783f2e68af7",
+        "e8db7746176bcb92ae829dccb89ee15034e2a62d1c2409dc6a77c21c963bf7c9"
+      ],
+      "lead_versions": [
+        "90491d7d467a99329fe3822f2435b54b3c18ed729e33b55a3eb271171db85f59"
+      ],
+      "sources": [
+        {
+          "name": "候选原来源",
+          "url": "https://www.cnfin.com/yw-lb/detail/20261218/4510910_1.html"
+        }
+      ],
+      "reason": "核读新华财经18日报道，利率1.5%及表决为原事件已覆盖，无新增。",
+      "related_event_id": "20261218-boj-december-rate-increase",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:f4535473cca3c371bd2fec0c",
+      "title": "Pacific Islands Forum defends exclusion of Taiwan",
+      "candidate_ids": [
+        "lead:f4535473cca3c371bd2fec0c",
+        "dcdab8d8406dd678c295832e905ec4ab8c9e53ca5dc2b56427866f53c1ce057e"
+      ],
+      "lead_versions": [
+        "931cb4abade56c640ff211d06a25405b14c2f932a1986544b1ae6663226ffc0f"
+      ],
+      "sources": [
+        {
+          "name": "候选原来源",
+          "url": "https://pina.com.fj/2026/12/18/pacific-islands-forum-defends-exclusion-of-taiwan/"
+        }
+      ],
+      "reason": "核读PINA正文，与原事件伙伴分类及秘书长解释完全相同。",
+      "related_event_id": "20261216-pif-partnership-streams-taiwan",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:cc03620707aa5c9ea9ffc02a",
+      "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+      "candidate_ids": [
+        "lead:cc03620707aa5c9ea9ffc02a",
+        "ca50b325014e950ee18397a5afcbdcb66f82f607fbaeedd8613e90c1965433cc"
+      ],
+      "lead_versions": [
+        "a665d9c2ad6051139e92c41d9d59cb7d224b4c27e60e2a6d8b2fa6c55a975a5b"
+      ],
+      "sources": [
+        {
+          "name": "候选原来源",
+          "url": "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290"
+        }
+      ],
+      "reason": "核读阿纳多卢18日数据报道，12月17日累计13392及6710均已在原条完整记录，不重复发布。",
+      "related_event_id": "20261206-drc-who-ebola-conflict-warning",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:155f2ba6005651cdf7ceb808",
+      "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
+      "candidate_ids": [
+        "lead:155f2ba6005651cdf7ceb808",
+        "b79a869d62508309737df3df8f2f4b232a9b1c57cd57a3edea835c0dfeb35116"
+      ],
+      "lead_versions": [
+        "3d03971c156d38a72ee3740d2f93412694c2b909911d7feae1ac51bffbbde94a"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
+        }
+      ],
+      "reason": "复读Dawn12月8日巴方声明，与原跨境事件相同，单方战果及责任争议无新证据，不以旧声明覆盖原事实。",
+      "related_event_id": "20261208-nimroz-airstrike-statements",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261209-us-connected-vehicle-security-act",
+      "title": "美国国会通过中国汽车限制法案，提交总统签署",
+      "decision": "approved",
+      "reason": "核读12月17日路透全文及众院特设委员会声明，较原12月9—10日程序有实质更新；原日期与ID保留。",
+      "approval_file": "editorial-676fb5ad1898f0d07532cbf3.json"
+    },
+    {
+      "lead_id": "20261212-serbia-defense-factory-explosion",
+      "title": "塞尔维亚国防设施爆炸：路透社转述美国情报归责报道",
+      "decision": "approved",
+      "reason": "核读路透12月19日完整报道；保留匿名消息及转述关系，不能当成官方调查结论。",
+      "approval_file": "editorial-da61ded4cab66da9a2927e9a.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T00:48:26+00:00",
+  "generated_at": "2026-12-21T00:51:39+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 55,
-      "pending": 18022,
-      "processed": 613,
-      "recheck_due": 150,
-      "retry_due": 207,
-      "update_candidate": 41
+      "held": 68,
+      "pending": 18011,
+      "processed": 619,
+      "recheck_due": 149,
+      "retry_due": 204,
+      "update_candidate": 37
     },
-    "generated_at": "2026-12-21T00:48:26+00:00",
+    "generated_at": "2026-12-21T00:51:39+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 267,
-      "due": 240,
-      "closed": 231
+      "open": 277,
+      "due": 247,
+      "closed": 232
     },
     "due_items": [
       {
@@ -290,47 +290,101 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 228
+    "remaining_due": 235
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-0850-supplement-a-004750140.json",
-    "reviewed_at": "2026-12-21T00:47:50.140Z",
+    "audit_file": "data/editorial-runs/20261221-0850-supplement-b-005110598.json",
+    "reviewed_at": "2026-12-21T00:51:10.598Z",
     "stored_event_ids": [
-      "20261218-france-2027-budget-final-adoption",
-      "20261219-ecuador-el-nino-humanitarian-response",
-      "20261219-france-cost-of-living-protests-police"
+      "20261219-drc-who-bunia-humanitarian-truce-visit",
+      "20261220-gaza-medical-sources-strike-report",
+      "20261220-russia-moscow-missile-interception-statement",
+      "20261221-saudi-jazan-industrial-port-coalition-statement"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:23608acef9f5c134095a28e3",
+        "reason": "ABC具体原文返回URL not accessible，无法核读地方治安事件是否存在更广泛公共影响。"
+      },
+      {
+        "lead_id": "lead:9f98f5687d0bb51f0671103a",
+        "reason": "ABC具体原文返回URL not accessible，未核读人物故事正文。"
+      },
+      {
+        "lead_id": "lead:db5baaccdf9fd42dc087d651",
+        "reason": "CNA具体原文返回URL not accessible；已对照公开20261220-pakistan-iran-nationals-attack-statement，但新版本正文无法确认是否有增量。"
+      },
+      {
+        "lead_id": "lead:44774453a2df96633bde8c7a",
+        "reason": "AA具体原文返回URL not accessible；半岛电视台关于西岸拘捕行动的报道涉及另一具体行动，不能替代本村庄指控的证据。"
+      },
+      {
+        "lead_id": "lead:71b5c9fd8a8520fd41967b33",
+        "reason": "Ynet具体原文返回URL not accessible，未核实声明及背景。"
+      },
+      {
+        "lead_id": "lead:a5282c7c6e7ff1e08fb06847",
+        "reason": "AA具体原文返回URL not accessible；已对照原吉赞警报事件，无法确认更新版本是否新增实质内容。"
+      },
+      {
+        "lead_id": "lead:d5a624f7a47b34bf1c1108b7",
+        "reason": "AA具体原文返回URL not accessible；已对照既有油轮起火声明，无法判断正文新增。"
+      },
+      {
+        "lead_id": "lead:77fc1ecf24c8288a2d212673",
+        "reason": "France24具体原文返回URL not accessible；已核对原加沙停火争议事件，但新正文未能确认有无增量。"
+      },
+      {
+        "lead_id": "lead:ba545a1bc20298b6bff56834",
+        "reason": "LB.ua具体原文返回URL not accessible；现有黑海商船事件已包含欧盟7000万欧元搜救资金及后续搜救状态，尚未核实该版本是否另有增量。"
+      },
+      {
+        "lead_id": "lead:e63c999d85f77909f59e4f5a",
+        "reason": "LB.ua具体链接返回URL not accessible，不能用其他地区战事替代该事件证据。"
+      },
+      {
+        "lead_id": "lead:be0280a704bb5874d4f06269",
+        "reason": "原站与hiiraan.net替代具体原文均返回URL not accessible，搜索摘要不能充当阅读。"
+      },
+      {
+        "lead_id": "lead:c218eaff8877fa21e5886c61",
+        "reason": "LB.ua具体原文返回URL not accessible，无法判断是否有实际政策或采购增量。"
+      },
+      {
+        "lead_id": "lead:c387bd5e08f693d44bc2bd26",
+        "reason": "已读罗马尼亚公共广播16日报道：农业部长提出预算程序预期，反对党尚待文本；未确认后续是否通过，避免把旧预期作为结果。"
+      }
+    ],
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-21",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 10,
-        "recent_new_events": 9,
+        "new_publications": 12,
+        "recent_new_events": 11,
         "older_backfills": 1,
-        "earlier_event_dates": 10,
+        "earlier_event_dates": 11,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 1,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "美洲": {
         "new_publications": 5,
@@ -349,7 +403,7 @@
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -379,34 +433,38 @@
     "俄乌战区": {
       "event_ids": [
         "20261220-crimea-bridge-traffic-suspension",
+        "20261220-russia-moscow-missile-interception-statement",
         "20261220-sloviansk-holiday-evacuation-appeal",
         "20261220-ukraine-germany-air-defense-delivery-claim",
         "20261220-ukraine-weekly-attack-assessment"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [
         "20261218-lebanon-nna-ceasefire-attack-report",
+        "20261220-gaza-medical-sources-strike-report",
         "20261220-gaza-winter-shelter-health-warning",
         "20261220-iran-hormuz-tanker-fire-claim",
         "20261220-iraq-sht2-tanker-incident"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261220-gaza-medical-sources-strike-report",
         "20261220-gaza-winter-shelter-health-warning",
         "20261220-saudi-jazan-civil-defense-alerts",
-        "20261220-yemen-hodeida-airstrike-health-statement"
+        "20261220-yemen-hodeida-airstrike-health-statement",
+        "20261221-saudi-jazan-industrial-port-coalition-statement"
       ],
-      "distinct_events": 3,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 0
     }
   },
   "audio": {

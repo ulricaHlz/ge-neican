@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T04:50:29+00:00",
+  "generated_at": "2026-12-21T04:52:29+00:00",
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,19 +8,19 @@
   "queue": {
     "counts": {
       "held": 64,
-      "pending": 18003,
-      "processed": 629,
-      "recheck_due": 149,
-      "retry_due": 208,
-      "update_candidate": 35
+      "pending": 17992,
+      "processed": 630,
+      "recheck_due": 154,
+      "retry_due": 212,
+      "update_candidate": 36
     },
-    "generated_at": "2026-12-21T04:50:29+00:00",
+    "generated_at": "2026-12-21T04:52:29+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 277,
-      "due": 257,
+      "open": 281,
+      "due": 270,
       "closed": 235
     },
     "due_items": [
@@ -290,40 +290,48 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 245
+    "remaining_due": 258
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261221-1250-priority-a-044955141.json",
-    "reviewed_at": "2026-12-21T04:49:55.141Z",
+    "audit_file": "data/editorial-runs/20261221-1250-rotation-b-045155462.json",
+    "reviewed_at": "2026-12-21T04:51:55.462Z",
     "stored_event_ids": [
-      "20261219-gaza-maghazi-medical-report"
+      "20261217-us-russia-journalist-return",
+      "20261220-yemen-army-operation-statement",
+      "20261221-drc-sange-control-dispute",
+      "20261221-gaza-governance-disarmament-talks",
+      "20261221-iraq-krg-border-security-coordination"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:58b7d1bbe34726d061ca73c1",
-        "reason": "本轮LB.ua正文可读，系Proliska人道组织负责人说法；该媒体不在登记名单，未取得登记媒体或官方原文，暂不发布。"
+        "lead_id": "lead:d64cc3117a2cabfc7851d190",
+        "reason": "DW另一标题路径及去参数URL均不可访问，未获得正文。"
       },
       {
-        "lead_id": "lead:695e990e0584f7ff5a054671",
-        "reason": "DW具体URL本轮仍返回not accessible，未读到正文，不能判断是否有新政策。"
+        "lead_id": "lead:b0ec351f337dced2bb8f4522",
+        "reason": "Daily Star具体原文访问失败；未能核对拘捕主张与影响。"
       },
       {
-        "lead_id": "lead:e362b4c33e5126dec84be205",
-        "reason": "LB.ua具体URL本轮仍返回not accessible，未获得19日评估正文。"
+        "lead_id": "lead:f0eb8f6625c11ead3009de58",
+        "reason": "LB.ua本轮正文可读，地方军政部门通报；域名未登记，尚无登记来源支持该个案。"
+      },
+      {
+        "lead_id": "lead:b47883192338fcf370585598",
+        "reason": "已核读Ynet正文，系ICSID仲裁申请，未见准确申请日期；域名未登记且未取得仲裁机构原始记录。"
       }
     ],
-    "rejected_count": 6
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-21",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 14,
-        "recent_new_events": 12,
+        "new_publications": 17,
+        "recent_new_events": 15,
         "older_backfills": 2,
-        "earlier_event_dates": 13,
+        "earlier_event_dates": 14,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -332,10 +340,10 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 7,
+        "new_publications": 8,
         "recent_new_events": 6,
-        "older_backfills": 1,
-        "earlier_event_dates": 7,
+        "older_backfills": 2,
+        "earlier_event_dates": 8,
         "updated_events": 1,
         "history_enriched_events": 1,
         "minimum_goal": 5,
@@ -356,8 +364,8 @@
         "target_gap": 5
       },
       "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
         "earlier_event_dates": 5,
         "updated_events": 1,
@@ -365,7 +373,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "大洋洲": {
         "new_publications": 8,
@@ -406,9 +414,10 @@
         "20261220-gaza-medical-sources-strike-report",
         "20261220-gaza-winter-shelter-health-warning",
         "20261220-iran-hormuz-tanker-fire-claim",
-        "20261220-iraq-sht2-tanker-incident"
+        "20261220-iraq-sht2-tanker-incident",
+        "20261221-gaza-governance-disarmament-talks"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
@@ -418,10 +427,12 @@
         "20261220-gaza-medical-sources-strike-report",
         "20261220-gaza-winter-shelter-health-warning",
         "20261220-saudi-jazan-civil-defense-alerts",
+        "20261220-yemen-army-operation-statement",
         "20261220-yemen-hodeida-airstrike-health-statement",
+        "20261221-gaza-governance-disarmament-talks",
         "20261221-saudi-jazan-industrial-port-coalition-statement"
       ],
-      "distinct_events": 6,
+      "distinct_events": 8,
       "minimum_goal": 5,
       "minimum_gap": 0
     }

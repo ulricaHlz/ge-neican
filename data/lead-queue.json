@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:35:02+00:00",
+  "generated_at": "2026-12-22T08:36:17+00:00",
   "counts": {
     "held": 27,
-    "pending": 19826,
-    "processed": 666,
+    "pending": 19824,
+    "processed": 668,
     "recheck_due": 166,
     "retry_due": 260,
     "update_candidate": 34
@@ -776,84 +776,6 @@
       ],
       "candidate_ids": [
         "ff7f314a52a35d259080320e2e5ce050a60997f2801fcfdecb109039811fbeee"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-22T00:31:29+00:00",
-      "first_seen_at": "2026-12-22T00:31:29+00:00"
-    },
-    {
-      "lead_id": "lead:5d59ccc2bbd6859c1abda2c9",
-      "title": "Syria expects positive outcome on lifting remaining EU sanctions: Foreign minister",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/syria-expects-positive-outcome-on-lifting-remaining-eu-sanctions-foreign-minister/4166091"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7165b03f1fac002dc5c7d4b2bea1e29252c380fd188b8cf480448f5dd4f1c991"
-      ],
-      "observations": [
-        {
-          "input_id": "11fa0329574862e8dc9da9a3f1a634c8a4a5eccfe8954d614094219dc21f4cca",
-          "version": "7165b03f1fac002dc5c7d4b2bea1e29252c380fd188b8cf480448f5dd4f1c991",
-          "title": "Syria expects positive outcome on lifting remaining EU sanctions: Foreign minister",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "11fa0329574862e8dc9da9a3f1a634c8a4a5eccfe8954d614094219dc21f4cca"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-22T00:31:29+00:00",
-      "first_seen_at": "2026-12-22T00:31:29+00:00"
-    },
-    {
-      "lead_id": "lead:b215dd635edaea34907f9664",
-      "title": "Egyptian president urges Israel to honor Gaza ceasefire plan, allow aid delivery",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/egyptian-president-urges-israel-to-honor-gaza-ceasefire-plan-allow-aid-delivery/4165878"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6603c0066e14c4c54a01d5b4994f93ce401f902d61c3b2fe7f5b03c28c6288cc"
-      ],
-      "observations": [
-        {
-          "input_id": "7387b2b7e3ffcaf41352dfc449d5064b21376b27c37d066b75059fbb9857d813",
-          "version": "6603c0066e14c4c54a01d5b4994f93ce401f902d61c3b2fe7f5b03c28c6288cc",
-          "title": "Egyptian president urges Israel to honor Gaza ceasefire plan, allow aid delivery",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7387b2b7e3ffcaf41352dfc449d5064b21376b27c37d066b75059fbb9857d813"
       ],
       "channels": [
         "discovery"
@@ -791827,6 +791749,86 @@
       "priority_reason": "correction_hint",
       "latest_observed_at": null,
       "first_seen_at": null
+    },
+    {
+      "lead_id": "lead:5d59ccc2bbd6859c1abda2c9",
+      "title": "Syria expects positive outcome on lifting remaining EU sanctions: Foreign minister",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/syria-expects-positive-outcome-on-lifting-remaining-eu-sanctions-foreign-minister/4166091"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7165b03f1fac002dc5c7d4b2bea1e29252c380fd188b8cf480448f5dd4f1c991"
+      ],
+      "observations": [
+        {
+          "input_id": "11fa0329574862e8dc9da9a3f1a634c8a4a5eccfe8954d614094219dc21f4cca",
+          "version": "7165b03f1fac002dc5c7d4b2bea1e29252c380fd188b8cf480448f5dd4f1c991",
+          "title": "Syria expects positive outcome on lifting remaining EU sanctions: Foreign minister",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "11fa0329574862e8dc9da9a3f1a634c8a4a5eccfe8954d614094219dc21f4cca"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-23T08:35:14.737921+00:00",
+      "related_event_ids": [
+        "20261221-syria-estonia-eu-sanctions-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-22T00:31:29+00:00",
+      "first_seen_at": "2026-12-22T00:31:29+00:00"
+    },
+    {
+      "lead_id": "lead:b215dd635edaea34907f9664",
+      "title": "Egyptian president urges Israel to honor Gaza ceasefire plan, allow aid delivery",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/egyptian-president-urges-israel-to-honor-gaza-ceasefire-plan-allow-aid-delivery/4165878"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6603c0066e14c4c54a01d5b4994f93ce401f902d61c3b2fe7f5b03c28c6288cc"
+      ],
+      "observations": [
+        {
+          "input_id": "7387b2b7e3ffcaf41352dfc449d5064b21376b27c37d066b75059fbb9857d813",
+          "version": "6603c0066e14c4c54a01d5b4994f93ce401f902d61c3b2fe7f5b03c28c6288cc",
+          "title": "Egyptian president urges Israel to honor Gaza ceasefire plan, allow aid delivery",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "7387b2b7e3ffcaf41352dfc449d5064b21376b27c37d066b75059fbb9857d813"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-23T08:35:14.737921+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-22T00:31:29+00:00",
+      "first_seen_at": "2026-12-22T00:31:29+00:00"
     },
     {
       "lead_id": "lead:f1b9321f8b6c3b330dba4435",

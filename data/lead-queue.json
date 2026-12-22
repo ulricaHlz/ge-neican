@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:35:35+00:00",
+  "generated_at": "2026-12-22T22:34:24+00:00",
   "counts": {
-    "pending": 20534,
-    "processed": 656,
+    "pending": 20533,
+    "processed": 657,
     "recheck_due": 178,
     "retry_due": 287,
     "update_candidate": 34
@@ -310860,45 +310860,6 @@
       ],
       "candidate_ids": [
         "9ae6047e0b898f89c9277b17a5a0cc269e7c495235226abb8376c89e919299d2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T05:41:09+00:00",
-      "first_seen_at": "2026-12-17T05:41:09+00:00"
-    },
-    {
-      "lead_id": "lead:85b6309f45f69f68487b58aa",
-      "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-      "urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5dc76b8ef029bd77eb80b92e8da927ede31e99c62eaaa404047efa8d6baaa28f"
-      ],
-      "observations": [
-        {
-          "input_id": "9404ddb48e76c48e7cf305800b63b9849151e313bf4c9b0adef7f9ddca495614",
-          "version": "5dc76b8ef029bd77eb80b92e8da927ede31e99c62eaaa404047efa8d6baaa28f",
-          "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "9404ddb48e76c48e7cf305800b63b9849151e313bf4c9b0adef7f9ddca495614"
       ],
       "channels": [
         "discovery"
@@ -824765,6 +824726,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-17T05:41:17+00:00",
       "first_seen_at": "2026-12-17T05:41:17+00:00"
+    },
+    {
+      "lead_id": "lead:85b6309f45f69f68487b58aa",
+      "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+      "urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5dc76b8ef029bd77eb80b92e8da927ede31e99c62eaaa404047efa8d6baaa28f"
+      ],
+      "observations": [
+        {
+          "input_id": "9404ddb48e76c48e7cf305800b63b9849151e313bf4c9b0adef7f9ddca495614",
+          "version": "5dc76b8ef029bd77eb80b92e8da927ede31e99c62eaaa404047efa8d6baaa28f",
+          "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "9404ddb48e76c48e7cf305800b63b9849151e313bf4c9b0adef7f9ddca495614"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-23T22:32:57.189519+00:00",
+      "related_event_ids": [
+        "20261216-brazil-oil-export-tax-extension"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-17T05:41:09+00:00",
+      "first_seen_at": "2026-12-17T05:41:09+00:00"
     },
     {
       "lead_id": "lead:c00e07b77d8cdbb2363684ac",

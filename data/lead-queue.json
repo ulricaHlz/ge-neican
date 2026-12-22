@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T11:54:43+00:00",
+  "generated_at": "2026-12-22T15:28:13+00:00",
   "counts": {
-    "held": 17,
+    "held": 8,
     "pending": 20060,
-    "processed": 666,
-    "recheck_due": 168,
-    "retry_due": 270,
+    "processed": 657,
+    "recheck_due": 177,
+    "retry_due": 279,
     "update_candidate": 34
   },
   "entries": [
@@ -1649,6 +1649,361 @@
       "first_seen_at": "2026-12-21T17:51:07+00:00"
     },
     {
+      "lead_id": "lead:f1b9321f8b6c3b330dba4435",
+      "title": "5 Palestinians injured as Israeli occupiers attack West Bank village, torch homes, vehicles",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/5-palestinians-injured-as-israeli-occupiers-attack-west-bank-village-torch-homes-vehicles/4165418"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ee69d71eb3a2a3308e7adc763bbe66a4af05b8b4d211fdfc9289d4d1f2958ce7"
+      ],
+      "observations": [
+        {
+          "input_id": "a7b9ee8697a22c5a9509976ce63182e0a71281001cca4d2d528cd5f622b98151",
+          "version": "ee69d71eb3a2a3308e7adc763bbe66a4af05b8b4d211fdfc9289d4d1f2958ce7",
+          "title": "5 Palestinians injured as Israeli occupiers attack West Bank village, torch homes, vehicles",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a7b9ee8697a22c5a9509976ce63182e0a71281001cca4d2d528cd5f622b98151"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:50:54.863000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:27+00:00",
+      "first_seen_at": "2026-12-21T11:30:27+00:00"
+    },
+    {
+      "lead_id": "lead:1307694aa720e6c80f9509a4",
+      "title": "Russian Attack Damages Power Line in Cherkasy Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/21/55532_russian_attack_damages_power.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c3974e53235fa53cfd95093c91bd1d6c74a682e13edbc477cf06fcc458d85c2b"
+      ],
+      "observations": [
+        {
+          "input_id": "80710afc0fd1a41a16b4f812deb9033d118bd7015bb193201c6436229a845b1e",
+          "version": "c3974e53235fa53cfd95093c91bd1d6c74a682e13edbc477cf06fcc458d85c2b",
+          "title": "Russian Attack Damages Power Line in Cherkasy Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "80710afc0fd1a41a16b4f812deb9033d118bd7015bb193201c6436229a845b1e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "原LB.ua链接无法打开；检索到切尔卡瑟州政府通报，但尚需核对登记官方来源及事件是否已有覆盖。",
+      "retry_at": "2026-12-22T12:50:54.863000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-21T11:30:13+00:00"
+    },
+    {
+      "lead_id": "lead:1f7101ff6c67edf43b1b86fb",
+      "title": "Man admits setting woman on fire in horrifying daylight attack",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-21/brodie-lee-coyne-pleads-guilty-setting-woman-on-fire-bunbury/107524694"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7bfb6506566dbae5ff69b01275a7e12523adb553554dbf0977dac14cd214353f"
+      ],
+      "observations": [
+        {
+          "input_id": "969519839208cce8a6bac1f0e8436c0b4778271886e4f289664255237f51b0a3",
+          "version": "7bfb6506566dbae5ff69b01275a7e12523adb553554dbf0977dac14cd214353f",
+          "title": "Man admits setting woman on fire in horrifying daylight attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "969519839208cce8a6bac1f0e8436c0b4778271886e4f289664255237f51b0a3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "ABC具体链接返回不可访问，未读取正文，不按标题推定庭审结果。",
+      "retry_at": "2026-12-22T12:50:54.863000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-21T11:30:13+00:00"
+    },
+    {
+      "lead_id": "lead:66b2209c3d9a30abf270b7c9",
+      "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+      "urls": [
+        "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a794265b02c3905a037dd5f1bb17bd455b3fd5503e6cd74abc163f1c8df048f9"
+      ],
+      "observations": [
+        {
+          "input_id": "63df6a39578709931cf046c3b5b58b5bf2722d08941c2636605935f319d95d2e",
+          "version": "a794265b02c3905a037dd5f1bb17bd455b3fd5503e6cd74abc163f1c8df048f9",
+          "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "63df6a39578709931cf046c3b5b58b5bf2722d08941c2636605935f319d95d2e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-20T14:24:29+00:00"
+    },
+    {
+      "lead_id": "lead:7385c2e1df932c72bbc271ae",
+      "title": "Russian Forces Attack 15 Settlements in Sumy Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/21/55534_russian_forces_attack_15.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "42eab94bd82e5f3aa55a4d92082c4f0c3d68cf587f3c8b114aeed777aa9c4dd3"
+      ],
+      "observations": [
+        {
+          "input_id": "a052931a94c2ac691e54f5c8fe417bf0630f51fa44582235085b5e94c253432d",
+          "version": "42eab94bd82e5f3aa55a4d92082c4f0c3d68cf587f3c8b114aeed777aa9c4dd3",
+          "title": "Russian Forces Attack 15 Settlements in Sumy Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a052931a94c2ac691e54f5c8fe417bf0630f51fa44582235085b5e94c253432d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体URL不可访问，未核准苏梅地区具体通报范围。",
+      "retry_at": "2026-12-22T12:50:54.863000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-21T11:30:13+00:00"
+    },
+    {
+      "lead_id": "lead:797e4ee70a989eaae81d5de5",
+      "title": "DG ISPR, foreign secretary brief diplomats, defence attachés on Reko Diq attack: state media",
+      "urls": [
+        "https://www.dawn.com/news/2052793/dg-ispr-foreign-secretary-brief-diplomats-defence-attaches-on-reko-diq-attack-state-media"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c36175e7063d17b19f6c0b32403e8bd8fbdc524d0692320e1f2f066a781ab1d4"
+      ],
+      "observations": [
+        {
+          "input_id": "02156668df74c2a5183921b44ad28c890582a205a6cd9a0c863707f43c79009b",
+          "version": "c36175e7063d17b19f6c0b32403e8bd8fbdc524d0692320e1f2f066a781ab1d4",
+          "title": "DG ISPR, foreign secretary brief diplomats, defence attachés on Reko Diq attack: state media",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "02156668df74c2a5183921b44ad28c890582a205a6cd9a0c863707f43c79009b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:50:54.863000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-21T11:30:13+00:00"
+    },
+    {
+      "lead_id": "lead:b69a067622a60909c4e9fbf9",
+      "title": "Ukraine stages new attack on Crimea bridge",
+      "urls": [
+        "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340"
+      ],
+      "observations": [
+        {
+          "input_id": "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f",
+          "version": "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340",
+          "title": "Ukraine stages new attack on Crimea bridge",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [
+        "20261220-crimea-bridge-traffic-suspension"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-21T11:30:13+00:00"
+    },
+    {
+      "lead_id": "lead:f0410e44c8b43e578d322cac",
+      "title": "Remote SA residents travel hours to buy food after Woolworths cyber attack",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "81c66e45de739a6feeaa96bf68a4ce5d4976e1bbf7b5bd1a21394d90d24aaf69"
+      ],
+      "observations": [
+        {
+          "input_id": "b3ed34d0efcf0e3d5d70a9dcd09c29aba3252f8afba757ea06ea3ea54e8301eb",
+          "version": "81c66e45de739a6feeaa96bf68a4ce5d4976e1bbf7b5bd1a21394d90d24aaf69",
+          "title": "Remote SA residents travel hours to buy food after Woolworths cyber attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "b3ed34d0efcf0e3d5d70a9dcd09c29aba3252f8afba757ea06ea3ea54e8301eb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:50:54.863000+00:00",
+      "related_event_ids": [
+        "20261208-woolworths-second-cyber-incident"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-21T11:30:13+00:00"
+    },
+    {
+      "lead_id": "lead:fdfc21d48b7e7bfb8c79d72e",
+      "title": "FT: Abramovich Helped Kremlin Build Sanctions-Evasion Network Through A7",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/21/55548_ft_abramovich_helped_kremlin.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2200b4aea23285cab402665d7a5b965918778da557eb982ffdedd5b20ec945ab"
+      ],
+      "observations": [
+        {
+          "input_id": "a9045546390beec030877457adfab97f47ef434cd00933ce8142e7014d759c8e",
+          "version": "2200b4aea23285cab402665d7a5b965918778da557eb982ffdedd5b20ec945ab",
+          "title": "FT: Abramovich Helped Kremlin Build Sanctions-Evasion Network Through A7",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a9045546390beec030877457adfab97f47ef434cd00933ce8142e7014d759c8e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体URL不可访问，未核读FT原始调查，不能发布严重指控。",
+      "retry_at": "2026-12-22T12:50:54.863000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-21T11:30:13+00:00",
+      "first_seen_at": "2026-12-21T11:30:13+00:00"
+    },
+    {
       "lead_id": "lead:8828423afde0796c8fcf1db1",
       "title": "How to lock down your money in preparation for a cyber attack",
       "urls": [
@@ -3217,6 +3572,45 @@
       "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
     {
+      "lead_id": "lead:f3de6fd3936d8628d76a69af",
+      "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/19/55304_sybiga_condemns_russian_attack.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5"
+      ],
+      "observations": [
+        {
+          "input_id": "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643",
+          "version": "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5",
+          "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体文章及乌外交部英乌文原始链接无法打开；检索摘要未替代原文，尚无实际读到的登记来源支撑该外交表态增量。",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T11:30:49+00:00",
+      "first_seen_at": "2026-12-19T11:30:49+00:00"
+    },
+    {
       "lead_id": "lead:fcfe47d7244f165cf586e9f2",
       "title": "Germany news: Berlin marks 10 years since Christmas market attack",
       "urls": [
@@ -3366,6 +3760,47 @@
       "reason": "实际读到LB.ua具体地方当局通报；该域名未列可靠媒体门禁，需查登记来源或官方原文，且须与18—19日已有袭击综述比较。",
       "retry_at": "2026-12-21T22:56:15.632000+00:00",
       "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-19T03:30:33+00:00",
+      "first_seen_at": "2026-12-19T03:30:33+00:00"
+    },
+    {
+      "lead_id": "lead:a96b1779e0ae304cac195314",
+      "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf"
+      ],
+      "observations": [
+        {
+          "input_id": "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225",
+          "version": "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf",
+          "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:58:13.687000+00:00",
+      "related_event_ids": [
+        "20261208-woolworths-second-cyber-incident"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -7857,6 +8292,88 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-15T04:58:07+00:00",
       "first_seen_at": "2026-12-15T04:58:07+00:00"
+    },
+    {
+      "lead_id": "lead:1c4534a057e848822113bcf9",
+      "title": "RDC : le gouvernement et la Banque centrale instruits à harmoniser leurs politiques budgétaires...",
+      "urls": [
+        "https://acp.cd/economie/rdc-le-gouvernement-et-la-banque-centrale-instruits-a-harmoniser-leurs-politiques-budgetaires-president-de-la-republique/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0937bdfe7bbe236804f05054e6586087167de112b778575a0315717d6d47e56a"
+      ],
+      "observations": [
+        {
+          "input_id": "8d26d2230d4fcbac8d7f8eee6d34976fd403195b010e3b0c5c040b365b54e4a0",
+          "version": "0937bdfe7bbe236804f05054e6586087167de112b778575a0315717d6d47e56a",
+          "title": "RDC : le gouvernement et la Banque centrale instruits à harmoniser leurs politiques budgétaires...",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "8d26d2230d4fcbac8d7f8eee6d34976fd403195b010e3b0c5c040b365b54e4a0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:58:13.687000+00:00",
+      "related_event_ids": [
+        "20261214-drc-fiscal-monetary-coordination"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
+      "lead_id": "lead:1e0e40ad07ff029179831963",
+      "title": "【环球财经】澳大利亚12月消费者信心指数回升 但仍深陷低迷",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261215/4509089_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bfc9ab025d4d2d315e673f003098cbd3adeacd98c7fb4e83c9ee089fbe4fdd56"
+      ],
+      "observations": [
+        {
+          "input_id": "03963f2328ab443183aa0b747073ea529a58f45037d3ef92e93d007561e1c726",
+          "version": "bfc9ab025d4d2d315e673f003098cbd3adeacd98c7fb4e83c9ee089fbe4fdd56",
+          "title": "【环球财经】澳大利亚12月消费者信心指数回升 但仍深陷低迷",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "03963f2328ab443183aa0b747073ea529a58f45037d3ef92e93d007561e1c726"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:58:13.687000+00:00",
+      "related_event_ids": [
+        "20261215-australia-consumer-confidence-westpac"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
       "lead_id": "lead:25571f49a8e2a80af6ba70d0",
@@ -401190,6 +401707,45 @@
       "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
+      "lead_id": "lead:1e865145c8c7e61963b6616e",
+      "title": "Carney tells Trump about all the trade deals he's signed with other partners",
+      "urls": [
+        "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "91635d217c6b9166c091a6fc36433f3a4d0e28103d0e75cdd16840f8cdd17337"
+      ],
+      "observations": [
+        {
+          "input_id": "8a30842779f1d1e0b518dfac13637faf1adccf2c8143c8a91b07e2d51a836790",
+          "version": "91635d217c6b9166c091a6fc36433f3a4d0e28103d0e75cdd16840f8cdd17337",
+          "title": "Carney tells Trump about all the trade deals he's signed with other partners",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8a30842779f1d1e0b518dfac13637faf1adccf2c8143c8a91b07e2d51a836790"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "CBC具体URL无法打开；暂缺可核读正文与明确时间及协议细节，不据标题判定实际新增。",
+      "retry_at": "2026-12-22T12:58:13.687000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-15T03:41:56+00:00",
+      "first_seen_at": "2026-12-15T03:41:56+00:00"
+    },
+    {
       "lead_id": "lead:1eff4b4e5dbaefd0386e6f2c",
       "title": "CDS RUSI Lecture: Establishing reality and offering hope",
       "urls": [
@@ -422593,6 +423149,123 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:5138c85a455f8151f992694d",
+      "title": "A PARTIR DE 2027 Diário da República Online vai disponibilizar segunda e terceira séries",
+      "urls": [
+        "https://cipra.gov.ao/noticias/3362/governo/a-partir-de-2027/diario-da-republica-online-vai-disponibilizar-segunda-e-terceira-series"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "62892b903ea02e74d789e41ef7b413ab714f17d56b886fa6efb15b85dc1a40f3"
+      ],
+      "observations": [
+        {
+          "input_id": "2359c0ba3cab580c52d532375459718c3ea1e0e445c931654fe132d2d4ab79aa",
+          "version": "62892b903ea02e74d789e41ef7b413ab714f17d56b886fa6efb15b85dc1a40f3",
+          "title": "A PARTIR DE 2027 Diário da República Online vai disponibilizar segunda e terceira séries",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2359c0ba3cab580c52d532375459718c3ea1e0e445c931654fe132d2d4ab79aa"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已核读安哥拉CIPRA政府公告，涉及2027年政府公报开放计划，但该域名未列入现行官方证据门禁明确名单，尚未找到已登记替代原文。",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:514fb30301de7e9750208884",
+      "title": "ECB presents new euro banknotes",
+      "urls": [
+        "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7cddd3155f31260fc7e5f9080a45a8974fdcf7ab5a07cb18f53d68c80e50c43d"
+      ],
+      "observations": [
+        {
+          "input_id": "55f8db41cb5b109905af00321074f94a879faa31454857912d9c803f94f4b30d",
+          "version": "7cddd3155f31260fc7e5f9080a45a8974fdcf7ab5a07cb18f53d68c80e50c43d",
+          "title": "ECB presents new euro banknotes",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "55f8db41cb5b109905af00321074f94a879faa31454857912d9c803f94f4b30d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
+    },
+    {
+      "lead_id": "lead:56a163ccbf62c4b6b8e3e62a",
+      "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
+      "urls": [
+        "https://nairametrics.com/2026/12/14/fg-launches-phase-two-of-national-single-window-expands-digital-trade-platform/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eac8f76fde2824d44da89d97db864b3718627c5131f6c73f04f6af9f84713274"
+      ],
+      "observations": [
+        {
+          "input_id": "fbb049ca0b0a75cc56bfe4abed685bc96980d5889a77a4a6df1a3e31305d46e3",
+          "version": "eac8f76fde2824d44da89d97db864b3718627c5131f6c73f04f6af9f84713274",
+          "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "fbb049ca0b0a75cc56bfe4abed685bc96980d5889a77a4a6df1a3e31305d46e3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已读Nairametrics关于第二阶段数字贸易窗口的具体报道及尼日利亚出口促进委员会登记页面，二者域名不在当前证据通道名单，未核读到登记来源对该阶段启动的直接证据。",
+      "retry_at": "2026-12-22T12:55:05.769000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -709104,6 +709777,45 @@
       "first_seen_at": "2026-12-06T11:22:53+00:00"
     },
     {
+      "lead_id": "lead:1aa71dcfcb069eca752925c7",
+      "title": "Mueren cerca de diez civiles en RDC en un nuevo ataque achacado a un grupo vinculado a Estado Islámico",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-mueren-cerca-diez-civiles-rdc-nuevo-ataque-achacado-grupo-vinculado-estado-islamico-20261207142101.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9028d052076f0756c206effaf82321060a565f745a14905d933c837a4af05c78"
+      ],
+      "observations": [
+        {
+          "input_id": "7e6e65d17aac012e29ff9734ac4392c4d2e75805300b693e9f4e154a5bd3add2",
+          "version": "9028d052076f0756c206effaf82321060a565f745a14905d933c837a4af05c78",
+          "title": "Mueren cerca de diez civiles en RDC en un nuevo ataque achacado a un grupo vinculado a Estado Islámico",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7e6e65d17aac012e29ff9734ac4392c4d2e75805300b693e9f4e154a5bd3add2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已打开Europa Press正文，能辨认当地消息来源，但该域名未登记，且同区其他事件报道易混淆；暂未找到登记媒体或政府原文核实该具体村庄事件。",
+      "retry_at": "2026-12-22T12:58:13.687000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T17:24:59+00:00"
+    },
+    {
       "lead_id": "lead:1b18782bb21bcf3aba8dc151",
       "title": "Medicamentele care lipsesc din farmacii ar putea fi aduse mai repede din alte ţări",
       "urls": [
@@ -801505,361 +802217,6 @@
       "first_seen_at": "2026-12-22T00:31:29+00:00"
     },
     {
-      "lead_id": "lead:f1b9321f8b6c3b330dba4435",
-      "title": "5 Palestinians injured as Israeli occupiers attack West Bank village, torch homes, vehicles",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/5-palestinians-injured-as-israeli-occupiers-attack-west-bank-village-torch-homes-vehicles/4165418"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ee69d71eb3a2a3308e7adc763bbe66a4af05b8b4d211fdfc9289d4d1f2958ce7"
-      ],
-      "observations": [
-        {
-          "input_id": "a7b9ee8697a22c5a9509976ce63182e0a71281001cca4d2d528cd5f622b98151",
-          "version": "ee69d71eb3a2a3308e7adc763bbe66a4af05b8b4d211fdfc9289d4d1f2958ce7",
-          "title": "5 Palestinians injured as Israeli occupiers attack West Bank village, torch homes, vehicles",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a7b9ee8697a22c5a9509976ce63182e0a71281001cca4d2d528cd5f622b98151"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:50:54.863000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:27+00:00",
-      "first_seen_at": "2026-12-21T11:30:27+00:00"
-    },
-    {
-      "lead_id": "lead:1307694aa720e6c80f9509a4",
-      "title": "Russian Attack Damages Power Line in Cherkasy Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/21/55532_russian_attack_damages_power.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c3974e53235fa53cfd95093c91bd1d6c74a682e13edbc477cf06fcc458d85c2b"
-      ],
-      "observations": [
-        {
-          "input_id": "80710afc0fd1a41a16b4f812deb9033d118bd7015bb193201c6436229a845b1e",
-          "version": "c3974e53235fa53cfd95093c91bd1d6c74a682e13edbc477cf06fcc458d85c2b",
-          "title": "Russian Attack Damages Power Line in Cherkasy Region",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "80710afc0fd1a41a16b4f812deb9033d118bd7015bb193201c6436229a845b1e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "原LB.ua链接无法打开；检索到切尔卡瑟州政府通报，但尚需核对登记官方来源及事件是否已有覆盖。",
-      "retry_at": "2026-12-22T12:50:54.863000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
-    },
-    {
-      "lead_id": "lead:1f7101ff6c67edf43b1b86fb",
-      "title": "Man admits setting woman on fire in horrifying daylight attack",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-21/brodie-lee-coyne-pleads-guilty-setting-woman-on-fire-bunbury/107524694"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7bfb6506566dbae5ff69b01275a7e12523adb553554dbf0977dac14cd214353f"
-      ],
-      "observations": [
-        {
-          "input_id": "969519839208cce8a6bac1f0e8436c0b4778271886e4f289664255237f51b0a3",
-          "version": "7bfb6506566dbae5ff69b01275a7e12523adb553554dbf0977dac14cd214353f",
-          "title": "Man admits setting woman on fire in horrifying daylight attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "969519839208cce8a6bac1f0e8436c0b4778271886e4f289664255237f51b0a3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "ABC具体链接返回不可访问，未读取正文，不按标题推定庭审结果。",
-      "retry_at": "2026-12-22T12:50:54.863000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
-    },
-    {
-      "lead_id": "lead:66b2209c3d9a30abf270b7c9",
-      "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-      "urls": [
-        "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a794265b02c3905a037dd5f1bb17bd455b3fd5503e6cd74abc163f1c8df048f9"
-      ],
-      "observations": [
-        {
-          "input_id": "63df6a39578709931cf046c3b5b58b5bf2722d08941c2636605935f319d95d2e",
-          "version": "a794265b02c3905a037dd5f1bb17bd455b3fd5503e6cd74abc163f1c8df048f9",
-          "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "63df6a39578709931cf046c3b5b58b5bf2722d08941c2636605935f319d95d2e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:55:05.769000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-20T14:24:29+00:00"
-    },
-    {
-      "lead_id": "lead:7385c2e1df932c72bbc271ae",
-      "title": "Russian Forces Attack 15 Settlements in Sumy Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/21/55534_russian_forces_attack_15.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "42eab94bd82e5f3aa55a4d92082c4f0c3d68cf587f3c8b114aeed777aa9c4dd3"
-      ],
-      "observations": [
-        {
-          "input_id": "a052931a94c2ac691e54f5c8fe417bf0630f51fa44582235085b5e94c253432d",
-          "version": "42eab94bd82e5f3aa55a4d92082c4f0c3d68cf587f3c8b114aeed777aa9c4dd3",
-          "title": "Russian Forces Attack 15 Settlements in Sumy Region",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a052931a94c2ac691e54f5c8fe417bf0630f51fa44582235085b5e94c253432d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体URL不可访问，未核准苏梅地区具体通报范围。",
-      "retry_at": "2026-12-22T12:50:54.863000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
-    },
-    {
-      "lead_id": "lead:797e4ee70a989eaae81d5de5",
-      "title": "DG ISPR, foreign secretary brief diplomats, defence attachés on Reko Diq attack: state media",
-      "urls": [
-        "https://www.dawn.com/news/2052793/dg-ispr-foreign-secretary-brief-diplomats-defence-attaches-on-reko-diq-attack-state-media"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c36175e7063d17b19f6c0b32403e8bd8fbdc524d0692320e1f2f066a781ab1d4"
-      ],
-      "observations": [
-        {
-          "input_id": "02156668df74c2a5183921b44ad28c890582a205a6cd9a0c863707f43c79009b",
-          "version": "c36175e7063d17b19f6c0b32403e8bd8fbdc524d0692320e1f2f066a781ab1d4",
-          "title": "DG ISPR, foreign secretary brief diplomats, defence attachés on Reko Diq attack: state media",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "02156668df74c2a5183921b44ad28c890582a205a6cd9a0c863707f43c79009b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:50:54.863000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
-    },
-    {
-      "lead_id": "lead:b69a067622a60909c4e9fbf9",
-      "title": "Ukraine stages new attack on Crimea bridge",
-      "urls": [
-        "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340"
-      ],
-      "observations": [
-        {
-          "input_id": "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f",
-          "version": "d848415f98e57f5e9ee7beacbc503fc569368f76db9e7d8ebfd3b2f6c7aa7340",
-          "title": "Ukraine stages new attack on Crimea bridge",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "982fe8db2bbca8eb4f36af11f87c2db1a057becf67feb3052f3bb4514724621f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:55:05.769000+00:00",
-      "related_event_ids": [
-        "20261220-crimea-bridge-traffic-suspension"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
-    },
-    {
-      "lead_id": "lead:f0410e44c8b43e578d322cac",
-      "title": "Remote SA residents travel hours to buy food after Woolworths cyber attack",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "81c66e45de739a6feeaa96bf68a4ce5d4976e1bbf7b5bd1a21394d90d24aaf69"
-      ],
-      "observations": [
-        {
-          "input_id": "b3ed34d0efcf0e3d5d70a9dcd09c29aba3252f8afba757ea06ea3ea54e8301eb",
-          "version": "81c66e45de739a6feeaa96bf68a4ce5d4976e1bbf7b5bd1a21394d90d24aaf69",
-          "title": "Remote SA residents travel hours to buy food after Woolworths cyber attack",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "b3ed34d0efcf0e3d5d70a9dcd09c29aba3252f8afba757ea06ea3ea54e8301eb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:50:54.863000+00:00",
-      "related_event_ids": [
-        "20261208-woolworths-second-cyber-incident"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
-    },
-    {
-      "lead_id": "lead:fdfc21d48b7e7bfb8c79d72e",
-      "title": "FT: Abramovich Helped Kremlin Build Sanctions-Evasion Network Through A7",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/21/55548_ft_abramovich_helped_kremlin.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2200b4aea23285cab402665d7a5b965918778da557eb982ffdedd5b20ec945ab"
-      ],
-      "observations": [
-        {
-          "input_id": "a9045546390beec030877457adfab97f47ef434cd00933ce8142e7014d759c8e",
-          "version": "2200b4aea23285cab402665d7a5b965918778da557eb982ffdedd5b20ec945ab",
-          "title": "FT: Abramovich Helped Kremlin Build Sanctions-Evasion Network Through A7",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a9045546390beec030877457adfab97f47ef434cd00933ce8142e7014d759c8e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体URL不可访问，未核读FT原始调查，不能发布严重指控。",
-      "retry_at": "2026-12-22T12:50:54.863000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-21T11:30:13+00:00",
-      "first_seen_at": "2026-12-21T11:30:13+00:00"
-    },
-    {
       "lead_id": "lead:f4875013623d3f26bc8069f3",
       "title": "Fijian Election Election and referendum set for February 3 Voters will head to the polls on February 3, 2027 for the General Election and a referendum on the Constitution Amendment Bill 2026, also known as Bill 32. December 21, 2026 11:19 am",
       "urls": [
@@ -804283,45 +804640,6 @@
       "first_seen_at": "2026-12-19T11:30:49+00:00"
     },
     {
-      "lead_id": "lead:f3de6fd3936d8628d76a69af",
-      "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/19/55304_sybiga_condemns_russian_attack.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5"
-      ],
-      "observations": [
-        {
-          "input_id": "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643",
-          "version": "6159b788116bfe68aaf4a1d5273d0993a4dcc7b83b99d4d9ce0e9030dc5615d5",
-          "title": "Sybiga Condemns Russian Attack on Ships Near Romania, Calls for Strength and Unity",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6cb5167441436eee6e983bee605b9f4faa272b3934dbd3f25195df54a7d5b643"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体文章及乌外交部英乌文原始链接无法打开；检索摘要未替代原文，尚无实际读到的登记来源支撑该外交表态增量。",
-      "retry_at": "2026-12-22T12:55:05.769000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-19T11:30:49+00:00",
-      "first_seen_at": "2026-12-19T11:30:49+00:00"
-    },
-    {
       "lead_id": "lead:e6984d6595d2e2b87a88cb5c",
       "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
       "urls": [
@@ -804802,47 +805120,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-19T03:30:33+00:00",
-      "first_seen_at": "2026-12-19T03:30:33+00:00"
-    },
-    {
-      "lead_id": "lead:a96b1779e0ae304cac195314",
-      "title": "Charities welcome surge in food donations amid Woolies cyber attack",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf"
-      ],
-      "observations": [
-        {
-          "input_id": "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225",
-          "version": "c62b5339e25459898ca7340ff364d76e9ba6210faa56cc3fab2fbec2898d51cf",
-          "title": "Charities welcome surge in food donations amid Woolies cyber attack",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "254a941e5efce63c2dbcec95e64719cab7f28cd029ac771234be78681f33e225"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:58:13.687000+00:00",
-      "related_event_ids": [
-        "20261208-woolworths-second-cyber-incident"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-19T03:30:33+00:00",
       "first_seen_at": "2026-12-19T03:30:33+00:00"
     },
@@ -806011,88 +806288,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-15T19:43:37+00:00",
       "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:1c4534a057e848822113bcf9",
-      "title": "RDC : le gouvernement et la Banque centrale instruits à harmoniser leurs politiques budgétaires...",
-      "urls": [
-        "https://acp.cd/economie/rdc-le-gouvernement-et-la-banque-centrale-instruits-a-harmoniser-leurs-politiques-budgetaires-president-de-la-republique/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0937bdfe7bbe236804f05054e6586087167de112b778575a0315717d6d47e56a"
-      ],
-      "observations": [
-        {
-          "input_id": "8d26d2230d4fcbac8d7f8eee6d34976fd403195b010e3b0c5c040b365b54e4a0",
-          "version": "0937bdfe7bbe236804f05054e6586087167de112b778575a0315717d6d47e56a",
-          "title": "RDC : le gouvernement et la Banque centrale instruits à harmoniser leurs politiques budgétaires...",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "8d26d2230d4fcbac8d7f8eee6d34976fd403195b010e3b0c5c040b365b54e4a0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:58:13.687000+00:00",
-      "related_event_ids": [
-        "20261214-drc-fiscal-monetary-coordination"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
-      "lead_id": "lead:1e0e40ad07ff029179831963",
-      "title": "【环球财经】澳大利亚12月消费者信心指数回升 但仍深陷低迷",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261215/4509089_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bfc9ab025d4d2d315e673f003098cbd3adeacd98c7fb4e83c9ee089fbe4fdd56"
-      ],
-      "observations": [
-        {
-          "input_id": "03963f2328ab443183aa0b747073ea529a58f45037d3ef92e93d007561e1c726",
-          "version": "bfc9ab025d4d2d315e673f003098cbd3adeacd98c7fb4e83c9ee089fbe4fdd56",
-          "title": "【环球财经】澳大利亚12月消费者信心指数回升 但仍深陷低迷",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "03963f2328ab443183aa0b747073ea529a58f45037d3ef92e93d007561e1c726"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:58:13.687000+00:00",
-      "related_event_ids": [
-        "20261215-australia-consumer-confidence-westpac"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
     },
     {
       "lead_id": "lead:2632a0f6275f3e0792069297",
@@ -820721,45 +820916,6 @@
       "first_seen_at": "2026-12-16T15:18:36+00:00"
     },
     {
-      "lead_id": "lead:1e865145c8c7e61963b6616e",
-      "title": "Carney tells Trump about all the trade deals he's signed with other partners",
-      "urls": [
-        "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "91635d217c6b9166c091a6fc36433f3a4d0e28103d0e75cdd16840f8cdd17337"
-      ],
-      "observations": [
-        {
-          "input_id": "8a30842779f1d1e0b518dfac13637faf1adccf2c8143c8a91b07e2d51a836790",
-          "version": "91635d217c6b9166c091a6fc36433f3a4d0e28103d0e75cdd16840f8cdd17337",
-          "title": "Carney tells Trump about all the trade deals he's signed with other partners",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8a30842779f1d1e0b518dfac13637faf1adccf2c8143c8a91b07e2d51a836790"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "CBC具体URL无法打开；暂缺可核读正文与明确时间及协议细节，不据标题判定实际新增。",
-      "retry_at": "2026-12-22T12:58:13.687000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-15T03:41:56+00:00",
-      "first_seen_at": "2026-12-15T03:41:56+00:00"
-    },
-    {
       "lead_id": "lead:7d9e6c1e0e9efc2b0b0ee699",
       "title": "Commentary: New PM Eisenkot has a chance to bring Israel back from isolation",
       "urls": [
@@ -820994,84 +821150,6 @@
       "first_seen_at": "2026-12-14T19:37:08+00:00"
     },
     {
-      "lead_id": "lead:5138c85a455f8151f992694d",
-      "title": "A PARTIR DE 2027 Diário da República Online vai disponibilizar segunda e terceira séries",
-      "urls": [
-        "https://cipra.gov.ao/noticias/3362/governo/a-partir-de-2027/diario-da-republica-online-vai-disponibilizar-segunda-e-terceira-series"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "62892b903ea02e74d789e41ef7b413ab714f17d56b886fa6efb15b85dc1a40f3"
-      ],
-      "observations": [
-        {
-          "input_id": "2359c0ba3cab580c52d532375459718c3ea1e0e445c931654fe132d2d4ab79aa",
-          "version": "62892b903ea02e74d789e41ef7b413ab714f17d56b886fa6efb15b85dc1a40f3",
-          "title": "A PARTIR DE 2027 Diário da República Online vai disponibilizar segunda e terceira séries",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2359c0ba3cab580c52d532375459718c3ea1e0e445c931654fe132d2d4ab79aa"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已核读安哥拉CIPRA政府公告，涉及2027年政府公报开放计划，但该域名未列入现行官方证据门禁明确名单，尚未找到已登记替代原文。",
-      "retry_at": "2026-12-22T12:55:05.769000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:514fb30301de7e9750208884",
-      "title": "ECB presents new euro banknotes",
-      "urls": [
-        "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7cddd3155f31260fc7e5f9080a45a8974fdcf7ab5a07cb18f53d68c80e50c43d"
-      ],
-      "observations": [
-        {
-          "input_id": "55f8db41cb5b109905af00321074f94a879faa31454857912d9c803f94f4b30d",
-          "version": "7cddd3155f31260fc7e5f9080a45a8974fdcf7ab5a07cb18f53d68c80e50c43d",
-          "title": "ECB presents new euro banknotes",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "55f8db41cb5b109905af00321074f94a879faa31454857912d9c803f94f4b30d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-22T12:55:05.769000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
       "lead_id": "lead:51ea77d9571c35ca28a990b3",
       "title": "Angajaţii combinatului siderurgic Liberty Galaţi ar urma să primească miercuri sau joi o parte din salariile restante",
       "urls": [
@@ -821180,45 +821258,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-22T12:55:05.769000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
-      "lead_id": "lead:56a163ccbf62c4b6b8e3e62a",
-      "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
-      "urls": [
-        "https://nairametrics.com/2026/12/14/fg-launches-phase-two-of-national-single-window-expands-digital-trade-platform/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eac8f76fde2824d44da89d97db864b3718627c5131f6c73f04f6af9f84713274"
-      ],
-      "observations": [
-        {
-          "input_id": "fbb049ca0b0a75cc56bfe4abed685bc96980d5889a77a4a6df1a3e31305d46e3",
-          "version": "eac8f76fde2824d44da89d97db864b3718627c5131f6c73f04f6af9f84713274",
-          "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "fbb049ca0b0a75cc56bfe4abed685bc96980d5889a77a4a6df1a3e31305d46e3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已读Nairametrics关于第二阶段数字贸易窗口的具体报道及尼日利亚出口促进委员会登记页面，二者域名不在当前证据通道名单，未核读到登记来源对该阶段启动的直接证据。",
       "retry_at": "2026-12-22T12:55:05.769000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -826062,45 +826101,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:34:12+00:00",
       "first_seen_at": "2026-12-08T07:34:12+00:00"
-    },
-    {
-      "lead_id": "lead:1aa71dcfcb069eca752925c7",
-      "title": "Mueren cerca de diez civiles en RDC en un nuevo ataque achacado a un grupo vinculado a Estado Islámico",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-mueren-cerca-diez-civiles-rdc-nuevo-ataque-achacado-grupo-vinculado-estado-islamico-20261207142101.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9028d052076f0756c206effaf82321060a565f745a14905d933c837a4af05c78"
-      ],
-      "observations": [
-        {
-          "input_id": "7e6e65d17aac012e29ff9734ac4392c4d2e75805300b693e9f4e154a5bd3add2",
-          "version": "9028d052076f0756c206effaf82321060a565f745a14905d933c837a4af05c78",
-          "title": "Mueren cerca de diez civiles en RDC en un nuevo ataque achacado a un grupo vinculado a Estado Islámico",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7e6e65d17aac012e29ff9734ac4392c4d2e75805300b693e9f4e154a5bd3add2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已打开Europa Press正文，能辨认当地消息来源，但该域名未登记，且同区其他事件报道易混淆；暂未找到登记媒体或政府原文核实该具体村庄事件。",
-      "retry_at": "2026-12-22T12:58:13.687000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T17:24:59+00:00"
     },
     {
       "lead_id": "lead:1f63e864bf1d52ca59e7f92e",

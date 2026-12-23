@@ -42,6 +42,12 @@ def stage(root: Path, destination: Path, revision: str) -> int:
     (destination / "data/periods").mkdir(parents=True, exist_ok=True)
     for days, report in rolling.items():
         (destination / f"data/periods/{days}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Separate public reading feed. No dependency on the news archive.
+    for filename in ("feed.xml", "index.html"):
+        source = root / "zhinang" / filename
+        if source.is_file():
+            (destination / "zhinang").mkdir(exist_ok=True)
+            shutil.copyfile(source, destination / "zhinang" / filename)
     feed = build_feed(root / "data")
     (destination / "feed.xml").write_bytes(feed)
     (destination / "feed-mobile.xml").write_bytes(build_feed(root / "data", "feed-mobile.xml"))

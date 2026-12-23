@@ -1,0 +1,51 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "Codex自动模型编辑（编辑失联恢复）",
+  "reviewed_at": "2026-12-23T20:36:48.775812+00:00",
+  "items": [
+    {
+      "event_id": "20261223-peru-piura-rain-flood-response",
+      "title": "El Peruano：秘鲁皮乌拉强降雨后持续排涝，部分抽水设备暂停或维修",
+      "time": "2026-12-23",
+      "region": "美洲",
+      "category": "政治",
+      "facts": "秘鲁官方报纸El Peruano 12月23日报道，皮乌拉前一夜降雨超过120毫米，住房、建设与卫生部在多处积水区域持续使用排水系统、电泵和转水设备，军方人员协助排涝及恢复通行。\n\n报道同时披露，部分设备因高水位、进水管问题或安全原因临时停用；Ignacio Merino排水点两台电泵23日清晨恢复运行，其他暂停点计划逐步重启。因此应将进展理解为应急处置仍在进行，不能写成积水已全部排除或道路全面恢复。报道没有给出本次完整受灾人数或经济损失，本条不推算。",
+      "verification": "B",
+      "immediate_score": 65,
+      "longitudinal_score": 68,
+      "display_level": "B",
+      "sources": [
+        {
+          "name": "秘鲁官方报纸El Peruano",
+          "url": "https://elperuano.pe/noticia/311749-equipos-del-mvcs-continuan-trabajando-para-evacuar-zonas-inundadas-tras-fuerte-lluvia-en-piura"
+        }
+      ],
+      "candidate_ids": [
+        "lead:91526c47f3e46f042639cf0e",
+        "3554dfdfd2534c919eeb8eeb8abb23ec4b47f8a49cc4f5a269926820deb26bfb"
+      ],
+      "lead_versions": [
+        "568f62629390b521c67248eccd3efc8f12228bfafe44a49e2ca52fdf72385e76"
+      ],
+      "evidence_notes": "网页工具访问失败后，以普通curl实际取得完整新闻HTML并提取核读正文，确认23日10:08发布时间、降雨数字、设备停用与恢复范围；未绕过挑战或以搜索摘要替代原文。",
+      "editorial_review": {
+        "value_rationale": "美洲城市洪涝与基础设施应急进展，既记录排涝部署也保留设备停用及尚未完成的事实边界。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "El Peruano",
+        "source_checks": [
+          {
+            "url": "https://elperuano.pe/noticia/311749-equipos-del-mvcs-continuan-trabajando-para-evacuar-zonas-inundadas-tras-fuerte-lluvia-en-piura",
+            "read_at": "2026-12-23T20:36:48.775812+00:00",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "El Peruano December 23 10:08 report describing MVCS operations in Piura",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    }
+  ]
+}

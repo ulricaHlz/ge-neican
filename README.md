@@ -23,7 +23,7 @@
 | 国家通讯社及官媒 | 25% | 新华社、乌克兰国家通讯社、菲律宾国家通讯社、塞内加尔APS、巴基斯坦国家广播电台 |
 | 国际商业通讯社 | 10% | Reuters、AP、AFP；路透社作为主要来源目标不超过5%，三者合计不超过10% |
 | 国家与地区非官方媒体 | 15% | Dawn、Manila Bulletin、Premium Times、Punch、The EastAfrican、Fiji Sun、Islands Business、El País、La Jornada、The Guardian 等；具体归类以实际所有权为准 |
-| 独立网络渠道 | 10% | 《国际热搜局》播客；拟持续拓展 YouTube、B站、小宇宙、喜马拉雅、其他播客、独立记者、OSINT、X、Telegram、Substack |
+| 独立网络渠道 | 10% | 独立记者、OSINT、X、Telegram、Substack 等公开渠道；具体信息回溯原始出处核验 |
 | 智库与研究机构 | 5% | 按议题检索研究报告、公开数据与政策分析；作为待持续扩充的渠道 |
 
 政府原始资料与国家通讯社及官媒合计约60%，其余约40%。国际组织、区域组织（如非洲联盟）的文件及论坛官方议程亦用于直接核验，按实际发布主体与证据性质记录，不强行归类。表内包含已见于档案的渠道和计划扩展方向，并非固定订阅清单。
@@ -66,31 +66,9 @@
 
 每条关系须记录目标事件、编辑理由和证据等级：`editorial_association`、`source_supported` 或 `claim_level_evidence`。只有同时提供可访问的具体证据链接并标记为 `claim_level_evidence` 时，才允许使用 `causes`；否则应使用时间关联、背景关联或回应等非因果类型。更正与逆转保留原事件及理由，不静默覆盖历史。
 
-## 05 · 音视频发现与转录
+## 05 · 更新机制与数据结构
 
-当前重点播客：[国际热搜局（小宇宙）](https://www.xiaoyuzhoufm.com/podcast/69f28bdc1dc6a6d4d79670ad)，并尝试接入喜马拉雅相关节目。每日北京时间12点轮次计划检查过去24小时发布的全部音频（不限期数），回查72小时遗漏与失败节目，跨平台同一期去重。
-
-节目简介、Show Notes 与实际语音转录严格区分。通过 ASR 生成带时间戳的机器转录后，识别新闻线索、复核疑难数字和专名，再回溯独立原始资料；主播观点不能直接作为事实。转录不可用时可用真实文字提纲先发现线索，但须标明依据。完整音频和整期转录不公开转载。
-
-公开仓库中的 `data/audio/YYYY-MM-DD.json` 保存节目发现、处理状态及关联事件；私有转录内容不随网页发布。原音频文件不应提交到公开仓库。
-
-`pipeline/audio_queue.py` 提供确定性的发现合并和失败重试队列：同一音频地址即使来自不同平台也只排队一次；过去24小时的全部待处理节目进入新任务，过去72小时内的下载或ASR失败项目在未达到3次上限且到达 `retry_after` 后重试。已完成的私有转录状态不会被后续节目列表降级。该队列规则已有单元测试，但网络下载、外部节目完整枚举和GPU ASR是否可用仍须由每次真实运行日志证明。
-
-### 已有转录脚本使用方法
-
-在有网络的机器运行（首次下载 Whisper 模型；CPU 可运行，GPU 可按环境调整）：
-
-```bash
-python -m venv .venv
-.venv/bin/pip install 'faster-whisper==1.2.1' 'av==15.0.0' socksio
-.venv/bin/python pipeline/audio_transcribe.py 'https://www.xiaoyuzhoufm.com/episode/EPISODE_ID' --output data/audio/transcripts/EPISODE_ID.json
-```
-
-输出带时间戳的机器转录，状态为 `machine_transcript_unreviewed`。人工复听疑难人名、数字、日期；逐条核对原始来源，再把有价值的事件写入日报。脚本会在输出旁下载 `.m4a`，该音频文件不应提交到仓库。
-
-## 06 · 更新机制与数据结构
-
-计划每4小时检查新增事件与实质进展；北京时间8点整理过去24小时精选日报，覆盖不足时可补充72小时内未收录的重要事件并保留日期。北京时间12点轮次处理音频发现。无实质变化不提交；重要更新或执行失败才通知。实际执行状态以仓库提交、日志和定时任务记录为准。
+计划每4小时检查新增事件与实质进展；北京时间8点整理过去24小时精选日报，覆盖不足时可补充72小时内未收录的重要事件并保留日期。无实质变化不提交；重要更新或执行失败才通知。实际执行状态以仓库提交、日志和定时任务记录为准。
 
 | 路径 | 用途 |
 | --- | --- |
@@ -99,20 +77,16 @@ python -m venv .venv
 | `data/YYYY-MM-DD.json` | A/B公开事件，根对象包含 items 数组 |
 | `data/reserve/YYYY-MM-DD.json` | C级储备事件，不进入最新动态 |
 | `data/periods/7.json`、`30.json`、`365.json` | reviewed 格式的周期专题 |
-| `data/audio/YYYY-MM-DD.json` | 音频处理与关联记录 |
 | `data/stats/YYYY-MM-DD.json` | 每日数量、区域覆盖与来源统计 |
-| `pipeline/audio_transcribe.py` | 音频转录脚本 |
 
 公开与储备记录兼容原有字段：event_id、region、category、time、title、facts、background、impact、uncertainty、sources（name、url）、theaters、reported_at、updates。新增事件逐步补充 entities、topic_ids、event_time、immediate_score、longitudinal_score、related_events、event_relations、importance_history、verification_status、display_level、discovery_channel、primary_source、source_type、original_publisher、syndication_of、verification_sources 等字段。旧档案可能尚未完整迁移。
 
-## 07 · 当前状态与局限
+## 06 · 当前状态与局限
 
 以仓库2026年12月5日统计快照为例：公开55条、储备12条、去重合计67条；亚洲14、欧洲9、美洲11、非洲11、大洋洲10条公开事件。该统计含历史回补，不等于严格滚动24小时。21条旧记录主要来源尚待分类，不能据此声称达到来源比例目标。
 
-2026年12月6日音频日志记录11期机器转录（待人工审核，转录私下保存）；完整节目列表及近30天覆盖仍未确认。以上是日志记录的阶段性快照，不是对所有事实或转录准确性的独立认证，也不代表每日自动ASR已稳定运行。
+本项目不能保证全球事件穷尽、实时性或绝对准确性；来源可能撤回、变更或失效。新闻应结合原始出处阅读。历史空缺、来源比例不足和处理失败应如实记录，不以虚构条目补齐指标。
 
-本项目不能保证全球事件穷尽、实时性或绝对准确性；来源可能撤回、变更或失效。新闻应结合原始出处阅读。历史空缺、来源比例不足和转录失败应如实记录，不以虚构条目补齐指标。
+## 07 · 部署
 
-## 08 · 部署
-
-GitHub Pages：Settings → Pages → Deploy from a branch → main → /(root)。仓库重命名后须同步更新自动化任务与音频模块目标地址，并实际检查网页部署及数据读取。
+GitHub Pages：Settings → Pages → Deploy from a branch → main → /(root)。仓库重命名后须同步更新自动化任务目标地址，并实际检查网页部署及数据读取。

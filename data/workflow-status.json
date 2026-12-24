@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:44:22+00:00",
+  "generated_at": "2026-12-24T20:36:52+00:00",
   "date": "2026-12-25",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "pending": 23237,
-      "processed": 664,
-      "recheck_due": 186,
+      "pending": 23234,
+      "processed": 666,
+      "recheck_due": 187,
       "retry_due": 286,
       "update_candidate": 33
     },
-    "generated_at": "2026-12-24T19:44:22+00:00",
+    "generated_at": "2026-12-24T20:36:52+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -297,11 +297,12 @@
     "remaining_due": 278
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261225-editor-recovery-0032-europe-piura.json",
-    "reviewed_at": "2026-12-24T16:35:19.232963+00:00",
+    "audit_file": "data/editorial-runs/20261225-editor-recovery-0432-oman-colombia-ceasefire.json",
+    "reviewed_at": "2026-12-24T20:35:25.978693+00:00",
     "stored_event_ids": [
       "20261208-us-russia-prisoner-exchange-talks",
-      "20261223-peru-piura-rain-flood-response"
+      "20261216-us-colombia-trade-negotiations-substantially-concluded",
+      "20261224-oman-hormuz-tanker-security-incident"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -312,16 +313,16 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "欧洲": {
         "new_publications": 0,
@@ -336,10 +337,10 @@
         "target_gap": 10
       },
       "美洲": {
-        "new_publications": 0,
+        "new_publications": 1,
         "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,

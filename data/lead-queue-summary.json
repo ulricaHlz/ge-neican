@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:36:52+00:00",
+  "generated_at": "2026-12-24T22:39:08+00:00",
   "counts": {
-    "pending": 23234,
-    "processed": 666,
+    "pending": 23232,
+    "processed": 668,
     "recheck_due": 187,
     "retry_due": 286,
     "update_candidate": 33
@@ -558,10 +558,10 @@
       "first_seen_at": "2026-12-24T11:22:54+00:00"
     },
     {
-      "lead_id": "lead:c68ff676a245d1153a8bd23c",
-      "title": "Argentina enters recession as GDP shrinks 1.6% in Q3",
+      "lead_id": "lead:1d44fbaf1c8e7a73e765d57f",
+      "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
       "urls": [
-        "https://www.aa.com.tr/en/americas/argentina-enters-recession-as-gdp-shrinks-16-in-q3/4162600"
+        "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -569,38 +569,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "815d5e456210322ac71322daadf963ff2dd99de8c648628e6d5979119af37e64"
+        "8c6b64229e32a5c25f7713493701d7d0140c27ea1bf2361ce31434da7896b9e9"
       ],
       "observations": [
         {
-          "input_id": "892451141b7e3fca91978632050a8c18395c0380aeee7440e21d2174472ef8ad",
-          "version": "815d5e456210322ac71322daadf963ff2dd99de8c648628e6d5979119af37e64",
-          "title": "Argentina enters recession as GDP shrinks 1.6% in Q3",
+          "input_id": "a587cd47751cf9b9b994d4fa06684e74cd1b3e05fa74878c33027e78ff7afc4a",
+          "version": "8c6b64229e32a5c25f7713493701d7d0140c27ea1bf2361ce31434da7896b9e9",
+          "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "892451141b7e3fca91978632050a8c18395c0380aeee7440e21d2174472ef8ad"
+        "a587cd47751cf9b9b994d4fa06684e74cd1b3e05fa74878c33027e78ff7afc4a"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "France24具体视频页不可访问；找到官方YouTube简介但未取得完整视频正文。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:41+00:00",
-      "first_seen_at": "2026-12-17T12:29:41+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
-      "lead_id": "lead:c812b8ac82dcb826ee7ef466",
-      "title": "Microsoft 365 faces fresh disruption days after back-to-back outages",
+      "lead_id": "lead:1d911eb7a3a885bda116c722",
+      "title": "Nunavut community brings youth together through dance | The Moment",
       "urls": [
-        "https://www.aa.com.tr/en/world/microsoft-365-faces-fresh-disruption-days-after-back-to-back-outages/4162584"
+        "https://www.cbc.ca/player/play/9.7465033?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -608,38 +608,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9658f29009f06ba5f86bb587b4d7e17660918739b605c4f887441a4be1a39ee1"
+        "3d4f07cfcc6460524192841028bdff2228fc948a88d93d4bd87628f83bd73333"
       ],
       "observations": [
         {
-          "input_id": "fc16d08769e4f1fceb0f6ba7a37472e1474db1b57b66ecd951177d80b1094916",
-          "version": "9658f29009f06ba5f86bb587b4d7e17660918739b605c4f887441a4be1a39ee1",
-          "title": "Microsoft 365 faces fresh disruption days after back-to-back outages",
+          "input_id": "109c671f5137d71db8fff411ce813292377c7412b50cdf8a9ce3ed0a0f44a21c",
+          "version": "3d4f07cfcc6460524192841028bdff2228fc948a88d93d4bd87628f83bd73333",
+          "title": "Nunavut community brings youth together through dance | The Moment",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "fc16d08769e4f1fceb0f6ba7a37472e1474db1b57b66ecd951177d80b1094916"
+        "109c671f5137d71db8fff411ce813292377c7412b50cdf8a9ce3ed0a0f44a21c"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "CBC原视频页不可访问；搜索仅取得第三方转述及简介，未取得原视频正文。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:41+00:00",
-      "first_seen_at": "2026-12-17T12:29:41+00:00"
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
-      "lead_id": "lead:c84ec2abc014d59f92a44c2b",
-      "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
+      "lead_id": "lead:1dc1b93041b1d8582d72e34b",
+      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss"
+        "https://pina.com.fj/2026/12/17/the-loophole-fueling-overfishing-and-crew-abuse-at-sea/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -647,38 +647,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c56c8898e12e353051691adba22d47a444ea4a7397550e2965a7132b43607a81"
+        "b14d1837fa9a636ce3077257762f850f38e824d71753f1354c454ceb1f36ead0"
       ],
       "observations": [
         {
-          "input_id": "e51a247dcfaa3f0d237f69ea6724e8688a0412443e82f39338b0e1d143a7baad",
-          "version": "c56c8898e12e353051691adba22d47a444ea4a7397550e2965a7132b43607a81",
-          "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
+          "input_id": "edf4784f2859649c58f366d1b117d6ffd87a20f66da9db28f0ed38e56d0942e5",
+          "version": "b14d1837fa9a636ce3077257762f850f38e824d71753f1354c454ceb1f36ead0",
+          "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "e51a247dcfaa3f0d237f69ea6724e8688a0412443e82f39338b0e1d143a7baad"
+        "edf4784f2859649c58f366d1b117d6ffd87a20f66da9db28f0ed38e56d0942e5"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
+      "related_event_ids": [
+        "20261217-pacific-high-seas-transshipment-reform-report"
+      ],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:41+00:00",
-      "first_seen_at": "2026-12-17T12:29:41+00:00"
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
-      "lead_id": "lead:d03df063dac8a161488ee5f9",
-      "title": "US House rejects $1.15 trillion defence bill for third time",
+      "lead_id": "lead:1e252ce9f2de58c3943c7521",
+      "title": "China hails US ties after G20 talks, despite tensions",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss"
+        "https://www.channelnewsasia.com/east-asia/china-hails-us-ties-after-g20-talks-6722426"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -686,38 +688,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "34462f7b190dad3cfdf616df27d0694b06e603a7cadbd6d2aa8ce165f382c707"
+        "90c85408892af05c2ae01210c15ab282a13d5a2d24eaba437cd1b0b118007d34"
       ],
       "observations": [
         {
-          "input_id": "f52c82affb7cc4ea32c3ce0292071ea55291110446d0034d26d4ca66e48af5f1",
-          "version": "34462f7b190dad3cfdf616df27d0694b06e603a7cadbd6d2aa8ce165f382c707",
-          "title": "US House rejects $1.15 trillion defence bill for third time",
+          "input_id": "816c4b92146a2f9cd15ec1d58735e2c6c6bdcfab5346d979419fe24976096bab",
+          "version": "90c85408892af05c2ae01210c15ab282a13d5a2d24eaba437cd1b0b118007d34",
+          "title": "China hails US ties after G20 talks, despite tensions",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "f52c82affb7cc4ea32c3ce0292071ea55291110446d0034d26d4ca66e48af5f1"
+        "816c4b92146a2f9cd15ec1d58735e2c6c6bdcfab5346d979419fe24976096bab"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "核读CNA转引AFP，王毅表态实际日期16日；需继续比对中美双边会谈既有条目和中方原文，避免与G20已有记录重复，不认定贸易休战已经延长。",
+      "retry_at": "2026-12-21T12:53:36.840000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:41+00:00",
-      "first_seen_at": "2026-12-17T12:29:41+00:00"
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
-      "lead_id": "lead:d420b133b5d1d3102b250084",
-      "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+      "lead_id": "lead:1e702ea9eea707145539fc4e",
+      "title": "Shahrez Khan: The man who trains for races he can't reach",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
+        "https://www.dawn.com/news/2051825/shahrez-khan-the-man-who-trains-for-races-he-cant-reach"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -725,19 +727,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "14bdbc374d9f5de37dd845e33e9e85973b98c8e4849fe1a10ab575acb3bfe261"
+        "2f8b8ae9807b3b0eacb2f06fff59dfccef5423f61384082f84a379bf81064e3c"
       ],
       "observations": [
         {
-          "input_id": "5ed5e12ccf48c192cb5952d554770cc40bf715dac1184163a765e68d2626dc5a",
-          "version": "14bdbc374d9f5de37dd845e33e9e85973b98c8e4849fe1a10ab575acb3bfe261",
-          "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+          "input_id": "3f343650db38ed7a5ee507471ea16b8383fd514a465f6d61ccb6d088c24c6d2a",
+          "version": "2f8b8ae9807b3b0eacb2f06fff59dfccef5423f61384082f84a379bf81064e3c",
+          "title": "Shahrez Khan: The man who trains for races he can't reach",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "5ed5e12ccf48c192cb5952d554770cc40bf715dac1184163a765e68d2626dc5a"
+        "3f343650db38ed7a5ee507471ea16b8383fd514a465f6d61ccb6d088c24c6d2a"
       ],
       "channels": [
         "discovery"
@@ -749,14 +751,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:41+00:00",
-      "first_seen_at": "2026-12-17T12:29:41+00:00"
+      "latest_observed_at": "2026-12-17T12:29:42+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
     },
     {
-      "lead_id": "lead:dacdbcac96d704363bbe1e15",
-      "title": "EU prosecutors raid headquarters of Spain's Vox in budget fraud probe",
+      "lead_id": "lead:1f00e386b0e2c3d6b9da393e",
+      "title": "Ascienden a unos 1.790 los palestinos muertos por ataques de Israel en Gaza pese al acuerdo de alto el fuego",
       "urls": [
-        "https://www.aa.com.tr/en/politics/eu-prosecutors-office-searches-spains-far-right-vox-party-headquarters-in-probe-into-alleged-eu-budget-fraud/4162428"
+        "https://www.europapress.es/internacional/noticia-ascienden-1790-palestinos-muertos-ataques-israel-gaza-pese-acuerdo-alto-fuego-20261217103919.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -764,19 +766,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d7ba46fb8e6d01fb8f6375644b8fed4ae69883b1fe8562b247fc2432ad4207bd"
+        "0d4ef48d342837058968b5f2fa9989394d186a3521da25b8d25b0ab567d88a28"
       ],
       "observations": [
         {
-          "input_id": "4f372e0fc9bf099ae0d76741358768e7fa84f33d5ed1b6443c2f3fafd21b2e09",
-          "version": "d7ba46fb8e6d01fb8f6375644b8fed4ae69883b1fe8562b247fc2432ad4207bd",
-          "title": "EU prosecutors raid headquarters of Spain's Vox in budget fraud probe",
+          "input_id": "8001fb2e6f44a11e624ca8d157f836c5d08fe6de80a115fb45a4f6eefb9629c6",
+          "version": "0d4ef48d342837058968b5f2fa9989394d186a3521da25b8d25b0ab567d88a28",
+          "title": "Ascienden a unos 1.790 los palestinos muertos por ataques de Israel en Gaza pese al acuerdo de alto el fuego",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4f372e0fc9bf099ae0d76741358768e7fa84f33d5ed1b6443c2f3fafd21b2e09"
+        "8001fb2e6f44a11e624ca8d157f836c5d08fe6de80a115fb45a4f6eefb9629c6"
       ],
       "channels": [
         "discovery"
@@ -788,11 +790,11 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:41+00:00",
-      "first_seen_at": "2026-12-17T12:29:41+00:00"
+      "latest_observed_at": "2026-12-17T20:30:52+00:00",
+      "first_seen_at": "2026-12-17T12:29:42+00:00"
     }
   ],
-  "remaining_actionable": 23720,
+  "remaining_actionable": 23718,
   "priority_item_ids": [
     "lead:5cb7362c5e822ec50f1e8915",
     "lead:25df7eea2dd3b5da91e67083",
@@ -811,12 +813,12 @@
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:c68ff676a245d1153a8bd23c",
-    "lead:c812b8ac82dcb826ee7ef466",
-    "lead:c84ec2abc014d59f92a44c2b",
-    "lead:d03df063dac8a161488ee5f9",
-    "lead:d420b133b5d1d3102b250084",
-    "lead:dacdbcac96d704363bbe1e15"
+    "lead:1d44fbaf1c8e7a73e765d57f",
+    "lead:1d911eb7a3a885bda116c722",
+    "lead:1dc1b93041b1d8582d72e34b",
+    "lead:1e252ce9f2de58c3943c7521",
+    "lead:1e702ea9eea707145539fc4e",
+    "lead:1f00e386b0e2c3d6b9da393e"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124871

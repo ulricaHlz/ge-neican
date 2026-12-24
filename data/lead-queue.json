@@ -1,53 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T03:29:41+00:00",
+  "generated_at": "2026-12-24T04:33:32+00:00",
   "counts": {
-    "pending": 22239,
-    "processed": 662,
+    "pending": 22237,
+    "processed": 664,
     "recheck_due": 181,
     "retry_due": 286,
     "update_candidate": 33
   },
   "entries": [
-    {
-      "lead_id": "lead:4b4193e99259b6f305faedf7",
-      "title": "Israeli warplanes carry out 2 airstrikes in eastern Lebanon despite ceasefire",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-warplanes-carry-out-2-airstrikes-in-eastern-lebanon-despite-ceasefire/4168422"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cea05c6bb008ccfd8c69c78a107d35bd1989e0269aed00fb4c919883f2beaa64"
-      ],
-      "observations": [
-        {
-          "input_id": "d31af82437125a7d3a505a1dcb6c62e5cf70092767792860923eb6551497edb7",
-          "version": "cea05c6bb008ccfd8c69c78a107d35bd1989e0269aed00fb4c919883f2beaa64",
-          "title": "Israeli warplanes carry out 2 airstrikes in eastern Lebanon despite ceasefire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d31af82437125a7d3a505a1dcb6c62e5cf70092767792860923eb6551497edb7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T00:12:16+00:00",
-      "first_seen_at": "2026-12-24T00:12:16+00:00"
-    },
     {
       "lead_id": "lead:88ac1249f50239de261e1a3a",
       "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
@@ -48452,45 +48413,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-23T18:56:50+00:00",
       "first_seen_at": "2026-12-23T18:56:50+00:00"
-    },
-    {
-      "lead_id": "lead:00d9c692e341ada45ecb8e63",
-      "title": "Flu incidence nearly doubles in Spain ahead of Christmas",
-      "urls": [
-        "https://www.aa.com.tr/en/health/flu-incidence-nearly-doubles-in-spain-ahead-of-christmas/4169025"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3b4efa36d845ae622ed4c0a6efd70eb122f4e032e536cdab0f842fa5e78d89b9"
-      ],
-      "observations": [
-        {
-          "input_id": "ecddc4158c5bbea78f7f2a805e0b9138fb720b59e9d46e5d0a5d747c35481f07",
-          "version": "3b4efa36d845ae622ed4c0a6efd70eb122f4e032e536cdab0f842fa5e78d89b9",
-          "title": "Flu incidence nearly doubles in Spain ahead of Christmas",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ecddc4158c5bbea78f7f2a805e0b9138fb720b59e9d46e5d0a5d747c35481f07"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-23T18:56:49+00:00",
-      "first_seen_at": "2026-12-23T18:56:49+00:00"
     },
     {
       "lead_id": "lead:05af92903c7a4bf3102c3351",
@@ -887560,6 +887482,47 @@
       "first_seen_at": "2026-12-24T00:12:16+00:00"
     },
     {
+      "lead_id": "lead:4b4193e99259b6f305faedf7",
+      "title": "Israeli warplanes carry out 2 airstrikes in eastern Lebanon despite ceasefire",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/israeli-warplanes-carry-out-2-airstrikes-in-eastern-lebanon-despite-ceasefire/4168422"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cea05c6bb008ccfd8c69c78a107d35bd1989e0269aed00fb4c919883f2beaa64"
+      ],
+      "observations": [
+        {
+          "input_id": "d31af82437125a7d3a505a1dcb6c62e5cf70092767792860923eb6551497edb7",
+          "version": "cea05c6bb008ccfd8c69c78a107d35bd1989e0269aed00fb4c919883f2beaa64",
+          "title": "Israeli warplanes carry out 2 airstrikes in eastern Lebanon despite ceasefire",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d31af82437125a7d3a505a1dcb6c62e5cf70092767792860923eb6551497edb7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-25T04:32:23.136037+00:00",
+      "related_event_ids": [
+        "20261223-lebanon-alshaara-airstrikes-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T00:12:16+00:00",
+      "first_seen_at": "2026-12-24T00:12:16+00:00"
+    },
+    {
       "lead_id": "lead:70dbe5119b32069e546057bb",
       "title": "Christmas ceasefire between Russia, Ukraine goes into effect",
       "urls": [
@@ -887640,6 +887603,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-23T18:56:50+00:00",
       "first_seen_at": "2026-12-23T18:56:50+00:00"
+    },
+    {
+      "lead_id": "lead:00d9c692e341ada45ecb8e63",
+      "title": "Flu incidence nearly doubles in Spain ahead of Christmas",
+      "urls": [
+        "https://www.aa.com.tr/en/health/flu-incidence-nearly-doubles-in-spain-ahead-of-christmas/4169025"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3b4efa36d845ae622ed4c0a6efd70eb122f4e032e536cdab0f842fa5e78d89b9"
+      ],
+      "observations": [
+        {
+          "input_id": "ecddc4158c5bbea78f7f2a805e0b9138fb720b59e9d46e5d0a5d747c35481f07",
+          "version": "3b4efa36d845ae622ed4c0a6efd70eb122f4e032e536cdab0f842fa5e78d89b9",
+          "title": "Flu incidence nearly doubles in Spain ahead of Christmas",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ecddc4158c5bbea78f7f2a805e0b9138fb720b59e9d46e5d0a5d747c35481f07"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-25T04:32:23.136037+00:00",
+      "related_event_ids": [
+        "20261223-spain-influenza-surveillance-increase"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-23T18:56:49+00:00",
+      "first_seen_at": "2026-12-23T18:56:49+00:00"
     },
     {
       "lead_id": "lead:38cd233787ba27ac1c7abc7f",

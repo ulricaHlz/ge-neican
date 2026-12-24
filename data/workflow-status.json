@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:35:05+00:00",
+  "generated_at": "2026-12-24T08:34:59+00:00",
   "date": "2026-12-24",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "pending": 22622,
-      "processed": 662,
+      "pending": 22619,
+      "processed": 665,
       "recheck_due": 183,
       "retry_due": 286,
       "update_candidate": 33
     },
-    "generated_at": "2026-12-24T07:35:05+00:00",
+    "generated_at": "2026-12-24T08:34:59+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -297,11 +297,12 @@
     "remaining_due": 278
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261224-editor-recovery-1230-lebanon-spain.json",
-    "reviewed_at": "2026-12-24T04:32:23.136037+00:00",
+    "audit_file": "data/editorial-runs/20261224-editor-recovery-1630-ceasefire-taiz-kuwait.json",
+    "reviewed_at": "2026-12-24T08:33:48.261375+00:00",
     "stored_event_ids": [
-      "20261223-lebanon-alshaara-airstrikes-report",
-      "20261223-spain-influenza-surveillance-increase"
+      "20261210-yemen-government-fighting-statement",
+      "20261223-kuwait-religious-gathering-plot-arrest",
+      "20261223-myanmar-unilateral-christmas-ceasefire"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -312,16 +313,16 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
-        "updated_events": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "欧洲": {
         "new_publications": 2,
@@ -394,10 +395,12 @@
       "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261210-yemen-government-fighting-statement"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     }
   },
   "audio": {

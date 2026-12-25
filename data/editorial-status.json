@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T22:52:20+00:00",
+  "generated_at": "2026-12-25T22:54:22+00:00",
   "counts": {
-    "open": 294,
+    "open": 297,
     "due": 290,
     "closed": 252
   },
@@ -6929,6 +6929,72 @@
       ],
       "audit_file": "data/editorial-runs/20261226-0651-cloud-morning-a.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:4f82c9ba1af2a876e2111227",
+      "title": "Boko Haram attack in Chad kills soldiers",
+      "reason": "实际检索Punch及Arab News的AFP稿均为同一来源，域名未登记；军方正式伤亡数字未公布，未找到可核读的登记来源，暂不发布。",
+      "last_reviewed_at": "2026-12-25T22:53:40.250Z",
+      "retry_at": "2026-12-26T02:53:40+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://punchng.com/boko-haram-attack-in-chad-kills-soldiers/"
+        }
+      ],
+      "lead_versions": [
+        "72a3239039ed1b3d7d786270bfccefa98c9e3d5704c67eb748eab14a50357efa"
+      ],
+      "candidate_ids": [
+        "lead:4f82c9ba1af2a876e2111227",
+        "d2c2b57357148eb1e573e757f6b007d60af354f6da6ceb9246eba19f7acd3ff3"
+      ],
+      "audit_file": "data/editorial-runs/20261226-0653-cloud-morning-b.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:df7188a973ced775bf65cbd0",
+      "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
+      "reason": "Dawn具体页面返回URL不可访问，无法核读警方拘捕及立案时间。",
+      "last_reviewed_at": "2026-12-25T22:53:40.250Z",
+      "retry_at": "2026-12-26T02:53:40+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber"
+        }
+      ],
+      "lead_versions": [
+        "ce93a3f8172f15e5558655cb2a953df9afe44ad00b2cacfa051dd4ae3c0edb97"
+      ],
+      "candidate_ids": [
+        "lead:df7188a973ced775bf65cbd0",
+        "906fd384e26f1d7e3f0ab22ab79d4b9f647fc31f26b381473bae35dab516b4b3"
+      ],
+      "audit_file": "data/editorial-runs/20261226-0653-cloud-morning-b.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:e76d8b2ba2bd82bb15ee3cd4",
+      "title": "Exclusion du Rwanda du programme commercial américain : Washington durcit les sanctions",
+      "reason": "刚果通讯社具体页面返回URL不可访问，未取得美国贸易计划排除的法律文件、范围或生效日。",
+      "last_reviewed_at": "2026-12-25T22:53:40.250Z",
+      "retry_at": "2026-12-26T02:53:40+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://acp.cd/nation/exclusion-du-rwanda-du-programme-commercial-americain-washington-durcit-les-sanctions/"
+        }
+      ],
+      "lead_versions": [
+        "c8284e7dbdc1e9e2fe0a4c840529821a4a69be9bd3383ac1f03cf87ae5569e9d"
+      ],
+      "candidate_ids": [
+        "lead:e76d8b2ba2bd82bb15ee3cd4",
+        "c6217bb9b9a735a87301f34d78dadb8a60f83e62038f4297eeb57c5a8e69455a"
+      ],
+      "audit_file": "data/editorial-runs/20261226-0653-cloud-morning-b.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "closed_items": [
@@ -8604,18 +8670,6 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
-      },
-      "欧洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
@@ -8627,41 +8681,53 @@
         "minimum_gap": 4,
         "target_gap": 9
       },
-      "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 0,
-        "older_backfills": 1,
-        "earlier_event_dates": 1,
+      "欧洲": {
+        "new_publications": 2,
+        "recent_new_events": 2,
+        "older_backfills": 0,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
+      },
+      "美洲": {
+        "new_publications": 3,
+        "recent_new_events": 2,
+        "older_backfills": 1,
+        "earlier_event_dates": 3,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,

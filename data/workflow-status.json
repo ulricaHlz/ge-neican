@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T22:52:20+00:00",
+  "generated_at": "2026-12-25T22:54:22+00:00",
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 4,
-      "pending": 24358,
-      "processed": 661,
+      "held": 7,
+      "pending": 24352,
+      "processed": 662,
       "recheck_due": 200,
       "retry_due": 286,
-      "update_candidate": 37
+      "update_candidate": 39
     },
-    "generated_at": "2026-12-25T22:52:20+00:00",
+    "generated_at": "2026-12-25T22:54:22+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 294,
+      "open": 297,
       "due": 290,
       "closed": 252
     },
@@ -298,28 +298,29 @@
     "remaining_due": 278
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261226-0651-cloud-morning-a.json",
-    "reviewed_at": "2026-12-25T22:51:33.201Z",
+    "audit_file": "data/editorial-runs/20261226-0653-cloud-morning-b.json",
+    "reviewed_at": "2026-12-25T22:53:40.250Z",
     "stored_event_ids": [
-      "20261224-russia-ukraine-christmas-truce"
+      "20261223-finland-suspected-russian-missile-intercept",
+      "20261223-ghana-peace-council-annual-risk-review",
+      "20261224-fiji-sodelpa-election-investment-manifesto",
+      "20261225-brazil-lula-christmas-policy-address",
+      "20261225-us-chip-controls-president-signing-intent",
+      "20261225-yemen-ras-isa-fuel-port-strike"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:04ae5148451c70b32cf5c8d4",
-        "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。"
+        "lead_id": "lead:e76d8b2ba2bd82bb15ee3cd4",
+        "reason": "刚果通讯社具体页面返回URL不可访问，未取得美国贸易计划排除的法律文件、范围或生效日。"
       },
       {
-        "lead_id": "lead:4640d5429aa34953c51f13f9",
-        "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。"
+        "lead_id": "lead:df7188a973ced775bf65cbd0",
+        "reason": "Dawn具体页面返回URL不可访问，无法核读警方拘捕及立案时间。"
       },
       {
-        "lead_id": "lead:53fa0c55de05f207c1858c99",
-        "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。"
-      },
-      {
-        "lead_id": "lead:5ca998f7b8944970965b1366",
-        "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。"
+        "lead_id": "lead:4f82c9ba1af2a876e2111227",
+        "reason": "实际检索Punch及Arab News的AFP稿均为同一来源，域名未登记；军方正式伤亡数字未公布，未找到可核读的登记来源，暂不发布。"
       }
     ],
     "rejected_count": 1
@@ -329,18 +330,6 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
-      },
-      "欧洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
@@ -352,41 +341,53 @@
         "minimum_gap": 4,
         "target_gap": 9
       },
-      "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 0,
-        "older_backfills": 1,
-        "earlier_event_dates": 1,
+      "欧洲": {
+        "new_publications": 2,
+        "recent_new_events": 2,
+        "older_backfills": 0,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
+      },
+      "美洲": {
+        "new_publications": 3,
+        "recent_new_events": 2,
+        "older_backfills": 1,
+        "earlier_event_dates": 3,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,
@@ -398,11 +399,12 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261223-finland-suspected-russian-missile-intercept",
         "20261224-russia-ukraine-christmas-truce"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     },
     "美以伊战区": {
       "event_ids": [],
@@ -411,10 +413,12 @@
       "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261225-yemen-ras-isa-fuel-port-strike"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     }
   },
   "audio": {

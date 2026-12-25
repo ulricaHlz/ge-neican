@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T03:36:01+00:00",
+  "generated_at": "2026-12-25T05:53:15+00:00",
   "date": "2026-12-25",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "pending": 23480,
-      "processed": 666,
-      "recheck_due": 189,
+      "pending": 23681,
+      "processed": 664,
+      "recheck_due": 191,
       "retry_due": 286,
       "update_candidate": 36
     },
-    "generated_at": "2026-12-25T03:36:01+00:00",
+    "generated_at": "2026-12-25T05:53:15+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -445,14 +445,14 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-25T03:36:00+00:00",
+    "generated_at": "2026-12-25T05:53:15+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 6,
-      "ok": 26,
-      "error": 9,
-      "stale": 7,
-      "freshness_unknown": 18,
+      "ok": 25,
+      "error": 15,
+      "stale": 5,
+      "freshness_unknown": 15,
       "blocked": 4,
       "dated_index": 5
     },
@@ -473,7 +473,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-25T00:06:08+00:00",
+        "last_attempt_at": "2026-12-25T05:52:17+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -489,13 +489,13 @@
       },
       {
         "source_id": "AU_ABS",
-        "status": "stale",
+        "status": "error",
         "url": "https://www.abs.gov.au/media-centre/media-releases",
-        "error": null,
+        "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-24T00:12:13+00:00",
-        "retry_after": "2026-12-25T00:12:13+00:00",
-        "consecutive_failures": 6
+        "last_attempt_at": "2026-12-25T05:52:17+00:00",
+        "retry_after": "2026-12-26T05:52:17+00:00",
+        "consecutive_failures": 7
       },
       {
         "source_id": "AU_FM",
@@ -523,7 +523,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-25T00:06:08+00:00",
+        "last_attempt_at": "2026-12-25T05:52:17+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -543,7 +543,7 @@
         "url": "https://acp.cd/",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-25T00:06:08+00:00",
+        "last_attempt_at": "2026-12-25T05:52:17+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -578,7 +578,7 @@
         "consecutive_failures": 0
       }
     ],
-    "remaining_attention": 36,
+    "remaining_attention": 37,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

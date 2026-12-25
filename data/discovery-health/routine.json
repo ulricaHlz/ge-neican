@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T15:39:03+00:00",
+  "checked_at": "2026-12-25T21:16:22+00:00",
   "lane": "routine",
   "environment": "GitHub Actions",
   "health": [
@@ -9,7 +9,7 @@
       "http_status": 200,
       "count": 30,
       "dated_count": 30,
-      "recent_count": 12,
+      "recent_count": 13,
       "recent_date_only_count": 0,
       "undated_count": 0,
       "latest_published_at": "2026-12-25T12:00:00+00:00",
@@ -20,8 +20,11 @@
     },
     {
       "source_id": "US",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.state.gov/rss-feed/press-releases/feed/",
+      "method": "rss",
+      "signature": "b41fda878b54c63b15939c07517651c4b1a5dd02cbef234ea033da7c189c53af"
     },
     {
       "source_id": "CA",
@@ -39,7 +42,7 @@
       "recent_count": 20,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-24T14:00:03+00:00",
+      "latest_published_at": "2026-12-25T16:41:00+00:00",
       "latest_source_date": null,
       "url": "https://www.gov.uk/search/news-and-communications.atom",
       "method": "rss",
@@ -51,7 +54,7 @@
       "http_status": 200,
       "count": 20,
       "dated_count": 20,
-      "recent_count": 5,
+      "recent_count": 4,
       "recent_date_only_count": 0,
       "undated_count": 0,
       "latest_published_at": "2026-12-24T07:55:00+00:00",
@@ -62,8 +65,18 @@
     },
     {
       "source_id": "JP",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": null,
+      "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+      "method": "rss",
+      "signature": "e1b542abb36b3864932ba873134b9ed8ae9acf659c02d7f6ceea4bd31115e729"
     },
     {
       "source_id": "CN",
@@ -108,7 +121,7 @@
       "recent_count": 25,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T15:00:00+00:00",
+      "latest_published_at": "2026-12-25T21:05:11+00:00",
       "latest_source_date": null,
       "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
       "method": "rss",
@@ -118,12 +131,12 @@
       "source_id": "NZ",
       "status": "ok",
       "http_status": 200,
-      "count": 44,
-      "dated_count": 44,
-      "recent_count": 44,
+      "count": 45,
+      "dated_count": 45,
+      "recent_count": 45,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T11:28:36+00:00",
+      "latest_published_at": "2026-12-25T21:02:41+00:00",
       "latest_source_date": null,
       "url": "https://www.rnz.co.nz/rss/national.xml",
       "method": "rss",
@@ -138,7 +151,7 @@
       "recent_count": 20,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T14:57:39+00:00",
+      "latest_published_at": "2026-12-25T20:50:05+00:00",
       "latest_source_date": null,
       "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
       "method": "rss",
@@ -150,10 +163,10 @@
       "http_status": 200,
       "count": 19,
       "dated_count": 19,
-      "recent_count": 17,
+      "recent_count": 16,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T14:00:00+00:00",
+      "latest_published_at": "2026-12-25T20:41:35+00:00",
       "latest_source_date": null,
       "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
       "method": "rss",
@@ -161,8 +174,18 @@
     },
     {
       "source_id": "US_FED",
-      "status": "backoff",
-      "retry_after": "2026-12-25T20:33:28+00:00"
+      "status": "stale",
+      "http_status": 200,
+      "count": 20,
+      "dated_count": 20,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": "2026-12-21T21:00:00+00:00",
+      "latest_source_date": null,
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "method": "rss",
+      "signature": "6bc41d08451876ea86470e53bb07cc9f7256fa4a0f2a6449e5cc471c4589adc8"
     },
     {
       "source_id": "AF_RFI",
@@ -188,7 +211,7 @@
       "recent_count": 20,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T06:55:00+00:00",
+      "latest_published_at": "2026-12-25T20:06:43+00:00",
       "latest_source_date": null,
       "url": "https://www.channelnewsasia.com/rssfeeds/8395884",
       "method": "rss",
@@ -200,10 +223,10 @@
       "http_status": 200,
       "count": 60,
       "dated_count": 60,
-      "recent_count": 27,
+      "recent_count": 25,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T13:45:00+00:00",
+      "latest_published_at": "2026-12-25T20:54:00+00:00",
       "latest_source_date": null,
       "url": "https://rss.dw.com/rdf/rss-en-all",
       "method": "rss",
@@ -226,8 +249,18 @@
     },
     {
       "source_id": "AF_AN",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": null,
+      "url": "https://www.africanews.com/feed/rss",
+      "method": "rss",
+      "signature": "8015e5660ee365d4290cd11c462fc3a532614f3b5b079bd7d28d3cf7d01a924b"
     },
     {
       "source_id": "BR_AG",
@@ -238,7 +271,7 @@
       "recent_count": 10,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T14:01:00+00:00",
+      "latest_published_at": "2026-12-25T20:24:00+00:00",
       "latest_source_date": null,
       "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
       "method": "rss",
@@ -261,13 +294,21 @@
     },
     {
       "source_id": "AS_THAI",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "blocked",
+      "http_status": 200,
+      "error": "HTTP 200 challenge page; no news was collected",
+      "count": 0,
+      "url": "https://www.thaipbsworld.com/feed/",
+      "method": "rss",
+      "signature": "306e2a21b5172a268b844c4e09d3371d7a37f66d9e12c32a9642aab30b277b3e"
     },
     {
       "source_id": "JP_MOFA",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.mofa.go.jp/press/release/",
+      "method": "html",
+      "signature": "86a919fd234649ce248ccce68711f02d04fd7637d8564ffcb11fcb394e0c1f20"
     },
     {
       "source_id": "PK_DAWN",
@@ -301,8 +342,18 @@
     },
     {
       "source_id": "VN_PLUS",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "empty",
+      "http_status": 200,
+      "count": 0,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": null,
+      "url": "https://en.vietnamplus.vn/",
+      "method": "html",
+      "signature": "3c9ef06b4316b1115cdb6e82136f8a76b1d238989445fd8fdb044678c1e9880c"
     },
     {
       "source_id": "DE_TAGESSCHAU",
@@ -313,7 +364,7 @@
       "recent_count": 40,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T14:57:35+00:00",
+      "latest_published_at": "2026-12-25T19:21:23+00:00",
       "latest_source_date": null,
       "url": "https://www.tagesschau.de/xml/rss2",
       "method": "rss",
@@ -328,7 +379,7 @@
       "recent_count": 24,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T14:50:44+00:00",
+      "latest_published_at": "2026-12-25T20:29:56+00:00",
       "latest_source_date": null,
       "url": "https://www.france24.com/en/rss",
       "method": "rss",
@@ -351,11 +402,8 @@
     },
     {
       "source_id": "ES_EP",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "url": "https://www.europapress.es/internacional/",
-      "method": "html",
-      "signature": "1be18bdeb55e1baf5ceb42429291561bf2c21f34e072ff81d4c975e48fcbfcd5"
+      "status": "backoff",
+      "retry_after": "2026-12-25T23:39:03+00:00"
     },
     {
       "source_id": "PE_PERUANO",
@@ -374,19 +422,22 @@
     },
     {
       "source_id": "CL_EMOL",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "error",
+      "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
+      "url": "https://www.emol.com/noticias/Nacional/",
+      "method": "html",
+      "signature": "e68905d909772f426f2c7a89c98bb4db5833208a4bd4d9130a26abffd097b523"
     },
     {
       "source_id": "AM_BBC_MUNDO",
       "status": "ok",
       "http_status": 200,
-      "count": 34,
-      "dated_count": 34,
-      "recent_count": 28,
+      "count": 31,
+      "dated_count": 31,
+      "recent_count": 26,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T13:59:15+00:00",
+      "latest_published_at": "2026-12-25T16:30:43+00:00",
       "latest_source_date": null,
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "method": "rss",
@@ -394,8 +445,11 @@
     },
     {
       "source_id": "CL_SUBREI",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias",
+      "method": "html",
+      "signature": "4cf5ba989dd4936683b043326059e1b830ea67e6cb939e68ea98202e7c453af9"
     },
     {
       "source_id": "NG_PUNCH",
@@ -403,10 +457,10 @@
       "http_status": 200,
       "count": 30,
       "dated_count": 30,
-      "recent_count": 26,
+      "recent_count": 27,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T16:28:04+00:00",
+      "latest_published_at": "2026-12-25T22:13:58+00:00",
       "latest_source_date": null,
       "url": "https://punchng.com/feed/",
       "method": "rss",
@@ -421,7 +475,7 @@
       "recent_count": 20,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T14:47:59+00:00",
+      "latest_published_at": "2026-12-25T19:22:17+00:00",
       "latest_source_date": null,
       "url": "https://hiiraan.com/news.xml",
       "method": "rss",
@@ -444,18 +498,8 @@
     },
     {
       "source_id": "MZ_PRESIDENCY",
-      "status": "stale",
-      "http_status": 200,
-      "count": 10,
-      "dated_count": 10,
-      "recent_count": 0,
-      "recent_date_only_count": 0,
-      "undated_count": 0,
-      "latest_published_at": "2026-12-21T16:19:46+00:00",
-      "latest_source_date": null,
-      "url": "https://presidencia.gov.mz/?feed=rss2",
-      "method": "rss",
-      "signature": "6296af1313b7366da14bf6d183e7147f19c88a79b8e9b858c4a32966ef76738e"
+      "status": "backoff",
+      "retry_after": "2026-12-26T07:39:03+00:00"
     },
     {
       "source_id": "AO_CIPRA",
@@ -481,7 +525,7 @@
       "recent_count": 25,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-25T14:51:21+00:00",
+      "latest_published_at": "2026-12-25T17:53:48+00:00",
       "latest_source_date": null,
       "url": "https://www.graphic.com.gh/news.feed?type=rss",
       "method": "rss",
@@ -504,18 +548,33 @@
     },
     {
       "source_id": "NZ_BEEHIVE",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "blocked",
+      "http_status": 200,
+      "error": "HTTP 200 challenge page; no news was collected",
+      "count": 0,
+      "url": "https://www.beehive.govt.nz/releases",
+      "method": "html",
+      "signature": "dd53f737692d4bfc5ccb2cdf3149f38f59e09eb9f9b854569c1acf4e52fbcdb7"
     },
     {
       "source_id": "NZ_IMMIGRATION",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "blocked",
+      "http_status": 200,
+      "error": "HTTP 200 challenge page; no news was collected",
+      "count": 0,
+      "url": "https://www.immigration.govt.nz/about-us/news-centre/",
+      "method": "html",
+      "signature": "8b9408e1f4849b2f0bd0923ff5348c9de9f338cbe6db58de81b92f1a434de59b"
     },
     {
       "source_id": "AU_PM",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "blocked",
+      "http_status": 200,
+      "error": "HTTP 200 challenge page; no news was collected",
+      "count": 0,
+      "url": "https://www.pm.gov.au/media",
+      "method": "html",
+      "signature": "d1ce5f77fa3fae1e92afcc66b4cdb367b81b4c3d11ce4f89e7872784022d6d60"
     },
     {
       "source_id": "SB_SIBC",
@@ -551,11 +610,11 @@
       "source_id": "WS_OBSERVER",
       "status": "freshness_unknown",
       "http_status": 200,
-      "count": 32,
+      "count": 31,
       "dated_count": 0,
       "recent_count": 0,
       "recent_date_only_count": 0,
-      "undated_count": 32,
+      "undated_count": 31,
       "latest_published_at": null,
       "latest_source_date": null,
       "url": "https://www.samoaobserver.ws/",
@@ -579,18 +638,27 @@
     },
     {
       "source_id": "INT_IAEA",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.iaea.org/newscenter/pressreleases",
+      "method": "html",
+      "signature": "9f87488003e2d956f4bac142cd56ba472f4a89396357378357d6c1ec8b8a0080"
     },
     {
       "source_id": "US_SEC_RULES",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.sec.gov/rules-regulations",
+      "method": "html",
+      "signature": "44fe62430be6bb56419822a1e7376d784eb7fecfdb1cc72109e8087c182f13ac"
     },
     {
       "source_id": "US_BLS",
-      "status": "backoff",
-      "retry_after": "2026-12-25T18:40:27+00:00"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "url": "https://www.bls.gov/newsroom/",
+      "method": "html",
+      "signature": "6198d04c427f23366ec8a2a2ad6ceb28d1553e6ac98ed3259d023f37b06bccf3"
     },
     {
       "source_id": "ZA_PRESIDENCY",
@@ -711,8 +779,18 @@
     },
     {
       "source_id": "US_HOUSE_FA",
-      "status": "backoff",
-      "retry_after": "2026-12-25T20:33:28+00:00"
+      "status": "stale",
+      "http_status": 200,
+      "count": 10,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 0,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": "2026-12-21",
+      "url": "https://foreignaffairs.house.gov/news",
+      "method": "html",
+      "signature": "888874329766b150f52d7799429695b17f1e7cacb5b9f1f26dc6f8112e28daa6"
     },
     {
       "source_id": "US_HOUSE_CCP",
@@ -790,9 +868,9 @@
       "signature": "8ea0b27001020ff8e8583be497ec772ee5c8c9dffa846cf4c6676e2762ee181e"
     }
   ],
-  "observed": 1216,
-  "new_candidates": 153,
-  "retained_candidates": 21112,
+  "observed": 1233,
+  "new_candidates": 166,
+  "retained_candidates": 21278,
   "verified": 0,
   "published": 0,
   "model_calls": 0

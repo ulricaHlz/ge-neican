@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:39:57+00:00",
+  "generated_at": "2026-12-25T16:37:21+00:00",
   "counts": {
-    "pending": 24147,
+    "pending": 24145,
     "processed": 663,
-    "recheck_due": 194,
+    "recheck_due": 196,
     "retry_due": 286,
     "update_candidate": 37
   },
@@ -88,45 +88,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-25T15:39:17+00:00",
       "first_seen_at": "2026-12-25T15:39:17+00:00"
-    },
-    {
-      "lead_id": "lead:82f6da2cba560031a64ce5d9",
-      "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e"
-      ],
-      "observations": [
-        {
-          "input_id": "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0",
-          "version": "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e",
-          "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T15:39:03+00:00",
-      "first_seen_at": "2026-12-25T15:39:03+00:00"
     },
     {
       "lead_id": "lead:e37cf65dc998348697cee41e",
@@ -1541,6 +1502,47 @@
       "first_seen_at": "2026-12-24T07:34:05+00:00"
     },
     {
+      "lead_id": "lead:5901c1f76db7d3d73a42174d",
+      "title": "European leaders call for extended Ukraine holiday ceasefire",
+      "urls": [
+        "https://www.aa.com.tr/en/europe/european-leaders-call-for-extended-ukraine-holiday-ceasefire/4169781"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88"
+      ],
+      "observations": [
+        {
+          "input_id": "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c",
+          "version": "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88",
+          "title": "European leaders call for extended Ukraine holiday ceasefire",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-25T16:35:19.232963+00:00",
+      "related_event_ids": [
+        "20261208-us-russia-prisoner-exchange-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
       "lead_id": "lead:59970a9ed37004765343f85f",
       "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
       "urls": [
@@ -1768,6 +1770,47 @@
       "reason": "",
       "retry_at": null,
       "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:b877fb154b2e4abab7c32216",
+      "title": "Con ayuda de botes y un vehículo anfibio, personal de la Policía de Salvataje y de la Marina de Guerra evacuó a las familias atrapadas por la inundación en la urbanización Ignacio Merino, uno de los sectores más afectados por la lluvia de extrema intensidad que se registró la noche del último martes en la ciudad de Piura.",
+      "urls": [
+        "https://elperuano.pe/noticia/311777-evacuan-a-familias-atrapadas-en-piura"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "910cdf5195db33ae1d92f1b54ceb3f812ef1d8857dd162eda5e58f8aecee68e4"
+      ],
+      "observations": [
+        {
+          "input_id": "946600cfb7f7b95a4037dd550bd62c0c1e21bba8cc019de408244a94294912e8",
+          "version": "910cdf5195db33ae1d92f1b54ceb3f812ef1d8857dd162eda5e58f8aecee68e4",
+          "title": "Con ayuda de botes y un vehículo anfibio, personal de la Policía de Salvataje y de la Marina de Guerra evacuó a las familias atrapadas por la inundación en la urbanización Ignacio Merino, uno de los sectores más afectados por la lluvia de extrema intensidad que se registró la noche del último martes en la ciudad de Piura.",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "946600cfb7f7b95a4037dd550bd62c0c1e21bba8cc019de408244a94294912e8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-25T16:35:19.232963+00:00",
+      "related_event_ids": [
+        "20261223-peru-piura-rain-flood-response"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -577711,45 +577754,6 @@
       "first_seen_at": "2026-12-14T19:37:06+00:00"
     },
     {
-      "lead_id": "lead:00ba90f7762a4f08c46394e2",
-      "title": "'Anti-LGBTQ+ Bill' passed again, heads to President Mahama for assent",
-      "urls": [
-        "https://www.graphic.com.gh/news/politics/anti-lgbtq-bill-passed-again-heads-to-president-mahama-for-assent.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "829190f1f0391e1d3225b5d82f742779cebe459e689ba5179dc05720a502ff73"
-      ],
-      "observations": [
-        {
-          "input_id": "f3a0a1acb8b6ef7d9acb07c1626649cc15c35257c832b204656d9eedc9d63511",
-          "version": "829190f1f0391e1d3225b5d82f742779cebe459e689ba5179dc05720a502ff73",
-          "title": "'Anti-LGBTQ+ Bill' passed again, heads to President Mahama for assent",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f3a0a1acb8b6ef7d9acb07c1626649cc15c35257c832b204656d9eedc9d63511"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T19:37:06+00:00",
-      "first_seen_at": "2026-12-14T19:37:06+00:00"
-    },
-    {
       "lead_id": "lead:00fe05211a808e11e4d78803",
       "title": "Some breast cancer patients may be safe with less treatment, study suggests",
       "urls": [
@@ -962619,6 +962623,47 @@
       "first_seen_at": null
     },
     {
+      "lead_id": "lead:82f6da2cba560031a64ce5d9",
+      "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e"
+      ],
+      "observations": [
+        {
+          "input_id": "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0",
+          "version": "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e",
+          "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-26T16:36:08.638169+00:00",
+      "related_event_ids": [
+        "20261225-ghana-nca-call-drop-threshold-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T15:39:03+00:00",
+      "first_seen_at": "2026-12-25T15:39:03+00:00"
+    },
+    {
       "lead_id": "lead:9def69482b2c27f7ee63ebe8",
       "title": "El ministro de Defensa, Rafael Belaúnde, llegó a las urbanizaciones Ignacio Merino y El Chilcal, en la ciudad de Piura, para supervisar los trabajos de evacuación de las aguas acumuladas por las intensas lluvias del último martes y, sobre todo, escuchar de primera mano las preocupaciones y propuestas de los vecinos afectados.",
       "urls": [
@@ -962740,88 +962785,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-24T18:40:04+00:00",
       "first_seen_at": "2026-12-24T18:40:04+00:00"
-    },
-    {
-      "lead_id": "lead:5901c1f76db7d3d73a42174d",
-      "title": "European leaders call for extended Ukraine holiday ceasefire",
-      "urls": [
-        "https://www.aa.com.tr/en/europe/european-leaders-call-for-extended-ukraine-holiday-ceasefire/4169781"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88"
-      ],
-      "observations": [
-        {
-          "input_id": "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c",
-          "version": "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88",
-          "title": "European leaders call for extended Ukraine holiday ceasefire",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-25T16:35:19.232963+00:00",
-      "related_event_ids": [
-        "20261208-us-russia-prisoner-exchange-talks"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T11:22:54+00:00",
-      "first_seen_at": "2026-12-24T11:22:54+00:00"
-    },
-    {
-      "lead_id": "lead:b877fb154b2e4abab7c32216",
-      "title": "Con ayuda de botes y un vehículo anfibio, personal de la Policía de Salvataje y de la Marina de Guerra evacuó a las familias atrapadas por la inundación en la urbanización Ignacio Merino, uno de los sectores más afectados por la lluvia de extrema intensidad que se registró la noche del último martes en la ciudad de Piura.",
-      "urls": [
-        "https://elperuano.pe/noticia/311777-evacuan-a-familias-atrapadas-en-piura"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "910cdf5195db33ae1d92f1b54ceb3f812ef1d8857dd162eda5e58f8aecee68e4"
-      ],
-      "observations": [
-        {
-          "input_id": "946600cfb7f7b95a4037dd550bd62c0c1e21bba8cc019de408244a94294912e8",
-          "version": "910cdf5195db33ae1d92f1b54ceb3f812ef1d8857dd162eda5e58f8aecee68e4",
-          "title": "Con ayuda de botes y un vehículo anfibio, personal de la Policía de Salvataje y de la Marina de Guerra evacuó a las familias atrapadas por la inundación en la urbanización Ignacio Merino, uno de los sectores más afectados por la lluvia de extrema intensidad que se registró la noche del último martes en la ciudad de Piura.",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "946600cfb7f7b95a4037dd550bd62c0c1e21bba8cc019de408244a94294912e8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-25T16:35:19.232963+00:00",
-      "related_event_ids": [
-        "20261223-peru-piura-rain-flood-response"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T11:22:54+00:00",
-      "first_seen_at": "2026-12-24T11:22:54+00:00"
     },
     {
       "lead_id": "lead:f4875013623d3f26bc8069f3",
@@ -967660,6 +967623,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-14T19:37:08+00:00",
       "first_seen_at": "2026-12-14T19:37:08+00:00"
+    },
+    {
+      "lead_id": "lead:00ba90f7762a4f08c46394e2",
+      "title": "'Anti-LGBTQ+ Bill' passed again, heads to President Mahama for assent",
+      "urls": [
+        "https://www.graphic.com.gh/news/politics/anti-lgbtq-bill-passed-again-heads-to-president-mahama-for-assent.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "829190f1f0391e1d3225b5d82f742779cebe459e689ba5179dc05720a502ff73"
+      ],
+      "observations": [
+        {
+          "input_id": "f3a0a1acb8b6ef7d9acb07c1626649cc15c35257c832b204656d9eedc9d63511",
+          "version": "829190f1f0391e1d3225b5d82f742779cebe459e689ba5179dc05720a502ff73",
+          "title": "'Anti-LGBTQ+ Bill' passed again, heads to President Mahama for assent",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "f3a0a1acb8b6ef7d9acb07c1626649cc15c35257c832b204656d9eedc9d63511"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-26T16:36:08.638169+00:00",
+      "related_event_ids": [
+        "20261214-ghana-family-values-bill-passed"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-14T19:37:06+00:00",
+      "first_seen_at": "2026-12-14T19:37:06+00:00"
     },
     {
       "lead_id": "lead:1f6d449e4368ee8c72f27a68",

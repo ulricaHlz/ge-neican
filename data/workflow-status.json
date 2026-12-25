@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:39:57+00:00",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-25T16:37:21+00:00",
+  "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "pending": 24147,
+      "pending": 24145,
       "processed": 663,
-      "recheck_due": 194,
+      "recheck_due": 196,
       "retry_due": 286,
       "update_candidate": 37
     },
-    "generated_at": "2026-12-25T15:39:57+00:00",
+    "generated_at": "2026-12-25T16:37:21+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -297,38 +297,38 @@
     "remaining_due": 278
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261225-editor-recovery-2030-flood-response.json",
-    "reviewed_at": "2026-12-25T12:33:33.896555+00:00",
+    "audit_file": "data/editorial-runs/20261226-editor-recovery-0031-ghana-regulation.json",
+    "reviewed_at": "2026-12-25T16:36:08.638169+00:00",
     "stored_event_ids": [
-      "20261223-peru-piura-rain-flood-response",
-      "20261224-drc-kinshasa-flood-government-response"
+      "20261214-ghana-family-values-bill-passed",
+      "20261225-ghana-nca-call-drop-threshold-report"
     ],
     "approved_not_stored": [],
     "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 0,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "欧洲": {
-        "new_publications": 1,
+        "new_publications": 0,
         "recent_new_events": 0,
-        "older_backfills": 1,
-        "earlier_event_dates": 1,
-        "updated_events": 1,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -336,11 +336,11 @@
         "target_gap": 10
       },
       "美洲": {
-        "new_publications": 2,
+        "new_publications": 0,
         "recent_new_events": 0,
-        "older_backfills": 2,
-        "earlier_event_dates": 2,
-        "updated_events": 2,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -348,11 +348,11 @@
         "target_gap": 10
       },
       "非洲": {
-        "new_publications": 2,
+        "new_publications": 1,
         "recent_new_events": 1,
-        "older_backfills": 1,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 1,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -380,12 +380,10 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261208-us-russia-prisoner-exchange-talks"
-      ],
-      "distinct_events": 1,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 5
     },
     "美以伊战区": {
       "event_ids": [],

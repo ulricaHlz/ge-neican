@@ -1,0 +1,114 @@
+{
+  "run_id": "20261226-0651-cloud-morning-a",
+  "input_file": "20261226-0651-cloud-morning-a.json",
+  "input_hash": "a073f4def4eb9874aef34293fa1888dd186a128dafaca67a8bb1fe6b8fe1e6b0",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-25T22:51:33.201Z",
+  "processed_at": "2026-12-25T22:52:11+00:00",
+  "coverage_notes": "晨间第一小批：已实际核读AP、Reuters及El Peruano具体正文，安纳多卢三个具体报道访问失败；俄乌拟交接1个，其他战区本批0，待实际入库和线上验收。中转两个来源最近成功均为12月9日，远超8小时；未接收本轮06:30中转。12月26日程序此前近期新增亚洲0、欧洲0、美洲0、非洲1、大洋洲0；三战区均0。队列摘要无source_resolution_ids；未处理项仍待核读，不计暂缓。",
+  "decisions": [
+    {
+      "lead_id": "lead:04ae5148451c70b32cf5c8d4",
+      "candidate_ids": [
+        "lead:04ae5148451c70b32cf5c8d4",
+        "0f51d711165bc6b586fdd87af7c3ddaa8f07646a49df9cf29b7817fc7e1edf72"
+      ],
+      "lead_versions": [
+        "733084a603b195d079b44b3908f52a0eea5478c5e01d13e3a6ccaab9e9d4cd24"
+      ],
+      "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
+      "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
+        }
+      ],
+      "retry_at": "2026-12-26T02:51:33.201Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:4640d5429aa34953c51f13f9",
+      "candidate_ids": [
+        "lead:4640d5429aa34953c51f13f9",
+        "678a34112817570196cfdc62ec3b2eb6a3acf91ba7f5754cbb3c80fbba97cf73"
+      ],
+      "lead_versions": [
+        "002477d08ae107ce6d1c9dd607652a7329a5485b945bcb7e89913148f87c40f9"
+      ],
+      "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
+      "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
+        }
+      ],
+      "retry_at": "2026-12-26T02:51:33.201Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:53fa0c55de05f207c1858c99",
+      "candidate_ids": [
+        "lead:53fa0c55de05f207c1858c99",
+        "2599fd8001caae845c1bfae69e50a1ea078e4091fa448bd992534117d13ad4ff"
+      ],
+      "lead_versions": [
+        "cf92b59a6a1d75dd53eacc02c55f432127db5e0beda3859f2102c1d64d89f99f"
+      ],
+      "title": "Saudi-led coalition releases footage of alleged airstrikes on Houthi supplies in Taiz",
+      "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-releases-footage-of-alleged-airstrikes-on-houthi-supplies-in-taiz/4170578"
+        }
+      ],
+      "retry_at": "2026-12-26T02:51:33.201Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:5ca998f7b8944970965b1366",
+      "candidate_ids": [
+        "lead:5ca998f7b8944970965b1366",
+        "c6615703f34b3613e3f5ae021fe256383e67f60af52d4bb3388b3ae60a5519d1"
+      ],
+      "lead_versions": [
+        "eabdc361c2bf7a58f7bf51e2147c8c1826a5e8a3393c62ed6c44cffafbe15ad0"
+      ],
+      "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
+      "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/11-palestinians-injured-in-israeli-occupiers-attack-west-bank-raid/4171304"
+        }
+      ],
+      "retry_at": "2026-12-26T02:51:33.201Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:5cb7362c5e822ec50f1e8915",
+      "candidate_ids": [
+        "lead:5cb7362c5e822ec50f1e8915",
+        "f1c0331545cfe2fae8330630300bb77a2486a2ad92bbaba7a72989295712e362"
+      ],
+      "lead_versions": [
+        "db46b6543c2339f90650a4d6527b6204bb15220455c259b6a1f2e80012bf77b1"
+      ],
+      "title": "El Indecopi emite un nuevo precedente de observancia obligatoria que brinda mayor certeza jurídica a los consumidores y evita retrasos innecesarios en la resolución de sus denuncias. A partir de hoy, cuando un proveedor se allana, es decir acepta su responsabilidad frente a hechos denunciados, no podrá retractarse posteriormente.",
+      "reason": "核读El Peruano 12月17日原文，决议3766-2026/SPC-INDECOPI、认责不可撤回及仍可质疑处罚等限定与既有公开事件完全一致，无新增事实；重复关联，不刷新日期。",
+      "related_event_id": "20261217-peru-indecopi-irrevocable-admission-rule",
+      "sources": [
+        {
+          "url": "https://elperuano.pe/noticia/311284-indecopi-agilizara-denuncias-de-consumo-empresas-no-podran-desconocer-su-aceptacion-de-responsabilidad"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261224-russia-ukraine-christmas-truce",
+      "title": "美联社、路透社：俄乌圣诞停火期间远程大规模袭击暂停，双方互指前线违约",
+      "decision": "approved",
+      "reason": "首轮节日停火执行情况及延长分歧是俄乌谈判的重要实质进展。",
+      "approval_file": "editorial-39987228ea47b620fee89124.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

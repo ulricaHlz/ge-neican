@@ -1,24 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T21:17:14+00:00",
+  "generated_at": "2026-12-25T22:52:20+00:00",
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "pending": 24363,
+      "held": 4,
+      "pending": 24358,
       "processed": 661,
-      "recheck_due": 199,
+      "recheck_due": 200,
       "retry_due": 286,
       "update_candidate": 37
     },
-    "generated_at": "2026-12-25T21:17:14+00:00",
+    "generated_at": "2026-12-25T22:52:20+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 290,
+      "open": 294,
       "due": 290,
       "closed": 252
     },
@@ -297,14 +298,31 @@
     "remaining_due": 278
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261226-editor-recovery-0431-lula-g20.json",
-    "reviewed_at": "2026-12-25T20:34:41.414283+00:00",
+    "audit_file": "data/editorial-runs/20261226-0651-cloud-morning-a.json",
+    "reviewed_at": "2026-12-25T22:51:33.201Z",
     "stored_event_ids": [
-      "20261214-brazil-lula-g20-deregulation-speech"
+      "20261224-russia-ukraine-christmas-truce"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:04ae5148451c70b32cf5c8d4",
+        "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。"
+      },
+      {
+        "lead_id": "lead:4640d5429aa34953c51f13f9",
+        "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。"
+      },
+      {
+        "lead_id": "lead:53fa0c55de05f207c1858c99",
+        "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。"
+      },
+      {
+        "lead_id": "lead:5ca998f7b8944970965b1366",
+        "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。"
+      }
+    ],
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-26",
@@ -323,16 +341,16 @@
         "target_gap": 10
       },
       "欧洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "美洲": {
         "new_publications": 1,
@@ -379,10 +397,12 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261224-russia-ukraine-christmas-truce"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     },
     "美以伊战区": {
       "event_ids": [],

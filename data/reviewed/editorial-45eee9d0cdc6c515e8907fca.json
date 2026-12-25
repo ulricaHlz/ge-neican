@@ -1,0 +1,53 @@
+{
+  "decision": "approved",
+  "editor_mode": "automated",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-25T22:59:13.263Z",
+  "items": [
+    {
+      "event_id": "20261224-australia-matchworks-data-breach",
+      "time": "2026-12-24",
+      "region": "大洋洲",
+      "category": "经济",
+      "title": "澳大利亚ABC：就业服务机构MatchWorks称已通知2.5万名数据泄露受影响客户",
+      "facts": "澳大利亚ABC于24日报道，MatchWorks称已通知2.5万名个人信息遭访问的客户。数据范围因人而异，部分涉及社会保障客户编号、福利类别或健康信息。母机构GenU称正与政府机构合作加强保护；Services Australia称仅凭客户编号不能访问个人记录。",
+      "verification": "B",
+      "immediate_score": 76,
+      "longitudinal_score": 72,
+      "display_level": "B",
+      "sources": [
+        {
+          "name": "澳大利亚ABC",
+          "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+        }
+      ],
+      "evidence_notes": "已打开具体报道正文，对照23—25日公开档，区分声明与已发生事实：2.5万为机构披露，不能推断所有客户的医疗信息均被访问，也未确定最终损失。；前一批程序返回display level与评分不匹配，本次按既定映射修正为B，事实与证据不变。",
+      "uncertainty": "2.5万为机构披露，不能推断所有客户的医疗信息均被访问，也未确定最终损失。",
+      "theaters": [],
+      "candidate_ids": [
+        "lead:59970a9ed37004765343f85f",
+        "8cf813047e1258b6052bc9fe473685c71691a82ef0d11e0c05fee0e17dae059f"
+      ],
+      "lead_versions": [
+        "c189d5ad6115c3d6f6055f4c9c6901d4b4777f0fa173132462d960ace4f6f0fd"
+      ],
+      "editorial_review": {
+        "value_rationale": "实际政策、公共服务或安全进展，保留原日期和来源归属。",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "reported_event",
+        "attribution": "澳大利亚ABC",
+        "source_checks": [
+          {
+            "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870",
+            "read_at": "2026-12-25T22:57:20.793Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "ABC记者及MatchWorks、GenU和Services Australia回应",
+            "source_kind": "news_media"
+          }
+        ]
+      }
+    }
+  ]
+}

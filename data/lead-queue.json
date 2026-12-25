@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T22:54:22+00:00",
+  "generated_at": "2026-12-25T22:58:10+00:00",
   "counts": {
-    "held": 7,
-    "pending": 24352,
-    "processed": 662,
+    "held": 9,
+    "pending": 24344,
+    "processed": 666,
     "recheck_due": 200,
     "retry_due": 286,
-    "update_candidate": 39
+    "update_candidate": 41
   },
   "entries": [
     {
@@ -206,6 +206,47 @@
       "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
+      "lead_id": "lead:60e7be91d23883796f57bb36",
+      "title": "DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "647ab7d78c2a9decd9d37e4adea47087cf4971e0865fa783bd193c6b8793978c"
+      ],
+      "observations": [
+        {
+          "input_id": "58b211cdadbd0aac081f614c19e528ddbd584b65fd0efe77282dccd10ebab8fa",
+          "version": "647ab7d78c2a9decd9d37e4adea47087cf4971e0865fa783bd193c6b8793978c",
+          "title": "DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "58b211cdadbd0aac081f614c19e528ddbd584b65fd0efe77282dccd10ebab8fa"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261224-ghana-dvla-smart-plates-fee"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
+    },
+    {
       "lead_id": "lead:7f66ded138bdf3b6eb637f34",
       "title": "General Staff Reports 38 Russian Attacks on Front Line Despite Ceasefire",
       "urls": [
@@ -323,84 +364,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-25T21:16:22+00:00",
       "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:303d133ea51d9b3c29129053",
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1f9c998445a8c2bbb5f34a7f70bad3384b9b09fcda46a7665cdd8d2d3c07df21"
-      ],
-      "observations": [
-        {
-          "input_id": "384094a9cb4bbc412d0c1a767108b7238619b35ad138ce4bff8eb0f4fa362254",
-          "version": "1f9c998445a8c2bbb5f34a7f70bad3384b9b09fcda46a7665cdd8d2d3c07df21",
-          "title": "Russia says ceasefire holding as both sides report thousands of violations",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "384094a9cb4bbc412d0c1a767108b7238619b35ad138ce4bff8eb0f4fa362254"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T15:39:17+00:00",
-      "first_seen_at": "2026-12-25T15:39:17+00:00"
-    },
-    {
-      "lead_id": "lead:e37cf65dc998348697cee41e",
-      "title": "Russian attack kills two, threatening fragile truce with Ukraine",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4474de519b4c6a6e01cd0e6c17b488ed066527b21905cd89e3768bd8277bcf65"
-      ],
-      "observations": [
-        {
-          "input_id": "1633710eab914a0bfb263e365589bdaba88d829306b4391fbfb539c8ee93074a",
-          "version": "4474de519b4c6a6e01cd0e6c17b488ed066527b21905cd89e3768bd8277bcf65",
-          "title": "Russian attack kills two, threatening fragile truce with Ukraine",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1633710eab914a0bfb263e365589bdaba88d829306b4391fbfb539c8ee93074a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T15:39:03+00:00",
-      "first_seen_at": "2026-12-25T15:39:03+00:00"
     },
     {
       "lead_id": "lead:eb1a115746015d9d222b3ce6",
@@ -1306,6 +1269,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:c0fe77318d5fc1e0173e57a7",
+      "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d"
+      ],
+      "observations": [
+        {
+          "input_id": "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14",
+          "version": "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d",
+          "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261225-us-cuba-military-training-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-25T00:06:08+00:00",
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
@@ -30036,45 +30040,6 @@
       ],
       "candidate_ids": [
         "e6a15214faac58d4d9d61838901ddfb55d2b810c59fcf1f24a2d7af9213caf96"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:60e7be91d23883796f57bb36",
-      "title": "DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "647ab7d78c2a9decd9d37e4adea47087cf4971e0865fa783bd193c6b8793978c"
-      ],
-      "observations": [
-        {
-          "input_id": "58b211cdadbd0aac081f614c19e528ddbd584b65fd0efe77282dccd10ebab8fa",
-          "version": "647ab7d78c2a9decd9d37e4adea47087cf4971e0865fa783bd193c6b8793978c",
-          "title": "DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "58b211cdadbd0aac081f614c19e528ddbd584b65fd0efe77282dccd10ebab8fa"
       ],
       "channels": [
         "discovery"
@@ -67476,45 +67441,6 @@
       ],
       "candidate_ids": [
         "3c4f907af2d86fa9e0dc93394dfc302395382dc2496273a5e1ea54a5af4b13c2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:c0fe77318d5fc1e0173e57a7",
-      "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d"
-      ],
-      "observations": [
-        {
-          "input_id": "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14",
-          "version": "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d",
-          "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14"
       ],
       "channels": [
         "discovery"
@@ -859870,162 +859796,6 @@
       "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
-      "lead_id": "lead:bce0ff79dceb7136b17c34a3",
-      "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
-      "urls": [
-        "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "60953f4bc8b2c6c3849a117362bc9355d040511f0b796c99709f90364894dbd8"
-      ],
-      "observations": [
-        {
-          "input_id": "dfa3ab55f04cca1ca00559f77e92b4c571afc55679be9d87e5578d70b5861d12",
-          "version": "60953f4bc8b2c6c3849a117362bc9355d040511f0b796c99709f90364894dbd8",
-          "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "dfa3ab55f04cca1ca00559f77e92b4c571afc55679be9d87e5578d70b5861d12"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:bf73852b9c60fbf16df9dfb7",
-      "title": "Palestinians face home demolition orders, arrests in occupied West Bank",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/palestinians-face-home-demolition-orders-arrests-in-occupied-west-bank/4151251"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "656289266e32d4b47cf342e6c6d6d9864fe7f95e4b1c9ecd4098102035410dca"
-      ],
-      "observations": [
-        {
-          "input_id": "e92d8a95502ce3867d66558bedb1448aad75ed57ef3b80148f7c86ebe89b14f4",
-          "version": "656289266e32d4b47cf342e6c6d6d9864fe7f95e4b1c9ecd4098102035410dca",
-          "title": "Palestinians face home demolition orders, arrests in occupied West Bank",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e92d8a95502ce3867d66558bedb1448aad75ed57ef3b80148f7c86ebe89b14f4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:c02b44142e16f5c851ac3c3b",
-      "title": "Syria rebuilds ties with neighbors 2 years after Assad’s ouster",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/syria-rebuilds-ties-with-neighbors-2-years-after-assad-s-ouster/4151526"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8f406aaab74a30036dc25e1c75555c26ef453de52fe49febff5382e3c8e7967a"
-      ],
-      "observations": [
-        {
-          "input_id": "d1459372f013c64ba61f7f92fd814c50ac5cac75235c5e65bcf409fe9688a1ab",
-          "version": "8f406aaab74a30036dc25e1c75555c26ef453de52fe49febff5382e3c8e7967a",
-          "title": "Syria rebuilds ties with neighbors 2 years after Assad’s ouster",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d1459372f013c64ba61f7f92fd814c50ac5cac75235c5e65bcf409fe9688a1ab"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:c06345aaabab93738f27a733",
-      "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident",
-      "urls": [
-        "https://news.maritime-executive.com/article/former-uscg-commandant-adm-paul-zukunft-dies-in-an-accident"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "411f645ceb15c9c8e034cf29b4c897d03b0b3a65f84a234c34d49291ef0638fd"
-      ],
-      "observations": [
-        {
-          "input_id": "8b6c99b89f9fa80fb283092f9385f70c842b364317b8f39a660ddb6b672261a9",
-          "version": "411f645ceb15c9c8e034cf29b4c897d03b0b3a65f84a234c34d49291ef0638fd",
-          "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8b6c99b89f9fa80fb283092f9385f70c842b364317b8f39a660ddb6b672261a9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
       "lead_id": "lead:c35f6e900843ce000ad2add3",
       "title": "Central Java pushes TB Express to achieve zero TB target by 2030",
       "urls": [
@@ -971218,6 +970988,45 @@
       "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
+      "lead_id": "lead:303d133ea51d9b3c29129053",
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1f9c998445a8c2bbb5f34a7f70bad3384b9b09fcda46a7665cdd8d2d3c07df21"
+      ],
+      "observations": [
+        {
+          "input_id": "384094a9cb4bbc412d0c1a767108b7238619b35ad138ce4bff8eb0f4fa362254",
+          "version": "1f9c998445a8c2bbb5f34a7f70bad3384b9b09fcda46a7665cdd8d2d3c07df21",
+          "title": "Russia says ceasefire holding as both sides report thousands of violations",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "384094a9cb4bbc412d0c1a767108b7238619b35ad138ce4bff8eb0f4fa362254"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-26T22:57:20.793000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T15:39:17+00:00",
+      "first_seen_at": "2026-12-25T15:39:17+00:00"
+    },
+    {
       "lead_id": "lead:82f6da2cba560031a64ce5d9",
       "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
       "urls": [
@@ -971252,6 +971061,45 @@
       "related_event_ids": [
         "20261225-ghana-nca-call-drop-threshold-report"
       ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T15:39:03+00:00",
+      "first_seen_at": "2026-12-25T15:39:03+00:00"
+    },
+    {
+      "lead_id": "lead:e37cf65dc998348697cee41e",
+      "title": "Russian attack kills two, threatening fragile truce with Ukraine",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4474de519b4c6a6e01cd0e6c17b488ed066527b21905cd89e3768bd8277bcf65"
+      ],
+      "observations": [
+        {
+          "input_id": "1633710eab914a0bfb263e365589bdaba88d829306b4391fbfb539c8ee93074a",
+          "version": "4474de519b4c6a6e01cd0e6c17b488ed066527b21905cd89e3768bd8277bcf65",
+          "title": "Russian attack kills two, threatening fragile truce with Ukraine",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1633710eab914a0bfb263e365589bdaba88d829306b4391fbfb539c8ee93074a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "ABC具体链接返回不可访问，无法核对其有无区别于已发布圣诞停火的实质新信息。",
+      "retry_at": "2026-12-26T22:57:20.793000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -994831,6 +994679,162 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-11T20:49:01.179000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:bce0ff79dceb7136b17c34a3",
+      "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+      "urls": [
+        "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "60953f4bc8b2c6c3849a117362bc9355d040511f0b796c99709f90364894dbd8"
+      ],
+      "observations": [
+        {
+          "input_id": "dfa3ab55f04cca1ca00559f77e92b4c571afc55679be9d87e5578d70b5861d12",
+          "version": "60953f4bc8b2c6c3849a117362bc9355d040511f0b796c99709f90364894dbd8",
+          "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "dfa3ab55f04cca1ca00559f77e92b4c571afc55679be9d87e5578d70b5861d12"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "已打开Tagesschau链接但重定向欧洲新闻索引，未获得具体政策正文及实施时间。",
+      "retry_at": "2026-12-26T22:57:20.793000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:bf73852b9c60fbf16df9dfb7",
+      "title": "Palestinians face home demolition orders, arrests in occupied West Bank",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/palestinians-face-home-demolition-orders-arrests-in-occupied-west-bank/4151251"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "656289266e32d4b47cf342e6c6d6d9864fe7f95e4b1c9ecd4098102035410dca"
+      ],
+      "observations": [
+        {
+          "input_id": "e92d8a95502ce3867d66558bedb1448aad75ed57ef3b80148f7c86ebe89b14f4",
+          "version": "656289266e32d4b47cf342e6c6d6d9864fe7f95e4b1c9ecd4098102035410dca",
+          "title": "Palestinians face home demolition orders, arrests in occupied West Bank",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "e92d8a95502ce3867d66558bedb1448aad75ed57ef3b80148f7c86ebe89b14f4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-26T22:57:20.793000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:c02b44142e16f5c851ac3c3b",
+      "title": "Syria rebuilds ties with neighbors 2 years after Assad’s ouster",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/syria-rebuilds-ties-with-neighbors-2-years-after-assad-s-ouster/4151526"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8f406aaab74a30036dc25e1c75555c26ef453de52fe49febff5382e3c8e7967a"
+      ],
+      "observations": [
+        {
+          "input_id": "d1459372f013c64ba61f7f92fd814c50ac5cac75235c5e65bcf409fe9688a1ab",
+          "version": "8f406aaab74a30036dc25e1c75555c26ef453de52fe49febff5382e3c8e7967a",
+          "title": "Syria rebuilds ties with neighbors 2 years after Assad’s ouster",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "d1459372f013c64ba61f7f92fd814c50ac5cac75235c5e65bcf409fe9688a1ab"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-26T22:57:20.793000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
+      "lead_id": "lead:c06345aaabab93738f27a733",
+      "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident",
+      "urls": [
+        "https://news.maritime-executive.com/article/former-uscg-commandant-adm-paul-zukunft-dies-in-an-accident"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "411f645ceb15c9c8e034cf29b4c897d03b0b3a65f84a234c34d49291ef0638fd"
+      ],
+      "observations": [
+        {
+          "input_id": "8b6c99b89f9fa80fb283092f9385f70c842b364317b8f39a660ddb6b672261a9",
+          "version": "411f645ceb15c9c8e034cf29b4c897d03b0b3a65f84a234c34d49291ef0638fd",
+          "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "8b6c99b89f9fa80fb283092f9385f70c842b364317b8f39a660ddb6b672261a9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-26T22:57:20.793000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

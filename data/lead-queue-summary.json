@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:33:43+00:00",
+  "generated_at": "2026-12-26T12:52:11+00:00",
   "counts": {
-    "held": 34,
-    "pending": 24807,
-    "processed": 705,
+    "held": 37,
+    "pending": 24801,
+    "processed": 708,
     "recheck_due": 202,
     "retry_due": 281,
     "update_candidate": 43
@@ -557,10 +557,10 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:ae5aed94f5dcb71b1fa3b355",
-      "title": "News Wrap: Farm bill clears procedural hurdle in Senate",
+      "lead_id": "lead:c142a9af32da494f7a8ae1ec",
+      "title": "Mayor ponders 'capital recycling' for city's costly social housing portfolio",
       "urls": [
-        "https://www.pbs.org/newshour/show/news-wrap-farm-bill-clears-procedural-hurdle-in-senate"
+        "https://www.rnz.co.nz/news/regional/3268339/mayor-ponders-capital-recycling-for-city-s-costly-social-housing-portfolio"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -568,38 +568,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "883bce5c94690f8edae9858a4c9c0dbcbc1b37efd27925293768398427cdf6fd"
+        "a5a865780f58089319a5a43bde9806a62358849f698780c5765807f4ff049095"
       ],
       "observations": [
         {
-          "input_id": "7ab6e0cf4adfeee778d31703ebf30d34f8abb945f1c738f4da2b98b4f2e1160b",
-          "version": "883bce5c94690f8edae9858a4c9c0dbcbc1b37efd27925293768398427cdf6fd",
-          "title": "News Wrap: Farm bill clears procedural hurdle in Senate",
+          "input_id": "dd708c2de304fa8b8e85e485a9d97770d68dc70dfade4e12050e93b42cc9a6b2",
+          "version": "a5a865780f58089319a5a43bde9806a62358849f698780c5765807f4ff049095",
+          "title": "Mayor ponders 'capital recycling' for city's costly social housing portfolio",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "7ab6e0cf4adfeee778d31703ebf30d34f8abb945f1c738f4da2b98b4f2e1160b"
+        "dd708c2de304fa8b8e85e485a9d97770d68dc70dfade4e12050e93b42cc9a6b2"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "RNZ具体链接因robots限制不可访问，未取得正文。",
+      "retry_at": "2026-12-21T04:50:23.177000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T02:38:53+00:00",
-      "first_seen_at": "2026-12-18T02:38:53+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:b0231df593364077d895c41e",
-      "title": "Indigenous languages fading as parents favour English, stakeholders warn",
+      "lead_id": "lead:ca78ed14f8b2ae61632cfc6f",
+      "title": "Sudan: Impasse Over UN Chief Candidate Centers On Questions Over UAE's Role in Sudan That Won't Go Away",
       "urls": [
-        "https://punchng.com/indigenous-languages-fading-as-parents-favour-english-stakeholders-warn/"
+        "https://allafrica.com/stories/202612180038.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -607,38 +607,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cf96e19fd4051b84e9c1d8fd87c4b01857aded76600d17f18e9e9e973dd8237d"
+        "7b2ec01c4d380ba2d4fb92b41f26782560ee6001b30f7874a1ee3a136d265ecb"
       ],
       "observations": [
         {
-          "input_id": "0ebb414f41ba3262a11372543e2a77e1fc0978310d012fb5fc6784f3636e1638",
-          "version": "cf96e19fd4051b84e9c1d8fd87c4b01857aded76600d17f18e9e9e973dd8237d",
-          "title": "Indigenous languages fading as parents favour English, stakeholders warn",
+          "input_id": "a1d48de406e1d8693269991b60751ed3795633922568e6a55313293d33c59127",
+          "version": "7b2ec01c4d380ba2d4fb92b41f26782560ee6001b30f7874a1ee3a136d265ecb",
+          "title": "Sudan: Impasse Over UN Chief Candidate Centers On Questions Over UAE's Role in Sudan That Won't Go Away",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "0ebb414f41ba3262a11372543e2a77e1fc0978310d012fb5fc6784f3636e1638"
+        "a1d48de406e1d8693269991b60751ed3795633922568e6a55313293d33c59127"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "已读AllAfrica转载The Conversation分析，涉及秘书长候选人及英方立场的核心事实来自其他报道；尚未核读原始外交报道，且评论不作为事实确认。",
+      "retry_at": "2026-12-21T04:50:23.177000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T03:14:04+00:00",
-      "first_seen_at": "2026-12-18T02:38:53+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:b1a34176dc77c7c34d3ed5eb",
-      "title": "RDC : six sous thèmes explorés pour renforcer la contribution de l’administration au développement...",
+      "lead_id": "lead:cdd89dfa6b8b0aca037efbc0",
+      "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
       "urls": [
-        "https://acp.cd/nation/rdc-six-sous-themes-explores-pour-renforcer-la-contribution-de-ladministration-au-developpement-national/"
+        "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -646,19 +646,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "93daf549fa93c108e10249101b5f90c72e68fe0ee8551b4f080b89ed46510581"
+        "53ab2a57b829eaaa9995d7edeb77bb64c75ffc76bf44e00af4b313112d114836"
       ],
       "observations": [
         {
-          "input_id": "40cfbe28e551d40e4ebade26f7fc511518c21068d373883be71c6714cfc950e3",
-          "version": "93daf549fa93c108e10249101b5f90c72e68fe0ee8551b4f080b89ed46510581",
-          "title": "RDC : six sous thèmes explorés pour renforcer la contribution de l’administration au développement...",
+          "input_id": "5f6131c117ed5a713d48c888a7885f87420efd89d99cab1440152f327b247b35",
+          "version": "53ab2a57b829eaaa9995d7edeb77bb64c75ffc76bf44e00af4b313112d114836",
+          "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "40cfbe28e551d40e4ebade26f7fc511518c21068d373883be71c6714cfc950e3"
+        "5f6131c117ed5a713d48c888a7885f87420efd89d99cab1440152f327b247b35"
       ],
       "channels": [
         "discovery"
@@ -670,14 +670,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T02:38:53+00:00",
-      "first_seen_at": "2026-12-18T02:38:53+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:b25acb05857d71ed554b234a",
-      "title": "Dhaka, Delhi discussing PM’s possible visit, Ganges treaty",
+      "lead_id": "lead:cf35a4c16f9f3efe94f94a9f",
+      "title": "Police search shoreline for woman who went overboard from cruise ship off East Coast",
       "urls": [
-        "https://www.thedailystar.net/news/bangladesh/news/dhaka-delhi-discussing-pms-possible-visit-ganges-treaty-4363796"
+        "https://www.rnz.co.nz/news/emergencies_local/3267664/police-search-shoreline-for-woman-who-went-overboard-from-cruise-ship-off-east-coast"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -685,19 +685,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "950c78c1fff2db575c8f70a29d5359175862bb2bdf2f584e44ae348aba096d02"
+        "190a486bc51f45881158b55c34bc1a3a25691057bc42b41765e2e9ebab7f3177"
       ],
       "observations": [
         {
-          "input_id": "affe6730b67125598faa52dc67bff55001650a58cfd020bf8d3b0e036e1bca1c",
-          "version": "950c78c1fff2db575c8f70a29d5359175862bb2bdf2f584e44ae348aba096d02",
-          "title": "Dhaka, Delhi discussing PM’s possible visit, Ganges treaty",
+          "input_id": "f731710c09424302cbbec318e2148f897fc65c5b6bf68fed3b284729ec2d4c7c",
+          "version": "190a486bc51f45881158b55c34bc1a3a25691057bc42b41765e2e9ebab7f3177",
+          "title": "Police search shoreline for woman who went overboard from cruise ship off East Coast",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "affe6730b67125598faa52dc67bff55001650a58cfd020bf8d3b0e036e1bca1c"
+        "f731710c09424302cbbec318e2148f897fc65c5b6bf68fed3b284729ec2d4c7c"
       ],
       "channels": [
         "discovery"
@@ -709,14 +709,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T02:38:53+00:00",
-      "first_seen_at": "2026-12-18T02:38:53+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:b276e1529d20804a9c994ced",
-      "title": "Burnham plantea la sustitución de la Cámara de los Lores por un Senado votado por la ciudadanía",
+      "lead_id": "lead:d2c0607051bedd84540d046e",
+      "title": "Public-private partnerships have changed education provision, but not the state’s thinking",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-burnham-plantea-sustitucion-camara-lores-senado-votado-ciudadania-20261217141611.html"
+        "https://www.dawn.com/news/2052034"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -724,19 +724,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4153d8e94f8f22f6f42a800c02fe5d60889e24a36f13d9c1483e28218fd3388d"
+        "7efc9f75241c0f0ac2c3c765c8fa2996235fe8fee7327ce42ab0398d1f0e738a"
       ],
       "observations": [
         {
-          "input_id": "01f5bb3e46cedf3c109cf65c2645da42bbbe057cd1dfe617e1369670f63f5632",
-          "version": "4153d8e94f8f22f6f42a800c02fe5d60889e24a36f13d9c1483e28218fd3388d",
-          "title": "Burnham plantea la sustitución de la Cámara de los Lores por un Senado votado por la ciudadanía",
+          "input_id": "cb5efff5367b6457ea9cbda8918b8ce094d73ef1128412359a238df86a8cf700",
+          "version": "7efc9f75241c0f0ac2c3c765c8fa2996235fe8fee7327ce42ab0398d1f0e738a",
+          "title": "Public-private partnerships have changed education provision, but not the state’s thinking",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "01f5bb3e46cedf3c109cf65c2645da42bbbe057cd1dfe617e1369670f63f5632"
+        "cb5efff5367b6457ea9cbda8918b8ce094d73ef1128412359a238df86a8cf700"
       ],
       "channels": [
         "discovery"
@@ -748,14 +748,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T02:38:53+00:00",
-      "first_seen_at": "2026-12-18T02:38:53+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:b3554019446069bae66049b3",
-      "title": "Revive school named after Munier Chowdhury",
+      "lead_id": "lead:d4586cd68a0fc465b9379bee",
+      "title": "Singapore still has 'considerable goodwill and trust' amid Megaspeed saga: PM Wong",
       "urls": [
-        "https://www.thedailystar.net/news/bangladesh/news/revive-school-named-after-munier-chowdhury-4363826"
+        "https://www.channelnewsasia.com/singapore/pm-wong-canada-megaspeed-goodwill-trust-6724561"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -763,19 +763,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3085b8a607c8f94931c4d0734de021d02c90c30d3bca4282169e6f574900981a"
+        "a3e39a2a56b9b974ba725b727840ced422bd0d2c5635aeea1c49647606340908"
       ],
       "observations": [
         {
-          "input_id": "9fc784ed5e8e24505d1dcf21ba698f29dd35aef043189e8a74c2186fe9c35e4b",
-          "version": "3085b8a607c8f94931c4d0734de021d02c90c30d3bca4282169e6f574900981a",
-          "title": "Revive school named after Munier Chowdhury",
+          "input_id": "7fac812019503a843b899398dd8c31776fae3751a2435b96eacc38470d95ed8a",
+          "version": "a3e39a2a56b9b974ba725b727840ced422bd0d2c5635aeea1c49647606340908",
+          "title": "Singapore still has 'considerable goodwill and trust' amid Megaspeed saga: PM Wong",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "9fc784ed5e8e24505d1dcf21ba698f29dd35aef043189e8a74c2186fe9c35e4b"
+        "7fac812019503a843b899398dd8c31776fae3751a2435b96eacc38470d95ed8a"
       ],
       "channels": [
         "discovery"
@@ -787,11 +787,11 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T02:38:53+00:00",
-      "first_seen_at": "2026-12-18T02:38:53+00:00"
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     }
   ],
-  "remaining_actionable": 25313,
+  "remaining_actionable": 25307,
   "priority_item_ids": [
     "lead:16ee0161acf9fe02dd9abb79",
     "lead:293c55c4442815f641935cdc",
@@ -810,12 +810,12 @@
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:ae5aed94f5dcb71b1fa3b355",
-    "lead:b0231df593364077d895c41e",
-    "lead:b1a34176dc77c7c34d3ed5eb",
-    "lead:b25acb05857d71ed554b234a",
-    "lead:b276e1529d20804a9c994ced",
-    "lead:b3554019446069bae66049b3"
+    "lead:c142a9af32da494f7a8ae1ec",
+    "lead:ca78ed14f8b2ae61632cfc6f",
+    "lead:cdd89dfa6b8b0aca037efbc0",
+    "lead:cf35a4c16f9f3efe94f94a9f",
+    "lead:d2c0607051bedd84540d046e",
+    "lead:d4586cd68a0fc465b9379bee"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124881

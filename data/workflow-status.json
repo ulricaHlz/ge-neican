@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:33:43+00:00",
+  "generated_at": "2026-12-26T12:52:11+00:00",
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 34,
-      "pending": 24807,
-      "processed": 705,
+      "held": 37,
+      "pending": 24801,
+      "processed": 708,
       "recheck_due": 202,
       "retry_due": 281,
       "update_candidate": 43
     },
-    "generated_at": "2026-12-26T12:33:43+00:00",
+    "generated_at": "2026-12-26T12:52:11+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 319,
+      "open": 322,
       "due": 307,
       "closed": 256
     },
@@ -311,26 +311,35 @@
     "remaining_due": 295
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261226-1650-increment-d-090842845.json",
-    "reviewed_at": "2026-12-26T09:08:42.845Z",
+    "audit_file": "data/editorial-runs/20261226-2050-increment-a-1798289481946.json",
+    "reviewed_at": "2026-12-26T12:51:21.946Z",
     "stored_event_ids": [
-      "20261210-yemen-government-fighting-statement",
-      "20261224-chad-lake-chad-military-attack-statement",
-      "20261224-gaza-rantisi-hospital-fuel-crisis",
-      "20261226-indonesia-denies-turkey-air-defence-transfer",
-      "20261226-iran-us-ceasefire-talks-stalled"
+      "20261226-bangladesh-hasina-return-protests"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:ae5aed94f5dcb71b1fa3b355",
+        "reason": "PBS具体节目正文访问失败；未核准农业法案具体议事阶段与原日期。"
+      },
+      {
+        "lead_id": "lead:b3554019446069bae66049b3",
+        "reason": "Daily Star具体原文访问失败，无法核准学校相关主张及日期。"
+      },
+      {
+        "lead_id": "lead:b25acb05857d71ed554b234a",
+        "reason": "已读Daily Star 12月18日全文，明确访印日期未定、恒河条约12日到期；该媒体未列登记清单，12月21日BSS另报不同副外长，需核对已登记来源及是否已有同一事件。"
+      }
+    ],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-26",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 14,
-        "recent_new_events": 14,
+        "new_publications": 15,
+        "recent_new_events": 15,
         "older_backfills": 0,
         "earlier_event_dates": 11,
         "updated_events": 3,

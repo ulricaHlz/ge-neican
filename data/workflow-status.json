@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T00:22:00+00:00",
+  "generated_at": "2026-12-26T00:53:53+00:00",
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 13,
-      "pending": 24338,
-      "processed": 668,
+      "held": 15,
+      "pending": 24332,
+      "processed": 673,
       "recheck_due": 200,
       "retry_due": 286,
-      "update_candidate": 41
+      "update_candidate": 40
     },
-    "generated_at": "2026-12-26T00:22:00+00:00",
+    "generated_at": "2026-12-26T00:53:53+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 303,
+      "open": 305,
       "due": 290,
       "closed": 254
     },
@@ -298,36 +298,23 @@
     "remaining_due": 278
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261226-0659-cloud-morning-d.json",
-    "reviewed_at": "2026-12-25T22:59:13.263Z",
+    "audit_file": "data/editorial-runs/20261226-0852-cloud-increment-a.json",
+    "reviewed_at": "2026-12-26T00:53:04.726Z",
     "stored_event_ids": [
-      "20261224-australia-matchworks-data-breach",
-      "20261224-australia-victoria-youth-justice-legislation",
-      "20261224-drc-kinshasa-flood-government-response",
-      "20261224-serbia-soskic-government-mandate",
-      "20261225-malaysia-foreign-digital-identification",
-      "20261225-saudi-riyadh-drone-interception-claim"
+      "20261224-russia-ukraine-christmas-truce"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
-        "reason": "实际打开半岛电视台具体视频返回不可访问，无法核读是否有停火结束后的新事实。"
+        "lead_id": "lead:5963aeed98238e7b01005e74",
+        "reason": "实际打开Samoa Observer来信原链接返回URL not accessible，无法判断是否有超出评论的政策事实。"
       },
       {
-        "lead_id": "lead:5ed51607b025531e9a8ac168",
-        "reason": "实际打开PBS原文返回不可访问，未能核读封锁造成的经济及民生数据。"
-      },
-      {
-        "lead_id": "lead:eb1a115746015d9d222b3ce6",
-        "reason": "实际打开ABC具体报道返回不可访问，不能确认疏散范围及时间。"
-      },
-      {
-        "lead_id": "lead:a6f88346c73d778b58cec0c3",
-        "reason": "实际打开Ynet具体报道返回不可访问，且此前其他来源存在科威特与巴林地点不一致，不能据标题定论。"
+        "lead_id": "lead:59d7f198779ed553cb051b9c",
+        "reason": "实际打开RNZ具体原链接返回URL not accessible，未核实领事协助的具体范围和是否涉及政策变化。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-26",
@@ -350,7 +337,7 @@
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

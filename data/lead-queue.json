@@ -1,54 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:59:31+00:00",
+  "generated_at": "2026-12-26T13:01:01+00:00",
   "counts": {
     "held": 49,
-    "pending": 24786,
-    "processed": 711,
+    "pending": 24785,
+    "processed": 712,
     "recheck_due": 202,
     "retry_due": 279,
     "update_candidate": 45
   },
   "entries": [
-    {
-      "lead_id": "lead:be902d84e5564ef084caef7e",
-      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
-      "urls": [
-        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
-      ],
-      "observations": [
-        {
-          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
-          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
-          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
     {
       "lead_id": "lead:0fdd41b9228431731fb39daa",
       "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
@@ -988345,6 +988306,45 @@
       "status": "held",
       "reason": "LB.ua原文访问失败；乌通社其他袭击报道也打不开，无法确认撤离数及时间。",
       "retry_at": "2026-12-27T12:53:45.872000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:be902d84e5564ef084caef7e",
+      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
+      "urls": [
+        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
+      ],
+      "observations": [
+        {
+          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
+          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
+          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-27T13:00:28.674000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,

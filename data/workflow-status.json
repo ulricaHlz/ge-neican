@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:59:31+00:00",
+  "generated_at": "2026-12-26T13:01:01+00:00",
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,20 +8,20 @@
   "queue": {
     "counts": {
       "held": 49,
-      "pending": 24786,
-      "processed": 711,
+      "pending": 24785,
+      "processed": 712,
       "recheck_due": 202,
       "retry_due": 279,
       "update_candidate": 45
     },
-    "generated_at": "2026-12-26T12:59:31+00:00",
+    "generated_at": "2026-12-26T13:01:01+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 333,
+      "open": 332,
       "due": 305,
-      "closed": 257
+      "closed": 258
     },
     "due_items": [
       {
@@ -311,37 +311,14 @@
     "remaining_due": 293
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261226-2050-increment-c-1798289913742.json",
-    "reviewed_at": "2026-12-26T12:58:33.742Z",
-    "stored_event_ids": [],
-    "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:512f35dd8453465c4d319fd1",
-        "reason": "DW具体文章访问失败；已核读路透社同事件及其转载，现有乍得事件已覆盖主要声明，但无法确认DW正文是否有独立新增内容。"
-      },
-      {
-        "lead_id": "lead:6bd86d2c110924c8ba775419",
-        "reason": "LB具体原文访问失败；检索到的乌通社25日报道涉及不同日期及人员，不能替代26日线索核验。"
-      },
-      {
-        "lead_id": "lead:9a4ae2b09485e5ecd503142f",
-        "reason": "Daily Star具体原文访问失败，未取得可核读原文支持事件时间及性质。"
-      },
-      {
-        "lead_id": "lead:f8f116bdab1c99a5d2431484",
-        "reason": "LB具体文章访问失败，已核读12月25日华盛顿邮报原文：该主张出自匿名了解美国情报人士，未确认实际取得及能力；现有古巴美军训练事件不证明此主张，且原文域名不在当前登记归属来源清单。"
-      },
-      {
-        "lead_id": "lead:8e1a6cfce7ccec4eff66da48",
-        "reason": "本轮核读LB 7日及RBC-Ukraine 8日具体正文，确认两篇均引用同一地方军政负责人对7日居民区事件的声明；两域名均未登记，不能充当独立双来源，仍缺登记来源或官方原文。"
-      },
-      {
-        "lead_id": "20261226-nigeria-kebbi-adc-candidate-arrest",
-        "reason": "Publication gate: editorial-6a3cfa938f28fd6db2d56242.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts"
-      }
+    "audit_file": "data/editorial-runs/20261226-2050-increment-d-correction-1798290028674.json",
+    "reviewed_at": "2026-12-26T13:00:28.674Z",
+    "stored_event_ids": [
+      "20261226-nigeria-kebbi-adc-candidate-arrest"
     ],
-    "rejected_count": 3
+    "approved_not_stored": [],
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-26",
@@ -384,8 +361,8 @@
         "target_gap": 3
       },
       "非洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
         "earlier_event_dates": 6,
         "updated_events": 3,
@@ -393,7 +370,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "大洋洲": {
         "new_publications": 6,

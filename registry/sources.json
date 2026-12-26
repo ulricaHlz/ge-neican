@@ -1894,5 +1894,83 @@
       "checked_at": "2026-12-08T09:07:47+00:00",
       "scope": "Source discovery only; no factual approval"
     }
+  },
+  {
+    "region": "亚洲",
+    "countries": [
+      "TW"
+    ],
+    "languages": [
+      "zh"
+    ],
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "urgent",
+    "id": "TW_CNA_POLITICS",
+    "name": "台湾中央社政治新闻",
+    "url": "https://www.cna.com.tw/list/aipl.aspx",
+    "type": "public_media",
+    "link_pattern": "^https://www\\.cna\\.com\\.tw/news/aipl/\\d{12}\\.aspx$",
+    "url_date_pattern": "/news/aipl/(\\d{8})\\d{4}\\.aspx$",
+    "url_date_format": "%Y%m%d",
+    "collection_note": "具体原文须经编辑核验；来源登记不代表已采集或自动批准。"
+  },
+  {
+    "region": "亚洲",
+    "countries": [
+      "TW"
+    ],
+    "languages": [
+      "zh"
+    ],
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "urgent",
+    "id": "TW_CNA_CROSS_STRAIT",
+    "name": "台湾中央社两岸新闻",
+    "url": "https://www.cna.com.tw/list/acn.aspx",
+    "type": "public_media",
+    "link_pattern": "^https://www\\.cna\\.com\\.tw/news/acn/\\d{12}\\.aspx$",
+    "url_date_pattern": "/news/acn/(\\d{8})\\d{4}\\.aspx$",
+    "url_date_format": "%Y%m%d",
+    "collection_note": "具体原文须经编辑核验；来源登记不代表已采集或自动批准。"
+  },
+  {
+    "region": "亚洲",
+    "countries": [
+      "TW"
+    ],
+    "languages": [
+      "zh"
+    ],
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "urgent",
+    "id": "TW_MNA_DEFENCE",
+    "name": "台方防务部门军闻社国防讯息",
+    "url": "https://mna.mnd.gov.tw/news/information/?PageIndex=1",
+    "type": "government",
+    "link_pattern": "^https://mna\\.mnd\\.gov\\.tw/news/detail/\\?UserKey=[0-9a-f-]+$",
+    "collection_note": "具体公告按原文日期核读；索引未知日期不推断时区或事件日期。单方侦获数字不视为独立核实。"
+  },
+  {
+    "region": "亚洲",
+    "countries": [
+      "CN"
+    ],
+    "languages": [
+      "zh"
+    ],
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "urgent",
+    "id": "CN_PEOPLE_SOCIETY",
+    "name": "人民网社会法治",
+    "url": "https://society.people.com.cn/",
+    "type": "state_media",
+    "link_pattern": "^https://society\\.people\\.com\\.cn/n1/\\d{4}/\\d{4}/c\\d+-\\d+\\.html$",
+    "url_date_pattern": "/n1/(\\d{4}/\\d{4})/",
+    "url_date_format": "%Y/%m%d",
+    "collection_note": "具体原文须经编辑核验；来源登记不代表已采集或自动批准。"
   }
 ]

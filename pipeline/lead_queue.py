@@ -193,6 +193,7 @@ def build_queue(candidates, leads, decisions, public, now):
         title = preferred['title']
         correction = bool(re.search(r'更正|撤回|辟谣|\bcorrection\b|\bretract', title, re.I))
         material = bool(re.search(r'空袭|遇袭|袭击|撤离|停火|制裁|紧急|复产|加息|降息|'
+                                  r'台海|臺海|聯勇|联勇|M1A2T|台[湾灣].{0,12}(?:海域|执法|執法)|'
                                   r'\bairstrikes?\b|\battack\b|\bevacu|\bceasefire\b|\bsanctions?\b', title, re.I)
                         or '重大突发快讯' in preferred['claim'][:100])
         priority = 3 if correction else 2 if material or related else 1 if preferred['channel'] == 'chat' else 0

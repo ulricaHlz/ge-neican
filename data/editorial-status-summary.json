@@ -1,58 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:53:21+00:00",
+  "generated_at": "2026-12-26T16:57:41+00:00",
   "counts": {
-    "open": 338,
-    "due": 308,
+    "open": 344,
+    "due": 313,
     "closed": 258
   },
   "due_items": [
-    {
-      "lead_id": "lead:b34601217f70ee9260dd39c4",
-      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
-      "reason": "CBC具体报道返回不可访问，尚不能确认是否存在独立于原地铁案件及安保措施的新进展。",
-      "last_reviewed_at": "2026-12-12T16:54:45.962Z",
-      "retry_at": "2026-12-12T20:54:45+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "www.cbc.ca",
-          "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
-        }
-      ],
-      "lead_versions": [
-        "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855"
-      ],
-      "candidate_ids": [
-        "lead:b34601217f70ee9260dd39c4",
-        "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0054-queue-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:c9c5f08e6bf97d5be0034ce1",
-      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
-      "reason": "France24视频页面不可访问，无法核读该具体军事声明的日期、主体及归属。",
-      "last_reviewed_at": "2026-12-12T16:54:45.962Z",
-      "retry_at": "2026-12-12T20:54:45+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "www.france24.com",
-          "url": "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria"
-        }
-      ],
-      "lead_versions": [
-        "cfb45e1da0759370d402b8286004f2020d2c7ffcc5d547bc8ed8146911be9f7d"
-      ],
-      "candidate_ids": [
-        "lead:c9c5f08e6bf97d5be0034ce1",
-        "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0054-queue-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
     {
       "lead_id": "lead:f4dfd9d83881996c939d6454",
       "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
@@ -289,9 +243,59 @@
       ],
       "audit_file": "data/editorial-runs/20261213-0850-review-b-005459822.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:339a1ab7272c1e47612afc81",
+      "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
+      "reason": "原LB具体链接此前访问失败，本轮实际核读Interfax Ukraine替代报道，确有基辅市政当局对免费公交方案提出异议，但该替代域名未在本轮读取的登记媒体名单内，原始公函尚未取得。保留待核验。",
+      "last_reviewed_at": "2026-12-13T00:58:17.519Z",
+      "retry_at": "2026-12-13T04:58:17+00:00",
+      "due": true,
+      "sources": [
+        {
+          "name": "Interfax Ukraine",
+          "url": "https://en.interfax.com.ua/news/general/1249041.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2026/12/08/53456_kyiv_authorities_warn.html"
+        }
+      ],
+      "lead_versions": [
+        "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2"
+      ],
+      "candidate_ids": [
+        "lead:339a1ab7272c1e47612afc81",
+        "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
+      ],
+      "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:35f6aad205fbfd21b6952f26",
+      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+      "reason": "本轮实际打开新华财经具体链接仍无法取得报道正文，无法核准讲话日期和原话。",
+      "last_reviewed_at": "2026-12-13T00:58:17.519Z",
+      "retry_at": "2026-12-13T04:58:17+00:00",
+      "due": true,
+      "sources": [
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
+        }
+      ],
+      "lead_versions": [
+        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
+      ],
+      "candidate_ids": [
+        "lead:35f6aad205fbfd21b6952f26",
+        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
+      ],
+      "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 296,
+  "remaining_due": 301,
   "model_calls": 0,
   "notice": "Work status only. No source read, factual approval or deployment verification is implied.",
   "daily_coverage": {
@@ -299,16 +303,16 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 2,
         "older_backfills": 1,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "欧洲": {
         "new_publications": 0,
@@ -347,16 +351,16 @@
         "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,

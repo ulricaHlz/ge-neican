@@ -1,58 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:53:21+00:00",
+  "generated_at": "2026-12-26T16:57:41+00:00",
   "counts": {
-    "open": 338,
-    "due": 308,
+    "open": 344,
+    "due": 313,
     "closed": 258
   },
   "due_items": [
-    {
-      "lead_id": "lead:b34601217f70ee9260dd39c4",
-      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
-      "reason": "CBC具体报道返回不可访问，尚不能确认是否存在独立于原地铁案件及安保措施的新进展。",
-      "last_reviewed_at": "2026-12-12T16:54:45.962Z",
-      "retry_at": "2026-12-12T20:54:45+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "www.cbc.ca",
-          "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
-        }
-      ],
-      "lead_versions": [
-        "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855"
-      ],
-      "candidate_ids": [
-        "lead:b34601217f70ee9260dd39c4",
-        "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0054-queue-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:c9c5f08e6bf97d5be0034ce1",
-      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
-      "reason": "France24视频页面不可访问，无法核读该具体军事声明的日期、主体及归属。",
-      "last_reviewed_at": "2026-12-12T16:54:45.962Z",
-      "retry_at": "2026-12-12T20:54:45+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "www.france24.com",
-          "url": "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria"
-        }
-      ],
-      "lead_versions": [
-        "cfb45e1da0759370d402b8286004f2020d2c7ffcc5d547bc8ed8146911be9f7d"
-      ],
-      "candidate_ids": [
-        "lead:c9c5f08e6bf97d5be0034ce1",
-        "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0054-queue-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
     {
       "lead_id": "lead:f4dfd9d83881996c939d6454",
       "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
@@ -289,56 +243,60 @@
       ],
       "audit_file": "data/editorial-runs/20261213-0850-review-b-005459822.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:339a1ab7272c1e47612afc81",
+      "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
+      "reason": "原LB具体链接此前访问失败，本轮实际核读Interfax Ukraine替代报道，确有基辅市政当局对免费公交方案提出异议，但该替代域名未在本轮读取的登记媒体名单内，原始公函尚未取得。保留待核验。",
+      "last_reviewed_at": "2026-12-13T00:58:17.519Z",
+      "retry_at": "2026-12-13T04:58:17+00:00",
+      "due": true,
+      "sources": [
+        {
+          "name": "Interfax Ukraine",
+          "url": "https://en.interfax.com.ua/news/general/1249041.html"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2026/12/08/53456_kyiv_authorities_warn.html"
+        }
+      ],
+      "lead_versions": [
+        "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2"
+      ],
+      "candidate_ids": [
+        "lead:339a1ab7272c1e47612afc81",
+        "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
+      ],
+      "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:35f6aad205fbfd21b6952f26",
+      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+      "reason": "本轮实际打开新华财经具体链接仍无法取得报道正文，无法核准讲话日期和原话。",
+      "last_reviewed_at": "2026-12-13T00:58:17.519Z",
+      "retry_at": "2026-12-13T04:58:17+00:00",
+      "due": true,
+      "sources": [
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
+        }
+      ],
+      "lead_versions": [
+        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
+      ],
+      "candidate_ids": [
+        "lead:35f6aad205fbfd21b6952f26",
+        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
+      ],
+      "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 296,
+  "remaining_due": 301,
   "open_items": [
-    {
-      "lead_id": "lead:b34601217f70ee9260dd39c4",
-      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
-      "reason": "CBC具体报道返回不可访问，尚不能确认是否存在独立于原地铁案件及安保措施的新进展。",
-      "last_reviewed_at": "2026-12-12T16:54:45.962Z",
-      "retry_at": "2026-12-12T20:54:45+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "www.cbc.ca",
-          "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
-        }
-      ],
-      "lead_versions": [
-        "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855"
-      ],
-      "candidate_ids": [
-        "lead:b34601217f70ee9260dd39c4",
-        "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0054-queue-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:c9c5f08e6bf97d5be0034ce1",
-      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
-      "reason": "France24视频页面不可访问，无法核读该具体军事声明的日期、主体及归属。",
-      "last_reviewed_at": "2026-12-12T16:54:45.962Z",
-      "retry_at": "2026-12-12T20:54:45+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "www.france24.com",
-          "url": "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria"
-        }
-      ],
-      "lead_versions": [
-        "cfb45e1da0759370d402b8286004f2020d2c7ffcc5d547bc8ed8146911be9f7d"
-      ],
-      "candidate_ids": [
-        "lead:c9c5f08e6bf97d5be0034ce1",
-        "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0054-queue-a.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
     {
       "lead_id": "lead:f4dfd9d83881996c939d6454",
       "title": "Destroy Shaheds Before They Launch: Sternenko Announces Fundraiser to Strike Drone Hubs",
@@ -7268,7 +7226,7 @@
       "reason": "ABC具体原文访问失败，已读路透社现有报道但无法判断该新来源是否有额外事实，原事件已发布。",
       "last_reviewed_at": "2026-12-26T12:53:45.872Z",
       "retry_at": "2026-12-26T16:53:45+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
@@ -7290,7 +7248,7 @@
       "reason": "France24具体正文打不开，未核准是否有不同于既有乍得事件的增量。",
       "last_reviewed_at": "2026-12-26T12:53:45.872Z",
       "retry_at": "2026-12-26T16:53:45+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
@@ -7312,7 +7270,7 @@
       "reason": "LB.ua具体原文访问失败；未找到已登记来源支持该撤离人数。",
       "last_reviewed_at": "2026-12-26T12:53:45.872Z",
       "retry_at": "2026-12-26T16:53:45+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://en.lb.ua/news/2026/12/26/56292_57_evacuated_kharkiv_region.html"
@@ -7334,7 +7292,7 @@
       "reason": "RFI具体原文打不开；既有公开乍得事件已包含法国谴责，未核准该来源是否有额外细节。",
       "last_reviewed_at": "2026-12-26T12:53:45.872Z",
       "retry_at": "2026-12-26T16:53:45+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.rfi.fr/en/africa/20261226-france-condemns-boko-haram-s-deadly-attack-on-soldiers-in-chad"
@@ -7356,7 +7314,7 @@
       "reason": "LB.ua原文访问失败；乌通社其他袭击报道也打不开，无法确认撤离数及时间。",
       "last_reviewed_at": "2026-12-26T12:53:45.872Z",
       "retry_at": "2026-12-26T16:53:45+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://en.lb.ua/news/2026/12/26/56288_246_evacuated_sloviansk.html"
@@ -7378,7 +7336,7 @@
       "reason": "新华财经具体链接访问失败；现有路透原事件已覆盖首轮停火后打击，未核准此来源具体增量。",
       "last_reviewed_at": "2026-12-26T12:53:45.872Z",
       "retry_at": "2026-12-26T16:53:45+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.cnfin.com/hg-lb/detail/20261226/4514258_1.html"
@@ -7400,7 +7358,7 @@
       "reason": "Punch原文访问失败，未取得非盟具体声明。",
       "last_reviewed_at": "2026-12-26T12:53:45.872Z",
       "retry_at": "2026-12-26T16:53:45+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://punchng.com/au-condemns-boko-haram-attack-in-chad-calls-for-regional-response/"
@@ -7927,6 +7885,190 @@
         "bc1be8d4fc5da1db97d0130ab2172589952af23ae6eb14ee20daf857cc8d8d75"
       ],
       "audit_file": "data/editorial-runs/20261227-0050-a-165233548.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:0fdd41b9228431731fb39daa",
+      "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+      "reason": "实际打开AA新版标题链接失败；文章编号与既有停火报道相同，但标题死亡人数从1变2，尚无法核对新增死亡地点与统计范围，不能据此覆盖既有数字。",
+      "last_reviewed_at": "2026-12-26T16:56:52.873Z",
+      "retry_at": "2026-12-27T04:56:52+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "www.aa.com.tr",
+          "url": "https://www.aa.com.tr/en/russia-ukraine-war/2-killed-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494"
+        }
+      ],
+      "lead_versions": [
+        "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b"
+      ],
+      "candidate_ids": [
+        "lead:0fdd41b9228431731fb39daa",
+        "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139"
+      ],
+      "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:1aa1bb981ef0e8b384adf89d",
+      "title": "Emergency Crews Rescue Two From Kherson High-Rise After FPV Drone Attack",
+      "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对赫尔松救援的具体原文，不依据标题入库。",
+      "last_reviewed_at": "2026-12-26T16:56:52.873Z",
+      "retry_at": "2026-12-27T04:56:52+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "en.lb.ua",
+          "url": "https://en.lb.ua/news/2026/12/26/56336_emergency_crews_rescue_two.html"
+        }
+      ],
+      "lead_versions": [
+        "5b70374e065f94220a020001ae2b7218b0b3a01dbf40b9a467fc02d1410a729c"
+      ],
+      "candidate_ids": [
+        "lead:1aa1bb981ef0e8b384adf89d",
+        "ae17982e76c0171b354add3a7c35ba136b476daa3cf2fc10bfdabb90d52e1344"
+      ],
+      "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:371a2deb9288277972b5133b",
+      "title": "Russian Drone Attack on Cherkasy Injures Man",
+      "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对切尔卡瑟伤者的具体原文，不依据标题入库。",
+      "last_reviewed_at": "2026-12-26T16:56:52.873Z",
+      "retry_at": "2026-12-27T04:56:52+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "en.lb.ua",
+          "url": "https://en.lb.ua/news/2026/12/26/56340_russian_drone_attack_cherkasy.html"
+        }
+      ],
+      "lead_versions": [
+        "efb1197142341ae0b70306836e1bc8216bc166e68d71eb77ec6db7e60ddd7916"
+      ],
+      "candidate_ids": [
+        "lead:371a2deb9288277972b5133b",
+        "bab8f6c5e4840677b359ee5b641942825db59db0da73f5dd2663e4677b3e8731"
+      ],
+      "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:62ab55c6045e6e9eba62e6ea",
+      "title": "Army foils suspected Lakurawa attack on Kebbi communities",
+      "reason": "实际打开Punch具体报道失败；另检索Kebbi/Lakurawa行动，未取得支持该次行动的具体替代正文。",
+      "last_reviewed_at": "2026-12-26T16:56:52.873Z",
+      "retry_at": "2026-12-27T04:56:52+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "punchng.com",
+          "url": "https://punchng.com/army-foils-suspected-lakurawa-attack-on-kebbi-communities/"
+        }
+      ],
+      "lead_versions": [
+        "dd5bba35141efb22874f48f74899de5bd42aaf2fc36d65098ed70e355d2313b3"
+      ],
+      "candidate_ids": [
+        "lead:62ab55c6045e6e9eba62e6ea",
+        "ebb93c9d87e8f8ba9ff1f35e3aefb3172cbfb473724293739ad74209197d0804"
+      ],
+      "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:76b5efec788d5f5dbfee92f7",
+      "title": "One Killed in Russian Drone Attack on Kharkiv",
+      "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对哈尔科夫伤亡的具体原文，不依据标题入库。",
+      "last_reviewed_at": "2026-12-26T16:56:52.873Z",
+      "retry_at": "2026-12-27T04:56:52+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "en.lb.ua",
+          "url": "https://en.lb.ua/news/2026/12/26/56322_killed_russian_drone_attack.html"
+        }
+      ],
+      "lead_versions": [
+        "f1bed72a2555e6a62a2e2ab7e924fabee00e4728988cca7c322dd5bbbedae6b1"
+      ],
+      "candidate_ids": [
+        "lead:76b5efec788d5f5dbfee92f7",
+        "bfa48b92da9d3ac26f79ed14243f28bec68dca67f9a3b94840462e2e7efbcc9f"
+      ],
+      "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:a720b377ffea1bc287fad539",
+      "title": "Hackers Attack Website of French Town La Ciotat",
+      "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对法国市政网站的具体原文，不依据标题入库。",
+      "last_reviewed_at": "2026-12-26T16:56:52.873Z",
+      "retry_at": "2026-12-27T04:56:52+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "en.lb.ua",
+          "url": "https://en.lb.ua/news/2026/12/26/56342_hackers_attack_website_french.html"
+        }
+      ],
+      "lead_versions": [
+        "75bbeaf965bbb286e2439b8df8012d903fe41b2f1291bf717de0509467edc11a"
+      ],
+      "candidate_ids": [
+        "lead:a720b377ffea1bc287fad539",
+        "11ddf0f244bb5840fa123e52ce786706c14553ac9268d9659864e8fb8cb0c9de"
+      ],
+      "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:b34601217f70ee9260dd39c4",
+      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+      "reason": "本轮再次尝试CBC原文失败；核读替代路透关于12月9日加强地铁安保报道，并核对已有纽约案件及12月13日抗议更新。不能确认CBC是否包含独立新事实，保留暂缓。",
+      "last_reviewed_at": "2026-12-26T16:56:52.873Z",
+      "retry_at": "2026-12-27T04:56:52+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "www.cbc.ca",
+          "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss"
+        }
+      ],
+      "lead_versions": [
+        "f07c2542940662421a500bb2b4dca0818613f23e33e1b7789b69676d053a1855"
+      ],
+      "candidate_ids": [
+        "lead:b34601217f70ee9260dd39c4",
+        "91022977402c2162f5023ed0b16671335a8867aab9f6714f63adadc4c9c990ae"
+      ],
+      "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:c9c5f08e6bf97d5be0034ce1",
+      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
+      "reason": "本轮再次尝试France24具体视频失败；替代检索未取得可核对该次军事声明的登记媒体完整正文，无法确认主体、日期及归属。",
+      "last_reviewed_at": "2026-12-26T16:56:52.873Z",
+      "retry_at": "2026-12-27T04:56:52+00:00",
+      "due": false,
+      "sources": [
+        {
+          "name": "www.france24.com",
+          "url": "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria"
+        }
+      ],
+      "lead_versions": [
+        "cfb45e1da0759370d402b8286004f2020d2c7ffcc5d547bc8ed8146911be9f7d"
+      ],
+      "candidate_ids": [
+        "lead:c9c5f08e6bf97d5be0034ce1",
+        "19f8b68211c7ada606d56ab2f04392abeefd52aa4bf8b69f9509c767e5f01069"
+      ],
+      "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -9668,16 +9810,16 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 1,
+        "new_publications": 3,
+        "recent_new_events": 2,
         "older_backfills": 1,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "欧洲": {
         "new_publications": 0,
@@ -9716,16 +9858,16 @@
         "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,

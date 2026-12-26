@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T04:50:45+00:00",
+  "generated_at": "2026-12-26T04:52:03+00:00",
   "counts": {
     "open": 309,
-    "due": 302,
-    "closed": 254
+    "due": 301,
+    "closed": 255
   },
   "due_items": [
     {
@@ -290,7 +290,7 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 290,
+  "remaining_due": 289,
   "open_items": [
     {
       "lead_id": "lead:fa7d4bab13b1e7631e30767d",
@@ -7075,28 +7075,6 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
-      "lead_id": "lead:a6f88346c73d778b58cec0c3",
-      "title": "Iraqi militia claims attack on US base in Kuwait",
-      "reason": "实际打开Ynet具体报道返回不可访问，且此前其他来源存在科威特与巴林地点不一致，不能据标题定论。",
-      "last_reviewed_at": "2026-12-25T22:59:13.263Z",
-      "retry_at": "2026-12-26T02:59:13+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.ynetnews.com/article/h1hirl2w7l"
-        }
-      ],
-      "lead_versions": [
-        "cf346d081d848c166b21e2a18ad394c51d5e908969a271679e8ebe131bfd8ebd"
-      ],
-      "candidate_ids": [
-        "lead:a6f88346c73d778b58cec0c3",
-        "32872fe28b2356126b98b1acee04baf5c3af71f9240e8070ab099d9f6ea82d79"
-      ],
-      "audit_file": "data/editorial-runs/20261226-0659-cloud-morning-d.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
       "lead_id": "lead:eb1a115746015d9d222b3ce6",
       "title": "Outback WA town evacuated as bushfire rips through farmland",
       "reason": "实际打开ABC具体报道返回不可访问，不能确认疏散范围及时间。",
@@ -7207,6 +7185,28 @@
         "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456"
       ],
       "audit_file": "data/editorial-runs/20261226-0857-cloud-increment-c.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "reason": "实际打开半岛电视台具体URL返回not accessible；原公开档案已有基辅市长称停火结束后受袭，无法确认该候选正文是否有新的损害或其他限定，故不重复发布。",
+      "last_reviewed_at": "2026-12-26T04:51:13.448Z",
+      "retry_at": "2026-12-26T08:51:13+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+        }
+      ],
+      "lead_versions": [
+        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
+      ],
+      "candidate_ids": [
+        "lead:48b5a8d95b3d073234c8fa4c",
+        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
+      ],
+      "audit_file": "data/editorial-runs/20261226-1250-cloud-review-b-045113448.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -8957,6 +8957,12 @@
       "status": "published",
       "event_id": "20261225-saudi-riyadh-drone-interception-claim",
       "reason": "Matching approved input actually stored; public record exists."
+    },
+    {
+      "lead_id": "lead:a6f88346c73d778b58cec0c3",
+      "title": "Iraqi militia claims attack on US base in Kuwait",
+      "status": "excluded",
+      "reason": "实际核读Ynet转载路透社25日同一组织声明，24日科威特事件与25日外交部谴责已完整覆盖；未新增可证实的本次行动结果，不重复发布。"
     }
   ],
   "model_calls": 0,
@@ -8970,7 +8976,7 @@
         "recent_new_events": 7,
         "older_backfills": 0,
         "earlier_event_dates": 7,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -8978,28 +8984,28 @@
         "target_gap": 3
       },
       "欧洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "美洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
-        "earlier_event_dates": 5,
-        "updated_events": 0,
+        "earlier_event_dates": 6,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "非洲": {
         "new_publications": 4,

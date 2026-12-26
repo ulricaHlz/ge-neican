@@ -1,0 +1,97 @@
+{
+  "run_id": "20261226-1250-cloud-review-b-045113448",
+  "input_file": "20261226-1250-cloud-review-b-045113448.json",
+  "input_hash": "4f4c2a07c555e0e800f51f52c4b38a634b4b35884a9fba38f1ffba9dba35f3e9",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-26T04:51:13.448Z",
+  "processed_at": "2026-12-26T04:51:55+00:00",
+  "coverage_notes": "第二小批：实际核读三战区具体来源。俄乌：阿纳多卢停火及芬兰军机报道，前者重复，后者独立疑似事件；半岛基辅文章不可访问。美以伊：核读Ynet路透科威特报道，与既有12月24日事件一致。胡塞沙特：核读路透25日燃料港报道并合并；查加沙人道信息未获合格具体新增。非洲：检索加纳及尼日利亚地方安全来源，加纳和平委员会、车牌消息已覆盖；尼日利亚州长说法待登记来源及具体核读。大洋洲：RNZ检索robots阻断，另查太平洋政府节日消息未见新的重要政策，ABC空管候选已在A批处理。美洲新增厄瓜多尔应急通报及古巴实质更新；亚洲A批央企数据。实际覆盖以程序回执为准，未读候选保留待处理。",
+  "decisions": [
+    {
+      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "reason": "实际打开半岛电视台具体URL返回not accessible；原公开档案已有基辅市长称停火结束后受袭，无法确认该候选正文是否有新的损害或其他限定，故不重复发布。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+        }
+      ],
+      "retry_at": "2026-12-26T08:51:13.449Z",
+      "candidate_ids": [
+        "lead:48b5a8d95b3d073234c8fa4c",
+        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
+      ],
+      "lead_versions": [
+        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:a6f88346c73d778b58cec0c3",
+      "title": "Iran-backed Iraqi militia claims attack on US base in Kuwait",
+      "reason": "实际核读Ynet转载路透社25日同一组织声明，24日科威特事件与25日外交部谴责已完整覆盖；未新增可证实的本次行动结果，不重复发布。",
+      "sources": [
+        {
+          "url": "https://www.ynetnews.com/article/h1hirl2w7l"
+        }
+      ],
+      "related_event_id": "20261224-kuwait-iraqi-militia-attack-claim",
+      "candidate_ids": [
+        "lead:a6f88346c73d778b58cec0c3",
+        "32872fe28b2356126b98b1acee04baf5c3af71f9240e8070ab099d9f6ea82d79"
+      ],
+      "lead_versions": [
+        "dfaccdedc7b0d8e32e8308537dddbe0897d4bff7d7206f0c76210d3055e4e778"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:cc77cd8c857e6e75fb823d61",
+      "title": "Russia-Ukraine Christmas ceasefire expires",
+      "reason": "实际核读阿纳多卢26日报道，停火结束、双方互指违约、两轮后续安排均已报道；单方违约累计数字不是独立新事件且随口径变化，不重复发卡。",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/world/russia-ukraine-christmas-ceasefire-expires/4171438"
+        }
+      ],
+      "related_event_id": "20261224-russia-ukraine-christmas-truce",
+      "candidate_ids": [
+        "lead:cc77cd8c857e6e75fb823d61",
+        "4c4af9a3259bdffc3fbd067aa7f583435a0186504fdbfca76405054e7b5c399c"
+      ],
+      "lead_versions": [
+        "cafbe6bab3faead3dad1cc31a19a3bac9761d54c76589f4fd7aac3e8f32ed8ac"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261225-finland-suspected-russian-aircraft-violation",
+      "title": "阿纳多卢通讯社：芬兰国防部称俄军机疑似再次侵犯芬兰领空，边防部门展开调查",
+      "decision": "approved",
+      "reason": "实际核读26日具体报道，区分25日新疑似军机越界与23日导弹事件。",
+      "approval_file": "editorial-26c3c31c8f116031b250b5c8.json"
+    },
+    {
+      "lead_id": "20261225-ecuador-esmeraldas-flood-emergency",
+      "title": "Primicias：厄瓜多尔埃斯梅拉达斯洪涝和滑坡，政府开展紧急救援",
+      "decision": "approved",
+      "reason": "实际阅读本地媒体25日滚动报道，17人是部长当晚通报而非独立统计；事件具有灾害治理和公共基础设施影响。",
+      "approval_file": "editorial-4b00c3ece2d8177c6813a8d3.json"
+    },
+    {
+      "lead_id": "20261225-us-cuba-military-training-report",
+      "title": "路透社：经核对影像，美军舰圣诞期间现身古巴附近海域；美方此前称训练不针对古巴",
+      "decision": "approved",
+      "reason": "实质增量为路透社核对24日现场影像及美方未即时回应特定舰艇任务；与已发布军事活动事件合并，保留原日期与原来源。",
+      "approval_file": "editorial-2dbb56d9b8e404b6c3f4dd5a.json"
+    },
+    {
+      "lead_id": "20261225-yemen-ras-isa-fuel-port-strike",
+      "title": "路透社：也门燃料港船只卸载燃料时遇袭，各方对责任和伤亡表述不一",
+      "decision": "approved",
+      "reason": "同事件新获也门军事消息人士对船舶卸货情形的归属报道和损害不明的限定，保留原有事件及报道。",
+      "approval_file": "editorial-ea8c4d0fd3de6fb62ef8e9db.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

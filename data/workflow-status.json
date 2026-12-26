@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T04:50:45+00:00",
+  "generated_at": "2026-12-26T04:52:03+00:00",
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 19,
-      "pending": 24503,
-      "processed": 681,
+      "held": 20,
+      "pending": 24499,
+      "processed": 683,
       "recheck_due": 200,
       "retry_due": 285,
-      "update_candidate": 41
+      "update_candidate": 42
     },
-    "generated_at": "2026-12-26T04:50:45+00:00",
+    "generated_at": "2026-12-26T04:52:03+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 309,
-      "due": 302,
-      "closed": 254
+      "due": 301,
+      "closed": 255
     },
     "due_items": [
       {
@@ -307,18 +307,25 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 290
+    "remaining_due": 289
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261226-1250-cloud-review-a-044957215.json",
-    "reviewed_at": "2026-12-26T04:49:57.215Z",
+    "audit_file": "data/editorial-runs/20261226-1250-cloud-review-b-045113448.json",
+    "reviewed_at": "2026-12-26T04:51:13.448Z",
     "stored_event_ids": [
-      "20261224-china-central-soe-assets-meeting",
-      "20261224-netherlands-meta-smart-glasses-privacy-ruling"
+      "20261225-ecuador-esmeraldas-flood-emergency",
+      "20261225-finland-suspected-russian-aircraft-violation",
+      "20261225-us-cuba-military-training-report",
+      "20261225-yemen-ras-isa-fuel-port-strike"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 4
+    "held": [
+      {
+        "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
+        "reason": "实际打开半岛电视台具体URL返回not accessible；原公开档案已有基辅市长称停火结束后受袭，无法确认该候选正文是否有新的损害或其他限定，故不重复发布。"
+      }
+    ],
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-26",
@@ -329,7 +336,7 @@
         "recent_new_events": 7,
         "older_backfills": 0,
         "earlier_event_dates": 7,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -337,28 +344,28 @@
         "target_gap": 3
       },
       "欧洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "美洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
-        "earlier_event_dates": 5,
-        "updated_events": 0,
+        "earlier_event_dates": 6,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "非洲": {
         "new_publications": 4,
@@ -395,11 +402,12 @@
     "俄乌战区": {
       "event_ids": [
         "20261223-finland-suspected-russian-missile-intercept",
-        "20261224-russia-ukraine-christmas-truce"
+        "20261224-russia-ukraine-christmas-truce",
+        "20261225-finland-suspected-russian-aircraft-violation"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "美以伊战区": {
       "event_ids": [

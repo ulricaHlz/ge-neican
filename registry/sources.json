@@ -1962,7 +1962,7 @@
       "zh"
     ],
     "method": "html",
-    "status": "pending_validation",
+    "status": "disabled",
     "monitor_lane": "urgent",
     "id": "CN_PEOPLE_SOCIETY",
     "name": "人民网社会法治",
@@ -1971,6 +1971,27 @@
     "link_pattern": "^https://society\\.people\\.com\\.cn/n1/\\d{4}/\\d{4}/c\\d+-\\d+\\.html$",
     "url_date_pattern": "/n1/(\\d{4}/\\d{4})/",
     "url_date_format": "%Y/%m%d",
-    "collection_note": "具体原文须经编辑核验；来源登记不代表已采集或自动批准。"
+    "collection_note": "2026-12-26云端和本机实测证书域名不匹配；不绕过TLS。由CN_XINHUA_TAIWAN补充大陆台海消息，保留失败记录。"
+  },
+  {
+    "id": "CN_XINHUA_TAIWAN",
+    "region": "亚洲",
+    "countries": [
+      "CN",
+      "TW"
+    ],
+    "languages": [
+      "zh"
+    ],
+    "name": "新华网台湾频道",
+    "url": "https://www.news.cn/tw/",
+    "type": "state_media",
+    "method": "html",
+    "status": "pending_validation",
+    "monitor_lane": "urgent",
+    "link_pattern": "^https://www\\.news\\.cn/tw/\\d{8}/[0-9a-f]+/c\\.html(?:\\?.*)?$",
+    "url_date_pattern": "/tw/(\\d{8})/",
+    "url_date_format": "%Y%m%d",
+    "collection_note": "正常TLS已读取索引；具体文章须核验，单方立场保留归属，不把入口成功当事实通过。"
   }
 ]

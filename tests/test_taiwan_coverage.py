@@ -11,7 +11,7 @@ class TaiwanCoverageTests(unittest.TestCase):
     def test_dedicated_sources_are_automatic_in_existing_urgent_lane(self):
         sources = json.loads((ROOT / 'registry/sources.json').read_text(encoding='utf-8'))
         urgent = {s['id']: s for s in select_sources(sources, 'urgent')}
-        for key in ['TW_CNA_POLITICS', 'TW_CNA_CROSS_STRAIT', 'TW_MNA_DEFENCE', 'CN_PEOPLE_SOCIETY']:
+        for key in ['TW_CNA_POLITICS', 'TW_CNA_CROSS_STRAIT', 'TW_MNA_DEFENCE', 'CN_XINHUA_TAIWAN']:
             self.assertIn(key, urgent)
             self.assertNotEqual(urgent[key]['method'], 'manual')
 

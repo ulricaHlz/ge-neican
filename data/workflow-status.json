@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T09:05:37+00:00",
+  "generated_at": "2026-12-26T09:09:19+00:00",
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 35,
-      "pending": 24535,
-      "processed": 703,
+      "held": 34,
+      "pending": 24532,
+      "processed": 707,
       "recheck_due": 200,
       "retry_due": 281,
       "update_candidate": 41
     },
-    "generated_at": "2026-12-26T09:05:37+00:00",
+    "generated_at": "2026-12-26T09:09:19+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 320,
+      "open": 319,
       "due": 307,
-      "closed": 255
+      "closed": 256
     },
     "due_items": [
       {
@@ -311,46 +311,28 @@
     "remaining_due": 295
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261226-1650-increment-c-090447137.json",
-    "reviewed_at": "2026-12-26T09:04:47.137Z",
+    "audit_file": "data/editorial-runs/20261226-1650-increment-d-090842845.json",
+    "reviewed_at": "2026-12-26T09:08:42.845Z",
     "stored_event_ids": [
-      "20261222-us-anthropic-metr-agent-audit",
-      "20261223-china-ndrc-private-investment-projects"
+      "20261210-yemen-government-fighting-statement",
+      "20261224-chad-lake-chad-military-attack-statement",
+      "20261224-gaza-rantisi-hospital-fuel-crisis",
+      "20261226-indonesia-denies-turkey-air-defence-transfer",
+      "20261226-iran-us-ceasefire-talks-stalled"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:64a5787b31745ac17980f336",
-        "reason": "实际核读欧盟理事会23日声明，十国表明与对刚果（金）相关限制措施的欧盟决定保持一致；当前官方域名登记不含consilium.europa.eu，检索未取得可用的已登记具体报道。保留原文，按来源登记流程复查。"
-      },
-      {
-        "lead_id": "lead:6c44bd2b061c1f5075fd80fe",
-        "reason": "实际打开France24具体链接返回不可访问，未取得人口数据口径、基准年份或排名依据，待替代统计原文。"
-      },
-      {
-        "lead_id": "lead:bed7a97c2082dc28a8c59dff",
-        "reason": "核读AllAfrica转载及Afrobarometer AD1259原文，报告23日发布，调查属于既往数据。当前两域均不在相应证据登记列表；未取得已登记报道，不降低门禁。"
-      },
-      {
-        "lead_id": "lead:3702e3b333cf3e79e0f0313b",
-        "reason": "实际核读LB于25日转述乌军旅级声明，系具体撤离车辆遇袭主张，区别于停火整体数据。LB未登记，未获已登记来源或官方原文充分支持，不作为确认事实。"
-      },
-      {
-        "lead_id": "lead:fa7d4bab13b1e7631e30767d",
-        "reason": "到期复查：RNZ具体原文实际打开仍不可访问；以研究标题、心梗卒中预测30年等关键词另检索，未辨明原始研究与模型预测的具体口径，不能凭标题发布。"
-      }
-    ],
-    "rejected_count": 11
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-26",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 11,
-        "recent_new_events": 11,
+        "new_publications": 14,
+        "recent_new_events": 14,
         "older_backfills": 0,
-        "earlier_event_dates": 10,
+        "earlier_event_dates": 11,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -383,16 +365,16 @@
         "target_gap": 4
       },
       "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "大洋洲": {
         "new_publications": 6,
@@ -429,21 +411,23 @@
         "20261224-kuwait-iraqi-militia-attack-claim",
         "20261225-iran-hormuz-tanker-mine-claim",
         "20261225-israel-nimrodi-investigation-release",
-        "20261225-saudi-jubail-tanker-incident"
+        "20261225-saudi-jubail-tanker-incident",
+        "20261226-iran-us-ceasefire-talks-stalled"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [
         "20261210-yemen-government-fighting-statement",
+        "20261224-gaza-rantisi-hospital-fuel-crisis",
         "20261225-saudi-riyadh-drone-interception-claim",
         "20261225-yemen-ras-isa-fuel-port-strike"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     }
   },
   "audio": {

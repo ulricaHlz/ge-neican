@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T20:15:18+00:00",
+  "generated_at": "2026-12-26T20:48:11+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 63,
-      "pending": 25173,
-      "processed": 722,
-      "recheck_due": 204,
+      "pending": 25171,
+      "processed": 723,
+      "recheck_due": 205,
       "retry_due": 277,
       "update_candidate": 45
     },
-    "generated_at": "2026-12-26T20:15:18+00:00",
+    "generated_at": "2026-12-26T20:48:11+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -315,65 +315,31 @@
     "remaining_due": 306
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-0050-b-165652873.json",
-    "reviewed_at": "2026-12-26T16:56:52.873Z",
+    "audit_file": "data/editorial-runs/20261227-0450-a-204722840.json",
+    "reviewed_at": "2026-12-26T20:47:22.840Z",
     "stored_event_ids": [
-      "20261225-australia-electrolux-payment-security-incident",
-      "20261226-saudi-riyadh-missile-interception-claim",
-      "20261226-yemen-taiz-school-strike-claim"
+      "20261226-iraq-security-alert-militia-threat",
+      "20261226-paraguay-alberdi-preventive-evacuation"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:62ab55c6045e6e9eba62e6ea",
-        "reason": "实际打开Punch具体报道失败；另检索Kebbi/Lakurawa行动，未取得支持该次行动的具体替代正文。"
-      },
-      {
-        "lead_id": "lead:1aa1bb981ef0e8b384adf89d",
-        "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对赫尔松救援的具体原文，不依据标题入库。"
-      },
-      {
-        "lead_id": "lead:371a2deb9288277972b5133b",
-        "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对切尔卡瑟伤者的具体原文，不依据标题入库。"
-      },
-      {
-        "lead_id": "lead:a720b377ffea1bc287fad539",
-        "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对法国市政网站的具体原文，不依据标题入库。"
-      },
-      {
-        "lead_id": "lead:76b5efec788d5f5dbfee92f7",
-        "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对哈尔科夫伤亡的具体原文，不依据标题入库。"
-      },
-      {
-        "lead_id": "lead:0fdd41b9228431731fb39daa",
-        "reason": "实际打开AA新版标题链接失败；文章编号与既有停火报道相同，但标题死亡人数从1变2，尚无法核对新增死亡地点与统计范围，不能据此覆盖既有数字。"
-      },
-      {
-        "lead_id": "lead:b34601217f70ee9260dd39c4",
-        "reason": "本轮再次尝试CBC原文失败；核读替代路透关于12月9日加强地铁安保报道，并核对已有纽约案件及12月13日抗议更新。不能确认CBC是否包含独立新事实，保留暂缓。"
-      },
-      {
-        "lead_id": "lead:c9c5f08e6bf97d5be0034ce1",
-        "reason": "本轮再次尝试France24具体视频失败；替代检索未取得可核对该次军事声明的登记媒体完整正文，无法确认主体、日期及归属。"
-      }
-    ],
-    "rejected_count": 6
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-27",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 3,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 3,
         "older_backfills": 1,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "欧洲": {
         "new_publications": 0,
@@ -388,16 +354,16 @@
         "target_gap": 10
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
         "new_publications": 1,
@@ -438,10 +404,12 @@
       "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261226-iraq-security-alert-militia-threat"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     },
     "胡塞沙特战区": {
       "event_ids": [

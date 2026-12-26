@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T20:51:27+00:00",
+  "generated_at": "2026-12-26T22:52:06+00:00",
   "counts": {
-    "held": 73,
-    "pending": 25154,
-    "processed": 733,
+    "held": 77,
+    "pending": 25148,
+    "processed": 735,
     "recheck_due": 205,
-    "retry_due": 275,
-    "update_candidate": 44
+    "retry_due": 279,
+    "update_candidate": 40
   },
   "entries": [
     {
@@ -50,10 +50,10 @@
       "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:87a8b2049c33a62b18417665",
-      "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+      "lead_id": "lead:04ae5148451c70b32cf5c8d4",
+      "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
+        "https://aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,120 +61,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448"
+        "733084a603b195d079b44b3908f52a0eea5478c5e01d13e3a6ccaab9e9d4cd24"
       ],
       "observations": [
         {
-          "input_id": "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e",
-          "version": "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448",
-          "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+          "input_id": "0f51d711165bc6b586fdd87af7c3ddaa8f07646a49df9cf29b7817fc7e1edf72",
+          "version": "733084a603b195d079b44b3908f52a0eea5478c5e01d13e3a6ccaab9e9d4cd24",
+          "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e"
+        "0f51d711165bc6b586fdd87af7c3ddaa8f07646a49df9cf29b7817fc7e1edf72"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261225-yemen-ras-isa-fuel-port-strike"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:bbe016af4513d5f526131f46",
-      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9"
-      ],
-      "observations": [
-        {
-          "input_id": "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239",
-          "version": "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9",
-          "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261225-sudan-ethiopia-unsc-emergency-briefing"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:c1fa666115c642b6263a4868",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985"
-      ],
-      "observations": [
-        {
-          "input_id": "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b",
-          "version": "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。",
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
-      "lead_id": "lead:ec7d2a9c7bcbd50fcb3549df",
-      "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+      "lead_id": "lead:4640d5429aa34953c51f13f9",
+      "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
       "urls": [
-        "https://aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642"
+        "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -182,40 +100,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fae0f9fd4d04536d8ec040f5ac6df7a5dd7f3c37a5055e3fe82045e0c0c726e6"
+        "002477d08ae107ce6d1c9dd607652a7329a5485b945bcb7e89913148f87c40f9"
       ],
       "observations": [
         {
-          "input_id": "689cd32e30d88203f10308563d402943ce7da05b4b55147e39a23ae90af6e54a",
-          "version": "fae0f9fd4d04536d8ec040f5ac6df7a5dd7f3c37a5055e3fe82045e0c0c726e6",
-          "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+          "input_id": "678a34112817570196cfdc62ec3b2eb6a3acf91ba7f5754cbb3c80fbba97cf73",
+          "version": "002477d08ae107ce6d1c9dd607652a7329a5485b945bcb7e89913148f87c40f9",
+          "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "689cd32e30d88203f10308563d402943ce7da05b4b55147e39a23ae90af6e54a"
+        "678a34112817570196cfdc62ec3b2eb6a3acf91ba7f5754cbb3c80fbba97cf73"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。",
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [
-        "20261226-gaza-maternal-health-ministry-report"
+        "20261224-kuwait-iraqi-militia-attack-claim"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
-      "lead_id": "lead:f06920c498f2915c4bcec656",
-      "title": "Boko Haram attack kills 56 Chadian soldiers",
+      "lead_id": "lead:53fa0c55de05f207c1858c99",
+      "title": "Saudi-led coalition releases footage of alleged airstrikes on Houthi supplies in Taiz",
       "urls": [
-        "https://www.ynetnews.com/article/hjlge7tbxg"
+        "https://aa.com.tr/en/middle-east/saudi-led-coalition-releases-footage-of-alleged-airstrikes-on-houthi-supplies-in-taiz/4170578"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -223,38 +141,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03"
+        "cf92b59a6a1d75dd53eacc02c55f432127db5e0beda3859f2102c1d64d89f99f"
       ],
       "observations": [
         {
-          "input_id": "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd",
-          "version": "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03",
-          "title": "Boko Haram attack kills 56 Chadian soldiers",
+          "input_id": "2599fd8001caae845c1bfae69e50a1ea078e4091fa448bd992534117d13ad4ff",
+          "version": "cf92b59a6a1d75dd53eacc02c55f432127db5e0beda3859f2102c1d64d89f99f",
+          "title": "Saudi-led coalition releases footage of alleged airstrikes on Houthi supplies in Taiz",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd"
+        "2599fd8001caae845c1bfae69e50a1ea078e4091fa448bd992534117d13ad4ff"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。",
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
-      "lead_id": "lead:82f6da2cba560031a64ce5d9",
-      "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
+      "lead_id": "lead:5ca998f7b8944970965b1366",
+      "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html"
+        "https://www.aa.com.tr/en/middle-east/11-palestinians-injured-in-israeli-occupiers-attack-west-bank-raid/4171304"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -262,151 +180,71 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e"
+        "eabdc361c2bf7a58f7bf51e2147c8c1826a5e8a3393c62ed6c44cffafbe15ad0"
       ],
       "observations": [
         {
-          "input_id": "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0",
-          "version": "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e",
-          "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
+          "input_id": "c6615703f34b3613e3f5ae021fe256383e67f60af52d4bb3388b3ae60a5519d1",
+          "version": "eabdc361c2bf7a58f7bf51e2147c8c1826a5e8a3393c62ed6c44cffafbe15ad0",
+          "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c6615703f34b3613e3f5ae021fe256383e67f60af52d4bb3388b3ae60a5519d1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。",
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
+    },
+    {
+      "lead_id": "lead:53342f67556d9fd13b63584f",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+      "urls": [
+        "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123"
+      ],
+      "observations": [
+        {
+          "input_id": "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936",
+          "version": "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0"
+        "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-26T16:36:08.638169+00:00",
-      "related_event_ids": [
-        "20261225-ghana-nca-call-drop-threshold-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T15:39:03+00:00",
-      "first_seen_at": "2026-12-25T15:39:03+00:00"
-    },
-    {
-      "lead_id": "lead:45c580e31dfa12ef49c9e059",
-      "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/25/56118_russian_drone_attacks_man_moped.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708"
-      ],
-      "observations": [
-        {
-          "input_id": "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02",
-          "version": "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708",
-          "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:546605797797838b4d907eee",
-      "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/25/56122_cluster_munitions_found_kyiv.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118"
-      ],
-      "observations": [
-        {
-          "input_id": "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b",
-          "version": "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118",
-          "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:a58daf7bab36943eb4a46c78",
-      "title": "Kyiv, Moscow trade blame over ceasefire violations",
-      "urls": [
-        "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285"
-      ],
-      "observations": [
-        {
-          "input_id": "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a",
-          "version": "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285",
-          "title": "Kyiv, Moscow trade blame over ceasefire violations",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
       "lead_id": "lead:be05503d202e2d6d0ae8437d",
@@ -487,86 +325,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-25T05:52:17+00:00",
       "first_seen_at": "2026-12-25T05:52:17+00:00"
-    },
-    {
-      "lead_id": "lead:a36320229554982f150b04c6",
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "11f01bd6de66674aa57fe9a57ead269912a207d69da527febe8c5dbe36d16530"
-      ],
-      "observations": [
-        {
-          "input_id": "8a0567c4517759c360514dac178653b3e8e52e7766ab0dff43d568eb6ec73c25",
-          "version": "11f01bd6de66674aa57fe9a57ead269912a207d69da527febe8c5dbe36d16530",
-          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8a0567c4517759c360514dac178653b3e8e52e7766ab0dff43d568eb6ec73c25"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T05:52:17+00:00",
-      "first_seen_at": "2026-12-25T05:52:17+00:00"
-    },
-    {
-      "lead_id": "lead:2c29c88f2731c991c69d7f05",
-      "title": "Israel launches airstrikes, shells southern Lebanon despite withdrawal deal",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israel-launches-airstrikes-shells-southern-lebanon-despite-withdrawal-deal/4169952"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b7887a73eece81475f96a2a6e0de8af8a5de4e539943d503d6cb6b6a8c605c27"
-      ],
-      "observations": [
-        {
-          "input_id": "e8c3098895ccd71fdb8749999515b4005587d67c77ac7db016ccfdb1fed9f8aa",
-          "version": "b7887a73eece81475f96a2a6e0de8af8a5de4e539943d503d6cb6b6a8c605c27",
-          "title": "Israel launches airstrikes, shells southern Lebanon despite withdrawal deal",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e8c3098895ccd71fdb8749999515b4005587d67c77ac7db016ccfdb1fed9f8aa"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261224-israel-lebanon-airstrikes-withdrawal-deal"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:28+00:00",
-      "first_seen_at": "2026-12-25T00:06:28+00:00"
     },
     {
       "lead_id": "lead:5aa9edc2229807a464c7b2ca",
@@ -1004045,6 +1003803,207 @@
       "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
+      "lead_id": "lead:87a8b2049c33a62b18417665",
+      "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448"
+      ],
+      "observations": [
+        {
+          "input_id": "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e",
+          "version": "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448",
+          "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮打开AA具体原文返回不可访问，无法比较既有港口袭击记录的新进展。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [
+        "20261225-yemen-ras-isa-fuel-port-strike"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:bbe016af4513d5f526131f46",
+      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9"
+      ],
+      "observations": [
+        {
+          "input_id": "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239",
+          "version": "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9",
+          "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮打开AA具体原文失败，尚无法核对新的苏丹表态与已收录安理会事件的差异。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [
+        "20261225-sudan-ethiopia-unsc-emergency-briefing"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:c1fa666115c642b6263a4868",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985"
+      ],
+      "observations": [
+        {
+          "input_id": "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b",
+          "version": "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985",
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮打开半岛电视台原文失败，尚无法核对与已有乍得军方通报是否有新进展。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:ec7d2a9c7bcbd50fcb3549df",
+      "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fae0f9fd4d04536d8ec040f5ac6df7a5dd7f3c37a5055e3fe82045e0c0c726e6"
+      ],
+      "observations": [
+        {
+          "input_id": "689cd32e30d88203f10308563d402943ce7da05b4b55147e39a23ae90af6e54a",
+          "version": "fae0f9fd4d04536d8ec040f5ac6df7a5dd7f3c37a5055e3fe82045e0c0c726e6",
+          "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "689cd32e30d88203f10308563d402943ce7da05b4b55147e39a23ae90af6e54a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "AA具体原文无法访问，不能仅凭标题关闭或更新孕产妇统计。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [
+        "20261226-gaza-maternal-health-ministry-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:f06920c498f2915c4bcec656",
+      "title": "Boko Haram attack kills 56 Chadian soldiers",
+      "urls": [
+        "https://www.ynetnews.com/article/hjlge7tbxg"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03"
+      ],
+      "observations": [
+        {
+          "input_id": "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd",
+          "version": "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03",
+          "title": "Boko Haram attack kills 56 Chadian soldiers",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Ynet具体报道无法访问，不能判断与已有事件是否存在增量。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
       "lead_id": "lead:310077c08f69712b3c2a5255",
       "title": "General Staff: Russia Violated 48-Hour ‘Ceasefire’ 7,383 Times",
       "urls": [
@@ -1004552,164 +1004511,6 @@
       "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
-      "lead_id": "lead:04ae5148451c70b32cf5c8d4",
-      "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "733084a603b195d079b44b3908f52a0eea5478c5e01d13e3a6ccaab9e9d4cd24"
-      ],
-      "observations": [
-        {
-          "input_id": "0f51d711165bc6b586fdd87af7c3ddaa8f07646a49df9cf29b7817fc7e1edf72",
-          "version": "733084a603b195d079b44b3908f52a0eea5478c5e01d13e3a6ccaab9e9d4cd24",
-          "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0f51d711165bc6b586fdd87af7c3ddaa8f07646a49df9cf29b7817fc7e1edf72"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。",
-      "retry_at": "2026-12-26T22:51:33.201000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:23+00:00",
-      "first_seen_at": "2026-12-25T21:16:23+00:00"
-    },
-    {
-      "lead_id": "lead:4640d5429aa34953c51f13f9",
-      "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "002477d08ae107ce6d1c9dd607652a7329a5485b945bcb7e89913148f87c40f9"
-      ],
-      "observations": [
-        {
-          "input_id": "678a34112817570196cfdc62ec3b2eb6a3acf91ba7f5754cbb3c80fbba97cf73",
-          "version": "002477d08ae107ce6d1c9dd607652a7329a5485b945bcb7e89913148f87c40f9",
-          "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "678a34112817570196cfdc62ec3b2eb6a3acf91ba7f5754cbb3c80fbba97cf73"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。",
-      "retry_at": "2026-12-26T22:51:33.201000+00:00",
-      "related_event_ids": [
-        "20261224-kuwait-iraqi-militia-attack-claim"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:23+00:00",
-      "first_seen_at": "2026-12-25T21:16:23+00:00"
-    },
-    {
-      "lead_id": "lead:53fa0c55de05f207c1858c99",
-      "title": "Saudi-led coalition releases footage of alleged airstrikes on Houthi supplies in Taiz",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/saudi-led-coalition-releases-footage-of-alleged-airstrikes-on-houthi-supplies-in-taiz/4170578"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cf92b59a6a1d75dd53eacc02c55f432127db5e0beda3859f2102c1d64d89f99f"
-      ],
-      "observations": [
-        {
-          "input_id": "2599fd8001caae845c1bfae69e50a1ea078e4091fa448bd992534117d13ad4ff",
-          "version": "cf92b59a6a1d75dd53eacc02c55f432127db5e0beda3859f2102c1d64d89f99f",
-          "title": "Saudi-led coalition releases footage of alleged airstrikes on Houthi supplies in Taiz",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2599fd8001caae845c1bfae69e50a1ea078e4091fa448bd992534117d13ad4ff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。",
-      "retry_at": "2026-12-26T22:51:33.201000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:23+00:00",
-      "first_seen_at": "2026-12-25T21:16:23+00:00"
-    },
-    {
-      "lead_id": "lead:5ca998f7b8944970965b1366",
-      "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/11-palestinians-injured-in-israeli-occupiers-attack-west-bank-raid/4171304"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "eabdc361c2bf7a58f7bf51e2147c8c1826a5e8a3393c62ed6c44cffafbe15ad0"
-      ],
-      "observations": [
-        {
-          "input_id": "c6615703f34b3613e3f5ae021fe256383e67f60af52d4bb3388b3ae60a5519d1",
-          "version": "eabdc361c2bf7a58f7bf51e2147c8c1826a5e8a3393c62ed6c44cffafbe15ad0",
-          "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c6615703f34b3613e3f5ae021fe256383e67f60af52d4bb3388b3ae60a5519d1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。",
-      "retry_at": "2026-12-26T22:51:33.201000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:23+00:00",
-      "first_seen_at": "2026-12-25T21:16:23+00:00"
-    },
-    {
       "lead_id": "lead:5eb2f0492968e68a51c19f46",
       "title": "Russian military aircraft suspected of violating Finnish airspace: Defense Ministry",
       "urls": [
@@ -1004901,45 +1004702,6 @@
       "status": "held",
       "reason": "实际核读LB于25日转述乌军旅级声明，系具体撤离车辆遇袭主张，区别于停火整体数据。LB未登记，未获已登记来源或官方原文充分支持，不作为确认事实。",
       "retry_at": "2026-12-27T09:04:47.137000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:53342f67556d9fd13b63584f",
-      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
-      "urls": [
-        "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123"
-      ],
-      "observations": [
-        {
-          "input_id": "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936",
-          "version": "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123",
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1005225,6 +1004987,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-25T15:39:17+00:00",
       "first_seen_at": "2026-12-25T15:39:17+00:00"
+    },
+    {
+      "lead_id": "lead:82f6da2cba560031a64ce5d9",
+      "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e"
+      ],
+      "observations": [
+        {
+          "input_id": "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0",
+          "version": "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e",
+          "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [
+        "20261225-ghana-nca-call-drop-threshold-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T15:39:03+00:00",
+      "first_seen_at": "2026-12-25T15:39:03+00:00"
     },
     {
       "lead_id": "lead:e37cf65dc998348697cee41e",
@@ -1005539,6 +1005342,45 @@
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
+      "lead_id": "lead:45c580e31dfa12ef49c9e059",
+      "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/25/56118_russian_drone_attacks_man_moped.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708"
+      ],
+      "observations": [
+        {
+          "input_id": "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02",
+          "version": "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708",
+          "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "已核读LB.ua正文，报道引述赫尔松地方军事管理部门通报；该域名不在当前证据登记名单，且待核对是否应并入停火事件。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
       "lead_id": "lead:50c0e59277795ea96b71b05f",
       "title": "India news: Indian sailors missing after attack off Oman",
       "urls": [
@@ -1005570,6 +1005412,84 @@
       "status": "held",
       "reason": "DW具体原文无法访问；实际核读印度国家广播报道，印度外交部称MT AL TARF上两名印度船员失踪。该广播域名不在现有登记清单，且既有阿曼另一油轮事件未公开船名，不能确认是否同一船舶或更新原记录；待登记来源或具名原始海事公告核对。",
       "retry_at": "2026-12-27T00:54:59.663000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
+      "lead_id": "lead:546605797797838b4d907eee",
+      "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/25/56122_cluster_munitions_found_kyiv.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118"
+      ],
+      "observations": [
+        {
+          "input_id": "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b",
+          "version": "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118",
+          "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "已核读LB.ua正文，明确为12月23日袭击后发现遗留物，不能误写为25日新袭击；该媒体域名未登记，需查对应既有事件及登记来源。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
+      "lead_id": "lead:a58daf7bab36943eb4a46c78",
+      "title": "Kyiv, Moscow trade blame over ceasefire violations",
+      "urls": [
+        "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285"
+      ],
+      "observations": [
+        {
+          "input_id": "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a",
+          "version": "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285",
+          "title": "Kyiv, Moscow trade blame over ceasefire violations",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "France24具体原文打开失败，不能核对是否较现有停火事件有实质新内容。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1005695,6 +1005615,86 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-25T05:52:17+00:00",
       "first_seen_at": "2026-12-25T05:52:17+00:00"
+    },
+    {
+      "lead_id": "lead:a36320229554982f150b04c6",
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "11f01bd6de66674aa57fe9a57ead269912a207d69da527febe8c5dbe36d16530"
+      ],
+      "observations": [
+        {
+          "input_id": "8a0567c4517759c360514dac178653b3e8e52e7766ab0dff43d568eb6ec73c25",
+          "version": "11f01bd6de66674aa57fe9a57ead269912a207d69da527febe8c5dbe36d16530",
+          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "8a0567c4517759c360514dac178653b3e8e52e7766ab0dff43d568eb6ec73c25"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T05:52:17+00:00",
+      "first_seen_at": "2026-12-25T05:52:17+00:00"
+    },
+    {
+      "lead_id": "lead:2c29c88f2731c991c69d7f05",
+      "title": "Israel launches airstrikes, shells southern Lebanon despite withdrawal deal",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/israel-launches-airstrikes-shells-southern-lebanon-despite-withdrawal-deal/4169952"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b7887a73eece81475f96a2a6e0de8af8a5de4e539943d503d6cb6b6a8c605c27"
+      ],
+      "observations": [
+        {
+          "input_id": "e8c3098895ccd71fdb8749999515b4005587d67c77ac7db016ccfdb1fed9f8aa",
+          "version": "b7887a73eece81475f96a2a6e0de8af8a5de4e539943d503d6cb6b6a8c605c27",
+          "title": "Israel launches airstrikes, shells southern Lebanon despite withdrawal deal",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "e8c3098895ccd71fdb8749999515b4005587d67c77ac7db016ccfdb1fed9f8aa"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [
+        "20261224-israel-lebanon-airstrikes-withdrawal-deal"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:28+00:00",
+      "first_seen_at": "2026-12-25T00:06:28+00:00"
     },
     {
       "lead_id": "lead:4f2d8d63f2672c1a8f5b9aa3",

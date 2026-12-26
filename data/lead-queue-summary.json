@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T20:51:27+00:00",
+  "generated_at": "2026-12-26T22:52:06+00:00",
   "counts": {
-    "held": 73,
-    "pending": 25154,
-    "processed": 733,
+    "held": 77,
+    "pending": 25148,
+    "processed": 735,
     "recheck_due": 205,
-    "retry_due": 275,
-    "update_candidate": 44
+    "retry_due": 279,
+    "update_candidate": 40
   },
   "items": [
     {
@@ -50,10 +50,10 @@
       "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:87a8b2049c33a62b18417665",
-      "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+      "lead_id": "lead:04ae5148451c70b32cf5c8d4",
+      "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
+        "https://aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,120 +61,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448"
+        "733084a603b195d079b44b3908f52a0eea5478c5e01d13e3a6ccaab9e9d4cd24"
       ],
       "observations": [
         {
-          "input_id": "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e",
-          "version": "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448",
-          "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+          "input_id": "0f51d711165bc6b586fdd87af7c3ddaa8f07646a49df9cf29b7817fc7e1edf72",
+          "version": "733084a603b195d079b44b3908f52a0eea5478c5e01d13e3a6ccaab9e9d4cd24",
+          "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e"
+        "0f51d711165bc6b586fdd87af7c3ddaa8f07646a49df9cf29b7817fc7e1edf72"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261225-yemen-ras-isa-fuel-port-strike"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:bbe016af4513d5f526131f46",
-      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9"
-      ],
-      "observations": [
-        {
-          "input_id": "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239",
-          "version": "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9",
-          "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261225-sudan-ethiopia-unsc-emergency-briefing"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:c1fa666115c642b6263a4868",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985"
-      ],
-      "observations": [
-        {
-          "input_id": "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b",
-          "version": "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。",
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
-      "lead_id": "lead:ec7d2a9c7bcbd50fcb3549df",
-      "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+      "lead_id": "lead:4640d5429aa34953c51f13f9",
+      "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
       "urls": [
-        "https://aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642"
+        "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -182,40 +100,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fae0f9fd4d04536d8ec040f5ac6df7a5dd7f3c37a5055e3fe82045e0c0c726e6"
+        "002477d08ae107ce6d1c9dd607652a7329a5485b945bcb7e89913148f87c40f9"
       ],
       "observations": [
         {
-          "input_id": "689cd32e30d88203f10308563d402943ce7da05b4b55147e39a23ae90af6e54a",
-          "version": "fae0f9fd4d04536d8ec040f5ac6df7a5dd7f3c37a5055e3fe82045e0c0c726e6",
-          "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+          "input_id": "678a34112817570196cfdc62ec3b2eb6a3acf91ba7f5754cbb3c80fbba97cf73",
+          "version": "002477d08ae107ce6d1c9dd607652a7329a5485b945bcb7e89913148f87c40f9",
+          "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "689cd32e30d88203f10308563d402943ce7da05b4b55147e39a23ae90af6e54a"
+        "678a34112817570196cfdc62ec3b2eb6a3acf91ba7f5754cbb3c80fbba97cf73"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "实际打开安纳多卢原文两个域名均返回URL不可访问；其他报道的地点存在巴林/科威特不一致，不能据标题判断。",
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [
-        "20261226-gaza-maternal-health-ministry-report"
+        "20261224-kuwait-iraqi-militia-attack-claim"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
-      "lead_id": "lead:f06920c498f2915c4bcec656",
-      "title": "Boko Haram attack kills 56 Chadian soldiers",
+      "lead_id": "lead:53fa0c55de05f207c1858c99",
+      "title": "Saudi-led coalition releases footage of alleged airstrikes on Houthi supplies in Taiz",
       "urls": [
-        "https://www.ynetnews.com/article/hjlge7tbxg"
+        "https://aa.com.tr/en/middle-east/saudi-led-coalition-releases-footage-of-alleged-airstrikes-on-houthi-supplies-in-taiz/4170578"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -223,38 +141,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03"
+        "cf92b59a6a1d75dd53eacc02c55f432127db5e0beda3859f2102c1d64d89f99f"
       ],
       "observations": [
         {
-          "input_id": "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd",
-          "version": "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03",
-          "title": "Boko Haram attack kills 56 Chadian soldiers",
+          "input_id": "2599fd8001caae845c1bfae69e50a1ea078e4091fa448bd992534117d13ad4ff",
+          "version": "cf92b59a6a1d75dd53eacc02c55f432127db5e0beda3859f2102c1d64d89f99f",
+          "title": "Saudi-led coalition releases footage of alleged airstrikes on Houthi supplies in Taiz",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd"
+        "2599fd8001caae845c1bfae69e50a1ea078e4091fa448bd992534117d13ad4ff"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。",
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
-      "lead_id": "lead:82f6da2cba560031a64ce5d9",
-      "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
+      "lead_id": "lead:5ca998f7b8944970965b1366",
+      "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
       "urls": [
-        "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html"
+        "https://www.aa.com.tr/en/middle-east/11-palestinians-injured-in-israeli-occupiers-attack-west-bank-raid/4171304"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -262,151 +180,71 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e"
+        "eabdc361c2bf7a58f7bf51e2147c8c1826a5e8a3393c62ed6c44cffafbe15ad0"
       ],
       "observations": [
         {
-          "input_id": "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0",
-          "version": "80c16d80290a0ef0584a7d17b83a6a70c31448a7c16806084f856232d65e992e",
-          "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
+          "input_id": "c6615703f34b3613e3f5ae021fe256383e67f60af52d4bb3388b3ae60a5519d1",
+          "version": "eabdc361c2bf7a58f7bf51e2147c8c1826a5e8a3393c62ed6c44cffafbe15ad0",
+          "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c6615703f34b3613e3f5ae021fe256383e67f60af52d4bb3388b3ae60a5519d1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开安纳多卢具体链接返回URL不可访问，未取得声明正文及日期；不据标题发布。",
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
+    },
+    {
+      "lead_id": "lead:53342f67556d9fd13b63584f",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+      "urls": [
+        "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123"
+      ],
+      "observations": [
+        {
+          "input_id": "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936",
+          "version": "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "a539243abd1bfe4a0dbd5c6b47c22e1f6a29f67517962126a27f259a8b4fc8c0"
+        "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-26T16:36:08.638169+00:00",
-      "related_event_ids": [
-        "20261225-ghana-nca-call-drop-threshold-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T15:39:03+00:00",
-      "first_seen_at": "2026-12-25T15:39:03+00:00"
-    },
-    {
-      "lead_id": "lead:45c580e31dfa12ef49c9e059",
-      "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/25/56118_russian_drone_attacks_man_moped.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708"
-      ],
-      "observations": [
-        {
-          "input_id": "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02",
-          "version": "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708",
-          "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "retry_at": "2026-12-26T22:51:33.201000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:546605797797838b4d907eee",
-      "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/25/56122_cluster_munitions_found_kyiv.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118"
-      ],
-      "observations": [
-        {
-          "input_id": "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b",
-          "version": "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118",
-          "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:a58daf7bab36943eb4a46c78",
-      "title": "Kyiv, Moscow trade blame over ceasefire violations",
-      "urls": [
-        "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285"
-      ],
-      "observations": [
-        {
-          "input_id": "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a",
-          "version": "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285",
-          "title": "Kyiv, Moscow trade blame over ceasefire violations",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
       "lead_id": "lead:be05503d202e2d6d0ae8437d",
@@ -489,10 +327,10 @@
       "first_seen_at": "2026-12-25T05:52:17+00:00"
     },
     {
-      "lead_id": "lead:a36320229554982f150b04c6",
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "lead_id": "lead:5aa9edc2229807a464c7b2ca",
+      "title": "Israeli occupiers return to or rebuild 13 of 18 West Bank outposts evacuated this year",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss"
+        "https://aa.com.tr/en/middle-east/israeli-occupiers-return-to-or-rebuild-13-of-18-west-bank-outposts-evacuated-this-year/4169990"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -500,58 +338,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "11f01bd6de66674aa57fe9a57ead269912a207d69da527febe8c5dbe36d16530"
+        "aeb1724325439bd0fdee3aa01dbb0c76a2cff23ad2e838db3ff078ba579a9d4a"
       ],
       "observations": [
         {
-          "input_id": "8a0567c4517759c360514dac178653b3e8e52e7766ab0dff43d568eb6ec73c25",
-          "version": "11f01bd6de66674aa57fe9a57ead269912a207d69da527febe8c5dbe36d16530",
-          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+          "input_id": "cb02852d45ea1f984e5fafe900a4f2d89b6dbbb4d93ffac98ce517bd5b3454ac",
+          "version": "aeb1724325439bd0fdee3aa01dbb0c76a2cff23ad2e838db3ff078ba579a9d4a",
+          "title": "Israeli occupiers return to or rebuild 13 of 18 West Bank outposts evacuated this year",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "8a0567c4517759c360514dac178653b3e8e52e7766ab0dff43d568eb6ec73c25"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T05:52:17+00:00",
-      "first_seen_at": "2026-12-25T05:52:17+00:00"
-    },
-    {
-      "lead_id": "lead:2c29c88f2731c991c69d7f05",
-      "title": "Israel launches airstrikes, shells southern Lebanon despite withdrawal deal",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israel-launches-airstrikes-shells-southern-lebanon-despite-withdrawal-deal/4169952"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b7887a73eece81475f96a2a6e0de8af8a5de4e539943d503d6cb6b6a8c605c27"
-      ],
-      "observations": [
-        {
-          "input_id": "e8c3098895ccd71fdb8749999515b4005587d67c77ac7db016ccfdb1fed9f8aa",
-          "version": "b7887a73eece81475f96a2a6e0de8af8a5de4e539943d503d6cb6b6a8c605c27",
-          "title": "Israel launches airstrikes, shells southern Lebanon despite withdrawal deal",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e8c3098895ccd71fdb8749999515b4005587d67c77ac7db016ccfdb1fed9f8aa"
+        "cb02852d45ea1f984e5fafe900a4f2d89b6dbbb4d93ffac98ce517bd5b3454ac"
       ],
       "channels": [
         "discovery"
@@ -560,7 +359,7 @@
       "reason": "",
       "retry_at": null,
       "related_event_ids": [
-        "20261224-israel-lebanon-airstrikes-withdrawal-deal"
+        "20261224-west-bank-outposts-return-rebuild"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -569,10 +368,10 @@
       "first_seen_at": "2026-12-25T00:06:28+00:00"
     },
     {
-      "lead_id": "lead:9141f4e9ed98acc286914e54",
-      "title": "17yo boy charged with murder after man shot outside Sydney pub",
+      "lead_id": "lead:1db7dc81b90a68ccd9ea1f5a",
+      "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-10/nsw-teenager-charged-with-murder-over-forest-lodge-shooting/107483172"
+        "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -580,19 +379,218 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7a22b76ef0cd4809f1608f9ca70f85c57724f5d27f971d25a25acc9f158ca7e7"
+        "bedf3d0631eb9cb28b633950eb0405739a298c876a81ac56440b666d0564b813"
       ],
       "observations": [
         {
-          "input_id": "c3fc14efdc4a60efffe2348e3c5d8d5e84f5dbb02cd6be62aa60b3516facbb10",
-          "version": "7a22b76ef0cd4809f1608f9ca70f85c57724f5d27f971d25a25acc9f158ca7e7",
-          "title": "17yo boy charged with murder after man shot outside Sydney pub",
+          "input_id": "379129b656d110a7f346852b995d0253cdeccabd2e16169cda651634ac346c03",
+          "version": "bedf3d0631eb9cb28b633950eb0405739a298c876a81ac56440b666d0564b813",
+          "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "c3fc14efdc4a60efffe2348e3c5d8d5e84f5dbb02cd6be62aa60b3516facbb10"
+        "379129b656d110a7f346852b995d0253cdeccabd2e16169cda651634ac346c03"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:36f578d9ef81998c2f841d17",
+      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "urls": [
+        "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1149efa2f513a51a3fc24919ffec980454e98c339204b7b07b846a3d7d790f6b"
+      ],
+      "observations": [
+        {
+          "input_id": "7eb3b62c98d39a003efb0a867628280f13163bfd1010e05a7e19d17b21cb5ada",
+          "version": "1149efa2f513a51a3fc24919ffec980454e98c339204b7b07b846a3d7d790f6b",
+          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "7eb3b62c98d39a003efb0a867628280f13163bfd1010e05a7e19d17b21cb5ada"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:6aac2cb54b7c051d87250145",
+      "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2930937f98cd9b02552dccd2f97b01ba48cb00f4a314f92edc2af1e3cda81bbe"
+      ],
+      "observations": [
+        {
+          "input_id": "aced2d6abea18cb24432c1de4dc444eda101a019d02f5f78690a589e800afb0d",
+          "version": "2930937f98cd9b02552dccd2f97b01ba48cb00f4a314f92edc2af1e3cda81bbe",
+          "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "aced2d6abea18cb24432c1de4dc444eda101a019d02f5f78690a589e800afb0d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261208-us-russia-prisoner-exchange-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:79c68e0ea1f009577cc9d8e9",
+      "title": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "30cee6bc0c83763c898c6b94434d85af827fcc0cdf440febfae297b8ee292f57"
+      ],
+      "observations": [
+        {
+          "input_id": "093eb9b1098aa2434fc98c0c7e7eedb6953988f469b89ec9572242eb247373f3",
+          "version": "30cee6bc0c83763c898c6b94434d85af827fcc0cdf440febfae297b8ee292f57",
+          "title": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "093eb9b1098aa2434fc98c0c7e7eedb6953988f469b89ec9572242eb247373f3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:817eb38a3b6284d441a92e10",
+      "title": "RDC: 115 morts et 12 personnes disparues, bilan des pluies torrentielles à Kinshasa(Gouvernement)",
+      "urls": [
+        "https://acp.cd/nation/rdc-115-morts-et-12-personnes-disparues-bilan-des-pluies-torrentielles-a-kinshasagouvernement/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "785455de83af56e2dbb4faa6fbeefe6464343b647765a3595ce139769c14ee77"
+      ],
+      "observations": [
+        {
+          "input_id": "d3af00dde912afe1a3bb8955e4f62502922be48d64b5a98e125af556d04616ca",
+          "version": "785455de83af56e2dbb4faa6fbeefe6464343b647765a3595ce139769c14ee77",
+          "title": "RDC: 115 morts et 12 personnes disparues, bilan des pluies torrentielles à Kinshasa(Gouvernement)",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d3af00dde912afe1a3bb8955e4f62502922be48d64b5a98e125af556d04616ca"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261224-drc-kinshasa-flood-government-response"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:d481391f509d825eb9326b7e",
+      "title": "New Zealand workers think success unachievable",
+      "urls": [
+        "https://www.rnz.co.nz/news/personal-finance/3129982/new-zealand-workers-think-success-unachievable"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bd978191385af5dce4422d82c60c7053faf08eee922355f3e3970da48b3b88a7"
+      ],
+      "observations": [
+        {
+          "input_id": "a8198316c19176f277940a0212216102c113395dff3b70bd80bb6efa9bc9bb62",
+          "version": "bd978191385af5dce4422d82c60c7053faf08eee922355f3e3970da48b3b88a7",
+          "title": "New Zealand workers think success unachievable",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "a8198316c19176f277940a0212216102c113395dff3b70bd80bb6efa9bc9bb62"
       ],
       "channels": [
         "discovery"
@@ -608,10 +606,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:9155ac4310d351879c3ba99b",
-      "title": "Schimbări la șefia a trei comisii din Senat",
+      "lead_id": "lead:d4b413b4bdcd7236307969e4",
+      "title": "De la Espriella denuncia un intento de atentado en su contra por disidencias de las FARC",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/schimbari-la-sefia-a-trei-comisii-din-senat-id238825.html"
+        "https://www.europapress.es/internacional/noticia-espriella-denuncia-intento-atentado-contra-disidencias-farc-20261209223154.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -619,19 +617,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "747762af8bb58ab38f9502a1d12e7bff8cb077243cd451b259b224cdcc033967"
+        "53682741c4a2940d3618626bf52ff2551ab69642cdf6bb431d8fb95e71ab503b"
       ],
       "observations": [
         {
-          "input_id": "5924c5912e9fc36fd6c1c7f941262fbffc07c016c1fc32b35045876965164815",
-          "version": "747762af8bb58ab38f9502a1d12e7bff8cb077243cd451b259b224cdcc033967",
-          "title": "Schimbări la șefia a trei comisii din Senat",
+          "input_id": "05945c94e6fa5d3917deadd2ef73d9365e42d50c70a1dd482688fd407cd4c056",
+          "version": "53682741c4a2940d3618626bf52ff2551ab69642cdf6bb431d8fb95e71ab503b",
+          "title": "De la Espriella denuncia un intento de atentado en su contra por disidencias de las FARC",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "5924c5912e9fc36fd6c1c7f941262fbffc07c016c1fc32b35045876965164815"
+        "05945c94e6fa5d3917deadd2ef73d9365e42d50c70a1dd482688fd407cd4c056"
       ],
       "channels": [
         "discovery"
@@ -647,10 +645,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:91f063219b462072f9cfd55f",
-      "title": "La UE alerta del aumento de las amenazas y la represión contra los defensores de los DDHH en el mundo",
+      "lead_id": "lead:d6269ba948884d381a061974",
+      "title": "Govt plans to turn three unused ships into floating hospitals",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-ue-alerta-aumento-amenazas-represion-contra-defensores-ddhh-mundo-20261209165811.html"
+        "https://www.thedailystar.net/news/governance/news/govt-plans-turn-three-unused-ships-floating-hospitals-4356956"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -658,19 +656,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d9e0e4c922ff98d66da9adcee0f9f6730d0116e6ab1377b82c7c871d91af0f2d"
+        "395df3e5b6c6296601febb33fd057ee437379f10be7eedd2ad4b9fe412fd4a5d"
       ],
       "observations": [
         {
-          "input_id": "68636fc7e488b26d8fbfe53eacd7dc1db0f2686c05b53a9c027820bbba540ad9",
-          "version": "d9e0e4c922ff98d66da9adcee0f9f6730d0116e6ab1377b82c7c871d91af0f2d",
-          "title": "La UE alerta del aumento de las amenazas y la represión contra los defensores de los DDHH en el mundo",
+          "input_id": "76ed9ef3ae928f15c1bb291aebdf9b5481142014235e3ee5c25c5b4e27e60050",
+          "version": "395df3e5b6c6296601febb33fd057ee437379f10be7eedd2ad4b9fe412fd4a5d",
+          "title": "Govt plans to turn three unused ships into floating hospitals",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "68636fc7e488b26d8fbfe53eacd7dc1db0f2686c05b53a9c027820bbba540ad9"
+        "76ed9ef3ae928f15c1bb291aebdf9b5481142014235e3ee5c25c5b4e27e60050"
       ],
       "channels": [
         "discovery"
@@ -686,10 +684,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:9200d59605773692afcf114a",
-      "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+      "lead_id": "lead:d63cf4f750e64d703045bdd7",
+      "title": "EU to ban cage farming for hens, culling of chicks",
       "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168965"
+        "https://www.channelnewsasia.com/world/hen-cage-farming-eu-ban-chick-culling-6659206"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -697,19 +695,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d972ebb6f4a14b75b4350d03f0abae1918342d16b055c471e745a83a20bdf22b"
+        "b83478e04fe5e663afb2a4ecdd700f2c0920c284cd40be8a5b176d24c439289d"
       ],
       "observations": [
         {
-          "input_id": "c6893394c90966936be1e80f5929f8a4fafc96819c83e13247981d8050a7836d",
-          "version": "d972ebb6f4a14b75b4350d03f0abae1918342d16b055c471e745a83a20bdf22b",
-          "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+          "input_id": "b0f57af9e5b4a1df8a1cdb9a1dcb012d8751d6b9a99e79e1d5d0e677a30d0160",
+          "version": "b83478e04fe5e663afb2a4ecdd700f2c0920c284cd40be8a5b176d24c439289d",
+          "title": "EU to ban cage farming for hens, culling of chicks",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "c6893394c90966936be1e80f5929f8a4fafc96819c83e13247981d8050a7836d"
+        "b0f57af9e5b4a1df8a1cdb9a1dcb012d8751d6b9a99e79e1d5d0e677a30d0160"
       ],
       "channels": [
         "discovery"
@@ -725,10 +723,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:9202d487417c2ea066477e66",
-      "title": "How Wyoming's women helped shape a fight for equality that continues today",
+      "lead_id": "lead:d64c0fe9e80fa8c0a4195eed",
+      "title": "Krachi Nchumuru Assembly holds town hall meeting at Banda",
       "urls": [
-        "https://www.pbs.org/newshour/show/how-wyomings-women-helped-shape-a-fight-for-equality-that-continues-today"
+        "https://www.graphic.com.gh/news/politics/krachi-nchumuru-assembly-holds-town-hall-meeting-at-banda.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -736,19 +734,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f26d60b4cbc365822f353da5824a6eca42120ca45a3bafe9dea8fe788dd7cb13"
+        "c9a08b88ce95369751c0c8b498b18c9f88347025c04c8432252416931e5acea4"
       ],
       "observations": [
         {
-          "input_id": "610948e1e4b049344ca9db609ebe31fece4cd4994f59edf9954a92ea6975ff28",
-          "version": "f26d60b4cbc365822f353da5824a6eca42120ca45a3bafe9dea8fe788dd7cb13",
-          "title": "How Wyoming's women helped shape a fight for equality that continues today",
+          "input_id": "afddec3a540ae9a40ae5f6bea59a37bdad92658cc1036cc4d9c9f873dc3d993f",
+          "version": "c9a08b88ce95369751c0c8b498b18c9f88347025c04c8432252416931e5acea4",
+          "title": "Krachi Nchumuru Assembly holds town hall meeting at Banda",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "610948e1e4b049344ca9db609ebe31fece4cd4994f59edf9954a92ea6975ff28"
+        "afddec3a540ae9a40ae5f6bea59a37bdad92658cc1036cc4d9c9f873dc3d993f"
       ],
       "channels": [
         "discovery"
@@ -764,10 +762,10 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:924f6325feec34dc78e6c1e1",
-      "title": "Bulgaria Proceeds with Salvage Plan After Tanker's Owner Failed to Respond",
+      "lead_id": "lead:d6ddd70cd9ceffb2782d6bdf",
+      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries establishing restrictive measures against Hamas and the Palestinian Islamic Jihad and those who support, facilitate or enable their violent actions",
       "urls": [
-        "https://news.maritime-executive.com/article/bulgaria-proceeds-with-salvage-plan-after-tankers-owners-failed-to-respond"
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-establishing-restrictive-measures-against-hamas-and-the-palestinian-islamic-jihad-and-those-who-support-facilitate-or-enable-their-violent-action/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -775,19 +773,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fecb4296a56016e91c81cffad78f06eecb2479deea460dffcc981328307635eb"
+        "fcb2d00e6c624ea4bba3e98c2e95a6ba765735c617720c17879aee29cb2e8250"
       ],
       "observations": [
         {
-          "input_id": "aa3125c959e431592a203114b2c3a449ecadcb118aecd7b0eb65c633b214b11e",
-          "version": "fecb4296a56016e91c81cffad78f06eecb2479deea460dffcc981328307635eb",
-          "title": "Bulgaria Proceeds with Salvage Plan After Tanker's Owner Failed to Respond",
+          "input_id": "de4b2ee8da55aebd149e80491612f4bf96c787ec5323898c2936913c4281a2d5",
+          "version": "fcb2d00e6c624ea4bba3e98c2e95a6ba765735c617720c17879aee29cb2e8250",
+          "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries establishing restrictive measures against Hamas and the Palestinian Islamic Jihad and those who support, facilitate or enable their violent actions",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "aa3125c959e431592a203114b2c3a449ecadcb118aecd7b0eb65c633b214b11e"
+        "de4b2ee8da55aebd149e80491612f4bf96c787ec5323898c2936913c4281a2d5"
       ],
       "channels": [
         "discovery"
@@ -803,31 +801,31 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     }
   ],
-  "remaining_actionable": 25658,
+  "remaining_actionable": 25652,
   "priority_item_ids": [
     "lead:5f85572f50cb33bf49062ec7",
-    "lead:87a8b2049c33a62b18417665",
-    "lead:bbe016af4513d5f526131f46",
-    "lead:c1fa666115c642b6263a4868",
-    "lead:ec7d2a9c7bcbd50fcb3549df",
-    "lead:f06920c498f2915c4bcec656",
-    "lead:82f6da2cba560031a64ce5d9",
-    "lead:45c580e31dfa12ef49c9e059",
-    "lead:546605797797838b4d907eee",
-    "lead:a58daf7bab36943eb4a46c78",
+    "lead:04ae5148451c70b32cf5c8d4",
+    "lead:4640d5429aa34953c51f13f9",
+    "lead:53fa0c55de05f207c1858c99",
+    "lead:5ca998f7b8944970965b1366",
+    "lead:53342f67556d9fd13b63584f",
     "lead:be05503d202e2d6d0ae8437d",
     "lead:0b09df5f3068913832219008",
-    "lead:a36320229554982f150b04c6",
-    "lead:2c29c88f2731c991c69d7f05"
+    "lead:5aa9edc2229807a464c7b2ca",
+    "lead:1db7dc81b90a68ccd9ea1f5a",
+    "lead:36f578d9ef81998c2f841d17",
+    "lead:6aac2cb54b7c051d87250145",
+    "lead:79c68e0ea1f009577cc9d8e9",
+    "lead:817eb38a3b6284d441a92e10"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:9141f4e9ed98acc286914e54",
-    "lead:9155ac4310d351879c3ba99b",
-    "lead:91f063219b462072f9cfd55f",
-    "lead:9200d59605773692afcf114a",
-    "lead:9202d487417c2ea066477e66",
-    "lead:924f6325feec34dc78e6c1e1"
+    "lead:d481391f509d825eb9326b7e",
+    "lead:d4b413b4bdcd7236307969e4",
+    "lead:d6269ba948884d381a061974",
+    "lead:d63cf4f750e64d703045bdd7",
+    "lead:d64c0fe9e80fa8c0a4195eed",
+    "lead:d6ddd70cd9ceffb2782d6bdf"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124883

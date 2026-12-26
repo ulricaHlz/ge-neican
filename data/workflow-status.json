@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T20:51:27+00:00",
+  "generated_at": "2026-12-26T22:52:06+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 73,
-      "pending": 25154,
-      "processed": 733,
+      "held": 77,
+      "pending": 25148,
+      "processed": 735,
       "recheck_due": 205,
-      "retry_due": 275,
-      "update_candidate": 44
+      "retry_due": 279,
+      "update_candidate": 40
     },
-    "generated_at": "2026-12-26T20:51:27+00:00",
+    "generated_at": "2026-12-26T22:52:06+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 352,
+      "open": 361,
       "due": 316,
       "closed": 259
     },
@@ -333,59 +333,49 @@
     "remaining_due": 304
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-0450-b-205027532.json",
-    "reviewed_at": "2026-12-26T20:50:27.532Z",
-    "stored_event_ids": [
-      "20261224-chad-lake-chad-military-attack-statement",
-      "20261225-australia-electrolux-payment-security-incident",
-      "20261225-west-bank-hebron-nablus-raid-reports",
-      "20261226-drc-ebola-health-ministry-tally",
-      "20261226-gaza-strikes-israeli-palestinian-statements"
-    ],
+    "audit_file": "data/editorial-runs/20261227-0650-morning-a-225116275.json",
+    "reviewed_at": "2026-12-26T22:51:16.275Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:36de978eaa9fa54c20114578",
-        "reason": "LB.ua布恰具体原文返回不可访问；替代检索未取得同一事件可靠完整正文。"
+        "lead_id": "lead:87a8b2049c33a62b18417665",
+        "reason": "本轮打开AA具体原文返回不可访问，无法比较既有港口袭击记录的新进展。"
       },
       {
-        "lead_id": "lead:6c6e3adc07516a07483c0b08",
-        "reason": "ABC具体原文不可访问；无法核对研究者警告的日期与范围。"
+        "lead_id": "lead:bbe016af4513d5f526131f46",
+        "reason": "本轮打开AA具体原文失败，尚无法核对新的苏丹表态与已收录安理会事件的差异。"
       },
       {
-        "lead_id": "lead:a3ba717b1d071bd7b93364c9",
-        "reason": "LB.ua尼古拉耶夫具体原文不可访问；检索结果多为较早其他行动。"
+        "lead_id": "lead:c1fa666115c642b6263a4868",
+        "reason": "本轮打开半岛电视台原文失败，尚无法核对与已有乍得军方通报是否有新进展。"
       },
       {
-        "lead_id": "lead:cae7de75d5af8111b26c352b",
-        "reason": "France24具体报道不可访问，虽已有同一停火后事件档案，不能确认本候选是否另有更新。"
+        "lead_id": "lead:ec7d2a9c7bcbd50fcb3549df",
+        "reason": "AA具体原文无法访问，不能仅凭标题关闭或更新孕产妇统计。"
       },
       {
-        "lead_id": "lead:d75bec5e585c87a608d04a33",
-        "reason": "LB.ua罗夫诺具体更新稿不可访问；无法核对其损失范围。"
+        "lead_id": "lead:f06920c498f2915c4bcec656",
+        "reason": "Ynet具体报道无法访问，不能判断与已有事件是否存在增量。"
       },
       {
-        "lead_id": "lead:e75f950c203b6b6b0f11e4d7",
-        "reason": "LB.ua及Ukrinform具体报道两次打开失败；搜索返回正文片段但不能当作已完成原文核读。"
+        "lead_id": "lead:45c580e31dfa12ef49c9e059",
+        "reason": "已核读LB.ua正文，报道引述赫尔松地方军事管理部门通报；该域名不在当前证据登记名单，且待核对是否应并入停火事件。"
       },
       {
-        "lead_id": "lead:4c163bc906e71def334e76ba",
-        "reason": "AA原链接不可访问；已实际核读The Star转引Bernama-Anadolu，确认同一西梅尔顿山火，并报控制率70%，但该域名未登记；需可核读已登记来源或消防部门原稿。"
+        "lead_id": "lead:546605797797838b4d907eee",
+        "reason": "已核读LB.ua正文，明确为12月23日袭击后发现遗留物，不能误写为25日新袭击；该媒体域名未登记，需查对应既有事件及登记来源。"
       },
       {
-        "lead_id": "lead:5281b7fe894338fe99d20c95",
-        "reason": "已读Dawn转载12月9日恒河协定到期前的分析；现为27日，后续The Daily Star具体报道打开失败。不能把9日预测作为协定到期后的实况。"
+        "lead_id": "lead:a58daf7bab36943eb4a46c78",
+        "reason": "France24具体原文打开失败，不能核对是否较现有停火事件有实质新内容。"
       },
       {
-        "lead_id": "lead:543ac88b363c95ead00a91d5",
-        "reason": "已核读12月8日路透社裁决，确认第九巡回上诉法院裁定取消TPS违法，但当时仍有7天暂缓；当前已过该期限，需要复查后续司法状态及已有旧案索引，不能把旧裁决写成现在生效。"
-      },
-      {
-        "lead_id": "lead:f7e8e1e3064875ced4a2b348",
-        "reason": "本轮再次打开UN News具体原文不可访问，并换关键词检索未找到可靠可读原稿。"
+        "lead_id": "20261225-israel-nimrodi-military-investigation",
+        "reason": "Publication gate: Audit timestamps must include a timezone"
       }
     ],
-    "rejected_count": 7
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-27",

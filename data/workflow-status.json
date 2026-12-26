@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T20:48:11+00:00",
+  "generated_at": "2026-12-26T20:51:27+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 63,
-      "pending": 25171,
-      "processed": 723,
+      "held": 73,
+      "pending": 25154,
+      "processed": 733,
       "recheck_due": 205,
-      "retry_due": 277,
-      "update_candidate": 45
+      "retry_due": 275,
+      "update_candidate": 44
     },
-    "generated_at": "2026-12-26T20:48:11+00:00",
+    "generated_at": "2026-12-26T20:51:27+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 344,
-      "due": 318,
-      "closed": 258
+      "open": 352,
+      "due": 316,
+      "closed": 259
     },
     "due_items": [
       {
@@ -44,50 +44,6 @@
           "0d9f286a86241b9379d8a86c8372527fe2563e0c430c78a442ac32008e7b8a55"
         ],
         "audit_file": "data/editorial-runs/20261212-0650-morning-d-230048086.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:f7e8e1e3064875ced4a2b348",
-        "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-        "reason": "UN News原URL返回not accessible，未获得顾问讲话正文。",
-        "last_reviewed_at": "2026-12-12T20:51:44.871Z",
-        "retry_at": "2026-12-13T00:51:44+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1168982"
-          }
-        ],
-        "lead_versions": [
-          "429386b37a1fbb93056d80b86768a2f19369c8db2c9a2b911cc51ecaf2d2e91a"
-        ],
-        "candidate_ids": [
-          "lead:f7e8e1e3064875ced4a2b348",
-          "9f6d15b22945cb40d7c9cf1b5787173d7c9187ecfda091de0d027187cc4e1d32"
-        ],
-        "audit_file": "data/editorial-runs/20261213-0450-increment-c-205144871.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:fbe9af43e9f28a0f452398a8",
-        "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
-        "reason": "Al Jazeera具体URL不可访问，未取得实际访谈及其技术判断的限定条件。",
-        "last_reviewed_at": "2026-12-12T20:51:44.871Z",
-        "retry_at": "2026-12-13T00:51:44+00:00",
-        "due": true,
-        "sources": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss"
-          }
-        ],
-        "lead_versions": [
-          "b9223b127ee84b54b3810fcf16ef64ca51671862fba810beca5d3f77db05940b"
-        ],
-        "candidate_ids": [
-          "lead:fbe9af43e9f28a0f452398a8",
-          "7ba19fb948c9e625263ff568504157558a7672c1745f60db8a6c7b0e3b51468f"
-        ],
-        "audit_file": "data/editorial-runs/20261213-0450-increment-c-205144871.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       },
       {
@@ -310,36 +266,142 @@
         ],
         "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:0393c198a01d03605611b375",
+        "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
+        "reason": "核读众院外交委员会12月7日公开摘要，与原事件一致；对华特别委员会及路透社链接打不开，未核读完整证词或新差异，暂不将整组版本结清。",
+        "last_reviewed_at": "2026-12-13T04:49:39.932Z",
+        "retry_at": "2026-12-13T08:49:39+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"
+          },
+          {
+            "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+          },
+          {
+            "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview"
+          },
+          {
+            "url": "https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/"
+          }
+        ],
+        "lead_versions": [
+          "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
+          "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
+          "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
+          "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab"
+        ],
+        "candidate_ids": [
+          "lead:0393c198a01d03605611b375",
+          "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
+          "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
+          "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
+          "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0"
+        ],
+        "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:041039d2bf6408e5c15a2b3b",
+        "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
+        "reason": "实际核读RTHK的AFP报道，嫌疑人与2017逃亡、2026年10月在玻被捕的原巴西移交记录高度吻合，但原政府公告未明确姓名；需确认医院事件和移交的关联及时间，不重复建档。",
+        "last_reviewed_at": "2026-12-13T04:49:39.932Z",
+        "retry_at": "2026-12-13T08:49:39+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1880662-20261208.htm"
+          },
+          {
+            "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-transfere-da-bolivia-para-o-brasil-lideranca-criminosa-foragida-ha-quase-dez-anos"
+          }
+        ],
+        "lead_versions": [
+          "b2f4420879d3919c704290cb2b58750aa47e5ff1da7bfbc63a42768c52abcc6e"
+        ],
+        "candidate_ids": [
+          "lead:041039d2bf6408e5c15a2b3b",
+          "62f8aac5f4dcfb2031172b65ba24884d334cf1da29ee723a772e6e4c70beaa43"
+        ],
+        "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 306
+    "remaining_due": 304
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-0450-a-204722840.json",
-    "reviewed_at": "2026-12-26T20:47:22.840Z",
+    "audit_file": "data/editorial-runs/20261227-0450-b-205027532.json",
+    "reviewed_at": "2026-12-26T20:50:27.532Z",
     "stored_event_ids": [
-      "20261226-iraq-security-alert-militia-threat",
-      "20261226-paraguay-alberdi-preventive-evacuation"
+      "20261224-chad-lake-chad-military-attack-statement",
+      "20261225-australia-electrolux-payment-security-incident",
+      "20261225-west-bank-hebron-nablus-raid-reports",
+      "20261226-drc-ebola-health-ministry-tally",
+      "20261226-gaza-strikes-israeli-palestinian-statements"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:36de978eaa9fa54c20114578",
+        "reason": "LB.ua布恰具体原文返回不可访问；替代检索未取得同一事件可靠完整正文。"
+      },
+      {
+        "lead_id": "lead:6c6e3adc07516a07483c0b08",
+        "reason": "ABC具体原文不可访问；无法核对研究者警告的日期与范围。"
+      },
+      {
+        "lead_id": "lead:a3ba717b1d071bd7b93364c9",
+        "reason": "LB.ua尼古拉耶夫具体原文不可访问；检索结果多为较早其他行动。"
+      },
+      {
+        "lead_id": "lead:cae7de75d5af8111b26c352b",
+        "reason": "France24具体报道不可访问，虽已有同一停火后事件档案，不能确认本候选是否另有更新。"
+      },
+      {
+        "lead_id": "lead:d75bec5e585c87a608d04a33",
+        "reason": "LB.ua罗夫诺具体更新稿不可访问；无法核对其损失范围。"
+      },
+      {
+        "lead_id": "lead:e75f950c203b6b6b0f11e4d7",
+        "reason": "LB.ua及Ukrinform具体报道两次打开失败；搜索返回正文片段但不能当作已完成原文核读。"
+      },
+      {
+        "lead_id": "lead:4c163bc906e71def334e76ba",
+        "reason": "AA原链接不可访问；已实际核读The Star转引Bernama-Anadolu，确认同一西梅尔顿山火，并报控制率70%，但该域名未登记；需可核读已登记来源或消防部门原稿。"
+      },
+      {
+        "lead_id": "lead:5281b7fe894338fe99d20c95",
+        "reason": "已读Dawn转载12月9日恒河协定到期前的分析；现为27日，后续The Daily Star具体报道打开失败。不能把9日预测作为协定到期后的实况。"
+      },
+      {
+        "lead_id": "lead:543ac88b363c95ead00a91d5",
+        "reason": "已核读12月8日路透社裁决，确认第九巡回上诉法院裁定取消TPS违法，但当时仍有7天暂缓；当前已过该期限，需要复查后续司法状态及已有旧案索引，不能把旧裁决写成现在生效。"
+      },
+      {
+        "lead_id": "lead:f7e8e1e3064875ced4a2b348",
+        "reason": "本轮再次打开UN News具体原文不可访问，并换关键词检索未找到可靠可读原稿。"
+      }
+    ],
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2026-12-27",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 4,
-        "recent_new_events": 3,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "欧洲": {
         "new_publications": 0,
@@ -366,23 +428,23 @@
         "target_gap": 9
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
-        "updated_events": 0,
+        "earlier_event_dates": 2,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "大洋洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -405,20 +467,23 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20261225-west-bank-hebron-nablus-raid-reports",
+        "20261226-gaza-strikes-israeli-palestinian-statements",
         "20261226-iraq-security-alert-militia-threat"
       ],
-      "distinct_events": 1,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 2
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261226-gaza-strikes-israeli-palestinian-statements",
         "20261226-saudi-riyadh-missile-interception-claim",
         "20261226-yemen-taiz-school-strike-claim"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     }
   },
   "audio": {

@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T22:55:22+00:00",
+  "generated_at": "2026-12-26T23:01:20+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 82,
-      "pending": 25133,
-      "processed": 740,
-      "recheck_due": 205,
-      "retry_due": 282,
+      "held": 85,
+      "pending": 25117,
+      "processed": 747,
+      "recheck_due": 206,
+      "retry_due": 287,
       "update_candidate": 42
     },
-    "generated_at": "2026-12-26T22:55:22+00:00",
+    "generated_at": "2026-12-26T23:01:20+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 368,
+      "open": 377,
       "due": 316,
       "closed": 260
     },
@@ -333,50 +333,58 @@
     "remaining_due": 304
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-0650-morning-b-225438745.json",
-    "reviewed_at": "2026-12-26T22:54:38.745Z",
+    "audit_file": "data/editorial-runs/20261227-0650-morning-c-230025785.json",
+    "reviewed_at": "2026-12-26T23:00:25.785Z",
     "stored_event_ids": [
-      "20261225-australia-nsw-christmas-flood-response",
-      "20261225-israel-nimrodi-military-investigation",
-      "20261226-brazil-lula-cabinet-appointments",
-      "20261226-taiwan-defense-warning-ai-study"
+      "20261224-france-drought-disaster-designation",
+      "20261225-iran-australia-navy-designation",
+      "20261225-palestine-argentina-diplomatic-dispute",
+      "20261226-ghana-japan-visa-waiver-talks",
+      "20261226-igad-somalia-electoral-consultations",
+      "20261226-romania-budget-constitutional-review",
+      "20261226-romania-gas-price-cap-proposal",
+      "20261227-australia-plastics-recycling-capacity-risk"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:91f063219b462072f9cfd55f",
-        "reason": "已核读Europa Press 9日报道欧盟人权日声明，但该域名未登记，须核对欧盟声明原文；不作为本日新事件。"
+        "lead_id": "lead:42a003c3ade0495ec44026fa",
+        "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。"
       },
       {
-        "lead_id": "lead:9200d59605773692afcf114a",
-        "reason": "实际打开联合国新闻具体链接失败，尚未取得疟疾统计原文。"
+        "lead_id": "lead:05f1067740c3b27d4085ec0c",
+        "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。"
       },
       {
-        "lead_id": "lead:9202d487417c2ea066477e66",
-        "reason": "实际打开PBS节目页失败，未取得正文。"
+        "lead_id": "lead:283df590fd9718d84369f10c",
+        "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。"
       },
       {
-        "lead_id": "lead:924f6325feec34dc78e6c1e1",
-        "reason": "已核读12月9日报道保加利亚推进油轮移除计划；需查既有油轮事件与后续状态，不能把旧打捞方案写作今日新进展。"
+        "lead_id": "lead:8621cca8f85eb39bfb7584c2",
+        "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。"
       },
       {
-        "lead_id": "lead:0bc3d1d518c84a0254c5cf6d",
-        "reason": "秘鲁El Peruano具体链接返回无法访问，未核对选举财务申报期限。"
+        "lead_id": "lead:e5cba7ffb8063dc9890a7ba7",
+        "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。"
       },
       {
-        "lead_id": "lead:1cf07e3d728ef0e5ce569727",
-        "reason": "巴西国家广播通讯社具体司法报道打开失败，未核对期限和程序阶段。"
+        "lead_id": "lead:6647c5bf36182b3c2b14d722",
+        "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。"
       },
       {
-        "lead_id": "lead:23df747cafceb495d8198806",
-        "reason": "秘鲁El Peruano具体原文打开失败，未核对海上转运启动与范围。"
+        "lead_id": "lead:82f08345bd2fead36b8ba808",
+        "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。"
       },
       {
-        "lead_id": "lead:17fb4e1965e7503fae4ad720",
-        "reason": "LB.ua波兰警报具体原文打开失败，且该域名未登记，未核对正式公告。"
+        "lead_id": "lead:b01326459a33b89d73ccab21",
+        "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。"
+      },
+      {
+        "lead_id": "20261226-poland-russian-drone-crash-statement",
+        "reason": "Publication gate: editorial-19c4d4f68a63e0efbb281b2a.json: unresolved material uncertainty prevents automatic publication"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-27",
@@ -395,52 +403,52 @@
         "target_gap": 3
       },
       "欧洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "非洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 4,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 1,
+        "target_gap": 6
       }
     },
     "unknown_first_publication_count": 113,
@@ -458,14 +466,15 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20261225-iran-australia-navy-designation",
         "20261225-israel-nimrodi-military-investigation",
         "20261225-west-bank-hebron-nablus-raid-reports",
         "20261226-gaza-strikes-israeli-palestinian-statements",
         "20261226-iraq-security-alert-militia-threat"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [

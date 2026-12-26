@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T22:55:22+00:00",
+  "generated_at": "2026-12-26T23:01:20+00:00",
   "counts": {
-    "held": 82,
-    "pending": 25133,
-    "processed": 740,
-    "recheck_due": 205,
-    "retry_due": 282,
+    "held": 85,
+    "pending": 25117,
+    "processed": 747,
+    "recheck_due": 206,
+    "retry_due": 287,
     "update_candidate": 42
   },
   "items": [
@@ -331,6 +331,45 @@
       "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
+      "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ede8b60219db5df4d237b26169d8be849251b4c5438bf3709997138589558037"
+      ],
+      "observations": [
+        {
+          "input_id": "bfdae7bb8b14b7a9eabce3290e0842d20bcb40c756a120310be44d0a3b3d8a0e",
+          "version": "ede8b60219db5df4d237b26169d8be849251b4c5438bf3709997138589558037",
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bfdae7bb8b14b7a9eabce3290e0842d20bcb40c756a120310be44d0a3b3d8a0e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开半岛电视台具体视频返回不可访问，无法核读是否有停火结束后的新事实。",
+      "retry_at": "2026-12-26T22:59:13.263000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:23+00:00",
+      "first_seen_at": "2026-12-25T21:16:23+00:00"
+    },
+    {
       "lead_id": "lead:53342f67556d9fd13b63584f",
       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
       "urls": [
@@ -368,6 +407,84 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-25T21:16:22+00:00",
       "first_seen_at": "2026-12-25T21:16:22+00:00"
+    },
+    {
+      "lead_id": "lead:5ed51607b025531e9a8ac168",
+      "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+      "urls": [
+        "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949"
+      ],
+      "observations": [
+        {
+          "input_id": "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1",
+          "version": "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949",
+          "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开PBS原文返回不可访问，未能核读封锁造成的经济及民生数据。",
+      "retry_at": "2026-12-26T22:59:13.263000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
+    },
+    {
+      "lead_id": "lead:e37cf65dc998348697cee41e",
+      "title": "Russian attack kills two, threatening fragile truce with Ukraine",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4474de519b4c6a6e01cd0e6c17b488ed066527b21905cd89e3768bd8277bcf65"
+      ],
+      "observations": [
+        {
+          "input_id": "1633710eab914a0bfb263e365589bdaba88d829306b4391fbfb539c8ee93074a",
+          "version": "4474de519b4c6a6e01cd0e6c17b488ed066527b21905cd89e3768bd8277bcf65",
+          "title": "Russian attack kills two, threatening fragile truce with Ukraine",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1633710eab914a0bfb263e365589bdaba88d829306b4391fbfb539c8ee93074a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "ABC具体链接返回不可访问，无法核对其有无区别于已发布圣诞停火的实质新信息。",
+      "retry_at": "2026-12-26T22:57:20.793000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T15:39:03+00:00",
+      "first_seen_at": "2026-12-25T15:39:03+00:00"
     },
     {
       "lead_id": "lead:e76d8b2ba2bd82bb15ee3cd4",
@@ -409,10 +526,10 @@
       "first_seen_at": "2026-12-25T15:39:03+00:00"
     },
     {
-      "lead_id": "lead:df7188a973ced775bf65cbd0",
-      "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
+      "lead_id": "lead:eb1a115746015d9d222b3ce6",
+      "title": "Outback WA town evacuated as bushfire rips through farmland",
       "urls": [
-        "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber"
+        "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -420,38 +537,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ce93a3f8172f15e5558655cb2a953df9afe44ad00b2cacfa051dd4ae3c0edb97"
+        "8acf1f76eaa7dcd04f41455bff434bccdc4d1430edb83f6cfece7b39c5c7e357"
       ],
       "observations": [
         {
-          "input_id": "906fd384e26f1d7e3f0ab22ab79d4b9f647fc31f26b381473bae35dab516b4b3",
-          "version": "ce93a3f8172f15e5558655cb2a953df9afe44ad00b2cacfa051dd4ae3c0edb97",
-          "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
+          "input_id": "a559d1edcf5ace637b3e9a9c2c6df75ba34f915f8661786358afe086c6e790fd",
+          "version": "8acf1f76eaa7dcd04f41455bff434bccdc4d1430edb83f6cfece7b39c5c7e357",
+          "title": "Outback WA town evacuated as bushfire rips through farmland",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "906fd384e26f1d7e3f0ab22ab79d4b9f647fc31f26b381473bae35dab516b4b3"
+        "a559d1edcf5ace637b3e9a9c2c6df75ba34f915f8661786358afe086c6e790fd"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "Dawn具体页面返回URL不可访问，无法核读警方拘捕及立案时间。",
-      "retry_at": "2026-12-26T22:53:40.250000+00:00",
+      "reason": "实际打开ABC具体报道返回不可访问，不能确认疏散范围及时间。",
+      "retry_at": "2026-12-26T22:59:13.263000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
+      "latest_observed_at": "2026-12-25T15:39:03+00:00",
+      "first_seen_at": "2026-12-25T15:39:03+00:00"
     },
     {
-      "lead_id": "lead:5aa9edc2229807a464c7b2ca",
-      "title": "Israeli occupiers return to or rebuild 13 of 18 West Bank outposts evacuated this year",
+      "lead_id": "lead:cc488395689b054568751265",
+      "title": "Muere un bebé palestino de once días por hipotermia en la Franja de Gaza",
       "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-occupiers-return-to-or-rebuild-13-of-18-west-bank-outposts-evacuated-this-year/4169990"
+        "https://www.europapress.es/internacional/noticia-muere-bebe-palestino-once-dias-hipotermia-franja-gaza-20261210181457.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -459,79 +576,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "aeb1724325439bd0fdee3aa01dbb0c76a2cff23ad2e838db3ff078ba579a9d4a"
+        "9f54a0a38561b810fd7fe32dd80857e241c92c92742f365e6069e6961d503073"
       ],
       "observations": [
         {
-          "input_id": "cb02852d45ea1f984e5fafe900a4f2d89b6dbbb4d93ffac98ce517bd5b3454ac",
-          "version": "aeb1724325439bd0fdee3aa01dbb0c76a2cff23ad2e838db3ff078ba579a9d4a",
-          "title": "Israeli occupiers return to or rebuild 13 of 18 West Bank outposts evacuated this year",
+          "input_id": "2d9875624c3b443d53c1b51a6ee6bec2f3b18b8e2b1608e096d88989cb8bc28a",
+          "version": "9f54a0a38561b810fd7fe32dd80857e241c92c92742f365e6069e6961d503073",
+          "title": "Muere un bebé palestino de once días por hipotermia en la Franja de Gaza",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "cb02852d45ea1f984e5fafe900a4f2d89b6dbbb4d93ffac98ce517bd5b3454ac"
+        "2d9875624c3b443d53c1b51a6ee6bec2f3b18b8e2b1608e096d88989cb8bc28a"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261224-west-bank-outposts-return-rebuild"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:28+00:00",
-      "first_seen_at": "2026-12-25T00:06:28+00:00"
-    },
-    {
-      "lead_id": "lead:1db7dc81b90a68ccd9ea1f5a",
-      "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-      "urls": [
-        "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bedf3d0631eb9cb28b633950eb0405739a298c876a81ac56440b666d0564b813"
-      ],
-      "observations": [
-        {
-          "input_id": "379129b656d110a7f346852b995d0253cdeccabd2e16169cda651634ac346c03",
-          "version": "bedf3d0631eb9cb28b633950eb0405739a298c876a81ac56440b666d0564b813",
-          "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "379129b656d110a7f346852b995d0253cdeccabd2e16169cda651634ac346c03"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "实际核读Europa Press 12月10日正文，为加沙卫生部门通报。该域未登记，且须比对原暴雨庇护事件死亡统计是否包含此例，不能重复计数。",
+      "retry_at": "2026-12-14T16:52:40.851000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
-      "lead_id": "lead:36f578d9ef81998c2f841d17",
-      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "lead_id": "lead:cd0b5917233cd1e5bf91cf3c",
+      "title": "FOTO Cei mai buni canotori români, premiați în Gala Anului 2026",
       "urls": [
-        "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
+        "https://www.romania-actualitati.ro/stiri/sport/foto-cei-mai-buni-canotori-romani-premiati-in-gala-anului-2026-id238889.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -539,58 +615,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1149efa2f513a51a3fc24919ffec980454e98c339204b7b07b846a3d7d790f6b"
+        "0359c108254ef56136e4e818a323814e0041e3418221fed4eb5f7d5b5255b4ac"
       ],
       "observations": [
         {
-          "input_id": "7eb3b62c98d39a003efb0a867628280f13163bfd1010e05a7e19d17b21cb5ada",
-          "version": "1149efa2f513a51a3fc24919ffec980454e98c339204b7b07b846a3d7d790f6b",
-          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+          "input_id": "5e696dd2a125c421bfa4d41ef53453cf9f67a78107ebece0a24bf0e08eb457e5",
+          "version": "0359c108254ef56136e4e818a323814e0041e3418221fed4eb5f7d5b5255b4ac",
+          "title": "FOTO Cei mai buni canotori români, premiați în Gala Anului 2026",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7eb3b62c98d39a003efb0a867628280f13163bfd1010e05a7e19d17b21cb5ada"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:46d5a3120c23a3061311feec",
-      "title": "Editorial: Security situation in KP remains serious, but Centre should make a sincere effort to restore elected rule",
-      "urls": [
-        "https://www.dawn.com/news/2050205"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "45ca4eb8b2cea0aa02e15712a9a0b74b924a6ab2d3889d973bd05fabc1b78b67"
-      ],
-      "observations": [
-        {
-          "input_id": "25773113e7ecf4eb182fd56a63d63c0a8516225b74a85fa24040d3dd4d1caaf2",
-          "version": "45ca4eb8b2cea0aa02e15712a9a0b74b924a6ab2d3889d973bd05fabc1b78b67",
-          "title": "Editorial: Security situation in KP remains serious, but Centre should make a sincere effort to restore elected rule",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "25773113e7ecf4eb182fd56a63d63c0a8516225b74a85fa24040d3dd4d1caaf2"
+        "5e696dd2a125c421bfa4d41ef53453cf9f67a78107ebece0a24bf0e08eb457e5"
       ],
       "channels": [
         "discovery"
@@ -606,10 +643,10 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
-      "lead_id": "lead:46d8d16521a0e57fba73cde9",
-      "title": "ELCEN racordează un nou cazan de apă fierbinte la CET Sud pentru creșterea capacității de termoficare a capitalei",
+      "lead_id": "lead:cd63f136f0c905532b6da7c3",
+      "title": "OJK strengthens cross-border cooperation to combat financial fraud",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/elcen-racordeaza-un-nou-cazan-de-apa-fierbinte-la-cet-sud-pentru-cresterea-capacitatii-de-termoficare-a-capitalei-id238862.html"
+        "https://en.antaranews.com/news/449255/ojk-strengthens-cross-border-cooperation-to-combat-financial-fraud"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -617,19 +654,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e4d8655bbedc2339b1afcb2749704c89c38d83671b5daf23cb8a69c6e28eb07c"
+        "b52df4fff80e0bd02e6593d416ae7998b27824bbfc17f2c72339a273950cf159"
       ],
       "observations": [
         {
-          "input_id": "3ea8517c3c7c16a1ac69c78290c9a750193a13ee94607ca06d0ea02ecf11dbea",
-          "version": "e4d8655bbedc2339b1afcb2749704c89c38d83671b5daf23cb8a69c6e28eb07c",
-          "title": "ELCEN racordează un nou cazan de apă fierbinte la CET Sud pentru creșterea capacității de termoficare a capitalei",
+          "input_id": "a07331ae61386908d871bf4c63c7448e18a6bdc82ab8488edc61bf8a143fff05",
+          "version": "b52df4fff80e0bd02e6593d416ae7998b27824bbfc17f2c72339a273950cf159",
+          "title": "OJK strengthens cross-border cooperation to combat financial fraud",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "3ea8517c3c7c16a1ac69c78290c9a750193a13ee94607ca06d0ea02ecf11dbea"
+        "a07331ae61386908d871bf4c63c7448e18a6bdc82ab8488edc61bf8a143fff05"
       ],
       "channels": [
         "discovery"
@@ -645,10 +682,10 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
-      "lead_id": "lead:47341754dc9583c017dcad25",
-      "title": "Producție Radio România, pe lista scurtă a competiţiei BBC Audio Drama Awards",
+      "lead_id": "lead:cd709c84b21862d10d0263b8",
+      "title": "Guggenheim Abu Dhabi set to open after two decades in the making",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/cultura/productie-radio-romania-pe-lista-scurta-a-competitiei-bbc-audio-drama-awards-id238897.html"
+        "https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -656,19 +693,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "456f045f46e3eeaa7a3848ece1bf516f4b7885cdffd64105a659815b217d5a43"
+        "f72d0300885cac829b6ec69b2aa8974faefc864540dd9cf038d7930ff42e6d45"
       ],
       "observations": [
         {
-          "input_id": "60597fa4c2b620e0bfff39b04b4ea3d8559bab6786239fbc7c6fd481ab17404a",
-          "version": "456f045f46e3eeaa7a3848ece1bf516f4b7885cdffd64105a659815b217d5a43",
-          "title": "Producție Radio România, pe lista scurtă a competiţiei BBC Audio Drama Awards",
+          "input_id": "5355af07787d178368299568d23c77834da7599a37546281efe8027c47ce97c1",
+          "version": "f72d0300885cac829b6ec69b2aa8974faefc864540dd9cf038d7930ff42e6d45",
+          "title": "Guggenheim Abu Dhabi set to open after two decades in the making",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "60597fa4c2b620e0bfff39b04b4ea3d8559bab6786239fbc7c6fd481ab17404a"
+        "5355af07787d178368299568d23c77834da7599a37546281efe8027c47ce97c1"
       ],
       "channels": [
         "discovery"
@@ -684,10 +721,10 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
-      "lead_id": "lead:47cf2d035d35e7c18ee2c633",
-      "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+      "lead_id": "lead:cd93c5082eed8b1e11005325",
+      "title": "Venezuela se incauta de casi cuatro toneladas de cocaína en una operación en el Caribe",
       "urls": [
-        "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss"
+        "https://www.europapress.es/internacional/noticia-venezuela-incauta-casi-cuatro-toneladas-cocaina-operacion-caribe-20261210122523.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -695,19 +732,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fb35a4a92144a44ad1601d2f5845c4a0168fa889f80c6109c758c45985f3cece"
+        "b10634cf2189205b6e7c70e8377ccc068dab1cb2fc6811e155b55a0d9fe5500b"
       ],
       "observations": [
         {
-          "input_id": "4d8c9fa2c2152238de652d954f9be4c7368868507d53309d869080f861a27235",
-          "version": "fb35a4a92144a44ad1601d2f5845c4a0168fa889f80c6109c758c45985f3cece",
-          "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+          "input_id": "2ca47e2d882112d7a09c8e525cb7a3bbe302ca588cedf9cdbbc022f4b6c8c43d",
+          "version": "b10634cf2189205b6e7c70e8377ccc068dab1cb2fc6811e155b55a0d9fe5500b",
+          "title": "Venezuela se incauta de casi cuatro toneladas de cocaína en una operación en el Caribe",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "4d8c9fa2c2152238de652d954f9be4c7368868507d53309d869080f861a27235"
+        "2ca47e2d882112d7a09c8e525cb7a3bbe302ca588cedf9cdbbc022f4b6c8c43d"
       ],
       "channels": [
         "discovery"
@@ -723,10 +760,10 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
-      "lead_id": "lead:48f5a186f8e8a1d674f63561",
-      "title": "Katsina strengthens fight against malnutrition with 11 treatment centres",
+      "lead_id": "lead:cd93c5c509dc984f18ca2a45",
+      "title": "Brasil cria 12 reservas particulares com 5,3 mil hectares protegidos",
       "urls": [
-        "https://punchng.com/katsina-strengthens-fight-against-malnutrition-with-11-treatment-centres/"
+        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/brasil-cria-12-reservas-particulares-com-53-mil-hectares-protegidos"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -734,58 +771,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "204923297e7b1f91cc81625f79e8d73149c23a39473792ed475b1cc5914c3c83"
+        "8c50c6a76ef992050cf629e91b5fc0080f8386c2ac799660c0f6f2657ecd0dd3"
       ],
       "observations": [
         {
-          "input_id": "706066b559089237baebc7149f01aabd75dfea7a9907e9a3e668fe4fae7b2f3b",
-          "version": "204923297e7b1f91cc81625f79e8d73149c23a39473792ed475b1cc5914c3c83",
-          "title": "Katsina strengthens fight against malnutrition with 11 treatment centres",
+          "input_id": "c4785defd400a1cc1ffadc0feadc2c7de1c26610213838de08f7f6fd6350688e",
+          "version": "8c50c6a76ef992050cf629e91b5fc0080f8386c2ac799660c0f6f2657ecd0dd3",
+          "title": "Brasil cria 12 reservas particulares com 5,3 mil hectares protegidos",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "706066b559089237baebc7149f01aabd75dfea7a9907e9a3e668fe4fae7b2f3b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:495517921ddc4df07eaa7b6b",
-      "title": "Police arrest 10 suspected cultists, recover three motorcycles in Osun",
-      "urls": [
-        "https://punchng.com/police-arrest-10-suspected-cultists-recover-three-motorcycles-in-osun/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "16ba38c917c026bdc45dea5eeb69ba739a680cfe5a42dd253cf7a77817d454e2"
-      ],
-      "observations": [
-        {
-          "input_id": "8eef36b22e286260c8b7dd75a145af11bc1ea276320c0d6b6574979460bc3076",
-          "version": "16ba38c917c026bdc45dea5eeb69ba739a680cfe5a42dd253cf7a77817d454e2",
-          "title": "Police arrest 10 suspected cultists, recover three motorcycles in Osun",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8eef36b22e286260c8b7dd75a145af11bc1ea276320c0d6b6574979460bc3076"
+        "c4785defd400a1cc1ffadc0feadc2c7de1c26610213838de08f7f6fd6350688e"
       ],
       "channels": [
         "discovery"
@@ -801,7 +799,7 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     }
   ],
-  "remaining_actionable": 25642,
+  "remaining_actionable": 25632,
   "priority_item_ids": [
     "lead:3a97ccbeefacb1e524e099c5",
     "lead:c122fb375a7f53c59fbb03fd",
@@ -811,21 +809,21 @@
     "lead:4640d5429aa34953c51f13f9",
     "lead:53fa0c55de05f207c1858c99",
     "lead:5ca998f7b8944970965b1366",
+    "lead:95ce1285f4e54ee9fadadcfa",
     "lead:53342f67556d9fd13b63584f",
+    "lead:5ed51607b025531e9a8ac168",
+    "lead:e37cf65dc998348697cee41e",
     "lead:e76d8b2ba2bd82bb15ee3cd4",
-    "lead:df7188a973ced775bf65cbd0",
-    "lead:5aa9edc2229807a464c7b2ca",
-    "lead:1db7dc81b90a68ccd9ea1f5a",
-    "lead:36f578d9ef81998c2f841d17"
+    "lead:eb1a115746015d9d222b3ce6"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:46d5a3120c23a3061311feec",
-    "lead:46d8d16521a0e57fba73cde9",
-    "lead:47341754dc9583c017dcad25",
-    "lead:47cf2d035d35e7c18ee2c633",
-    "lead:48f5a186f8e8a1d674f63561",
-    "lead:495517921ddc4df07eaa7b6b"
+    "lead:cc488395689b054568751265",
+    "lead:cd0b5917233cd1e5bf91cf3c",
+    "lead:cd63f136f0c905532b6da7c3",
+    "lead:cd709c84b21862d10d0263b8",
+    "lead:cd93c5082eed8b1e11005325",
+    "lead:cd93c5c509dc984f18ca2a45"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124883

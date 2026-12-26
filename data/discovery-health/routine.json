@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T13:38:02+00:00",
+  "checked_at": "2026-12-26T13:43:44+00:00",
   "lane": "routine",
   "environment": "GitHub Actions",
   "health": [
@@ -151,18 +151,8 @@
     },
     {
       "source_id": "US_FED",
-      "status": "stale",
-      "http_status": 200,
-      "count": 20,
-      "dated_count": 20,
-      "recent_count": 0,
-      "recent_date_only_count": 0,
-      "undated_count": 0,
-      "latest_published_at": "2026-12-21T21:00:00+00:00",
-      "latest_source_date": null,
-      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "method": "rss",
-      "signature": "6bc41d08451876ea86470e53bb07cc9f7256fa4a0f2a6449e5cc471c4589adc8"
+      "status": "backoff",
+      "retry_after": "2026-12-27T13:38:02+00:00"
     },
     {
       "source_id": "AF_RFI",
@@ -313,7 +303,7 @@
       "recent_count": 40,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-26T13:26:46+00:00",
+      "latest_published_at": "2026-12-26T13:34:54+00:00",
       "latest_source_date": null,
       "url": "https://www.tagesschau.de/xml/rss2",
       "method": "rss",
@@ -400,7 +390,7 @@
       "http_status": 200,
       "count": 30,
       "dated_count": 30,
-      "recent_count": 25,
+      "recent_count": 26,
       "recent_date_only_count": 0,
       "undated_count": 0,
       "latest_published_at": "2026-12-26T14:29:11+00:00",
@@ -603,28 +593,18 @@
     },
     {
       "source_id": "PAC_PINA",
-      "status": "stale",
-      "http_status": 200,
-      "count": 13,
-      "dated_count": 13,
-      "recent_count": 0,
-      "recent_date_only_count": 0,
-      "undated_count": 0,
-      "latest_published_at": "2026-12-23T05:00:37+00:00",
-      "latest_source_date": null,
-      "url": "https://pina.com.fj/",
-      "method": "html",
-      "signature": "eed3baae7609a2ab31e265f01856de82854d1cd2fae45b67a9b73cc9b25339b1"
+      "status": "backoff",
+      "retry_after": "2026-12-26T21:38:02+00:00"
     },
     {
       "source_id": "ID_ANTARA",
       "status": "freshness_unknown",
       "http_status": 200,
-      "count": 38,
+      "count": 40,
       "dated_count": 0,
       "recent_count": 0,
       "recent_date_only_count": 0,
-      "undated_count": 38,
+      "undated_count": 40,
       "latest_published_at": null,
       "latest_source_date": null,
       "url": "https://en.antaranews.com/",
@@ -698,18 +678,8 @@
     },
     {
       "source_id": "US_HOUSE_FA",
-      "status": "stale",
-      "http_status": 200,
-      "count": 10,
-      "dated_count": 0,
-      "recent_count": 0,
-      "recent_date_only_count": 0,
-      "undated_count": 0,
-      "latest_published_at": null,
-      "latest_source_date": "2026-12-21",
-      "url": "https://foreignaffairs.house.gov/news",
-      "method": "html",
-      "signature": "888874329766b150f52d7799429695b17f1e7cacb5b9f1f26dc6f8112e28daa6"
+      "status": "backoff",
+      "retry_after": "2026-12-27T13:38:02+00:00"
     },
     {
       "source_id": "US_HOUSE_CCP",
@@ -767,9 +737,9 @@
       "signature": "8ea0b27001020ff8e8583be497ec772ee5c8c9dffa846cf4c6676e2762ee181e"
     }
   ],
-  "observed": 1142,
-  "new_candidates": 29,
-  "retained_candidates": 21750,
+  "observed": 1101,
+  "new_candidates": 3,
+  "retained_candidates": 21753,
   "verified": 0,
   "published": 0,
   "model_calls": 0

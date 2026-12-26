@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T13:38:02+00:00",
+  "checked_at": "2026-12-26T13:43:43+00:00",
   "lane": "urgent",
   "environment": "GitHub Actions",
   "health": [
@@ -62,7 +62,7 @@
       "recent_count": 30,
       "recent_date_only_count": 0,
       "undated_count": 0,
-      "latest_published_at": "2026-12-26T13:33:16+00:00",
+      "latest_published_at": "2026-12-26T13:40:35+00:00",
       "latest_source_date": null,
       "url": "https://aa.com.tr/en/rss/default?cat=live",
       "method": "rss",
@@ -169,17 +169,24 @@
       "signature": "d70b28c0f9257c66caf72bc8a30bffa390d09a341c8dab5481a37ef52fe1bd7b"
     },
     {
-      "source_id": "CN_PEOPLE_SOCIETY",
-      "status": "error",
-      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'society.people.com.cn'. (_ssl.c:1011)>",
-      "url": "https://society.people.com.cn/",
+      "source_id": "CN_XINHUA_TAIWAN",
+      "status": "dated_index",
+      "http_status": 200,
+      "count": 24,
+      "dated_count": 0,
+      "recent_count": 0,
+      "recent_date_only_count": 11,
+      "undated_count": 0,
+      "latest_published_at": null,
+      "latest_source_date": "2026-12-26",
+      "url": "https://www.news.cn/tw/",
       "method": "html",
-      "signature": "528147cf670a1de618bef768a559d335faf8b61a6a69cfb5f576b6e6486608e0"
+      "signature": "eda0e079685afadd00d1cadf7b717f47ab87246ec86f4602f31fcb5d50eaa2b9"
     }
   ],
-  "observed": 177,
-  "new_candidates": 65,
-  "retained_candidates": 4250,
+  "observed": 201,
+  "new_candidates": 25,
+  "retained_candidates": 4275,
   "verified": 0,
   "published": 0,
   "model_calls": 0

@@ -1,0 +1,91 @@
+{
+  "run_id": "20261226-0857-cloud-increment-c",
+  "input_file": "20261226-0857-cloud-increment-c.json",
+  "input_hash": "b73fa0067925deffb1c8b27eca4de21d635c124a8104b01cd431abedb067f488",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-26T00:57:49.722Z",
+  "processed_at": "2026-12-26T00:58:46+00:00",
+  "coverage_notes": "本轮第三小批：三条俄乌优先线索实际打开失败，旧待办尼日利亚另寻国家广播报道并读正文，未绕过证据登记门禁。此前两批已交接；再次读取统一队列与中转状态，未见08:30日报新交接，source_resolution_ids为空。轮换六条已在第一批处置；更新摘要中其他新露出的轮换及优先项未逐篇核读，保留原队列，不虚记审核。",
+  "decisions": [
+    {
+      "lead_id": "lead:ab9a45155f8d2bc06b6b707e",
+      "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
+      "candidate_ids": [
+        "lead:ab9a45155f8d2bc06b6b707e",
+        "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3"
+      ],
+      "lead_versions": [
+        "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18"
+      ],
+      "sources": [
+        {
+          "url": "https://en.lb.ua/news/2026/12/25/56194_us_says_ukraine-russia_christmas.html"
+        }
+      ],
+      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
+      "retry_at": "2026-12-26T04:57:00+00:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:166781f735b73bbfb9f01db4",
+      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "candidate_ids": [
+        "lead:166781f735b73bbfb9f01db4",
+        "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497"
+      ],
+      "lead_versions": [
+        "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
+        }
+      ],
+      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
+      "retry_at": "2026-12-26T04:57:00+00:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:ba334a4624d3ce15c653c9fd",
+      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+      "candidate_ids": [
+        "lead:ba334a4624d3ce15c653c9fd",
+        "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456"
+      ],
+      "lead_versions": [
+        "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406"
+        }
+      ],
+      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
+      "retry_at": "2026-12-26T04:57:00+00:00",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:c4f8be7dfb9bc66e5a8a8eed",
+      "title": "Soldiers repel ISWAP attack on Borno base, kill two ‘IED experts’",
+      "candidate_ids": [
+        "lead:c4f8be7dfb9bc66e5a8a8eed",
+        "e88a352a9c3085380fdf95eed336e5859d0662840af43cc0f0199a3afce68c69"
+      ],
+      "lead_versions": [
+        "cf7a166fdbed2c4847f0e1544688ed4832d09d6da08e478cb6522d8af21beed1"
+      ],
+      "sources": [
+        {
+          "url": "https://punchng.com/soldiers-repel-iswap-attack-on-borno-base-kill-two-ied-experts/"
+        },
+        {
+          "url": "https://von.gov.ng/nigerian-troops-repel-iswap-attack-neutralise-two-militants/"
+        }
+      ],
+      "reason": "到期重新实际核读Punch与12月8日Voice of Nigeria两篇正文；均转述尼军同一发言人同日声明，不是独立来源，且两个域名均不在当前证据登记名单；已查7—8日公开日档未见同一事件。待登记来源或军方原始公开声明，旧事件不冒充今日新增。",
+      "retry_at": "2026-12-27T04:57:00+00:00",
+      "decision": "held"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

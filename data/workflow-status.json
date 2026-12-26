@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T00:53:53+00:00",
+  "generated_at": "2026-12-26T00:55:32+00:00",
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 15,
-      "pending": 24332,
+      "held": 16,
+      "pending": 24328,
       "processed": 673,
       "recheck_due": 200,
       "retry_due": 286,
-      "update_candidate": 40
+      "update_candidate": 43
     },
-    "generated_at": "2026-12-26T00:53:53+00:00",
+    "generated_at": "2026-12-26T00:55:32+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 305,
+      "open": 306,
       "due": 290,
       "closed": 254
     },
@@ -298,39 +298,39 @@
     "remaining_due": 278
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261226-0852-cloud-increment-a.json",
-    "reviewed_at": "2026-12-26T00:53:04.726Z",
+    "audit_file": "data/editorial-runs/20261226-0855-cloud-increment-b.json",
+    "reviewed_at": "2026-12-26T00:54:59.663Z",
     "stored_event_ids": [
-      "20261224-russia-ukraine-christmas-truce"
+      "20261222-australia-west-arthur-wind-approval",
+      "20261223-mexico-inflation-first-half-december",
+      "20261224-kuwait-iraqi-militia-attack-claim",
+      "20261225-iran-hormuz-tanker-mine-claim",
+      "20261225-sudan-ethiopia-unsc-emergency-briefing"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:5963aeed98238e7b01005e74",
-        "reason": "实际打开Samoa Observer来信原链接返回URL not accessible，无法判断是否有超出评论的政策事实。"
-      },
-      {
-        "lead_id": "lead:59d7f198779ed553cb051b9c",
-        "reason": "实际打开RNZ具体原链接返回URL not accessible，未核实领事协助的具体范围和是否涉及政策变化。"
+        "lead_id": "lead:50c0e59277795ea96b71b05f",
+        "reason": "DW具体原文无法访问；实际核读印度国家广播报道，印度外交部称MT AL TARF上两名印度船员失踪。该广播域名不在现有登记清单，且既有阿曼另一油轮事件未公开船名，不能确认是否同一船舶或更新原记录；待登记来源或具名原始海事公告核对。"
       }
     ],
-    "rejected_count": 5
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-26",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "欧洲": {
         "new_publications": 3,
@@ -345,34 +345,34 @@
         "target_gap": 7
       },
       "美洲": {
-        "new_publications": 4,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 4,
         "older_backfills": 1,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "非洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "大洋洲": {
-        "new_publications": 3,
+        "new_publications": 4,
         "recent_new_events": 3,
-        "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "older_backfills": 1,
+        "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -399,11 +399,13 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20261224-kuwait-iraqi-militia-attack-claim",
+        "20261225-iran-hormuz-tanker-mine-claim",
         "20261225-israel-nimrodi-investigation-release"
       ],
-      "distinct_events": 1,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 2
     },
     "胡塞沙特战区": {
       "event_ids": [

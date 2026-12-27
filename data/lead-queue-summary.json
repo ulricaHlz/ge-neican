@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T22:59:18+00:00",
+  "generated_at": "2026-12-27T23:05:13+00:00",
   "counts": {
-    "held": 84,
+    "held": 82,
     "pending": 25923,
-    "processed": 837,
-    "recheck_due": 216,
+    "processed": 835,
+    "recheck_due": 220,
     "retry_due": 315,
     "update_candidate": 35
   },
   "items": [
     {
-      "lead_id": "lead:ec7d2a9c7bcbd50fcb3549df",
-      "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+      "lead_id": "lead:2ae79ed76a140356a511e186",
+      "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
       "urls": [
-        "https://aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642"
+        "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,40 +22,323 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fae0f9fd4d04536d8ec040f5ac6df7a5dd7f3c37a5055e3fe82045e0c0c726e6"
+        "50072852aae70b745f458db3a4da2aa6f0642d8b6f7bdde5f3c3b40168ba887d"
       ],
       "observations": [
         {
-          "input_id": "689cd32e30d88203f10308563d402943ce7da05b4b55147e39a23ae90af6e54a",
-          "version": "fae0f9fd4d04536d8ec040f5ac6df7a5dd7f3c37a5055e3fe82045e0c0c726e6",
-          "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+          "input_id": "f986102648f3a6b677c69a452ff49826c08aab54fbf8d9debaeba8215e295c4a",
+          "version": "50072852aae70b745f458db3a4da2aa6f0642d8b6f7bdde5f3c3b40168ba887d",
+          "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
           "needs_review": true,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "689cd32e30d88203f10308563d402943ce7da05b4b55147e39a23ae90af6e54a"
+        "f986102648f3a6b677c69a452ff49826c08aab54fbf8d9debaeba8215e295c4a"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "AA具体原文无法访问，不能仅凭标题关闭或更新孕产妇统计。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T23:00:25.785000+00:00",
       "related_event_ids": [
-        "20261226-gaza-maternal-health-ministry-report"
+        "20261227-australia-plastics-recycling-capacity-risk"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T05:31:41+00:00",
+      "latest_observed_at": "2026-12-26T20:04:54+00:00",
+      "first_seen_at": "2026-12-26T20:04:54+00:00"
+    },
+    {
+      "lead_id": "lead:31d46c1ac5c8239e60152ff3",
+      "title": "Japan agrees to begin talks with Ghana on possible visa-waiver arrangement",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/japan-agrees-to-begin-talks-with-ghana-on-possible-visa-waiver-arrangement.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "07e2011cf5b130bfae5f60071af2280e221ab00a7f33adbf1a78475187c686fe"
+      ],
+      "observations": [
+        {
+          "input_id": "456e73005cd7b3cbb9405e32dfb718cec2ea9d35d5de900a0e94b5dce0d9e5a0",
+          "version": "07e2011cf5b130bfae5f60071af2280e221ab00a7f33adbf1a78475187c686fe",
+          "title": "Japan agrees to begin talks with Ghana on possible visa-waiver arrangement",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "456e73005cd7b3cbb9405e32dfb718cec2ea9d35d5de900a0e94b5dce0d9e5a0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T23:00:25.785000+00:00",
+      "related_event_ids": [
+        "20261226-ghana-japan-visa-waiver-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T20:04:54+00:00",
+      "first_seen_at": "2026-12-26T20:04:54+00:00"
+    },
+    {
+      "lead_id": "lead:8cd560ebc6f7bfd1f05b0866",
+      "title": "Plafonarea prețului la gaze ar putea continua până în 2028",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/romania/plafonarea-pretului-la-gaze-ar-putea-continua-pana-in-2028-id239661.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "492505c2caf268c3f62069d4b0e440cb136a376da80456faa889ff0c42fcd532"
+      ],
+      "observations": [
+        {
+          "input_id": "058d95285f69459792a2a79cf20c6f60e106cbabcd6935a13416a26501abcdb3",
+          "version": "492505c2caf268c3f62069d4b0e440cb136a376da80456faa889ff0c42fcd532",
+          "title": "Plafonarea prețului la gaze ar putea continua până în 2028",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "058d95285f69459792a2a79cf20c6f60e106cbabcd6935a13416a26501abcdb3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T23:00:25.785000+00:00",
+      "related_event_ids": [
+        "20261226-romania-gas-price-cap-proposal"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T20:04:54+00:00",
+      "first_seen_at": "2026-12-26T20:04:54+00:00"
+    },
+    {
+      "lead_id": "lead:8bbaa4bbcb4e9e765727263d",
+      "title": "Iran designates Australian navy ‘terrorist organization’ in retaliation",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/iran-designates-australian-navy-terrorist-organization-in-retaliation/4171273"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7e0047b351ad33f5f3e8d3fdeb47c43dab29a0c1fa56c73aae65c7225f0f7535"
+      ],
+      "observations": [
+        {
+          "input_id": "ec557b27976f47cc163c4ef14db795c117760e7bb7de8eef5663f8439113e3a3",
+          "version": "7e0047b351ad33f5f3e8d3fdeb47c43dab29a0c1fa56c73aae65c7225f0f7535",
+          "title": "Iran designates Australian navy ‘terrorist organization’ in retaliation",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ec557b27976f47cc163c4ef14db795c117760e7bb7de8eef5663f8439113e3a3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T23:00:25.785000+00:00",
+      "related_event_ids": [
+        "20261225-iran-australia-navy-designation"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T20:04:52+00:00",
+      "first_seen_at": "2026-12-26T20:04:52+00:00"
+    },
+    {
+      "lead_id": "lead:989509446b86f9e6bcebc4a2",
+      "title": "Palestine rejects Milei’s accusations linking Palestinians to Argentina bombings",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/palestine-rejects-milei-s-accusations-linking-palestinians-to-argentina-bombings/4171290"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "10b3a3ce7321b6d47e27928f390732d2f43c1639b65d5b2c1e66ec696a3a8380"
+      ],
+      "observations": [
+        {
+          "input_id": "24e07be0da1bc317553b3812e448628ad40c7fd21aa58aaa9eeee02cdf0a3f7c",
+          "version": "10b3a3ce7321b6d47e27928f390732d2f43c1639b65d5b2c1e66ec696a3a8380",
+          "title": "Palestine rejects Milei’s accusations linking Palestinians to Argentina bombings",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "24e07be0da1bc317553b3812e448628ad40c7fd21aa58aaa9eeee02cdf0a3f7c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T23:00:25.785000+00:00",
+      "related_event_ids": [
+        "20261225-palestine-argentina-diplomatic-dispute"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T20:04:52+00:00",
+      "first_seen_at": "2026-12-26T20:04:52+00:00"
+    },
+    {
+      "lead_id": "lead:be902d84e5564ef084caef7e",
+      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
+      "urls": [
+        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
+      ],
+      "observations": [
+        {
+          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
+          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
+          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T13:00:28.674000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:f8f116bdab1c99a5d2431484",
+      "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/26/56300_cuba_may_acquired_attack_drones.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419"
+      ],
+      "observations": [
+        {
+          "input_id": "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a",
+          "version": "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419",
+          "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB具体文章访问失败，已核读12月25日华盛顿邮报原文：该主张出自匿名了解美国情报人士，未确认实际取得及能力；现有古巴美军训练事件不证明此主张，且原文域名不在当前登记归属来源清单。",
+      "retry_at": "2026-12-27T12:58:33.742000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:0fdd41b9228431731fb39daa",
+      "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+      "urls": [
+        "https://www.aa.com.tr/en/russia-ukraine-war/2-killed-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b"
+      ],
+      "observations": [
+        {
+          "input_id": "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139",
+          "version": "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b",
+          "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开AA新版标题链接失败；文章编号与既有停火报道相同，但标题死亡人数从1变2，尚无法核对新增死亡地点与统计范围，不能据此覆盖既有数字。",
+      "retry_at": "2026-12-27T16:56:52.873000+00:00",
+      "related_event_ids": [
+        "20261224-russia-ukraine-christmas-truce"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
       "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:36de978eaa9fa54c20114578",
-      "title": "Russian Drones Attack Kyiv Region, Setting Lorries Ablaze in Bucha District",
+      "lead_id": "lead:4c163bc906e71def334e76ba",
+      "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
       "urls": [
-        "https://en.lb.ua/news/2026/12/26/56382_russian_drones_attack_kyiv.html"
+        "https://www.aa.com.tr/en/asia-pacific/16-houses-destroyed-residents-evacuated-as-wildfire-burns-on-new-zealand-south-island/4171774"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -63,38 +346,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d9d2cec9ad00e8e6fe64b46dc5c403a2b0569b125a44984ef13658e9675e4b9c"
+        "738670c04303cfa8444ef5e99616f351da461ddf963441b8116f32b333dd4297"
       ],
       "observations": [
         {
-          "input_id": "d8b283c02ad32f3b5424f38a9306231aa93498a28408ca3e8d8bd8b2f1330d3f",
-          "version": "d9d2cec9ad00e8e6fe64b46dc5c403a2b0569b125a44984ef13658e9675e4b9c",
-          "title": "Russian Drones Attack Kyiv Region, Setting Lorries Ablaze in Bucha District",
+          "input_id": "cf22710e7908eed3de4c79cc54aa6b7ef97183e6d1c37eea6718e29cd3ebac77",
+          "version": "738670c04303cfa8444ef5e99616f351da461ddf963441b8116f32b333dd4297",
+          "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "d8b283c02ad32f3b5424f38a9306231aa93498a28408ca3e8d8bd8b2f1330d3f"
+        "cf22710e7908eed3de4c79cc54aa6b7ef97183e6d1c37eea6718e29cd3ebac77"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "LB.ua布恰具体原文返回不可访问；替代检索未取得同一事件可靠完整正文。",
+      "reason": "AA原链接不可访问；已实际核读The Star转引Bernama-Anadolu，确认同一西梅尔顿山火，并报控制率70%，但该域名未登记；需可核读已登记来源或消防部门原稿。",
       "retry_at": "2026-12-27T20:50:27.532000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:5a6dd1422ef44cc54cc1ccd7",
-      "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+      "lead_id": "lead:5f85572f50cb33bf49062ec7",
+      "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
       "urls": [
-        "https://www.channelnewsasia.com/world/paraguay-evacuate-town-flood-el-nino-6737751"
+        "https://aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -102,235 +385,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0cb1599e41717d41266eb6265f35dd1d091cbebc08f60b6424edb4d1110b5ef2"
+        "a213ba6d31fce18daf665255ac08c64ca19bb0cf86664f444dfc60e74ae31658"
       ],
       "observations": [
         {
-          "input_id": "780dff94977f9073d4c4f2bbd61192b851aefef1ba18e9c4bef2e02fcb403f90",
-          "version": "0cb1599e41717d41266eb6265f35dd1d091cbebc08f60b6424edb4d1110b5ef2",
-          "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+          "input_id": "9f1fcff8bd32593b7af48fa5e06d9fcfe8a9edf95573aacaad7ea58b7d52c4cc",
+          "version": "a213ba6d31fce18daf665255ac08c64ca19bb0cf86664f444dfc60e74ae31658",
+          "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "780dff94977f9073d4c4f2bbd61192b851aefef1ba18e9c4bef2e02fcb403f90"
+        "9f1fcff8bd32593b7af48fa5e06d9fcfe8a9edf95573aacaad7ea58b7d52c4cc"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T20:47:22.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
-      "lead_id": "lead:a3ba717b1d071bd7b93364c9",
-      "title": "Russian Drone Attack on Mykolaiv Injures Two Men",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56368_russian_drone_attack_mykolaiv.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c083262a7ddcfbcdfe861d8b376552c8d8a0d30eb755bbd56523fe580749b968"
-      ],
-      "observations": [
-        {
-          "input_id": "646815909134358f84e60a5d877e511053122b102135a766e6f41b28826a22d2",
-          "version": "c083262a7ddcfbcdfe861d8b376552c8d8a0d30eb755bbd56523fe580749b968",
-          "title": "Russian Drone Attack on Mykolaiv Injures Two Men",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "646815909134358f84e60a5d877e511053122b102135a766e6f41b28826a22d2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua尼古拉耶夫具体原文不可访问；检索结果多为较早其他行动。",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
-      "lead_id": "lead:cae7de75d5af8111b26c352b",
-      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-      "urls": [
-        "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5f89ab7a33fc01bc07796f651a60ab126e29fc8f8fcd517d1b91b7ea6599b5e8"
-      ],
-      "observations": [
-        {
-          "input_id": "d1e143f3cc9cdcb966cec170aa9ae6099730ff3d24d79af92a171a03438ef60d",
-          "version": "5f89ab7a33fc01bc07796f651a60ab126e29fc8f8fcd517d1b91b7ea6599b5e8",
-          "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d1e143f3cc9cdcb966cec170aa9ae6099730ff3d24d79af92a171a03438ef60d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "France24具体报道不可访问，虽已有同一停火后事件档案，不能确认本候选是否另有更新。",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
-      "lead_id": "lead:d75bec5e585c87a608d04a33",
-      "title": "Rivne Region Hit by Another Mass Attack, Buildings Damaged (Updated)",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56366_rivne_region_hit_another_mass.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "65484e37f37e1cb79b192955f7d272233da6ad9ed8560ad43796628b201a7f80"
-      ],
-      "observations": [
-        {
-          "input_id": "04afbce62684076c04ae6007d010ee8976e8b60ec531f473034f07e10a022a12",
-          "version": "65484e37f37e1cb79b192955f7d272233da6ad9ed8560ad43796628b201a7f80",
-          "title": "Rivne Region Hit by Another Mass Attack, Buildings Damaged (Updated)",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "04afbce62684076c04ae6007d010ee8976e8b60ec531f473034f07e10a022a12"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua罗夫诺具体更新稿不可访问；无法核对其损失范围。",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
-      "lead_id": "lead:e75f950c203b6b6b0f11e4d7",
-      "title": "Attack on Energy Facility Cuts Power to Dnipro and Parts of Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56372_attack_energy_facility_cuts.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bdb996dd2c31a090f2dc7198e4eea699c5996f9a003d0851e1f4fea97e1fbc36"
-      ],
-      "observations": [
-        {
-          "input_id": "a01f2864d989f82316bc83f1c24aad763a311d2dd2425891e7255b61c429a243",
-          "version": "bdb996dd2c31a090f2dc7198e4eea699c5996f9a003d0851e1f4fea97e1fbc36",
-          "title": "Attack on Energy Facility Cuts Power to Dnipro and Parts of Region",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a01f2864d989f82316bc83f1c24aad763a311d2dd2425891e7255b61c429a243"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua及Ukrinform具体报道两次打开失败；搜索返回正文片段但不能当作已完成原文核读。",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
-      "lead_id": "lead:8deb6e2c1d160c93f79c8f0c",
-      "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/11-palestinians-injured-in-israeli-occupiers-attack-west-bank-raid/4171304"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4ac4e0a7e817754868b2ab45d905ce603a4b37e00f7adbaee83e2766642909ef"
-      ],
-      "observations": [
-        {
-          "input_id": "56b149f8a34915b9d549172cb6e805fb94c248c1418d6496e013ae134dd1fbc9",
-          "version": "4ac4e0a7e817754868b2ab45d905ce603a4b37e00f7adbaee83e2766642909ef",
-          "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "56b149f8a34915b9d549172cb6e805fb94c248c1418d6496e013ae134dd1fbc9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
+      "retry_at": "2026-12-27T22:54:38.745000+00:00",
       "related_event_ids": [
-        "20261225-west-bank-hebron-nablus-raid-reports"
+        "20261225-israel-nimrodi-military-investigation"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:52+00:00",
-      "first_seen_at": "2026-12-26T20:04:52+00:00"
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:baa1ed47ff9cdd53ce4047a0",
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "lead_id": "lead:87a8b2049c33a62b18417665",
+      "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+        "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -338,79 +426,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f00e78745121721fc56f0c294cc47b02e3d938cfdef94bdd28e6c29379e0b2c9"
+        "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448"
       ],
       "observations": [
         {
-          "input_id": "562d13f30ff147559c13e29efe66c4585c57666592e8c083fffe41e7e9aab395",
-          "version": "f00e78745121721fc56f0c294cc47b02e3d938cfdef94bdd28e6c29379e0b2c9",
-          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "input_id": "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e",
+          "version": "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448",
+          "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
           "needs_review": true,
-          "decision": "approved"
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "562d13f30ff147559c13e29efe66c4585c57666592e8c083fffe41e7e9aab395"
+        "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T20:47:22.840000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:52+00:00",
-      "first_seen_at": "2026-12-26T20:04:52+00:00"
-    },
-    {
-      "lead_id": "lead:c106df6cff4bb9a77ffcb5b2",
-      "title": "Electrolux detects credit card skimming attack in Australia after nearly 4 months",
-      "urls": [
-        "https://www.aa.com.tr/en/asia-pacific/electrolux-detects-credit-card-skimming-attack-in-australia-after-nearly-4-months/4171976"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "dd300f38f2758b281cab377f846ba7c9aba540051da0c8f983ff39c96a0f11fc"
-      ],
-      "observations": [
-        {
-          "input_id": "41c5091061def513b775f9227fbd43a9dd67b6d72e3698eb3e72cc1e0f83bc3d",
-          "version": "dd300f38f2758b281cab377f846ba7c9aba540051da0c8f983ff39c96a0f11fc",
-          "title": "Electrolux detects credit card skimming attack in Australia after nearly 4 months",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "41c5091061def513b775f9227fbd43a9dd67b6d72e3698eb3e72cc1e0f83bc3d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
+      "status": "retry_due",
+      "reason": "本轮打开AA具体原文返回不可访问，无法比较既有港口袭击记录的新进展。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [
-        "20261225-australia-electrolux-payment-security-incident"
+        "20261225-yemen-ras-isa-fuel-port-strike"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:52+00:00",
-      "first_seen_at": "2026-12-26T20:04:52+00:00"
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:e749a8b715927db09cf1c678",
-      "title": "56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border",
+      "lead_id": "lead:bbe016af4513d5f526131f46",
+      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
       "urls": [
-        "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027"
+        "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -418,77 +467,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ea42d038dcabe28003227575131f183a9df86978d7a9e93be4317c9cf73d1f61"
+        "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9"
       ],
       "observations": [
         {
-          "input_id": "581e18a5b8cad9ade97c86e257246ff4ad7db0b35c2763a1ab2509f9edf766a4",
-          "version": "ea42d038dcabe28003227575131f183a9df86978d7a9e93be4317c9cf73d1f61",
-          "title": "56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "581e18a5b8cad9ade97c86e257246ff4ad7db0b35c2763a1ab2509f9edf766a4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:52+00:00",
-      "first_seen_at": "2026-12-26T20:04:52+00:00"
-    },
-    {
-      "lead_id": "lead:a720b377ffea1bc287fad539",
-      "title": "Hackers Attack Website of French Town La Ciotat",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56342_hackers_attack_website_french.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "75bbeaf965bbb286e2439b8df8012d903fe41b2f1291bf717de0509467edc11a"
-      ],
-      "observations": [
-        {
-          "input_id": "11ddf0f244bb5840fa123e52ce786706c14553ac9268d9659864e8fb8cb0c9de",
-          "version": "75bbeaf965bbb286e2439b8df8012d903fe41b2f1291bf717de0509467edc11a",
-          "title": "Hackers Attack Website of French Town La Ciotat",
+          "input_id": "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239",
+          "version": "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9",
+          "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "11ddf0f244bb5840fa123e52ce786706c14553ac9268d9659864e8fb8cb0c9de"
+        "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对法国市政网站的具体原文，不依据标题入库。",
-      "retry_at": "2026-12-27T16:56:52.873000+00:00",
-      "related_event_ids": [],
+      "reason": "本轮打开AA具体原文失败，尚无法核对新的苏丹表态与已收录安理会事件的差异。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [
+        "20261225-sudan-ethiopia-unsc-emergency-briefing"
+      ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T14:51:36+00:00",
-      "first_seen_at": "2026-12-26T14:51:36+00:00"
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:76b5efec788d5f5dbfee92f7",
-      "title": "One Killed in Russian Drone Attack on Kharkiv",
+      "lead_id": "lead:c1fa666115c642b6263a4868",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
       "urls": [
-        "https://en.lb.ua/news/2026/12/26/56322_killed_russian_drone_attack.html"
+        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -496,38 +508,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f1bed72a2555e6a62a2e2ab7e924fabee00e4728988cca7c322dd5bbbedae6b1"
+        "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985"
       ],
       "observations": [
         {
-          "input_id": "bfa48b92da9d3ac26f79ed14243f28bec68dca67f9a3b94840462e2e7efbcc9f",
-          "version": "f1bed72a2555e6a62a2e2ab7e924fabee00e4728988cca7c322dd5bbbedae6b1",
-          "title": "One Killed in Russian Drone Attack on Kharkiv",
+          "input_id": "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b",
+          "version": "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985",
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "bfa48b92da9d3ac26f79ed14243f28bec68dca67f9a3b94840462e2e7efbcc9f"
+        "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对哈尔科夫伤亡的具体原文，不依据标题入库。",
-      "retry_at": "2026-12-27T16:56:52.873000+00:00",
+      "reason": "本轮打开半岛电视台原文失败，尚无法核对与已有乍得军方通报是否有新进展。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T13:38:02+00:00",
-      "first_seen_at": "2026-12-26T13:38:02+00:00"
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:d592e1f3714de8bc83aced04",
-      "title": "7 civilians killed, 60 injured in Houthi attack on school in Yemen’s Taiz: Army",
+      "lead_id": "lead:f06920c498f2915c4bcec656",
+      "title": "Boko Haram attack kills 56 Chadian soldiers",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823"
+        "https://www.ynetnews.com/article/hjlge7tbxg"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -535,77 +547,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fb261ec34a8ca1c345c466a356368143e1bcfa33be7215f84ad47d7f728dceec"
+        "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03"
       ],
       "observations": [
         {
-          "input_id": "7004f4bafffa67b94917e79eb29c87d1f86e06a52f0ce8c605c83c74881b0364",
-          "version": "fb261ec34a8ca1c345c466a356368143e1bcfa33be7215f84ad47d7f728dceec",
-          "title": "7 civilians killed, 60 injured in Houthi attack on school in Yemen’s Taiz: Army",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "7004f4bafffa67b94917e79eb29c87d1f86e06a52f0ce8c605c83c74881b0364"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T16:56:52.873000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T13:38:02+00:00",
-      "first_seen_at": "2026-12-26T13:38:02+00:00"
-    },
-    {
-      "lead_id": "lead:a599a1e587000501108894ff",
-      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176"
-      ],
-      "observations": [
-        {
-          "input_id": "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac",
-          "version": "b5d4a0c035f6a3e4b387e789488dc6a462a503fb2478f50b61533ec813791176",
-          "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+          "input_id": "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd",
+          "version": "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03",
+          "title": "Boko Haram attack kills 56 Chadian soldiers",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac"
+        "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "视频页面仅提供简短说明，未取得完整转录，无法核对平台声明与具体责任，不发布。",
-      "retry_at": "2026-12-17T08:55:53.425000+00:00",
+      "reason": "Ynet具体报道无法访问，不能判断与已有事件是否存在增量。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-13T07:36:56+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:c1c15d484a6ed7121e9207de",
-      "title": "Escaped tiger recaptured alive in India",
+      "lead_id": "lead:8bc1c592ea0136dcd3ae8cea",
+      "title": "Only AL bows to Delhi: Rizvi",
       "urls": [
-        "https://www.aa.com.tr/en/asia-pacific/tiger-recaptured-alive-after-escaping-wildlife-rehabilitation-center-in-southern-india/4157185"
+        "https://www.thedailystar.net/news/politics/news/only-al-bows-delhi-rizvi-4359401"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +586,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1f1fa0e87a26a4dee4fa205a7d7921c51bee014161e21045b9a1af5179ba9b91"
+        "218fff6c0ddf828d5d2cd7e3ae62d98e84975fb2677108fbbfa9256314a04382"
       ],
       "observations": [
         {
-          "input_id": "11393157281e643f74d3f158f6bbf59d3257736b0d7c61b1177fba1fec5625e9",
-          "version": "1f1fa0e87a26a4dee4fa205a7d7921c51bee014161e21045b9a1af5179ba9b91",
-          "title": "Escaped tiger recaptured alive in India",
+          "input_id": "39118dfad31051ca08824b9a5c0cf98a8713037f135189629737caf9e8ae27f8",
+          "version": "218fff6c0ddf828d5d2cd7e3ae62d98e84975fb2677108fbbfa9256314a04382",
+          "title": "Only AL bows to Delhi: Rizvi",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "11393157281e643f74d3f158f6bbf59d3257736b0d7c61b1177fba1fec5625e9"
+        "39118dfad31051ca08824b9a5c0cf98a8713037f135189629737caf9e8ae27f8"
       ],
       "channels": [
         "discovery"
@@ -637,14 +610,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T13:14:42+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:c61c979aae70bbbf70902965",
-      "title": "Tel Aviv sees rival rallies over Eisenkot government after Netanyahu’s ouster",
+      "lead_id": "lead:8c661c49ec7f6809d055149e",
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
       "urls": [
-        "https://aa.com.tr/en/middle-east/tel-aviv-sees-rival-rallies-over-eisenkot-government-after-netanyahu-s-ouster/4157112"
+        "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +625,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2cd1c9f180b77fbc968b7c764c796d1a383498f1ec880950bdb6d14b7b4732cb"
+        "0449fb1b4098daa2ba8ddcc47d5cc75fa97ea2779cc865a802a85d310c9bf5fc"
       ],
       "observations": [
         {
-          "input_id": "f5fa250fedf7c89ee2fea0dc174781b4227f66d298203404e75292f95dcb3813",
-          "version": "2cd1c9f180b77fbc968b7c764c796d1a383498f1ec880950bdb6d14b7b4732cb",
-          "title": "Tel Aviv sees rival rallies over Eisenkot government after Netanyahu’s ouster",
+          "input_id": "316b9aa36c46497cd84e07ae593065a8448be6cd2cd79410eec5be7ac296b2b4",
+          "version": "0449fb1b4098daa2ba8ddcc47d5cc75fa97ea2779cc865a802a85d310c9bf5fc",
+          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f5fa250fedf7c89ee2fea0dc174781b4227f66d298203404e75292f95dcb3813"
+        "316b9aa36c46497cd84e07ae593065a8448be6cd2cd79410eec5be7ac296b2b4"
       ],
       "channels": [
         "discovery"
@@ -676,14 +649,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T19:36:51+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:c9684d3dd7f257816051724d",
-      "title": "Data breach exposes personal details of 500,000 Ryanair passengers",
+      "lead_id": "lead:8fb10b9894aa20444017cd48",
+      "title": "News Tubuna stresses need for food security. The Assistant Minister for Agriculture, Waterways and Sugar Industry, Sakiusa Tubuna is urging households to strengthen their food security. December 13, 2026 8:03 am",
       "urls": [
-        "https://www.aa.com.tr/en/world/data-breach-exposes-personal-details-of-500-000-ryanair-passengers/4157088"
+        "https://www.fbcnews.com.fj/news/tubuna-stresses-need-for-food-security/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +664,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ea1f2b1cb8e23a5d279fd8ea945049622242e5417c8c3df5f1e75b47ca2e1d2b"
+        "cf50a41fbc347e16a5d00014c712c857b85b69b24c0d41106487f538f3667d1d"
       ],
       "observations": [
         {
-          "input_id": "1c41b3bd40df27bce4cb567496fbb75d0c42b2a35357e88ae2649994920b260a",
-          "version": "ea1f2b1cb8e23a5d279fd8ea945049622242e5417c8c3df5f1e75b47ca2e1d2b",
-          "title": "Data breach exposes personal details of 500,000 Ryanair passengers",
+          "input_id": "ae76a654e37757dbd9ac7a8e71db7390f1e30c6023f7fa4ae9f6060c7fe9dc1d",
+          "version": "cf50a41fbc347e16a5d00014c712c857b85b69b24c0d41106487f538f3667d1d",
+          "title": "News Tubuna stresses need for food security. The Assistant Minister for Agriculture, Waterways and Sugar Industry, Sakiusa Tubuna is urging households to strengthen their food security. December 13, 2026 8:03 am",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1c41b3bd40df27bce4cb567496fbb75d0c42b2a35357e88ae2649994920b260a"
+        "ae76a654e37757dbd9ac7a8e71db7390f1e30c6023f7fa4ae9f6060c7fe9dc1d"
       ],
       "channels": [
         "discovery"
@@ -715,14 +688,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T07:36:56+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:cda1fbc12624a75868b4a408",
-      "title": "89% of Gaza journalists lose archives, 96% of media institutions scale back operations: Study",
+      "lead_id": "lead:8fbd1576dc6fc913fe4b4e79",
+      "title": "Busia Governor lauds Community Health Promoters for reducing malaria cases",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/89-of-gaza-journalists-lose-archives-96-of-media-institutions-scale-back-operations-study/4157150"
+        "https://www.kenyanews.go.ke/busia-governor-lauds-community-health-promoters-for-reducing-malaria-cases/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +703,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "978f1c7d89abd471596d29b94a1e1bb01429998bef5bc1fc477538b67a945c9b"
+        "a168f2db0cae6fb5bd1ebac4e4efe57aa5f729a96f0c368ebed08a9474f21226"
       ],
       "observations": [
         {
-          "input_id": "88c92e900fd0cbcdc97886cdb205b5c6ad0c78acb92fd6826e16a1d6a0e6c12a",
-          "version": "978f1c7d89abd471596d29b94a1e1bb01429998bef5bc1fc477538b67a945c9b",
-          "title": "89% of Gaza journalists lose archives, 96% of media institutions scale back operations: Study",
+          "input_id": "aaf3fe72023a07fe3467a8d2e09066a9d97a76fa505a971aff964409247c2ee8",
+          "version": "a168f2db0cae6fb5bd1ebac4e4efe57aa5f729a96f0c368ebed08a9474f21226",
+          "title": "Busia Governor lauds Community Health Promoters for reducing malaria cases",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "88c92e900fd0cbcdc97886cdb205b5c6ad0c78acb92fd6826e16a1d6a0e6c12a"
+        "aaf3fe72023a07fe3467a8d2e09066a9d97a76fa505a971aff964409247c2ee8"
       ],
       "channels": [
         "discovery"
@@ -754,14 +727,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T07:36:56+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:cf04f8a951d93043d01ddc54",
-      "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+      "lead_id": "lead:916cfe0fb3cc4d3732377065",
+      "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
       "urls": [
-        "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss"
+        "https://www.thedailystar.net/news/crime-justice/news/si-injured-al-attack-barguna-pistol-snatched-4359296"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +742,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6e9e8a0c0291ceb4542dd4a44df56e370ab68a1d09c2d9b45164f23b8896b597"
+        "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417"
       ],
       "observations": [
         {
-          "input_id": "aa35af007ef3210ebc7f4a66362f5d017962b89526ee8ec948aa751bee50433a",
-          "version": "6e9e8a0c0291ceb4542dd4a44df56e370ab68a1d09c2d9b45164f23b8896b597",
-          "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+          "input_id": "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5",
+          "version": "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417",
+          "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "再次访问Daily Star失败，地方案件的影响和责任未核对。",
+      "retry_at": "2026-12-17T12:50:06.837000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:92dd29f7c726dfb879d15090",
+      "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india/4157030"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a2ed8d2e642d710c204f4871699bdee2b2192217856e8c05f3c35a34d09415ed"
+      ],
+      "observations": [
+        {
+          "input_id": "8431ef0c01e4afd7cbf443fed2ee99c6a1292a4f95b940e0a752216b5c9a5d4f",
+          "version": "a2ed8d2e642d710c204f4871699bdee2b2192217856e8c05f3c35a34d09415ed",
+          "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "aa35af007ef3210ebc7f4a66362f5d017962b89526ee8ec948aa751bee50433a"
+        "8431ef0c01e4afd7cbf443fed2ee99c6a1292a4f95b940e0a752216b5c9a5d4f"
       ],
       "channels": [
         "discovery"
@@ -793,35 +805,35 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T07:36:56+00:00",
-      "first_seen_at": "2026-12-13T07:36:56+00:00"
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
     }
   ],
-  "remaining_actionable": 26469,
+  "remaining_actionable": 26473,
   "priority_item_ids": [
-    "lead:ec7d2a9c7bcbd50fcb3549df",
-    "lead:36de978eaa9fa54c20114578",
-    "lead:5a6dd1422ef44cc54cc1ccd7",
-    "lead:a3ba717b1d071bd7b93364c9",
-    "lead:cae7de75d5af8111b26c352b",
-    "lead:d75bec5e585c87a608d04a33",
-    "lead:e75f950c203b6b6b0f11e4d7",
-    "lead:8deb6e2c1d160c93f79c8f0c",
-    "lead:baa1ed47ff9cdd53ce4047a0",
-    "lead:c106df6cff4bb9a77ffcb5b2",
-    "lead:e749a8b715927db09cf1c678",
-    "lead:a720b377ffea1bc287fad539",
-    "lead:76b5efec788d5f5dbfee92f7",
-    "lead:d592e1f3714de8bc83aced04"
+    "lead:2ae79ed76a140356a511e186",
+    "lead:31d46c1ac5c8239e60152ff3",
+    "lead:8cd560ebc6f7bfd1f05b0866",
+    "lead:8bbaa4bbcb4e9e765727263d",
+    "lead:989509446b86f9e6bcebc4a2",
+    "lead:be902d84e5564ef084caef7e",
+    "lead:f8f116bdab1c99a5d2431484",
+    "lead:0fdd41b9228431731fb39daa",
+    "lead:4c163bc906e71def334e76ba",
+    "lead:5f85572f50cb33bf49062ec7",
+    "lead:87a8b2049c33a62b18417665",
+    "lead:bbe016af4513d5f526131f46",
+    "lead:c1fa666115c642b6263a4868",
+    "lead:f06920c498f2915c4bcec656"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:a599a1e587000501108894ff",
-    "lead:c1c15d484a6ed7121e9207de",
-    "lead:c61c979aae70bbbf70902965",
-    "lead:c9684d3dd7f257816051724d",
-    "lead:cda1fbc12624a75868b4a408",
-    "lead:cf04f8a951d93043d01ddc54"
+    "lead:8bc1c592ea0136dcd3ae8cea",
+    "lead:8c661c49ec7f6809d055149e",
+    "lead:8fb10b9894aa20444017cd48",
+    "lead:8fbd1576dc6fc913fe4b4e79",
+    "lead:916cfe0fb3cc4d3732377065",
+    "lead:92dd29f7c726dfb879d15090"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124889

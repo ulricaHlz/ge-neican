@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T08:54:30+00:00",
+  "generated_at": "2026-12-27T08:56:57+00:00",
   "counts": {
-    "open": 377,
-    "due": 357,
+    "open": 378,
+    "due": 360,
     "closed": 283
   },
   "due_items": [
@@ -328,7 +328,7 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 345,
+  "remaining_due": 348,
   "open_items": [
     {
       "lead_id": "lead:339a1ab7272c1e47612afc81",
@@ -8405,7 +8405,7 @@
       "reason": "CBC具体URL无法访问；已找到AP/Reuters同主题报道，尚不能核实CBC版本具体增量。",
       "last_reviewed_at": "2026-12-27T04:55:36.103Z",
       "retry_at": "2026-12-27T08:55:36+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
       ],
@@ -8425,7 +8425,7 @@
       "reason": "PBS具体链接不可访问；已找到AP同题报道，但尚未核读其具体正文与PBS版本。",
       "last_reviewed_at": "2026-12-27T04:55:36.103Z",
       "retry_at": "2026-12-27T08:55:36+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
       ],
@@ -8445,7 +8445,7 @@
       "reason": "DW具体直播页不可访问；另找到12月14日及24日不同船舶事件，需核读具体船名及日期后匹配。",
       "last_reviewed_at": "2026-12-27T04:55:36.103Z",
       "retry_at": "2026-12-27T08:55:36+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
       ],
@@ -8792,6 +8792,28 @@
         "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e"
       ],
       "audit_file": "data/editorial-runs/20261227-1650-afternoon-c-085335206.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:5c2708912fdb7921e9cb94a5",
+      "title": "Nigeria’s FX turnover rebounds to $14.86bn",
+      "reason": "核读Punch 25日正文，统计为11月市场成交额，需取得FMDQ原始发布或已登记来源具体报道；Punch域名不在当前证据政策登记。",
+      "last_reviewed_at": "2026-12-27T08:56:13.386Z",
+      "retry_at": "2026-12-27T12:56:13+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://punchng.com/nigerias-fx-turnover-rebounds-to-14-86bn/"
+        }
+      ],
+      "lead_versions": [
+        "ae28d1c0c59aa13f0052ba73ab3f26f6a81232eaaff14b51cf022b2431ab330b"
+      ],
+      "candidate_ids": [
+        "lead:5c2708912fdb7921e9cb94a5",
+        "eed3242147e3b9c206a95d846b0a93aa90b343d778831bdfd2d1ae332ac9c249"
+      ],
+      "audit_file": "data/editorial-runs/20261227-1650-afternoon-d-085613386.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
@@ -10731,10 +10753,10 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 16,
-        "recent_new_events": 15,
+        "new_publications": 17,
+        "recent_new_events": 16,
         "older_backfills": 1,
-        "earlier_event_dates": 14,
+        "earlier_event_dates": 15,
         "updated_events": 6,
         "history_enriched_events": 0,
         "minimum_goal": 5,

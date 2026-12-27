@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:33:44+00:00",
+  "generated_at": "2026-12-27T08:48:01+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,19 +9,19 @@
     "counts": {
       "held": 89,
       "pending": 25410,
-      "processed": 792,
+      "processed": 793,
       "recheck_due": 205,
-      "retry_due": 279,
+      "retry_due": 278,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-27T07:33:44+00:00",
+    "generated_at": "2026-12-27T08:48:01+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 373,
-      "due": 362,
-      "closed": 278
+      "due": 361,
+      "closed": 279
     },
     "due_items": [
       {
@@ -341,28 +341,23 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 350
+    "remaining_due": 349
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-1250-review-c-1798347639596.json",
-    "reviewed_at": "2026-12-27T05:00:39.596Z",
+    "audit_file": "data/editorial-runs/20261227-1650-afternoon-a-084709447.json",
+    "reviewed_at": "2026-12-27T08:47:09.447Z",
     "stored_event_ids": [
-      "20261224-oman-al-tarf-tanker-incident",
-      "20261225-nigeria-plateau-idp-return-security",
-      "20261226-nigeria-kebbi-adc-candidate-arrest"
+      "20261225-sudan-ethiopia-unsc-emergency-briefing",
+      "20261227-serbia-presidential-election-voting"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:f344018cf925fda569d21a70",
-        "reason": "再次实际打开Samoa Observer付费原文仍未取得正文，按标题检索未获可核读替代来源，不核准支付争议。"
-      },
-      {
-        "lead_id": "lead:11a3b2a67d8d9c57e74b16a1",
-        "reason": "核读Punch 10日预告及Premium Times 27日最新访问报道；后者称26日为第二次访问，但未明确首次访问日期，不能据此证明原预告的11日访问实际执行。Vanguard相关报道域名未登记，保持原待核验，26日重建承诺另更新既有高原州事件。"
+        "lead_id": "20261226-israel-hezbollah-chief-staff-strike-claim",
+        "reason": "Publication gate: editorial-390a1760ae0c0a8c2a997651.json: military statement must explicitly remain unconfirmed with public uncertainty"
       }
     ],
-    "rejected_count": 0
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-27",
@@ -381,8 +376,8 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
+        "new_publications": 8,
+        "recent_new_events": 7,
         "older_backfills": 1,
         "earlier_event_dates": 7,
         "updated_events": 1,
@@ -390,7 +385,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
         "new_publications": 5,
@@ -409,7 +404,7 @@
         "recent_new_events": 5,
         "older_backfills": 0,
         "earlier_event_dates": 5,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

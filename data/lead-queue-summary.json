@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:33:44+00:00",
+  "generated_at": "2026-12-27T08:48:01+00:00",
   "counts": {
     "held": 89,
     "pending": 25410,
-    "processed": 792,
+    "processed": 793,
     "recheck_due": 205,
-    "retry_due": 279,
+    "retry_due": 278,
     "update_candidate": 35
   },
   "items": [
@@ -284,45 +284,6 @@
       "first_seen_at": "2026-12-26T03:34:58+00:00"
     },
     {
-      "lead_id": "lead:01ebc3284756f3df6ac6fd65",
-      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56"
-      ],
-      "observations": [
-        {
-          "input_id": "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894",
-          "version": "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56",
-          "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开ABC具体报道返回不可访问；既有事件已覆盖停火结束后的基辅袭击，尚无法确认该文新增细节。",
-      "retry_at": "2026-12-27T04:55:21.243000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
-    },
-    {
       "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
       "title": "Fear and grief in Bara after suicide attack on funeral congregation",
       "urls": [
@@ -561,10 +522,10 @@
       "first_seen_at": "2026-12-24T07:34:05+00:00"
     },
     {
-      "lead_id": "lead:1d57758e2608969f4886bde7",
-      "title": "Trump says he will not veto chip export control bill",
+      "lead_id": "lead:5901c1f76db7d3d73a42174d",
+      "title": "European leaders call for extended Ukraine holiday ceasefire",
       "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1882782-20261225.htm"
+        "https://www.aa.com.tr/en/europe/european-leaders-call-for-extended-ukraine-holiday-ceasefire/4169781"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -572,19 +533,60 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "24395db4442cfd6200c2671efc23b1fc5d9bfa22fae114dbf0751ff54fbaaae3"
+        "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88"
       ],
       "observations": [
         {
-          "input_id": "ae1fbba4ebaed24986a8915e3ab60fcd7fd11c5abf8c929ba28e7b0f267c06c1",
-          "version": "24395db4442cfd6200c2671efc23b1fc5d9bfa22fae114dbf0751ff54fbaaae3",
-          "title": "Trump says he will not veto chip export control bill",
+          "input_id": "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c",
+          "version": "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88",
+          "title": "European leaders call for extended Ukraine holiday ceasefire",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-25T16:35:19.232963+00:00",
+      "related_event_ids": [
+        "20261208-us-russia-prisoner-exchange-talks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:59a374616d3507aa82902b40",
+      "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+      "urls": [
+        "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8bc9d93c91b1b7f6e6c525941f868e76050c99313de734e1c9a13735f69590ec"
+      ],
+      "observations": [
+        {
+          "input_id": "4a8c95b882d376a504c1e3f08e8ee26c220c6c4fc4f7e929a47b5fb9eb8ab1e8",
+          "version": "8bc9d93c91b1b7f6e6c525941f868e76050c99313de734e1c9a13735f69590ec",
+          "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ae1fbba4ebaed24986a8915e3ab60fcd7fd11c5abf8c929ba28e7b0f267c06c1"
+        "4a8c95b882d376a504c1e3f08e8ee26c220c6c4fc4f7e929a47b5fb9eb8ab1e8"
       ],
       "channels": [
         "discovery"
@@ -600,10 +602,10 @@
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
     {
-      "lead_id": "lead:1e0456bd8b08b9c59c55ed04",
-      "title": "Borno targets Almajirai with 29 Islamic colleges",
+      "lead_id": "lead:5ae74ae448b8c99bb5f51680",
+      "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\"",
       "urls": [
-        "https://punchng.com/borno-targets-almajirai-with-29-islamic-colleges/"
+        "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -611,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1b5e862f57d7246cebd29f346940b03d7cfcd7230dd2acea83fa9735b9960c4b"
+        "9ee6352d0273dcf60ac67bf09b1b99bc346d72d02b23e926e78a422631c45d40"
       ],
       "observations": [
         {
-          "input_id": "afe11f020c9fffd83da2cec8311cbf04c28389365a649c397a6589c253dfeb68",
-          "version": "1b5e862f57d7246cebd29f346940b03d7cfcd7230dd2acea83fa9735b9960c4b",
-          "title": "Borno targets Almajirai with 29 Islamic colleges",
+          "input_id": "f04e2e93b77320d8eedc5400ca3c2503983c30870600ad74b73f45e5719e761f",
+          "version": "9ee6352d0273dcf60ac67bf09b1b99bc346d72d02b23e926e78a422631c45d40",
+          "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\"",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "afe11f020c9fffd83da2cec8311cbf04c28389365a649c397a6589c253dfeb68"
+        "f04e2e93b77320d8eedc5400ca3c2503983c30870600ad74b73f45e5719e761f"
       ],
       "channels": [
         "discovery"
@@ -635,14 +637,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T00:36:06+00:00",
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
     {
-      "lead_id": "lead:1f961bd410411af9ae6b9762",
-      "title": "La edición nacional de Ruraq maki, hecho a mano, recibió más de 26 mil visitantes y registró S/ 3,5 millones en ventas de artesanía y arte tradicional. Con este resultado, las dos ediciones nacionales realizadas durante el año alcanzaron S/ 8,2 millones en ventas y convocaron a más de 96 mil visitantes, consolidándose como una plataforma de reconocimiento y comercialización para los artesanos y artistas tradicionales del país.",
+      "lead_id": "lead:5c2708912fdb7921e9cb94a5",
+      "title": "Nigeria’s FX turnover rebounds to $14.86bn",
       "urls": [
-        "https://elperuano.pe/noticia/311838-ruraq-maki-logro-ventas-por-mas-de-s-8-millones-durante-las-dos-ediciones-del-2026"
+        "https://punchng.com/nigerias-fx-turnover-rebounds-to-14-86bn/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -650,19 +652,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "565f941b2a4db1e9e43b5d6c9054d752c1b9535820ff226ae7d03211082d55ac"
+        "ae28d1c0c59aa13f0052ba73ab3f26f6a81232eaaff14b51cf022b2431ab330b"
       ],
       "observations": [
         {
-          "input_id": "e047359fcbe34e4b1b953c651d57f46532846b31334602368830a0732350b081",
-          "version": "565f941b2a4db1e9e43b5d6c9054d752c1b9535820ff226ae7d03211082d55ac",
-          "title": "La edición nacional de Ruraq maki, hecho a mano, recibió más de 26 mil visitantes y registró S/ 3,5 millones en ventas de artesanía y arte tradicional. Con este resultado, las dos ediciones nacionales realizadas durante el año alcanzaron S/ 8,2 millones en ventas y convocaron a más de 96 mil visitantes, consolidándose como una plataforma de reconocimiento y comercialización para los artesanos y artistas tradicionales del país.",
+          "input_id": "eed3242147e3b9c206a95d846b0a93aa90b343d778831bdfd2d1ae332ac9c249",
+          "version": "ae28d1c0c59aa13f0052ba73ab3f26f6a81232eaaff14b51cf022b2431ab330b",
+          "title": "Nigeria’s FX turnover rebounds to $14.86bn",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "e047359fcbe34e4b1b953c651d57f46532846b31334602368830a0732350b081"
+        "eed3242147e3b9c206a95d846b0a93aa90b343d778831bdfd2d1ae332ac9c249"
       ],
       "channels": [
         "discovery"
@@ -674,14 +676,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "latest_observed_at": "2026-12-25T00:35:14+00:00",
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
     {
-      "lead_id": "lead:20e1c8cd79f3e90f92c66ef9",
-      "title": "Seafood, champagne and bûche de Noël: A look at France’s traditional Christmas feast",
+      "lead_id": "lead:5ede642804a16ee6656a24a9",
+      "title": "The man who first raised our flag no more",
       "urls": [
-        "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast"
+        "https://www.thedailystar.net/news/bangladesh/obituary/news/the-man-who-first-raised-our-flag-no-more-4369191"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -689,58 +691,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1ea7aede9fd10e1737e1ab2d4105d0992f4bbebfcd233903f0c767751b466f0c"
+        "44dd7d98106d26d93b612ba72288c60557c73874139b97a2afacca8335e6e901"
       ],
       "observations": [
         {
-          "input_id": "96f8d7fa566f44951216c3c295f1ef49d5999cd2781ef2d4244269d127c9104f",
-          "version": "1ea7aede9fd10e1737e1ab2d4105d0992f4bbebfcd233903f0c767751b466f0c",
-          "title": "Seafood, champagne and bûche de Noël: A look at France’s traditional Christmas feast",
+          "input_id": "f93e84a8bcc389668019fee2fcc1b0acebbb10e6de18edff7de54ded2f089378",
+          "version": "44dd7d98106d26d93b612ba72288c60557c73874139b97a2afacca8335e6e901",
+          "title": "The man who first raised our flag no more",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "96f8d7fa566f44951216c3c295f1ef49d5999cd2781ef2d4244269d127c9104f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:2450e523bce606f34bf4f364",
-      "title": "RDC: l’ancien ministre Gilbert Kabanda, nommé conseiller militaire du Président Tshisekedi",
-      "urls": [
-        "https://acp.cd/nation/rdc-lancien-ministre-gilbert-kabanda-nomme-conseiller-militaire-du-president-tshisekedi/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "11b9dcf5b4c2e228c7171edfffc7550fefea8cdccf8d5e262c4bb1453f7c4673"
-      ],
-      "observations": [
-        {
-          "input_id": "40554b58a7272932aba0e31d2a58ff9a8b915f74fac12186621d89443ac86a52",
-          "version": "11b9dcf5b4c2e228c7171edfffc7550fefea8cdccf8d5e262c4bb1453f7c4673",
-          "title": "RDC: l’ancien ministre Gilbert Kabanda, nommé conseiller militaire du Président Tshisekedi",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "40554b58a7272932aba0e31d2a58ff9a8b915f74fac12186621d89443ac86a52"
+        "f93e84a8bcc389668019fee2fcc1b0acebbb10e6de18edff7de54ded2f089378"
       ],
       "channels": [
         "discovery"
@@ -756,10 +719,10 @@
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
     {
-      "lead_id": "lead:2671a8c56450b867c36d11e3",
-      "title": "国际金融市场早知道：12月25日",
+      "lead_id": "lead:622c6a31bdbc61b2958cfdfc",
+      "title": "Entre 20 % y 25 % se incrementan las emergencias durante las fiestas de fin de año, principalmente por incendios, accidentes de tránsito y otros incidentes, en los que el Cuerpo General de Bomberos Voluntarios del Perú (CGBVP) siempre está presente. En este escenario, el Ministerio del Interior recuerda a la ciudadanía que pueden llamar al 116, línea que está disponible las 24 horas en todo el territorio nacional.",
       "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261225/4513723_1.html"
+        "https://elperuano.pe/noticia/311845-bomberos-voluntarios-estaran-en-alerta-maxima-durante-las-fiestas-de-fin-de-ano"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -767,19 +730,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a401e6bcb89f4574693291266149104aabfa12ecf7d41da191a3dff4d2ccddf4"
+        "20b7f32189530b653c37355223930bb805c2a63ab6eaff3d6c124272c13365aa"
       ],
       "observations": [
         {
-          "input_id": "bf82e43d12ba6c41b6526a9a653999eb94ab9d2f3c4714a968cd4e10666cc812",
-          "version": "a401e6bcb89f4574693291266149104aabfa12ecf7d41da191a3dff4d2ccddf4",
-          "title": "国际金融市场早知道：12月25日",
+          "input_id": "54657674d8cbb38fba61114b6da07248638ee6349ed68fd73708ed50bc5294c5",
+          "version": "20b7f32189530b653c37355223930bb805c2a63ab6eaff3d6c124272c13365aa",
+          "title": "Entre 20 % y 25 % se incrementan las emergencias durante las fiestas de fin de año, principalmente por incendios, accidentes de tránsito y otros incidentes, en los que el Cuerpo General de Bomberos Voluntarios del Perú (CGBVP) siempre está presente. En este escenario, el Ministerio del Interior recuerda a la ciudadanía que pueden llamar al 116, línea que está disponible las 24 horas en todo el territorio nacional.",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "bf82e43d12ba6c41b6526a9a653999eb94ab9d2f3c4714a968cd4e10666cc812"
+        "54657674d8cbb38fba61114b6da07248638ee6349ed68fd73708ed50bc5294c5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:629359e7cf743c5101437de3",
+      "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
+      "urls": [
+        "https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c0e4ebd6ba830a1fd59450bcbec02ce42132b66664d94428797670b3451f2f1e"
+      ],
+      "observations": [
+        {
+          "input_id": "5a861c7eee36aadfd84496db19b0d297378d04020173838f50d7052ad0062563",
+          "version": "c0e4ebd6ba830a1fd59450bcbec02ce42132b66664d94428797670b3451f2f1e",
+          "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "5a861c7eee36aadfd84496db19b0d297378d04020173838f50d7052ad0062563"
       ],
       "channels": [
         "discovery"
@@ -795,7 +797,7 @@
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     }
   ],
-  "remaining_actionable": 25909,
+  "remaining_actionable": 25908,
   "priority_item_ids": [
     "lead:3222e930a1cddd3ccf7423a3",
     "lead:6e1ed23ae298c8ce83b3000e",
@@ -804,23 +806,23 @@
     "lead:1bd15250db5d0c42a1281912",
     "lead:2314302c3088aebd915bcb83",
     "lead:48b5a8d95b3d073234c8fa4c",
-    "lead:01ebc3284756f3df6ac6fd65",
     "lead:3e2e271b605b4e7ad0fb300c",
     "lead:1d692e55833700ea60b133e0",
     "lead:b998ae2c0b6fde52de6e140e",
     "lead:ba12e2797f450bf7540681ba",
     "lead:002bc9b94465110f9d73d550",
-    "lead:274f944d86d8d9cacf80e172"
+    "lead:274f944d86d8d9cacf80e172",
+    "lead:5901c1f76db7d3d73a42174d"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:1d57758e2608969f4886bde7",
-    "lead:1e0456bd8b08b9c59c55ed04",
-    "lead:1f961bd410411af9ae6b9762",
-    "lead:20e1c8cd79f3e90f92c66ef9",
-    "lead:2450e523bce606f34bf4f364",
-    "lead:2671a8c56450b867c36d11e3"
+    "lead:59a374616d3507aa82902b40",
+    "lead:5ae74ae448b8c99bb5f51680",
+    "lead:5c2708912fdb7921e9cb94a5",
+    "lead:5ede642804a16ee6656a24a9",
+    "lead:622c6a31bdbc61b2958cfdfc",
+    "lead:629359e7cf743c5101437de3"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124885
+  "rotation_cycle": 124886
 }

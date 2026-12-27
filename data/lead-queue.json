@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:33:44+00:00",
+  "generated_at": "2026-12-27T08:48:01+00:00",
   "counts": {
     "held": 89,
     "pending": 25410,
-    "processed": 792,
+    "processed": 793,
     "recheck_due": 205,
-    "retry_due": 279,
+    "retry_due": 278,
     "update_candidate": 35
   },
   "entries": [
@@ -282,45 +282,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-26T03:34:58+00:00",
       "first_seen_at": "2026-12-26T03:34:58+00:00"
-    },
-    {
-      "lead_id": "lead:01ebc3284756f3df6ac6fd65",
-      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56"
-      ],
-      "observations": [
-        {
-          "input_id": "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894",
-          "version": "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56",
-          "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开ABC具体报道返回不可访问；既有事件已覆盖停火结束后的基辅袭击，尚无法确认该文新增细节。",
-      "retry_at": "2026-12-27T04:55:21.243000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
       "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
@@ -1015043,6 +1015004,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-26T03:34:58+00:00",
       "first_seen_at": "2026-12-26T03:34:58+00:00"
+    },
+    {
+      "lead_id": "lead:01ebc3284756f3df6ac6fd65",
+      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56"
+      ],
+      "observations": [
+        {
+          "input_id": "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894",
+          "version": "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56",
+          "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T08:47:09.447000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
       "lead_id": "lead:586085c8a40cd5dc38603fe1",

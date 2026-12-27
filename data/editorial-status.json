@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:33:44+00:00",
+  "generated_at": "2026-12-27T08:48:01+00:00",
   "counts": {
     "open": 373,
-    "due": 362,
-    "closed": 278
+    "due": 361,
+    "closed": 279
   },
   "due_items": [
     {
@@ -324,7 +324,7 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 350,
+  "remaining_due": 349,
   "open_items": [
     {
       "lead_id": "lead:1d4556ee37520729e2a2d814",
@@ -6538,28 +6538,6 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
-      "lead_id": "lead:01ebc3284756f3df6ac6fd65",
-      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-      "reason": "实际打开ABC具体报道返回不可访问；既有事件已覆盖停火结束后的基辅袭击，尚无法确认该文新增细节。",
-      "last_reviewed_at": "2026-12-26T04:55:21.243Z",
-      "retry_at": "2026-12-26T08:55:21+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
-        }
-      ],
-      "lead_versions": [
-        "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56"
-      ],
-      "candidate_ids": [
-        "lead:01ebc3284756f3df6ac6fd65",
-        "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894"
-      ],
-      "audit_file": "data/editorial-runs/20261226-1250-cloud-review-c-045521243.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
       "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
       "title": "Fear and grief in Bara after suicide attack on funeral congregation",
       "reason": "Dawn具体URL实际打开不可访问，不能确认地点、日期和是否已有覆盖。",
@@ -8690,6 +8668,19 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
+      "lead_id": "20261226-israel-hezbollah-chief-staff-strike-claim",
+      "title": "阿纳多卢通讯社：以军随后声称真主党参谋长在空袭中死亡",
+      "reason": "Publication gate: editorial-390a1760ae0c0a8c2a997651.json: military statement must explicitly remain unconfirmed with public uncertainty",
+      "last_reviewed_at": "2026-12-27T08:47:09.447Z",
+      "retry_at": "2026-12-27T12:47:09+00:00",
+      "due": false,
+      "sources": [],
+      "lead_versions": [],
+      "candidate_ids": [],
+      "audit_file": "data/editorial-runs/20261227-1650-afternoon-a-084709447.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
       "lead_id": "lead:b855dcc718e52a896597a609",
       "title": "New West Africa sea tragedy believed to leave more than 100 dead",
       "reason": "重新打开UN原文返回不可访问；此前出发地矛盾无法消解，不能合并或作为新事件发布。",
@@ -10529,6 +10520,12 @@
       "reason": "已读Daily Star 25日Reuters转载，双方互指违约及克方停火表态属已覆盖同轮停火，无新进展。"
     },
     {
+      "lead_id": "lead:01ebc3284756f3df6ac6fd65",
+      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+      "status": "excluded",
+      "reason": "本轮核读ABC全文，报道基辅市长通报停火结束后的袭击；既有20261224-russia-ukraine-christmas-truce已覆盖并有更新伤亡及供水情况，无新增事实。"
+    },
+    {
       "lead_id": "lead:955624cfb65fe448a4efe423",
       "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
       "status": "published",
@@ -10604,8 +10601,8 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
+        "new_publications": 8,
+        "recent_new_events": 7,
         "older_backfills": 1,
         "earlier_event_dates": 7,
         "updated_events": 1,
@@ -10613,7 +10610,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
         "new_publications": 5,
@@ -10632,7 +10629,7 @@
         "recent_new_events": 5,
         "older_backfills": 0,
         "earlier_event_dates": 5,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

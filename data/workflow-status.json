@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:36:19+00:00",
+  "generated_at": "2026-12-27T11:37:14+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 90,
-      "pending": 25393,
-      "processed": 799,
+      "held": 89,
+      "pending": 25623,
+      "processed": 797,
       "recheck_due": 210,
       "retry_due": 283,
-      "update_candidate": 35
+      "update_candidate": 38
     },
-    "generated_at": "2026-12-27T11:36:19+00:00",
+    "generated_at": "2026-12-27T11:37:14+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -518,14 +518,14 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-27T11:36:18+00:00",
+    "generated_at": "2026-12-27T11:37:14+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 6,
-      "ok": 22,
-      "error": 14,
-      "stale": 9,
-      "freshness_unknown": 18,
+      "ok": 21,
+      "error": 13,
+      "stale": 10,
+      "freshness_unknown": 19,
       "blocked": 4,
       "dated_index": 7
     },
@@ -546,7 +546,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-27T05:31:39+00:00",
+        "last_attempt_at": "2026-12-27T11:36:11+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -596,7 +596,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-27T05:31:39+00:00",
+        "last_attempt_at": "2026-12-27T11:36:11+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -616,7 +616,7 @@
         "url": "https://acp.cd/",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-27T05:31:39+00:00",
+        "last_attempt_at": "2026-12-27T11:36:11+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -651,7 +651,7 @@
         "consecutive_failures": 0
       }
     ],
-    "remaining_attention": 43,
+    "remaining_attention": 44,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

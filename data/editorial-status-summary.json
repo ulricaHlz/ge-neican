@@ -1,62 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:57:11+00:00",
+  "generated_at": "2026-12-27T13:02:50+00:00",
   "counts": {
-    "open": 386,
-    "due": 375,
-    "closed": 285
+    "open": 384,
+    "due": 362,
+    "closed": 288
   },
   "due_items": [
-    {
-      "lead_id": "lead:339a1ab7272c1e47612afc81",
-      "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
-      "reason": "原LB具体链接此前访问失败，本轮实际核读Interfax Ukraine替代报道，确有基辅市政当局对免费公交方案提出异议，但该替代域名未在本轮读取的登记媒体名单内，原始公函尚未取得。保留待核验。",
-      "last_reviewed_at": "2026-12-13T00:58:17.519Z",
-      "retry_at": "2026-12-13T04:58:17+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "Interfax Ukraine",
-          "url": "https://en.interfax.com.ua/news/general/1249041.html"
-        },
-        {
-          "name": "LB.ua",
-          "url": "https://en.lb.ua/news/2026/12/08/53456_kyiv_authorities_warn.html"
-        }
-      ],
-      "lead_versions": [
-        "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2"
-      ],
-      "candidate_ids": [
-        "lead:339a1ab7272c1e47612afc81",
-        "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:35f6aad205fbfd21b6952f26",
-      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
-      "reason": "本轮实际打开新华财经具体链接仍无法取得报道正文，无法核准讲话日期和原话。",
-      "last_reviewed_at": "2026-12-13T00:58:17.519Z",
-      "retry_at": "2026-12-13T04:58:17+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "新华财经",
-          "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
-        }
-      ],
-      "lead_versions": [
-        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
-      ],
-      "candidate_ids": [
-        "lead:35f6aad205fbfd21b6952f26",
-        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
     {
       "lead_id": "lead:0393c198a01d03605611b375",
       "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
@@ -326,9 +276,53 @@
       ],
       "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:dfc1a9e90f81d7667ef26a3e",
+      "title": "OpenAI ignored warnings over Canadian school shooting suspect months before attack: Report",
+      "reason": "实际再次核读AA转述WSJ调查及公司回应段落；本轮搜索未取得WSJ调查具体原文或可独立核对的完整企业回应。涉及严重责任指控，现有转述不足以核清具体责任，保留。",
+      "last_reviewed_at": "2026-12-13T04:49:39.932Z",
+      "retry_at": "2026-12-13T08:49:39+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/world/openai-ignored-warnings-over-canadian-school-shooting-suspect-months-before-attack-report/4151363"
+        }
+      ],
+      "lead_versions": [
+        "d7f17795337384bae5bb187d3e1fc4853cb2de8033d06b6ec58267a080f2d97b"
+      ],
+      "candidate_ids": [
+        "lead:dfc1a9e90f81d7667ef26a3e",
+        "b6697f48122020018aa6447e0cdd9fb1648228f7f144ca9e38d7e32cabb56895"
+      ],
+      "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:9c6eaf2a45c82c6f3265e2c4",
+      "title": "Shmyhal: 300 Critical Infrastructure Sites to Receive Second-Tier Protection by Year-End",
+      "reason": "实际核读LB.ua 12月11日全文，能源部长披露年末保护工程计划；另检索到乌克兰国家通讯社相同表述，但这些域名尚未列入登记可靠来源，尚未找到登记来源或原始公告，不将计划写成已完成。",
+      "last_reviewed_at": "2026-12-13T04:52:33.868Z",
+      "retry_at": "2026-12-13T08:52:33+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://en.lb.ua/news/2026/12/11/53997_shmyhal_300_critical.html"
+        }
+      ],
+      "lead_versions": [
+        "a23232a51a3c0725c6a138864c8a4828466f373709506f0f0b3d68b4755b158d"
+      ],
+      "candidate_ids": [
+        "lead:9c6eaf2a45c82c6f3265e2c4",
+        "fd7beededc3b83055c294e4442122690c03bfe91643796873b7cfe56f87929a1"
+      ],
+      "audit_file": "data/editorial-runs/20261213-1250-late-045233868.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 363,
+  "remaining_due": 350,
   "model_calls": 0,
   "notice": "Work status only. No source read, factual approval or deployment verification is implied.",
   "daily_coverage": {
@@ -336,8 +330,8 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 19,
-        "recent_new_events": 18,
+        "new_publications": 21,
+        "recent_new_events": 20,
         "older_backfills": 1,
         "earlier_event_dates": 15,
         "updated_events": 6,

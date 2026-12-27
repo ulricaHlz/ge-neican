@@ -1,79 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:57:11+00:00",
+  "generated_at": "2026-12-27T13:02:50+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 88,
+      "held": 94,
       "pending": 25606,
-      "processed": 808,
-      "recheck_due": 210,
-      "retry_due": 293,
+      "processed": 812,
+      "recheck_due": 208,
+      "retry_due": 285,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-27T12:57:11+00:00",
+    "generated_at": "2026-12-27T13:02:50+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 386,
-      "due": 375,
-      "closed": 285
+      "open": 384,
+      "due": 362,
+      "closed": 288
     },
     "due_items": [
-      {
-        "lead_id": "lead:339a1ab7272c1e47612afc81",
-        "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
-        "reason": "原LB具体链接此前访问失败，本轮实际核读Interfax Ukraine替代报道，确有基辅市政当局对免费公交方案提出异议，但该替代域名未在本轮读取的登记媒体名单内，原始公函尚未取得。保留待核验。",
-        "last_reviewed_at": "2026-12-13T00:58:17.519Z",
-        "retry_at": "2026-12-13T04:58:17+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "Interfax Ukraine",
-            "url": "https://en.interfax.com.ua/news/general/1249041.html"
-          },
-          {
-            "name": "LB.ua",
-            "url": "https://en.lb.ua/news/2026/12/08/53456_kyiv_authorities_warn.html"
-          }
-        ],
-        "lead_versions": [
-          "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2"
-        ],
-        "candidate_ids": [
-          "lead:339a1ab7272c1e47612afc81",
-          "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
-        ],
-        "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:35f6aad205fbfd21b6952f26",
-        "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
-        "reason": "本轮实际打开新华财经具体链接仍无法取得报道正文，无法核准讲话日期和原话。",
-        "last_reviewed_at": "2026-12-13T00:58:17.519Z",
-        "retry_at": "2026-12-13T04:58:17+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "新华财经",
-            "url": "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
-          }
-        ],
-        "lead_versions": [
-          "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
-        ],
-        "candidate_ids": [
-          "lead:35f6aad205fbfd21b6952f26",
-          "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
-        ],
-        "audit_file": "data/editorial-runs/20261213-0850-review-d-005817519.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
       {
         "lead_id": "lead:0393c198a01d03605611b375",
         "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
@@ -343,64 +293,117 @@
         ],
         "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:dfc1a9e90f81d7667ef26a3e",
+        "title": "OpenAI ignored warnings over Canadian school shooting suspect months before attack: Report",
+        "reason": "实际再次核读AA转述WSJ调查及公司回应段落；本轮搜索未取得WSJ调查具体原文或可独立核对的完整企业回应。涉及严重责任指控，现有转述不足以核清具体责任，保留。",
+        "last_reviewed_at": "2026-12-13T04:49:39.932Z",
+        "retry_at": "2026-12-13T08:49:39+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://www.aa.com.tr/en/world/openai-ignored-warnings-over-canadian-school-shooting-suspect-months-before-attack-report/4151363"
+          }
+        ],
+        "lead_versions": [
+          "d7f17795337384bae5bb187d3e1fc4853cb2de8033d06b6ec58267a080f2d97b"
+        ],
+        "candidate_ids": [
+          "lead:dfc1a9e90f81d7667ef26a3e",
+          "b6697f48122020018aa6447e0cdd9fb1648228f7f144ca9e38d7e32cabb56895"
+        ],
+        "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:9c6eaf2a45c82c6f3265e2c4",
+        "title": "Shmyhal: 300 Critical Infrastructure Sites to Receive Second-Tier Protection by Year-End",
+        "reason": "实际核读LB.ua 12月11日全文，能源部长披露年末保护工程计划；另检索到乌克兰国家通讯社相同表述，但这些域名尚未列入登记可靠来源，尚未找到登记来源或原始公告，不将计划写成已完成。",
+        "last_reviewed_at": "2026-12-13T04:52:33.868Z",
+        "retry_at": "2026-12-13T08:52:33+00:00",
+        "due": true,
+        "sources": [
+          {
+            "url": "https://en.lb.ua/news/2026/12/11/53997_shmyhal_300_critical.html"
+          }
+        ],
+        "lead_versions": [
+          "a23232a51a3c0725c6a138864c8a4828466f373709506f0f0b3d68b4755b158d"
+        ],
+        "candidate_ids": [
+          "lead:9c6eaf2a45c82c6f3265e2c4",
+          "fd7beededc3b83055c294e4442122690c03bfe91643796873b7cfe56f87929a1"
+        ],
+        "audit_file": "data/editorial-runs/20261213-1250-late-045233868.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 363
+    "remaining_due": 350
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-2050-evening-b-125628814.json",
-    "reviewed_at": "2026-12-27T12:56:28.814Z",
+    "audit_file": "data/editorial-runs/20261227-2050-evening-c-130200088.json",
+    "reviewed_at": "2026-12-27T13:02:00.088Z",
     "stored_event_ids": [
-      "20261219-canada-alberta-government-data-breach-impact",
-      "20261219-us-coons-iran-war-hearing-plan",
-      "20261226-peru-el-nino-emergency-pump-centralization",
-      "20261227-moldova-drone-airspace-incursions",
-      "20261227-taiwan-combined-arms-training-reform"
+      "20261227-china-us-trade-barriers-probes-completed",
+      "20261227-iran-draft-budget-defence-allocation"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:2314302c3088aebd915bcb83",
-        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
+        "lead_id": "lead:293c55c4442815f641935cdc",
+        "reason": "France24具体原文仍无法打开；原事件已包含军方伤亡说法，无法核定此文额外信息。"
       },
       {
-        "lead_id": "lead:4a996a66088a0645375f8b00",
-        "reason": "LB.ua原文打不开；另读AP 27日全国袭击报道，扎波罗热死亡通报不能验证该候选四人受伤或是否同一行动。"
+        "lead_id": "lead:311845471d7636c7ca296585",
+        "reason": "LB.ua正文已读，报道人道协调中心关于哈尔科夫撤离人数的说法；该域名尚未登记，未找到登记来源或可适用的官方原文支持。"
       },
       {
-        "lead_id": "lead:53060774b824726529cd8603",
-        "reason": "LB.ua原文打不开；AP及既有基辅报道不足以核对该候选具体房屋受损及日期。"
+        "lead_id": "lead:42e483b989746bf58876debd",
+        "reason": "RFI具体原文无法打开；原事件已包含法国谴责，不能确认该来源新增事实。"
       },
       {
-        "lead_id": "lead:88d78ac5c1174663c1ca8400",
-        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
+        "lead_id": "lead:b4d8101fb3970310dedef0b2",
+        "reason": "已读LB.ua正文并检索到国家警察公告，但LB.ua与npu.gov.ua未列入现行政策登记，其他检索结果均未满足已登记来源条件；先保留候选。"
       },
       {
-        "lead_id": "lead:c8b6a51f74fc12df2e4f6d4f",
-        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
+        "lead_id": "lead:e48ad05e5a483cd550471564",
+        "reason": "Punch报道已读；已实际核读非盟委员会26日声明，确认谴责及地区协同呼吁；两域名均未登记，限定表述明确但不绕过来源门禁。"
       },
       {
-        "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
-        "reason": "LB.ua原文打不开；AP 27日引述乌总统不同统计口径，不能证实该候选拦截数量。"
+        "lead_id": "lead:52a14d5813f6d6fac7f51d80",
+        "reason": "半岛电视台该具体报道仍无法打开，无法核对新西兰既有山火事件是否出现新事实。"
       },
       {
-        "lead_id": "lead:b957ae85ebf8302b5d955329",
-        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
+        "lead_id": "lead:7b77360ddc63e95bb87ebbf0",
+        "reason": "半岛电视台视频页未取得正文；标题涉及已收录事件，无法确认视频具体新增内容。"
       },
       {
-        "lead_id": "lead:e5c8bebd442eb4ae848c3ed6",
-        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
+        "lead_id": "lead:955624cfb65fe448a4efe423",
+        "reason": "半岛电视台直播页未取得正文；无法确认伊朗外长谈判主张是否有后续变化。"
+      },
+      {
+        "lead_id": "lead:586085c8a40cd5dc38603fe1",
+        "reason": "DW具体直播页未取得正文，且未登记；不能仅凭标题核定新增。"
+      },
+      {
+        "lead_id": "lead:339a1ab7272c1e47612afc81",
+        "reason": "再核读Interfax Ukraine替代正文，基辅市政方面异议存在，但其域名未登记且仍未取得原始公函，不能作为现行公开层证据。"
+      },
+      {
+        "lead_id": "lead:35f6aad205fbfd21b6952f26",
+        "reason": "再次打开新华财经原始链接未取得正文；替代检索未找到同日同一讲话，不能以其他日期的欧洲央行报道替代。"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-27",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 19,
-        "recent_new_events": 18,
+        "new_publications": 21,
+        "recent_new_events": 20,
         "older_backfills": 1,
         "earlier_event_dates": 15,
         "updated_events": 6,
@@ -489,9 +492,10 @@
         "20261226-israel-hezbollah-chief-staff-strike-claim",
         "20261226-israel-tel-aviv-government-protest",
         "20261226-lebanon-beirut-airport-suspension-announcement",
+        "20261227-iran-draft-budget-defence-allocation",
         "20261227-israel-eastern-lebanon-airstrikes"
       ],
-      "distinct_events": 10,
+      "distinct_events": 11,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

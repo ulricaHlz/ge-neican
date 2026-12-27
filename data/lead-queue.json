@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:57:11+00:00",
+  "generated_at": "2026-12-27T13:02:50+00:00",
   "counts": {
-    "held": 88,
+    "held": 94,
     "pending": 25606,
-    "processed": 808,
-    "recheck_due": 210,
-    "retry_due": 293,
+    "processed": 812,
+    "recheck_due": 208,
+    "retry_due": 285,
     "update_candidate": 35
   },
   "entries": [
     {
-      "lead_id": "lead:16ee0161acf9fe02dd9abb79",
-      "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+      "lead_id": "lead:512f35dd8453465c4d319fd1",
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+        "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,26 +22,26 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "10a8a4bc0b948b7538ba6322f7396cb174c28a53b3138b5c19e5105d7c5dac96"
+        "f4a55b9b0224b3a841f20aa32d919ff90cfc5c8dd9c1fc68755b4f1e6dd57ba3"
       ],
       "observations": [
         {
-          "input_id": "2c1cc15f62f48f7f4baed833c819a5022ad32bdb3ed99f2ce9b684551d3d2cd8",
-          "version": "10a8a4bc0b948b7538ba6322f7396cb174c28a53b3138b5c19e5105d7c5dac96",
-          "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+          "input_id": "8ff80bf7fcb7c040f84b5851b0c30f6fd96436fa8e9f8e9f7e7b1a75bcc45aa2",
+          "version": "f4a55b9b0224b3a841f20aa32d919ff90cfc5c8dd9c1fc68755b4f1e6dd57ba3",
+          "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "2c1cc15f62f48f7f4baed833c819a5022ad32bdb3ed99f2ce9b684551d3d2cd8"
+        "8ff80bf7fcb7c040f84b5851b0c30f6fd96436fa8e9f8e9f7e7b1a75bcc45aa2"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "ABC具体原文访问失败，已读路透社现有报道但无法判断该新来源是否有额外事实，原事件已发布。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
+      "reason": "DW具体文章访问失败；已核读路透社同事件及其转载，现有乍得事件已覆盖主要声明，但无法确认DW正文是否有独立新增内容。",
+      "retry_at": "2026-12-27T12:58:33.742000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -50,10 +50,10 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:293c55c4442815f641935cdc",
-      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+      "lead_id": "lead:6bd86d2c110924c8ba775419",
+      "title": "Russian Drone Attack Injures 72-Year-Old Woman in Kherson",
       "urls": [
-        "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+        "https://en.lb.ua/news/2026/12/26/56282_russian_drone_attack_injures.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,26 +61,26 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9"
+        "12211eb3a6e7f88f524e84a692011c617f4fb576cdb5d12871c50b3bcc928b78"
       ],
       "observations": [
         {
-          "input_id": "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031",
-          "version": "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9",
-          "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+          "input_id": "fff2327825c677f41d5a4989f99302b7eac380edd4ccd00935f8137d2f40c138",
+          "version": "12211eb3a6e7f88f524e84a692011c617f4fb576cdb5d12871c50b3bcc928b78",
+          "title": "Russian Drone Attack Injures 72-Year-Old Woman in Kherson",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031"
+        "fff2327825c677f41d5a4989f99302b7eac380edd4ccd00935f8137d2f40c138"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "France24具体正文打不开，未核准是否有不同于既有乍得事件的增量。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
+      "reason": "LB具体原文访问失败；检索到的乌通社25日报道涉及不同日期及人员，不能替代26日线索核验。",
+      "retry_at": "2026-12-27T12:58:33.742000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -89,10 +89,10 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:311845471d7636c7ca296585",
-      "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
+      "lead_id": "lead:9a4ae2b09485e5ecd503142f",
+      "title": "Seven BNP men injured in attack on boat in Padma",
       "urls": [
-        "https://en.lb.ua/news/2026/12/26/56292_57_evacuated_kharkiv_region.html"
+        "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -100,26 +100,26 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7"
+        "b0c30f4d42b9afd35a28da592675766eef32e50e375bf22033bb60060b24f4f5"
       ],
       "observations": [
         {
-          "input_id": "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98",
-          "version": "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7",
-          "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
+          "input_id": "be078d3694143be995059060694c2d29f7e79c6591edbe7a2301115c886b2e4f",
+          "version": "b0c30f4d42b9afd35a28da592675766eef32e50e375bf22033bb60060b24f4f5",
+          "title": "Seven BNP men injured in attack on boat in Padma",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98"
+        "be078d3694143be995059060694c2d29f7e79c6591edbe7a2301115c886b2e4f"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "LB.ua具体原文访问失败；未找到已登记来源支持该撤离人数。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
+      "reason": "Daily Star具体原文访问失败，未取得可核读原文支持事件时间及性质。",
+      "retry_at": "2026-12-27T12:58:33.742000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -128,10 +128,10 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:42e483b989746bf58876debd",
-      "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
+      "lead_id": "lead:be902d84e5564ef084caef7e",
+      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
       "urls": [
-        "https://www.rfi.fr/en/africa/20261226-france-condemns-boko-haram-s-deadly-attack-on-soldiers-in-chad"
+        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -139,194 +139,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9"
+        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
       ],
       "observations": [
         {
-          "input_id": "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663",
-          "version": "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9",
-          "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "RFI具体原文打不开；既有公开乍得事件已包含法国谴责，未核准该来源是否有额外细节。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:b4d8101fb3970310dedef0b2",
-      "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56288_246_evacuated_sloviansk.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8"
-      ],
-      "observations": [
-        {
-          "input_id": "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad",
-          "version": "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8",
-          "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua原文访问失败；乌通社其他袭击报道也打不开，无法确认撤离数及时间。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:e2d221e4382b7c4a8f927fee",
-      "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261226/4514258_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5a8bd927caecc2fa2ab221beb1dd436a970b99efcc3b835b931e210c8d0b2bfa"
-      ],
-      "observations": [
-        {
-          "input_id": "8a3dddc5741a8497a36e2f1d92ad74b8c98db0942283e39d4492ee2ccda55780",
-          "version": "5a8bd927caecc2fa2ab221beb1dd436a970b99efcc3b835b931e210c8d0b2bfa",
-          "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8a3dddc5741a8497a36e2f1d92ad74b8c98db0942283e39d4492ee2ccda55780"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "新华财经具体链接访问失败；现有路透原事件已覆盖首轮停火后打击，未核准此来源具体增量。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:e48ad05e5a483cd550471564",
-      "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
-      "urls": [
-        "https://punchng.com/au-condemns-boko-haram-attack-in-chad-calls-for-regional-response/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56"
-      ],
-      "observations": [
-        {
-          "input_id": "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa",
-          "version": "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56",
-          "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Punch原文访问失败，未取得非盟具体声明。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:310077c08f69712b3c2a5255",
-      "title": "General Staff: Russia Violated 48-Hour ‘Ceasefire’ 7,383 Times",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56230_general_staff_russia_violated.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a92b78a93dd34300e7e71edd500d5409a58db8691a66c915f01e19bd3ec989df"
-      ],
-      "observations": [
-        {
-          "input_id": "5f4c216602b8a89045d76170e2a54c766e5729db903d33144bbb08865528bad1",
-          "version": "a92b78a93dd34300e7e71edd500d5409a58db8691a66c915f01e19bd3ec989df",
-          "title": "General Staff: Russia Violated 48-Hour ‘Ceasefire’ 7,383 Times",
+          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
+          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
+          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "5f4c216602b8a89045d76170e2a54c766e5729db903d33144bbb08865528bad1"
+        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T08:58:34.266000+00:00",
+      "retry_at": "2026-12-27T13:00:28.674000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:620fc0f13db3d621d71a0e78",
-      "title": "Russia Launches Second Ballistic Missile Attack on Kyiv Overnight",
+      "lead_id": "lead:f8f116bdab1c99a5d2431484",
+      "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
       "urls": [
-        "https://en.lb.ua/news/2026/12/26/56232_russia_launches_second_ballistic.html"
+        "https://en.lb.ua/news/2026/12/26/56300_cuba_may_acquired_attack_drones.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -334,227 +178,32 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bff615172025e02194310f2d7af0113a76a3ae64644388d07fe5feedd0857203"
+        "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419"
       ],
       "observations": [
         {
-          "input_id": "90fb644063aa1ea2108ff5d44ed688528ac4f861045b1bdb9ef594a80887f788",
-          "version": "bff615172025e02194310f2d7af0113a76a3ae64644388d07fe5feedd0857203",
-          "title": "Russia Launches Second Ballistic Missile Attack on Kyiv Overnight",
+          "input_id": "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a",
+          "version": "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419",
+          "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "90fb644063aa1ea2108ff5d44ed688528ac4f861045b1bdb9ef594a80887f788"
+        "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "实际尝试打开具体来源，工具返回URL不可访问；未取得该具体候选正文，不能确认独立增量或完整限定条件。",
-      "retry_at": "2026-12-27T08:58:34.266000+00:00",
+      "reason": "LB具体文章访问失败，已核读12月25日华盛顿邮报原文：该主张出自匿名了解美国情报人士，未确认实际取得及能力；现有古巴美军训练事件不证明此主张，且原文域名不在当前登记归属来源清单。",
+      "retry_at": "2026-12-27T12:58:33.742000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
-    },
-    {
-      "lead_id": "lead:ade8f797ec76d6bda318d5fa",
-      "title": "Terrorist attack on Mattani police station repulsed",
-      "urls": [
-        "https://www.dawn.com/news/2053775/terrorist-attack-on-mattani-police-station-repulsed"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4cc222a5e14a6146b30ac5a733249d1f3333a82bee058b90b913df42ffc57e4a"
-      ],
-      "observations": [
-        {
-          "input_id": "5442794f85c9e0559378bef1f2627c8562f20ac82e797187d49e51ca0ed95bf0",
-          "version": "4cc222a5e14a6146b30ac5a733249d1f3333a82bee058b90b913df42ffc57e4a",
-          "title": "Terrorist attack on Mattani police station repulsed",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5442794f85c9e0559378bef1f2627c8562f20ac82e797187d49e51ca0ed95bf0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际尝试打开具体来源，工具返回URL不可访问；未取得该具体候选正文，不能确认独立增量或完整限定条件。",
-      "retry_at": "2026-12-27T08:58:34.266000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
-    },
-    {
-      "lead_id": "lead:52a14d5813f6d6fac7f51d80",
-      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5f4a66fd2aba1adc980bc42354d95bf81f936cad58790f921400361c76b57ec4"
-      ],
-      "observations": [
-        {
-          "input_id": "bfb34569f218eea297f826b994b587ffe15791e94e60f808d3e138de6c4cf5ea",
-          "version": "5f4a66fd2aba1adc980bc42354d95bf81f936cad58790f921400361c76b57ec4",
-          "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "bfb34569f218eea297f826b994b587ffe15791e94e60f808d3e138de6c4cf5ea"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T08:56:17.669000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T05:41:43+00:00",
-      "first_seen_at": "2026-12-26T05:41:43+00:00"
-    },
-    {
-      "lead_id": "lead:7b77360ddc63e95bb87ebbf0",
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9f4b42b99be7f32d6d07314f5fe3481d19d544c537099bba29765e8cdcc2796b"
-      ],
-      "observations": [
-        {
-          "input_id": "b26a9e16711727c2880c1e1e5dd5af43456b85994cfe891d6f65c65ece12744a",
-          "version": "9f4b42b99be7f32d6d07314f5fe3481d19d544c537099bba29765e8cdcc2796b",
-          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b26a9e16711727c2880c1e1e5dd5af43456b85994cfe891d6f65c65ece12744a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际尝试打开具体来源，工具返回URL不可访问；未取得该具体候选正文，不能确认独立增量或完整限定条件。",
-      "retry_at": "2026-12-27T08:58:34.266000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T05:41:43+00:00",
-      "first_seen_at": "2026-12-26T05:41:43+00:00"
-    },
-    {
-      "lead_id": "lead:955624cfb65fe448a4efe423",
-      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-      "urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f5f4649a15042e829ffbb44c6a03e6e6e8bfcd8a44d1c9b5f3bd687267be9755"
-      ],
-      "observations": [
-        {
-          "input_id": "442aa98500a51632669e969f36b4948685a8cc421c03455f6080aa6b5d0e3e1a",
-          "version": "f5f4649a15042e829ffbb44c6a03e6e6e8bfcd8a44d1c9b5f3bd687267be9755",
-          "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "442aa98500a51632669e969f36b4948685a8cc421c03455f6080aa6b5d0e3e1a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T09:08:42.845000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T05:41:43+00:00",
-      "first_seen_at": "2026-12-26T03:34:58+00:00"
-    },
-    {
-      "lead_id": "lead:586085c8a40cd5dc38603fe1",
-      "title": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
-      "urls": [
-        "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "881d123b94d1d5813a8bb2052cd2294141656503104c43390d33424ec5c8c7d0"
-      ],
-      "observations": [
-        {
-          "input_id": "e7090a5025256d04622bc6b023904f0cb01f4ed744d39093bfb08c946b20d35f",
-          "version": "881d123b94d1d5813a8bb2052cd2294141656503104c43390d33424ec5c8c7d0",
-          "title": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e7090a5025256d04622bc6b023904f0cb01f4ed744d39093bfb08c946b20d35f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际尝试打开具体来源，工具返回URL不可访问；未取得该具体候选正文，不能确认独立增量或完整限定条件。",
-      "retry_at": "2026-12-27T08:58:34.266000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
       "lead_id": "lead:3702e3b333cf3e79e0f0313b",
@@ -16420,45 +16069,6 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:35f6aad205fbfd21b6952f26",
-      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
-      ],
-      "observations": [
-        {
-          "input_id": "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b",
-          "version": "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415",
-          "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮实际打开新华财经具体链接仍无法取得报道正文，无法核准讲话日期和原话。",
-      "retry_at": "2026-12-14T00:58:17.519000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-09T11:06:54+00:00",
-      "first_seen_at": "2026-12-09T11:06:54+00:00"
-    },
-    {
       "lead_id": "lead:457e1fbbdbd7b01843cb25f4",
       "title": "Türkiye denies claims its fighter jets carried out airstrikes in Somalia’s Baidoa",
       "urls": [
@@ -17679,6 +17289,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-08T05:41:16+00:00"
+    },
+    {
+      "lead_id": "lead:8e1a6cfce7ccec4eff66da48",
+      "title": "Russians Attack Zaporizhzhia, Leaving People Injured",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/07/53388_russians_attack_zaporizhzhia.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "aa1790d87b959c83e821e6ece684f63bda41dad504f3aac50b1b23f544770a7d"
+      ],
+      "observations": [
+        {
+          "input_id": "520a93c2a9c2be4e305d3f00d9593c3c6eefb3767811b7c95ae6c39593837710",
+          "version": "aa1790d87b959c83e821e6ece684f63bda41dad504f3aac50b1b23f544770a7d",
+          "title": "Russians Attack Zaporizhzhia, Leaving People Injured",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "520a93c2a9c2be4e305d3f00d9593c3c6eefb3767811b7c95ae6c39593837710"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮核读LB 7日及RBC-Ukraine 8日具体正文，确认两篇均引用同一地方军政负责人对7日居民区事件的声明；两域名均未登记，不能充当独立双来源，仍缺登记来源或官方原文。",
+      "retry_at": "2026-12-27T12:58:33.742000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
       "lead_id": "lead:0393c198a01d03605611b375",
@@ -893546,45 +893195,6 @@
       "first_seen_at": "2026-12-08T12:44:51+00:00"
     },
     {
-      "lead_id": "lead:339a1ab7272c1e47612afc81",
-      "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/08/53456_kyiv_authorities_warn.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2"
-      ],
-      "observations": [
-        {
-          "input_id": "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5",
-          "version": "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2",
-          "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "原LB具体链接此前访问失败，本轮实际核读Interfax Ukraine替代报道，确有基辅市政当局对免费公交方案提出异议，但该替代域名未在本轮读取的登记媒体名单内，原始公函尚未取得。保留待核验。",
-      "retry_at": "2026-12-14T00:58:17.519000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
       "lead_id": "lead:351ea9f3e074a67b3e162af4",
       "title": "GREDA seeks 30-day land title registration",
       "urls": [
@@ -1022964,6 +1022574,162 @@
       "first_seen_at": "2026-12-26T13:38:02+00:00"
     },
     {
+      "lead_id": "lead:16ee0161acf9fe02dd9abb79",
+      "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "10a8a4bc0b948b7538ba6322f7396cb174c28a53b3138b5c19e5105d7c5dac96"
+      ],
+      "observations": [
+        {
+          "input_id": "2c1cc15f62f48f7f4baed833c819a5022ad32bdb3ed99f2ce9b684551d3d2cd8",
+          "version": "10a8a4bc0b948b7538ba6322f7396cb174c28a53b3138b5c19e5105d7c5dac96",
+          "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "2c1cc15f62f48f7f4baed833c819a5022ad32bdb3ed99f2ce9b684551d3d2cd8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:293c55c4442815f641935cdc",
+      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+      "urls": [
+        "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9"
+      ],
+      "observations": [
+        {
+          "input_id": "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031",
+          "version": "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9",
+          "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "France24具体原文仍无法打开；原事件已包含军方伤亡说法，无法核定此文额外信息。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:311845471d7636c7ca296585",
+      "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/26/56292_57_evacuated_kharkiv_region.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7"
+      ],
+      "observations": [
+        {
+          "input_id": "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98",
+          "version": "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7",
+          "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "LB.ua正文已读，报道人道协调中心关于哈尔科夫撤离人数的说法；该域名尚未登记，未找到登记来源或可适用的官方原文支持。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:42e483b989746bf58876debd",
+      "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
+      "urls": [
+        "https://www.rfi.fr/en/africa/20261226-france-condemns-boko-haram-s-deadly-attack-on-soldiers-in-chad"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9"
+      ],
+      "observations": [
+        {
+          "input_id": "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663",
+          "version": "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9",
+          "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "RFI具体原文无法打开；原事件已包含法国谴责，不能确认该来源新增事实。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
       "lead_id": "lead:4e1155e09e2bc82f6d95537e",
       "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
       "urls": [
@@ -1022994,84 +1022760,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:512f35dd8453465c4d319fd1",
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "urls": [
-        "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f4a55b9b0224b3a841f20aa32d919ff90cfc5c8dd9c1fc68755b4f1e6dd57ba3"
-      ],
-      "observations": [
-        {
-          "input_id": "8ff80bf7fcb7c040f84b5851b0c30f6fd96436fa8e9f8e9f7e7b1a75bcc45aa2",
-          "version": "f4a55b9b0224b3a841f20aa32d919ff90cfc5c8dd9c1fc68755b4f1e6dd57ba3",
-          "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8ff80bf7fcb7c040f84b5851b0c30f6fd96436fa8e9f8e9f7e7b1a75bcc45aa2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "DW具体文章访问失败；已核读路透社同事件及其转载，现有乍得事件已覆盖主要声明，但无法确认DW正文是否有独立新增内容。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:6bd86d2c110924c8ba775419",
-      "title": "Russian Drone Attack Injures 72-Year-Old Woman in Kherson",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56282_russian_drone_attack_injures.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "12211eb3a6e7f88f524e84a692011c617f4fb576cdb5d12871c50b3bcc928b78"
-      ],
-      "observations": [
-        {
-          "input_id": "fff2327825c677f41d5a4989f99302b7eac380edd4ccd00935f8137d2f40c138",
-          "version": "12211eb3a6e7f88f524e84a692011c617f4fb576cdb5d12871c50b3bcc928b78",
-          "title": "Russian Drone Attack Injures 72-Year-Old Woman in Kherson",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "fff2327825c677f41d5a4989f99302b7eac380edd4ccd00935f8137d2f40c138"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB具体原文访问失败；检索到的乌通社25日报道涉及不同日期及人员，不能替代26日线索核验。",
       "retry_at": "2026-12-27T12:58:33.742000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -1023120,10 +1022808,10 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:9a4ae2b09485e5ecd503142f",
-      "title": "Seven BNP men injured in attack on boat in Padma",
+      "lead_id": "lead:b4d8101fb3970310dedef0b2",
+      "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
       "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981"
+        "https://en.lb.ua/news/2026/12/26/56288_246_evacuated_sloviansk.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -1023131,26 +1022819,26 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b0c30f4d42b9afd35a28da592675766eef32e50e375bf22033bb60060b24f4f5"
+        "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8"
       ],
       "observations": [
         {
-          "input_id": "be078d3694143be995059060694c2d29f7e79c6591edbe7a2301115c886b2e4f",
-          "version": "b0c30f4d42b9afd35a28da592675766eef32e50e375bf22033bb60060b24f4f5",
-          "title": "Seven BNP men injured in attack on boat in Padma",
+          "input_id": "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad",
+          "version": "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8",
+          "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
           "needs_review": false,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "be078d3694143be995059060694c2d29f7e79c6591edbe7a2301115c886b2e4f"
+        "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad"
       ],
       "channels": [
         "discovery"
       ],
       "status": "held",
-      "reason": "Daily Star具体原文访问失败，未取得可核读原文支持事件时间及性质。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
+      "reason": "已读LB.ua正文并检索到国家警察公告，但LB.ua与npu.gov.ua未列入现行政策登记，其他检索结果均未满足已登记来源条件；先保留候选。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1023159,10 +1022847,10 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:be902d84e5564ef084caef7e",
-      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
+      "lead_id": "lead:e2d221e4382b7c4a8f927fee",
+      "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
       "urls": [
-        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
+        "https://www.cnfin.com/hg-lb/detail/20261226/4514258_1.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -1023170,26 +1022858,26 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
+        "5a8bd927caecc2fa2ab221beb1dd436a970b99efcc3b835b931e210c8d0b2bfa"
       ],
       "observations": [
         {
-          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
-          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
-          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
+          "input_id": "8a3dddc5741a8497a36e2f1d92ad74b8c98db0942283e39d4492ee2ccda55780",
+          "version": "5a8bd927caecc2fa2ab221beb1dd436a970b99efcc3b835b931e210c8d0b2bfa",
+          "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
           "needs_review": false,
-          "decision": "approved"
+          "decision": "rejected"
         }
       ],
       "candidate_ids": [
-        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
+        "8a3dddc5741a8497a36e2f1d92ad74b8c98db0942283e39d4492ee2ccda55780"
       ],
       "channels": [
         "discovery"
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-27T13:00:28.674000+00:00",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1023198,10 +1022886,10 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:f8f116bdab1c99a5d2431484",
-      "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
+      "lead_id": "lead:e48ad05e5a483cd550471564",
+      "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
       "urls": [
-        "https://en.lb.ua/news/2026/12/26/56300_cuba_may_acquired_attack_drones.html"
+        "https://punchng.com/au-condemns-boko-haram-attack-in-chad-calls-for-regional-response/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -1023209,26 +1022897,26 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419"
+        "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56"
       ],
       "observations": [
         {
-          "input_id": "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a",
-          "version": "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419",
-          "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
+          "input_id": "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa",
+          "version": "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56",
+          "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
           "needs_review": false,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a"
+        "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa"
       ],
       "channels": [
         "discovery"
       ],
       "status": "held",
-      "reason": "LB具体文章访问失败，已核读12月25日华盛顿邮报原文：该主张出自匿名了解美国情报人士，未确认实际取得及能力；现有古巴美军训练事件不证明此主张，且原文域名不在当前登记归属来源清单。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
+      "reason": "Punch报道已读；已实际核读非盟委员会26日声明，确认谴责及地区协同呼吁；两域名均未登记，限定表述明确但不绕过来源门禁。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1023518,6 +1023206,84 @@
       "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
+      "lead_id": "lead:310077c08f69712b3c2a5255",
+      "title": "General Staff: Russia Violated 48-Hour ‘Ceasefire’ 7,383 Times",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/26/56230_general_staff_russia_violated.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a92b78a93dd34300e7e71edd500d5409a58db8691a66c915f01e19bd3ec989df"
+      ],
+      "observations": [
+        {
+          "input_id": "5f4c216602b8a89045d76170e2a54c766e5729db903d33144bbb08865528bad1",
+          "version": "a92b78a93dd34300e7e71edd500d5409a58db8691a66c915f01e19bd3ec989df",
+          "title": "General Staff: Russia Violated 48-Hour ‘Ceasefire’ 7,383 Times",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "5f4c216602b8a89045d76170e2a54c766e5729db903d33144bbb08865528bad1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T05:41:44+00:00",
+      "first_seen_at": "2026-12-26T05:41:44+00:00"
+    },
+    {
+      "lead_id": "lead:620fc0f13db3d621d71a0e78",
+      "title": "Russia Launches Second Ballistic Missile Attack on Kyiv Overnight",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/26/56232_russia_launches_second_ballistic.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bff615172025e02194310f2d7af0113a76a3ae64644388d07fe5feedd0857203"
+      ],
+      "observations": [
+        {
+          "input_id": "90fb644063aa1ea2108ff5d44ed688528ac4f861045b1bdb9ef594a80887f788",
+          "version": "bff615172025e02194310f2d7af0113a76a3ae64644388d07fe5feedd0857203",
+          "title": "Russia Launches Second Ballistic Missile Attack on Kyiv Overnight",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "90fb644063aa1ea2108ff5d44ed688528ac4f861045b1bdb9ef594a80887f788"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T05:41:44+00:00",
+      "first_seen_at": "2026-12-26T05:41:44+00:00"
+    },
+    {
       "lead_id": "lead:81622913d94046a4156ea044",
       "title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
       "urls": [
@@ -1023557,6 +1023323,162 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-26T05:41:44+00:00",
       "first_seen_at": "2026-12-26T05:41:44+00:00"
+    },
+    {
+      "lead_id": "lead:ade8f797ec76d6bda318d5fa",
+      "title": "Terrorist attack on Mattani police station repulsed",
+      "urls": [
+        "https://www.dawn.com/news/2053775/terrorist-attack-on-mattani-police-station-repulsed"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4cc222a5e14a6146b30ac5a733249d1f3333a82bee058b90b913df42ffc57e4a"
+      ],
+      "observations": [
+        {
+          "input_id": "5442794f85c9e0559378bef1f2627c8562f20ac82e797187d49e51ca0ed95bf0",
+          "version": "4cc222a5e14a6146b30ac5a733249d1f3333a82bee058b90b913df42ffc57e4a",
+          "title": "Terrorist attack on Mattani police station repulsed",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "5442794f85c9e0559378bef1f2627c8562f20ac82e797187d49e51ca0ed95bf0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T05:41:44+00:00",
+      "first_seen_at": "2026-12-26T05:41:44+00:00"
+    },
+    {
+      "lead_id": "lead:52a14d5813f6d6fac7f51d80",
+      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5f4a66fd2aba1adc980bc42354d95bf81f936cad58790f921400361c76b57ec4"
+      ],
+      "observations": [
+        {
+          "input_id": "bfb34569f218eea297f826b994b587ffe15791e94e60f808d3e138de6c4cf5ea",
+          "version": "5f4a66fd2aba1adc980bc42354d95bf81f936cad58790f921400361c76b57ec4",
+          "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bfb34569f218eea297f826b994b587ffe15791e94e60f808d3e138de6c4cf5ea"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "半岛电视台该具体报道仍无法打开，无法核对新西兰既有山火事件是否出现新事实。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T05:41:43+00:00",
+      "first_seen_at": "2026-12-26T05:41:43+00:00"
+    },
+    {
+      "lead_id": "lead:7b77360ddc63e95bb87ebbf0",
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9f4b42b99be7f32d6d07314f5fe3481d19d544c537099bba29765e8cdcc2796b"
+      ],
+      "observations": [
+        {
+          "input_id": "b26a9e16711727c2880c1e1e5dd5af43456b85994cfe891d6f65c65ece12744a",
+          "version": "9f4b42b99be7f32d6d07314f5fe3481d19d544c537099bba29765e8cdcc2796b",
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b26a9e16711727c2880c1e1e5dd5af43456b85994cfe891d6f65c65ece12744a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "半岛电视台视频页未取得正文；标题涉及已收录事件，无法确认视频具体新增内容。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T05:41:43+00:00",
+      "first_seen_at": "2026-12-26T05:41:43+00:00"
+    },
+    {
+      "lead_id": "lead:955624cfb65fe448a4efe423",
+      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+      "urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f5f4649a15042e829ffbb44c6a03e6e6e8bfcd8a44d1c9b5f3bd687267be9755"
+      ],
+      "observations": [
+        {
+          "input_id": "442aa98500a51632669e969f36b4948685a8cc421c03455f6080aa6b5d0e3e1a",
+          "version": "f5f4649a15042e829ffbb44c6a03e6e6e8bfcd8a44d1c9b5f3bd687267be9755",
+          "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "442aa98500a51632669e969f36b4948685a8cc421c03455f6080aa6b5d0e3e1a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "半岛电视台直播页未取得正文；无法确认伊朗外长谈判主张是否有后续变化。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T05:41:43+00:00",
+      "first_seen_at": "2026-12-26T03:34:58+00:00"
     },
     {
       "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
@@ -1023749,6 +1023671,45 @@
       "related_event_ids": [
         "20261225-pakistan-khyber-attack-investigation-arrests"
       ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
+    },
+    {
+      "lead_id": "lead:586085c8a40cd5dc38603fe1",
+      "title": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
+      "urls": [
+        "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "881d123b94d1d5813a8bb2052cd2294141656503104c43390d33424ec5c8c7d0"
+      ],
+      "observations": [
+        {
+          "input_id": "e7090a5025256d04622bc6b023904f0cb01f4ed744d39093bfb08c946b20d35f",
+          "version": "881d123b94d1d5813a8bb2052cd2294141656503104c43390d33424ec5c8c7d0",
+          "title": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e7090a5025256d04622bc6b023904f0cb01f4ed744d39093bfb08c946b20d35f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "DW具体直播页未取得正文，且未登记；不能仅凭标题核定新增。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -1037991,6 +1037952,45 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
+      "lead_id": "lead:35f6aad205fbfd21b6952f26",
+      "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261209/4506804_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415"
+      ],
+      "observations": [
+        {
+          "input_id": "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b",
+          "version": "e0baf4ca7f8127a88ef8b2ee8944b9dd1db1f381e4b79dcaaa6e0c74a82ff415",
+          "title": "拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6d31d7d2301a2536ed2ef660d556a65fab3177c18f80a6d80dc762840ae0f99b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "再次打开新华财经原始链接未取得正文；替代检索未找到同日同一讲话，不能以其他日期的欧洲央行报道替代。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-09T11:06:54+00:00",
+      "first_seen_at": "2026-12-09T11:06:54+00:00"
+    },
+    {
       "lead_id": "lead:386a21a426c6cc8f99df7373",
       "title": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
       "urls": [
@@ -1043716,45 +1043716,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-07T17:24:59+00:00"
-    },
-    {
-      "lead_id": "lead:8e1a6cfce7ccec4eff66da48",
-      "title": "Russians Attack Zaporizhzhia, Leaving People Injured",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/07/53388_russians_attack_zaporizhzhia.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "aa1790d87b959c83e821e6ece684f63bda41dad504f3aac50b1b23f544770a7d"
-      ],
-      "observations": [
-        {
-          "input_id": "520a93c2a9c2be4e305d3f00d9593c3c6eefb3767811b7c95ae6c39593837710",
-          "version": "aa1790d87b959c83e821e6ece684f63bda41dad504f3aac50b1b23f544770a7d",
-          "title": "Russians Attack Zaporizhzhia, Leaving People Injured",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "520a93c2a9c2be4e305d3f00d9593c3c6eefb3767811b7c95ae6c39593837710"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮核读LB 7日及RBC-Ukraine 8日具体正文，确认两篇均引用同一地方军政负责人对7日居民区事件的声明；两域名均未登记，不能充当独立双来源，仍缺登记来源或官方原文。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
       "lead_id": "lead:9344d6f8afefbdd8fa96f933",
@@ -1051865,6 +1051826,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-11T12:54:07.491000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
+      "lead_id": "lead:339a1ab7272c1e47612afc81",
+      "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/08/53456_kyiv_authorities_warn.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2"
+      ],
+      "observations": [
+        {
+          "input_id": "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5",
+          "version": "d53d7806a0eaefa2fa901459f966d84643170ef7f67c4d8bddef52c2418e95e2",
+          "title": "Kyiv Authorities Warn Infrastructure Ministry Over Free Public Transport Programme",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "530c3e4c9c99379a4acb1a926d8a61369839c865ce03db1ca41ff294051a27e5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "再核读Interfax Ukraine替代正文，基辅市政方面异议存在，但其域名未登记且仍未取得原始公函，不能作为现行公开层证据。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

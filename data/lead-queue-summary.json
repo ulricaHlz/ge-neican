@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T03:34:29+00:00",
+  "generated_at": "2026-12-27T04:56:20+00:00",
   "counts": {
-    "held": 86,
-    "pending": 25222,
-    "processed": 782,
-    "recheck_due": 203,
-    "retry_due": 279,
-    "update_candidate": 36
+    "held": 83,
+    "pending": 25219,
+    "processed": 784,
+    "recheck_due": 206,
+    "retry_due": 281,
+    "update_candidate": 35
   },
   "items": [
     {
-      "lead_id": "lead:cd0fc312b918925834f56de3",
-      "title": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
+      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
       "urls": [
-        "https://www.aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110"
+        "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,190 +22,149 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fbc1e7113309a360ab8fb0823f32edc8b9d3b9adca050358dd02a1c2745fa96a"
+        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
       ],
       "observations": [
         {
-          "input_id": "70d1b6ad0ab82a9943bcab7662dc8a0417a80fd5a585b9d48880b87486542646",
-          "version": "fbc1e7113309a360ab8fb0823f32edc8b9d3b9adca050358dd02a1c2745fa96a",
-          "title": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "70d1b6ad0ab82a9943bcab7662dc8a0417a80fd5a585b9d48880b87486542646"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261226-finland-stubb-russia-dialogue"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T23:37:45+00:00",
-      "first_seen_at": "2026-12-26T23:37:45+00:00"
-    },
-    {
-      "lead_id": "lead:ab9a45155f8d2bc06b6b707e",
-      "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/25/56194_us_says_ukraine-russia_christmas.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18"
-      ],
-      "observations": [
-        {
-          "input_id": "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3",
-          "version": "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18",
-          "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
+          "input_id": "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a",
+          "version": "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17",
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3"
+        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
-      "retry_at": "2026-12-27T00:57:49.722000+00:00",
+      "reason": "实际打开半岛电视台具体URL返回not accessible；原公开档案已有基辅市长称停火结束后受袭，无法确认该候选正文是否有新的损害或其他限定，故不重复发布。",
+      "retry_at": "2026-12-27T04:51:13.448000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:58+00:00",
+      "first_seen_at": "2026-12-26T03:34:58+00:00"
+    },
+    {
+      "lead_id": "lead:01ebc3284756f3df6ac6fd65",
+      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56"
+      ],
+      "observations": [
+        {
+          "input_id": "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894",
+          "version": "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56",
+          "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开ABC具体报道返回不可访问；既有事件已覆盖停火结束后的基辅袭击，尚无法确认该文新增细节。",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
+    },
+    {
+      "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
+      "title": "Fear and grief in Bara after suicide attack on funeral congregation",
+      "urls": [
+        "https://www.dawn.com/news/2053875"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc"
+      ],
+      "observations": [
+        {
+          "input_id": "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a",
+          "version": "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc",
+          "title": "Fear and grief in Bara after suicide attack on funeral congregation",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Dawn具体URL实际打开不可访问，不能确认地点、日期和是否已有覆盖。",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
+    },
+    {
+      "lead_id": "lead:1d692e55833700ea60b133e0",
+      "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+      "urls": [
+        "https://punchng.com/security-operatives-foil-plateau-attack-kill-bandit-mutfwang/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446"
+      ],
+      "observations": [
+        {
+          "input_id": "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f",
+          "version": "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446",
+          "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-25T21:16:22+00:00",
       "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:166781f735b73bbfb9f01db4",
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-      "urls": [
-        "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5"
-      ],
-      "observations": [
-        {
-          "input_id": "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497",
-          "version": "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5",
-          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
-      "retry_at": "2026-12-27T00:57:49.722000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:50c0e59277795ea96b71b05f",
-      "title": "India news: Indian sailors missing after attack off Oman",
-      "urls": [
-        "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9"
-      ],
-      "observations": [
-        {
-          "input_id": "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373",
-          "version": "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9",
-          "title": "India news: Indian sailors missing after attack off Oman",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "DW具体原文无法访问；实际核读印度国家广播报道，印度外交部称MT AL TARF上两名印度船员失踪。该广播域名不在现有登记清单，且既有阿曼另一油轮事件未公开船名，不能确认是否同一船舶或更新原记录；待登记来源或具名原始海事公告核对。",
-      "retry_at": "2026-12-27T00:54:59.663000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:ba334a4624d3ce15c653c9fd",
-      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
-      "urls": [
-        "https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212"
-      ],
-      "observations": [
-        {
-          "input_id": "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456",
-          "version": "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212",
-          "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
-      "retry_at": "2026-12-27T00:57:49.722000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
       "lead_id": "lead:e35b7616011285a44fa62e5a",
@@ -245,123 +204,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-25T00:06:08+00:00",
       "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:f72c96f0d7eed7be43c07955",
-      "title": "Lokomotyv Footballer Killed in Russian Attack on Kyiv",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/24/56082_lokomotyv_footballer_killed.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8896c5a5b0627ac4bd6d4deb735ecac17b34acaba965c8185bc51844a7de86f4"
-      ],
-      "observations": [
-        {
-          "input_id": "32a2cb3ba1306e9db46688ae826eb80b8ec80780318fc63953ab911babc0fe82",
-          "version": "8896c5a5b0627ac4bd6d4deb735ecac17b34acaba965c8185bc51844a7de86f4",
-          "title": "Lokomotyv Footballer Killed in Russian Attack on Kyiv",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "32a2cb3ba1306e9db46688ae826eb80b8ec80780318fc63953ab911babc0fe82"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:25df7eea2dd3b5da91e67083",
-      "title": "Ukraine’s General Staff: Russia Has Violated Ceasefire More Than 100 Times",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/24/56018_ukraines_general_staff_russia.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9d487462fe398d3419d9981506da1b036636dc4fbeaff0c725da08879c9370d2"
-      ],
-      "observations": [
-        {
-          "input_id": "b2f72e9dc4a605d781c325f115370fb6397a40fa198017354bcfc04d1f36e41e",
-          "version": "9d487462fe398d3419d9981506da1b036636dc4fbeaff0c725da08879c9370d2",
-          "title": "Ukraine’s General Staff: Russia Has Violated Ceasefire More Than 100 Times",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b2f72e9dc4a605d781c325f115370fb6397a40fa198017354bcfc04d1f36e41e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T18:40:27+00:00",
-      "first_seen_at": "2026-12-24T18:40:27+00:00"
-    },
-    {
-      "lead_id": "lead:2815e498160f51ad338ee326",
-      "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-      "urls": [
-        "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "82789207f3af7752394a6cfc96f3d76ad14b0048d95a51202e46b91256162cce"
-      ],
-      "observations": [
-        {
-          "input_id": "b52dc5e7fc009627fdc588b4f368200b1ee4373f1fa4ebab41607c8856b38f7c",
-          "version": "82789207f3af7752394a6cfc96f3d76ad14b0048d95a51202e46b91256162cce",
-          "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b52dc5e7fc009627fdc588b4f368200b1ee4373f1fa4ebab41607c8856b38f7c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T18:40:27+00:00",
-      "first_seen_at": "2026-12-24T18:40:27+00:00"
     },
     {
       "lead_id": "lead:45facfbc2f621406d9163084",
@@ -481,6 +323,88 @@
       "first_seen_at": "2026-12-24T18:40:27+00:00"
     },
     {
+      "lead_id": "lead:b998ae2c0b6fde52de6e140e",
+      "title": "【新华解读】百万亿元之后，央企如何“更上一层楼”？",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261224/4513628_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "257ca14f846095f752a596dc895d4d33de16cbaa47f5256f7e832830978864e9"
+      ],
+      "observations": [
+        {
+          "input_id": "91499d76b433fc4e23e34e8c7b39a791a36a06b37514e3ae72fcd6d73ba51886",
+          "version": "257ca14f846095f752a596dc895d4d33de16cbaa47f5256f7e832830978864e9",
+          "title": "【新华解读】百万亿元之后，央企如何“更上一层楼”？",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "91499d76b433fc4e23e34e8c7b39a791a36a06b37514e3ae72fcd6d73ba51886"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T04:49:57.215000+00:00",
+      "related_event_ids": [
+        "20261224-china-central-soe-assets-meeting"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-24T18:40:27+00:00",
+      "first_seen_at": "2026-12-24T18:40:27+00:00"
+    },
+    {
+      "lead_id": "lead:ba12e2797f450bf7540681ba",
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+      "urls": [
+        "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f0ea050e53cfd885b851ee2910fe6512f6573a68b222430e85727feb3c437983"
+      ],
+      "observations": [
+        {
+          "input_id": "5f4d4c6b9d04b56e8635cc120b6e46c9268113cfe3f5bdcf178f1025c880d848",
+          "version": "f0ea050e53cfd885b851ee2910fe6512f6573a68b222430e85727feb3c437983",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "5f4d4c6b9d04b56e8635cc120b6e46c9268113cfe3f5bdcf178f1025c880d848"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T04:49:57.215000+00:00",
+      "related_event_ids": [
+        "20261224-netherlands-meta-smart-glasses-privacy-ruling"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-24T18:40:27+00:00",
+      "first_seen_at": "2026-12-24T18:40:27+00:00"
+    },
+    {
       "lead_id": "lead:8f98427d2767111f647c6cfc",
       "title": "Christmas ceasefire with Ukraine generally 'being observed by both sides': Putin",
       "urls": [
@@ -561,10 +485,10 @@
       "first_seen_at": "2026-12-24T18:40:04+00:00"
     },
     {
-      "lead_id": "lead:7bf7a099b1e6bd982d14a0ba",
-      "title": "把准经济工作正确政治方向",
+      "lead_id": "lead:002bc9b94465110f9d73d550",
+      "title": "Timi Dakolo hospitalised after suffering mild heart attack",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1208/c1004-40847882.html"
+        "https://punchng.com/timi-dakolo-hospitalised-after-suffering-mild-heart-attack/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -572,19 +496,97 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "62605fe9340d5cb7ab8bb93ee3c3e73fdb66b8558e795fc908b36a9d7c9025ff"
+        "2236de5592903b0272e4f83e15e6187b5de6d3e4340e8fe4d2f241c5211e7aac"
       ],
       "observations": [
         {
-          "input_id": "84d152d63c7282247be2d07b2a235c96d28e28553d2a3a69dfda6a4a845109ad",
-          "version": "62605fe9340d5cb7ab8bb93ee3c3e73fdb66b8558e795fc908b36a9d7c9025ff",
-          "title": "把准经济工作正确政治方向",
+          "input_id": "b6d45f032e927499da955932f6fe75787c0922f166280a9349caf616be70c037",
+          "version": "2236de5592903b0272e4f83e15e6187b5de6d3e4340e8fe4d2f241c5211e7aac",
+          "title": "Timi Dakolo hospitalised after suffering mild heart attack",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "84d152d63c7282247be2d07b2a235c96d28e28553d2a3a69dfda6a4a845109ad"
+        "b6d45f032e927499da955932f6fe75787c0922f166280a9349caf616be70c037"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:274f944d86d8d9cacf80e172",
+      "title": "海外加息潮起，中国金融市场定力从何而来",
+      "urls": [
+        "https://finance.people.com.cn/n1/2026/1224/c1004-40857148.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7e0a02cf51125f5e269797ec46a6979b3beec14c26df5a696db75dcbb7ccfde3"
+      ],
+      "observations": [
+        {
+          "input_id": "75105d57ce6683a28f3f6b7a9ce4e556ce4f890123a2de03cf6fc06da036361e",
+          "version": "7e0a02cf51125f5e269797ec46a6979b3beec14c26df5a696db75dcbb7ccfde3",
+          "title": "海外加息潮起，中国金融市场定力从何而来",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "75105d57ce6683a28f3f6b7a9ce4e556ce4f890123a2de03cf6fc06da036361e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T07:34:05+00:00"
+    },
+    {
+      "lead_id": "lead:3271ebf2d71910cd3e3c907f",
+      "title": "Syria president vows to rebuild country, two years after Assad's fall",
+      "urls": [
+        "https://www.channelnewsasia.com/world/syria-president-vows-rebuild-country-two-years-after-assads-fall-6634986"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "62caba48e1a9fa85443afeb3b00effbe28d9bdd4b45539d003210aa643a6cf79"
+      ],
+      "observations": [
+        {
+          "input_id": "665ee87c8bff70164f9e346704d4acb9f55fbf62c01d73625080b83326892017",
+          "version": "62caba48e1a9fa85443afeb3b00effbe28d9bdd4b45539d003210aa643a6cf79",
+          "title": "Syria president vows to rebuild country, two years after Assad's fall",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "665ee87c8bff70164f9e346704d4acb9f55fbf62c01d73625080b83326892017"
       ],
       "channels": [
         "discovery"
@@ -600,10 +602,10 @@
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:7d29e170e1776867ba9c5595",
-      "title": "Amos Food Group Showcased Innovation at APEC 2026 as Official Sponsor, with Leadership Attending CEO Summit",
+      "lead_id": "lead:37b97e4b7a9b2034f94e17a8",
+      "title": "FirstBank and PAPSS: Why Africa’s growing cross-border trade needs seamless local-currency settlement",
       "urls": [
-        "https://en.antaranews.com/news/448447/amos-food-group-showcased-innovation-at-apec-2026-as-official-sponsor-with-leadership-attending-ceo-summit"
+        "https://nairametrics.com/2026/12/08/firstbank-and-papss-why-africas-growing-cross-border-trade-needs-seamless-local-currency-settlement/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -611,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c327444da715cfd12525282cdd3c05c8495d09da4314003c12e2d12478994bfd"
+        "dbe7ebd00bf0673223ba87319da1ad3196846dec4fa88b3d7dd9d412a164d79d"
       ],
       "observations": [
         {
-          "input_id": "9c9263b03b061df8d6df804e86973d8ca027cddd8e670fdf3ca23ea92fd1da6a",
-          "version": "c327444da715cfd12525282cdd3c05c8495d09da4314003c12e2d12478994bfd",
-          "title": "Amos Food Group Showcased Innovation at APEC 2026 as Official Sponsor, with Leadership Attending CEO Summit",
+          "input_id": "05f57364836f6d2a9c23e88803389325b8c81cce919e73b2bc0557d0f2445844",
+          "version": "dbe7ebd00bf0673223ba87319da1ad3196846dec4fa88b3d7dd9d412a164d79d",
+          "title": "FirstBank and PAPSS: Why Africa’s growing cross-border trade needs seamless local-currency settlement",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "9c9263b03b061df8d6df804e86973d8ca027cddd8e670fdf3ca23ea92fd1da6a"
+        "05f57364836f6d2a9c23e88803389325b8c81cce919e73b2bc0557d0f2445844"
       ],
       "channels": [
         "discovery"
@@ -639,10 +641,10 @@
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:7e995edbf2ea80799d1fdb7b",
-      "title": "Kenya: Court - Buyers of Illegally Acquired Land Not Entitled to Compensation",
+      "lead_id": "lead:37e7390f0a2d7a4c55e3cbff",
+      "title": "Hawks will leave no stone unturned to fight crime",
       "urls": [
-        "https://allafrica.com/stories/202612080207.html"
+        "https://www.sanews.gov.za/south-africa/hawks-will-leave-no-stone-unturned-fight-crime"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -650,19 +652,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1cc7827470c9d93aae25a9642e687de3df506a7b4b25da31c775c9750efc2fd7"
+        "65bf6c82d1d3a83736780cf54f22527640b9012bd57424260bad2f0ee064b9c7"
       ],
       "observations": [
         {
-          "input_id": "3726d95cd55c21156979f827f839773c1e54bcc9cc176464186c2645e9416fa7",
-          "version": "1cc7827470c9d93aae25a9642e687de3df506a7b4b25da31c775c9750efc2fd7",
-          "title": "Kenya: Court - Buyers of Illegally Acquired Land Not Entitled to Compensation",
+          "input_id": "fc2073c159a8fc759bef7b4aa9879a71aac160dcce59174c94f5bfeff6bae402",
+          "version": "65bf6c82d1d3a83736780cf54f22527640b9012bd57424260bad2f0ee064b9c7",
+          "title": "Hawks will leave no stone unturned to fight crime",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "3726d95cd55c21156979f827f839773c1e54bcc9cc176464186c2645e9416fa7"
+        "fc2073c159a8fc759bef7b4aa9879a71aac160dcce59174c94f5bfeff6bae402"
       ],
       "channels": [
         "discovery"
@@ -678,10 +680,10 @@
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:81429f240a0df6954cd614cc",
-      "title": "EU tightens competition rules for Amazon, Microsoft cloud services",
+      "lead_id": "lead:38cd596c6307a9ed3a162c73",
+      "title": "市场监管总局：“十四五”以来累计发布消费品相关国家标准2500多项",
       "urls": [
-        "https://punchng.com/eu-tightens-competition-rules-for-amazon-microsoft-cloud-services/"
+        "https://www.cnfin.com/hg-lb/detail/20261208/4506197_1.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -689,107 +691,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "14fcbd30390c17a5c61443633acdbb7f6756c7278a3eb2b5a513228697091e9b"
+        "e164a3b68a61897bff9f5c5871d6fff0fa479717d601d54b0f52f950abbd1881"
       ],
       "observations": [
         {
-          "input_id": "c797d92e86b785a1481440d2805a6d8a4ce0511dca51ab4bd1ed20d6e8692ec5",
-          "version": "14fcbd30390c17a5c61443633acdbb7f6756c7278a3eb2b5a513228697091e9b",
-          "title": "EU tightens competition rules for Amazon, Microsoft cloud services",
+          "input_id": "4ccadc73a3e8807b167847cd3a8c6dd9ca31960d6750cb4310deaeab040f70d3",
+          "version": "e164a3b68a61897bff9f5c5871d6fff0fa479717d601d54b0f52f950abbd1881",
+          "title": "市场监管总局：“十四五”以来累计发布消费品相关国家标准2500多项",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "c797d92e86b785a1481440d2805a6d8a4ce0511dca51ab4bd1ed20d6e8692ec5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T11:15:03+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:8268d6e73608a040035e02da",
-      "title": "08｜欧盟正式通过心血管疾病早期筛查政策建议",
-      "urls": [
-        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-recommends-regular-health-checks-to-prevent-deaths-from-heart-disease/"
-      ],
-      "reported_claim": "## 08｜欧盟正式通过心血管疾病早期筛查政策建议\n\n欧盟｜公共政策｜12月8日\n\n欧盟理事会通过心血管健康检查建议，鼓励成员国建立适应年龄及风险因素的筛查体系，并通过数字化工具改善健康数据记录与交换。\n\n其中建议35至64岁成年人至少每五年进行一次相关健康检查，并根据个人风险调整频率。\n\n该建议将推动欧洲预防性医疗制度建设，但并非要求成员国立即统一执行的强制性法律。\n\n来源：url欧盟理事会正式公告https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-recommends-regular-health-checks-to-prevent-deaths-from-heart-disease/?utm_source=chatgpt.com。citeturn379763search0\n\n---\n\n## 三、美洲（8条）\n\n",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b26ccd9ee97ed890b23670e278518cd4906ea19f06407b2ef9c0062415b09c0a",
-        "efd246a497cf225736d6a8e19731a659b2d4d663196404a13e840784f34f2fb3"
-      ],
-      "observations": [
-        {
-          "input_id": "6d99ec0c16e1ccb267df9c1284e9ec5b32879b6d80d6bf4ea73b0ef1533e4168",
-          "version": "b26ccd9ee97ed890b23670e278518cd4906ea19f06407b2ef9c0062415b09c0a",
-          "title": "Council recommends regular health checks to prevent deaths from heart disease",
-          "needs_review": true,
-          "decision": null
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:e868d5c6f32a13a0",
-          "version": "efd246a497cf225736d6a8e19731a659b2d4d663196404a13e840784f34f2fb3",
-          "title": "08｜欧盟正式通过心血管疾病早期筛查政策建议",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "6d99ec0c16e1ccb267df9c1284e9ec5b32879b6d80d6bf4ea73b0ef1533e4168",
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:e868d5c6f32a13a0"
-      ],
-      "channels": [
-        "chat",
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 1,
-      "priority_reason": "chat_lead",
-      "latest_observed_at": "2026-12-09T02:22:17.491862+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:85a53f844a235a754aa7af5e",
-      "title": "Healthcare professionals undergo training in perinatal bereavement care",
-      "urls": [
-        "https://www.graphic.com.gh/news/health/ghana-news-healthcare-professionals-undergo-training-in-perinatal-bereavement-care.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "52513444d55dbf0acd4f17a64fd14fd613e61a3063d10843da4b3c8a556ba6c7"
-      ],
-      "observations": [
-        {
-          "input_id": "54d89010a3bc79e6e668880d855851fcb3476bdd5543effe5c31756d4e84d00c",
-          "version": "52513444d55dbf0acd4f17a64fd14fd613e61a3063d10843da4b3c8a556ba6c7",
-          "title": "Healthcare professionals undergo training in perinatal bereavement care",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "54d89010a3bc79e6e668880d855851fcb3476bdd5543effe5c31756d4e84d00c"
+        "4ccadc73a3e8807b167847cd3a8c6dd9ca31960d6750cb4310deaeab040f70d3"
       ],
       "channels": [
         "discovery"
@@ -802,35 +716,113 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:3ce95221f4542e251ea37448",
+      "title": "Oyo monarch prays for APM governorship candidate, urges unity",
+      "urls": [
+        "https://punchng.com/oyo-monarch-prays-for-apm-governorship-candidate-urges-unity/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9381fa560d9567a12b7bc42a461e9b051a9e50207a07023ee36d8ad8f9c5026f"
+      ],
+      "observations": [
+        {
+          "input_id": "506569c05821b44711eb362930b453dd5159285cffd83d454170c04987efe04b",
+          "version": "9381fa560d9567a12b7bc42a461e9b051a9e50207a07023ee36d8ad8f9c5026f",
+          "title": "Oyo monarch prays for APM governorship candidate, urges unity",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "506569c05821b44711eb362930b453dd5159285cffd83d454170c04987efe04b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T10:54:27+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:402e01eaad634f8a42ba3c4c",
+      "title": "Bangladesh shares concern with India over drone incursions",
+      "urls": [
+        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/bangladesh-share-concern-india-over-drone-incursions-4355691"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a93c069cbf0722aea64b44c03c461a38a1a0b2b6bd702c19a5769c88fa890192"
+      ],
+      "observations": [
+        {
+          "input_id": "b37270460f1294d94e86d3a385d1c2ea18b5a36f36f08e368c511fb28a5f1f8e",
+          "version": "a93c069cbf0722aea64b44c03c461a38a1a0b2b6bd702c19a5769c88fa890192",
+          "title": "Bangladesh shares concern with India over drone incursions",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "b37270460f1294d94e86d3a385d1c2ea18b5a36f36f08e368c511fb28a5f1f8e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
       "first_seen_at": "2026-12-08T10:49:28+00:00"
     }
   ],
-  "remaining_actionable": 25720,
+  "remaining_actionable": 25721,
   "priority_item_ids": [
-    "lead:cd0fc312b918925834f56de3",
-    "lead:ab9a45155f8d2bc06b6b707e",
-    "lead:166781f735b73bbfb9f01db4",
-    "lead:50c0e59277795ea96b71b05f",
-    "lead:ba334a4624d3ce15c653c9fd",
+    "lead:48b5a8d95b3d073234c8fa4c",
+    "lead:01ebc3284756f3df6ac6fd65",
+    "lead:3e2e271b605b4e7ad0fb300c",
+    "lead:1d692e55833700ea60b133e0",
     "lead:e35b7616011285a44fa62e5a",
-    "lead:f72c96f0d7eed7be43c07955",
-    "lead:25df7eea2dd3b5da91e67083",
-    "lead:2815e498160f51ad338ee326",
     "lead:45facfbc2f621406d9163084",
     "lead:46b6da29f67b02c6a2c990d6",
     "lead:96a208f4e1126cf23b9fb07e",
+    "lead:b998ae2c0b6fde52de6e140e",
+    "lead:ba12e2797f450bf7540681ba",
     "lead:8f98427d2767111f647c6cfc",
-    "lead:cc7d6203ba3b0044bf105247"
+    "lead:cc7d6203ba3b0044bf105247",
+    "lead:002bc9b94465110f9d73d550",
+    "lead:274f944d86d8d9cacf80e172"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:7bf7a099b1e6bd982d14a0ba",
-    "lead:7d29e170e1776867ba9c5595",
-    "lead:7e995edbf2ea80799d1fdb7b",
-    "lead:81429f240a0df6954cd614cc",
-    "lead:8268d6e73608a040035e02da",
-    "lead:85a53f844a235a754aa7af5e"
+    "lead:3271ebf2d71910cd3e3c907f",
+    "lead:37b97e4b7a9b2034f94e17a8",
+    "lead:37e7390f0a2d7a4c55e3cbff",
+    "lead:38cd596c6307a9ed3a162c73",
+    "lead:3ce95221f4542e251ea37448",
+    "lead:402e01eaad634f8a42ba3c4c"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124884
+  "rotation_cycle": 124885
 }

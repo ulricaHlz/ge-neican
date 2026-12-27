@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T03:34:29+00:00",
+  "generated_at": "2026-12-27T04:56:20+00:00",
   "counts": {
-    "held": 86,
-    "pending": 25222,
-    "processed": 782,
-    "recheck_due": 203,
-    "retry_due": 279,
-    "update_candidate": 36
+    "held": 83,
+    "pending": 25219,
+    "processed": 784,
+    "recheck_due": 206,
+    "retry_due": 281,
+    "update_candidate": 35
   },
   "entries": [
     {
-      "lead_id": "lead:cd0fc312b918925834f56de3",
-      "title": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
+      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
       "urls": [
-        "https://www.aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110"
+        "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,190 +22,149 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fbc1e7113309a360ab8fb0823f32edc8b9d3b9adca050358dd02a1c2745fa96a"
+        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
       ],
       "observations": [
         {
-          "input_id": "70d1b6ad0ab82a9943bcab7662dc8a0417a80fd5a585b9d48880b87486542646",
-          "version": "fbc1e7113309a360ab8fb0823f32edc8b9d3b9adca050358dd02a1c2745fa96a",
-          "title": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "70d1b6ad0ab82a9943bcab7662dc8a0417a80fd5a585b9d48880b87486542646"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261226-finland-stubb-russia-dialogue"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T23:37:45+00:00",
-      "first_seen_at": "2026-12-26T23:37:45+00:00"
-    },
-    {
-      "lead_id": "lead:ab9a45155f8d2bc06b6b707e",
-      "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/25/56194_us_says_ukraine-russia_christmas.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18"
-      ],
-      "observations": [
-        {
-          "input_id": "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3",
-          "version": "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18",
-          "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
+          "input_id": "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a",
+          "version": "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17",
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3"
+        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
-      "retry_at": "2026-12-27T00:57:49.722000+00:00",
+      "reason": "实际打开半岛电视台具体URL返回not accessible；原公开档案已有基辅市长称停火结束后受袭，无法确认该候选正文是否有新的损害或其他限定，故不重复发布。",
+      "retry_at": "2026-12-27T04:51:13.448000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:58+00:00",
+      "first_seen_at": "2026-12-26T03:34:58+00:00"
+    },
+    {
+      "lead_id": "lead:01ebc3284756f3df6ac6fd65",
+      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56"
+      ],
+      "observations": [
+        {
+          "input_id": "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894",
+          "version": "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56",
+          "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开ABC具体报道返回不可访问；既有事件已覆盖停火结束后的基辅袭击，尚无法确认该文新增细节。",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
+    },
+    {
+      "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
+      "title": "Fear and grief in Bara after suicide attack on funeral congregation",
+      "urls": [
+        "https://www.dawn.com/news/2053875"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc"
+      ],
+      "observations": [
+        {
+          "input_id": "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a",
+          "version": "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc",
+          "title": "Fear and grief in Bara after suicide attack on funeral congregation",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Dawn具体URL实际打开不可访问，不能确认地点、日期和是否已有覆盖。",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
+    },
+    {
+      "lead_id": "lead:1d692e55833700ea60b133e0",
+      "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+      "urls": [
+        "https://punchng.com/security-operatives-foil-plateau-attack-kill-bandit-mutfwang/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446"
+      ],
+      "observations": [
+        {
+          "input_id": "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f",
+          "version": "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446",
+          "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-25T21:16:22+00:00",
       "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:166781f735b73bbfb9f01db4",
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-      "urls": [
-        "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5"
-      ],
-      "observations": [
-        {
-          "input_id": "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497",
-          "version": "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5",
-          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
-      "retry_at": "2026-12-27T00:57:49.722000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:50c0e59277795ea96b71b05f",
-      "title": "India news: Indian sailors missing after attack off Oman",
-      "urls": [
-        "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9"
-      ],
-      "observations": [
-        {
-          "input_id": "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373",
-          "version": "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9",
-          "title": "India news: Indian sailors missing after attack off Oman",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "DW具体原文无法访问；实际核读印度国家广播报道，印度外交部称MT AL TARF上两名印度船员失踪。该广播域名不在现有登记清单，且既有阿曼另一油轮事件未公开船名，不能确认是否同一船舶或更新原记录；待登记来源或具名原始海事公告核对。",
-      "retry_at": "2026-12-27T00:54:59.663000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:ba334a4624d3ce15c653c9fd",
-      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
-      "urls": [
-        "https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212"
-      ],
-      "observations": [
-        {
-          "input_id": "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456",
-          "version": "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212",
-          "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
-      "retry_at": "2026-12-27T00:57:49.722000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
       "lead_id": "lead:e35b7616011285a44fa62e5a",
@@ -245,123 +204,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-25T00:06:08+00:00",
       "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:f72c96f0d7eed7be43c07955",
-      "title": "Lokomotyv Footballer Killed in Russian Attack on Kyiv",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/24/56082_lokomotyv_footballer_killed.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8896c5a5b0627ac4bd6d4deb735ecac17b34acaba965c8185bc51844a7de86f4"
-      ],
-      "observations": [
-        {
-          "input_id": "32a2cb3ba1306e9db46688ae826eb80b8ec80780318fc63953ab911babc0fe82",
-          "version": "8896c5a5b0627ac4bd6d4deb735ecac17b34acaba965c8185bc51844a7de86f4",
-          "title": "Lokomotyv Footballer Killed in Russian Attack on Kyiv",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "32a2cb3ba1306e9db46688ae826eb80b8ec80780318fc63953ab911babc0fe82"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:25df7eea2dd3b5da91e67083",
-      "title": "Ukraine’s General Staff: Russia Has Violated Ceasefire More Than 100 Times",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/24/56018_ukraines_general_staff_russia.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9d487462fe398d3419d9981506da1b036636dc4fbeaff0c725da08879c9370d2"
-      ],
-      "observations": [
-        {
-          "input_id": "b2f72e9dc4a605d781c325f115370fb6397a40fa198017354bcfc04d1f36e41e",
-          "version": "9d487462fe398d3419d9981506da1b036636dc4fbeaff0c725da08879c9370d2",
-          "title": "Ukraine’s General Staff: Russia Has Violated Ceasefire More Than 100 Times",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b2f72e9dc4a605d781c325f115370fb6397a40fa198017354bcfc04d1f36e41e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T18:40:27+00:00",
-      "first_seen_at": "2026-12-24T18:40:27+00:00"
-    },
-    {
-      "lead_id": "lead:2815e498160f51ad338ee326",
-      "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-      "urls": [
-        "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "82789207f3af7752394a6cfc96f3d76ad14b0048d95a51202e46b91256162cce"
-      ],
-      "observations": [
-        {
-          "input_id": "b52dc5e7fc009627fdc588b4f368200b1ee4373f1fa4ebab41607c8856b38f7c",
-          "version": "82789207f3af7752394a6cfc96f3d76ad14b0048d95a51202e46b91256162cce",
-          "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b52dc5e7fc009627fdc588b4f368200b1ee4373f1fa4ebab41607c8856b38f7c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T18:40:27+00:00",
-      "first_seen_at": "2026-12-24T18:40:27+00:00"
     },
     {
       "lead_id": "lead:45facfbc2f621406d9163084",
@@ -477,6 +319,88 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T18:40:27+00:00",
+      "first_seen_at": "2026-12-24T18:40:27+00:00"
+    },
+    {
+      "lead_id": "lead:b998ae2c0b6fde52de6e140e",
+      "title": "【新华解读】百万亿元之后，央企如何“更上一层楼”？",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261224/4513628_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "257ca14f846095f752a596dc895d4d33de16cbaa47f5256f7e832830978864e9"
+      ],
+      "observations": [
+        {
+          "input_id": "91499d76b433fc4e23e34e8c7b39a791a36a06b37514e3ae72fcd6d73ba51886",
+          "version": "257ca14f846095f752a596dc895d4d33de16cbaa47f5256f7e832830978864e9",
+          "title": "【新华解读】百万亿元之后，央企如何“更上一层楼”？",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "91499d76b433fc4e23e34e8c7b39a791a36a06b37514e3ae72fcd6d73ba51886"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T04:49:57.215000+00:00",
+      "related_event_ids": [
+        "20261224-china-central-soe-assets-meeting"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-24T18:40:27+00:00",
+      "first_seen_at": "2026-12-24T18:40:27+00:00"
+    },
+    {
+      "lead_id": "lead:ba12e2797f450bf7540681ba",
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+      "urls": [
+        "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f0ea050e53cfd885b851ee2910fe6512f6573a68b222430e85727feb3c437983"
+      ],
+      "observations": [
+        {
+          "input_id": "5f4d4c6b9d04b56e8635cc120b6e46c9268113cfe3f5bdcf178f1025c880d848",
+          "version": "f0ea050e53cfd885b851ee2910fe6512f6573a68b222430e85727feb3c437983",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "5f4d4c6b9d04b56e8635cc120b6e46c9268113cfe3f5bdcf178f1025c880d848"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T04:49:57.215000+00:00",
+      "related_event_ids": [
+        "20261224-netherlands-meta-smart-glasses-privacy-ruling"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-24T18:40:27+00:00",
       "first_seen_at": "2026-12-24T18:40:27+00:00"
     },
@@ -17599,6 +17523,45 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-07T14:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:64b1ebc7ca0aa3690f94f323",
+      "title": "Guterres: International humanitarian law under serious attack worldwide",
+      "urls": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168944"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8ca58c8d05b1b41cd3bae851e5647540511fb0a0ab0848ca447446f5275549e0"
+      ],
+      "observations": [
+        {
+          "input_id": "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1",
+          "version": "8ca58c8d05b1b41cd3bae851e5647540511fb0a0ab0848ca447446f5275549e0",
+          "title": "Guterres: International humanitarian law under serious attack worldwide",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "换查联合国官网专题页，实际打开仍返回不可访问，未取得具体讲话全文及日期。",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
@@ -757555,6 +757518,45 @@
       "first_seen_at": "2026-12-11T10:09:00+00:00"
     },
     {
+      "lead_id": "lead:f8831a0ae307c5298af7e8b5",
+      "title": "Israel’s new government holds first Cabinet meeting as Eisenkot pledges to serve all Israelis",
+      "urls": [
+        "https://www.ynetnews.com/article/bjvnwi00lql"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e9bdc58167ea40202e252cc6acfdfd11fa8b8f5c7e3c679a9eb81752ce7ad7fb"
+      ],
+      "observations": [
+        {
+          "input_id": "5214859fe84ae0636f58ccf615a989231a68c7e11964d23eac55c4f8ac282fa6",
+          "version": "e9bdc58167ea40202e252cc6acfdfd11fa8b8f5c7e3c679a9eb81752ce7ad7fb",
+          "title": "Israel’s new government holds first Cabinet meeting as Eisenkot pledges to serve all Israelis",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5214859fe84ae0636f58ccf615a989231a68c7e11964d23eac55c4f8ac282fa6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已检索到以色列总理办公室及外交部12月11日内阁组成公告，但实际打开两页均无可读正文，且该官方域名未登记；暂不把搜索索引内容当原文核读。",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-11T10:09:00+00:00",
+      "first_seen_at": "2026-12-11T10:09:00+00:00"
+    },
+    {
       "lead_id": "lead:01ab655cd788b51b77af96d5",
       "title": "Land Governance for Social Cohesion and Conflict Prevention in Senegal",
       "urls": [
@@ -885062,6 +885064,45 @@
       "first_seen_at": "2026-12-07T17:24:59+00:00"
     },
     {
+      "lead_id": "lead:7a3e1e4ba375f89022678a61",
+      "title": "Russian Attacks Recorded in 11 Regions, With Energy Infrastructure the Main Target",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/08/53428_russian_attacks_recorded_11.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b3e4ffe75e9b3ef9f4b2f683797852f737dac76bc48476e6382eb440174bae53"
+      ],
+      "observations": [
+        {
+          "input_id": "e0453e6c14157cf5f3bf28960be95d6e6f695b87ba8a5b82e1dcb8cac5d3ef51",
+          "version": "b3e4ffe75e9b3ef9f4b2f683797852f737dac76bc48476e6382eb440174bae53",
+          "title": "Russian Attacks Recorded in 11 Regions, With Energy Infrastructure the Main Target",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e0453e6c14157cf5f3bf28960be95d6e6f695b87ba8a5b82e1dcb8cac5d3ef51"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已核读12月8日Reuters报道，支持两城市停电及其他地区能源设施受袭；精确11州来自未登记Ukrainska Pravda转述乌总理，原始Telegram只显示嵌入脚本，Ukrinform正文不可访问。仍暂缓精确范围，避免将不同统计口径当独立确认。",
+      "retry_at": "2026-12-27T04:55:21.243000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
       "lead_id": "lead:7b7790f521b6f40a575e4d35",
       "title": "I’m still king of Fuji music, others are chiefs – Saheed Osupa",
       "urls": [
@@ -1004953,6 +1004994,47 @@
       "first_seen_at": "2026-12-26T23:37:45+00:00"
     },
     {
+      "lead_id": "lead:cd0fc312b918925834f56de3",
+      "title": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
+      "urls": [
+        "https://www.aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fbc1e7113309a360ab8fb0823f32edc8b9d3b9adca050358dd02a1c2745fa96a"
+      ],
+      "observations": [
+        {
+          "input_id": "70d1b6ad0ab82a9943bcab7662dc8a0417a80fd5a585b9d48880b87486542646",
+          "version": "fbc1e7113309a360ab8fb0823f32edc8b9d3b9adca050358dd02a1c2745fa96a",
+          "title": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "70d1b6ad0ab82a9943bcab7662dc8a0417a80fd5a585b9d48880b87486542646"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "related_event_ids": [
+        "20261226-finland-stubb-russia-dialogue"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T23:37:45+00:00",
+      "first_seen_at": "2026-12-26T23:37:45+00:00"
+    },
+    {
       "lead_id": "lead:0319d302b52da62aa555190d",
       "title": "Russia pounds Kyiv with missiles after Christmas ceasefire, one person killed",
       "urls": [
@@ -1007565,45 +1007647,6 @@
       "first_seen_at": "2026-12-26T03:34:58+00:00"
     },
     {
-      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
-      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
-      ],
-      "observations": [
-        {
-          "input_id": "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a",
-          "version": "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17",
-          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开半岛电视台具体URL返回not accessible；原公开档案已有基辅市长称停火结束后受袭，无法确认该候选正文是否有新的损害或其他限定，故不重复发布。",
-      "retry_at": "2026-12-27T04:51:13.448000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T03:34:58+00:00",
-      "first_seen_at": "2026-12-26T03:34:58+00:00"
-    },
-    {
       "lead_id": "lead:a6f88346c73d778b58cec0c3",
       "title": "Iran-backed Iraqi militia claims attack on US base in Kuwait",
       "urls": [
@@ -1007680,84 +1007723,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-26T03:34:58+00:00",
       "first_seen_at": "2026-12-26T03:34:58+00:00"
-    },
-    {
-      "lead_id": "lead:01ebc3284756f3df6ac6fd65",
-      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56"
-      ],
-      "observations": [
-        {
-          "input_id": "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894",
-          "version": "74343c8b257e63c3356387a5e92779eabcdc6e3ceb9923e4620401993d8a8f56",
-          "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "26eb0c64ebdc682beed8b6362af16a65e867c4ae659cc339c43a7ee1fbc2f894"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开ABC具体报道返回不可访问；既有事件已覆盖停火结束后的基辅袭击，尚无法确认该文新增细节。",
-      "retry_at": "2026-12-27T04:55:21.243000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
-    },
-    {
-      "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
-      "title": "Fear and grief in Bara after suicide attack on funeral congregation",
-      "urls": [
-        "https://www.dawn.com/news/2053875"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc"
-      ],
-      "observations": [
-        {
-          "input_id": "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a",
-          "version": "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc",
-          "title": "Fear and grief in Bara after suicide attack on funeral congregation",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Dawn具体URL实际打开不可访问，不能确认地点、日期和是否已有覆盖。",
-      "retry_at": "2026-12-27T04:55:21.243000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
       "lead_id": "lead:586085c8a40cd5dc38603fe1",
@@ -1008078,45 +1008043,6 @@
       "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
-      "lead_id": "lead:1d692e55833700ea60b133e0",
-      "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
-      "urls": [
-        "https://punchng.com/security-operatives-foil-plateau-attack-kill-bandit-mutfwang/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446"
-      ],
-      "observations": [
-        {
-          "input_id": "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f",
-          "version": "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446",
-          "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-27T04:55:21.243000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
       "lead_id": "lead:3702e3b333cf3e79e0f0313b",
       "title": "Russians Attack Evacuation Vehicle in Zaporizhzhia Region Despite ‘Christmas Truce’",
       "urls": [
@@ -1008306,6 +1008232,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-27T09:04:47.137000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
+    },
+    {
+      "lead_id": "lead:ab9a45155f8d2bc06b6b707e",
+      "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/25/56194_us_says_ukraine-russia_christmas.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18"
+      ],
+      "observations": [
+        {
+          "input_id": "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3",
+          "version": "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18",
+          "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T04:55:36.103000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1008710,6 +1008675,45 @@
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
+      "lead_id": "lead:166781f735b73bbfb9f01db4",
+      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "urls": [
+        "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5"
+      ],
+      "observations": [
+        {
+          "input_id": "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497",
+          "version": "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5",
+          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "CBC具体URL无法访问；已找到AP/Reuters同主题报道，尚不能核实CBC版本具体增量。",
+      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
       "lead_id": "lead:360c93d3f86203338b2768df",
       "title": "More Than 100 Clashes Reported During First Day of Russian ‘Ceasefire’",
       "urls": [
@@ -1008788,6 +1008792,45 @@
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
+      "lead_id": "lead:50c0e59277795ea96b71b05f",
+      "title": "India news: Indian sailors missing after attack off Oman",
+      "urls": [
+        "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9"
+      ],
+      "observations": [
+        {
+          "input_id": "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373",
+          "version": "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9",
+          "title": "India news: Indian sailors missing after attack off Oman",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "DW具体直播页不可访问；另找到12月14日及24日不同船舶事件，需核读具体船名及日期后匹配。",
+      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
       "lead_id": "lead:546605797797838b4d907eee",
       "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
       "urls": [
@@ -1008858,6 +1008901,45 @@
       "status": "held",
       "reason": "France24具体原文打开失败，不能核对是否较现有停火事件有实质新内容。",
       "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
+      "lead_id": "lead:ba334a4624d3ce15c653c9fd",
+      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+      "urls": [
+        "https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212"
+      ],
+      "observations": [
+        {
+          "input_id": "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456",
+          "version": "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212",
+          "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T04:55:36.103000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1009508,6 +1009590,123 @@
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
     {
+      "lead_id": "lead:f72c96f0d7eed7be43c07955",
+      "title": "Lokomotyv Footballer Killed in Russian Attack on Kyiv",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/24/56082_lokomotyv_footballer_killed.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8896c5a5b0627ac4bd6d4deb735ecac17b34acaba965c8185bc51844a7de86f4"
+      ],
+      "observations": [
+        {
+          "input_id": "32a2cb3ba1306e9db46688ae826eb80b8ec80780318fc63953ab911babc0fe82",
+          "version": "8896c5a5b0627ac4bd6d4deb735ecac17b34acaba965c8185bc51844a7de86f4",
+          "title": "Lokomotyv Footballer Killed in Russian Attack on Kyiv",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "32a2cb3ba1306e9db46688ae826eb80b8ec80780318fc63953ab911babc0fe82"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:25df7eea2dd3b5da91e67083",
+      "title": "Ukraine’s General Staff: Russia Has Violated Ceasefire More Than 100 Times",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/24/56018_ukraines_general_staff_russia.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9d487462fe398d3419d9981506da1b036636dc4fbeaff0c725da08879c9370d2"
+      ],
+      "observations": [
+        {
+          "input_id": "b2f72e9dc4a605d781c325f115370fb6397a40fa198017354bcfc04d1f36e41e",
+          "version": "9d487462fe398d3419d9981506da1b036636dc4fbeaff0c725da08879c9370d2",
+          "title": "Ukraine’s General Staff: Russia Has Violated Ceasefire More Than 100 Times",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "b2f72e9dc4a605d781c325f115370fb6397a40fa198017354bcfc04d1f36e41e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T18:40:27+00:00",
+      "first_seen_at": "2026-12-24T18:40:27+00:00"
+    },
+    {
+      "lead_id": "lead:2815e498160f51ad338ee326",
+      "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+      "urls": [
+        "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "82789207f3af7752394a6cfc96f3d76ad14b0048d95a51202e46b91256162cce"
+      ],
+      "observations": [
+        {
+          "input_id": "b52dc5e7fc009627fdc588b4f368200b1ee4373f1fa4ebab41607c8856b38f7c",
+          "version": "82789207f3af7752394a6cfc96f3d76ad14b0048d95a51202e46b91256162cce",
+          "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b52dc5e7fc009627fdc588b4f368200b1ee4373f1fa4ebab41607c8856b38f7c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "PBS具体链接不可访问；已找到AP同题报道，但尚未核读其具体正文与PBS版本。",
+      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T18:40:27+00:00",
+      "first_seen_at": "2026-12-24T18:40:27+00:00"
+    },
+    {
       "lead_id": "lead:4f2d8d63f2672c1a8f5b9aa3",
       "title": "El ministro de Defensa, Rafael Belaunde, supervisó los trabajos de evacuación del agua de lluvia acumulada en la urbanización El Chilcal, en el departamento de Piura, donde verificó que el punto más crítico de dicho sector luce actualmente sin aniego.",
       "urls": [
@@ -1009543,88 +1009742,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T18:40:27+00:00",
-      "first_seen_at": "2026-12-24T18:40:27+00:00"
-    },
-    {
-      "lead_id": "lead:b998ae2c0b6fde52de6e140e",
-      "title": "【新华解读】百万亿元之后，央企如何“更上一层楼”？",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261224/4513628_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "257ca14f846095f752a596dc895d4d33de16cbaa47f5256f7e832830978864e9"
-      ],
-      "observations": [
-        {
-          "input_id": "91499d76b433fc4e23e34e8c7b39a791a36a06b37514e3ae72fcd6d73ba51886",
-          "version": "257ca14f846095f752a596dc895d4d33de16cbaa47f5256f7e832830978864e9",
-          "title": "【新华解读】百万亿元之后，央企如何“更上一层楼”？",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "91499d76b433fc4e23e34e8c7b39a791a36a06b37514e3ae72fcd6d73ba51886"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-27T04:49:57.215000+00:00",
-      "related_event_ids": [
-        "20261224-china-central-soe-assets-meeting"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-24T18:40:27+00:00",
-      "first_seen_at": "2026-12-24T18:40:27+00:00"
-    },
-    {
-      "lead_id": "lead:ba12e2797f450bf7540681ba",
-      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-      "urls": [
-        "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f0ea050e53cfd885b851ee2910fe6512f6573a68b222430e85727feb3c437983"
-      ],
-      "observations": [
-        {
-          "input_id": "5f4d4c6b9d04b56e8635cc120b6e46c9268113cfe3f5bdcf178f1025c880d848",
-          "version": "f0ea050e53cfd885b851ee2910fe6512f6573a68b222430e85727feb3c437983",
-          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "5f4d4c6b9d04b56e8635cc120b6e46c9268113cfe3f5bdcf178f1025c880d848"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-27T04:49:57.215000+00:00",
-      "related_event_ids": [
-        "20261224-netherlands-meta-smart-glasses-privacy-ruling"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-24T18:40:27+00:00",
       "first_seen_at": "2026-12-24T18:40:27+00:00"
     },
@@ -1027014,45 +1027131,6 @@
       "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:64b1ebc7ca0aa3690f94f323",
-      "title": "Guterres: International humanitarian law under serious attack worldwide",
-      "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168944"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8ca58c8d05b1b41cd3bae851e5647540511fb0a0ab0848ca447446f5275549e0"
-      ],
-      "observations": [
-        {
-          "input_id": "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1",
-          "version": "8ca58c8d05b1b41cd3bae851e5647540511fb0a0ab0848ca447446f5275549e0",
-          "title": "Guterres: International humanitarian law under serious attack worldwide",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "换查联合国官网专题页，实际打开仍返回不可访问，未取得具体讲话全文及日期。",
-      "retry_at": "2026-12-27T04:55:21.243000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-07T14:28:03+00:00"
-    },
-    {
       "lead_id": "lead:7264ab68a1c649a6dd277edc",
       "title": "International Criminal Court ready to contact US over sanctions",
       "urls": [
@@ -1031690,45 +1031768,6 @@
       "first_seen_at": "2026-12-11T10:09:00+00:00"
     },
     {
-      "lead_id": "lead:f8831a0ae307c5298af7e8b5",
-      "title": "Israel’s new government holds first Cabinet meeting as Eisenkot pledges to serve all Israelis",
-      "urls": [
-        "https://www.ynetnews.com/article/bjvnwi00lql"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e9bdc58167ea40202e252cc6acfdfd11fa8b8f5c7e3c679a9eb81752ce7ad7fb"
-      ],
-      "observations": [
-        {
-          "input_id": "5214859fe84ae0636f58ccf615a989231a68c7e11964d23eac55c4f8ac282fa6",
-          "version": "e9bdc58167ea40202e252cc6acfdfd11fa8b8f5c7e3c679a9eb81752ce7ad7fb",
-          "title": "Israel’s new government holds first Cabinet meeting as Eisenkot pledges to serve all Israelis",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5214859fe84ae0636f58ccf615a989231a68c7e11964d23eac55c4f8ac282fa6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已检索到以色列总理办公室及外交部12月11日内阁组成公告，但实际打开两页均无可读正文，且该官方域名未登记；暂不把搜索索引内容当原文核读。",
-      "retry_at": "2026-12-27T04:55:21.243000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-11T10:09:00+00:00",
-      "first_seen_at": "2026-12-11T10:09:00+00:00"
-    },
-    {
       "lead_id": "lead:fa10c9d7ac0fab28f5ab3d7e",
       "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
       "urls": [
@@ -1035309,45 +1035348,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-13T16:54:45.962000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T10:49:28+00:00",
-      "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:7a3e1e4ba375f89022678a61",
-      "title": "Russian Attacks Recorded in 11 Regions, With Energy Infrastructure the Main Target",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/08/53428_russian_attacks_recorded_11.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b3e4ffe75e9b3ef9f4b2f683797852f737dac76bc48476e6382eb440174bae53"
-      ],
-      "observations": [
-        {
-          "input_id": "e0453e6c14157cf5f3bf28960be95d6e6f695b87ba8a5b82e1dcb8cac5d3ef51",
-          "version": "b3e4ffe75e9b3ef9f4b2f683797852f737dac76bc48476e6382eb440174bae53",
-          "title": "Russian Attacks Recorded in 11 Regions, With Energy Infrastructure the Main Target",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e0453e6c14157cf5f3bf28960be95d6e6f695b87ba8a5b82e1dcb8cac5d3ef51"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已核读12月8日Reuters报道，支持两城市停电及其他地区能源设施受袭；精确11州来自未登记Ukrainska Pravda转述乌总理，原始Telegram只显示嵌入脚本，Ukrinform正文不可访问。仍暂缓精确范围，避免将不同统计口径当独立确认。",
-      "retry_at": "2026-12-27T04:55:21.243000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

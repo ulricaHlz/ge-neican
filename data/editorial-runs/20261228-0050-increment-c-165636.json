@@ -1,0 +1,80 @@
+{
+  "run_id": "20261228-0050-increment-c-165636",
+  "input_file": "20261228-0050-increment-c-165636.json",
+  "input_hash": "6415379f6f3b330f131521eb6ed5e940e408e5ebd51bf88f60ad921896f6fb8e",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-27T16:56:36.619Z",
+  "processed_at": "2026-12-27T16:57:05+00:00",
+  "coverage_notes": [
+    "本轮第三批，追加核读大洋洲Bunnings及非洲苏丹外交报道；原事件合并；恢复波兰原路透证据。",
+    "MatchWorks已覆盖，索马里替代域未登记，暂缓。无新事件，不冒充新增覆盖。"
+  ],
+  "decisions": [
+    {
+      "lead_id": "lead:7da3c2a383a1ef491e37c481",
+      "title": "Mother and daughter killed in suspected airstrike near Elwak in Gedo region",
+      "candidate_ids": [
+        "lead:7da3c2a383a1ef491e37c481",
+        "bc1be8d4fc5da1db97d0130ab2172589952af23ae6eb14ee20daf857cc8d8d75"
+      ],
+      "lead_versions": [
+        "aad455a44614131ff0984915c2e1d46ab5db90d165feb5b9241fd9af318ca17b"
+      ],
+      "sources": [
+        {
+          "url": "https://www.hiiraan.com/security4/2026/Dec/207097/mother_and_daughter_killed_in_suspected_airstrike_near_elwak_in_gedo_region.aspx"
+        },
+        {
+          "url": "https://hiiraan.net/security4/2026/Dec/207097/mother_and_daughter_killed_in_suspected_airstrike_near_elwak_in_gedo_region.aspx"
+        },
+        {
+          "url": "https://www.garoweonline.com/en/news/somalia/somalia-two-women-killed-in-airstrike-near-el-wak-in-gedo"
+        }
+      ],
+      "reason": "登记hiiraan.com具体原文不可访问；核读替代域hiiraan.net及Garowe Online报道正文，事发23日，均引用地方官员，责任未定；替代域未登记，保留暂缓，不把相同官员引述视为独立证实。",
+      "retry_at": "2026-12-27T20:56:36.619Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:59970a9ed37004765343f85f",
+      "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
+      "candidate_ids": [
+        "lead:59970a9ed37004765343f85f",
+        "8cf813047e1258b6052bc9fe473685c71691a82ef0d11e0c05fee0e17dae059f"
+      ],
+      "lead_versions": [
+        "c189d5ad6115c3d6f6055f4c9c6901d4b4777f0fa173132462d960ace4f6f0fd"
+      ],
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+        }
+      ],
+      "reason": "核读ABC 24日完整正文，现有原档已包含该通知人数、敏感数据类别和政府响应，未见新增事实；重复复查结清。",
+      "related_event_id": "20261224-australia-matchworks-data-breach",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261209-au-bunnings-data-breach",
+      "title": "澳大利亚ABC：Bunnings向所有网购客户发出数据泄露警告，受影响总数仍未确定",
+      "decision": "approved",
+      "reason": "核读27日ABC具名原文，新增通知范围扩大及14日发现的进一步访问；保留原事件及SBS原始证据。",
+      "approval_file": "editorial-7d3a5098137756c9022924e5.json"
+    },
+    {
+      "lead_id": "20261225-sudan-ethiopia-unsc-emergency-briefing",
+      "title": "阿纳多卢通讯社：苏丹与埃塞俄比亚边境争议扩大，埃及与埃塞官员相互指责",
+      "decision": "approved",
+      "reason": "26日AA全文核读，补充区域第三方埃及与埃塞官员相互指责；沿用边境外交事件，非确认军事介入。",
+      "approval_file": "editorial-dbb9e2d4b02d449de65c5c80.json"
+    },
+    {
+      "lead_id": "20261226-poland-russian-drone-crash-statement",
+      "title": "阿纳多卢通讯社：波兰检方称坠毁无人机现场发现疑似爆炸迹象",
+      "decision": "approved",
+      "reason": "核读AA 27日具体具名报道，新增检方现场初步调查而非另起事件；保留26日原日期和事件ID。",
+      "approval_file": "editorial-def6c1e094968999e9906dae.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

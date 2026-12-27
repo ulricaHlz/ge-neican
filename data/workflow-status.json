@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:37:14+00:00",
+  "generated_at": "2026-12-27T12:53:39+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,19 +8,19 @@
   "queue": {
     "counts": {
       "held": 89,
-      "pending": 25623,
-      "processed": 797,
+      "pending": 25618,
+      "processed": 801,
       "recheck_due": 210,
-      "retry_due": 283,
-      "update_candidate": 38
+      "retry_due": 286,
+      "update_candidate": 36
     },
-    "generated_at": "2026-12-27T11:37:14+00:00",
+    "generated_at": "2026-12-27T12:53:39+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 378,
-      "due": 366,
+      "open": 381,
+      "due": 375,
       "closed": 283
     },
     "due_items": [
@@ -345,31 +345,38 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 354
+    "remaining_due": 363
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-1650-afternoon-d-085613386.json",
-    "reviewed_at": "2026-12-27T08:56:13.386Z",
+    "audit_file": "data/editorial-runs/20261227-2050-evening-a-125245785.json",
+    "reviewed_at": "2026-12-27T12:52:45.785Z",
     "stored_event_ids": [
-      "20261224-bangladesh-china-fighter-procurement-agreement",
-      "20261226-israel-hezbollah-chief-staff-strike-claim"
+      "20261227-israel-eastern-lebanon-airstrikes"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:5c2708912fdb7921e9cb94a5",
-        "reason": "核读Punch 25日正文，统计为11月市场成交额，需取得FMDQ原始发布或已登记来源具体报道；Punch域名不在当前证据政策登记。"
+        "lead_id": "lead:1c9f34a4401c8cf3e1718395",
+        "reason": "本轮实际打开具体原文，web返回URL不可访问，未取得正文，不能核准具体内容与时间。"
+      },
+      {
+        "lead_id": "lead:80af1b50f7b935ac7741c4fb",
+        "reason": "本轮实际打开具体原文，web返回URL不可访问，未取得正文，不能核准具体内容与时间。"
+      },
+      {
+        "lead_id": "lead:448bd46017c508d027834bf6",
+        "reason": "本轮实际打开具体原文，web返回URL不可访问，未取得正文，不能核准具体内容与时间。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-27",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 17,
-        "recent_new_events": 16,
+        "new_publications": 18,
+        "recent_new_events": 17,
         "older_backfills": 1,
         "earlier_event_dates": 15,
         "updated_events": 6,
@@ -456,9 +463,10 @@
         "20261226-iraq-security-alert-militia-threat",
         "20261226-israel-hezbollah-chief-staff-strike-claim",
         "20261226-israel-tel-aviv-government-protest",
-        "20261226-lebanon-beirut-airport-suspension-announcement"
+        "20261226-lebanon-beirut-airport-suspension-announcement",
+        "20261227-israel-eastern-lebanon-airstrikes"
       ],
-      "distinct_events": 9,
+      "distinct_events": 10,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

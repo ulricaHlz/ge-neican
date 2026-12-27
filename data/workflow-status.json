@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T04:56:20+00:00",
+  "generated_at": "2026-12-27T04:58:34+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 83,
-      "pending": 25219,
-      "processed": 784,
-      "recheck_due": 206,
+      "held": 87,
+      "pending": 25208,
+      "processed": 792,
+      "recheck_due": 205,
       "retry_due": 281,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-27T04:56:20+00:00",
+    "generated_at": "2026-12-27T04:58:34+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 369,
-      "due": 355,
+      "open": 373,
+      "due": 364,
       "closed": 278
     },
     "due_items": [
@@ -337,39 +337,50 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 343
+    "remaining_due": 352
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-1250-review-a-1798347336103.json",
-    "reviewed_at": "2026-12-27T04:55:36.103Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261227-1250-review-b-1798347465896.json",
+    "reviewed_at": "2026-12-27T04:57:45.896Z",
+    "stored_event_ids": [
+      "20261208-eu-cloud-dma-gatekeepers",
+      "20261224-russia-ukraine-christmas-truce",
+      "20261225-us-cuba-military-training-report",
+      "20261226-israel-tel-aviv-government-protest",
+      "20261226-lebanon-beirut-airport-suspension-announcement",
+      "20261227-china-industrial-profit-november"
+    ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:166781f735b73bbfb9f01db4",
-        "reason": "CBC具体URL无法访问；已找到AP/Reuters同主题报道，尚不能核实CBC版本具体增量。"
+        "lead_id": "lead:46b6da29f67b02c6a2c990d6",
+        "reason": "France24视频页面无法访问，AP原文已覆盖停火，但不能确认视频独有内容。"
       },
       {
-        "lead_id": "lead:50c0e59277795ea96b71b05f",
-        "reason": "DW具体直播页不可访问；另找到12月14日及24日不同船舶事件，需核读具体船名及日期后匹配。"
+        "lead_id": "lead:96a208f4e1126cf23b9fb07e",
+        "reason": "France24视频具体页无法访问，已读AP有关延长停火讨论，尚不能确认视频独有内容。"
       },
       {
-        "lead_id": "lead:2815e498160f51ad338ee326",
-        "reason": "PBS具体链接不可访问；已找到AP同题报道，但尚未核读其具体正文与PBS版本。"
+        "lead_id": "lead:7e995edbf2ea80799d1fdb7b",
+        "reason": "AllAfrica转载Capital FM已读12月4日判决，但两域未登记且未找到可核读的法院原文或已登记来源。"
+      },
+      {
+        "lead_id": "lead:8268d6e73608a040035e02da",
+        "reason": "欧盟理事会8日原文已读，系非强制政策建议；consilium.europa.eu未登记official_hosts，未找到已登记媒体的具体正文。"
       }
     ],
-    "rejected_count": 5
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2026-12-27",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 12,
-        "recent_new_events": 11,
+        "new_publications": 14,
+        "recent_new_events": 13,
         "older_backfills": 1,
-        "earlier_event_dates": 12,
-        "updated_events": 2,
+        "earlier_event_dates": 13,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -377,10 +388,10 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 6,
+        "new_publications": 7,
         "recent_new_events": 6,
-        "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "older_backfills": 1,
+        "earlier_event_dates": 7,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -393,7 +404,7 @@
         "recent_new_events": 5,
         "older_backfills": 0,
         "earlier_event_dates": 5,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -450,9 +461,10 @@
         "20261226-gaza-strikes-israeli-palestinian-statements",
         "20261226-iraq-security-alert-militia-threat",
         "20261226-israel-hezbollah-chief-staff-strike-claim",
+        "20261226-israel-tel-aviv-government-protest",
         "20261226-lebanon-beirut-airport-suspension-announcement"
       ],
-      "distinct_events": 7,
+      "distinct_events": 8,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

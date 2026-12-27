@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T23:08:24+00:00",
+  "generated_at": "2026-12-27T23:09:47+00:00",
   "date": "2026-12-28",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,20 +8,20 @@
   "queue": {
     "counts": {
       "held": 79,
-      "pending": 25923,
-      "processed": 835,
+      "pending": 25920,
+      "processed": 838,
       "recheck_due": 220,
       "retry_due": 318,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-27T23:08:24+00:00",
+    "generated_at": "2026-12-27T23:09:47+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 405,
+      "open": 402,
       "due": 379,
-      "closed": 301
+      "closed": 304
     },
     "due_items": [
       {
@@ -343,24 +343,15 @@
     "remaining_due": 367
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261228-0650-morning-e-230723568.json",
-    "reviewed_at": "2026-12-27T23:07:23.568Z",
-    "stored_event_ids": [],
-    "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "20261227-fiji-election-referendum-voter-registration-count",
-        "reason": "Publication gate: editorial-d5faf79d223caad9d5f65688.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts"
-      },
-      {
-        "lead_id": "20261228-fiji-drought-boreholes-commissioning",
-        "reason": "Publication gate: editorial-8903c72921b419db5ba4edc8.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts"
-      },
-      {
-        "lead_id": "20261224-fiji-turaga-resigns-peoples-alliance",
-        "reason": "Publication gate: editorial-f00887ca65ca2a1ccb3a531d.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts"
-      }
+    "audit_file": "data/editorial-runs/20261228-0650-morning-f-230911234.json",
+    "reviewed_at": "2026-12-27T23:09:11.234Z",
+    "stored_event_ids": [
+      "20261224-fiji-turaga-resigns-peoples-alliance",
+      "20261227-fiji-election-referendum-voter-registration-count",
+      "20261228-fiji-drought-boreholes-commissioning"
     ],
+    "approved_not_stored": [],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -416,16 +407,16 @@
         "target_gap": 7
       },
       "大洋洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "new_publications": 4,
+        "recent_new_events": 3,
+        "older_backfills": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 2,
+        "target_gap": 7
       }
     },
     "unknown_first_publication_count": 113,

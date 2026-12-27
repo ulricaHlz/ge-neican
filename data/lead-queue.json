@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:49:59+00:00",
+  "generated_at": "2026-12-27T00:55:29+00:00",
   "counts": {
-    "held": 89,
-    "pending": 25231,
-    "processed": 773,
-    "recheck_due": 205,
-    "retry_due": 273,
-    "update_candidate": 37
+    "held": 90,
+    "pending": 25223,
+    "processed": 782,
+    "recheck_due": 203,
+    "retry_due": 275,
+    "update_candidate": 35
   },
   "entries": [
     {
-      "lead_id": "lead:4e9e8b90d72c6a74e3e6506e",
-      "title": "Tropical low expected to reach category one off Far North Queensland",
+      "lead_id": "lead:50c0e59277795ea96b71b05f",
+      "title": "India news: Indian sailors missing after attack off Oman",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+        "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,155 +22,32 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "99fb795b9048d1059a077d8fddd135ecf1b970edcdbc375569f28a95bc043507"
+        "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9"
       ],
       "observations": [
         {
-          "input_id": "8873f4bdf114e82dbbcc697fa3fe05da7c7462f24f5e54edeadf92bb89574b4b",
-          "version": "99fb795b9048d1059a077d8fddd135ecf1b970edcdbc375569f28a95bc043507",
-          "title": "Tropical low expected to reach category one off Far North Queensland",
+          "input_id": "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373",
+          "version": "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9",
+          "title": "India news: Indian sailors missing after attack off Oman",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "8873f4bdf114e82dbbcc697fa3fe05da7c7462f24f5e54edeadf92bb89574b4b"
+        "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261227-australia-queensland-cyclone-warning"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T23:37:46+00:00",
-      "first_seen_at": "2026-12-26T23:37:46+00:00"
-    },
-    {
-      "lead_id": "lead:9a52d3c828024bdf467b2475",
-      "title": "Ukraine ceasefire being observed 'on the whole'",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1882775-20261225.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "741590dfb981a3fe12e07e23711fa4b63d0e8cdd8a955f1aef655b3a768c27de"
-      ],
-      "observations": [
-        {
-          "input_id": "bf3f9d4e0d8d6c7d26d6a125ca1b550edaa9467a3e3fcb0338ddd16233b1087c",
-          "version": "741590dfb981a3fe12e07e23711fa4b63d0e8cdd8a955f1aef655b3a768c27de",
-          "title": "Ukraine ceasefire being observed 'on the whole'",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "bf3f9d4e0d8d6c7d26d6a125ca1b550edaa9467a3e3fcb0338ddd16233b1087c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "DW具体原文无法访问；实际核读印度国家广播报道，印度外交部称MT AL TARF上两名印度船员失踪。该广播域名不在现有登记清单，且既有阿曼另一油轮事件未公开船名，不能确认是否同一船舶或更新原记录；待登记来源或具名原始海事公告核对。",
+      "retry_at": "2026-12-27T00:54:59.663000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:9def69482b2c27f7ee63ebe8",
-      "title": "El ministro de Defensa, Rafael Belaúnde, llegó a las urbanizaciones Ignacio Merino y El Chilcal, en la ciudad de Piura, para supervisar los trabajos de evacuación de las aguas acumuladas por las intensas lluvias del último martes y, sobre todo, escuchar de primera mano las preocupaciones y propuestas de los vecinos afectados.",
-      "urls": [
-        "https://elperuano.pe/noticia/311840-ministro-belaunde-supervisa-evacuacion-de-aguas-de-lluvia-y-dialoga-con-vecinos-afectados-en-piura"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3119e28b9bd9403ee58e12a151d21f61e808ad6b076052092c9c07973be04bf4"
-      ],
-      "observations": [
-        {
-          "input_id": "86491a52f431c10d0349a889dcd4150cf5b2b253332941c6941be4c44f20ff62",
-          "version": "3119e28b9bd9403ee58e12a151d21f61e808ad6b076052092c9c07973be04bf4",
-          "title": "El ministro de Defensa, Rafael Belaúnde, llegó a las urbanizaciones Ignacio Merino y El Chilcal, en la ciudad de Piura, para supervisar los trabajos de evacuación de las aguas acumuladas por las intensas lluvias del último martes y, sobre todo, escuchar de primera mano las preocupaciones y propuestas de los vecinos afectados.",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "86491a52f431c10d0349a889dcd4150cf5b2b253332941c6941be4c44f20ff62"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-26T12:33:33.896555+00:00",
-      "related_event_ids": [
-        "20261223-peru-piura-rain-flood-response"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:c0fe77318d5fc1e0173e57a7",
-      "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d"
-      ],
-      "observations": [
-        {
-          "input_id": "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14",
-          "version": "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d",
-          "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261225-us-cuba-military-training-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
       "lead_id": "lead:e35b7616011285a44fa62e5a",
@@ -444,47 +321,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-24T18:40:27+00:00",
       "first_seen_at": "2026-12-24T18:40:27+00:00"
-    },
-    {
-      "lead_id": "lead:3f87c1b544b1eb2299f8c72a",
-      "title": "Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
-      "urls": [
-        "https://www.aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "68512d27014609915a132fdc933c94119643f74e767056ac89511d5448534e78"
-      ],
-      "observations": [
-        {
-          "input_id": "0c7c22576d7108a2a48ad5674e20834f578336479244fd9a2016201c0d0ec4e6",
-          "version": "68512d27014609915a132fdc933c94119643f74e767056ac89511d5448534e78",
-          "title": "Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "0c7c22576d7108a2a48ad5674e20834f578336479244fd9a2016201c0d0ec4e6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-25T20:35:25.978693+00:00",
-      "related_event_ids": [
-        "20261224-oman-hormuz-tanker-security-incident"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T18:40:04+00:00",
-      "first_seen_at": "2026-12-24T18:40:04+00:00"
     },
     {
       "lead_id": "lead:8f98427d2767111f647c6cfc",
@@ -17150,45 +16986,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T10:49:28+00:00",
       "first_seen_at": "2026-12-08T10:49:28+00:00"
-    },
-    {
-      "lead_id": "lead:a74ed209c78a8717221615aa",
-      "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
-      "urls": [
-        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/bangladesh-condemns-deadly-attack-mining-project-pakistan-4355611"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b"
-      ],
-      "observations": [
-        {
-          "input_id": "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e",
-          "version": "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b",
-          "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体报道访问失败，未取得孟加拉外交声明正文。",
-      "retry_at": "2026-12-13T22:55:46.507000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
       "lead_id": "lead:dfc1a9e90f81d7667ef26a3e",
@@ -814618,6 +814415,45 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
+      "lead_id": "lead:5963aeed98238e7b01005e74",
+      "title": "Letters to the Editor Equal justice and living out Fa’avae i le Atua Sāmoa 09 December 2026, 12:00PM",
+      "urls": [
+        "https://www.samoaobserver.ws/category/letters/123542"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2bc9baa332aade14be83c85fdaad3812e92730f41f25e9cd1e57822e3ee09167"
+      ],
+      "observations": [
+        {
+          "input_id": "e4903794473ddfee5ccc9a449d3f34099aec37526abee9feceae70595f562f26",
+          "version": "2bc9baa332aade14be83c85fdaad3812e92730f41f25e9cd1e57822e3ee09167",
+          "title": "Letters to the Editor Equal justice and living out Fa’avae i le Atua Sāmoa 09 December 2026, 12:00PM",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "e4903794473ddfee5ccc9a449d3f34099aec37526abee9feceae70595f562f26"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开Samoa Observer来信原链接返回URL not accessible，无法判断是否有超出评论的政策事实。",
+      "retry_at": "2026-12-27T00:53:04.726000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-10T02:54:18+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
+    },
+    {
       "lead_id": "lead:59baae3ca5dedbae2086e2bd",
       "title": "【今年前11个月职工医保个账省内共济超570亿元】记者12月10日从国家医保局获悉，今年1月至11月，职工医保个人账户资金省内共济金额574.78亿元。同时，职工医保个人账户全国跨省共济全面实现，通过上线医保钱包2.0版，近亲属就医购药和参保缴费更方便。截至12月7日，医保钱包2.0版个人账户跨省共济超434.28万人次，共济资金30.96亿元。",
       "urls": [
@@ -863446,6 +863282,45 @@
       "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
+      "lead_id": "lead:59d7f198779ed553cb051b9c",
+      "title": "Sri Lanka government requests NZ help to get woman stuck in Rarotonga home",
+      "urls": [
+        "https://www.rnz.co.nz/news/pacific/3105519/sri-lanka-government-requests-nz-help-to-get-woman-stuck-in-rarotonga-home"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f288a00f3ea79c7467ce053b1b8ea22b2123470ee1d01ea9593a6ba4e9b1f98d"
+      ],
+      "observations": [
+        {
+          "input_id": "a58526ff7b60474d52dc67b70e9d9e6869294e8aa54b0afc1a7135ee5f6cec97",
+          "version": "f288a00f3ea79c7467ce053b1b8ea22b2123470ee1d01ea9593a6ba4e9b1f98d",
+          "title": "Sri Lanka government requests NZ help to get woman stuck in Rarotonga home",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a58526ff7b60474d52dc67b70e9d9e6869294e8aa54b0afc1a7135ee5f6cec97"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开RNZ具体原链接返回URL not accessible，未核实领事协助的具体范围和是否涉及政策变化。",
+      "retry_at": "2026-12-27T00:53:04.726000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T23:28:37+00:00",
+      "first_seen_at": "2026-12-08T23:28:37+00:00"
+    },
+    {
       "lead_id": "lead:5a18a5bf9fa37ad9c4fa2921",
       "title": "România și SUA extind cooperarea în apărare, energie și minerale critice",
       "urls": [
@@ -903258,45 +903133,6 @@
       "first_seen_at": "2026-12-08T07:34:12+00:00"
     },
     {
-      "lead_id": "lead:451ddd706a0a805494f2aa2e",
-      "title": "Garowe-Las Anod road reopens after two-day closure following elders’ mediation",
-      "urls": [
-        "https://www.hiiraan.com/security4/2026/Dec/206932/garowelas_anod_road_reopens_after_twoday_closure_following_elders_mediation.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8ee5f71a7b92ca74645e1184654386d03663b22929b5550f66fc8321c67da1d1"
-      ],
-      "observations": [
-        {
-          "input_id": "c9e375a8cb7dffc63c8216fe52e4a5a4f26a1f40df93b8a345f6b1b812a293d2",
-          "version": "8ee5f71a7b92ca74645e1184654386d03663b22929b5550f66fc8321c67da1d1",
-          "title": "Garowe-Las Anod road reopens after two-day closure following elders’ mediation",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "c9e375a8cb7dffc63c8216fe52e4a5a4f26a1f40df93b8a345f6b1b812a293d2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:34:12+00:00",
-      "first_seen_at": "2026-12-08T07:34:12+00:00"
-    },
-    {
       "lead_id": "lead:4696dd86c0f8787e53d3cbb1",
       "title": "力箭一号遥十七运载火箭发射瞬间。中科宇航供图 人民网北京12月1日电 （记者赵竹青）北京时间2026年12月1日09时49分，我国太原卫星发射中心在广东阳江附近海域使用力箭一号遥十七运载火箭，成功将天罡系统01组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
       "urls": [
@@ -931939,45 +931775,6 @@
       "first_seen_at": "2026-12-07T21:47:22+00:00"
     },
     {
-      "lead_id": "lead:a2dda4c44b991ae5a751fd14",
-      "title": "Russia Kills One and Injures Six in Kherson Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/08/53408_russia_kills_injures_six_kherson.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4fc8d2d06edf064cd2a4a377f4c0d26e5171bd307715dae443909aa6a3124620"
-      ],
-      "observations": [
-        {
-          "input_id": "7225f5c279681e2beb0266102bf56ef75bdc40f39fbe6388abe0ebfab7366b7a",
-          "version": "4fc8d2d06edf064cd2a4a377f4c0d26e5171bd307715dae443909aa6a3124620",
-          "title": "Russia Kills One and Injures Six in Kherson Region",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7225f5c279681e2beb0266102bf56ef75bdc40f39fbe6388abe0ebfab7366b7a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T07:07:02+00:00"
-    },
-    {
       "lead_id": "lead:a31a12b387c674ab90d780c7",
       "title": "News Call for churches to unite A call has been made for Christian denominations in Fiji to unite under a National Council of Churches, with a proposal to establish January 3 as a National Day of Prayer. December 8, 2026 1:39 pm",
       "urls": [
@@ -932524,123 +932321,6 @@
       "first_seen_at": "2026-12-08T03:45:09+00:00"
     },
     {
-      "lead_id": "lead:a7ae3d52642c154e2915496f",
-      "title": "Saxony-Anhalt: Far-right AfD makes historic bid to govern",
-      "urls": [
-        "https://www.dw.com/en/saxony-anhalt-far-right-afd-makes-historic-bid-to-govern/live-80147209?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "554e3f59739529f465dc67e8e2925fa47c38af0aeeee1a8a908ce5fe411efc09"
-      ],
-      "observations": [
-        {
-          "input_id": "f4975a615f1d9ed7cf0a116d6f7a9bc076cd37c6197f572ddf223cf9785ef0c4",
-          "version": "554e3f59739529f465dc67e8e2925fa47c38af0aeeee1a8a908ce5fe411efc09",
-          "title": "Saxony-Anhalt: Far-right AfD makes historic bid to govern",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "f4975a615f1d9ed7cf0a116d6f7a9bc076cd37c6197f572ddf223cf9785ef0c4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T07:07:02+00:00"
-    },
-    {
-      "lead_id": "lead:a7b2ede14a6d10fc7089489c",
-      "title": "Super Netball defies player opposition with new rules",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-08/super-netball-confirms-rule-changes-for-2027/107476056"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "67995d472f39944121a45c16fdc09a677cd6ec44c80c141eac0bd90e6b8d92ee"
-      ],
-      "observations": [
-        {
-          "input_id": "1aceafef7b1a83ce82065731c3373a6448763ed74aee935b54d311880d022266",
-          "version": "67995d472f39944121a45c16fdc09a677cd6ec44c80c141eac0bd90e6b8d92ee",
-          "title": "Super Netball defies player opposition with new rules",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1aceafef7b1a83ce82065731c3373a6448763ed74aee935b54d311880d022266"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T07:07:02+00:00"
-    },
-    {
-      "lead_id": "lead:a7c9d0fdd20c2a13f2de0ad9",
-      "title": "India-Bangladesh water treaty vital to millions nears expiry",
-      "urls": [
-        "https://www.dawn.com/news/2049845/india-bangladesh-water-treaty-vital-to-millions-nears-expiry"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "355a80d072478740dc37a0c8d11a13597d2c7a5f39e7e2027c5505aa7ba1e39e"
-      ],
-      "observations": [
-        {
-          "input_id": "82ebbb5a077871b4e9f95bae893760c641b01f0dab5293c18acb49368c0f4bcf",
-          "version": "355a80d072478740dc37a0c8d11a13597d2c7a5f39e7e2027c5505aa7ba1e39e",
-          "title": "India-Bangladesh water treaty vital to millions nears expiry",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "82ebbb5a077871b4e9f95bae893760c641b01f0dab5293c18acb49368c0f4bcf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T07:07:02+00:00"
-    },
-    {
       "lead_id": "lead:a881c37193c4995a07629350",
       "title": "Top 10 busiest airports in Africa in December 2026",
       "urls": [
@@ -932873,45 +932553,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-07T06:06:30+00:00"
-    },
-    {
-      "lead_id": "lead:aa5c33d5da5ec41c3b82af8b",
-      "title": "De la Espriella anuncia la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-espriella-anuncia-muerte-antiguo-cabecilla-frente-36-disidencias-farc-20261208074429.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b17002a2c956519055bebd82d22ee58d159f74dde1d70a0baf315c1d671d33e9"
-      ],
-      "observations": [
-        {
-          "input_id": "98c92a23f5cc983e310ace0ac405a577a4e3844975b342eae9f225a386f3c82b",
-          "version": "b17002a2c956519055bebd82d22ee58d159f74dde1d70a0baf315c1d671d33e9",
-          "title": "De la Espriella anuncia la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "98c92a23f5cc983e310ace0ac405a577a4e3844975b342eae9f225a386f3c82b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T07:07:02+00:00"
     },
     {
       "lead_id": "lead:aaee363c2c25a3099a9c70e7",
@@ -933536,45 +933177,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-08T02:35:44+00:00"
-    },
-    {
-      "lead_id": "lead:ad943eafd7836f2c0d98e97f",
-      "title": "India's Adani to invest $10.8 bn in AI data centres",
-      "urls": [
-        "https://www.thedailystar.net/news/world/news/indias-adani-invest-108-bn-ai-data-centres-4355526"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8f987fa6c01c4dddba8be8a5cb64aba56449ccf1c011120c2596f79ca6027ca8"
-      ],
-      "observations": [
-        {
-          "input_id": "af4e1d16d25b5ab92c5196d3896528c541d5f7fb51ad0f1f8dcb6e86ccba9840",
-          "version": "8f987fa6c01c4dddba8be8a5cb64aba56449ccf1c011120c2596f79ca6027ca8",
-          "title": "India's Adani to invest $10.8 bn in AI data centres",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "af4e1d16d25b5ab92c5196d3896528c541d5f7fb51ad0f1f8dcb6e86ccba9840"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T07:07:02+00:00"
     },
     {
       "lead_id": "lead:ae1014cf29a6fd13248e7d9e",
@@ -1004918,6 +1004520,47 @@
       "first_seen_at": "2026-12-26T23:37:46+00:00"
     },
     {
+      "lead_id": "lead:4e9e8b90d72c6a74e3e6506e",
+      "title": "Tropical low expected to reach category one off Far North Queensland",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "99fb795b9048d1059a077d8fddd135ecf1b970edcdbc375569f28a95bc043507"
+      ],
+      "observations": [
+        {
+          "input_id": "8873f4bdf114e82dbbcc697fa3fe05da7c7462f24f5e54edeadf92bb89574b4b",
+          "version": "99fb795b9048d1059a077d8fddd135ecf1b970edcdbc375569f28a95bc043507",
+          "title": "Tropical low expected to reach category one off Far North Queensland",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "8873f4bdf114e82dbbcc697fa3fe05da7c7462f24f5e54edeadf92bb89574b4b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [
+        "20261227-australia-queensland-cyclone-warning"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T23:37:46+00:00",
+      "first_seen_at": "2026-12-26T23:37:46+00:00"
+    },
+    {
       "lead_id": "lead:830d8a88a1a3866997a53a6b",
       "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
       "urls": [
@@ -1007157,7 +1006800,9 @@
       "status": "held",
       "reason": "实际打开AA新版标题链接失败；文章编号与既有停火报道相同，但标题死亡人数从1变2，尚无法核对新增死亡地点与统计范围，不能据此覆盖既有数字。",
       "retry_at": "2026-12-27T16:56:52.873000+00:00",
-      "related_event_ids": [],
+      "related_event_ids": [
+        "20261224-russia-ukraine-christmas-truce"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -1009063,45 +1008708,6 @@
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:50c0e59277795ea96b71b05f",
-      "title": "India news: Indian sailors missing after attack off Oman",
-      "urls": [
-        "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9"
-      ],
-      "observations": [
-        {
-          "input_id": "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373",
-          "version": "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9",
-          "title": "India news: Indian sailors missing after attack off Oman",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "DW具体原文无法访问；实际核读印度国家广播报道，印度外交部称MT AL TARF上两名印度船员失踪。该广播域名不在现有登记清单，且既有阿曼另一油轮事件未公开船名，不能确认是否同一船舶或更新原记录；待登记来源或具名原始海事公告核对。",
-      "retry_at": "2026-12-27T00:54:59.663000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
       "lead_id": "lead:546605797797838b4d907eee",
       "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
       "urls": [
@@ -1009740,6 +1009346,127 @@
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
     {
+      "lead_id": "lead:9a52d3c828024bdf467b2475",
+      "title": "Ukraine ceasefire being observed 'on the whole'",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1882775-20261225.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "741590dfb981a3fe12e07e23711fa4b63d0e8cdd8a955f1aef655b3a768c27de"
+      ],
+      "observations": [
+        {
+          "input_id": "bf3f9d4e0d8d6c7d26d6a125ca1b550edaa9467a3e3fcb0338ddd16233b1087c",
+          "version": "741590dfb981a3fe12e07e23711fa4b63d0e8cdd8a955f1aef655b3a768c27de",
+          "title": "Ukraine ceasefire being observed 'on the whole'",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "bf3f9d4e0d8d6c7d26d6a125ca1b550edaa9467a3e3fcb0338ddd16233b1087c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:9def69482b2c27f7ee63ebe8",
+      "title": "El ministro de Defensa, Rafael Belaúnde, llegó a las urbanizaciones Ignacio Merino y El Chilcal, en la ciudad de Piura, para supervisar los trabajos de evacuación de las aguas acumuladas por las intensas lluvias del último martes y, sobre todo, escuchar de primera mano las preocupaciones y propuestas de los vecinos afectados.",
+      "urls": [
+        "https://elperuano.pe/noticia/311840-ministro-belaunde-supervisa-evacuacion-de-aguas-de-lluvia-y-dialoga-con-vecinos-afectados-en-piura"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3119e28b9bd9403ee58e12a151d21f61e808ad6b076052092c9c07973be04bf4"
+      ],
+      "observations": [
+        {
+          "input_id": "86491a52f431c10d0349a889dcd4150cf5b2b253332941c6941be4c44f20ff62",
+          "version": "3119e28b9bd9403ee58e12a151d21f61e808ad6b076052092c9c07973be04bf4",
+          "title": "El ministro de Defensa, Rafael Belaúnde, llegó a las urbanizaciones Ignacio Merino y El Chilcal, en la ciudad de Piura, para supervisar los trabajos de evacuación de las aguas acumuladas por las intensas lluvias del último martes y, sobre todo, escuchar de primera mano las preocupaciones y propuestas de los vecinos afectados.",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "86491a52f431c10d0349a889dcd4150cf5b2b253332941c6941be4c44f20ff62"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [
+        "20261223-peru-piura-rain-flood-response"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:c0fe77318d5fc1e0173e57a7",
+      "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d"
+      ],
+      "observations": [
+        {
+          "input_id": "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14",
+          "version": "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d",
+          "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [
+        "20261225-us-cuba-military-training-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
       "lead_id": "lead:4f2d8d63f2672c1a8f5b9aa3",
       "title": "El ministro de Defensa, Rafael Belaunde, supervisó los trabajos de evacuación del agua de lluvia acumulada en la urbanización El Chilcal, en el departamento de Piura, donde verificó que el punto más crítico de dicho sector luce actualmente sin aniego.",
       "urls": [
@@ -1009859,6 +1009586,47 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-24T18:40:27+00:00",
       "first_seen_at": "2026-12-24T18:40:27+00:00"
+    },
+    {
+      "lead_id": "lead:3f87c1b544b1eb2299f8c72a",
+      "title": "Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
+      "urls": [
+        "https://www.aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "68512d27014609915a132fdc933c94119643f74e767056ac89511d5448534e78"
+      ],
+      "observations": [
+        {
+          "input_id": "0c7c22576d7108a2a48ad5674e20834f578336479244fd9a2016201c0d0ec4e6",
+          "version": "68512d27014609915a132fdc933c94119643f74e767056ac89511d5448534e78",
+          "title": "Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "0c7c22576d7108a2a48ad5674e20834f578336479244fd9a2016201c0d0ec4e6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [
+        "20261224-oman-hormuz-tanker-security-incident"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T18:40:04+00:00",
+      "first_seen_at": "2026-12-24T18:40:04+00:00"
     },
     {
       "lead_id": "lead:6a36951e01527e29f15f8caa",
@@ -1026359,6 +1026127,45 @@
       "first_seen_at": "2026-12-07T14:28:03+00:00"
     },
     {
+      "lead_id": "lead:a74ed209c78a8717221615aa",
+      "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
+      "urls": [
+        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/bangladesh-condemns-deadly-attack-mining-project-pakistan-4355611"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b"
+      ],
+      "observations": [
+        {
+          "input_id": "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e",
+          "version": "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b",
+          "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T09:13:28+00:00",
+      "first_seen_at": "2026-12-08T09:13:28+00:00"
+    },
+    {
       "lead_id": "lead:d8f968e0a41c0c126ed9fcbd",
       "title": "卡塔尔液化天然气运输船遇袭及外交回应（待核验）",
       "urls": [
@@ -1033285,45 +1033092,6 @@
       "first_seen_at": "2026-12-10T02:54:18+00:00"
     },
     {
-      "lead_id": "lead:5963aeed98238e7b01005e74",
-      "title": "Letters to the Editor Equal justice and living out Fa’avae i le Atua Sāmoa 09 December 2026, 12:00PM",
-      "urls": [
-        "https://www.samoaobserver.ws/category/letters/123542"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2bc9baa332aade14be83c85fdaad3812e92730f41f25e9cd1e57822e3ee09167"
-      ],
-      "observations": [
-        {
-          "input_id": "e4903794473ddfee5ccc9a449d3f34099aec37526abee9feceae70595f562f26",
-          "version": "2bc9baa332aade14be83c85fdaad3812e92730f41f25e9cd1e57822e3ee09167",
-          "title": "Letters to the Editor Equal justice and living out Fa’avae i le Atua Sāmoa 09 December 2026, 12:00PM",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e4903794473ddfee5ccc9a449d3f34099aec37526abee9feceae70595f562f26"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开Samoa Observer来信原链接返回URL not accessible，无法判断是否有超出评论的政策事实。",
-      "retry_at": "2026-12-27T00:53:04.726000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-10T02:54:18+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
       "lead_id": "lead:9141f4e9ed98acc286914e54",
       "title": "17yo boy charged with murder after man shot outside Sydney pub",
       "urls": [
@@ -1035196,45 +1034964,6 @@
       "first_seen_at": "2026-12-08T23:28:37+00:00"
     },
     {
-      "lead_id": "lead:59d7f198779ed553cb051b9c",
-      "title": "Sri Lanka government requests NZ help to get woman stuck in Rarotonga home",
-      "urls": [
-        "https://www.rnz.co.nz/news/pacific/3105519/sri-lanka-government-requests-nz-help-to-get-woman-stuck-in-rarotonga-home"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f288a00f3ea79c7467ce053b1b8ea22b2123470ee1d01ea9593a6ba4e9b1f98d"
-      ],
-      "observations": [
-        {
-          "input_id": "a58526ff7b60474d52dc67b70e9d9e6869294e8aa54b0afc1a7135ee5f6cec97",
-          "version": "f288a00f3ea79c7467ce053b1b8ea22b2123470ee1d01ea9593a6ba4e9b1f98d",
-          "title": "Sri Lanka government requests NZ help to get woman stuck in Rarotonga home",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a58526ff7b60474d52dc67b70e9d9e6869294e8aa54b0afc1a7135ee5f6cec97"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际打开RNZ具体原链接返回URL not accessible，未核实领事协助的具体范围和是否涉及政策变化。",
-      "retry_at": "2026-12-27T00:53:04.726000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T23:28:37+00:00",
-      "first_seen_at": "2026-12-08T23:28:37+00:00"
-    },
-    {
       "lead_id": "lead:783e1186a8dc9ad5a532b89b",
       "title": "Live: Accused spy had 'broad range' of targets, attorney-general says",
       "urls": [
@@ -1036249,6 +1035978,45 @@
       "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
+      "lead_id": "lead:451ddd706a0a805494f2aa2e",
+      "title": "Garowe-Las Anod road reopens after two-day closure following elders’ mediation",
+      "urls": [
+        "https://www.hiiraan.com/security4/2026/Dec/206932/garowelas_anod_road_reopens_after_twoday_closure_following_elders_mediation.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8ee5f71a7b92ca74645e1184654386d03663b22929b5550f66fc8321c67da1d1"
+      ],
+      "observations": [
+        {
+          "input_id": "c9e375a8cb7dffc63c8216fe52e4a5a4f26a1f40df93b8a345f6b1b812a293d2",
+          "version": "8ee5f71a7b92ca74645e1184654386d03663b22929b5550f66fc8321c67da1d1",
+          "title": "Garowe-Las Anod road reopens after two-day closure following elders’ mediation",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "c9e375a8cb7dffc63c8216fe52e4a5a4f26a1f40df93b8a345f6b1b812a293d2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "原文打不开；核读替代Banaadir24为12月7日报道，未登记域名，缺合规来源核实旧道路恢复。",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:34:12+00:00",
+      "first_seen_at": "2026-12-08T07:34:12+00:00"
+    },
+    {
       "lead_id": "lead:8af52f4d851f619cef4048ca",
       "title": "春染田野，万象“耕”新。从重庆梁平广袤田间的鱼菜共生数字工厂智能调控、无人机精准飞播、智慧农机一键作业、数字柚园全程可感，到湖北投入3万余台（套）智能农机装备，依托北斗智慧农业管理与服务平台实现实时调度，再到广东高明区农场通过“AI+天空地网”一体化技术，让3000亩稻田仅需五六个工人便可高效管护，昔日“面朝黄土背朝天”的传统耕作图景，正被数据驱动、智能管控的现代农业生产新场景逐步取代。",
       "urls": [
@@ -1036639,6 +1036407,162 @@
       "first_seen_at": "2026-12-07T17:24:59+00:00"
     },
     {
+      "lead_id": "lead:a2dda4c44b991ae5a751fd14",
+      "title": "Russia Kills One and Injures Six in Kherson Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/08/53408_russia_kills_injures_six_kherson.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4fc8d2d06edf064cd2a4a377f4c0d26e5171bd307715dae443909aa6a3124620"
+      ],
+      "observations": [
+        {
+          "input_id": "7225f5c279681e2beb0266102bf56ef75bdc40f39fbe6388abe0ebfab7366b7a",
+          "version": "4fc8d2d06edf064cd2a4a377f4c0d26e5171bd307715dae443909aa6a3124620",
+          "title": "Russia Kills One and Injures Six in Kherson Region",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "7225f5c279681e2beb0266102bf56ef75bdc40f39fbe6388abe0ebfab7366b7a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:a7ae3d52642c154e2915496f",
+      "title": "Saxony-Anhalt: Far-right AfD makes historic bid to govern",
+      "urls": [
+        "https://www.dw.com/en/saxony-anhalt-far-right-afd-makes-historic-bid-to-govern/live-80147209?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "554e3f59739529f465dc67e8e2925fa47c38af0aeeee1a8a908ce5fe411efc09"
+      ],
+      "observations": [
+        {
+          "input_id": "f4975a615f1d9ed7cf0a116d6f7a9bc076cd37c6197f572ddf223cf9785ef0c4",
+          "version": "554e3f59739529f465dc67e8e2925fa47c38af0aeeee1a8a908ce5fe411efc09",
+          "title": "Saxony-Anhalt: Far-right AfD makes historic bid to govern",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "f4975a615f1d9ed7cf0a116d6f7a9bc076cd37c6197f572ddf223cf9785ef0c4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:a7b2ede14a6d10fc7089489c",
+      "title": "Super Netball defies player opposition with new rules",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-08/super-netball-confirms-rule-changes-for-2027/107476056"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "67995d472f39944121a45c16fdc09a677cd6ec44c80c141eac0bd90e6b8d92ee"
+      ],
+      "observations": [
+        {
+          "input_id": "1aceafef7b1a83ce82065731c3373a6448763ed74aee935b54d311880d022266",
+          "version": "67995d472f39944121a45c16fdc09a677cd6ec44c80c141eac0bd90e6b8d92ee",
+          "title": "Super Netball defies player opposition with new rules",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "1aceafef7b1a83ce82065731c3373a6448763ed74aee935b54d311880d022266"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:a7c9d0fdd20c2a13f2de0ad9",
+      "title": "India-Bangladesh water treaty vital to millions nears expiry",
+      "urls": [
+        "https://www.dawn.com/news/2049845/india-bangladesh-water-treaty-vital-to-millions-nears-expiry"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "355a80d072478740dc37a0c8d11a13597d2c7a5f39e7e2027c5505aa7ba1e39e"
+      ],
+      "observations": [
+        {
+          "input_id": "82ebbb5a077871b4e9f95bae893760c641b01f0dab5293c18acb49368c0f4bcf",
+          "version": "355a80d072478740dc37a0c8d11a13597d2c7a5f39e7e2027c5505aa7ba1e39e",
+          "title": "India-Bangladesh water treaty vital to millions nears expiry",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "82ebbb5a077871b4e9f95bae893760c641b01f0dab5293c18acb49368c0f4bcf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Dawn 8日为到期前报道；13日后续具体页面访问失败，尚缺可核读的到期后续约状态，不将旧预测作新事实。",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
       "lead_id": "lead:a8dd374f6c6a0449539d928e",
       "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
       "urls": [
@@ -1036676,6 +1036600,84 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-06T11:22:53+00:00"
+    },
+    {
+      "lead_id": "lead:aa5c33d5da5ec41c3b82af8b",
+      "title": "De la Espriella anuncia la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-espriella-anuncia-muerte-antiguo-cabecilla-frente-36-disidencias-farc-20261208074429.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b17002a2c956519055bebd82d22ee58d159f74dde1d70a0baf315c1d671d33e9"
+      ],
+      "observations": [
+        {
+          "input_id": "98c92a23f5cc983e310ace0ac405a577a4e3844975b342eae9f225a386f3c82b",
+          "version": "b17002a2c956519055bebd82d22ee58d159f74dde1d70a0baf315c1d671d33e9",
+          "title": "De la Espriella anuncia la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "98c92a23f5cc983e310ace0ac405a577a4e3844975b342eae9f225a386f3c82b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "核读Europa Press 8日原文，未登记该域名；换源检索未取得登记来源具体正文，保留总统声明归属待核。",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:ad943eafd7836f2c0d98e97f",
+      "title": "India's Adani to invest $10.8 bn in AI data centres",
+      "urls": [
+        "https://www.thedailystar.net/news/world/news/indias-adani-invest-108-bn-ai-data-centres-4355526"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8f987fa6c01c4dddba8be8a5cb64aba56449ccf1c011120c2596f79ca6027ca8"
+      ],
+      "observations": [
+        {
+          "input_id": "af4e1d16d25b5ab92c5196d3896528c541d5f7fb51ad0f1f8dcb6e86ccba9840",
+          "version": "8f987fa6c01c4dddba8be8a5cb64aba56449ccf1c011120c2596f79ca6027ca8",
+          "title": "India's Adani to invest $10.8 bn in AI data centres",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "af4e1d16d25b5ab92c5196d3896528c541d5f7fb51ad0f1f8dcb6e86ccba9840"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "原文访问失败；已核读Economic Times转引AFP，域名未登记，仍缺登记来源或企业原文支持具体投资进度。",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
     },
     {
       "lead_id": "lead:b4abc0846b4c712e8cee492c",

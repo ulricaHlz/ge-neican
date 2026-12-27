@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:49:59+00:00",
+  "generated_at": "2026-12-27T00:55:29+00:00",
   "counts": {
-    "held": 89,
-    "pending": 25231,
-    "processed": 773,
-    "recheck_due": 205,
-    "retry_due": 273,
-    "update_candidate": 37
+    "held": 90,
+    "pending": 25223,
+    "processed": 782,
+    "recheck_due": 203,
+    "retry_due": 275,
+    "update_candidate": 35
   },
   "items": [
     {
-      "lead_id": "lead:4e9e8b90d72c6a74e3e6506e",
-      "title": "Tropical low expected to reach category one off Far North Queensland",
+      "lead_id": "lead:50c0e59277795ea96b71b05f",
+      "title": "India news: Indian sailors missing after attack off Oman",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+        "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,155 +22,32 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "99fb795b9048d1059a077d8fddd135ecf1b970edcdbc375569f28a95bc043507"
+        "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9"
       ],
       "observations": [
         {
-          "input_id": "8873f4bdf114e82dbbcc697fa3fe05da7c7462f24f5e54edeadf92bb89574b4b",
-          "version": "99fb795b9048d1059a077d8fddd135ecf1b970edcdbc375569f28a95bc043507",
-          "title": "Tropical low expected to reach category one off Far North Queensland",
+          "input_id": "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373",
+          "version": "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9",
+          "title": "India news: Indian sailors missing after attack off Oman",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "8873f4bdf114e82dbbcc697fa3fe05da7c7462f24f5e54edeadf92bb89574b4b"
+        "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261227-australia-queensland-cyclone-warning"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T23:37:46+00:00",
-      "first_seen_at": "2026-12-26T23:37:46+00:00"
-    },
-    {
-      "lead_id": "lead:9a52d3c828024bdf467b2475",
-      "title": "Ukraine ceasefire being observed 'on the whole'",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1882775-20261225.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "741590dfb981a3fe12e07e23711fa4b63d0e8cdd8a955f1aef655b3a768c27de"
-      ],
-      "observations": [
-        {
-          "input_id": "bf3f9d4e0d8d6c7d26d6a125ca1b550edaa9467a3e3fcb0338ddd16233b1087c",
-          "version": "741590dfb981a3fe12e07e23711fa4b63d0e8cdd8a955f1aef655b3a768c27de",
-          "title": "Ukraine ceasefire being observed 'on the whole'",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "bf3f9d4e0d8d6c7d26d6a125ca1b550edaa9467a3e3fcb0338ddd16233b1087c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "DW具体原文无法访问；实际核读印度国家广播报道，印度外交部称MT AL TARF上两名印度船员失踪。该广播域名不在现有登记清单，且既有阿曼另一油轮事件未公开船名，不能确认是否同一船舶或更新原记录；待登记来源或具名原始海事公告核对。",
+      "retry_at": "2026-12-27T00:54:59.663000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:9def69482b2c27f7ee63ebe8",
-      "title": "El ministro de Defensa, Rafael Belaúnde, llegó a las urbanizaciones Ignacio Merino y El Chilcal, en la ciudad de Piura, para supervisar los trabajos de evacuación de las aguas acumuladas por las intensas lluvias del último martes y, sobre todo, escuchar de primera mano las preocupaciones y propuestas de los vecinos afectados.",
-      "urls": [
-        "https://elperuano.pe/noticia/311840-ministro-belaunde-supervisa-evacuacion-de-aguas-de-lluvia-y-dialoga-con-vecinos-afectados-en-piura"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3119e28b9bd9403ee58e12a151d21f61e808ad6b076052092c9c07973be04bf4"
-      ],
-      "observations": [
-        {
-          "input_id": "86491a52f431c10d0349a889dcd4150cf5b2b253332941c6941be4c44f20ff62",
-          "version": "3119e28b9bd9403ee58e12a151d21f61e808ad6b076052092c9c07973be04bf4",
-          "title": "El ministro de Defensa, Rafael Belaúnde, llegó a las urbanizaciones Ignacio Merino y El Chilcal, en la ciudad de Piura, para supervisar los trabajos de evacuación de las aguas acumuladas por las intensas lluvias del último martes y, sobre todo, escuchar de primera mano las preocupaciones y propuestas de los vecinos afectados.",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "86491a52f431c10d0349a889dcd4150cf5b2b253332941c6941be4c44f20ff62"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-26T12:33:33.896555+00:00",
-      "related_event_ids": [
-        "20261223-peru-piura-rain-flood-response"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:c0fe77318d5fc1e0173e57a7",
-      "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d"
-      ],
-      "observations": [
-        {
-          "input_id": "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14",
-          "version": "d8efe33ef342aa66c6a5d677916f7db2bba17e58ca6ac67533d831444c3a910d",
-          "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4af67a9a8d2ab6273b25366b177ab85f257e551afd32c9bed0482ae80ab7ad14"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261225-us-cuba-military-training-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
       "lead_id": "lead:e35b7616011285a44fa62e5a",
@@ -446,47 +323,6 @@
       "first_seen_at": "2026-12-24T18:40:27+00:00"
     },
     {
-      "lead_id": "lead:3f87c1b544b1eb2299f8c72a",
-      "title": "Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
-      "urls": [
-        "https://www.aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "68512d27014609915a132fdc933c94119643f74e767056ac89511d5448534e78"
-      ],
-      "observations": [
-        {
-          "input_id": "0c7c22576d7108a2a48ad5674e20834f578336479244fd9a2016201c0d0ec4e6",
-          "version": "68512d27014609915a132fdc933c94119643f74e767056ac89511d5448534e78",
-          "title": "Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "0c7c22576d7108a2a48ad5674e20834f578336479244fd9a2016201c0d0ec4e6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-25T20:35:25.978693+00:00",
-      "related_event_ids": [
-        "20261224-oman-hormuz-tanker-security-incident"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T18:40:04+00:00",
-      "first_seen_at": "2026-12-24T18:40:04+00:00"
-    },
-    {
       "lead_id": "lead:8f98427d2767111f647c6cfc",
       "title": "Christmas ceasefire with Ukraine generally 'being observed by both sides': Putin",
       "urls": [
@@ -567,10 +403,10 @@
       "first_seen_at": "2026-12-24T18:40:04+00:00"
     },
     {
-      "lead_id": "lead:78bb3875515ae98ce7cc60e1",
-      "title": "Indonesia forms task force to monitor soybean prices, supply",
+      "lead_id": "lead:002bc9b94465110f9d73d550",
+      "title": "Timi Dakolo hospitalised after suffering mild heart attack",
       "urls": [
-        "https://en.antaranews.com/news/448407/indonesia-forms-task-force-to-monitor-soybean-prices-supply"
+        "https://punchng.com/timi-dakolo-hospitalised-after-suffering-mild-heart-attack/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -578,19 +414,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5cd8c524ac1b330bf18d00422d6e5eb2999c212b31cd743a622af8517b3c9f9b"
+        "2236de5592903b0272e4f83e15e6187b5de6d3e4340e8fe4d2f241c5211e7aac"
       ],
       "observations": [
         {
-          "input_id": "b4535d2960c3d6f037e60658c12f73911b073c502115014f4588f41999b09957",
-          "version": "5cd8c524ac1b330bf18d00422d6e5eb2999c212b31cd743a622af8517b3c9f9b",
-          "title": "Indonesia forms task force to monitor soybean prices, supply",
+          "input_id": "b6d45f032e927499da955932f6fe75787c0922f166280a9349caf616be70c037",
+          "version": "2236de5592903b0272e4f83e15e6187b5de6d3e4340e8fe4d2f241c5211e7aac",
+          "title": "Timi Dakolo hospitalised after suffering mild heart attack",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b4535d2960c3d6f037e60658c12f73911b073c502115014f4588f41999b09957"
+        "b6d45f032e927499da955932f6fe75787c0922f166280a9349caf616be70c037"
       ],
       "channels": [
         "discovery"
@@ -600,16 +436,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
     },
     {
-      "lead_id": "lead:7d809ade4543ecb2b2de5ddc",
-      "title": "EURO 2028: Victor Pițurcă și Dorin Goian, despre grupa României din preliminarii | AUDIO",
+      "lead_id": "lead:274f944d86d8d9cacf80e172",
+      "title": "海外加息潮起，中国金融市场定力从何而来",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/sport/euro-2028-victor-piturca-si-dorin-goian-despre-grupa-romaniei-din-preliminarii-audio-id238721.html"
+        "https://finance.people.com.cn/n1/2026/1224/c1004-40857148.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -617,19 +453,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fd144cb8f8c87397419b3421a3d8505b5ca0d511e381db0f5bbec11b76de99ab"
+        "7e0a02cf51125f5e269797ec46a6979b3beec14c26df5a696db75dcbb7ccfde3"
       ],
       "observations": [
         {
-          "input_id": "00e7916ec6abfa35829f06385befb7a2af834e8659dc3603975e15d7c86df8f6",
-          "version": "fd144cb8f8c87397419b3421a3d8505b5ca0d511e381db0f5bbec11b76de99ab",
-          "title": "EURO 2028: Victor Pițurcă și Dorin Goian, despre grupa României din preliminarii | AUDIO",
+          "input_id": "75105d57ce6683a28f3f6b7a9ce4e556ce4f890123a2de03cf6fc06da036361e",
+          "version": "7e0a02cf51125f5e269797ec46a6979b3beec14c26df5a696db75dcbb7ccfde3",
+          "title": "海外加息潮起，中国金融市场定力从何而来",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "00e7916ec6abfa35829f06385befb7a2af834e8659dc3603975e15d7c86df8f6"
+        "75105d57ce6683a28f3f6b7a9ce4e556ce4f890123a2de03cf6fc06da036361e"
       ],
       "channels": [
         "discovery"
@@ -639,16 +475,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T07:34:05+00:00"
     },
     {
-      "lead_id": "lead:7e241b09804bdcaa271ce3bd",
-      "title": "Mein Schiff 3 Returns for Cruises After Five Weeks of Repairs",
+      "lead_id": "lead:5901c1f76db7d3d73a42174d",
+      "title": "European leaders call for extended Ukraine holiday ceasefire",
       "urls": [
-        "https://news.maritime-executive.com/article/mein-schiff-3-returns-for-cruises-after-five-weeks-of-repairs"
+        "https://www.aa.com.tr/en/europe/european-leaders-call-for-extended-ukraine-holiday-ceasefire/4169781"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -656,38 +492,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ec70262accbda4e7e8624aee7f919f73821a169be29a414e4cea4a3d4f5af258"
+        "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88"
       ],
       "observations": [
         {
-          "input_id": "2ef2cd5177e4c641251aa0b0a3d0e16c4c4346c2b971fc38d2033d4a3f9d6660",
-          "version": "ec70262accbda4e7e8624aee7f919f73821a169be29a414e4cea4a3d4f5af258",
-          "title": "Mein Schiff 3 Returns for Cruises After Five Weeks of Repairs",
+          "input_id": "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c",
+          "version": "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88",
+          "title": "European leaders call for extended Ukraine holiday ceasefire",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "2ef2cd5177e4c641251aa0b0a3d0e16c4c4346c2b971fc38d2033d4a3f9d6660"
+        "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-25T16:35:19.232963+00:00",
+      "related_event_ids": [
+        "20261208-us-russia-prisoner-exchange-talks"
+      ],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
     },
     {
-      "lead_id": "lead:7ecc9b214d2cffcb4540c536",
-      "title": "Apple Pay launches in Pakistan as country moves towards cashless economy",
+      "lead_id": "lead:59970a9ed37004765343f85f",
+      "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
       "urls": [
-        "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy"
+        "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -695,38 +533,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3de6cc767561b503eb7e317be8f13a48644d079f3af19c78af7791bb29c84909"
+        "c189d5ad6115c3d6f6055f4c9c6901d4b4777f0fa173132462d960ace4f6f0fd"
       ],
       "observations": [
         {
-          "input_id": "9dd4ff5d99912d1778c260d0cbe6fb7a33d2d9b6b748cf1b23383aca565098ca",
-          "version": "3de6cc767561b503eb7e317be8f13a48644d079f3af19c78af7791bb29c84909",
-          "title": "Apple Pay launches in Pakistan as country moves towards cashless economy",
+          "input_id": "8cf813047e1258b6052bc9fe473685c71691a82ef0d11e0c05fee0e17dae059f",
+          "version": "c189d5ad6115c3d6f6055f4c9c6901d4b4777f0fa173132462d960ace4f6f0fd",
+          "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "9dd4ff5d99912d1778c260d0cbe6fb7a33d2d9b6b748cf1b23383aca565098ca"
+        "8cf813047e1258b6052bc9fe473685c71691a82ef0d11e0c05fee0e17dae059f"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-26T22:59:13.263000+00:00",
+      "related_event_ids": [
+        "20261224-australia-matchworks-data-breach"
+      ],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
     },
     {
-      "lead_id": "lead:7f8ca0b5a681c85a25dec16e",
-      "title": "Brazil proposes tax on Big Tech companies",
+      "lead_id": "lead:1bb6a4732aee95db4b909ce7",
+      "title": "Southern Africa: Katamelo Calls for Stronger SADC Coordination At Pan-African Parliament",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss"
+        "https://allafrica.com/stories/202612080306.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -734,19 +574,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7e93fee06780e1015614a0809eff381eaf7e238bd2057e88e55c4e9288dd8d35"
+        "442907080c7778a16c5b1b79637e44bfe01706f63b22dc64740a00ab7180b8d0"
       ],
       "observations": [
         {
-          "input_id": "a255757a544409a24bdc97dac02660f2195854259dc53396fb441e884e6ac4fa",
-          "version": "7e93fee06780e1015614a0809eff381eaf7e238bd2057e88e55c4e9288dd8d35",
-          "title": "Brazil proposes tax on Big Tech companies",
+          "input_id": "099b8e5aa803569dcb7246e5bf2fdb9453ac165355ed0311d62f2529bd44121a",
+          "version": "442907080c7778a16c5b1b79637e44bfe01706f63b22dc64740a00ab7180b8d0",
+          "title": "Southern Africa: Katamelo Calls for Stronger SADC Coordination At Pan-African Parliament",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a255757a544409a24bdc97dac02660f2195854259dc53396fb441e884e6ac4fa"
+        "099b8e5aa803569dcb7246e5bf2fdb9453ac165355ed0311d62f2529bd44121a"
       ],
       "channels": [
         "discovery"
@@ -758,14 +598,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
     },
     {
-      "lead_id": "lead:801d0025fa680c50618b6b76",
-      "title": "Gov't continues restitution for past human right violations victims",
+      "lead_id": "lead:20d6596b142edc0639c3fa3f",
+      "title": "Photo Seven Ukrainian Photographers Win Awards at Tokyo International Foto Awards 2026",
       "urls": [
-        "https://en.antaranews.com/news/448383/govt-continues-restitution-for-past-human-right-violations-victims"
+        "https://en.lb.ua/news/2026/12/08/53454_seven_ukrainian_photographers.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -773,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3941c612ed42a22bc6611454a1908729fd2cb3fb8994fe8b5aabaaf53674dda7"
+        "7955181048cb9e87e1fd35476605280e2370f354c87efdb01fb419f455f3fbfc"
       ],
       "observations": [
         {
-          "input_id": "e3c5632529d58364ea0c5073de287f4e058328ed7c4e3a71e6e91ce97731193c",
-          "version": "3941c612ed42a22bc6611454a1908729fd2cb3fb8994fe8b5aabaaf53674dda7",
-          "title": "Gov't continues restitution for past human right violations victims",
+          "input_id": "a87fbbac7ba3d9fb3e8c97c5a94471a456cfb06d5f3a547e97261fdd4d875382",
+          "version": "7955181048cb9e87e1fd35476605280e2370f354c87efdb01fb419f455f3fbfc",
+          "title": "Photo Seven Ukrainian Photographers Win Awards at Tokyo International Foto Awards 2026",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "e3c5632529d58364ea0c5073de287f4e058328ed7c4e3a71e6e91ce97731193c"
+        "a87fbbac7ba3d9fb3e8c97c5a94471a456cfb06d5f3a547e97261fdd4d875382"
       ],
       "channels": [
         "discovery"
@@ -797,16 +637,169 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T09:13:28+00:00"
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
+      "lead_id": "lead:21b46871e28d386d4a73cfa4",
+      "title": "Pianistul britanic Martin James Bartlet, revine pe scena Sălii Radio",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/cultura/pianistul-britanic-martin-james-bartlet-revine-pe-scena-salii-radio-id238738.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e021813b74b0e5aff38084ad07cb2167bf41444c2733cc42d1a934bec5becee1"
+      ],
+      "observations": [
+        {
+          "input_id": "1a5dcd43741fa8b5ba791d09a70c9430d65a8342acdf4cb43bfa254366d7ceff",
+          "version": "e021813b74b0e5aff38084ad07cb2167bf41444c2733cc42d1a934bec5becee1",
+          "title": "Pianistul britanic Martin James Bartlet, revine pe scena Sălii Radio",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "1a5dcd43741fa8b5ba791d09a70c9430d65a8342acdf4cb43bfa254366d7ceff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
+      "lead_id": "lead:21ef59b3bb6dca87a0c0b3be",
+      "title": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+      "urls": [
+        "https://www.france24.com/en/tv-shows/focus/20261208-grieving-south-koreans-find-comfort-in-ai-resurrections-of-the-deceased"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "35773f828f736d00d2c6fe997088743a7adcc0be73cc17d25f18642b3220c19f"
+      ],
+      "observations": [
+        {
+          "input_id": "26e8783b61170cff9736614860ccfec7ff98a0ce5256bd57df410eb7299237d4",
+          "version": "35773f828f736d00d2c6fe997088743a7adcc0be73cc17d25f18642b3220c19f",
+          "title": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "26e8783b61170cff9736614860ccfec7ff98a0ce5256bd57df410eb7299237d4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
+      "lead_id": "lead:223ec470ae1fa0a792650213",
+      "title": "German 'firewall' falls as far-right AfD takes power in eastern state",
+      "urls": [
+        "https://www.channelnewsasia.com/world/germany-far-right-party-afd-wins-saxony-anhalt-election-6636886"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "95e39722eef8ba56c06fc0f76a3a71b53572286a725c7071f6c736f1d2939af3"
+      ],
+      "observations": [
+        {
+          "input_id": "70012f75fce67264297de05ea0ab560d06f245bde004210c92a7ad0641b82b7d",
+          "version": "95e39722eef8ba56c06fc0f76a3a71b53572286a725c7071f6c736f1d2939af3",
+          "title": "German 'firewall' falls as far-right AfD takes power in eastern state",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "70012f75fce67264297de05ea0ab560d06f245bde004210c92a7ad0641b82b7d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
+    },
+    {
+      "lead_id": "lead:22fd3a69e814df02e467a86d",
+      "title": "Parliament approves resolution for extension of governor's rule in KP amid opposition outcry",
+      "urls": [
+        "https://www.dawn.com/news/2049855/parliament-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e01903fd2ae6bd195241f60c82f198bc0ec9dc82f0edfb506e33c72157cfd4e8"
+      ],
+      "observations": [
+        {
+          "input_id": "6952109b2887998b697b34905b6a46dfac3b76e56677b7308391fb07383c539f",
+          "version": "e01903fd2ae6bd195241f60c82f198bc0ec9dc82f0edfb506e33c72157cfd4e8",
+          "title": "Parliament approves resolution for extension of governor's rule in KP amid opposition outcry",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "6952109b2887998b697b34905b6a46dfac3b76e56677b7308391fb07383c539f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:44:51+00:00",
+      "first_seen_at": "2026-12-08T12:44:51+00:00"
     }
   ],
-  "remaining_actionable": 25726,
+  "remaining_actionable": 25716,
   "priority_item_ids": [
-    "lead:4e9e8b90d72c6a74e3e6506e",
-    "lead:9a52d3c828024bdf467b2475",
-    "lead:9def69482b2c27f7ee63ebe8",
-    "lead:c0fe77318d5fc1e0173e57a7",
+    "lead:50c0e59277795ea96b71b05f",
     "lead:e35b7616011285a44fa62e5a",
     "lead:f72c96f0d7eed7be43c07955",
     "lead:25df7eea2dd3b5da91e67083",
@@ -814,18 +807,21 @@
     "lead:45facfbc2f621406d9163084",
     "lead:46b6da29f67b02c6a2c990d6",
     "lead:96a208f4e1126cf23b9fb07e",
-    "lead:3f87c1b544b1eb2299f8c72a",
     "lead:8f98427d2767111f647c6cfc",
-    "lead:cc7d6203ba3b0044bf105247"
+    "lead:cc7d6203ba3b0044bf105247",
+    "lead:002bc9b94465110f9d73d550",
+    "lead:274f944d86d8d9cacf80e172",
+    "lead:5901c1f76db7d3d73a42174d",
+    "lead:59970a9ed37004765343f85f"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:78bb3875515ae98ce7cc60e1",
-    "lead:7d809ade4543ecb2b2de5ddc",
-    "lead:7e241b09804bdcaa271ce3bd",
-    "lead:7ecc9b214d2cffcb4540c536",
-    "lead:7f8ca0b5a681c85a25dec16e",
-    "lead:801d0025fa680c50618b6b76"
+    "lead:1bb6a4732aee95db4b909ce7",
+    "lead:20d6596b142edc0639c3fa3f",
+    "lead:21b46871e28d386d4a73cfa4",
+    "lead:21ef59b3bb6dca87a0c0b3be",
+    "lead:223ec470ae1fa0a792650213",
+    "lead:22fd3a69e814df02e467a86d"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124884

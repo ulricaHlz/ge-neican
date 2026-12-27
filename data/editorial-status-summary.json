@@ -1,32 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:49:59+00:00",
+  "generated_at": "2026-12-27T00:55:29+00:00",
   "counts": {
-    "open": 367,
-    "due": 302,
-    "closed": 274
+    "open": 370,
+    "due": 322,
+    "closed": 275
   },
   "due_items": [
-    {
-      "lead_id": "lead:a74ed209c78a8717221615aa",
-      "title": "Bangladesh condemns deadly attack on mining project in Pakistan",
-      "reason": "Daily Star具体报道访问失败，未取得孟加拉外交声明正文。",
-      "last_reviewed_at": "2026-12-12T22:55:46.507Z",
-      "retry_at": "2026-12-13T02:55:46+00:00",
-      "due": true,
-      "sources": [
-        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/bangladesh-condemns-deadly-attack-mining-project-pakistan-4355611"
-      ],
-      "lead_versions": [
-        "e961c39b79468e24f99be27477247466f9955a34e02a6727a2f0a52de8f5625b"
-      ],
-      "candidate_ids": [
-        "lead:a74ed209c78a8717221615aa",
-        "7418f0171081aa1e44fa981f36916efb4a4d92527adb09b37072817e67d13d7e"
-      ],
-      "audit_file": "data/editorial-runs/20261213-0650-morning-c-225546507.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
     {
       "lead_id": "lead:f344018cf925fda569d21a70",
       "title": "PREMIUM Samoa Economy Community Faleata No. 2 worker questions missing pay, $150 constituency payments 07 December 2026, 4:40PM",
@@ -316,9 +296,31 @@
       ],
       "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:a0427d0756514c413ce54c5f",
+      "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
+      "reason": "France24视频原页不可访问；同题事件已有纽约地铁安保和司法更新，未取得此次视频转录，不能确认是否有新事实。",
+      "last_reviewed_at": "2026-12-13T04:49:39.932Z",
+      "retry_at": "2026-12-13T08:49:39+00:00",
+      "due": true,
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack"
+        }
+      ],
+      "lead_versions": [
+        "b5bd5d646271612e379b39e02bb6666e148be0fe6e539358617edadda07c2741"
+      ],
+      "candidate_ids": [
+        "lead:a0427d0756514c413ce54c5f",
+        "dbd82898564a861ed247a4a2ba54fafe38b56ccf78509c96b1c56b886dab9911"
+      ],
+      "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 290,
+  "remaining_due": 310,
   "model_calls": 0,
   "notice": "Work status only. No source read, factual approval or deployment verification is implied.",
   "daily_coverage": {
@@ -326,10 +328,10 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 11,
-        "recent_new_events": 10,
+        "new_publications": 12,
+        "recent_new_events": 11,
         "older_backfills": 1,
-        "earlier_event_dates": 11,
+        "earlier_event_dates": 12,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -354,7 +356,7 @@
         "recent_new_events": 5,
         "older_backfills": 0,
         "earlier_event_dates": 5,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

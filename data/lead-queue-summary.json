@@ -1,15 +1,134 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:57:05+00:00",
+  "generated_at": "2026-12-27T00:58:13+00:00",
   "counts": {
-    "held": 90,
-    "pending": 25223,
+    "held": 86,
+    "pending": 25222,
     "processed": 782,
     "recheck_due": 203,
-    "retry_due": 275,
-    "update_candidate": 35
+    "retry_due": 279,
+    "update_candidate": 36
   },
   "items": [
+    {
+      "lead_id": "lead:cd0fc312b918925834f56de3",
+      "title": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
+      "urls": [
+        "https://www.aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fbc1e7113309a360ab8fb0823f32edc8b9d3b9adca050358dd02a1c2745fa96a"
+      ],
+      "observations": [
+        {
+          "input_id": "70d1b6ad0ab82a9943bcab7662dc8a0417a80fd5a585b9d48880b87486542646",
+          "version": "fbc1e7113309a360ab8fb0823f32edc8b9d3b9adca050358dd02a1c2745fa96a",
+          "title": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "70d1b6ad0ab82a9943bcab7662dc8a0417a80fd5a585b9d48880b87486542646"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261226-finland-stubb-russia-dialogue"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T23:37:45+00:00",
+      "first_seen_at": "2026-12-26T23:37:45+00:00"
+    },
+    {
+      "lead_id": "lead:ab9a45155f8d2bc06b6b707e",
+      "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/25/56194_us_says_ukraine-russia_christmas.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18"
+      ],
+      "observations": [
+        {
+          "input_id": "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3",
+          "version": "1848fe6826a803d5343fa57df151b6b99bb388a9532755d6ada91d0cbca4ec18",
+          "title": "US Says Ukraine-Russia Christmas Ceasefire Has Held for 24 Hours",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8377277446631f0970d5cf8edc2dc1de66bcc21c247312478baeef964ee7eea3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
+      "retry_at": "2026-12-27T00:57:49.722000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
+    },
+    {
+      "lead_id": "lead:166781f735b73bbfb9f01db4",
+      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "urls": [
+        "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5"
+      ],
+      "observations": [
+        {
+          "input_id": "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497",
+          "version": "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5",
+          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
+      "retry_at": "2026-12-27T00:57:49.722000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
     {
       "lead_id": "lead:50c0e59277795ea96b71b05f",
       "title": "India news: Indian sailors missing after attack off Oman",
@@ -42,6 +161,45 @@
       "status": "retry_due",
       "reason": "DW具体原文无法访问；实际核读印度国家广播报道，印度外交部称MT AL TARF上两名印度船员失踪。该广播域名不在现有登记清单，且既有阿曼另一油轮事件未公开船名，不能确认是否同一船舶或更新原记录；待登记来源或具名原始海事公告核对。",
       "retry_at": "2026-12-27T00:54:59.663000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
+      "lead_id": "lead:ba334a4624d3ce15c653c9fd",
+      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+      "urls": [
+        "https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212"
+      ],
+      "observations": [
+        {
+          "input_id": "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456",
+          "version": "b9d798777496168dff2c4f229e4f60ef5c028978a399ad27e2f8a04681e74212",
+          "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7614c641ba84588976d24cba8d3d8e54407f95bafa9794d4ba1fa2bafd987456"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开具体原文返回不可访问；已公开圣诞停火原事件及本轮结束后进展，但该候选正文尚无法比对，不能仅据标题判定重复或有实质新增。",
+      "retry_at": "2026-12-27T00:57:49.722000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -403,10 +561,10 @@
       "first_seen_at": "2026-12-24T18:40:04+00:00"
     },
     {
-      "lead_id": "lead:002bc9b94465110f9d73d550",
-      "title": "Timi Dakolo hospitalised after suffering mild heart attack",
+      "lead_id": "lead:7bf7a099b1e6bd982d14a0ba",
+      "title": "把准经济工作正确政治方向",
       "urls": [
-        "https://punchng.com/timi-dakolo-hospitalised-after-suffering-mild-heart-attack/"
+        "https://finance.people.com.cn/n1/2026/1208/c1004-40847882.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -414,179 +572,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2236de5592903b0272e4f83e15e6187b5de6d3e4340e8fe4d2f241c5211e7aac"
+        "62605fe9340d5cb7ab8bb93ee3c3e73fdb66b8558e795fc908b36a9d7c9025ff"
       ],
       "observations": [
         {
-          "input_id": "b6d45f032e927499da955932f6fe75787c0922f166280a9349caf616be70c037",
-          "version": "2236de5592903b0272e4f83e15e6187b5de6d3e4340e8fe4d2f241c5211e7aac",
-          "title": "Timi Dakolo hospitalised after suffering mild heart attack",
+          "input_id": "84d152d63c7282247be2d07b2a235c96d28e28553d2a3a69dfda6a4a845109ad",
+          "version": "62605fe9340d5cb7ab8bb93ee3c3e73fdb66b8558e795fc908b36a9d7c9025ff",
+          "title": "把准经济工作正确政治方向",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b6d45f032e927499da955932f6fe75787c0922f166280a9349caf616be70c037"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T11:22:54+00:00",
-      "first_seen_at": "2026-12-24T11:22:54+00:00"
-    },
-    {
-      "lead_id": "lead:274f944d86d8d9cacf80e172",
-      "title": "海外加息潮起，中国金融市场定力从何而来",
-      "urls": [
-        "https://finance.people.com.cn/n1/2026/1224/c1004-40857148.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7e0a02cf51125f5e269797ec46a6979b3beec14c26df5a696db75dcbb7ccfde3"
-      ],
-      "observations": [
-        {
-          "input_id": "75105d57ce6683a28f3f6b7a9ce4e556ce4f890123a2de03cf6fc06da036361e",
-          "version": "7e0a02cf51125f5e269797ec46a6979b3beec14c26df5a696db75dcbb7ccfde3",
-          "title": "海外加息潮起，中国金融市场定力从何而来",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "75105d57ce6683a28f3f6b7a9ce4e556ce4f890123a2de03cf6fc06da036361e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T11:22:54+00:00",
-      "first_seen_at": "2026-12-24T07:34:05+00:00"
-    },
-    {
-      "lead_id": "lead:5901c1f76db7d3d73a42174d",
-      "title": "European leaders call for extended Ukraine holiday ceasefire",
-      "urls": [
-        "https://www.aa.com.tr/en/europe/european-leaders-call-for-extended-ukraine-holiday-ceasefire/4169781"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88"
-      ],
-      "observations": [
-        {
-          "input_id": "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c",
-          "version": "69e7822e4b75a4b7af681bb32385f1d69e672fa6e6d9ddbde6528edbdf581f88",
-          "title": "European leaders call for extended Ukraine holiday ceasefire",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "ac8aea17f7e67edd348b3e4a04888dc1e8035fccfac27389579c7beb9941f50c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-25T16:35:19.232963+00:00",
-      "related_event_ids": [
-        "20261208-us-russia-prisoner-exchange-talks"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T11:22:54+00:00",
-      "first_seen_at": "2026-12-24T11:22:54+00:00"
-    },
-    {
-      "lead_id": "lead:59970a9ed37004765343f85f",
-      "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c189d5ad6115c3d6f6055f4c9c6901d4b4777f0fa173132462d960ace4f6f0fd"
-      ],
-      "observations": [
-        {
-          "input_id": "8cf813047e1258b6052bc9fe473685c71691a82ef0d11e0c05fee0e17dae059f",
-          "version": "c189d5ad6115c3d6f6055f4c9c6901d4b4777f0fa173132462d960ace4f6f0fd",
-          "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "8cf813047e1258b6052bc9fe473685c71691a82ef0d11e0c05fee0e17dae059f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-26T22:59:13.263000+00:00",
-      "related_event_ids": [
-        "20261224-australia-matchworks-data-breach"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-24T11:22:54+00:00",
-      "first_seen_at": "2026-12-24T11:22:54+00:00"
-    },
-    {
-      "lead_id": "lead:1bb6a4732aee95db4b909ce7",
-      "title": "Southern Africa: Katamelo Calls for Stronger SADC Coordination At Pan-African Parliament",
-      "urls": [
-        "https://allafrica.com/stories/202612080306.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "442907080c7778a16c5b1b79637e44bfe01706f63b22dc64740a00ab7180b8d0"
-      ],
-      "observations": [
-        {
-          "input_id": "099b8e5aa803569dcb7246e5bf2fdb9453ac165355ed0311d62f2529bd44121a",
-          "version": "442907080c7778a16c5b1b79637e44bfe01706f63b22dc64740a00ab7180b8d0",
-          "title": "Southern Africa: Katamelo Calls for Stronger SADC Coordination At Pan-African Parliament",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "099b8e5aa803569dcb7246e5bf2fdb9453ac165355ed0311d62f2529bd44121a"
+        "84d152d63c7282247be2d07b2a235c96d28e28553d2a3a69dfda6a4a845109ad"
       ],
       "channels": [
         "discovery"
@@ -598,14 +596,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:20d6596b142edc0639c3fa3f",
-      "title": "Photo Seven Ukrainian Photographers Win Awards at Tokyo International Foto Awards 2026",
+      "lead_id": "lead:7d29e170e1776867ba9c5595",
+      "title": "Amos Food Group Showcased Innovation at APEC 2026 as Official Sponsor, with Leadership Attending CEO Summit",
       "urls": [
-        "https://en.lb.ua/news/2026/12/08/53454_seven_ukrainian_photographers.html"
+        "https://en.antaranews.com/news/448447/amos-food-group-showcased-innovation-at-apec-2026-as-official-sponsor-with-leadership-attending-ceo-summit"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +611,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7955181048cb9e87e1fd35476605280e2370f354c87efdb01fb419f455f3fbfc"
+        "c327444da715cfd12525282cdd3c05c8495d09da4314003c12e2d12478994bfd"
       ],
       "observations": [
         {
-          "input_id": "a87fbbac7ba3d9fb3e8c97c5a94471a456cfb06d5f3a547e97261fdd4d875382",
-          "version": "7955181048cb9e87e1fd35476605280e2370f354c87efdb01fb419f455f3fbfc",
-          "title": "Photo Seven Ukrainian Photographers Win Awards at Tokyo International Foto Awards 2026",
+          "input_id": "9c9263b03b061df8d6df804e86973d8ca027cddd8e670fdf3ca23ea92fd1da6a",
+          "version": "c327444da715cfd12525282cdd3c05c8495d09da4314003c12e2d12478994bfd",
+          "title": "Amos Food Group Showcased Innovation at APEC 2026 as Official Sponsor, with Leadership Attending CEO Summit",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a87fbbac7ba3d9fb3e8c97c5a94471a456cfb06d5f3a547e97261fdd4d875382"
+        "9c9263b03b061df8d6df804e86973d8ca027cddd8e670fdf3ca23ea92fd1da6a"
       ],
       "channels": [
         "discovery"
@@ -637,14 +635,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:21b46871e28d386d4a73cfa4",
-      "title": "Pianistul britanic Martin James Bartlet, revine pe scena Sălii Radio",
+      "lead_id": "lead:7e995edbf2ea80799d1fdb7b",
+      "title": "Kenya: Court - Buyers of Illegally Acquired Land Not Entitled to Compensation",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/cultura/pianistul-britanic-martin-james-bartlet-revine-pe-scena-salii-radio-id238738.html"
+        "https://allafrica.com/stories/202612080207.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +650,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e021813b74b0e5aff38084ad07cb2167bf41444c2733cc42d1a934bec5becee1"
+        "1cc7827470c9d93aae25a9642e687de3df506a7b4b25da31c775c9750efc2fd7"
       ],
       "observations": [
         {
-          "input_id": "1a5dcd43741fa8b5ba791d09a70c9430d65a8342acdf4cb43bfa254366d7ceff",
-          "version": "e021813b74b0e5aff38084ad07cb2167bf41444c2733cc42d1a934bec5becee1",
-          "title": "Pianistul britanic Martin James Bartlet, revine pe scena Sălii Radio",
+          "input_id": "3726d95cd55c21156979f827f839773c1e54bcc9cc176464186c2645e9416fa7",
+          "version": "1cc7827470c9d93aae25a9642e687de3df506a7b4b25da31c775c9750efc2fd7",
+          "title": "Kenya: Court - Buyers of Illegally Acquired Land Not Entitled to Compensation",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1a5dcd43741fa8b5ba791d09a70c9430d65a8342acdf4cb43bfa254366d7ceff"
+        "3726d95cd55c21156979f827f839773c1e54bcc9cc176464186c2645e9416fa7"
       ],
       "channels": [
         "discovery"
@@ -676,14 +674,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:21ef59b3bb6dca87a0c0b3be",
-      "title": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+      "lead_id": "lead:81429f240a0df6954cd614cc",
+      "title": "EU tightens competition rules for Amazon, Microsoft cloud services",
       "urls": [
-        "https://www.france24.com/en/tv-shows/focus/20261208-grieving-south-koreans-find-comfort-in-ai-resurrections-of-the-deceased"
+        "https://punchng.com/eu-tightens-competition-rules-for-amazon-microsoft-cloud-services/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +689,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "35773f828f736d00d2c6fe997088743a7adcc0be73cc17d25f18642b3220c19f"
+        "14fcbd30390c17a5c61443633acdbb7f6756c7278a3eb2b5a513228697091e9b"
       ],
       "observations": [
         {
-          "input_id": "26e8783b61170cff9736614860ccfec7ff98a0ce5256bd57df410eb7299237d4",
-          "version": "35773f828f736d00d2c6fe997088743a7adcc0be73cc17d25f18642b3220c19f",
-          "title": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+          "input_id": "c797d92e86b785a1481440d2805a6d8a4ce0511dca51ab4bd1ed20d6e8692ec5",
+          "version": "14fcbd30390c17a5c61443633acdbb7f6756c7278a3eb2b5a513228697091e9b",
+          "title": "EU tightens competition rules for Amazon, Microsoft cloud services",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "26e8783b61170cff9736614860ccfec7ff98a0ce5256bd57df410eb7299237d4"
+        "c797d92e86b785a1481440d2805a6d8a4ce0511dca51ab4bd1ed20d6e8692ec5"
       ],
       "channels": [
         "discovery"
@@ -715,14 +713,63 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
+      "latest_observed_at": "2026-12-08T11:15:03+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
     },
     {
-      "lead_id": "lead:223ec470ae1fa0a792650213",
-      "title": "German 'firewall' falls as far-right AfD takes power in eastern state",
+      "lead_id": "lead:8268d6e73608a040035e02da",
+      "title": "08｜欧盟正式通过心血管疾病早期筛查政策建议",
       "urls": [
-        "https://www.channelnewsasia.com/world/germany-far-right-party-afd-wins-saxony-anhalt-election-6636886"
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-recommends-regular-health-checks-to-prevent-deaths-from-heart-disease/"
+      ],
+      "reported_claim": "## 08｜欧盟正式通过心血管疾病早期筛查政策建议\n\n欧盟｜公共政策｜12月8日\n\n欧盟理事会通过心血管健康检查建议，鼓励成员国建立适应年龄及风险因素的筛查体系，并通过数字化工具改善健康数据记录与交换。\n\n其中建议35至64岁成年人至少每五年进行一次相关健康检查，并根据个人风险调整频率。\n\n该建议将推动欧洲预防性医疗制度建设，但并非要求成员国立即统一执行的强制性法律。\n\n来源：url欧盟理事会正式公告https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-recommends-regular-health-checks-to-prevent-deaths-from-heart-disease/?utm_source=chatgpt.com。citeturn379763search0\n\n---\n\n## 三、美洲（8条）\n\n",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b26ccd9ee97ed890b23670e278518cd4906ea19f06407b2ef9c0062415b09c0a",
+        "efd246a497cf225736d6a8e19731a659b2d4d663196404a13e840784f34f2fb3"
+      ],
+      "observations": [
+        {
+          "input_id": "6d99ec0c16e1ccb267df9c1284e9ec5b32879b6d80d6bf4ea73b0ef1533e4168",
+          "version": "b26ccd9ee97ed890b23670e278518cd4906ea19f06407b2ef9c0062415b09c0a",
+          "title": "Council recommends regular health checks to prevent deaths from heart disease",
+          "needs_review": true,
+          "decision": null
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:e868d5c6f32a13a0",
+          "version": "efd246a497cf225736d6a8e19731a659b2d4d663196404a13e840784f34f2fb3",
+          "title": "08｜欧盟正式通过心血管疾病早期筛查政策建议",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "6d99ec0c16e1ccb267df9c1284e9ec5b32879b6d80d6bf4ea73b0ef1533e4168",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:6b991741-dbcb-42bf-b0f0-33560b3eb34e:e868d5c6f32a13a0"
+      ],
+      "channels": [
+        "chat",
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 1,
+      "priority_reason": "chat_lead",
+      "latest_observed_at": "2026-12-09T02:22:17.491862+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
+    },
+    {
+      "lead_id": "lead:85a53f844a235a754aa7af5e",
+      "title": "Healthcare professionals undergo training in perinatal bereavement care",
+      "urls": [
+        "https://www.graphic.com.gh/news/health/ghana-news-healthcare-professionals-undergo-training-in-perinatal-bereavement-care.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +777,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "95e39722eef8ba56c06fc0f76a3a71b53572286a725c7071f6c736f1d2939af3"
+        "52513444d55dbf0acd4f17a64fd14fd613e61a3063d10843da4b3c8a556ba6c7"
       ],
       "observations": [
         {
-          "input_id": "70012f75fce67264297de05ea0ab560d06f245bde004210c92a7ad0641b82b7d",
-          "version": "95e39722eef8ba56c06fc0f76a3a71b53572286a725c7071f6c736f1d2939af3",
-          "title": "German 'firewall' falls as far-right AfD takes power in eastern state",
+          "input_id": "54d89010a3bc79e6e668880d855851fcb3476bdd5543effe5c31756d4e84d00c",
+          "version": "52513444d55dbf0acd4f17a64fd14fd613e61a3063d10843da4b3c8a556ba6c7",
+          "title": "Healthcare professionals undergo training in perinatal bereavement care",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "70012f75fce67264297de05ea0ab560d06f245bde004210c92a7ad0641b82b7d"
+        "54d89010a3bc79e6e668880d855851fcb3476bdd5543effe5c31756d4e84d00c"
       ],
       "channels": [
         "discovery"
@@ -754,52 +801,17 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
-    },
-    {
-      "lead_id": "lead:22fd3a69e814df02e467a86d",
-      "title": "Parliament approves resolution for extension of governor's rule in KP amid opposition outcry",
-      "urls": [
-        "https://www.dawn.com/news/2049855/parliament-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e01903fd2ae6bd195241f60c82f198bc0ec9dc82f0edfb506e33c72157cfd4e8"
-      ],
-      "observations": [
-        {
-          "input_id": "6952109b2887998b697b34905b6a46dfac3b76e56677b7308391fb07383c539f",
-          "version": "e01903fd2ae6bd195241f60c82f198bc0ec9dc82f0edfb506e33c72157cfd4e8",
-          "title": "Parliament approves resolution for extension of governor's rule in KP amid opposition outcry",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "6952109b2887998b697b34905b6a46dfac3b76e56677b7308391fb07383c539f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T12:44:51+00:00",
-      "first_seen_at": "2026-12-08T12:44:51+00:00"
+      "latest_observed_at": "2026-12-08T10:49:28+00:00",
+      "first_seen_at": "2026-12-08T10:49:28+00:00"
     }
   ],
-  "remaining_actionable": 25716,
+  "remaining_actionable": 25720,
   "priority_item_ids": [
+    "lead:cd0fc312b918925834f56de3",
+    "lead:ab9a45155f8d2bc06b6b707e",
+    "lead:166781f735b73bbfb9f01db4",
     "lead:50c0e59277795ea96b71b05f",
+    "lead:ba334a4624d3ce15c653c9fd",
     "lead:e35b7616011285a44fa62e5a",
     "lead:f72c96f0d7eed7be43c07955",
     "lead:25df7eea2dd3b5da91e67083",
@@ -808,20 +820,16 @@
     "lead:46b6da29f67b02c6a2c990d6",
     "lead:96a208f4e1126cf23b9fb07e",
     "lead:8f98427d2767111f647c6cfc",
-    "lead:cc7d6203ba3b0044bf105247",
-    "lead:002bc9b94465110f9d73d550",
-    "lead:274f944d86d8d9cacf80e172",
-    "lead:5901c1f76db7d3d73a42174d",
-    "lead:59970a9ed37004765343f85f"
+    "lead:cc7d6203ba3b0044bf105247"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:1bb6a4732aee95db4b909ce7",
-    "lead:20d6596b142edc0639c3fa3f",
-    "lead:21b46871e28d386d4a73cfa4",
-    "lead:21ef59b3bb6dca87a0c0b3be",
-    "lead:223ec470ae1fa0a792650213",
-    "lead:22fd3a69e814df02e467a86d"
+    "lead:7bf7a099b1e6bd982d14a0ba",
+    "lead:7d29e170e1776867ba9c5595",
+    "lead:7e995edbf2ea80799d1fdb7b",
+    "lead:81429f240a0df6954cd614cc",
+    "lead:8268d6e73608a040035e02da",
+    "lead:85a53f844a235a754aa7af5e"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124884

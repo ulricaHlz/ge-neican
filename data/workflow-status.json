@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:57:05+00:00",
+  "generated_at": "2026-12-27T00:58:13+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 90,
-      "pending": 25223,
+      "held": 86,
+      "pending": 25222,
       "processed": 782,
       "recheck_due": 203,
-      "retry_due": 275,
-      "update_candidate": 35
+      "retry_due": 279,
+      "update_candidate": 36
     },
-    "generated_at": "2026-12-27T00:57:05+00:00",
+    "generated_at": "2026-12-27T00:58:13+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 371,
+      "open": 370,
       "due": 322,
-      "closed": 275
+      "closed": 276
     },
     "due_items": [
       {
@@ -340,18 +340,13 @@
     "remaining_due": 310
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-0850-review-d-005615092.json",
-    "reviewed_at": "2026-12-27T00:56:15.092Z",
+    "audit_file": "data/editorial-runs/20261227-0850-fix-d-005729935.json",
+    "reviewed_at": "2026-12-27T00:57:29.935Z",
     "stored_event_ids": [
-      "20261225-ecuador-esmeraldas-flood-emergency"
+      "20261226-finland-stubb-russia-dialogue"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "20261226-finland-stubb-russia-dialogue",
-        "reason": "Publication gate: editorial-dbc35e5c2a8690b5c4d4b0e7.json: independent evidence review or eligible attributed report required; attributed report requires B evidence and an eligible claim type"
-      }
-    ],
+    "held": [],
     "rejected_count": 0
   },
   "daily_coverage": {
@@ -371,16 +366,16 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "美洲": {
         "new_publications": 5,
@@ -429,11 +424,12 @@
     "俄乌战区": {
       "event_ids": [
         "20261224-russia-ukraine-christmas-truce",
+        "20261226-finland-stubb-russia-dialogue",
         "20261226-poland-russian-drone-crash-statement"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "美以伊战区": {
       "event_ids": [

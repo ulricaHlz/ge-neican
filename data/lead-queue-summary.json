@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T20:36:19+00:00",
+  "generated_at": "2026-12-27T20:49:43+00:00",
   "counts": {
     "held": 91,
-    "pending": 25956,
-    "processed": 822,
-    "recheck_due": 209,
+    "pending": 25954,
+    "processed": 824,
+    "recheck_due": 211,
     "retry_due": 295,
-    "update_candidate": 37
+    "update_candidate": 35
   },
   "items": [
     {
@@ -284,45 +284,6 @@
       "first_seen_at": "2026-12-27T20:35:37+00:00"
     },
     {
-      "lead_id": "lead:924a70b57adc4b588c689b5b",
-      "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-army-claims-to-have-killed-hezbollah-chief-of-staff-in-airstrike-/4172076"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ce10ca5dcc789dff377d112927c45deae32a5ac8ac191374ea3e507c58cbfd86"
-      ],
-      "observations": [
-        {
-          "input_id": "fdeabfc0df6d157ea8959613cca58cd5c955172e22a1048a14a7c5dcf521d605",
-          "version": "ce10ca5dcc789dff377d112927c45deae32a5ac8ac191374ea3e507c58cbfd86",
-          "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "fdeabfc0df6d157ea8959613cca58cd5c955172e22a1048a14a7c5dcf521d605"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T20:35:37+00:00",
-      "first_seen_at": "2026-12-27T20:35:37+00:00"
-    },
-    {
       "lead_id": "lead:99187c8a49c125fa7d5790eb",
       "title": "Poland raises air defense readiness amid Russian attack on Ukraine",
       "urls": [
@@ -362,10 +323,10 @@
       "first_seen_at": "2026-12-27T20:35:37+00:00"
     },
     {
-      "lead_id": "lead:39591a0376fa045f4d8610b9",
-      "title": "Bunnings email raises possibility data breach is larger than first thought",
+      "lead_id": "lead:5a6dd1422ef44cc54cc1ccd7",
+      "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"
+        "https://www.channelnewsasia.com/world/paraguay-evacuate-town-flood-el-nino-6737751"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -373,40 +334,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b09bfd7ea50432c7903954cc5bb7dc16f49ce9771678528d438a0545bd940b50"
+        "0cb1599e41717d41266eb6265f35dd1d091cbebc08f60b6424edb4d1110b5ef2"
       ],
       "observations": [
         {
-          "input_id": "0c9d10355bd182bb720c2d741a5299d4bab4b4e3dacea0b7c95ea960d2b91284",
-          "version": "b09bfd7ea50432c7903954cc5bb7dc16f49ce9771678528d438a0545bd940b50",
-          "title": "Bunnings email raises possibility data breach is larger than first thought",
+          "input_id": "780dff94977f9073d4c4f2bbd61192b851aefef1ba18e9c4bef2e02fcb403f90",
+          "version": "0cb1599e41717d41266eb6265f35dd1d091cbebc08f60b6424edb4d1110b5ef2",
+          "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "0c9d10355bd182bb720c2d741a5299d4bab4b4e3dacea0b7c95ea960d2b91284"
+        "780dff94977f9073d4c4f2bbd61192b851aefef1ba18e9c4bef2e02fcb403f90"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261209-au-bunnings-data-breach"
-      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T20:47:22.840000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T05:31:39+00:00",
-      "first_seen_at": "2026-12-27T05:31:39+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T20:04:54+00:00",
+      "first_seen_at": "2026-12-26T20:04:54+00:00"
     },
     {
-      "lead_id": "lead:5660add41f1bdd68b44a09df",
-      "title": "Egypt accuses Ethiopia of plotting ‘aggression’ against Sudan",
+      "lead_id": "lead:baa1ed47ff9cdd53ce4047a0",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
       "urls": [
-        "https://www.aa.com.tr/en/africa/egypt-accuses-ethiopia-of-plotting-aggression-against-sudan/4172000"
+        "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -414,32 +373,30 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8128b2401b7d6286c6a60f8e3859b0f4046cf07e9536823566265a81346fc0dd"
+        "f00e78745121721fc56f0c294cc47b02e3d938cfdef94bdd28e6c29379e0b2c9"
       ],
       "observations": [
         {
-          "input_id": "920b2a8139048e105460bf35ba63b07ddd0483892f6a9eae7d9380b4ff94aac2",
-          "version": "8128b2401b7d6286c6a60f8e3859b0f4046cf07e9536823566265a81346fc0dd",
-          "title": "Egypt accuses Ethiopia of plotting ‘aggression’ against Sudan",
+          "input_id": "562d13f30ff147559c13e29efe66c4585c57666592e8c083fffe41e7e9aab395",
+          "version": "f00e78745121721fc56f0c294cc47b02e3d938cfdef94bdd28e6c29379e0b2c9",
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "920b2a8139048e105460bf35ba63b07ddd0483892f6a9eae7d9380b4ff94aac2"
+        "562d13f30ff147559c13e29efe66c4585c57666592e8c083fffe41e7e9aab395"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261225-sudan-ethiopia-unsc-emergency-briefing"
-      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T20:47:22.840000+00:00",
+      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-26T20:04:52+00:00",
       "first_seen_at": "2026-12-26T20:04:52+00:00"
     },
@@ -561,10 +518,10 @@
       "first_seen_at": "2026-12-26T14:51:36+00:00"
     },
     {
-      "lead_id": "lead:1f2026ff2e727fff6b3aabab",
-      "title": "Germany welcomes Eisenkot’s government but demands immediate improvements in Gaza and West Bank",
+      "lead_id": "lead:a720b377ffea1bc287fad539",
+      "title": "Hackers Attack Website of French Town La Ciotat",
       "urls": [
-        "https://www.ynetnews.com/article/rjf11vzjexl"
+        "https://en.lb.ua/news/2026/12/26/56342_hackers_attack_website_french.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -572,19 +529,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9187ba9de88f5f917c2aaef63161913711215f6c9234912c3e215b0549251970"
+        "75bbeaf965bbb286e2439b8df8012d903fe41b2f1291bf717de0509467edc11a"
       ],
       "observations": [
         {
-          "input_id": "66beec46ef06619184211591d7561a4b4fc7fa862465613078d7558154d2aea0",
-          "version": "9187ba9de88f5f917c2aaef63161913711215f6c9234912c3e215b0549251970",
-          "title": "Germany welcomes Eisenkot’s government but demands immediate improvements in Gaza and West Bank",
+          "input_id": "11ddf0f244bb5840fa123e52ce786706c14553ac9268d9659864e8fb8cb0c9de",
+          "version": "75bbeaf965bbb286e2439b8df8012d903fe41b2f1291bf717de0509467edc11a",
+          "title": "Hackers Attack Website of French Town La Ciotat",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "11ddf0f244bb5840fa123e52ce786706c14553ac9268d9659864e8fb8cb0c9de"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开LB具体链接失败；另检索相关报道，未取得可核对法国市政网站的具体原文，不依据标题入库。",
+      "retry_at": "2026-12-27T16:56:52.873000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T14:51:36+00:00",
+      "first_seen_at": "2026-12-26T14:51:36+00:00"
+    },
+    {
+      "lead_id": "lead:57ece27d39d7bb99df9ae709",
+      "title": "Tel Aviv sees rival rallies over Eisenkot government after Netanyahu’s ouster",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/tel-aviv-sees-rival-rallies-over-eisenkot-government-after-netanyahu-s-ouster/4157112"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "587463444a8b18d3a771bb5ab21a65a5e56606ed65fc19fd6b27fcea47594c76"
+      ],
+      "observations": [
+        {
+          "input_id": "a6e7f5a36dce684a9796f0ae4b90a7a7a2812b4dc050bd2babaa1bd86cd74b3b",
+          "version": "587463444a8b18d3a771bb5ab21a65a5e56606ed65fc19fd6b27fcea47594c76",
+          "title": "Tel Aviv sees rival rallies over Eisenkot government after Netanyahu’s ouster",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "66beec46ef06619184211591d7561a4b4fc7fa862465613078d7558154d2aea0"
+        "a6e7f5a36dce684a9796f0ae4b90a7a7a2812b4dc050bd2babaa1bd86cd74b3b"
       ],
       "channels": [
         "discovery"
@@ -600,10 +596,10 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:203a83e0d78759307f8339d4",
-      "title": "Trump signs stopgap funding bill, averting partial US government shutdown",
+      "lead_id": "lead:580fd4e327bf215bc05d2bed",
+      "title": "Israeli army launches renewed strikes, demolition operations in southern Lebanon",
       "urls": [
-        "https://www.aa.com.tr/en/americas/trump-signs-stopgap-funding-bill-averting-partial-us-government-shutdown/4157053"
+        "https://aa.com.tr/en/middle-east/israeli-army-launches-renewed-strikes-demolition-operations-in-southern-lebanon/4156684"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -611,19 +607,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e86466f82877348eb7653677f84d51eb4d2ae9b0220bcc0887c49111f8bdf224"
+        "76f4e3cbdef613fb1c48cc1c26577d11e8b463c775bba49183d7a02989570e2d"
       ],
       "observations": [
         {
-          "input_id": "1908e60ee61d8f2c0ef8d44cdc2bd7eb520bafc31f9e57c5e3395cd8b6136ce6",
-          "version": "e86466f82877348eb7653677f84d51eb4d2ae9b0220bcc0887c49111f8bdf224",
-          "title": "Trump signs stopgap funding bill, averting partial US government shutdown",
+          "input_id": "b371f07fecb289324d72c32d3d41118bfb437e327b9b061a6d307d02246ef6f7",
+          "version": "76f4e3cbdef613fb1c48cc1c26577d11e8b463c775bba49183d7a02989570e2d",
+          "title": "Israeli army launches renewed strikes, demolition operations in southern Lebanon",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1908e60ee61d8f2c0ef8d44cdc2bd7eb520bafc31f9e57c5e3395cd8b6136ce6"
+        "b371f07fecb289324d72c32d3d41118bfb437e327b9b061a6d307d02246ef6f7"
       ],
       "channels": [
         "discovery"
@@ -639,10 +635,10 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:20b324256fe8b71ea295aed5",
-      "title": "Eisenkot government set to approve state commission of inquiry into October 7 massacre",
+      "lead_id": "lead:58e2591ba7733f8e193b360d",
+      "title": "Donated gifts ensure aged care residents share the joy of Christmas",
       "urls": [
-        "https://www.ynetnews.com/article/hksv00fsexe"
+        "https://www.abc.net.au/news/2026-12-13/angel-trees-gifts-donated-for-aged-care-residents/107485308"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -650,19 +646,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f4f2a340fb6d7583246ebd51686570fed941159425a35033818be30265aad87f"
+        "2d8d78c0443a590f87c56cf5604b8ae372f93dfcfc8424fae0d6c4ae3f8bf703"
       ],
       "observations": [
         {
-          "input_id": "dddc2053f53b0b02f40bbab6fe3951ec31c50b37859e01a72ec1939400f23c27",
-          "version": "f4f2a340fb6d7583246ebd51686570fed941159425a35033818be30265aad87f",
-          "title": "Eisenkot government set to approve state commission of inquiry into October 7 massacre",
+          "input_id": "15cddb102c0348b19cee0be240d5f39a0eb63da049160db4f14a135aefa13771",
+          "version": "2d8d78c0443a590f87c56cf5604b8ae372f93dfcfc8424fae0d6c4ae3f8bf703",
+          "title": "Donated gifts ensure aged care residents share the joy of Christmas",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "dddc2053f53b0b02f40bbab6fe3951ec31c50b37859e01a72ec1939400f23c27"
+        "15cddb102c0348b19cee0be240d5f39a0eb63da049160db4f14a135aefa13771"
       ],
       "channels": [
         "discovery"
@@ -678,10 +674,10 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:22bf049003099796e4b9b0c1",
-      "title": "Ending exile, Catalan independence leader renews separatism call",
+      "lead_id": "lead:5ab0bf20d2f028b29bdd4caf",
+      "title": "Fiji PM rejects using aid as diplomatic weapon",
       "urls": [
-        "https://www.channelnewsasia.com/world/carles-puigdemont-exile-catalan-independece-separatism-6712436"
+        "https://pina.com.fj/2024/04/04/fiji-pm-rejects-using-aid-as-diplomatic-weapon/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -689,19 +685,97 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "10f8957c85a8f1a76206660fee56185dea456aace147ba1b16413d49b383ed84"
+        "dd0de5fc2553c8089f8ad3f2661b43996f9e7462a578e18383cbd2f2ca3af74f"
       ],
       "observations": [
         {
-          "input_id": "890a6250951de776db589852719d70c21534643586ef9893305afa947b9571e7",
-          "version": "10f8957c85a8f1a76206660fee56185dea456aace147ba1b16413d49b383ed84",
-          "title": "Ending exile, Catalan independence leader renews separatism call",
+          "input_id": "3dd6753c1baa1b2e09731d401183145e97355df1683287c764171e36b154d89b",
+          "version": "dd0de5fc2553c8089f8ad3f2661b43996f9e7462a578e18383cbd2f2ca3af74f",
+          "title": "Fiji PM rejects using aid as diplomatic weapon",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "890a6250951de776db589852719d70c21534643586ef9893305afa947b9571e7"
+        "3dd6753c1baa1b2e09731d401183145e97355df1683287c764171e36b154d89b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:5d278e4ffdddcec0a2e4d9d9",
+      "title": "LivDot to stream BNXN, Ruger, Oxlade, Fola concerts",
+      "urls": [
+        "https://punchng.com/livdot-to-stream-bnxn-ruger-oxlade-fola-concerts/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "42f9b6cb226244bc7e94dd23cb4a9ef42215b1ed8d6bd2e004d2b048d52021e9"
+      ],
+      "observations": [
+        {
+          "input_id": "50bbfaacad53cee57482c77061f7c2edf0efbb45b8ebb6e5bc8e369aea6e38ab",
+          "version": "42f9b6cb226244bc7e94dd23cb4a9ef42215b1ed8d6bd2e004d2b048d52021e9",
+          "title": "LivDot to stream BNXN, Ruger, Oxlade, Fola concerts",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "50bbfaacad53cee57482c77061f7c2edf0efbb45b8ebb6e5bc8e369aea6e38ab"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T00:00:54+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:5de2e9d2d118e60d01f8c093",
+      "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+      "urls": [
+        "https://www.channelnewsasia.com/world/netanyahu-urge-israel-voice-heard-new-government-6712471"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "94a1a6e9bc49138da1a76d78ad266d7d33ce42216102fda9093b8086175eec24"
+      ],
+      "observations": [
+        {
+          "input_id": "689ccd93e80247e522f116c2ed7f65e0d74e1b39b8434777eb07cb4b43e58e0b",
+          "version": "94a1a6e9bc49138da1a76d78ad266d7d33ce42216102fda9093b8086175eec24",
+          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "689ccd93e80247e522f116c2ed7f65e0d74e1b39b8434777eb07cb4b43e58e0b"
       ],
       "channels": [
         "discovery"
@@ -715,87 +789,9 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-13T07:36:57+00:00",
       "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:22f3c71df08acdc00a776093",
-      "title": "Trump condemns Milwaukee mosque shooting",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a5d0cc8b9cd7f53e4785e8f0ba87224ef63cb4103d26eec5d978101053062b29"
-      ],
-      "observations": [
-        {
-          "input_id": "52ed1a0fbb5aaff8a0be10b8f2f80018926c8651e9f2d0f621971ebae3250f4b",
-          "version": "a5d0cc8b9cd7f53e4785e8f0ba87224ef63cb4103d26eec5d978101053062b29",
-          "title": "Trump condemns Milwaukee mosque shooting",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "52ed1a0fbb5aaff8a0be10b8f2f80018926c8651e9f2d0f621971ebae3250f4b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:234aae5dec745970441092d8",
-      "title": "5 bombs explode across Dhaka",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/5-bombs-explode-across-dhaka-4359256"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "020526c3acd187c3bde136333f3472b565d5359ab1d93e3f0697e7dbc409cdf4"
-      ],
-      "observations": [
-        {
-          "input_id": "a47637fcde37a43c829a6887b29fd353b8e50d92348ec0d8b3fc9a0db4d7966a",
-          "version": "020526c3acd187c3bde136333f3472b565d5359ab1d93e3f0697e7dbc409cdf4",
-          "title": "5 bombs explode across Dhaka",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "a47637fcde37a43c829a6887b29fd353b8e50d92348ec0d8b3fc9a0db4d7966a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
     }
   ],
-  "remaining_actionable": 26477,
+  "remaining_actionable": 26475,
   "priority_item_ids": [
     "lead:101d62e68e03fd516dc9795f",
     "lead:a9b7880d5e2acd6b24964420",
@@ -804,22 +800,22 @@
     "lead:312dc7073a2e6e51ffec3b0a",
     "lead:6e696181a68dd6f2708a8202",
     "lead:7b3fc7d88c047421aa03db67",
-    "lead:924a70b57adc4b588c689b5b",
     "lead:99187c8a49c125fa7d5790eb",
-    "lead:39591a0376fa045f4d8610b9",
-    "lead:5660add41f1bdd68b44a09df",
+    "lead:5a6dd1422ef44cc54cc1ccd7",
+    "lead:baa1ed47ff9cdd53ce4047a0",
     "lead:62ab55c6045e6e9eba62e6ea",
     "lead:1aa1bb981ef0e8b384adf89d",
-    "lead:371a2deb9288277972b5133b"
+    "lead:371a2deb9288277972b5133b",
+    "lead:a720b377ffea1bc287fad539"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:1f2026ff2e727fff6b3aabab",
-    "lead:203a83e0d78759307f8339d4",
-    "lead:20b324256fe8b71ea295aed5",
-    "lead:22bf049003099796e4b9b0c1",
-    "lead:22f3c71df08acdc00a776093",
-    "lead:234aae5dec745970441092d8"
+    "lead:57ece27d39d7bb99df9ae709",
+    "lead:580fd4e327bf215bc05d2bed",
+    "lead:58e2591ba7733f8e193b360d",
+    "lead:5ab0bf20d2f028b29bdd4caf",
+    "lead:5d278e4ffdddcec0a2e4d9d9",
+    "lead:5de2e9d2d118e60d01f8c093"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124889

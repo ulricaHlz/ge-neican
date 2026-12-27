@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T22:57:39+00:00",
+  "generated_at": "2026-12-27T22:59:18+00:00",
   "date": "2026-12-28",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 81,
-      "pending": 25929,
-      "processed": 834,
+      "held": 84,
+      "pending": 25923,
+      "processed": 837,
       "recheck_due": 216,
       "retry_due": 315,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-27T22:57:39+00:00",
+    "generated_at": "2026-12-27T22:59:18+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 401,
+      "open": 404,
       "due": 385,
       "closed": 299
     },
@@ -343,18 +343,27 @@
     "remaining_due": 373
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261228-0650-morning-b-225650171.json",
-    "reviewed_at": "2026-12-27T22:56:50.171Z",
+    "audit_file": "data/editorial-runs/20261228-0650-morning-c-225837658.json",
+    "reviewed_at": "2026-12-27T22:58:37.658Z",
     "stored_event_ids": [
-      "20261226-dominican-republic-cuba-diesel-seizure",
-      "20261227-south-sudan-warrap-communal-violence",
-      "20261227-ukraine-domestic-missile-operation-claim",
-      "20261227-yemen-taiz-market-strike-disputed",
-      "20261228-australia-wong-middle-power-ai-regulation"
+      "20261226-iraq-security-alert-militia-threat"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:f4fca17d0f2a293bb045f43c",
+        "reason": "Daily Star页面起初打开但正文定位和再次读取返回不可访问，未核读具体正文，不按标题结清。"
+      },
+      {
+        "lead_id": "lead:f508eb3ff43bcbb0924633ec",
+        "reason": "PBS具体页面不可访问，尚未核对年度城市治安趋势与报道范围。"
+      },
+      {
+        "lead_id": "lead:fdb51e456ea79fb33c12394b",
+        "reason": "实际核读德国公共电视12月12日文章，已有普伊格德蒙特回国原档；该篇涉及继续动员及拟撤销特赦法，来源域名未登记，待对照可靠登记来源及原档后再确认是否有新增。"
+      }
+    ],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-28",
@@ -365,7 +374,7 @@
         "recent_new_events": 5,
         "older_backfills": 1,
         "earlier_event_dates": 6,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -440,11 +449,12 @@
     "美以伊战区": {
       "event_ids": [
         "20261226-iran-us-ceasefire-talks-stalled",
+        "20261226-iraq-security-alert-militia-threat",
         "20261227-gaza-casualty-medics-statements"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "胡塞沙特战区": {
       "event_ids": [

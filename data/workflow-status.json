@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T23:51:31+00:00",
+  "generated_at": "2026-12-27T00:47:47+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 86,
-      "pending": 25242,
-      "processed": 762,
+      "pending": 25241,
+      "processed": 765,
       "recheck_due": 205,
       "retry_due": 274,
-      "update_candidate": 39
+      "update_candidate": 37
     },
-    "generated_at": "2026-12-26T23:51:31+00:00",
+    "generated_at": "2026-12-27T00:47:47+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -338,41 +338,31 @@
     "remaining_due": 291
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-0650-morning-e-230750571.json",
-    "reviewed_at": "2026-12-26T23:07:50.571Z",
-    "stored_event_ids": [],
-    "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
-        "reason": "本轮打开半岛电视台具体视频报道失败，未取得可比对正文。"
-      },
-      {
-        "lead_id": "lead:53342f67556d9fd13b63584f",
-        "reason": "PBS具体原文访问失败，未取得可比对全文。"
-      },
-      {
-        "lead_id": "lead:5ed51607b025531e9a8ac168",
-        "reason": "PBS具体报道访问失败，未取得古巴民生及制裁增量证据。"
-      }
+    "audit_file": "data/editorial-runs/20261227-0850-review-a-004656683.json",
+    "reviewed_at": "2026-12-27T00:46:56.683Z",
+    "stored_event_ids": [
+      "20261226-brazil-lula-davos-investment-plan",
+      "20261226-lebanon-beirut-airport-suspension-announcement"
     ],
-    "rejected_count": 11
+    "approved_not_stored": [],
+    "held": [],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-27",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 8,
-        "recent_new_events": 7,
+        "new_publications": 9,
+        "recent_new_events": 8,
         "older_backfills": 1,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 9,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "欧洲": {
         "new_publications": 5,
@@ -387,16 +377,16 @@
         "target_gap": 5
       },
       "美洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "非洲": {
         "new_publications": 5,
@@ -444,9 +434,10 @@
         "20261225-israel-nimrodi-military-investigation",
         "20261225-west-bank-hebron-nablus-raid-reports",
         "20261226-gaza-strikes-israeli-palestinian-statements",
-        "20261226-iraq-security-alert-militia-threat"
+        "20261226-iraq-security-alert-militia-threat",
+        "20261226-lebanon-beirut-airport-suspension-announcement"
       ],
-      "distinct_events": 5,
+      "distinct_events": 6,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

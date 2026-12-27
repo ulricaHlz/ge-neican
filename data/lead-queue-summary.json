@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T16:49:56+00:00",
+  "generated_at": "2026-12-27T16:53:08+00:00",
   "counts": {
-    "held": 94,
-    "pending": 25751,
-    "processed": 814,
-    "recheck_due": 208,
-    "retry_due": 285,
-    "update_candidate": 37
+    "held": 98,
+    "pending": 25737,
+    "processed": 822,
+    "recheck_due": 209,
+    "retry_due": 288,
+    "update_candidate": 35
   },
   "items": [
     {
-      "lead_id": "lead:3c948a8773afed657ae788e8",
-      "title": "Boy found dead after crocodile attack in South Sumatra",
+      "lead_id": "lead:7da3c2a383a1ef491e37c481",
+      "title": "Mother and daughter killed in suspected airstrike near Elwak in Gedo region",
       "urls": [
-        "https://en.antaranews.com/news/451625/boy-found-dead-after-crocodile-attack-in-south-sumatra"
+        "https://www.hiiraan.com/security4/2026/Dec/207097/mother_and_daughter_killed_in_suspected_airstrike_near_elwak_in_gedo_region.aspx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,38 +22,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2c6e765848084366912e6bbe9ecd9612847a6fe4583893441c85bd0848615477"
+        "aad455a44614131ff0984915c2e1d46ab5db90d165feb5b9241fd9af318ca17b"
       ],
       "observations": [
         {
-          "input_id": "ef2945a8a3db26d13b5b7d822d750c107ce101c0e7b7ec56f4a7cf0b2cef2554",
-          "version": "2c6e765848084366912e6bbe9ecd9612847a6fe4583893441c85bd0848615477",
-          "title": "Boy found dead after crocodile attack in South Sumatra",
+          "input_id": "bc1be8d4fc5da1db97d0130ab2172589952af23ae6eb14ee20daf857cc8d8d75",
+          "version": "aad455a44614131ff0984915c2e1d46ab5db90d165feb5b9241fd9af318ca17b",
+          "title": "Mother and daughter killed in suspected airstrike near Elwak in Gedo region",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "ef2945a8a3db26d13b5b7d822d750c107ce101c0e7b7ec56f4a7cf0b2cef2554"
+        "bc1be8d4fc5da1db97d0130ab2172589952af23ae6eb14ee20daf857cc8d8d75"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "Hiiraan具体链接返回不可访问，未取得正文，责任与日期未核定。",
+      "retry_at": "2026-12-27T16:52:33.548000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
+      "latest_observed_at": "2026-12-26T14:51:36+00:00",
+      "first_seen_at": "2026-12-26T14:51:36+00:00"
     },
     {
-      "lead_id": "lead:429bddd9353b7a77b649eaaa",
-      "title": "DB officer killed, five injured in Awami League attack in Jashore: Police",
+      "lead_id": "lead:be902d84e5564ef084caef7e",
+      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
       "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/db-officer-killed-five-injured-awami-league-attack-jashore-police-4371096"
+        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,38 +61,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4e137ab49b9a8bc2a3c95b56ee417d09d99d44d25598bbdca7afbab2b457d519"
+        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
       ],
       "observations": [
         {
-          "input_id": "a1a620e21077380c2f4c738eadfd5974d0e2e4464fccdeeaddc9171f882645b7",
-          "version": "4e137ab49b9a8bc2a3c95b56ee417d09d99d44d25598bbdca7afbab2b457d519",
-          "title": "DB officer killed, five injured in Awami League attack in Jashore: Police",
+          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
+          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
+          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "a1a620e21077380c2f4c738eadfd5974d0e2e4464fccdeeaddc9171f882645b7"
+        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T13:00:28.674000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:4aafd963d3c8c20c0122e6f1",
-      "title": "Police officer shot, two injured in Awami League attack in Chattogram",
+      "lead_id": "lead:f8f116bdab1c99a5d2431484",
+      "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
       "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/police-officer-shot-two-injured-awami-league-attack-chattogram-4370981"
+        "https://en.lb.ua/news/2026/12/26/56300_cuba_may_acquired_attack_drones.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -100,38 +100,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "60ce91a68037e3a9babb312907ac5d9b7553a7f37eb36852a28e791c40050077"
+        "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419"
       ],
       "observations": [
         {
-          "input_id": "52dcc6b3e561cbf901136e014a4f7c7a5e34e3723ec1168e24bd4c5401b8a639",
-          "version": "60ce91a68037e3a9babb312907ac5d9b7553a7f37eb36852a28e791c40050077",
-          "title": "Police officer shot, two injured in Awami League attack in Chattogram",
+          "input_id": "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a",
+          "version": "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419",
+          "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "52dcc6b3e561cbf901136e014a4f7c7a5e34e3723ec1168e24bd4c5401b8a639"
+        "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "LB具体文章访问失败，已核读12月25日华盛顿邮报原文：该主张出自匿名了解美国情报人士，未确认实际取得及能力；现有古巴美军训练事件不证明此主张，且原文域名不在当前登记归属来源清单。",
+      "retry_at": "2026-12-27T12:58:33.742000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:4e524b3e3e2b5685ab288eb0",
-      "title": "Israeli airstrikes hit eastern Lebanon, security sources say",
+      "lead_id": "lead:3702e3b333cf3e79e0f0313b",
+      "title": "Russians Attack Evacuation Vehicle in Zaporizhzhia Region Despite ‘Christmas Truce’",
       "urls": [
-        "https://www.channelnewsasia.com/world/israeli-airstrikes-hit-eastern-lebanon-security-sources-say-6738206"
+        "https://en.lb.ua/news/2026/12/25/56198_russians_attack_evacuation.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -139,38 +139,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bebcf02b7ff45469d1f628dadeebc23fda71c3eff4e108eaccf9995373429789"
+        "c7f49c347815bf1668604b5722a5605a353e93d5034b25316e24b3f6fafc916d"
       ],
       "observations": [
         {
-          "input_id": "e7ef156818d108ecbf136079223435d2998c18b566e6816affe1cebc1c2dd0e6",
-          "version": "bebcf02b7ff45469d1f628dadeebc23fda71c3eff4e108eaccf9995373429789",
-          "title": "Israeli airstrikes hit eastern Lebanon, security sources say",
+          "input_id": "19ee9d508bac1996e447567e112e3c571509ecd27929002313713c2524e1ddde",
+          "version": "c7f49c347815bf1668604b5722a5605a353e93d5034b25316e24b3f6fafc916d",
+          "title": "Russians Attack Evacuation Vehicle in Zaporizhzhia Region Despite ‘Christmas Truce’",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "e7ef156818d108ecbf136079223435d2998c18b566e6816affe1cebc1c2dd0e6"
+        "19ee9d508bac1996e447567e112e3c571509ecd27929002313713c2524e1ddde"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "实际核读LB于25日转述乌军旅级声明，系具体撤离车辆遇袭主张，区别于停火整体数据。LB未登记，未获已登记来源或官方原文充分支持，不作为确认事实。",
+      "retry_at": "2026-12-27T09:04:47.137000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
-      "lead_id": "lead:a11c77e35391a599af3ed58d",
-      "title": "Awami League activists attack police vehicle escorting Chattogram-6 MP Gias Uddin Quader",
+      "lead_id": "lead:503e93268ce62a73731f7869",
+      "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
       "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-attack-police-vehicle-escorting-chattogram-6-mp-gias-uddin-quader-4370956"
+        "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -178,196 +178,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "636aa260330b2ab1e53769d1f6898c44653e8c1c17c297214e268e995bf23616"
+        "06d8f000bd5772bda518cb5473915c5c8e8d85973532ab8f89ec339a2c589469"
       ],
       "observations": [
         {
-          "input_id": "d8dc475486a695c9431025e97029ca4c7578689264a4ca70aa1ff5924f902405",
-          "version": "636aa260330b2ab1e53769d1f6898c44653e8c1c17c297214e268e995bf23616",
-          "title": "Awami League activists attack police vehicle escorting Chattogram-6 MP Gias Uddin Quader",
+          "input_id": "58175f9b0e96e16eb485338705d6bbfcd7fb8eca7d8c3f530a960b66661d3180",
+          "version": "06d8f000bd5772bda518cb5473915c5c8e8d85973532ab8f89ec339a2c589469",
+          "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "d8dc475486a695c9431025e97029ca4c7578689264a4ca70aa1ff5924f902405"
+        "58175f9b0e96e16eb485338705d6bbfcd7fb8eca7d8c3f530a960b66661d3180"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
-    },
-    {
-      "lead_id": "lead:b836d580785635fb17b0f576",
-      "title": "Germany news: Police probe homophobic attack at Berlin bar",
-      "urls": [
-        "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3f79dc3e8843fa6167b039bb2eb1e63b2cd414a8902f2721cbf5f90c884b2f93"
-      ],
-      "observations": [
-        {
-          "input_id": "b55479d7218d89e1c197afdcd4a19db450c253f7373fad1a1b699896b3ed965f",
-          "version": "3f79dc3e8843fa6167b039bb2eb1e63b2cd414a8902f2721cbf5f90c884b2f93",
-          "title": "Germany news: Police probe homophobic attack at Berlin bar",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b55479d7218d89e1c197afdcd4a19db450c253f7373fad1a1b699896b3ed965f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
-    },
-    {
-      "lead_id": "lead:fffc50005de300708a2522e2",
-      "title": "Soldiers arrest more suspects linked to Plateau attack",
-      "urls": [
-        "https://punchng.com/soldiers-arrest-more-suspects-linked-to-plateau-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5c013e7bf1774ee088c199a6ae741f8acc81a3a70de223f54036dd7e24206733"
-      ],
-      "observations": [
-        {
-          "input_id": "929a18445d4c14715bd17749a179f095e2f210091c0d83128cb9b4f4caec3d22",
-          "version": "5c013e7bf1774ee088c199a6ae741f8acc81a3a70de223f54036dd7e24206733",
-          "title": "Soldiers arrest more suspects linked to Plateau attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "929a18445d4c14715bd17749a179f095e2f210091c0d83128cb9b4f4caec3d22"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
-    },
-    {
-      "lead_id": "lead:4fc18fc1438930d7d4d22163",
-      "title": "Israeli fire kills 4 more Palestinians in Gaza amid renewed ceasefire violations",
-      "urls": [
-        "https://www.aa.com.tr/en/world/israeli-fire-kills-4-more-palestinians-in-gaza-amid-renewed-ceasefire-violations/4172283"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "dbe1dc55f100b051e48e9b72867a595a843f6ddd47d5f499f7da1452f1d0b3c8"
-      ],
-      "observations": [
-        {
-          "input_id": "e990449453e2c6b3f8615a60699a0facf79bac03af90dafb7ea1dcd792217d53",
-          "version": "dbe1dc55f100b051e48e9b72867a595a843f6ddd47d5f499f7da1452f1d0b3c8",
-          "title": "Israeli fire kills 4 more Palestinians in Gaza amid renewed ceasefire violations",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e990449453e2c6b3f8615a60699a0facf79bac03af90dafb7ea1dcd792217d53"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:00+00:00",
-      "first_seen_at": "2026-12-27T15:16:00+00:00"
-    },
-    {
-      "lead_id": "lead:da28b73c467db27248bcdf95",
-      "title": "Houthis claim attacks on 2 power stations, radar system in Saudi Arabia",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/houthis-claim-attacks-on-2-power-stations-radar-system-in-saudi-arabia/4171973"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2cb9c61db80fcd20e48b4d746fb26f80ad13b0dbe8b200fcd6b24e51b77432d0"
-      ],
-      "observations": [
-        {
-          "input_id": "78f7e0c8edd0aefba5d3de2652727392b77f63b412bf8af350385c998ee18b42",
-          "version": "2cb9c61db80fcd20e48b4d746fb26f80ad13b0dbe8b200fcd6b24e51b77432d0",
-          "title": "Houthis claim attacks on 2 power stations, radar system in Saudi Arabia",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "78f7e0c8edd0aefba5d3de2652727392b77f63b412bf8af350385c998ee18b42"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T09:08:42.845000+00:00",
       "related_event_ids": [
-        "20261226-saudi-riyadh-missile-interception-claim"
+        "20261224-gaza-rantisi-hospital-fuel-crisis"
       ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T15:16:00+00:00",
-      "first_seen_at": "2026-12-27T15:16:00+00:00"
+      "latest_observed_at": "2026-12-25T05:52:17+00:00",
+      "first_seen_at": "2026-12-25T05:52:17+00:00"
     },
     {
-      "lead_id": "lead:e96cb7521e80781447c99568",
-      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+      "lead_id": "lead:59970a9ed37004765343f85f",
+      "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
+        "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -375,118 +219,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f0b59a309779d36a1b261af4777ea1e838c7f790d506b75d89fe8e09958a4320"
+        "c189d5ad6115c3d6f6055f4c9c6901d4b4777f0fa173132462d960ace4f6f0fd"
       ],
       "observations": [
         {
-          "input_id": "37c1112a59622ac5417cbee513f025221e3a9f45ad3a35c56448935d80baadf9",
-          "version": "f0b59a309779d36a1b261af4777ea1e838c7f790d506b75d89fe8e09958a4320",
-          "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+          "input_id": "8cf813047e1258b6052bc9fe473685c71691a82ef0d11e0c05fee0e17dae059f",
+          "version": "c189d5ad6115c3d6f6055f4c9c6901d4b4777f0fa173132462d960ace4f6f0fd",
+          "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "37c1112a59622ac5417cbee513f025221e3a9f45ad3a35c56448935d80baadf9"
+        "8cf813047e1258b6052bc9fe473685c71691a82ef0d11e0c05fee0e17dae059f"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:00+00:00",
-      "first_seen_at": "2026-12-27T15:16:00+00:00"
-    },
-    {
-      "lead_id": "lead:7e8060ffb024be61b4615c56",
-      "title": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
-      "urls": [
-        "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9046cdee24629c54c1acab7e6b13028131dd5097d183c864f2b7e09d23871574"
-      ],
-      "observations": [
-        {
-          "input_id": "9f8b0dadab662f0a9493aa2bec299771d3a02b23a564b04a71a593a33dcdac7e",
-          "version": "9046cdee24629c54c1acab7e6b13028131dd5097d183c864f2b7e09d23871574",
-          "title": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "9f8b0dadab662f0a9493aa2bec299771d3a02b23a564b04a71a593a33dcdac7e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-26T22:59:13.263000+00:00",
       "related_event_ids": [
-        "20261226-bangladesh-hasina-return-protests"
+        "20261224-australia-matchworks-data-breach"
       ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T11:36:11+00:00"
-    },
-    {
-      "lead_id": "lead:512f35dd8453465c4d319fd1",
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "urls": [
-        "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f4a55b9b0224b3a841f20aa32d919ff90cfc5c8dd9c1fc68755b4f1e6dd57ba3"
-      ],
-      "observations": [
-        {
-          "input_id": "8ff80bf7fcb7c040f84b5851b0c30f6fd96436fa8e9f8e9f7e7b1a75bcc45aa2",
-          "version": "f4a55b9b0224b3a841f20aa32d919ff90cfc5c8dd9c1fc68755b4f1e6dd57ba3",
-          "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8ff80bf7fcb7c040f84b5851b0c30f6fd96436fa8e9f8e9f7e7b1a75bcc45aa2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "DW具体文章访问失败；已核读路透社同事件及其转载，现有乍得事件已覆盖主要声明，但无法确认DW正文是否有独立新增内容。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
-      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
     },
     {
-      "lead_id": "lead:6bd86d2c110924c8ba775419",
-      "title": "Russian Drone Attack Injures 72-Year-Old Woman in Kherson",
+      "lead_id": "lead:70bf8407b628b02b27254860",
+      "title": "Suicide attack kills several at funeral in Pakistan",
       "urls": [
-        "https://en.lb.ua/news/2026/12/26/56282_russian_drone_attack_injures.html"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -494,97 +260,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "12211eb3a6e7f88f524e84a692011c617f4fb576cdb5d12871c50b3bcc928b78"
+        "b19083baac2d57aba6645697d03de888a140b2f469378d76f6caf19b3bb589c3"
       ],
       "observations": [
         {
-          "input_id": "fff2327825c677f41d5a4989f99302b7eac380edd4ccd00935f8137d2f40c138",
-          "version": "12211eb3a6e7f88f524e84a692011c617f4fb576cdb5d12871c50b3bcc928b78",
-          "title": "Russian Drone Attack Injures 72-Year-Old Woman in Kherson",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "fff2327825c677f41d5a4989f99302b7eac380edd4ccd00935f8137d2f40c138"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB具体原文访问失败；检索到的乌通社25日报道涉及不同日期及人员，不能替代26日线索核验。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:9a4ae2b09485e5ecd503142f",
-      "title": "Seven BNP men injured in attack on boat in Padma",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b0c30f4d42b9afd35a28da592675766eef32e50e375bf22033bb60060b24f4f5"
-      ],
-      "observations": [
-        {
-          "input_id": "be078d3694143be995059060694c2d29f7e79c6591edbe7a2301115c886b2e4f",
-          "version": "b0c30f4d42b9afd35a28da592675766eef32e50e375bf22033bb60060b24f4f5",
-          "title": "Seven BNP men injured in attack on boat in Padma",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "be078d3694143be995059060694c2d29f7e79c6591edbe7a2301115c886b2e4f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Daily Star具体原文访问失败，未取得可核读原文支持事件时间及性质。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:608c7a4de00cd266ec48cf60",
-      "title": "Africa: Ending Gender-Based Violence in Africa - Five Takeaways From the 16 Days of Activism Dialogue",
-      "urls": [
-        "https://allafrica.com/stories/202612170015.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c56201cce4dea180413697070db39ba6cbb8127b72790ae5264ef32d23651b1f"
-      ],
-      "observations": [
-        {
-          "input_id": "93eb51c8ac5a790d2b983d47f763f67672b77392af0fa51d7067898c16f16034",
-          "version": "c56201cce4dea180413697070db39ba6cbb8127b72790ae5264ef32d23651b1f",
-          "title": "Africa: Ending Gender-Based Violence in Africa - Five Takeaways From the 16 Days of Activism Dialogue",
+          "input_id": "613f8f9691c51429665ecc84e5d3fac67b568003594c5bcd90141043f8004d99",
+          "version": "b19083baac2d57aba6645697d03de888a140b2f469378d76f6caf19b3bb589c3",
+          "title": "Suicide attack kills several at funeral in Pakistan",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "93eb51c8ac5a790d2b983d47f763f67672b77392af0fa51d7067898c16f16034"
+        "613f8f9691c51429665ecc84e5d3fac67b568003594c5bcd90141043f8004d99"
       ],
       "channels": [
         "discovery"
@@ -594,16 +282,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
     },
     {
-      "lead_id": "lead:628dff7bda7ccfd8593e004e",
-      "title": "Five global events that will shape politics, climate and sport in 2027",
+      "lead_id": "lead:8d5d4dc7d181bcc5a111befb",
+      "title": "At least 21 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber",
       "urls": [
-        "https://www.dawn.com/news/2051845/five-global-events-that-will-shape-politics-climate-and-sport-in-2027"
+        "https://www.dawn.com/news/2053455/at-least-21-killed-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -611,19 +299,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ee95852869c0d4e8c4724e3b51dc07c1d890c54de8e8911fa345eb20aca92d4d"
+        "c53ddd56d98fb5165a99d07d70bdaef4763ac7ed53952960c1684f81dd705e62"
       ],
       "observations": [
         {
-          "input_id": "af2278436768fd9fd5b24730f9404d7d1e5b652da8af2d102273af72b27145cd",
-          "version": "ee95852869c0d4e8c4724e3b51dc07c1d890c54de8e8911fa345eb20aca92d4d",
-          "title": "Five global events that will shape politics, climate and sport in 2027",
+          "input_id": "e8702a601deeed725f9eedeffd803b8803abf10a22fb0b8e58882b367ae679ae",
+          "version": "c53ddd56d98fb5165a99d07d70bdaef4763ac7ed53952960c1684f81dd705e62",
+          "title": "At least 21 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "af2278436768fd9fd5b24730f9404d7d1e5b652da8af2d102273af72b27145cd"
+        "e8702a601deeed725f9eedeffd803b8803abf10a22fb0b8e58882b367ae679ae"
       ],
       "channels": [
         "discovery"
@@ -633,16 +321,16 @@
       "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
     },
     {
-      "lead_id": "lead:62a9863c95845fd432c0b67a",
-      "title": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
+      "lead_id": "lead:9dca7e9f84647f36d06ee7f1",
+      "title": "Yemen’s Houthis shell Taiz neighborhoods as airstrikes target their positions",
       "urls": [
-        "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html"
+        "https://aa.com.tr/en/middle-east/yemen-s-houthis-shell-taiz-neighborhoods-as-airstrikes-target-their-positions/4169285"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -650,19 +338,255 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "470d73f0747aab6e2039335544e3f3bd63ec926c7fdf395ecd07c05434dc8206"
+        "be02a3e82a646af80002963477ca79a7e77667c2200b00b15bfcb3fb7b2b8996"
       ],
       "observations": [
         {
-          "input_id": "6c77016263235ac1af5f20aed4bd0fceab658a522afc69c95a8870658d7d0e38",
-          "version": "470d73f0747aab6e2039335544e3f3bd63ec926c7fdf395ecd07c05434dc8206",
-          "title": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
+          "input_id": "cdc47d2b52587e6974bb63dacdcb315186c1ad55d6ef10f1015b9b3a2baa0b0f",
+          "version": "be02a3e82a646af80002963477ca79a7e77667c2200b00b15bfcb3fb7b2b8996",
+          "title": "Yemen’s Houthis shell Taiz neighborhoods as airstrikes target their positions",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "6c77016263235ac1af5f20aed4bd0fceab658a522afc69c95a8870658d7d0e38"
+        "cdc47d2b52587e6974bb63dacdcb315186c1ad55d6ef10f1015b9b3a2baa0b0f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:a0e9903fee03b43ada8a6c41",
+      "title": "US Launches Monitoring of Ukraine-Russia Christmas Ceasefire, Arakhamia Says",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/24/55982_us_launches_monitoring.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "866c6983abbbce6967a0163f82c1d67e4f82b1e5657fd527108985433ec6b709"
+      ],
+      "observations": [
+        {
+          "input_id": "1626d14e0ec35a480f840691a8163623bc15d2d5dd2a92576392c5007de1f843",
+          "version": "866c6983abbbce6967a0163f82c1d67e4f82b1e5657fd527108985433ec6b709",
+          "title": "US Launches Monitoring of Ukraine-Russia Christmas Ceasefire, Arakhamia Says",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "1626d14e0ec35a480f840691a8163623bc15d2d5dd2a92576392c5007de1f843"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:acfc2747707245201d9754b9",
+      "title": "Zelenskyy proposes extension of Russia-Ukraine ceasefire beyond Jan. 8: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-proposes-extension-of-russia-ukraine-ceasefire-beyond-jan-8-report/4169593"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d33d284104102ffc041d89c536485bdbd468e31da11bd21c09365f0d49ae8dbf"
+      ],
+      "observations": [
+        {
+          "input_id": "ee28bf229f825bfe67aa140d1d57dbc4d810831195aac31ec79788a2bc54781e",
+          "version": "d33d284104102ffc041d89c536485bdbd468e31da11bd21c09365f0d49ae8dbf",
+          "title": "Zelenskyy proposes extension of Russia-Ukraine ceasefire beyond Jan. 8: Report",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ee28bf229f825bfe67aa140d1d57dbc4d810831195aac31ec79788a2bc54781e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:b877fb154b2e4abab7c32216",
+      "title": "Con ayuda de botes y un vehículo anfibio, personal de la Policía de Salvataje y de la Marina de Guerra evacuó a las familias atrapadas por la inundación en la urbanización Ignacio Merino, uno de los sectores más afectados por la lluvia de extrema intensidad que se registró la noche del último martes en la ciudad de Piura.",
+      "urls": [
+        "https://elperuano.pe/noticia/311777-evacuan-a-familias-atrapadas-en-piura"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "910cdf5195db33ae1d92f1b54ceb3f812ef1d8857dd162eda5e58f8aecee68e4"
+      ],
+      "observations": [
+        {
+          "input_id": "946600cfb7f7b95a4037dd550bd62c0c1e21bba8cc019de408244a94294912e8",
+          "version": "910cdf5195db33ae1d92f1b54ceb3f812ef1d8857dd162eda5e58f8aecee68e4",
+          "title": "Con ayuda de botes y un vehículo anfibio, personal de la Policía de Salvataje y de la Marina de Guerra evacuó a las familias atrapadas por la inundación en la urbanización Ignacio Merino, uno de los sectores más afectados por la lluvia de extrema intensidad que se registró la noche del último martes en la ciudad de Piura.",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "946600cfb7f7b95a4037dd550bd62c0c1e21bba8cc019de408244a94294912e8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-25T16:35:19.232963+00:00",
+      "related_event_ids": [
+        "20261223-peru-piura-rain-flood-response"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:c259181847ea6d221bab614f",
+      "title": "Zelenskyy Thanks US for Christmas Ceasefire and Urges End to War",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/24/55990_zelenskyy_thanks_us_christmas.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "eb77d51516c2f1827bd4ed2cf24fc43a69c154ea06363c5d1ca6819d41583e49"
+      ],
+      "observations": [
+        {
+          "input_id": "32ea4ef23c534e47ae5460f6428ab9e8cbc52e93172682dffebc1949db06aa13",
+          "version": "eb77d51516c2f1827bd4ed2cf24fc43a69c154ea06363c5d1ca6819d41583e49",
+          "title": "Zelenskyy Thanks US for Christmas Ceasefire and Urges End to War",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "32ea4ef23c534e47ae5460f6428ab9e8cbc52e93172682dffebc1949db06aa13"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:c424945c2fa61b06b749742a",
+      "title": "Russia claims Ukraine violating current Christmas ceasefire",
+      "urls": [
+        "https://www.aa.com.tr/en/russia-ukraine-war/russia-claims-ukraine-violating-current-christmas-ceasefire/4169745"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a508c62e6b54dbe094c86bf12b3c72fe664c2b79159a856e693590a1e9d1d143"
+      ],
+      "observations": [
+        {
+          "input_id": "81318116237ca8b6546290b4c2f6c1546f9a0fcf2c0b137a5e0402fee34709f4",
+          "version": "a508c62e6b54dbe094c86bf12b3c72fe664c2b79159a856e693590a1e9d1d143",
+          "title": "Russia claims Ukraine violating current Christmas ceasefire",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "81318116237ca8b6546290b4c2f6c1546f9a0fcf2c0b137a5e0402fee34709f4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-24T11:22:54+00:00",
+      "first_seen_at": "2026-12-24T11:22:54+00:00"
+    },
+    {
+      "lead_id": "lead:621b8a21baa94b80793856e3",
+      "title": "AXIAN Energy secures $50 million EAAIF facility for 430MW African solar projects",
+      "urls": [
+        "https://nairametrics.com/2026/12/17/axian-energy-secures-50-million-eaaif-facility-for-430mw-african-solar-projects/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d1e2641ca00de37e9bcd317445591b167829657c2be24079597661eb0773cbda"
+      ],
+      "observations": [
+        {
+          "input_id": "c88d9034d9c1eba347e44d4a35e3b7d64c472111f3bd05a06ac6613881e128ba",
+          "version": "d1e2641ca00de37e9bcd317445591b167829657c2be24079597661eb0773cbda",
+          "title": "AXIAN Energy secures $50 million EAAIF facility for 430MW African solar projects",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "c88d9034d9c1eba347e44d4a35e3b7d64c472111f3bd05a06ac6613881e128ba"
       ],
       "channels": [
         "discovery"
@@ -675,13 +599,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-17T15:01:25+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "first_seen_at": "2026-12-17T15:01:25+00:00"
     },
     {
-      "lead_id": "lead:62adb7d6725de9a3a58ae8ab",
-      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "lead_id": "lead:63bc11da883ed929fadf7c35",
+      "title": "Russia hopes global energy market competition will be protected from restrictions: Top diplomat",
       "urls": [
-        "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
+        "https://www.aa.com.tr/en/world/russia-hopes-global-energy-market-competition-will-be-protected-from-restrictions-top-diplomat/4162812"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -689,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9dcf0fde60c11a3a66f06ffb5ce9fd4cc22a64160bee4f5e947faa10ceb0c5df"
+        "6c3f5580a52469958cb6abaa8ea353cf42e0194d2d35f5cad760b8572b1a9813"
       ],
       "observations": [
         {
-          "input_id": "497440e47f71dbe464b5bc7d3819a52627035617ef0dc6ae34650d1c8260336d",
-          "version": "9dcf0fde60c11a3a66f06ffb5ce9fd4cc22a64160bee4f5e947faa10ceb0c5df",
-          "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+          "input_id": "a07cf579cccd02bfec34389238704fc6e223510c2842321d48d8e0a1f79afb95",
+          "version": "6c3f5580a52469958cb6abaa8ea353cf42e0194d2d35f5cad760b8572b1a9813",
+          "title": "Russia hopes global energy market competition will be protected from restrictions: Top diplomat",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "497440e47f71dbe464b5bc7d3819a52627035617ef0dc6ae34650d1c8260336d"
+        "a07cf579cccd02bfec34389238704fc6e223510c2842321d48d8e0a1f79afb95"
       ],
       "channels": [
         "discovery"
@@ -713,14 +637,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-17T15:01:25+00:00",
+      "first_seen_at": "2026-12-17T15:01:25+00:00"
     },
     {
-      "lead_id": "lead:62c51b797b450fa88af55d80",
-      "title": "Aumentan a más de 6.700 los muertos por el brote de ébola en RDC, que deja ya cerca de 13.400 casos desde mayo",
+      "lead_id": "lead:63e8381db31e83268581fda9",
+      "title": "Minister educates PP Tunas in Medan to protect vulnerable groups",
       "urls": [
-        "https://www.europapress.es/internacional/noticia-aumentan-mas-6700-muertos-brote-ebola-rdc-deja-ya-cerca-13400-casos-mayo-20261217102608.html"
+        "https://en.antaranews.com/news/450485/minister-educates-pp-tunas-in-medan-to-protect-vulnerable-groups"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -728,19 +652,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7b30369e677429bd021c39f315c7170edf212ce6f35f139ac2508124e9cb94ae"
+        "069d59ef648686305b837682466711a5af89ced1018039641f6ea2512a0045d5"
       ],
       "observations": [
         {
-          "input_id": "7b4578b10f00b93b38fc141c3aded427b74361d63f19ce3c4f4e9253e2c5123a",
-          "version": "7b30369e677429bd021c39f315c7170edf212ce6f35f139ac2508124e9cb94ae",
-          "title": "Aumentan a más de 6.700 los muertos por el brote de ébola en RDC, que deja ya cerca de 13.400 casos desde mayo",
+          "input_id": "0c6cfae0a8cb484a50883b73e711feb24c23b2460b14f7d6e66705f053bc3149",
+          "version": "069d59ef648686305b837682466711a5af89ced1018039641f6ea2512a0045d5",
+          "title": "Minister educates PP Tunas in Medan to protect vulnerable groups",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7b4578b10f00b93b38fc141c3aded427b74361d63f19ce3c4f4e9253e2c5123a"
+        "0c6cfae0a8cb484a50883b73e711feb24c23b2460b14f7d6e66705f053bc3149"
       ],
       "channels": [
         "discovery"
@@ -752,14 +676,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-17T15:01:25+00:00",
+      "first_seen_at": "2026-12-17T15:01:25+00:00"
     },
     {
-      "lead_id": "lead:62e3e4b86d20543aa4490edf",
-      "title": "Zichis jumps 784% in 10 volatile months on NGX as profit nearly triples",
+      "lead_id": "lead:64db5266a7ce3ea553029980",
+      "title": "El Ministerio de Trabajo y Promoción del Empleo (MTPE) dispuso la publicación del proyecto de decreto supremo que aprueba el nuevo Reglamento de la Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo, así como de su exposición de motivos, en la sede digital del mencionado portafolio (www.gob.pe/mtpe).",
       "urls": [
-        "https://nairametrics.com/2026/12/17/zichis-jumps-784-in-10-volatile-months-on-ngx-as-profit-nearly-triples/"
+        "https://elperuano.pe/noticia/311272-que-cambiara-en-las-reglas-de-seguridad-y-salud-en-el-trabajo-mtpe-publica-proyecto-de-reglamento"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -767,19 +691,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8c90f33f12f80c9dbeeccaa670ab16265b14c51af531ac9a173a366735b6195f"
+        "963a0a6ee263962c18ecba1a28cfae5e220b841026a107d78ebd96e653f14948"
       ],
       "observations": [
         {
-          "input_id": "f7f4cbca9e6a2b05e0547c4ba5ec2f987676ae9cfd67a7a17cedd202cb69ed42",
-          "version": "8c90f33f12f80c9dbeeccaa670ab16265b14c51af531ac9a173a366735b6195f",
-          "title": "Zichis jumps 784% in 10 volatile months on NGX as profit nearly triples",
+          "input_id": "fdd75a21704458e0afcc21196fe72cf3aa90362d0ce3e21cabc3ab6ae7aaaf21",
+          "version": "963a0a6ee263962c18ecba1a28cfae5e220b841026a107d78ebd96e653f14948",
+          "title": "El Ministerio de Trabajo y Promoción del Empleo (MTPE) dispuso la publicación del proyecto de decreto supremo que aprueba el nuevo Reglamento de la Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo, así como de su exposición de motivos, en la sede digital del mencionado portafolio (www.gob.pe/mtpe).",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f7f4cbca9e6a2b05e0547c4ba5ec2f987676ae9cfd67a7a17cedd202cb69ed42"
+        "fdd75a21704458e0afcc21196fe72cf3aa90362d0ce3e21cabc3ab6ae7aaaf21"
       ],
       "channels": [
         "discovery"
@@ -791,35 +715,113 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-17T12:29:42+00:00",
-      "first_seen_at": "2026-12-17T12:29:42+00:00"
+      "latest_observed_at": "2026-12-17T15:01:25+00:00",
+      "first_seen_at": "2026-12-17T15:01:25+00:00"
+    },
+    {
+      "lead_id": "lead:65d1cde191929baa6dd3fe74",
+      "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c16e12ba6edb0bb1ec98fdb3bc137fbdade32480c33f34ae53e6ccb0ca9cd0ba"
+      ],
+      "observations": [
+        {
+          "input_id": "330f9789917540b6e5ce1e8d81c1a510e2120e153d01c706eecf516c6af89cd0",
+          "version": "c16e12ba6edb0bb1ec98fdb3bc137fbdade32480c33f34ae53e6ccb0ca9cd0ba",
+          "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "330f9789917540b6e5ce1e8d81c1a510e2120e153d01c706eecf516c6af89cd0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-17T15:01:25+00:00",
+      "first_seen_at": "2026-12-17T15:01:25+00:00"
+    },
+    {
+      "lead_id": "lead:66150e354014f50c7215a423",
+      "title": "BNP’s Victory Day rally calls for strong resistance against fascist forces",
+      "urls": [
+        "https://www.thedailystar.net/news/politics/news/bnps-victory-day-rally-calls-strong-resistance-against-fascist-forces-4363406"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0045aac1f2a687893e06d84deb62e06bb67d15f652f22824367649c97a532949"
+      ],
+      "observations": [
+        {
+          "input_id": "d37c1fad4d5001e086996fe9924e5e4ef54b6956ea8776a6dc93ba23c1e95b70",
+          "version": "0045aac1f2a687893e06d84deb62e06bb67d15f652f22824367649c97a532949",
+          "title": "BNP’s Victory Day rally calls for strong resistance against fascist forces",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d37c1fad4d5001e086996fe9924e5e4ef54b6956ea8776a6dc93ba23c1e95b70"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-17T15:01:25+00:00",
+      "first_seen_at": "2026-12-17T15:01:25+00:00"
     }
   ],
-  "remaining_actionable": 26261,
+  "remaining_actionable": 26249,
   "priority_item_ids": [
-    "lead:3c948a8773afed657ae788e8",
-    "lead:429bddd9353b7a77b649eaaa",
-    "lead:4aafd963d3c8c20c0122e6f1",
-    "lead:4e524b3e3e2b5685ab288eb0",
-    "lead:a11c77e35391a599af3ed58d",
-    "lead:b836d580785635fb17b0f576",
-    "lead:fffc50005de300708a2522e2",
-    "lead:4fc18fc1438930d7d4d22163",
-    "lead:da28b73c467db27248bcdf95",
-    "lead:e96cb7521e80781447c99568",
-    "lead:7e8060ffb024be61b4615c56",
-    "lead:512f35dd8453465c4d319fd1",
-    "lead:6bd86d2c110924c8ba775419",
-    "lead:9a4ae2b09485e5ecd503142f"
+    "lead:7da3c2a383a1ef491e37c481",
+    "lead:be902d84e5564ef084caef7e",
+    "lead:f8f116bdab1c99a5d2431484",
+    "lead:3702e3b333cf3e79e0f0313b",
+    "lead:503e93268ce62a73731f7869",
+    "lead:59970a9ed37004765343f85f",
+    "lead:70bf8407b628b02b27254860",
+    "lead:8d5d4dc7d181bcc5a111befb",
+    "lead:9dca7e9f84647f36d06ee7f1",
+    "lead:a0e9903fee03b43ada8a6c41",
+    "lead:acfc2747707245201d9754b9",
+    "lead:b877fb154b2e4abab7c32216",
+    "lead:c259181847ea6d221bab614f",
+    "lead:c424945c2fa61b06b749742a"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:608c7a4de00cd266ec48cf60",
-    "lead:628dff7bda7ccfd8593e004e",
-    "lead:62a9863c95845fd432c0b67a",
-    "lead:62adb7d6725de9a3a58ae8ab",
-    "lead:62c51b797b450fa88af55d80",
-    "lead:62e3e4b86d20543aa4490edf"
+    "lead:621b8a21baa94b80793856e3",
+    "lead:63bc11da883ed929fadf7c35",
+    "lead:63e8381db31e83268581fda9",
+    "lead:64db5266a7ce3ea553029980",
+    "lead:65d1cde191929baa6dd3fe74",
+    "lead:66150e354014f50c7215a423"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124888

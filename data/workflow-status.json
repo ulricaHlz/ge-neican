@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T16:49:56+00:00",
+  "generated_at": "2026-12-27T16:53:08+00:00",
   "date": "2026-12-28",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 94,
-      "pending": 25751,
-      "processed": 814,
-      "recheck_due": 208,
-      "retry_due": 285,
-      "update_candidate": 37
+      "held": 98,
+      "pending": 25737,
+      "processed": 822,
+      "recheck_due": 209,
+      "retry_due": 288,
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-27T16:49:56+00:00",
+    "generated_at": "2026-12-27T16:53:08+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 384,
-      "due": 362,
-      "closed": 288
+      "open": 391,
+      "due": 360,
+      "closed": 289
     },
     "due_items": [
       {
@@ -339,43 +339,85 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 350
+    "remaining_due": 348
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261228-0050-increment-a-164902.json",
-    "reviewed_at": "2026-12-27T16:49:02.431Z",
+    "audit_file": "data/editorial-runs/20261228-0050-increment-b-165230.json",
+    "reviewed_at": "2026-12-27T16:52:30.775Z",
     "stored_event_ids": [
-      "20261217-eu-tiktok-dsa-addictive-design-fine",
+      "20261217-china-miit-ai-anti-fraud-governance",
       "20261226-bangladesh-hasina-return-protests",
-      "20261227-penghu-unidentified-underwater-vehicle",
-      "20261227-saudi-jeddah-transformer-attack-claim"
+      "20261226-poland-russian-drone-crash-statement",
+      "20261227-caricom-cuba-us-mediation-offer",
+      "20261227-gaza-casualty-medics-statements"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:3c948a8773afed657ae788e8",
+        "reason": "Antara具体报道打开失败，未读正文，不能确认细节或判断是否有公共政策增量。"
+      },
+      {
+        "lead_id": "lead:429bddd9353b7a77b649eaaa",
+        "reason": "Daily Star具体原页不可访问；搜索未取得登记来源的该次具体事件全文。不能将警方指控当确认事实。"
+      },
+      {
+        "lead_id": "lead:4aafd963d3c8c20c0122e6f1",
+        "reason": "Daily Star具体原页不可访问，未核清具体事件和警方归属。"
+      },
+      {
+        "lead_id": "lead:a11c77e35391a599af3ed58d",
+        "reason": "Daily Star具体原页不可访问；不能确认与另一Chattogram报道是否同一事件。"
+      },
+      {
+        "lead_id": "lead:b836d580785635fb17b0f576",
+        "reason": "DW直播具体页面不可访问，未核清警方调查范围或日期。"
+      },
+      {
+        "lead_id": "lead:fffc50005de300708a2522e2",
+        "reason": "Punch具体原文不可访问；查找Premium Times替代未取得具体全文，不能确认新增逮捕。"
+      },
+      {
+        "lead_id": "lead:e96cb7521e80781447c99568",
+        "reason": "半岛电视台具体视频页不可访问，未取得内容或转录，不能认定袭击与当前疫情的关联。"
+      },
+      {
+        "lead_id": "lead:6bd86d2c110924c8ba775419",
+        "reason": "LB.ua全文实际核读，系转述地方军事行政部门；现行政策未登记该域，未取得登记渠道的具体报道，不据此确认袭击责任。"
+      },
+      {
+        "lead_id": "lead:9a4ae2b09485e5ecd503142f",
+        "reason": "Daily Star原文不可访问，无法核对报道日期、伤情及归责。"
+      },
+      {
+        "lead_id": "lead:4271ba464a85e8023208b483",
+        "reason": "CBC具体原页不可访问，尚不能确认是新调查进展还是解读文章。"
+      }
+    ],
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2026-12-28",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "new_publications": 4,
+        "recent_new_events": 3,
+        "older_backfills": 1,
+        "earlier_event_dates": 4,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "欧洲": {
         "new_publications": 1,
         "recent_new_events": 0,
         "older_backfills": 1,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -383,16 +425,16 @@
         "target_gap": 10
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
         "new_publications": 0,
@@ -427,24 +469,29 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [],
-      "distinct_events": 0,
-      "minimum_goal": 5,
-      "minimum_gap": 5
-    },
-    "美以伊战区": {
-      "event_ids": [],
-      "distinct_events": 0,
-      "minimum_goal": 5,
-      "minimum_gap": 5
-    },
-    "胡塞沙特战区": {
       "event_ids": [
-        "20261227-saudi-jeddah-transformer-attack-claim"
+        "20261226-poland-russian-drone-crash-statement"
       ],
       "distinct_events": 1,
       "minimum_goal": 5,
       "minimum_gap": 4
+    },
+    "美以伊战区": {
+      "event_ids": [
+        "20261227-gaza-casualty-medics-statements"
+      ],
+      "distinct_events": 1,
+      "minimum_goal": 5,
+      "minimum_gap": 4
+    },
+    "胡塞沙特战区": {
+      "event_ids": [
+        "20261227-gaza-casualty-medics-statements",
+        "20261227-saudi-jeddah-transformer-attack-claim"
+      ],
+      "distinct_events": 2,
+      "minimum_goal": 5,
+      "minimum_gap": 3
     }
   },
   "audio": {

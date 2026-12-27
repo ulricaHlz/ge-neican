@@ -1,0 +1,185 @@
+{
+  "run_id": "20261227-1650-afternoon-c-085335206",
+  "input_file": "20261227-1650-afternoon-c-085335206.json",
+  "input_hash": "ee6dc357fd7ce9cedc927d3f2055af38736a3f1083a2fa13b84b632fd8ad9ac7",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-27T08:53:35.206Z",
+  "processed_at": "2026-12-27T08:54:19+00:00",
+  "coverage_notes": "修正A/B批三个军事声明门禁报错：补顶层independently_verified=false并保留公开不确定性，原始核读时间不变。初始队列轮换6项因摘要刷新未进入B批，按首次读取的实际ID和版本补交接；两条到期旧暂缓具体来源再次访问失败。",
+  "decisions": [
+    {
+      "lead_id": "lead:1e0456bd8b08b9c59c55ed04",
+      "title": "Borno targets Almajirai with 29 Islamic colleges",
+      "reason": "核读Punch正文，已有两所开设、29所为计划；来源域名未登记，仍需登记来源或官方替代。",
+      "sources": [
+        {
+          "url": "https://punchng.com/borno-targets-almajirai-with-29-islamic-colleges/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:1e0456bd8b08b9c59c55ed04",
+        "afe11f020c9fffd83da2cec8311cbf04c28389365a649c397a6589c253dfeb68"
+      ],
+      "lead_versions": [
+        "1b5e862f57d7246cebd29f346940b03d7cfcd7230dd2acea83fa9735b9960c4b"
+      ],
+      "retry_at": "2026-12-27T12:53:35.206Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:20e1c8cd79f3e90f92c66ef9",
+      "title": "Seafood, champagne and bûche de Noël: A look at France’s traditional Christmas feast",
+      "reason": "具体原文访问失败，未核读正文，保留待复查。",
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast"
+        }
+      ],
+      "candidate_ids": [
+        "lead:20e1c8cd79f3e90f92c66ef9",
+        "96f8d7fa566f44951216c3c295f1ef49d5999cd2781ef2d4244269d127c9104f"
+      ],
+      "lead_versions": [
+        "1ea7aede9fd10e1737e1ab2d4105d0992f4bbebfcd233903f0c767751b466f0c"
+      ],
+      "retry_at": "2026-12-27T12:53:35.206Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:1d4556ee37520729e2a2d814",
+      "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
+      "reason": "本轮再次打开具体原文，网页工具返回不可访问；无法验证新事实，原暂缓原因未解除。",
+      "sources": [
+        {
+          "name": "www.thedailystar.net",
+          "url": "https://www.thedailystar.net/news/news/bgb-gives-tk-15-lakh-each-families-3-personnel-killed-knf-attack-4358141"
+        }
+      ],
+      "candidate_ids": [
+        "lead:1d4556ee37520729e2a2d814",
+        "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147"
+      ],
+      "lead_versions": [
+        "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54"
+      ],
+      "retry_at": "2026-12-27T12:53:35.206Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:24375f1e9bd4d46d974dc324",
+      "title": "Corruption is theft from ordinary Solomon Islanders",
+      "reason": "本轮再次打开具体原文，网页工具返回不可访问；无法验证新事实，原暂缓原因未解除。",
+      "sources": [
+        {
+          "name": "www.sibconline.com.sb",
+          "url": "https://www.sibconline.com.sb/corruption-is-theft-from-ordinary-solomon-islanders/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:24375f1e9bd4d46d974dc324",
+        "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e"
+      ],
+      "lead_versions": [
+        "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654"
+      ],
+      "retry_at": "2026-12-27T12:53:35.206Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:1d57758e2608969f4886bde7",
+      "title": "Trump says he will not veto chip export control bill",
+      "reason": "核读香港电台转引AFP正文，仍为签署意向，不是法案已生效；旧档已覆盖。",
+      "sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882782-20261225.htm"
+        }
+      ],
+      "candidate_ids": [
+        "lead:1d57758e2608969f4886bde7",
+        "ae1fbba4ebaed24986a8915e3ab60fcd7fd11c5abf8c929ba28e7b0f267c06c1"
+      ],
+      "lead_versions": [
+        "24395db4442cfd6200c2671efc23b1fc5d9bfa22fae114dbf0751ff54fbaaae3"
+      ],
+      "related_event_id": "20261225-us-chip-controls-president-signing-intent",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:1f961bd410411af9ae6b9762",
+      "title": "Ruraq Maki logró ventas por más de S/ 8 millones durante las dos ediciones del 2026",
+      "reason": "核读24日工艺展销统计，地方文化展销活动，非本轮高价值国际政军经新闻。",
+      "sources": [
+        {
+          "url": "https://elperuano.pe/noticia/311838-ruraq-maki-logro-ventas-por-mas-de-s-8-millones-durante-las-dos-ediciones-del-2026"
+        }
+      ],
+      "candidate_ids": [
+        "lead:1f961bd410411af9ae6b9762",
+        "e047359fcbe34e4b1b953c651d57f46532846b31334602368830a0732350b081"
+      ],
+      "lead_versions": [
+        "565f941b2a4db1e9e43b5d6c9054d752c1b9535820ff226ae7d03211082d55ac"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:2450e523bce606f34bf4f364",
+      "title": "RDC: l’ancien ministre Gilbert Kabanda, nommé conseiller militaire du Président Tshisekedi",
+      "reason": "本轮核读ACP具体报道，B批已成功入库，补关联初始轮换候选版本，无新增事实。",
+      "sources": [
+        {
+          "url": "https://acp.cd/nation/rdc-lancien-ministre-gilbert-kabanda-nomme-conseiller-militaire-du-president-tshisekedi/"
+        }
+      ],
+      "candidate_ids": [
+        "lead:2450e523bce606f34bf4f364",
+        "40554b58a7272932aba0e31d2a58ff9a8b915f74fac12186621d89443ac86a52"
+      ],
+      "lead_versions": [
+        "11b9dcf5b4c2e228c7171edfffc7550fefea8cdccf8d5e262c4bb1453f7c4673"
+      ],
+      "related_event_id": "20261224-drc-kabanda-military-adviser",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:2671a8c56450b867c36d11e3",
+      "title": "国际金融市场早知道：12月25日",
+      "reason": "核读市场汇总，包含多事件与例行指标，古巴与停火已有独立档案；其余应逐事件查原文，汇总不单列。",
+      "sources": [
+        {
+          "url": "https://www.cnfin.com/yw-lb/detail/20261225/4513723_1.html"
+        }
+      ],
+      "candidate_ids": [
+        "lead:2671a8c56450b867c36d11e3",
+        "bf82e43d12ba6c41b6526a9a653999eb94ab9d2f3c4714a968cd4e10666cc812"
+      ],
+      "lead_versions": [
+        "a401e6bcb89f4574693291266149104aabfa12ecf7d41da191a3dff4d2ccddf4"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261226-israel-hezbollah-chief-staff-strike-claim",
+      "title": "阿纳多卢通讯社：以军随后声称真主党参谋长在空袭中死亡",
+      "decision": "approved",
+      "reason": "在原事件补充具有实质意义的新声明，不重复建档。",
+      "approval_file": "editorial-7b70ef747467d2d47bf79e0a.json"
+    },
+    {
+      "lead_id": "20261227-russia-odesa-cargo-vessel-strike-claim",
+      "title": "路透社：俄国防部称在黑海打击一艘驶往乌克兰的货船",
+      "decision": "approved",
+      "reason": "具体新进展具有公共安全、治理或跨境影响。",
+      "approval_file": "editorial-7cfb8c2e30b25d17f1e371c4.json"
+    },
+    {
+      "lead_id": "20261227-yemen-sanaa-saudi-strike-claim",
+      "title": "阿纳多卢通讯社：胡塞方面称也门首都萨那遭沙特空袭",
+      "decision": "approved",
+      "reason": "具体新进展具有公共安全、治理或跨境影响。",
+      "approval_file": "editorial-9f52eda36ff766693c116a64.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

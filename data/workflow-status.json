@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:53:39+00:00",
+  "generated_at": "2026-12-27T12:57:11+00:00",
   "date": "2026-12-27",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 89,
-      "pending": 25618,
-      "processed": 801,
+      "held": 88,
+      "pending": 25606,
+      "processed": 808,
       "recheck_due": 210,
-      "retry_due": 286,
-      "update_candidate": 36
+      "retry_due": 293,
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-27T12:53:39+00:00",
+    "generated_at": "2026-12-27T12:57:11+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 381,
+      "open": 386,
       "due": 375,
-      "closed": 283
+      "closed": 285
     },
     "due_items": [
       {
@@ -348,35 +348,59 @@
     "remaining_due": 363
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261227-2050-evening-a-125245785.json",
-    "reviewed_at": "2026-12-27T12:52:45.785Z",
+    "audit_file": "data/editorial-runs/20261227-2050-evening-b-125628814.json",
+    "reviewed_at": "2026-12-27T12:56:28.814Z",
     "stored_event_ids": [
-      "20261227-israel-eastern-lebanon-airstrikes"
+      "20261219-canada-alberta-government-data-breach-impact",
+      "20261219-us-coons-iran-war-hearing-plan",
+      "20261226-peru-el-nino-emergency-pump-centralization",
+      "20261227-moldova-drone-airspace-incursions",
+      "20261227-taiwan-combined-arms-training-reform"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:1c9f34a4401c8cf3e1718395",
-        "reason": "本轮实际打开具体原文，web返回URL不可访问，未取得正文，不能核准具体内容与时间。"
+        "lead_id": "lead:2314302c3088aebd915bcb83",
+        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
       },
       {
-        "lead_id": "lead:80af1b50f7b935ac7741c4fb",
-        "reason": "本轮实际打开具体原文，web返回URL不可访问，未取得正文，不能核准具体内容与时间。"
+        "lead_id": "lead:4a996a66088a0645375f8b00",
+        "reason": "LB.ua原文打不开；另读AP 27日全国袭击报道，扎波罗热死亡通报不能验证该候选四人受伤或是否同一行动。"
       },
       {
-        "lead_id": "lead:448bd46017c508d027834bf6",
-        "reason": "本轮实际打开具体原文，web返回URL不可访问，未取得正文，不能核准具体内容与时间。"
+        "lead_id": "lead:53060774b824726529cd8603",
+        "reason": "LB.ua原文打不开；AP及既有基辅报道不足以核对该候选具体房屋受损及日期。"
+      },
+      {
+        "lead_id": "lead:88d78ac5c1174663c1ca8400",
+        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
+      },
+      {
+        "lead_id": "lead:c8b6a51f74fc12df2e4f6d4f",
+        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
+      },
+      {
+        "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
+        "reason": "LB.ua原文打不开；AP 27日引述乌总统不同统计口径，不能证实该候选拦截数量。"
+      },
+      {
+        "lead_id": "lead:b957ae85ebf8302b5d955329",
+        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
+      },
+      {
+        "lead_id": "lead:e5c8bebd442eb4ae848c3ed6",
+        "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。"
       }
     ],
-    "rejected_count": 4
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-27",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 18,
-        "recent_new_events": 17,
+        "new_publications": 19,
+        "recent_new_events": 18,
         "older_backfills": 1,
         "earlier_event_dates": 15,
         "updated_events": 6,
@@ -387,8 +411,8 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 9,
-        "recent_new_events": 8,
+        "new_publications": 10,
+        "recent_new_events": 9,
         "older_backfills": 1,
         "earlier_event_dates": 7,
         "updated_events": 1,
@@ -396,19 +420,19 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "美洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
-        "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "new_publications": 8,
+        "recent_new_events": 6,
+        "older_backfills": 2,
+        "earlier_event_dates": 8,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "非洲": {
         "new_publications": 6,
@@ -447,11 +471,12 @@
         "20261224-russia-ukraine-christmas-truce",
         "20261226-finland-stubb-russia-dialogue",
         "20261226-poland-russian-drone-crash-statement",
+        "20261227-moldova-drone-airspace-incursions",
         "20261227-russia-odesa-cargo-vessel-strike-claim"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [

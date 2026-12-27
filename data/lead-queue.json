@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:53:39+00:00",
+  "generated_at": "2026-12-27T12:57:11+00:00",
   "counts": {
-    "held": 89,
-    "pending": 25618,
-    "processed": 801,
+    "held": 88,
+    "pending": 25606,
+    "processed": 808,
     "recheck_due": 210,
-    "retry_due": 286,
-    "update_candidate": 36
+    "retry_due": 293,
+    "update_candidate": 35
   },
   "entries": [
     {
-      "lead_id": "lead:2314302c3088aebd915bcb83",
-      "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+      "lead_id": "lead:16ee0161acf9fe02dd9abb79",
+      "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
       "urls": [
-        "https://www.rnz.co.nz/news/emergencies_local/3372653/it-s-hard-it-s-frustrating-west-melton-fire-evacuees-face-another-night-away"
+        "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,38 +22,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b"
+        "10a8a4bc0b948b7538ba6322f7396cb174c28a53b3138b5c19e5105d7c5dac96"
       ],
       "observations": [
         {
-          "input_id": "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb",
-          "version": "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b",
-          "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+          "input_id": "2c1cc15f62f48f7f4baed833c819a5022ad32bdb3ed99f2ce9b684551d3d2cd8",
+          "version": "10a8a4bc0b948b7538ba6322f7396cb174c28a53b3138b5c19e5105d7c5dac96",
+          "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb"
+        "2c1cc15f62f48f7f4baed833c819a5022ad32bdb3ed99f2ce9b684551d3d2cd8"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "ABC具体原文访问失败，已读路透社现有报道但无法判断该新来源是否有额外事实，原事件已发布。",
+      "retry_at": "2026-12-27T12:53:45.872000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T05:31:39+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:4a996a66088a0645375f8b00",
-      "title": "Four Injured in Overnight Russian Attack on Zaporizhzhia",
+      "lead_id": "lead:293c55c4442815f641935cdc",
+      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
       "urls": [
-        "https://en.lb.ua/news/2026/12/27/56426_four_injured_overnight_russian.html"
+        "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,38 +61,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6f8de8620a1397cd480ea8459e2656efa08ca63b2e256634cc3e8542a7623528"
+        "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9"
       ],
       "observations": [
         {
-          "input_id": "4d1f30cbe12a9c20db5e76425e225d975f4fd99956b8d6ca584722d72f52f767",
-          "version": "6f8de8620a1397cd480ea8459e2656efa08ca63b2e256634cc3e8542a7623528",
-          "title": "Four Injured in Overnight Russian Attack on Zaporizhzhia",
+          "input_id": "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031",
+          "version": "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9",
+          "title": "Boko Haram attack kills more than 50 Chadian soldiers",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "4d1f30cbe12a9c20db5e76425e225d975f4fd99956b8d6ca584722d72f52f767"
+        "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "France24具体正文打不开，未核准是否有不同于既有乍得事件的增量。",
+      "retry_at": "2026-12-27T12:53:45.872000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T11:36:11+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:53060774b824726529cd8603",
-      "title": "Russian Attack Damages House in Kyiv’s Solomianskyi District",
+      "lead_id": "lead:311845471d7636c7ca296585",
+      "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
       "urls": [
-        "https://en.lb.ua/news/2026/12/27/56458_russian_attack_damages_house.html"
+        "https://en.lb.ua/news/2026/12/26/56292_57_evacuated_kharkiv_region.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -100,38 +100,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "674f0ae69b7fdc9efb6cb184fbb72e9cf91a58c66cdc3a4085839c755724ad3a"
+        "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7"
       ],
       "observations": [
         {
-          "input_id": "0dc2b0cc32788e53542fa4c7d9261c3d443b5545914d6b616b9e046d0236e83c",
-          "version": "674f0ae69b7fdc9efb6cb184fbb72e9cf91a58c66cdc3a4085839c755724ad3a",
-          "title": "Russian Attack Damages House in Kyiv’s Solomianskyi District",
+          "input_id": "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98",
+          "version": "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7",
+          "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "0dc2b0cc32788e53542fa4c7d9261c3d443b5545914d6b616b9e046d0236e83c"
+        "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "LB.ua具体原文访问失败；未找到已登记来源支持该撤离人数。",
+      "retry_at": "2026-12-27T12:53:45.872000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T11:36:11+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:53f3e18ab8ed1b651eeac696",
-      "title": "CCR analizează, marți, sesizarea AUR privind Legea bugetului de stat",
+      "lead_id": "lead:42e483b989746bf58876debd",
+      "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/politica/ccr-analizeaza-marti-sesizarea-aur-privind-legea-bugetului-de-stat-id239652.html"
+        "https://www.rfi.fr/en/africa/20261226-france-condemns-boko-haram-s-deadly-attack-on-soldiers-in-chad"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -139,79 +139,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6150ef3c5f770c526c13dac605dea71b3a9cd2396d108befa75c23e5d20b7127"
+        "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9"
       ],
       "observations": [
         {
-          "input_id": "0207a75f05bfbbc97605645f77303ae4a23e636aaeb333f23da23757bbf57440",
-          "version": "6150ef3c5f770c526c13dac605dea71b3a9cd2396d108befa75c23e5d20b7127",
-          "title": "CCR analizează, marți, sesizarea AUR privind Legea bugetului de stat",
+          "input_id": "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663",
+          "version": "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9",
+          "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "0207a75f05bfbbc97605645f77303ae4a23e636aaeb333f23da23757bbf57440"
+        "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261226-romania-budget-constitutional-review"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
-      "lead_id": "lead:88d78ac5c1174663c1ca8400",
-      "title": "Airstrikes degrade terrorists, restore normalcy in North-West — NAF chief",
-      "urls": [
-        "https://punchng.com/airstrikes-degrade-terrorists-restore-normalcy-in-north-west-naf-chief/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e5e6b76ca36f487e22f97837cf0224719127af5949efd4ed4ef0ad8d80afed8d"
-      ],
-      "observations": [
-        {
-          "input_id": "3c8f0533b98f6cadab2da90ec51b5a7625c708451bebd8afad9a59e8fc32a27c",
-          "version": "e5e6b76ca36f487e22f97837cf0224719127af5949efd4ed4ef0ad8d80afed8d",
-          "title": "Airstrikes degrade terrorists, restore normalcy in North-West — NAF chief",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "3c8f0533b98f6cadab2da90ec51b5a7625c708451bebd8afad9a59e8fc32a27c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "RFI具体原文打不开；既有公开乍得事件已包含法国谴责，未核准该来源是否有额外细节。",
+      "retry_at": "2026-12-27T12:53:45.872000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T11:36:11+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:c8b6a51f74fc12df2e4f6d4f",
-      "title": "Russian Forces Attack Chernihiv Region 18 Times in a Day",
+      "lead_id": "lead:b4d8101fb3970310dedef0b2",
+      "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
       "urls": [
-        "https://en.lb.ua/news/2026/12/27/56430_russian_forces_attack_chernihiv.html"
+        "https://en.lb.ua/news/2026/12/26/56288_246_evacuated_sloviansk.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -219,38 +178,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "adb98da889a8c59a93bcb0ef51ec8eee981a3c50be93bff7710656c40167fecb"
+        "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8"
       ],
       "observations": [
         {
-          "input_id": "1ee3ed8cb0e3eea6d8b1c40382b525af25ed3b739953b9e29a0892ffa63bc3de",
-          "version": "adb98da889a8c59a93bcb0ef51ec8eee981a3c50be93bff7710656c40167fecb",
-          "title": "Russian Forces Attack Chernihiv Region 18 Times in a Day",
+          "input_id": "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad",
+          "version": "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8",
+          "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "1ee3ed8cb0e3eea6d8b1c40382b525af25ed3b739953b9e29a0892ffa63bc3de"
+        "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "LB.ua原文访问失败；乌通社其他袭击报道也打不开，无法确认撤离数及时间。",
+      "retry_at": "2026-12-27T12:53:45.872000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T11:36:11+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
-      "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+      "lead_id": "lead:e2d221e4382b7c4a8f927fee",
+      "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
       "urls": [
-        "https://en.lb.ua/news/2026/12/27/56454_ukraine_neutralises_nearly_6500.html"
+        "https://www.cnfin.com/hg-lb/detail/20261226/4514258_1.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -258,32 +217,71 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844"
+        "5a8bd927caecc2fa2ab221beb1dd436a970b99efcc3b835b931e210c8d0b2bfa"
       ],
       "observations": [
         {
-          "input_id": "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873",
-          "version": "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844",
-          "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+          "input_id": "8a3dddc5741a8497a36e2f1d92ad74b8c98db0942283e39d4492ee2ccda55780",
+          "version": "5a8bd927caecc2fa2ab221beb1dd436a970b99efcc3b835b931e210c8d0b2bfa",
+          "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873"
+        "8a3dddc5741a8497a36e2f1d92ad74b8c98db0942283e39d4492ee2ccda55780"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "新华财经具体链接访问失败；现有路透原事件已覆盖首轮停火后打击，未核准此来源具体增量。",
+      "retry_at": "2026-12-27T12:53:45.872000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T11:36:11+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:e48ad05e5a483cd550471564",
+      "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
+      "urls": [
+        "https://punchng.com/au-condemns-boko-haram-attack-in-chad-calls-for-regional-response/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56"
+      ],
+      "observations": [
+        {
+          "input_id": "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa",
+          "version": "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56",
+          "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Punch原文访问失败，未取得非盟具体声明。",
+      "retry_at": "2026-12-27T12:53:45.872000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
       "lead_id": "lead:310077c08f69712b3c2a5255",
@@ -343757,45 +343755,6 @@
       "first_seen_at": "2026-12-20T11:33:08+00:00"
     },
     {
-      "lead_id": "lead:dcdbab3ab7e3c1799dcca6e7",
-      "title": "US Senate plans inquiry into Trump's Iran war; Israel faces greater scrutiny",
-      "urls": [
-        "https://www.ynetnews.com/article/bykdpanbmg"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b394db4297f6b2ecd34711f90fa784b8154ff94cd7b51225b6a9984d13a7a782"
-      ],
-      "observations": [
-        {
-          "input_id": "48b7bb3b0908b5d67531bf428685014a1db554d54b39b3fbc97e748e76712560",
-          "version": "b394db4297f6b2ecd34711f90fa784b8154ff94cd7b51225b6a9984d13a7a782",
-          "title": "US Senate plans inquiry into Trump's Iran war; Israel faces greater scrutiny",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "48b7bb3b0908b5d67531bf428685014a1db554d54b39b3fbc97e748e76712560"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-20T11:33:08+00:00",
-      "first_seen_at": "2026-12-20T04:48:11+00:00"
-    },
-    {
       "lead_id": "lead:df256e81b28af33199856247",
       "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
       "urls": [
@@ -360083,201 +360042,6 @@
       ],
       "candidate_ids": [
         "a7e77b11489e49576f7369f21d0bfe3fe1102b8ab58bf6b838b5bc7552accd2e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-20T04:48:11+00:00",
-      "first_seen_at": "2026-12-20T04:48:11+00:00"
-    },
-    {
-      "lead_id": "lead:b957ae85ebf8302b5d955329",
-      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1a66fd5362546a8696ab2ac255c9102d0698e0363cca09bd500dccc125aa5cca"
-      ],
-      "observations": [
-        {
-          "input_id": "1be756e5ec7641577f625925c9d6d8ebdb655ad5a8f13885c710f33b8e51b499",
-          "version": "1a66fd5362546a8696ab2ac255c9102d0698e0363cca09bd500dccc125aa5cca",
-          "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1be756e5ec7641577f625925c9d6d8ebdb655ad5a8f13885c710f33b8e51b499"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-20T04:48:11+00:00",
-      "first_seen_at": "2026-12-20T04:48:11+00:00"
-    },
-    {
-      "lead_id": "lead:d6d6bb9b307384f0be2d8ccd",
-      "title": "Turkish business group urges EU to include Türkiye in 'Made in EU' framework",
-      "urls": [
-        "https://www.aa.com.tr/en/turkiye/turkish-business-group-urges-eu-to-include-turkiye-in-made-in-eu-framework/4164872"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0c5f7254b395ff1b48269493c01887c4929e1046a086b4bbb7017075ed8711e5"
-      ],
-      "observations": [
-        {
-          "input_id": "6f435c1732052663dc6fe7b64b1c09cf5576c15d939043cd57f023519b37c5e4",
-          "version": "0c5f7254b395ff1b48269493c01887c4929e1046a086b4bbb7017075ed8711e5",
-          "title": "Turkish business group urges EU to include Türkiye in 'Made in EU' framework",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "6f435c1732052663dc6fe7b64b1c09cf5576c15d939043cd57f023519b37c5e4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-20T04:48:11+00:00",
-      "first_seen_at": "2026-12-20T04:48:11+00:00"
-    },
-    {
-      "lead_id": "lead:d87d044622b09ca77302b249",
-      "title": "Cyberattack on government systems may affect 350,000 people in Canada’s Alberta: Authorities",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/cyberattack-on-government-systems-may-affect-350-000-people-in-canada-s-alberta-authorities/4164883"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a152516304fb6cfe4dc4caebebccc7f35166a5c00a4c4536bada586549bc2c3a"
-      ],
-      "observations": [
-        {
-          "input_id": "4e495989ab157a3b7b43ce8fb36ca3cdeac4c3bf1b8823ba9a19185ef6b49f2d",
-          "version": "a152516304fb6cfe4dc4caebebccc7f35166a5c00a4c4536bada586549bc2c3a",
-          "title": "Cyberattack on government systems may affect 350,000 people in Canada’s Alberta: Authorities",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4e495989ab157a3b7b43ce8fb36ca3cdeac4c3bf1b8823ba9a19185ef6b49f2d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-20T04:48:11+00:00",
-      "first_seen_at": "2026-12-20T04:48:11+00:00"
-    },
-    {
-      "lead_id": "lead:e1c88959b1fa88d2645887fb",
-      "title": "10-man Barcelona cruise past Real Sociedad 3-0 in La Liga",
-      "urls": [
-        "https://www.aa.com.tr/en/sports/10-man-barcelona-cruise-past-real-sociedad-3-0-in-la-liga/4164859"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "77572fe201115f1daad7db500e850191d9ff56d01feb21d0b11b4f6f6380f949"
-      ],
-      "observations": [
-        {
-          "input_id": "4709ef312d44007041f91e0a531592a49bef0be84b7d35a249e4283bd4e4d340",
-          "version": "77572fe201115f1daad7db500e850191d9ff56d01feb21d0b11b4f6f6380f949",
-          "title": "10-man Barcelona cruise past Real Sociedad 3-0 in La Liga",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4709ef312d44007041f91e0a531592a49bef0be84b7d35a249e4283bd4e4d340"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-20T04:48:11+00:00",
-      "first_seen_at": "2026-12-20T04:48:11+00:00"
-    },
-    {
-      "lead_id": "lead:e5c8bebd442eb4ae848c3ed6",
-      "title": "US Vice President JD Vance jeered at conservative convention",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "14fd4119b29f3b62e4c9c80fb7cf8c51629f7b761623fff9a704601b5567520e"
-      ],
-      "observations": [
-        {
-          "input_id": "b65b62cfe072d21f6b9f7575695df57a0e2d037027feec3b8f1ad8ac3142da25",
-          "version": "14fd4119b29f3b62e4c9c80fb7cf8c51629f7b761623fff9a704601b5567520e",
-          "title": "US Vice President JD Vance jeered at conservative convention",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b65b62cfe072d21f6b9f7575695df57a0e2d037027feec3b8f1ad8ac3142da25"
       ],
       "channels": [
         "discovery"
@@ -1020640,7 +1020404,7 @@
           "version": "4a85cf94e9e36dadbdd7875d037b9dbad828fcad87125916f51073c52fdfeeb3",
           "title": "國軍演訓代號「聯勇」116年走入歷史 測考回歸建制兵力、訓期縮短",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -1020649,10 +1020413,12 @@
       "channels": [
         "discovery"
       ],
-      "status": "held",
-      "reason": "本轮实际打开具体原文，web返回URL不可访问，未取得正文，不能核准具体内容与时间。",
-      "retry_at": "2026-12-28T12:52:45.785000+00:00",
-      "related_event_ids": [],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [
+        "20261227-taiwan-combined-arms-training-reform"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -1020820,6 +1020586,45 @@
       "first_seen_at": "2026-12-27T11:36:14+00:00"
     },
     {
+      "lead_id": "lead:2314302c3088aebd915bcb83",
+      "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+      "urls": [
+        "https://www.rnz.co.nz/news/emergencies_local/3372653/it-s-hard-it-s-frustrating-west-melton-fire-evacuees-face-another-night-away"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b"
+      ],
+      "observations": [
+        {
+          "input_id": "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb",
+          "version": "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b",
+          "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T05:31:39+00:00"
+    },
+    {
       "lead_id": "lead:288edee1544e4d4852787282",
       "title": "El Gobierno, mediante el Ministerio de Defensa, activó puentes aéreos y marítimos que permitieron evacuar el sábado a 163 personas varadas por los derrumbes que interrumpieron el tránsito en la Panamericana Sur, entre los distritos de Ático y Ocoña, en Arequipa.",
       "urls": [
@@ -1020878,7 +1020683,7 @@
           "version": "db79283e2ee4be25487f135b0befefdbbc188c393c031bf94d8453c58a4f5fbc",
           "title": "A fin de proteger la vida, la salud y las viviendas de las familias peruanas ante el impacto del fenómeno El Niño (FEN), el Ejecutivo asumirá directamente la conducción técnica, la operación y la reparación de los Sistemas Alternativos de Recolección y Evacuación de Aguas de Lluvia (SARE), así como la administración de motobombas y equipos complementarios en los distritos declarados en estado de emergencia.",
           "needs_review": false,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
@@ -1020887,9 +1020692,247 @@
       "channels": [
         "discovery"
       ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [
+        "20261226-peru-el-nino-emergency-pump-centralization"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:4a996a66088a0645375f8b00",
+      "title": "Four Injured in Overnight Russian Attack on Zaporizhzhia",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56426_four_injured_overnight_russian.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6f8de8620a1397cd480ea8459e2656efa08ca63b2e256634cc3e8542a7623528"
+      ],
+      "observations": [
+        {
+          "input_id": "4d1f30cbe12a9c20db5e76425e225d975f4fd99956b8d6ca584722d72f52f767",
+          "version": "6f8de8620a1397cd480ea8459e2656efa08ca63b2e256634cc3e8542a7623528",
+          "title": "Four Injured in Overnight Russian Attack on Zaporizhzhia",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4d1f30cbe12a9c20db5e76425e225d975f4fd99956b8d6ca584722d72f52f767"
+      ],
+      "channels": [
+        "discovery"
+      ],
       "status": "held",
-      "reason": "本轮实际打开具体原文，web返回URL不可访问，未取得正文，不能核准具体内容与时间。",
-      "retry_at": "2026-12-28T12:52:45.785000+00:00",
+      "reason": "LB.ua原文打不开；另读AP 27日全国袭击报道，扎波罗热死亡通报不能验证该候选四人受伤或是否同一行动。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:53060774b824726529cd8603",
+      "title": "Russian Attack Damages House in Kyiv’s Solomianskyi District",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56458_russian_attack_damages_house.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "674f0ae69b7fdc9efb6cb184fbb72e9cf91a58c66cdc3a4085839c755724ad3a"
+      ],
+      "observations": [
+        {
+          "input_id": "0dc2b0cc32788e53542fa4c7d9261c3d443b5545914d6b616b9e046d0236e83c",
+          "version": "674f0ae69b7fdc9efb6cb184fbb72e9cf91a58c66cdc3a4085839c755724ad3a",
+          "title": "Russian Attack Damages House in Kyiv’s Solomianskyi District",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0dc2b0cc32788e53542fa4c7d9261c3d443b5545914d6b616b9e046d0236e83c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "LB.ua原文打不开；AP及既有基辅报道不足以核对该候选具体房屋受损及日期。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:53f3e18ab8ed1b651eeac696",
+      "title": "CCR analizează, marți, sesizarea AUR privind Legea bugetului de stat",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/politica/ccr-analizeaza-marti-sesizarea-aur-privind-legea-bugetului-de-stat-id239652.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6150ef3c5f770c526c13dac605dea71b3a9cd2396d108befa75c23e5d20b7127"
+      ],
+      "observations": [
+        {
+          "input_id": "0207a75f05bfbbc97605645f77303ae4a23e636aaeb333f23da23757bbf57440",
+          "version": "6150ef3c5f770c526c13dac605dea71b3a9cd2396d108befa75c23e5d20b7127",
+          "title": "CCR analizează, marți, sesizarea AUR privind Legea bugetului de stat",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "0207a75f05bfbbc97605645f77303ae4a23e636aaeb333f23da23757bbf57440"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [
+        "20261226-romania-budget-constitutional-review"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-26T20:04:54+00:00"
+    },
+    {
+      "lead_id": "lead:88d78ac5c1174663c1ca8400",
+      "title": "Airstrikes degrade terrorists, restore normalcy in North-West — NAF chief",
+      "urls": [
+        "https://punchng.com/airstrikes-degrade-terrorists-restore-normalcy-in-north-west-naf-chief/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e5e6b76ca36f487e22f97837cf0224719127af5949efd4ed4ef0ad8d80afed8d"
+      ],
+      "observations": [
+        {
+          "input_id": "3c8f0533b98f6cadab2da90ec51b5a7625c708451bebd8afad9a59e8fc32a27c",
+          "version": "e5e6b76ca36f487e22f97837cf0224719127af5949efd4ed4ef0ad8d80afed8d",
+          "title": "Airstrikes degrade terrorists, restore normalcy in North-West — NAF chief",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3c8f0533b98f6cadab2da90ec51b5a7625c708451bebd8afad9a59e8fc32a27c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:c8b6a51f74fc12df2e4f6d4f",
+      "title": "Russian Forces Attack Chernihiv Region 18 Times in a Day",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56430_russian_forces_attack_chernihiv.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "adb98da889a8c59a93bcb0ef51ec8eee981a3c50be93bff7710656c40167fecb"
+      ],
+      "observations": [
+        {
+          "input_id": "1ee3ed8cb0e3eea6d8b1c40382b525af25ed3b739953b9e29a0892ffa63bc3de",
+          "version": "adb98da889a8c59a93bcb0ef51ec8eee981a3c50be93bff7710656c40167fecb",
+          "title": "Russian Forces Attack Chernihiv Region 18 Times in a Day",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1ee3ed8cb0e3eea6d8b1c40382b525af25ed3b739953b9e29a0892ffa63bc3de"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
+      "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56454_ukraine_neutralises_nearly_6500.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844"
+      ],
+      "observations": [
+        {
+          "input_id": "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873",
+          "version": "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844",
+          "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "LB.ua原文打不开；AP 27日引述乌总统不同统计口径，不能证实该候选拦截数量。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1022921,162 +1022964,6 @@
       "first_seen_at": "2026-12-26T13:38:02+00:00"
     },
     {
-      "lead_id": "lead:16ee0161acf9fe02dd9abb79",
-      "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "10a8a4bc0b948b7538ba6322f7396cb174c28a53b3138b5c19e5105d7c5dac96"
-      ],
-      "observations": [
-        {
-          "input_id": "2c1cc15f62f48f7f4baed833c819a5022ad32bdb3ed99f2ce9b684551d3d2cd8",
-          "version": "10a8a4bc0b948b7538ba6322f7396cb174c28a53b3138b5c19e5105d7c5dac96",
-          "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2c1cc15f62f48f7f4baed833c819a5022ad32bdb3ed99f2ce9b684551d3d2cd8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "ABC具体原文访问失败，已读路透社现有报道但无法判断该新来源是否有额外事实，原事件已发布。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:293c55c4442815f641935cdc",
-      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-      "urls": [
-        "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9"
-      ],
-      "observations": [
-        {
-          "input_id": "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031",
-          "version": "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9",
-          "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "France24具体正文打不开，未核准是否有不同于既有乍得事件的增量。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:311845471d7636c7ca296585",
-      "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56292_57_evacuated_kharkiv_region.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7"
-      ],
-      "observations": [
-        {
-          "input_id": "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98",
-          "version": "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7",
-          "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体原文访问失败；未找到已登记来源支持该撤离人数。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:42e483b989746bf58876debd",
-      "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
-      "urls": [
-        "https://www.rfi.fr/en/africa/20261226-france-condemns-boko-haram-s-deadly-attack-on-soldiers-in-chad"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9"
-      ],
-      "observations": [
-        {
-          "input_id": "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663",
-          "version": "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9",
-          "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "RFI具体原文打不开；既有公开乍得事件已包含法国谴责，未核准该来源是否有额外细节。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
       "lead_id": "lead:4e1155e09e2bc82f6d95537e",
       "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
       "urls": [
@@ -1023272,45 +1023159,6 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:b4d8101fb3970310dedef0b2",
-      "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56288_246_evacuated_sloviansk.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8"
-      ],
-      "observations": [
-        {
-          "input_id": "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad",
-          "version": "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8",
-          "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua原文访问失败；乌通社其他袭击报道也打不开，无法确认撤离数及时间。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
       "lead_id": "lead:be902d84e5564ef084caef7e",
       "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
       "urls": [
@@ -1023342,84 +1023190,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-27T13:00:28.674000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:e2d221e4382b7c4a8f927fee",
-      "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
-      "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261226/4514258_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5a8bd927caecc2fa2ab221beb1dd436a970b99efcc3b835b931e210c8d0b2bfa"
-      ],
-      "observations": [
-        {
-          "input_id": "8a3dddc5741a8497a36e2f1d92ad74b8c98db0942283e39d4492ee2ccda55780",
-          "version": "5a8bd927caecc2fa2ab221beb1dd436a970b99efcc3b835b931e210c8d0b2bfa",
-          "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8a3dddc5741a8497a36e2f1d92ad74b8c98db0942283e39d4492ee2ccda55780"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "新华财经具体链接访问失败；现有路透原事件已覆盖首轮停火后打击，未核准此来源具体增量。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:e48ad05e5a483cd550471564",
-      "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
-      "urls": [
-        "https://punchng.com/au-condemns-boko-haram-attack-in-chad-calls-for-regional-response/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56"
-      ],
-      "observations": [
-        {
-          "input_id": "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa",
-          "version": "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56",
-          "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Punch原文访问失败，未取得非盟具体声明。",
-      "retry_at": "2026-12-27T12:53:45.872000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1027975,6 +1027745,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-20T04:48:11+00:00",
+      "first_seen_at": "2026-12-20T04:48:11+00:00"
+    },
+    {
+      "lead_id": "lead:d87d044622b09ca77302b249",
+      "title": "Cyberattack on government systems may affect 350,000 people in Canada’s Alberta: Authorities",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/cyberattack-on-government-systems-may-affect-350-000-people-in-canada-s-alberta-authorities/4164883"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a152516304fb6cfe4dc4caebebccc7f35166a5c00a4c4536bada586549bc2c3a"
+      ],
+      "observations": [
+        {
+          "input_id": "4e495989ab157a3b7b43ce8fb36ca3cdeac4c3bf1b8823ba9a19185ef6b49f2d",
+          "version": "a152516304fb6cfe4dc4caebebccc7f35166a5c00a4c4536bada586549bc2c3a",
+          "title": "Cyberattack on government systems may affect 350,000 people in Canada’s Alberta: Authorities",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4e495989ab157a3b7b43ce8fb36ca3cdeac4c3bf1b8823ba9a19185ef6b49f2d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [
+        "20261219-canada-alberta-government-data-breach-impact"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-20T04:48:11+00:00",
       "first_seen_at": "2026-12-20T04:48:11+00:00"
     },
@@ -1046249,6 +1046060,201 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-20T11:33:08+00:00",
       "first_seen_at": "2026-12-20T11:33:08+00:00"
+    },
+    {
+      "lead_id": "lead:dcdbab3ab7e3c1799dcca6e7",
+      "title": "US Senate plans inquiry into Trump's Iran war; Israel faces greater scrutiny",
+      "urls": [
+        "https://www.ynetnews.com/article/bykdpanbmg"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b394db4297f6b2ecd34711f90fa784b8154ff94cd7b51225b6a9984d13a7a782"
+      ],
+      "observations": [
+        {
+          "input_id": "48b7bb3b0908b5d67531bf428685014a1db554d54b39b3fbc97e748e76712560",
+          "version": "b394db4297f6b2ecd34711f90fa784b8154ff94cd7b51225b6a9984d13a7a782",
+          "title": "US Senate plans inquiry into Trump's Iran war; Israel faces greater scrutiny",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "48b7bb3b0908b5d67531bf428685014a1db554d54b39b3fbc97e748e76712560"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-20T11:33:08+00:00",
+      "first_seen_at": "2026-12-20T04:48:11+00:00"
+    },
+    {
+      "lead_id": "lead:b957ae85ebf8302b5d955329",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1a66fd5362546a8696ab2ac255c9102d0698e0363cca09bd500dccc125aa5cca"
+      ],
+      "observations": [
+        {
+          "input_id": "1be756e5ec7641577f625925c9d6d8ebdb655ad5a8f13885c710f33b8e51b499",
+          "version": "1a66fd5362546a8696ab2ac255c9102d0698e0363cca09bd500dccc125aa5cca",
+          "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1be756e5ec7641577f625925c9d6d8ebdb655ad5a8f13885c710f33b8e51b499"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-20T04:48:11+00:00",
+      "first_seen_at": "2026-12-20T04:48:11+00:00"
+    },
+    {
+      "lead_id": "lead:d6d6bb9b307384f0be2d8ccd",
+      "title": "Turkish business group urges EU to include Türkiye in 'Made in EU' framework",
+      "urls": [
+        "https://www.aa.com.tr/en/turkiye/turkish-business-group-urges-eu-to-include-turkiye-in-made-in-eu-framework/4164872"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0c5f7254b395ff1b48269493c01887c4929e1046a086b4bbb7017075ed8711e5"
+      ],
+      "observations": [
+        {
+          "input_id": "6f435c1732052663dc6fe7b64b1c09cf5576c15d939043cd57f023519b37c5e4",
+          "version": "0c5f7254b395ff1b48269493c01887c4929e1046a086b4bbb7017075ed8711e5",
+          "title": "Turkish business group urges EU to include Türkiye in 'Made in EU' framework",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "6f435c1732052663dc6fe7b64b1c09cf5576c15d939043cd57f023519b37c5e4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-20T04:48:11+00:00",
+      "first_seen_at": "2026-12-20T04:48:11+00:00"
+    },
+    {
+      "lead_id": "lead:e1c88959b1fa88d2645887fb",
+      "title": "10-man Barcelona cruise past Real Sociedad 3-0 in La Liga",
+      "urls": [
+        "https://www.aa.com.tr/en/sports/10-man-barcelona-cruise-past-real-sociedad-3-0-in-la-liga/4164859"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "77572fe201115f1daad7db500e850191d9ff56d01feb21d0b11b4f6f6380f949"
+      ],
+      "observations": [
+        {
+          "input_id": "4709ef312d44007041f91e0a531592a49bef0be84b7d35a249e4283bd4e4d340",
+          "version": "77572fe201115f1daad7db500e850191d9ff56d01feb21d0b11b4f6f6380f949",
+          "title": "10-man Barcelona cruise past Real Sociedad 3-0 in La Liga",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "4709ef312d44007041f91e0a531592a49bef0be84b7d35a249e4283bd4e4d340"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-20T04:48:11+00:00",
+      "first_seen_at": "2026-12-20T04:48:11+00:00"
+    },
+    {
+      "lead_id": "lead:e5c8bebd442eb4ae848c3ed6",
+      "title": "US Vice President JD Vance jeered at conservative convention",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "14fd4119b29f3b62e4c9c80fb7cf8c51629f7b761623fff9a704601b5567520e"
+      ],
+      "observations": [
+        {
+          "input_id": "b65b62cfe072d21f6b9f7575695df57a0e2d037027feec3b8f1ad8ac3142da25",
+          "version": "14fd4119b29f3b62e4c9c80fb7cf8c51629f7b761623fff9a704601b5567520e",
+          "title": "US Vice President JD Vance jeered at conservative convention",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b65b62cfe072d21f6b9f7575695df57a0e2d037027feec3b8f1ad8ac3142da25"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-20T04:48:11+00:00",
+      "first_seen_at": "2026-12-20T04:48:11+00:00"
     },
     {
       "lead_id": "lead:ca7db56974ca1d6af5e401be",

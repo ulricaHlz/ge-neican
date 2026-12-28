@@ -1,0 +1,95 @@
+{
+  "run_id": "20261228-2050-evening-a",
+  "input_file": "20261228-2050-evening-a.json",
+  "input_hash": "af2878613accff967ad529279ba853e3bbe4b69ef3bc1b2ece5a6fd5c7c5d027",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-28T12:54:04.058Z",
+  "processed_at": "2026-12-28T12:54:59+00:00",
+  "coverage_notes": {
+    "scope": "先核读古巴、伊朗、欧洲重大更新并交接；原20项剩余候选另行处理。",
+    "relay": "两路中转最后成功12月9日，本轮未确认接收；source_resolution_ids为空。",
+    "theaters": "俄乌：路透及美联社菲佐访俄；美以伊：阿纳多卢伊朗外交部；胡塞沙特：阿纳多卢27日吉达同事件复核，无实质新增。",
+    "regions": "程序提交前近期新增亚洲11、欧洲3、美洲6、非洲3、大洋洲3；非洲/大洋洲检索继续，未冒称达标。"
+  },
+  "decisions": [
+    {
+      "candidate_ids": [
+        "lead:15c9d9345078f2b43e84fb7b",
+        "10efea342879b8ab772e0bd0997c52ec993e4323bff5289c2aea143e6b48b637"
+      ],
+      "lead_versions": [
+        "68743ef2d9e67ffdfe11b22cfb0aaccb25aeeba47fec9c7b22f6ceff2d2e82d4"
+      ],
+      "lead_id": "lead:15c9d9345078f2b43e84fb7b",
+      "title": "TIMELINE - Sanctions to strikes: How Trump escalated US pressure on Cuba",
+      "reason": "具体www及mobil原文均返回不可访问，未核读历史节点，不补写时间线。",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497"
+        }
+      ],
+      "retry_at": "2026-12-29T00:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "candidate_ids": [
+        "lead:252294c35903837fb6506c26",
+        "43d7111b3f9d68a8c564f0e5868062962ecbc72679f970b46084f1566f647ed1"
+      ],
+      "lead_versions": [
+        "7acd05364fda21f51d9bd6bc19e7270580b3ca40f19128a7924731ee91d3e6bb"
+      ],
+      "lead_id": "lead:252294c35903837fb6506c26",
+      "title": "World reacts to US military attack on Cuba",
+      "reason": "带RSS参数及规范原页均无法打开；已用同媒体直播核实古巴总统回应，但此条各国反应原文未读，不能结清。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss"
+        }
+      ],
+      "retry_at": "2026-12-29T00:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "candidate_ids": [
+        "lead:54049ea24a30a837194d2046",
+        "f19d6d8c54db3182f5df9fcce43f1c57be39defcea890fe985765b93f441351c"
+      ],
+      "lead_versions": [
+        "c2c91ce5837b94fb29317fba6a6056b68aa3c6400ec8dad3faf8dcc50db6ca15"
+      ],
+      "lead_id": "lead:54049ea24a30a837194d2046",
+      "title": "Houthis attack power transmission station in Jeddah: Saudi-led coalition",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/houthis-attack-power-transmission-station-in-jeddah-saudi-led-coalition/4172532"
+        }
+      ],
+      "related_event_id": "20261227-saudi-jeddah-transformer-attack-claim",
+      "reason": "核读27日联军声明报道，与原档吉达设施受袭、未公布损失及回应表态一致；非新行动，不重复发布。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261228-us-cuba-strikes",
+      "title": "半岛电视台：古巴总统谴责美国军事打击，通报有人受伤",
+      "decision": "approved",
+      "reason": "古巴总统直接回应改变此前仅有驻外大使回应的情况",
+      "approval_file": "editorial-5febebf9f326e2154f7dddd4.json"
+    },
+    {
+      "lead_id": "20261226-iran-us-ceasefire-talks-stalled",
+      "title": "阿纳多卢通讯社：伊朗外交部称不解决制裁问题，直接谈判无意义",
+      "decision": "approved",
+      "reason": "具名确认收到提议并声称已答复，明确制裁谈判条件",
+      "approval_file": "editorial-f61b917b83f76f8b30dce447.json"
+    },
+    {
+      "lead_id": "20261228-slovakia-fico-putin-talks",
+      "title": "路透社：斯洛伐克总理菲佐赴莫斯科与普京讨论乌克兰及能源议题",
+      "decision": "approved",
+      "reason": "欧盟成员国领导人与俄方就战争及能源政策直接接触",
+      "approval_file": "editorial-6abc6071b952b097aa3a5fbb.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

@@ -1,0 +1,408 @@
+{
+  "run_id": "20261228-1650-queue-090715083",
+  "input_file": "20261228-1650-queue-090715083.json",
+  "input_hash": "dc780e7a40770307df2895b9e98fe0f40aa4a5f7e2efbd0060125886994059ce",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-28T09:07:15.083Z",
+  "processed_at": "2026-12-28T09:08:01+00:00",
+  "coverage_notes": {
+    "scope": "20项摘要候选逐项核读/尝试并交接，含六项轮换；另核读埃及、非盟、澳洲气象更正、古巴外交回应及也门人道采访。新西兰RNZ正文访问受限，1News转载未登记；未填虚假source_checks。",
+    "regions": "优先欧洲、非洲、大洋洲；本轮欧洲前批新增一项，亚洲本批补录12月25日披露事件；非洲、大洋洲主要实质更新，未用旧闻凑数。",
+    "relay": "本轮起始relay-state两路成功读取仍停留12月9日；继续直接检索，末尾再次复查。"
+  },
+  "decisions": [
+    {
+      "lead_id": "lead:826f879836dbdcf6db0e3281",
+      "candidate_ids": [
+        "lead:826f879836dbdcf6db0e3281",
+        "de34cc7abf597479ef783a504eb8101835abf284a4fe61cd516a64f245fe2422"
+      ],
+      "lead_versions": [
+        "f2f667ddc3a5184221e69ffe988bdd3ef3c9695420d6d2160ef85f67d03bcce4"
+      ],
+      "title": "Gunmen kill 10 in fresh Benue attack",
+      "sources": [
+        {
+          "url": "https://punchng.com/gunmen-kill-10-in-fresh-benue-attack/"
+        }
+      ],
+      "reason": "PUNCH原文无法访问，替代检索未找到日期及事件匹配的已登记媒体全文；未核实本次报道。",
+      "retry_at": "2026-12-28T17:07:15.083Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:47b2e3943a1214240dcb9871",
+      "candidate_ids": [
+        "lead:47b2e3943a1214240dcb9871",
+        "696552ce3a1e3d8924a07a731d9fd18c798d7b6c48da823b61de723d8e0f76dd"
+      ],
+      "lead_versions": [
+        "6f73f63cf0b1ed30ac4c208902d7280884c41e14cfc957103ce8b00f6659558a"
+      ],
+      "title": "AL, BCL activists attack Fatikchhari Police Station",
+      "sources": [
+        {
+          "url": "https://www.thedailystar.net/news/crime-justice/news/al-bcl-activists-attack-fatikchhari-police-station-4371671"
+        }
+      ],
+      "reason": "Daily Star具体正文访问失败；替代政治暴力报道未能对应Fatikchhari警局事件及责任归属。",
+      "retry_at": "2026-12-28T17:07:15.083Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:3222e930a1cddd3ccf7423a3",
+      "candidate_ids": [
+        "lead:3222e930a1cddd3ccf7423a3",
+        "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2"
+      ],
+      "lead_versions": [
+        "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2"
+      ],
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
+        }
+      ],
+      "reason": "半岛电视台视频链接访问失败，替代检索仅获得短说明，不能核对具体报道完整内容和事件对应。",
+      "retry_at": "2026-12-28T17:07:15.083Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:1bd15250db5d0c42a1281912",
+      "candidate_ids": [
+        "lead:1bd15250db5d0c42a1281912",
+        "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551"
+      ],
+      "lead_versions": [
+        "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86"
+      ],
+      "title": "Hackers 'retrieve information' in attack on police system",
+      "sources": [
+        {
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
+        }
+      ],
+      "reason": "RNZ原文robots限制，新华社链接重开失败；已核读1News转载RNZ警务CIO完整回应，但1news.co.nz未在当前登记名单。需取得登记域名具体正文或官方原文。",
+      "retry_at": "2026-12-28T17:07:15.083Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:0819e146eefe12457d1a001f",
+      "candidate_ids": [
+        "lead:0819e146eefe12457d1a001f",
+        "7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9"
+      ],
+      "lead_versions": [
+        "3e9a12233abacf344c1ad7b08e25108e76e2a678d5a6e7f880c56618c444bf7a"
+      ],
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+        }
+      ],
+      "reason": "France24正文访问失败；已有基辅停火结束报道，但不能确认该候选全文有无实质增量。",
+      "retry_at": "2026-12-28T17:07:15.083Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:830d8a88a1a3866997a53a6b",
+      "candidate_ids": [
+        "lead:830d8a88a1a3866997a53a6b",
+        "91492ed3c6b591740f7c71bbc8770fdc4c9c073e27be94df76fd1ccf9b03c17f"
+      ],
+      "lead_versions": [
+        "2051e6fc8f9d9389e640a249b25541016484c79881fe0dc665a2e04bc7e61643"
+      ],
+      "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
+        }
+      ],
+      "reason": "PBS正文访问失败，不能确认与已发布真主党事件完全对应或有无增量。",
+      "retry_at": "2026-12-28T17:07:15.083Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:70e23d123952f3511c0cbc04",
+      "candidate_ids": [
+        "lead:70e23d123952f3511c0cbc04",
+        "e59c0dd3c4951749fb250061a780b2a9de530b37f07e7ea3ff88eaf05c7ff38a"
+      ],
+      "lead_versions": [
+        "9b87b7bd283602c31ebc4e948859d7051da61d13e2aa13b2d84f60889f421f74"
+      ],
+      "title": "Two buses torched in Shariatpur",
+      "sources": [
+        {
+          "url": "https://www.thedailystar.net/news/crime-justice/news/two-buses-torched-shariatpur-4369296"
+        }
+      ],
+      "reason": "Daily Star页面仅获得导航等内容，正文定位及重开失败，无法核对事件细节。",
+      "retry_at": "2026-12-28T17:07:15.083Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:0503016264bfb3110b135f44",
+      "candidate_ids": [
+        "lead:0503016264bfb3110b135f44",
+        "41ee5f744e2be58b853059850b77bff0b09c0f2aa859f0b4504d692e998fed0e"
+      ],
+      "lead_versions": [
+        "30bbe41066e8b0e7a91f989237d4c5045dd4567ff410f1e8c317e001fe3675b0"
+      ],
+      "title": "Saudi-led coalition rejects Houthi claims it targeted presidential palace in Yemen's capital",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-rejects-houthi-claims-it-targeted-presidential-palace-in-yemens-capital/4172838"
+        }
+      ],
+      "reason": "已核读联军否认声明，与原事件现有否认及双方分歧一致，没有新行动或责任认定。",
+      "related_event_id": "20261227-yemen-sanaa-saudi-strike-claim",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:0adb6f0d9aa8178f2119c02e",
+      "candidate_ids": [
+        "lead:0adb6f0d9aa8178f2119c02e",
+        "126a1d35d389357b62e9c4c2555f0cbe68c1267fe27e957ac1b8aea6e2fe25e6"
+      ],
+      "lead_versions": [
+        "f0bbe441c8c56fb9245f3f33b7702af60aa0cb284f792cb7f0c9c6513f864e10"
+      ],
+      "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+        }
+      ],
+      "reason": "核读AA正文，与main同轮breaking已经入库的三艘油轮单方通报一致。",
+      "related_event_id": "20261228-iran-hormuz-tanker-mine-claim",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:3cabda6f3dd21110cb5ac4ce",
+      "candidate_ids": [
+        "lead:3cabda6f3dd21110cb5ac4ce",
+        "5b1f27c8bbe00895bda312fb5827566fe3388ecf819c0277e042168b914d67f1"
+      ],
+      "lead_versions": [
+        "1fd3c55d3eb66de2ff90c5d6c2b54875a6057e28f36dcd44f0ae44316c23a805"
+      ],
+      "title": "Two constables martyred in Jhal Magsi post attack",
+      "sources": [
+        {
+          "url": "https://www.dawn.com/news/2054266/two-constables-martyred-in-jhal-magsi-post-attack"
+        }
+      ],
+      "reason": "核读Dawn具体报道，属地方孤立警务袭击及调查，未见全国性或战略性实质变化，不为数量收录。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:f279182f7b6f9e2b8715aae1",
+      "candidate_ids": [
+        "lead:f279182f7b6f9e2b8715aae1",
+        "f033be515714764baea4e19f48e3cfb837f66a164ce75d3b7d58fd6f49ac0078"
+      ],
+      "lead_versions": [
+        "3d1862974192920dab554dafbe583f97e36f6a4ec37435e009aaddbd233dc85c"
+      ],
+      "title": "Scale of Bunnings cyber attack will take a long time to understand, expert warns",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342"
+        }
+      ],
+      "reason": "核读ABC专家评论，尚未形成新受影响人数或正式调查结果，原事件已有通知与不确定范围。",
+      "related_event_id": "20261209-au-bunnings-data-breach",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:6e1ed23ae298c8ce83b3000e",
+      "candidate_ids": [
+        "lead:6e1ed23ae298c8ce83b3000e",
+        "df9c9bd34e4b253c96448aa6834e96708d42da3fd4d105b7e3ff572b8714f164"
+      ],
+      "lead_versions": [
+        "f6d57fa81452b1e37d3ae8d71f396785b292d86fbe10b0d85e7b05539e7d0351"
+      ],
+      "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/israeli-army-claims-to-have-killed-hezbollah-chief-of-staff-in-airstrike-/4172076"
+        }
+      ],
+      "reason": "核读AA以军单方说法，原事件已包含该通报及真主党随后回应，无新的实质进展。",
+      "related_event_id": "20261226-israel-hezbollah-chief-staff-strike-claim",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:a879fd8c99a612bdfb1e5494",
+      "candidate_ids": [
+        "lead:a879fd8c99a612bdfb1e5494",
+        "6081958fbf3916c6b0ffdd764e52a6437821a704443c56e70d2b74e4d64184ed"
+      ],
+      "lead_versions": [
+        "37b17507e862148c3097c7af67405a2cdaae7ca799805c1f4b560debd090b28f"
+      ],
+      "title": "外交部：台灣管轄東部海域逾70年 中國破壞區域安全",
+      "sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202612270072.aspx"
+        }
+      ],
+      "reason": "核读中央社27日原文，与原事件中的台方外交部海域主张和中方回应对应。",
+      "related_event_id": "20261223-taiwan-east-maritime-enforcement",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
+      "candidate_ids": [
+        "lead:48b5a8d95b3d073234c8fa4c",
+        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
+      ],
+      "lead_versions": [
+        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
+      ],
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+        }
+      ],
+      "reason": "去除RSS跟踪参数后实际核读半岛电视台正文；停火结束及基辅人员伤亡、供电受损已被原事件覆盖。",
+      "related_event_id": "20261224-russia-ukraine-christmas-truce",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
+      "candidate_ids": [
+        "lead:3e2e271b605b4e7ad0fb300c",
+        "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a"
+      ],
+      "lead_versions": [
+        "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc"
+      ],
+      "title": "Fear and grief in Bara after suicide attack on funeral congregation",
+      "sources": [
+        {
+          "url": "https://www.dawn.com/news/2053875"
+        }
+      ],
+      "reason": "核读Dawn，原事件已覆盖袭击后拘捕及政府补偿，未见当前实质新增。",
+      "related_event_id": "20261225-pakistan-khyber-attack-investigation-arrests",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:6f71bd154c625ff6ffd57948",
+      "candidate_ids": [
+        "lead:6f71bd154c625ff6ffd57948",
+        "3cd616cdb762b5573138a20f07ede5c5c51fc30637576108cc4a66379dbdc6ba"
+      ],
+      "lead_versions": [
+        "aa171ff4563f3ca50ba8e8a19cf671d0795e0367f0ecf5470f77b423cb0f2452"
+      ],
+      "title": "Tarifele pentru rovinietă vor fi majorate",
+      "sources": [
+        {
+          "url": "https://www.romania-actualitati.ro/stiri/tarifele-pentru-rovinieta-vor-fi-majorate-id239625.html"
+        }
+      ],
+      "reason": "核读罗马尼亚广播原文，为常规道路通行费拟调整，未见更高层级政策变化。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:71b90ef46d1b1dac347715e0",
+      "candidate_ids": [
+        "lead:71b90ef46d1b1dac347715e0",
+        "a882dbc1c17a5c94f5d6e1d434e42dcb93b4806fefb66764a7a840ac7d0ac74d"
+      ],
+      "lead_versions": [
+        "44c8f73ef6f15a594b81bdff3247deacebd6b6dcaeafebd046f2ea9f88a04266"
+      ],
+      "title": "Rwanda: Rilima Orthopedic Hospital Set for Relocation",
+      "sources": [
+        {
+          "url": "https://allafrica.com/stories/202612240489.html"
+        }
+      ],
+      "reason": "核读AllAfrica转载报道，为单一医院搬迁及回应关闭传言，未见全国重大医疗政策变化，不为覆盖凑数。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:71e78614dd6d87a2f983d65d",
+      "candidate_ids": [
+        "lead:71e78614dd6d87a2f983d65d",
+        "96f02af9298a300e6a090e28a4b87fdc2d8375a0c54b6eba7037d308f2f3f96e"
+      ],
+      "lead_versions": [
+        "563d5251b09839bdaa19df029389df3cb9f1f3a5f4a41c798f933fcf02c61513"
+      ],
+      "title": "Unitățile medico-sanitare funcționează în regim adaptat perioadei de sărbători",
+      "sources": [
+        {
+          "url": "https://www.romania-actualitati.ro/stiri/romania/unitatile-medico-sanitare-functioneaza-in-regim-adaptat-perioadei-de-sarbatori-id239629.html"
+        }
+      ],
+      "reason": "核读罗马尼亚广播正文，节假日医疗服务排班属常规行政通知。",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:727e2bd5fa322d90a805918e",
+      "candidate_ids": [
+        "lead:727e2bd5fa322d90a805918e",
+        "b56e0e98d62bf3f533b61b124148b92228bb28dfc68144fd0f74cc3eaa7b94fd"
+      ],
+      "lead_versions": [
+        "d73bb40721b667c025fe3bca9be3c25c37b7f9b4c7e90e23969a854ed00d1f7e"
+      ],
+      "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+      "sources": [
+        {
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
+        }
+      ],
+      "reason": "核读德国Tagesschau停火早期报道，后续停火结束及双方指责已在原事件跟踪；无当前增量。",
+      "related_event_id": "20261224-russia-ukraine-christmas-truce",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261225-japan-mynaportal-cyberattack-disclosure",
+      "title": "香港电台转引法新社：日本政府称政务平台网络攻击或涉及约30万人资料",
+      "decision": "approved",
+      "reason": "国家级政务平台数据安全及公共服务中断。",
+      "approval_file": "editorial-38f69a9a0cab95d2caaca89e.json"
+    },
+    {
+      "lead_id": "20261225-sudan-ethiopia-unsc-emergency-briefing",
+      "title": "阿纳多卢通讯社：埃及警告外部侵略苏丹将被视作针对埃及的攻击，非盟呼吁停火",
+      "decision": "approved",
+      "reason": "埃及正式明确警告与非盟停火呼吁，合并原跨境争议。",
+      "approval_file": "editorial-fdec16efb986f53aba7619c1.json"
+    },
+    {
+      "lead_id": "20261227-australia-queensland-cyclone-warning",
+      "title": "澳大利亚ABC：昆士兰北部热带低压不再预计发展为气旋，暴雨风险仍在",
+      "decision": "approved",
+      "reason": "原气旋预报出现实质更正，避免持续传播过时预警。",
+      "approval_file": "editorial-d8ffc856f7b3f9023306d558.json"
+    },
+    {
+      "lead_id": "20261228-us-cuba-strikes",
+      "title": "阿纳多卢通讯社：古巴驻西班牙大使谴责美方所称对古巴打击",
+      "decision": "approved",
+      "reason": "补充古方外交人员实际回应并保留其明确未获确认的限定。",
+      "approval_file": "editorial-361ed5fb9a239fb9192179b5.json"
+    },
+    {
+      "lead_id": "20261219-yemen-taiz-humanitarian-access-appeal",
+      "title": "阿纳多卢通讯社：也门政府塔伊兹事务官员再呼吁联合国提供人道通行保障",
+      "decision": "approved",
+      "reason": "人道通行问题的具名官员最新说明，沿原事件合并，不将旧联合国数字刷新。",
+      "approval_file": "editorial-6f44f1cee3d152a67a95cdbc.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:00:25+00:00",
+  "generated_at": "2026-12-28T01:01:45+00:00",
   "counts": {
     "held": 77,
-    "pending": 25915,
-    "processed": 848,
+    "pending": 25914,
+    "processed": 850,
     "recheck_due": 216,
-    "retry_due": 318,
+    "retry_due": 317,
     "update_candidate": 36
   },
   "entries": [
@@ -128,45 +128,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-26T23:37:46+00:00",
       "first_seen_at": "2026-12-26T23:37:46+00:00"
-    },
-    {
-      "lead_id": "lead:4c163bc906e71def334e76ba",
-      "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
-      "urls": [
-        "https://www.aa.com.tr/en/asia-pacific/16-houses-destroyed-residents-evacuated-as-wildfire-burns-on-new-zealand-south-island/4171774"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "738670c04303cfa8444ef5e99616f351da461ddf963441b8116f32b333dd4297"
-      ],
-      "observations": [
-        {
-          "input_id": "cf22710e7908eed3de4c79cc54aa6b7ef97183e6d1c37eea6718e29cd3ebac77",
-          "version": "738670c04303cfa8444ef5e99616f351da461ddf963441b8116f32b333dd4297",
-          "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "cf22710e7908eed3de4c79cc54aa6b7ef97183e6d1c37eea6718e29cd3ebac77"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "AA原链接不可访问；已实际核读The Star转引Bernama-Anadolu，确认同一西梅尔顿山火，并报控制率70%，但该域名未登记；需可核读已登记来源或消防部门原稿。",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
       "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
@@ -736867,45 +736828,6 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:8c661c49ec7f6809d055149e",
-      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0449fb1b4098daa2ba8ddcc47d5cc75fa97ea2779cc865a802a85d310c9bf5fc"
-      ],
-      "observations": [
-        {
-          "input_id": "316b9aa36c46497cd84e07ae593065a8448be6cd2cd79410eec5be7ac296b2b4",
-          "version": "0449fb1b4098daa2ba8ddcc47d5cc75fa97ea2779cc865a802a85d310c9bf5fc",
-          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "316b9aa36c46497cd84e07ae593065a8448be6cd2cd79410eec5be7ac296b2b4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
       "lead_id": "lead:937e2d6868bdbc7de8276a31",
       "title": "How golden girl of the pool Lisa Curry found love with her king of rock",
       "urls": [
@@ -1037915,6 +1037837,45 @@
       "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
+      "lead_id": "lead:4c163bc906e71def334e76ba",
+      "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
+      "urls": [
+        "https://www.aa.com.tr/en/asia-pacific/16-houses-destroyed-residents-evacuated-as-wildfire-burns-on-new-zealand-south-island/4171774"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "738670c04303cfa8444ef5e99616f351da461ddf963441b8116f32b333dd4297"
+      ],
+      "observations": [
+        {
+          "input_id": "cf22710e7908eed3de4c79cc54aa6b7ef97183e6d1c37eea6718e29cd3ebac77",
+          "version": "738670c04303cfa8444ef5e99616f351da461ddf963441b8116f32b333dd4297",
+          "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "cf22710e7908eed3de4c79cc54aa6b7ef97183e6d1c37eea6718e29cd3ebac77"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T01:00:53.069000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
       "lead_id": "lead:5f85572f50cb33bf49062ec7",
       "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
       "urls": [
@@ -1062538,6 +1062499,45 @@
       "status": "held",
       "reason": "Daily Star具体链接工具返回不可访问，未核实讲话范围。",
       "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:8c661c49ec7f6809d055149e",
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0449fb1b4098daa2ba8ddcc47d5cc75fa97ea2779cc865a802a85d310c9bf5fc"
+      ],
+      "observations": [
+        {
+          "input_id": "316b9aa36c46497cd84e07ae593065a8448be6cd2cd79410eec5be7ac296b2b4",
+          "version": "0449fb1b4098daa2ba8ddcc47d5cc75fa97ea2779cc865a802a85d310c9bf5fc",
+          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "316b9aa36c46497cd84e07ae593065a8448be6cd2cd79410eec5be7ac296b2b4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T01:00:53.069000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:00:25+00:00",
+  "generated_at": "2026-12-28T01:01:45+00:00",
   "counts": {
     "held": 77,
-    "pending": 25915,
-    "processed": 848,
+    "pending": 25914,
+    "processed": 850,
     "recheck_due": 216,
-    "retry_due": 318,
+    "retry_due": 317,
     "update_candidate": 36
   },
   "items": [
@@ -128,45 +128,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-26T23:37:46+00:00",
       "first_seen_at": "2026-12-26T23:37:46+00:00"
-    },
-    {
-      "lead_id": "lead:4c163bc906e71def334e76ba",
-      "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
-      "urls": [
-        "https://www.aa.com.tr/en/asia-pacific/16-houses-destroyed-residents-evacuated-as-wildfire-burns-on-new-zealand-south-island/4171774"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "738670c04303cfa8444ef5e99616f351da461ddf963441b8116f32b333dd4297"
-      ],
-      "observations": [
-        {
-          "input_id": "cf22710e7908eed3de4c79cc54aa6b7ef97183e6d1c37eea6718e29cd3ebac77",
-          "version": "738670c04303cfa8444ef5e99616f351da461ddf963441b8116f32b333dd4297",
-          "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "cf22710e7908eed3de4c79cc54aa6b7ef97183e6d1c37eea6718e29cd3ebac77"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "AA原链接不可访问；已实际核读The Star转引Bernama-Anadolu，确认同一西梅尔顿山火，并报控制率70%，但该域名未登记；需可核读已登记来源或消防部门原稿。",
-      "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
       "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
@@ -563,10 +524,10 @@
       "first_seen_at": "2026-12-25T05:52:17+00:00"
     },
     {
-      "lead_id": "lead:741a4e355ce72b5cd5101f8e",
-      "title": "Darker mornings, later starts: How permanent daylight time is changing B.C. ski days",
+      "lead_id": "lead:1db7dc81b90a68ccd9ea1f5a",
+      "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
       "urls": [
-        "https://www.cbc.ca/news/canada/british-columbia/permanent-daylight-time-ski-9.7459411?cmp=rss"
+        "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -574,19 +535,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d336a5f36e064d89a8d3a6a44c74dff96b8dd1cc8976e52c82e0b6a9eb61ff15"
+        "bedf3d0631eb9cb28b633950eb0405739a298c876a81ac56440b666d0564b813"
       ],
       "observations": [
         {
-          "input_id": "6b89c0ca1db9523f980043d543e76732c7c9284767821fddd1c25c55c8216ef4",
-          "version": "d336a5f36e064d89a8d3a6a44c74dff96b8dd1cc8976e52c82e0b6a9eb61ff15",
-          "title": "Darker mornings, later starts: How permanent daylight time is changing B.C. ski days",
+          "input_id": "379129b656d110a7f346852b995d0253cdeccabd2e16169cda651634ac346c03",
+          "version": "bedf3d0631eb9cb28b633950eb0405739a298c876a81ac56440b666d0564b813",
+          "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "379129b656d110a7f346852b995d0253cdeccabd2e16169cda651634ac346c03"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "DW具体原文访问失败；已核读替代AA 24日普京表态，既有停火阶段已覆盖，但DW全文无法比对是否另有新主张。",
+      "retry_at": "2026-12-28T00:49:09.175000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:c90b3a26b80a16efd6c11d16",
+      "title": "Summit G20, la Miami",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/summit-g20-la-miami-id239002.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0b220a2a02a104daa01fc740886e1de5775d4dd3c8ebfb6886c023dfc65f4753"
+      ],
+      "observations": [
+        {
+          "input_id": "9a3f973a57242e20612b113425e37bd3d5c05545ed9820b5f1ddb1244a726b1a",
+          "version": "0b220a2a02a104daa01fc740886e1de5775d4dd3c8ebfb6886c023dfc65f4753",
+          "title": "Summit G20, la Miami",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "6b89c0ca1db9523f980043d543e76732c7c9284767821fddd1c25c55c8216ef4"
+        "9a3f973a57242e20612b113425e37bd3d5c05545ed9820b5f1ddb1244a726b1a"
       ],
       "channels": [
         "discovery"
@@ -602,10 +602,10 @@
       "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:7457985b9f5d526ba45434e2",
-      "title": "Migrant Day: Govt reaffirms commitment to protect workers' rights",
+      "lead_id": "lead:c94066e11e8397a1279ce883",
+      "title": "Editorial: IMF tranche buys time. The govt now needs to use it for reforms to ensure stability lasts",
       "urls": [
-        "https://en.antaranews.com/news/449707/migrant-day-govt-reaffirms-commitment-to-protect-workers-rights"
+        "https://www.dawn.com/news/2050872"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ca4415c3eb26b080e82712232ca08a4d7895ddb45cc7c22747aa795301b91c6f"
+        "c4081c2c395c781ddfdb226cb44c367b6e3ef92c6a8579219a77dc3096e3e310"
       ],
       "observations": [
         {
-          "input_id": "35b2c16a8fa4f96c0b29a202c1bc41571cba78f60288b9188d935540d4e44a1a",
-          "version": "ca4415c3eb26b080e82712232ca08a4d7895ddb45cc7c22747aa795301b91c6f",
-          "title": "Migrant Day: Govt reaffirms commitment to protect workers' rights",
+          "input_id": "0c4e4cde3bba6a5e5822fb7be0b76a125e2c6d1f2205dcd727d8f028a61e5113",
+          "version": "c4081c2c395c781ddfdb226cb44c367b6e3ef92c6a8579219a77dc3096e3e310",
+          "title": "Editorial: IMF tranche buys time. The govt now needs to use it for reforms to ensure stability lasts",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "35b2c16a8fa4f96c0b29a202c1bc41571cba78f60288b9188d935540d4e44a1a"
+        "0c4e4cde3bba6a5e5822fb7be0b76a125e2c6d1f2205dcd727d8f028a61e5113"
       ],
       "channels": [
         "discovery"
@@ -641,10 +641,10 @@
       "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:7790c708e824c0877b90fe5b",
-      "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
+      "lead_id": "lead:caa8692eaf6977edb446d66e",
+      "title": "Police report six more ‘encounters’ in Islamabad",
       "urls": [
-        "https://www.thedailystar.net/news/world/news/trumps-g20-feature-putin-zoom-dinner-xi-4359551"
+        "https://www.dawn.com/news/2050800/police-report-six-more-encounters-in-islamabad"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +652,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c5a1003a835fd3a48d7d9c7411a8f071cd43daf7854bc1a6c15c6ea561558597"
+        "a68c8fc0d1358d90c433215c3ab59ce61c6ef3e228c3f2b937f2109ca24fdf4b"
       ],
       "observations": [
         {
-          "input_id": "2e6c2b232882599e2524152a32e639d64fd4433b83ea13a3f61de30de2aaa44c",
-          "version": "c5a1003a835fd3a48d7d9c7411a8f071cd43daf7854bc1a6c15c6ea561558597",
-          "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
+          "input_id": "72713abeea837382bf81bbab91e6850a5647cf10c9f626b3974d871a19cc73fd",
+          "version": "a68c8fc0d1358d90c433215c3ab59ce61c6ef3e228c3f2b937f2109ca24fdf4b",
+          "title": "Police report six more ‘encounters’ in Islamabad",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "2e6c2b232882599e2524152a32e639d64fd4433b83ea13a3f61de30de2aaa44c"
+        "72713abeea837382bf81bbab91e6850a5647cf10c9f626b3974d871a19cc73fd"
       ],
       "channels": [
         "discovery"
@@ -680,10 +680,10 @@
       "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:77dd28546f3b0d1622055a4f",
-      "title": "How to enjoy Detty December with ₦50,000, ₦100,000",
+      "lead_id": "lead:cb4e0fafa7b5dd4cc455dd69",
+      "title": "Outback cheerleader eyes NFL prestige with LA Rams",
       "urls": [
-        "https://punchng.com/how-to-enjoy-detty-december-with-%e2%82%a650000-%e2%82%a6100000/"
+        "https://www.abc.net.au/news/2026-12-13/outback-cheerleader-eyes-nfl-prestige-with-la-rams/107455460"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +691,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d27406c9aab96e9cd2da01b2238974607e2a2dd346805458dcdf9beed2943ced"
+        "54ae0ceeb2ed33dede33a29d7faefb9a350c50139ac7cfcdca8fdc7ad286f0ce"
       ],
       "observations": [
         {
-          "input_id": "0167367fd471edb7d82494f51ec41d4fa4af715f164088515c7f8c0bdea16e20",
-          "version": "d27406c9aab96e9cd2da01b2238974607e2a2dd346805458dcdf9beed2943ced",
-          "title": "How to enjoy Detty December with ₦50,000, ₦100,000",
+          "input_id": "6dcb7062e197c9d3b539d5f24a6fd9528351e9d23d5d114ef5c96a42f938f3e5",
+          "version": "54ae0ceeb2ed33dede33a29d7faefb9a350c50139ac7cfcdca8fdc7ad286f0ce",
+          "title": "Outback cheerleader eyes NFL prestige with LA Rams",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0167367fd471edb7d82494f51ec41d4fa4af715f164088515c7f8c0bdea16e20"
+        "6dcb7062e197c9d3b539d5f24a6fd9528351e9d23d5d114ef5c96a42f938f3e5"
       ],
       "channels": [
         "discovery"
@@ -715,14 +715,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-13T08:04:43+00:00",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
       "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:78324769b10dbd16a35ccaa1",
-      "title": "Bike rider dies after crash at Manfeild Stadium in Manawatū",
+      "lead_id": "lead:cd63838ebd0c0100ce18c406",
+      "title": "Dozens die as ‘Saudi-led air strikes’ escalate across Yemen",
       "urls": [
-        "https://www.rnz.co.nz/news/emergencies_local/3189127/bike-rider-dies-after-crash-at-manfeild-stadium-in-manawatu"
+        "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +730,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "125ef78af401ec581ea2663e22afc12300e05f95e19c1c987fa3f5253d3b2eea"
+        "a3ff61f0f1a213a9e585234daeab4411e8efe6b1f299e904f404c66f8ebac766"
       ],
       "observations": [
         {
-          "input_id": "d88fc5643e227bc6b88dd0c1061e88f6eacabb2e811ca4dd302ca2be8ea63274",
-          "version": "125ef78af401ec581ea2663e22afc12300e05f95e19c1c987fa3f5253d3b2eea",
-          "title": "Bike rider dies after crash at Manfeild Stadium in Manawatū",
+          "input_id": "9892bfb7d54cb67e3d5c7ecb289f5a4e8f1e84433d854cb272c7804ffa0cc863",
+          "version": "a3ff61f0f1a213a9e585234daeab4411e8efe6b1f299e904f404c66f8ebac766",
+          "title": "Dozens die as ‘Saudi-led air strikes’ escalate across Yemen",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d88fc5643e227bc6b88dd0c1061e88f6eacabb2e811ca4dd302ca2be8ea63274"
+        "9892bfb7d54cb67e3d5c7ecb289f5a4e8f1e84433d854cb272c7804ffa0cc863"
       ],
       "channels": [
         "discovery"
@@ -754,14 +754,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
       "first_seen_at": "2026-12-13T07:36:57+00:00"
     },
     {
-      "lead_id": "lead:7f288cbbba7696175f19dee2",
-      "title": "Govt shut my church for disturbing witches, wizards with prayers – Lagos pastor",
+      "lead_id": "lead:cde07a116e07405af975f988",
+      "title": "Rotary seeks PM, CDF’s support against polio",
       "urls": [
-        "https://punchng.com/govt-shut-my-church-for-disturbing-witches-wizards-with-prayers-lagos-pastor/"
+        "https://www.dawn.com/news/2050906/rotary-seeks-pm-cdfs-support-against-polio"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +769,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "56f47965d6d701bb4656fca4cb9c6cec71bad6ce3641bdc24bb6f172b4a04701"
+        "482592d21d29d393608df77660dcabbcd9565e0a3585a8af52137d2ea8eb8740"
       ],
       "observations": [
         {
-          "input_id": "d03fa57edda95dc89a0211cbc826f83295f87dfb9660c69ba6781b88a85cbf42",
-          "version": "56f47965d6d701bb4656fca4cb9c6cec71bad6ce3641bdc24bb6f172b4a04701",
-          "title": "Govt shut my church for disturbing witches, wizards with prayers – Lagos pastor",
+          "input_id": "1558c4f5feba48670672012784a872b2aa7b64d7dcbfd80a76fdd6c0cca8c0ab",
+          "version": "482592d21d29d393608df77660dcabbcd9565e0a3585a8af52137d2ea8eb8740",
+          "title": "Rotary seeks PM, CDF’s support against polio",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d03fa57edda95dc89a0211cbc826f83295f87dfb9660c69ba6781b88a85cbf42"
+        "1558c4f5feba48670672012784a872b2aa7b64d7dcbfd80a76fdd6c0cca8c0ab"
       ],
       "channels": [
         "discovery"
@@ -797,12 +797,11 @@
       "first_seen_at": "2026-12-13T07:36:57+00:00"
     }
   ],
-  "remaining_actionable": 26465,
+  "remaining_actionable": 26463,
   "priority_item_ids": [
     "lead:df352154a0654232f8376288",
     "lead:0819e146eefe12457d1a001f",
     "lead:830d8a88a1a3866997a53a6b",
-    "lead:4c163bc906e71def334e76ba",
     "lead:95ce1285f4e54ee9fadadcfa",
     "lead:3702e3b333cf3e79e0f0313b",
     "lead:53342f67556d9fd13b63584f",
@@ -812,16 +811,17 @@
     "lead:a58daf7bab36943eb4a46c78",
     "lead:be05503d202e2d6d0ae8437d",
     "lead:df7188a973ced775bf65cbd0",
-    "lead:503e93268ce62a73731f7869"
+    "lead:503e93268ce62a73731f7869",
+    "lead:1db7dc81b90a68ccd9ea1f5a"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:741a4e355ce72b5cd5101f8e",
-    "lead:7457985b9f5d526ba45434e2",
-    "lead:7790c708e824c0877b90fe5b",
-    "lead:77dd28546f3b0d1622055a4f",
-    "lead:78324769b10dbd16a35ccaa1",
-    "lead:7f288cbbba7696175f19dee2"
+    "lead:c90b3a26b80a16efd6c11d16",
+    "lead:c94066e11e8397a1279ce883",
+    "lead:caa8692eaf6977edb446d66e",
+    "lead:cb4e0fafa7b5dd4cc455dd69",
+    "lead:cd63838ebd0c0100ce18c406",
+    "lead:cde07a116e07405af975f988"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124890

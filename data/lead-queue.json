@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:30:39+00:00",
+  "generated_at": "2026-12-28T08:57:05+00:00",
   "counts": {
-    "held": 77,
-    "pending": 26281,
-    "processed": 862,
-    "recheck_due": 216,
-    "retry_due": 325,
-    "update_candidate": 36
+    "held": 68,
+    "pending": 26280,
+    "processed": 858,
+    "recheck_due": 220,
+    "retry_due": 334,
+    "update_candidate": 37
   },
   "entries": [
     {
@@ -83,6 +83,47 @@
       "retry_at": null,
       "related_event_ids": [
         "20261227-yemen-sanaa-saudi-strike-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-28T06:05:11+00:00",
+      "first_seen_at": "2026-12-28T06:05:11+00:00"
+    },
+    {
+      "lead_id": "lead:0adb6f0d9aa8178f2119c02e",
+      "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f0bbe441c8c56fb9245f3f33b7702af60aa0cb284f792cb7f0c9c6513f864e10"
+      ],
+      "observations": [
+        {
+          "input_id": "126a1d35d389357b62e9c4c2555f0cbe68c1267fe27e957ac1b8aea6e2fe25e6",
+          "version": "f0bbe441c8c56fb9245f3f33b7702af60aa0cb284f792cb7f0c9c6513f864e10",
+          "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "126a1d35d389357b62e9c4c2555f0cbe68c1267fe27e957ac1b8aea6e2fe25e6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261228-iran-hormuz-tanker-mine-claim"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -208,6 +249,166 @@
       "first_seen_at": "2026-12-28T03:41:57+00:00"
     },
     {
+      "lead_id": "lead:3222e930a1cddd3ccf7423a3",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2"
+      ],
+      "observations": [
+        {
+          "input_id": "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2",
+          "version": "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2",
+          "title": "Israel releases footage of deadly airstrike in southern Syria",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频链接不可访问；核读AA27日叙南军事声明，尚无法确认是否同一空袭。",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:41+00:00",
+      "first_seen_at": "2026-12-27T05:31:41+00:00"
+    },
+    {
+      "lead_id": "lead:6e1ed23ae298c8ce83b3000e",
+      "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israeli-army-claims-to-have-killed-hezbollah-chief-of-staff-in-airstrike-/4172076"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f6d57fa81452b1e37d3ae8d71f396785b292d86fbe10b0d85e7b05539e7d0351"
+      ],
+      "observations": [
+        {
+          "input_id": "df9c9bd34e4b253c96448aa6834e96708d42da3fd4d105b7e3ff572b8714f164",
+          "version": "f6d57fa81452b1e37d3ae8d71f396785b292d86fbe10b0d85e7b05539e7d0351",
+          "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "df9c9bd34e4b253c96448aa6834e96708d42da3fd4d105b7e3ff572b8714f164"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T08:56:13.386000+00:00",
+      "related_event_ids": [
+        "20261226-israel-hezbollah-chief-staff-strike-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:41+00:00",
+      "first_seen_at": "2026-12-27T05:31:41+00:00"
+    },
+    {
+      "lead_id": "lead:a879fd8c99a612bdfb1e5494",
+      "title": "外交部：台灣管轄東部海域逾70年 中國破壞區域安全",
+      "urls": [
+        "https://www.cna.com.tw/news/aipl/202612270072.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "37b17507e862148c3097c7af67405a2cdaae7ca799805c1f4b560debd090b28f"
+      ],
+      "observations": [
+        {
+          "input_id": "6081958fbf3916c6b0ffdd764e52a6437821a704443c56e70d2b74e4d64184ed",
+          "version": "37b17507e862148c3097c7af67405a2cdaae7ca799805c1f4b560debd090b28f",
+          "title": "外交部：台灣管轄東部海域逾70年 中國破壞區域安全",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "6081958fbf3916c6b0ffdd764e52a6437821a704443c56e70d2b74e4d64184ed"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [
+        "20261223-taiwan-east-maritime-enforcement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:41+00:00",
+      "first_seen_at": "2026-12-27T05:31:41+00:00"
+    },
+    {
+      "lead_id": "lead:1bd15250db5d0c42a1281912",
+      "title": "Hackers 'retrieve information' in attack on police system",
+      "urls": [
+        "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86"
+      ],
+      "observations": [
+        {
+          "input_id": "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551",
+          "version": "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86",
+          "title": "Hackers 'retrieve information' in attack on police system",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "RNZ原文robots阻塞；替代Bernama转载新华社已读，尚未取得已登记来源具体全文或官方原文。",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:39+00:00",
+      "first_seen_at": "2026-12-27T05:31:39+00:00"
+    },
+    {
       "lead_id": "lead:0819e146eefe12457d1a001f",
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "urls": [
@@ -286,6 +487,86 @@
       "first_seen_at": "2026-12-26T23:37:46+00:00"
     },
     {
+      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
+      ],
+      "observations": [
+        {
+          "input_id": "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a",
+          "version": "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17",
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "带RSS参数原页不可访问；相同标题及去参数URL已在原事件核读存档，无法检查此版本是否更新正文。",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:58+00:00",
+      "first_seen_at": "2026-12-26T03:34:58+00:00"
+    },
+    {
+      "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
+      "title": "Fear and grief in Bara after suicide attack on funeral congregation",
+      "urls": [
+        "https://www.dawn.com/news/2053875"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc"
+      ],
+      "observations": [
+        {
+          "input_id": "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a",
+          "version": "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc",
+          "title": "Fear and grief in Bara after suicide attack on funeral congregation",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [
+        "20261225-pakistan-khyber-attack-investigation-arrests"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
+    },
+    {
       "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
       "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
       "urls": [
@@ -323,6 +604,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-25T21:16:23+00:00",
       "first_seen_at": "2026-12-25T21:16:23+00:00"
+    },
+    {
+      "lead_id": "lead:1d692e55833700ea60b133e0",
+      "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+      "urls": [
+        "https://punchng.com/security-operatives-foil-plateau-attack-kill-bandit-mutfwang/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446"
+      ],
+      "observations": [
+        {
+          "input_id": "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f",
+          "version": "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446",
+          "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已读Punch具体正文，州长称有新治安行动及逮捕；域名未登记，未取得已登记替代报道。",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
       "lead_id": "lead:3702e3b333cf3e79e0f0313b",
@@ -793,6 +1113,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:629359e7cf743c5101437de3",
+      "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
+      "urls": [
+        "https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c0e4ebd6ba830a1fd59450bcbec02ce42132b66664d94428797670b3451f2f1e"
+      ],
+      "observations": [
+        {
+          "input_id": "5a861c7eee36aadfd84496db19b0d297378d04020173838f50d7052ad0062563",
+          "version": "c0e4ebd6ba830a1fd59450bcbec02ce42132b66664d94428797670b3451f2f1e",
+          "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "5a861c7eee36aadfd84496db19b0d297378d04020173838f50d7052ad0062563"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T08:56:13.386000+00:00",
+      "related_event_ids": [
+        "20261224-bangladesh-china-fighter-procurement-agreement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-25T00:06:08+00:00",
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
@@ -16295,6 +16656,45 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
+      "lead_id": "lead:1d4556ee37520729e2a2d814",
+      "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
+      "urls": [
+        "https://www.thedailystar.net/news/news/bgb-gives-tk-15-lakh-each-families-3-personnel-killed-knf-attack-4358141"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54"
+      ],
+      "observations": [
+        {
+          "input_id": "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147",
+          "version": "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54",
+          "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮再次打开具体原文，网页工具返回不可访问；无法验证新事实，原暂缓原因未解除。",
+      "retry_at": "2026-12-28T08:53:35.206000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
       "lead_id": "lead:377520c90c9df0f4d0a2d75e",
       "title": "Valoarea tichetelor de energie a fost majorată",
       "urls": [
@@ -24995,45 +25395,6 @@
       ],
       "candidate_ids": [
         "86ec0cb78d146692fe791f123c188c240032ca11f197fbd2d17b0b494d68303d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-28T06:05:11+00:00",
-      "first_seen_at": "2026-12-28T06:05:11+00:00"
-    },
-    {
-      "lead_id": "lead:0adb6f0d9aa8178f2119c02e",
-      "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f0bbe441c8c56fb9245f3f33b7702af60aa0cb284f792cb7f0c9c6513f864e10"
-      ],
-      "observations": [
-        {
-          "input_id": "126a1d35d389357b62e9c4c2555f0cbe68c1267fe27e957ac1b8aea6e2fe25e6",
-          "version": "f0bbe441c8c56fb9245f3f33b7702af60aa0cb284f792cb7f0c9c6513f864e10",
-          "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "126a1d35d389357b62e9c4c2555f0cbe68c1267fe27e957ac1b8aea6e2fe25e6"
       ],
       "channels": [
         "discovery"
@@ -124187,6 +124548,45 @@
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
+      "lead_id": "lead:20e1c8cd79f3e90f92c66ef9",
+      "title": "Seafood, champagne and bûche de Noël: A look at France’s traditional Christmas feast",
+      "urls": [
+        "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1ea7aede9fd10e1737e1ab2d4105d0992f4bbebfcd233903f0c767751b466f0c"
+      ],
+      "observations": [
+        {
+          "input_id": "96f8d7fa566f44951216c3c295f1ef49d5999cd2781ef2d4244269d127c9104f",
+          "version": "1ea7aede9fd10e1737e1ab2d4105d0992f4bbebfcd233903f0c767751b466f0c",
+          "title": "Seafood, champagne and bûche de Noël: A look at France’s traditional Christmas feast",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "96f8d7fa566f44951216c3c295f1ef49d5999cd2781ef2d4244269d127c9104f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "具体原文访问失败，未核读正文，保留待复查。",
+      "retry_at": "2026-12-28T08:53:35.206000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
       "lead_id": "lead:21cadd5bb465a3420c7a794b",
       "title": "Mesajul de Crăciun al Patriarhului Daniel al Bisericii Ortodoxe Române",
       "urls": [
@@ -140993,6 +141393,84 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-25T00:40:13+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:1e0456bd8b08b9c59c55ed04",
+      "title": "Borno targets Almajirai with 29 Islamic colleges",
+      "urls": [
+        "https://punchng.com/borno-targets-almajirai-with-29-islamic-colleges/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1b5e862f57d7246cebd29f346940b03d7cfcd7230dd2acea83fa9735b9960c4b"
+      ],
+      "observations": [
+        {
+          "input_id": "afe11f020c9fffd83da2cec8311cbf04c28389365a649c397a6589c253dfeb68",
+          "version": "1b5e862f57d7246cebd29f346940b03d7cfcd7230dd2acea83fa9735b9960c4b",
+          "title": "Borno targets Almajirai with 29 Islamic colleges",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "afe11f020c9fffd83da2cec8311cbf04c28389365a649c397a6589c253dfeb68"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读Punch正文，已有两所开设、29所为计划；来源域名未登记，仍需登记来源或官方替代。",
+      "retry_at": "2026-12-28T08:53:35.206000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-25T00:36:06+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:5c2708912fdb7921e9cb94a5",
+      "title": "Nigeria’s FX turnover rebounds to $14.86bn",
+      "urls": [
+        "https://punchng.com/nigerias-fx-turnover-rebounds-to-14-86bn/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ae28d1c0c59aa13f0052ba73ab3f26f6a81232eaaff14b51cf022b2431ab330b"
+      ],
+      "observations": [
+        {
+          "input_id": "eed3242147e3b9c206a95d846b0a93aa90b343d778831bdfd2d1ae332ac9c249",
+          "version": "ae28d1c0c59aa13f0052ba73ab3f26f6a81232eaaff14b51cf022b2431ab330b",
+          "title": "Nigeria’s FX turnover rebounds to $14.86bn",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "eed3242147e3b9c206a95d846b0a93aa90b343d778831bdfd2d1ae332ac9c249"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读Punch 25日正文，统计为11月市场成交额，需取得FMDQ原始发布或已登记来源具体报道；Punch域名不在当前证据政策登记。",
+      "retry_at": "2026-12-28T08:56:13.386000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-25T00:35:14+00:00",
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
     {
@@ -895529,6 +896007,45 @@
       "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
+      "lead_id": "lead:24375f1e9bd4d46d974dc324",
+      "title": "Corruption is theft from ordinary Solomon Islanders",
+      "urls": [
+        "https://www.sibconline.com.sb/corruption-is-theft-from-ordinary-solomon-islanders/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654"
+      ],
+      "observations": [
+        {
+          "input_id": "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e",
+          "version": "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654",
+          "title": "Corruption is theft from ordinary Solomon Islanders",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮再次打开具体原文，网页工具返回不可访问；无法验证新事实，原暂缓原因未解除。",
+      "retry_at": "2026-12-28T08:53:35.206000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
+    },
+    {
       "lead_id": "lead:264640a8778a6b71096bfd70",
       "title": "Canberra tower viewed as 'embarrassment' to be redeveloped",
       "urls": [
@@ -1050576,127 +1051093,6 @@
       "first_seen_at": "2026-12-27T05:31:41+00:00"
     },
     {
-      "lead_id": "lead:3222e930a1cddd3ccf7423a3",
-      "title": "Israel releases footage of deadly airstrike in southern Syria",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2"
-      ],
-      "observations": [
-        {
-          "input_id": "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2",
-          "version": "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2",
-          "title": "Israel releases footage of deadly airstrike in southern Syria",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台视频链接不可访问；核读AA27日叙南军事声明，尚无法确认是否同一空袭。",
-      "retry_at": "2026-12-28T08:50:29.773000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T05:31:41+00:00",
-      "first_seen_at": "2026-12-27T05:31:41+00:00"
-    },
-    {
-      "lead_id": "lead:6e1ed23ae298c8ce83b3000e",
-      "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/israeli-army-claims-to-have-killed-hezbollah-chief-of-staff-in-airstrike-/4172076"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f6d57fa81452b1e37d3ae8d71f396785b292d86fbe10b0d85e7b05539e7d0351"
-      ],
-      "observations": [
-        {
-          "input_id": "df9c9bd34e4b253c96448aa6834e96708d42da3fd4d105b7e3ff572b8714f164",
-          "version": "f6d57fa81452b1e37d3ae8d71f396785b292d86fbe10b0d85e7b05539e7d0351",
-          "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "df9c9bd34e4b253c96448aa6834e96708d42da3fd4d105b7e3ff572b8714f164"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-28T08:56:13.386000+00:00",
-      "related_event_ids": [
-        "20261226-israel-hezbollah-chief-staff-strike-claim"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T05:31:41+00:00",
-      "first_seen_at": "2026-12-27T05:31:41+00:00"
-    },
-    {
-      "lead_id": "lead:a879fd8c99a612bdfb1e5494",
-      "title": "外交部：台灣管轄東部海域逾70年 中國破壞區域安全",
-      "urls": [
-        "https://www.cna.com.tw/news/aipl/202612270072.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "37b17507e862148c3097c7af67405a2cdaae7ca799805c1f4b560debd090b28f"
-      ],
-      "observations": [
-        {
-          "input_id": "6081958fbf3916c6b0ffdd764e52a6437821a704443c56e70d2b74e4d64184ed",
-          "version": "37b17507e862148c3097c7af67405a2cdaae7ca799805c1f4b560debd090b28f",
-          "title": "外交部：台灣管轄東部海域逾70年 中國破壞區域安全",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "6081958fbf3916c6b0ffdd764e52a6437821a704443c56e70d2b74e4d64184ed"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-28T08:50:29.773000+00:00",
-      "related_event_ids": [
-        "20261223-taiwan-east-maritime-enforcement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T05:31:41+00:00",
-      "first_seen_at": "2026-12-27T05:31:41+00:00"
-    },
-    {
       "lead_id": "lead:b8c5d2a4ade058baeb70d400",
       "title": "中共解放軍臺海周邊活動 國軍嚴密監控應處 （軍聞社記者陳傳奇臺北27日電）國防部今日表示，至上午6時止，偵獲共艦5艘及公務船3艘，持續在臺海周邊活動。 國軍運用任務機、艦及岸置飛彈系統嚴密監控與應處。 【國防訊息】 民國115年12月27日",
       "urls": [
@@ -1050775,45 +1051171,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-27T05:31:41+00:00",
       "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:1bd15250db5d0c42a1281912",
-      "title": "Hackers 'retrieve information' in attack on police system",
-      "urls": [
-        "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86"
-      ],
-      "observations": [
-        {
-          "input_id": "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551",
-          "version": "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86",
-          "title": "Hackers 'retrieve information' in attack on police system",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "RNZ原文robots阻塞；替代Bernama转载新华社已读，尚未取得已登记来源具体全文或官方原文。",
-      "retry_at": "2026-12-28T08:50:29.773000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T05:31:39+00:00",
-      "first_seen_at": "2026-12-27T05:31:39+00:00"
     },
     {
       "lead_id": "lead:39591a0376fa045f4d8610b9",
@@ -1053705,45 +1054062,6 @@
       "first_seen_at": "2026-12-26T03:34:58+00:00"
     },
     {
-      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
-      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
-      ],
-      "observations": [
-        {
-          "input_id": "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a",
-          "version": "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17",
-          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "带RSS参数原页不可访问；相同标题及去参数URL已在原事件核读存档，无法检查此版本是否更新正文。",
-      "retry_at": "2026-12-28T08:50:29.773000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T03:34:58+00:00",
-      "first_seen_at": "2026-12-26T03:34:58+00:00"
-    },
-    {
       "lead_id": "lead:a6f88346c73d778b58cec0c3",
       "title": "Iran-backed Iraqi militia claims attack on US base in Kuwait",
       "urls": [
@@ -1053854,47 +1054172,6 @@
       "reason": "",
       "retry_at": "2026-12-28T08:47:09.447000+00:00",
       "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
-    },
-    {
-      "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
-      "title": "Fear and grief in Bara after suicide attack on funeral congregation",
-      "urls": [
-        "https://www.dawn.com/news/2053875"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc"
-      ],
-      "observations": [
-        {
-          "input_id": "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a",
-          "version": "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc",
-          "title": "Fear and grief in Bara after suicide attack on funeral congregation",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-28T08:50:29.773000+00:00",
-      "related_event_ids": [
-        "20261225-pakistan-khyber-attack-investigation-arrests"
-      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -1054179,45 +1054456,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-25T21:16:23+00:00",
       "first_seen_at": "2026-12-25T21:16:23+00:00"
-    },
-    {
-      "lead_id": "lead:1d692e55833700ea60b133e0",
-      "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
-      "urls": [
-        "https://punchng.com/security-operatives-foil-plateau-attack-kill-bandit-mutfwang/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446"
-      ],
-      "observations": [
-        {
-          "input_id": "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f",
-          "version": "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446",
-          "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已读Punch具体正文，州长称有新治安行动及逮捕；域名未登记，未取得已登记替代报道。",
-      "retry_at": "2026-12-28T08:50:29.773000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
       "lead_id": "lead:60e7be91d23883796f57bb36",
@@ -1055047,47 +1055285,6 @@
       "retry_at": "2026-12-28T08:53:35.206000+00:00",
       "related_event_ids": [
         "20261224-drc-kabanda-military-adviser"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-25T00:06:08+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:629359e7cf743c5101437de3",
-      "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
-      "urls": [
-        "https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c0e4ebd6ba830a1fd59450bcbec02ce42132b66664d94428797670b3451f2f1e"
-      ],
-      "observations": [
-        {
-          "input_id": "5a861c7eee36aadfd84496db19b0d297378d04020173838f50d7052ad0062563",
-          "version": "c0e4ebd6ba830a1fd59450bcbec02ce42132b66664d94428797670b3451f2f1e",
-          "title": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "5a861c7eee36aadfd84496db19b0d297378d04020173838f50d7052ad0062563"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-28T08:56:13.386000+00:00",
-      "related_event_ids": [
-        "20261224-bangladesh-china-fighter-procurement-agreement"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -1066539,45 +1066736,6 @@
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
     {
-      "lead_id": "lead:1d4556ee37520729e2a2d814",
-      "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
-      "urls": [
-        "https://www.thedailystar.net/news/news/bgb-gives-tk-15-lakh-each-families-3-personnel-killed-knf-attack-4358141"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54"
-      ],
-      "observations": [
-        {
-          "input_id": "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147",
-          "version": "13b2b4eb91ce592cf10ac26a17ab5ffb222609227d1eff70bfcf9602f0e0fc54",
-          "title": "BGB gives Tk 15 lakh each to families of 3 personnel killed in KNF attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "3741dd07ffdeebf589dba87b80d69cde18c746ba652fb6687df93d68398c0147"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮再次打开具体原文，网页工具返回不可访问；无法验证新事实，原暂缓原因未解除。",
-      "retry_at": "2026-12-28T08:53:35.206000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
       "lead_id": "lead:2cc9e5b04527ec9d2a1446c7",
       "title": "Bunnings hit by cyber attack, 70,000 customers affected",
       "urls": [
@@ -1074691,123 +1074849,6 @@
       "first_seen_at": "2026-12-25T21:16:23+00:00"
     },
     {
-      "lead_id": "lead:20e1c8cd79f3e90f92c66ef9",
-      "title": "Seafood, champagne and bûche de Noël: A look at France’s traditional Christmas feast",
-      "urls": [
-        "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1ea7aede9fd10e1737e1ab2d4105d0992f4bbebfcd233903f0c767751b466f0c"
-      ],
-      "observations": [
-        {
-          "input_id": "96f8d7fa566f44951216c3c295f1ef49d5999cd2781ef2d4244269d127c9104f",
-          "version": "1ea7aede9fd10e1737e1ab2d4105d0992f4bbebfcd233903f0c767751b466f0c",
-          "title": "Seafood, champagne and bûche de Noël: A look at France’s traditional Christmas feast",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "96f8d7fa566f44951216c3c295f1ef49d5999cd2781ef2d4244269d127c9104f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "具体原文访问失败，未核读正文，保留待复查。",
-      "retry_at": "2026-12-28T08:53:35.206000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:1e0456bd8b08b9c59c55ed04",
-      "title": "Borno targets Almajirai with 29 Islamic colleges",
-      "urls": [
-        "https://punchng.com/borno-targets-almajirai-with-29-islamic-colleges/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1b5e862f57d7246cebd29f346940b03d7cfcd7230dd2acea83fa9735b9960c4b"
-      ],
-      "observations": [
-        {
-          "input_id": "afe11f020c9fffd83da2cec8311cbf04c28389365a649c397a6589c253dfeb68",
-          "version": "1b5e862f57d7246cebd29f346940b03d7cfcd7230dd2acea83fa9735b9960c4b",
-          "title": "Borno targets Almajirai with 29 Islamic colleges",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "afe11f020c9fffd83da2cec8311cbf04c28389365a649c397a6589c253dfeb68"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读Punch正文，已有两所开设、29所为计划；来源域名未登记，仍需登记来源或官方替代。",
-      "retry_at": "2026-12-28T08:53:35.206000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T00:36:06+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
-      "lead_id": "lead:5c2708912fdb7921e9cb94a5",
-      "title": "Nigeria’s FX turnover rebounds to $14.86bn",
-      "urls": [
-        "https://punchng.com/nigerias-fx-turnover-rebounds-to-14-86bn/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ae28d1c0c59aa13f0052ba73ab3f26f6a81232eaaff14b51cf022b2431ab330b"
-      ],
-      "observations": [
-        {
-          "input_id": "eed3242147e3b9c206a95d846b0a93aa90b343d778831bdfd2d1ae332ac9c249",
-          "version": "ae28d1c0c59aa13f0052ba73ab3f26f6a81232eaaff14b51cf022b2431ab330b",
-          "title": "Nigeria’s FX turnover rebounds to $14.86bn",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "eed3242147e3b9c206a95d846b0a93aa90b343d778831bdfd2d1ae332ac9c249"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读Punch 25日正文，统计为11月市场成交额，需取得FMDQ原始发布或已登记来源具体报道；Punch域名不在当前证据政策登记。",
-      "retry_at": "2026-12-28T08:56:13.386000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T00:35:14+00:00",
-      "first_seen_at": "2026-12-25T00:06:08+00:00"
-    },
-    {
       "lead_id": "lead:1d57758e2608969f4886bde7",
       "title": "Trump says he will not veto chip export control bill",
       "urls": [
@@ -1080728,45 +1080769,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-14T00:54:59.822000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:24375f1e9bd4d46d974dc324",
-      "title": "Corruption is theft from ordinary Solomon Islanders",
-      "urls": [
-        "https://www.sibconline.com.sb/corruption-is-theft-from-ordinary-solomon-islanders/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654"
-      ],
-      "observations": [
-        {
-          "input_id": "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e",
-          "version": "446e98a1565a6b05e44fcf7fd546f9f4a632853ffc54392f77f4b1434fa7d654",
-          "title": "Corruption is theft from ordinary Solomon Islanders",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "46137a5ec71032bc48c38ab134a51747299f21592e1b8658aea0a98783ea5e1e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮再次打开具体原文，网页工具返回不可访问；无法验证新事实，原暂缓原因未解除。",
-      "retry_at": "2026-12-28T08:53:35.206000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

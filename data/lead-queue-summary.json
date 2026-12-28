@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:30:39+00:00",
+  "generated_at": "2026-12-28T08:57:05+00:00",
   "counts": {
-    "held": 77,
-    "pending": 26281,
-    "processed": 862,
-    "recheck_due": 216,
-    "retry_due": 325,
-    "update_candidate": 36
+    "held": 68,
+    "pending": 26280,
+    "processed": 858,
+    "recheck_due": 220,
+    "retry_due": 334,
+    "update_candidate": 37
   },
   "items": [
     {
@@ -83,6 +83,47 @@
       "retry_at": null,
       "related_event_ids": [
         "20261227-yemen-sanaa-saudi-strike-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-28T06:05:11+00:00",
+      "first_seen_at": "2026-12-28T06:05:11+00:00"
+    },
+    {
+      "lead_id": "lead:0adb6f0d9aa8178f2119c02e",
+      "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f0bbe441c8c56fb9245f3f33b7702af60aa0cb284f792cb7f0c9c6513f864e10"
+      ],
+      "observations": [
+        {
+          "input_id": "126a1d35d389357b62e9c4c2555f0cbe68c1267fe27e957ac1b8aea6e2fe25e6",
+          "version": "f0bbe441c8c56fb9245f3f33b7702af60aa0cb284f792cb7f0c9c6513f864e10",
+          "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "126a1d35d389357b62e9c4c2555f0cbe68c1267fe27e957ac1b8aea6e2fe25e6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261228-iran-hormuz-tanker-mine-claim"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -208,6 +249,166 @@
       "first_seen_at": "2026-12-28T03:41:57+00:00"
     },
     {
+      "lead_id": "lead:3222e930a1cddd3ccf7423a3",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2"
+      ],
+      "observations": [
+        {
+          "input_id": "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2",
+          "version": "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2",
+          "title": "Israel releases footage of deadly airstrike in southern Syria",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频链接不可访问；核读AA27日叙南军事声明，尚无法确认是否同一空袭。",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:41+00:00",
+      "first_seen_at": "2026-12-27T05:31:41+00:00"
+    },
+    {
+      "lead_id": "lead:6e1ed23ae298c8ce83b3000e",
+      "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israeli-army-claims-to-have-killed-hezbollah-chief-of-staff-in-airstrike-/4172076"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f6d57fa81452b1e37d3ae8d71f396785b292d86fbe10b0d85e7b05539e7d0351"
+      ],
+      "observations": [
+        {
+          "input_id": "df9c9bd34e4b253c96448aa6834e96708d42da3fd4d105b7e3ff572b8714f164",
+          "version": "f6d57fa81452b1e37d3ae8d71f396785b292d86fbe10b0d85e7b05539e7d0351",
+          "title": "Israeli army claims to have killed Hezbollah chief of staff in airstrike",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "df9c9bd34e4b253c96448aa6834e96708d42da3fd4d105b7e3ff572b8714f164"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T08:56:13.386000+00:00",
+      "related_event_ids": [
+        "20261226-israel-hezbollah-chief-staff-strike-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:41+00:00",
+      "first_seen_at": "2026-12-27T05:31:41+00:00"
+    },
+    {
+      "lead_id": "lead:a879fd8c99a612bdfb1e5494",
+      "title": "外交部：台灣管轄東部海域逾70年 中國破壞區域安全",
+      "urls": [
+        "https://www.cna.com.tw/news/aipl/202612270072.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "37b17507e862148c3097c7af67405a2cdaae7ca799805c1f4b560debd090b28f"
+      ],
+      "observations": [
+        {
+          "input_id": "6081958fbf3916c6b0ffdd764e52a6437821a704443c56e70d2b74e4d64184ed",
+          "version": "37b17507e862148c3097c7af67405a2cdaae7ca799805c1f4b560debd090b28f",
+          "title": "外交部：台灣管轄東部海域逾70年 中國破壞區域安全",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "6081958fbf3916c6b0ffdd764e52a6437821a704443c56e70d2b74e4d64184ed"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [
+        "20261223-taiwan-east-maritime-enforcement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:41+00:00",
+      "first_seen_at": "2026-12-27T05:31:41+00:00"
+    },
+    {
+      "lead_id": "lead:1bd15250db5d0c42a1281912",
+      "title": "Hackers 'retrieve information' in attack on police system",
+      "urls": [
+        "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86"
+      ],
+      "observations": [
+        {
+          "input_id": "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551",
+          "version": "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86",
+          "title": "Hackers 'retrieve information' in attack on police system",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "RNZ原文robots阻塞；替代Bernama转载新华社已读，尚未取得已登记来源具体全文或官方原文。",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:39+00:00",
+      "first_seen_at": "2026-12-27T05:31:39+00:00"
+    },
+    {
       "lead_id": "lead:0819e146eefe12457d1a001f",
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "urls": [
@@ -286,10 +487,10 @@
       "first_seen_at": "2026-12-26T23:37:46+00:00"
     },
     {
-      "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "lead_id": "lead:48b5a8d95b3d073234c8fa4c",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -297,38 +498,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ede8b60219db5df4d237b26169d8be849251b4c5438bf3709997138589558037"
+        "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17"
       ],
       "observations": [
         {
-          "input_id": "bfdae7bb8b14b7a9eabce3290e0842d20bcb40c756a120310be44d0a3b3d8a0e",
-          "version": "ede8b60219db5df4d237b26169d8be849251b4c5438bf3709997138589558037",
-          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "input_id": "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a",
+          "version": "9ab8f293c82eff943644600a88ba287eb1ff64e517de24124cca151d23f34d17",
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "bfdae7bb8b14b7a9eabce3290e0842d20bcb40c756a120310be44d0a3b3d8a0e"
+        "37f86d80ef462b36000ed8f67e65a5ca039477146f040f119d85fa79c24df89a"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "本轮打开半岛电视台具体视频报道失败，未取得可比对正文。",
-      "retry_at": "2026-12-27T23:07:50.571000+00:00",
+      "reason": "带RSS参数原页不可访问；相同标题及去参数URL已在原事件核读存档，无法检查此版本是否更新正文。",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:23+00:00",
-      "first_seen_at": "2026-12-25T21:16:23+00:00"
+      "latest_observed_at": "2026-12-26T03:34:58+00:00",
+      "first_seen_at": "2026-12-26T03:34:58+00:00"
     },
     {
-      "lead_id": "lead:3702e3b333cf3e79e0f0313b",
-      "title": "Russians Attack Evacuation Vehicle in Zaporizhzhia Region Despite ‘Christmas Truce’",
+      "lead_id": "lead:3e2e271b605b4e7ad0fb300c",
+      "title": "Fear and grief in Bara after suicide attack on funeral congregation",
       "urls": [
-        "https://en.lb.ua/news/2026/12/25/56198_russians_attack_evacuation.html"
+        "https://www.dawn.com/news/2053875"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -336,38 +537,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c7f49c347815bf1668604b5722a5605a353e93d5034b25316e24b3f6fafc916d"
+        "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc"
       ],
       "observations": [
         {
-          "input_id": "19ee9d508bac1996e447567e112e3c571509ecd27929002313713c2524e1ddde",
-          "version": "c7f49c347815bf1668604b5722a5605a353e93d5034b25316e24b3f6fafc916d",
-          "title": "Russians Attack Evacuation Vehicle in Zaporizhzhia Region Despite ‘Christmas Truce’",
+          "input_id": "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a",
+          "version": "087a9d6ab6238e413539c69eb0d3e5ac74fc4f0642b34db7a868863c4dcf83fc",
+          "title": "Fear and grief in Bara after suicide attack on funeral congregation",
           "needs_review": true,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "19ee9d508bac1996e447567e112e3c571509ecd27929002313713c2524e1ddde"
+        "b59a7a59465c818b600a76b11fa1aa521ec558926687b7d1fcf9e2dca2969b5a"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "实际核读LB于25日转述乌军旅级声明，系具体撤离车辆遇袭主张，区别于停火整体数据。LB未登记，未获已登记来源或官方原文充分支持，不作为确认事实。",
-      "retry_at": "2026-12-27T09:04:47.137000+00:00",
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T08:50:29.773000+00:00",
+      "related_event_ids": [
+        "20261225-pakistan-khyber-attack-investigation-arrests"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
-      "lead_id": "lead:53342f67556d9fd13b63584f",
-      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+      "lead_id": "lead:6f71bd154c625ff6ffd57948",
+      "title": "Tarifele pentru rovinietă vor fi majorate",
       "urls": [
-        "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
+        "https://www.romania-actualitati.ro/stiri/tarifele-pentru-rovinieta-vor-fi-majorate-id239625.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -375,116 +578,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123"
+        "aa171ff4563f3ca50ba8e8a19cf671d0795e0367f0ecf5470f77b423cb0f2452"
       ],
       "observations": [
         {
-          "input_id": "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936",
-          "version": "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123",
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+          "input_id": "3cd616cdb762b5573138a20f07ede5c5c51fc30637576108cc4a66379dbdc6ba",
+          "version": "aa171ff4563f3ca50ba8e8a19cf671d0795e0367f0ecf5470f77b423cb0f2452",
+          "title": "Tarifele pentru rovinietă vor fi majorate",
           "needs_review": true,
-          "decision": "held"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936"
+        "3cd616cdb762b5573138a20f07ede5c5c51fc30637576108cc4a66379dbdc6ba"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "PBS具体原文访问失败，未取得可比对全文。",
-      "retry_at": "2026-12-27T23:07:50.571000+00:00",
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:5ed51607b025531e9a8ac168",
-      "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
-      "urls": [
-        "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949"
-      ],
-      "observations": [
-        {
-          "input_id": "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1",
-          "version": "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949",
-          "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "PBS具体报道访问失败，未取得古巴民生及制裁增量证据。",
-      "retry_at": "2026-12-27T23:07:50.571000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:166781f735b73bbfb9f01db4",
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-      "urls": [
-        "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5"
-      ],
-      "observations": [
-        {
-          "input_id": "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497",
-          "version": "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5",
-          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "CBC具体URL无法访问；已找到AP/Reuters同主题报道，尚不能核实CBC版本具体增量。",
-      "retry_at": "2026-12-28T04:55:36.103000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
+      "priority_hint": 0,
+      "priority_reason": "routine",
       "latest_observed_at": "2026-12-25T12:33:28+00:00",
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:45c580e31dfa12ef49c9e059",
-      "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
+      "lead_id": "lead:70e23d123952f3511c0cbc04",
+      "title": "Two buses torched in Shariatpur",
       "urls": [
-        "https://en.lb.ua/news/2026/12/25/56118_russian_drone_attacks_man_moped.html"
+        "https://www.thedailystar.net/news/crime-justice/news/two-buses-torched-shariatpur-4369296"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -492,38 +617,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708"
+        "9b87b7bd283602c31ebc4e948859d7051da61d13e2aa13b2d84f60889f421f74"
       ],
       "observations": [
         {
-          "input_id": "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02",
-          "version": "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708",
-          "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
+          "input_id": "e59c0dd3c4951749fb250061a780b2a9de530b37f07e7ea3ff88eaf05c7ff38a",
+          "version": "9b87b7bd283602c31ebc4e948859d7051da61d13e2aa13b2d84f60889f421f74",
+          "title": "Two buses torched in Shariatpur",
           "needs_review": true,
-          "decision": "held"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02"
+        "e59c0dd3c4951749fb250061a780b2a9de530b37f07e7ea3ff88eaf05c7ff38a"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "已核读LB.ua正文，报道引述赫尔松地方军事管理部门通报；该域名不在当前证据登记名单，且待核对是否应并入停火事件。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
+      "priority_hint": 0,
+      "priority_reason": "routine",
       "latest_observed_at": "2026-12-25T12:33:28+00:00",
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:50c0e59277795ea96b71b05f",
-      "title": "India news: Indian sailors missing after attack off Oman",
+      "lead_id": "lead:71b90ef46d1b1dac347715e0",
+      "title": "Rwanda: Rilima Orthopedic Hospital Set for Relocation",
       "urls": [
-        "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
+        "https://allafrica.com/stories/202612240489.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -531,38 +656,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9"
+        "44c8f73ef6f15a594b81bdff3247deacebd6b6dcaeafebd046f2ea9f88a04266"
       ],
       "observations": [
         {
-          "input_id": "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373",
-          "version": "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9",
-          "title": "India news: Indian sailors missing after attack off Oman",
+          "input_id": "a882dbc1c17a5c94f5d6e1d434e42dcb93b4806fefb66764a7a840ac7d0ac74d",
+          "version": "44c8f73ef6f15a594b81bdff3247deacebd6b6dcaeafebd046f2ea9f88a04266",
+          "title": "Rwanda: Rilima Orthopedic Hospital Set for Relocation",
           "needs_review": true,
-          "decision": "held"
+          "decision": null
         }
       ],
       "candidate_ids": [
-        "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373"
+        "a882dbc1c17a5c94f5d6e1d434e42dcb93b4806fefb66764a7a840ac7d0ac74d"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "DW具体直播页不可访问；另找到12月14日及24日不同船舶事件，需核读具体船名及日期后匹配。",
-      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
+      "priority_hint": 0,
+      "priority_reason": "routine",
       "latest_observed_at": "2026-12-25T12:33:28+00:00",
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:15f5d1820362e34c32e7b0cc",
-      "title": "Rare rainforest restored thanks to half a century of pulling weeds",
+      "lead_id": "lead:71e78614dd6d87a2f983d65d",
+      "title": "Unitățile medico-sanitare funcționează în regim adaptat perioadei de sărbători",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742"
+        "https://www.romania-actualitati.ro/stiri/romania/unitatile-medico-sanitare-functioneaza-in-regim-adaptat-perioadei-de-sarbatori-id239629.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -570,19 +695,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d607df99b39bcc645dd47cf85519f41e943a9144b3b1e3fd8c0d1c530aef1e69"
+        "563d5251b09839bdaa19df029389df3cb9f1f3a5f4a41c798f933fcf02c61513"
       ],
       "observations": [
         {
-          "input_id": "7f445aa2ce620fc72231abc13e25ee48761d98c4c8bba0054cfbba07509860db",
-          "version": "d607df99b39bcc645dd47cf85519f41e943a9144b3b1e3fd8c0d1c530aef1e69",
-          "title": "Rare rainforest restored thanks to half a century of pulling weeds",
+          "input_id": "96f02af9298a300e6a090e28a4b87fdc2d8375a0c54b6eba7037d308f2f3f96e",
+          "version": "563d5251b09839bdaa19df029389df3cb9f1f3a5f4a41c798f933fcf02c61513",
+          "title": "Unitățile medico-sanitare funcționează în regim adaptat perioadei de sărbători",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7f445aa2ce620fc72231abc13e25ee48761d98c4c8bba0054cfbba07509860db"
+        "96f02af9298a300e6a090e28a4b87fdc2d8375a0c54b6eba7037d308f2f3f96e"
       ],
       "channels": [
         "discovery"
@@ -594,14 +719,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:172644fd6bdb0920a9d73573",
-      "title": "Nigeria’s strength lies in unity, not religious differences — Gombe gov",
+      "lead_id": "lead:7232d970c023aa8a92d0dab7",
+      "title": "Data risk looms for 300k Japanese after hack",
       "urls": [
-        "https://punchng.com/nigerias-strength-lies-in-unity-not-religious-differences-gombe-gov/"
+        "https://news.rthk.hk/rthk/en/component/k2/1882841-20261225.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -609,19 +734,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "efe9a709c24dd55fe0dc8c2b43ff200e6484a6c5adced422bb53ebb63e732fc3"
+        "7fd9061a486d0cdc9b3331e19aebdca98749008b275020fe799f660e9fda3bb1"
       ],
       "observations": [
         {
-          "input_id": "d0cb5567ce7387359bce973ec1173892c0442f685bd52805324e55d0ac25cfc3",
-          "version": "efe9a709c24dd55fe0dc8c2b43ff200e6484a6c5adced422bb53ebb63e732fc3",
-          "title": "Nigeria’s strength lies in unity, not religious differences — Gombe gov",
+          "input_id": "5b2cfe69173b6ed901d5fb93d7b5dde3d572323d81ef82f4c0eedfcf3061f6c6",
+          "version": "7fd9061a486d0cdc9b3331e19aebdca98749008b275020fe799f660e9fda3bb1",
+          "title": "Data risk looms for 300k Japanese after hack",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d0cb5567ce7387359bce973ec1173892c0442f685bd52805324e55d0ac25cfc3"
+        "5b2cfe69173b6ed901d5fb93d7b5dde3d572323d81ef82f4c0eedfcf3061f6c6"
       ],
       "channels": [
         "discovery"
@@ -633,14 +758,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T22:13:58+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:175cb11503a70436ef062420",
-      "title": "Woman Killed in Kyiv Coffee Shop Explosion",
+      "lead_id": "lead:727e2bd5fa322d90a805918e",
+      "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
       "urls": [
-        "https://en.lb.ua/news/2026/12/25/56182_woman_killed_kyiv_coffee_shop.html"
+        "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -648,19 +773,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5fe0a6db8dea0b5e9667b139f1755161bf7fef75ebf2d2f2606f1696c15f9f4c"
+        "d73bb40721b667c025fe3bca9be3c25c37b7f9b4c7e90e23969a854ed00d1f7e"
       ],
       "observations": [
         {
-          "input_id": "a2b4e99ebc0a282f49bad6246e0a8d405057cfcebf200f116534f022cbeed53c",
-          "version": "5fe0a6db8dea0b5e9667b139f1755161bf7fef75ebf2d2f2606f1696c15f9f4c",
-          "title": "Woman Killed in Kyiv Coffee Shop Explosion",
+          "input_id": "b56e0e98d62bf3f533b61b124148b92228bb28dfc68144fd0f74cc3eaa7b94fd",
+          "version": "d73bb40721b667c025fe3bca9be3c25c37b7f9b4c7e90e23969a854ed00d1f7e",
+          "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a2b4e99ebc0a282f49bad6246e0a8d405057cfcebf200f116534f022cbeed53c"
+        "b56e0e98d62bf3f533b61b124148b92228bb28dfc68144fd0f74cc3eaa7b94fd"
       ],
       "channels": [
         "discovery"
@@ -672,153 +797,36 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:18967fb65c27cdf777fff962",
-      "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
-      "urls": [
-        "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b665cef7a4c974f5c71c043dbf8d401eac5e73b7909c0c326007eb3a92ced946"
-      ],
-      "observations": [
-        {
-          "input_id": "cdcdf21b346b040c0365398580656c3a3a6ab220e3adcd57e035efa6ffe384c3",
-          "version": "b665cef7a4c974f5c71c043dbf8d401eac5e73b7909c0c326007eb3a92ced946",
-          "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "cdcdf21b346b040c0365398580656c3a3a6ab220e3adcd57e035efa6ffe384c3"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:19c443071bb8b916245beb24",
-      "title": "N-HYPPADEC disburses N98.5m in business grants to 1,970 Nasarawa residents",
-      "urls": [
-        "https://punchng.com/n-hyppadec-disburses-n98-5m-in-business-grants-to-1970-nasarawa-residents/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "124df8096d74a7d327b05cfd606ef9cd7908f04b77c6feb705ec32345422db10"
-      ],
-      "observations": [
-        {
-          "input_id": "351418c431c88493dee44327c36915d333cc9eee30c60ae201011892607b2af0",
-          "version": "124df8096d74a7d327b05cfd606ef9cd7908f04b77c6feb705ec32345422db10",
-          "title": "N-HYPPADEC disburses N98.5m in business grants to 1,970 Nasarawa residents",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "351418c431c88493dee44327c36915d333cc9eee30c60ae201011892607b2af0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
-    },
-    {
-      "lead_id": "lead:1af91d63557057353a2df275",
-      "title": "Calabar stampede: Amnesty demands probe, says 19 deaths avoidable",
-      "urls": [
-        "https://punchng.com/calabar-stampede-amnesty-demands-probe-says-19-deaths-avoidable/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9509a333cd9e6d938bfe894b3990a65aee1b94189d8b5450fd58cad4d4f21c46"
-      ],
-      "observations": [
-        {
-          "input_id": "fffabeca906b20dcedf5cbb89b09b01c230c1cee6d93b3cf1488d2f37fc180e0",
-          "version": "9509a333cd9e6d938bfe894b3990a65aee1b94189d8b5450fd58cad4d4f21c46",
-          "title": "Calabar stampede: Amnesty demands probe, says 19 deaths avoidable",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "fffabeca906b20dcedf5cbb89b09b01c230c1cee6d93b3cf1488d2f37fc180e0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     }
   ],
-  "remaining_actionable": 26838,
+  "remaining_actionable": 26851,
   "priority_item_ids": [
     "lead:826f879836dbdcf6db0e3281",
     "lead:0503016264bfb3110b135f44",
+    "lead:0adb6f0d9aa8178f2119c02e",
     "lead:3cabda6f3dd21110cb5ac4ce",
     "lead:47b2e3943a1214240dcb9871",
     "lead:f279182f7b6f9e2b8715aae1",
+    "lead:3222e930a1cddd3ccf7423a3",
+    "lead:6e1ed23ae298c8ce83b3000e",
+    "lead:a879fd8c99a612bdfb1e5494",
+    "lead:1bd15250db5d0c42a1281912",
     "lead:0819e146eefe12457d1a001f",
     "lead:830d8a88a1a3866997a53a6b",
-    "lead:95ce1285f4e54ee9fadadcfa",
-    "lead:3702e3b333cf3e79e0f0313b",
-    "lead:53342f67556d9fd13b63584f",
-    "lead:5ed51607b025531e9a8ac168",
-    "lead:166781f735b73bbfb9f01db4",
-    "lead:45c580e31dfa12ef49c9e059",
-    "lead:50c0e59277795ea96b71b05f"
+    "lead:48b5a8d95b3d073234c8fa4c",
+    "lead:3e2e271b605b4e7ad0fb300c"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:15f5d1820362e34c32e7b0cc",
-    "lead:172644fd6bdb0920a9d73573",
-    "lead:175cb11503a70436ef062420",
-    "lead:18967fb65c27cdf777fff962",
-    "lead:19c443071bb8b916245beb24",
-    "lead:1af91d63557057353a2df275"
+    "lead:6f71bd154c625ff6ffd57948",
+    "lead:70e23d123952f3511c0cbc04",
+    "lead:71b90ef46d1b1dac347715e0",
+    "lead:71e78614dd6d87a2f983d65d",
+    "lead:7232d970c023aa8a92d0dab7",
+    "lead:727e2bd5fa322d90a805918e"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124891
+  "rotation_cycle": 124892
 }

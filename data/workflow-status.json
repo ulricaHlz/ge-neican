@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T15:34:35+00:00",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:56:59+00:00",
+  "date": "2026-12-29",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 63,
-      "pending": 26597,
-      "processed": 883,
-      "recheck_due": 218,
-      "retry_due": 346,
+      "held": 52,
+      "pending": 26923,
+      "processed": 878,
+      "recheck_due": 223,
+      "retry_due": 357,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-28T15:34:35+00:00",
+    "generated_at": "2026-12-28T18:56:59+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 415,
-      "due": 400,
+      "due": 415,
       "closed": 315
     },
     "due_items": [
@@ -342,7 +342,7 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 388
+    "remaining_due": 403
   },
   "latest_editorial": {
     "audit_file": "data/editorial-runs/20261228-2050-evening-d.json",
@@ -353,68 +353,68 @@
     "rejected_count": 1
   },
   "daily_coverage": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 13,
-        "recent_new_events": 11,
-        "older_backfills": 2,
-        "earlier_event_dates": 12,
-        "updated_events": 8,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "欧洲": {
-        "new_publications": 6,
-        "recent_new_events": 4,
-        "older_backfills": 2,
-        "earlier_event_dates": 4,
-        "updated_events": 4,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "美洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
-        "updated_events": 5,
-        "history_enriched_events": 1,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 4
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "非洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 0,
+        "recent_new_events": 0,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
-        "updated_events": 1,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
-        "older_backfills": 1,
-        "earlier_event_dates": 2,
-        "updated_events": 4,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,
@@ -425,45 +425,22 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261223-finland-suspected-russian-missile-intercept",
-        "20261224-russia-ukraine-christmas-truce",
-        "20261226-poland-russian-drone-crash-statement",
-        "20261227-russia-putin-europe-relations-peace-statement",
-        "20261227-ukraine-domestic-missile-operation-claim",
-        "20261228-germany-arms-export-approvals-2026",
-        "20261228-slovakia-fico-putin-talks"
-      ],
-      "distinct_events": 7,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [
-        "20261226-iran-us-ceasefire-talks-stalled",
-        "20261226-iraq-security-alert-militia-threat",
-        "20261226-lebanon-beirut-airport-suspension-announcement",
-        "20261227-gaza-casualty-medics-statements",
-        "20261227-iran-us-drone-downing-claim",
-        "20261227-oman-khasab-tanker-incident-ukmto",
-        "20261228-germany-arms-export-approvals-2026",
-        "20261228-iran-hormuz-tanker-mine-claim"
-      ],
-      "distinct_events": 8,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [
-        "20261219-yemen-taiz-humanitarian-access-appeal",
-        "20261227-gaza-casualty-medics-statements",
-        "20261227-saudi-jeddah-transformer-attack-claim",
-        "20261227-yemen-sanaa-saudi-strike-claim",
-        "20261227-yemen-taiz-market-strike-disputed"
-      ],
-      "distinct_events": 5,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     }
   },
   "audio": {
@@ -508,18 +485,28 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-28T15:34:35+00:00",
+    "generated_at": "2026-12-28T18:56:58+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 6,
-      "ok": 22,
+      "ok": 21,
       "stale": 11,
-      "error": 14,
+      "error": 15,
       "freshness_unknown": 17,
       "blocked": 4,
       "dated_index": 6
     },
     "attention": [
+      {
+        "source_id": "AF_ALL",
+        "status": "error",
+        "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+        "error": "URLError: <urlopen error [Errno 111] Connection refused>",
+        "environment": "GitHub Actions",
+        "last_attempt_at": "2026-12-28T18:55:52+00:00",
+        "retry_after": null,
+        "consecutive_failures": 1
+      },
       {
         "source_id": "AF_AN",
         "status": "empty",
@@ -536,7 +523,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-28T12:35:51+00:00",
+        "last_attempt_at": "2026-12-28T18:55:52+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -556,9 +543,9 @@
         "url": "https://www.abs.gov.au/media-centre/media-releases",
         "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-27T15:16:10+00:00",
-        "retry_after": "2026-12-28T15:16:10+00:00",
-        "consecutive_failures": 9
+        "last_attempt_at": "2026-12-28T18:55:52+00:00",
+        "retry_after": "2026-12-29T18:55:52+00:00",
+        "consecutive_failures": 10
       },
       {
         "source_id": "AU_FM",
@@ -586,7 +573,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-28T12:35:51+00:00",
+        "last_attempt_at": "2026-12-28T18:55:52+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -606,9 +593,9 @@
         "url": "https://acp.cd/",
         "error": "HTTPError: HTTP Error 503: Service Unavailable",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-28T12:35:51+00:00",
+        "last_attempt_at": "2026-12-28T18:55:52+00:00",
         "retry_after": null,
-        "consecutive_failures": 1
+        "consecutive_failures": 2
       },
       {
         "source_id": "CL_EMOL",
@@ -629,19 +616,9 @@
         "last_attempt_at": "2026-12-28T03:41:57+00:00",
         "retry_after": "2026-12-29T03:41:57+00:00",
         "consecutive_failures": 21
-      },
-      {
-        "source_id": "CN",
-        "status": "manual_pending",
-        "url": "https://www.mfa.gov.cn/",
-        "error": null,
-        "environment": "GitHub Actions",
-        "last_attempt_at": null,
-        "retry_after": null,
-        "consecutive_failures": 0
       }
     ],
-    "remaining_attention": 44,
+    "remaining_attention": 45,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {

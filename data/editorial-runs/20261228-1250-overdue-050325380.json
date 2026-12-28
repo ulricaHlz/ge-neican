@@ -1,0 +1,44 @@
+{
+  "run_id": "20261228-1250-overdue-050325380",
+  "input_file": "20261228-1250-overdue-050325380.json",
+  "input_hash": "2e106965230b83dcfdb7349bd0977b79c8863e0a6f53082d3c2bc6f93690b86c",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-28T05:03:25.380Z",
+  "processed_at": "2026-12-28T05:03:57+00:00",
+  "coverage_notes": "额外复核到期旧暂缓一项，三篇原文确认直接前情，仅补历史，不能计入今日新增或实质更新。",
+  "decisions": [
+    {
+      "lead_id": "lead:041039d2bf6408e5c15a2b3b",
+      "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
+      "reason": "到期复查实际阅读三篇原文，证实为已公开12月8日移交事件的直接前情；本批history_enrichment补入历史，不作为独立最新新闻再次发布。",
+      "candidate_ids": [
+        "lead:041039d2bf6408e5c15a2b3b",
+        "62f8aac5f4dcfb2031172b65ba24884d334cf1da29ee723a772e6e4c70beaa43"
+      ],
+      "lead_versions": [
+        "b2f4420879d3919c704290cb2b58750aa47e5ff1da7bfbc63a42768c52abcc6e"
+      ],
+      "sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1880662-20261208.htm"
+        },
+        {
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-transfere-da-bolivia-para-o-brasil-lideranca-criminosa-foragida-ha-quase-dez-anos"
+        },
+        {
+          "url": "https://unitel.bo/noticias/agencias/bolivia-expulsa-a-jefe-criminal-brasileno-a-quien-hombres-armados-intentaron-sacar-de-una-clinica-EM25387311"
+        }
+      ],
+      "related_event_id": "20261208-brazil-bolivia-fugitive-transfer",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261208-brazil-bolivia-fugitive-transfer",
+      "title": "巴西警方称与玻利维亚合作，将长期在逃的跨境贩毒嫌疑人移交回国",
+      "decision": "approved",
+      "reason": "补充移交事件直接前情，解释跨境执法合作的背景；无今日新进展。",
+      "approval_file": "editorial-ab6684da29a986fa55d14bfb.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

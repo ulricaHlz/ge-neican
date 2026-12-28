@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T05:01:22+00:00",
+  "generated_at": "2026-12-28T05:04:04+00:00",
   "counts": {
     "held": 78,
     "pending": 26133,
-    "processed": 856,
+    "processed": 857,
     "recheck_due": 216,
-    "retry_due": 326,
+    "retry_due": 325,
     "update_candidate": 39
   },
   "entries": [
@@ -17669,45 +17669,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-08T09:13:28+00:00",
       "first_seen_at": "2026-12-08T09:13:28+00:00"
-    },
-    {
-      "lead_id": "lead:041039d2bf6408e5c15a2b3b",
-      "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1880662-20261208.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b2f4420879d3919c704290cb2b58750aa47e5ff1da7bfbc63a42768c52abcc6e"
-      ],
-      "observations": [
-        {
-          "input_id": "62f8aac5f4dcfb2031172b65ba24884d334cf1da29ee723a772e6e4c70beaa43",
-          "version": "b2f4420879d3919c704290cb2b58750aa47e5ff1da7bfbc63a42768c52abcc6e",
-          "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "62f8aac5f4dcfb2031172b65ba24884d334cf1da29ee723a772e6e4c70beaa43"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际核读RTHK的AFP报道，嫌疑人与2017逃亡、2026年10月在玻被捕的原巴西移交记录高度吻合，但原政府公告未明确姓名；需确认医院事件和移交的关联及时间，不重复建档。",
-      "retry_at": "2026-12-14T04:49:39.932000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:50:28+00:00",
-      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
       "lead_id": "lead:9fb43be062eeb446def0323b",
@@ -1066735,6 +1066696,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T08:29:42+00:00",
       "first_seen_at": "2026-12-08T08:29:42+00:00"
+    },
+    {
+      "lead_id": "lead:041039d2bf6408e5c15a2b3b",
+      "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1880662-20261208.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b2f4420879d3919c704290cb2b58750aa47e5ff1da7bfbc63a42768c52abcc6e"
+      ],
+      "observations": [
+        {
+          "input_id": "62f8aac5f4dcfb2031172b65ba24884d334cf1da29ee723a772e6e4c70beaa43",
+          "version": "b2f4420879d3919c704290cb2b58750aa47e5ff1da7bfbc63a42768c52abcc6e",
+          "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "62f8aac5f4dcfb2031172b65ba24884d334cf1da29ee723a772e6e4c70beaa43"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T05:03:25.380000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
       "lead_id": "lead:0d373e960e04bb7110d134e5",

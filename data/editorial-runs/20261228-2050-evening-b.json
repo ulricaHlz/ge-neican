@@ -1,0 +1,301 @@
+{
+  "run_id": "20261228-2050-evening-b",
+  "input_file": "20261228-2050-evening-b.json",
+  "input_hash": "7d3c9e18104ccc514ea275cb76e77cb6d35152a631256a3a95593dff9da3194f",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-28T12:56:33.071Z",
+  "processed_at": "2026-12-28T12:57:17+00:00",
+  "coverage_notes": {
+    "scope": "初始20项的剩余14项逐项取得审核决定；另核读Dawn六国声明、FBC选务新进展。人民网旧稿保留18日日期。",
+    "relay": "未收到本轮跨聊天成功检查点，source_resolution_ids为空；直接检索补漏。",
+    "regions": "非洲联合声明与大洋洲选务是既有事件更新；额外检索RNZ、ABC、FBC和非洲区域来源；RNZ robots阻塞，不能虚增近期独立新闻。",
+    "theaters": "俄乌：LB.ua与PBS原页失败或来源门禁，半岛视频页无实质新增。美以伊及胡塞沙特见首批。"
+  },
+  "decisions": [
+    {
+      "candidate_ids": [
+        "lead:6eb5a205d6086043115b66f2",
+        "dc9e665bf66181b9e91b3eabd8d195caedd69487d55941599faad46c2cd1e494"
+      ],
+      "lead_versions": [
+        "dd5dc85c984227f43aefc202c3065f80260fb7ef59d4e147a093d02f98618af7"
+      ],
+      "lead_id": "lead:6eb5a205d6086043115b66f2",
+      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "reason": "半岛电视台独立视频页无法打开，直播页仅展示视频标题；无实际讲话全文。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
+        }
+      ],
+      "retry_at": "2026-12-29T00:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "candidate_ids": [
+        "lead:7220cd9b3113ad1c97a6c67b",
+        "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56"
+      ],
+      "lead_versions": [
+        "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5"
+      ],
+      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
+      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
+      "reason": "LB.ua具体报道打开失败，不能仅据标题核实斯摩棱斯克现场及责任。",
+      "sources": [
+        {
+          "url": "https://en.lb.ua/news/2026/12/28/56540_russia_reports_drone_attack.html"
+        }
+      ],
+      "retry_at": "2026-12-29T00:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "candidate_ids": [
+        "lead:e7c66dec757cd550602f1f78",
+        "8ca838c23babc6ad4b0491d2e5eb590e46f81de823604833cefad0e0203aa899"
+      ],
+      "lead_versions": [
+        "2f795afa69d33bfe5f5240d9f1e2c5f02c36abb84ebea525844d37603e9ab5d9"
+      ],
+      "lead_id": "lead:e7c66dec757cd550602f1f78",
+      "title": "Cuba attack: US history of military interventions in Latin America",
+      "reason": "Punch历史综述原页不可访问；不据标题填历史节点。",
+      "sources": [
+        {
+          "url": "https://punchng.com/cuba-attack-us-history-of-military-interventions-in-latin-america/"
+        }
+      ],
+      "retry_at": "2026-12-29T00:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "candidate_ids": [
+        "lead:3702e3b333cf3e79e0f0313b",
+        "19ee9d508bac1996e447567e112e3c571509ecd27929002313713c2524e1ddde"
+      ],
+      "lead_versions": [
+        "c7f49c347815bf1668604b5722a5605a353e93d5034b25316e24b3f6fafc916d"
+      ],
+      "lead_id": "lead:3702e3b333cf3e79e0f0313b",
+      "title": "Russians Attack Evacuation Vehicle in Zaporizhzhia Region Despite ‘Christmas Truce’",
+      "reason": "LB.ua正文引述乌军第65旅，具体袭击为新细节，但域名未登记且未核得登记来源原文，继续暂缓。",
+      "sources": [
+        {
+          "url": "https://en.lb.ua/news/2026/12/25/56198_russians_attack_evacuation.html"
+        }
+      ],
+      "related_event_id": "20261224-russia-ukraine-christmas-truce",
+      "retry_at": "2026-12-29T00:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "candidate_ids": [
+        "lead:53342f67556d9fd13b63584f",
+        "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936"
+      ],
+      "lead_versions": [
+        "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123"
+      ],
+      "lead_id": "lead:53342f67556d9fd13b63584f",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+      "reason": "PBS具体报道无法打开，未核对死亡统计及发生时段与原停火事件的对应。",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
+        }
+      ],
+      "related_event_id": "20261224-russia-ukraine-christmas-truce",
+      "retry_at": "2026-12-29T00:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "candidate_ids": [
+        "lead:5ed51607b025531e9a8ac168",
+        "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1"
+      ],
+      "lead_versions": [
+        "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949"
+      ],
+      "lead_id": "lead:5ed51607b025531e9a8ac168",
+      "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+      "reason": "PBS具体报道无法打开，既有经济衰退/制裁报道不证明本文有无新事实。",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade"
+        }
+      ],
+      "retry_at": "2026-12-29T00:50:00+08:00",
+      "decision": "held"
+    },
+    {
+      "candidate_ids": [
+        "lead:49cab7ca0e3b9244c3b15803",
+        "d0059f57cc98fb1e88b57ddde3ae3e579fed5fb76238d8ec66a66e3da57e9359"
+      ],
+      "lead_versions": [
+        "bfbb4ad8651a1c795b63433690690a84d90a823116cf8b4f5d0514122873053f"
+      ],
+      "lead_id": "lead:49cab7ca0e3b9244c3b15803",
+      "title": "German politicians denounce US attack on Cuba as violation of international law",
+      "reason": "已核读阿纳多卢正文，德国左翼党等部分政治人物谴责并呼吁政府表态，非德国政府决定；不把普通议员评论拆为新事件。",
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/europe/german-politicians-denounce-us-attack-on-cuba-as-violation-of-international-law/4173441"
+        }
+      ],
+      "related_event_id": "20261228-us-cuba-strikes",
+      "decision": "rejected"
+    },
+    {
+      "candidate_ids": [
+        "lead:95ce1285f4e54ee9fadadcfa",
+        "bfdae7bb8b14b7a9eabce3290e0842d20bcb40c756a120310be44d0a3b3d8a0e"
+      ],
+      "lead_versions": [
+        "ede8b60219db5df4d237b26169d8be849251b4c5438bf3709997138589558037"
+      ],
+      "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "reason": "半岛电视台视频页公开文字为停火将结束的居民忧虑与已知交火概述；没有新可核实行动、数字或政策决定。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+        }
+      ],
+      "related_event_id": "20261224-russia-ukraine-christmas-truce",
+      "decision": "rejected"
+    },
+    {
+      "candidate_ids": [
+        "lead:1d692e55833700ea60b133e0",
+        "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f"
+      ],
+      "lead_versions": [
+        "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446"
+      ],
+      "lead_id": "lead:1d692e55833700ea60b133e0",
+      "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+      "reason": "实际核读Punch 25日州长讲话报道，州长称挫败袭击已在原档Premium Times归属记录；附带11人被捕是地方刑事执法信息，非新战略进展。",
+      "sources": [
+        {
+          "url": "https://punchng.com/security-operatives-foil-plateau-attack-kill-bandit-mutfwang/"
+        }
+      ],
+      "related_event_id": "20261225-nigeria-plateau-idp-return-security",
+      "decision": "rejected"
+    },
+    {
+      "candidate_ids": [
+        "lead:bb642d6e500554b8fc3bfa78",
+        "f71e8b432ec0c03aaaf7f9a067780c60565bad8161fc04dfcfed7b2edcaba433"
+      ],
+      "lead_versions": [
+        "11ddea0e8c319f14c85a8c797f470002ead28205e800422d99178129a1e7a7f5"
+      ],
+      "lead_id": "lead:bb642d6e500554b8fc3bfa78",
+      "title": "Madina police, MISORNU Safety Centre sensitise traders to safety during Christmas",
+      "reason": "核读加纳Daily Graphic正文，地方市场节假日安全宣传与一般巡逻，按偏好排除。",
+      "sources": [
+        {
+          "url": "https://www.graphic.com.gh/news/general-news/ghana-news-madina-police-misornu-safety-centre-sensitise-traders-to-safety-during-christmas.html"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "candidate_ids": [
+        "lead:bc4738b47ce4ba0d7ffa7764",
+        "f8af32af4afd49ceceac3263f7a0edae260e4b918287daf5acdaec9a96e8e7a0"
+      ],
+      "lead_versions": [
+        "97519d5961ba06d19ea17b86876466c01fa4fa6808f9f3a1ead014e882456e06"
+      ],
+      "lead_id": "lead:bc4738b47ce4ba0d7ffa7764",
+      "title": "Quick hits: Another Smudge spectacular as Latham gives him a life",
+      "reason": "核读ABC板球赛况报道，普通体育赛事，排除。",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "candidate_ids": [
+        "lead:bced5517f720dcd80fd7d964",
+        "e1d94f2db8c43530c018ac03939fc0b96840b94e037808b433c412f6ba071303"
+      ],
+      "lead_versions": [
+        "1659b0c409d8dec071757e137896cb5c2a7a2548538f730c1613f20fb39f6542"
+      ],
+      "lead_id": "lead:bced5517f720dcd80fd7d964",
+      "title": "Sindicatul Drumarilor „Elie Radu” ameninţă cu greva şi cu blocaje rutiere",
+      "reason": "核读罗马尼亚广播电台18日报道，工会就工资与潜在道路阻塞发出警告，仍在谈判；该旧的条件性行业诉求不单独公开。",
+      "sources": [
+        {
+          "url": "https://www.romania-actualitati.ro/stiri/sindicatul-drumarilor-elie-radu-ameninta-cu-greva-si-cu-blocaje-rutiere-id239294.html"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "candidate_ids": [
+        "lead:bd3328512eb84f97779cf2cf",
+        "300829dd59d4eb528579cf5c45cb898096e69b1e21e75546d12088d0df8ecea6"
+      ],
+      "lead_versions": [
+        "c181032d2a1f2ec847753648654f3e296b170c8a2fac44202da68ccd30b1164a"
+      ],
+      "lead_id": "lead:bd3328512eb84f97779cf2cf",
+      "title": "Kwango : le deuxième vice-président du Sénat appelle les Kwangolais à la révision constitutionnelle.",
+      "reason": "核读ACP 18日报道，参议院副议长地方集会呼吁支持修宪，并未公布实际通过的法律或新制度决定；旧政治动员不单独收录。",
+      "sources": [
+        {
+          "url": "https://acp.cd/nation/kwango-le-deuxieme-vice-president-du-senat-appelle-les-kwangolais-a-la-revision-constitutionnelle/"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "candidate_ids": [
+        "lead:be67820f26d6de18a9c31cde",
+        "b7d9993a45f000a8f22309eb43d2debf981dfc7c5dcaa70b38d97d75cedad85f"
+      ],
+      "lead_versions": [
+        "ca057ae6aafd900bcaf17dc7303e7f41efaf289e44f0f04b2a696bb01c1ed7ad"
+      ],
+      "lead_id": "lead:be67820f26d6de18a9c31cde",
+      "title": "Lagos hints at Ikorodu rail line",
+      "reason": "核读Punch 18日报道，地方轨道交通项目仍处研究和寻资阶段，按普通地方投资排除。",
+      "sources": [
+        {
+          "url": "https://punchng.com/lagos-hints-at-ikorodu-rail-line/"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261225-sudan-ethiopia-unsc-emergency-briefing",
+      "title": "Dawn：六国就苏丹东部边境局势发表联合声明，呼吁防止冲突扩大",
+      "decision": "approved",
+      "reason": "六国联合外交回应，增补此前单国声明",
+      "approval_file": "editorial-8b201b9cbf27708d4f6c481c.json"
+    },
+    {
+      "lead_id": "20261227-fiji-election-referendum-voter-registration-count",
+      "title": "FBC News：斐济选务部门称已完成12,453名选务人员培训",
+      "decision": "approved",
+      "reason": "全国大选与公投的组织准备出现可量化新进展",
+      "approval_file": "editorial-c5d34878de1e8577ad8fec6e.json"
+    },
+    {
+      "lead_id": "20261218-china-sichuan-fuxing-shale-oil-reserves",
+      "title": "人民网：中国石化复兴油田累计探明石油地质储量约2.89亿吨",
+      "decision": "approved",
+      "reason": "战略能源资源储量审定，具有长期产业价值",
+      "approval_file": "editorial-6ea2abb1726734abb4181ad0.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

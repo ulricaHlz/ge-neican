@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T12:55:06+00:00",
+  "generated_at": "2026-12-28T12:57:28+00:00",
   "counts": {
-    "held": 76,
-    "pending": 26609,
-    "processed": 875,
-    "recheck_due": 215,
-    "retry_due": 332,
-    "update_candidate": 35
+    "held": 74,
+    "pending": 26598,
+    "processed": 880,
+    "recheck_due": 219,
+    "retry_due": 335,
+    "update_candidate": 36
   },
   "items": [
     {
-      "lead_id": "lead:49cab7ca0e3b9244c3b15803",
-      "title": "German politicians denounce US attack on Cuba as violation of international law",
+      "lead_id": "lead:c80896216a8c9b16b68338aa",
+      "title": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
       "urls": [
-        "https://www.aa.com.tr/en/europe/german-politicians-denounce-us-attack-on-cuba-as-violation-of-international-law/4173441"
+        "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,38 +22,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bfbb4ad8651a1c795b63433690690a84d90a823116cf8b4f5d0514122873053f"
+        "8f8c20e8f7f4c8181835bec79123cf4e8925ea9fcc954ab36516573d2a56d4a5"
       ],
       "observations": [
         {
-          "input_id": "d0059f57cc98fb1e88b57ddde3ae3e579fed5fb76238d8ec66a66e3da57e9359",
-          "version": "bfbb4ad8651a1c795b63433690690a84d90a823116cf8b4f5d0514122873053f",
-          "title": "German politicians denounce US attack on Cuba as violation of international law",
+          "input_id": "3a304c11a4d49c14abdd13f11a3e6e4fd8a702b1817131b643d7d827b9d8b08f",
+          "version": "8f8c20e8f7f4c8181835bec79123cf4e8925ea9fcc954ab36516573d2a56d4a5",
+          "title": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d0059f57cc98fb1e88b57ddde3ae3e579fed5fb76238d8ec66a66e3da57e9359"
+        "3a304c11a4d49c14abdd13f11a3e6e4fd8a702b1817131b643d7d827b9d8b08f"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
+      "status": "update_candidate",
       "reason": "",
       "retry_at": null,
-      "related_event_ids": [],
+      "related_event_ids": [
+        "20261225-sudan-ethiopia-unsc-emergency-briefing"
+      ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:52+00:00",
-      "first_seen_at": "2026-12-28T12:35:52+00:00"
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-28T06:05:10+00:00",
+      "first_seen_at": "2026-12-28T06:05:10+00:00"
     },
     {
-      "lead_id": "lead:6eb5a205d6086043115b66f2",
-      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "lead_id": "lead:1c9f34a4401c8cf3e1718395",
+      "title": "國軍演訓代號「聯勇」116年走入歷史 測考回歸建制兵力、訓期縮短",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
+        "https://www.cna.com.tw/news/aipl/202612270088.aspx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,110 +63,34 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "dd5dc85c984227f43aefc202c3065f80260fb7ef59d4e147a093d02f98618af7"
+        "4a85cf94e9e36dadbdd7875d037b9dbad828fcad87125916f51073c52fdfeeb3"
       ],
       "observations": [
         {
-          "input_id": "dc9e665bf66181b9e91b3eabd8d195caedd69487d55941599faad46c2cd1e494",
-          "version": "dd5dc85c984227f43aefc202c3065f80260fb7ef59d4e147a093d02f98618af7",
-          "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+          "input_id": "4074442c5c15e0f7514123a2a9f192b5080166e67a1709858c8e05e0882afecf",
+          "version": "4a85cf94e9e36dadbdd7875d037b9dbad828fcad87125916f51073c52fdfeeb3",
+          "title": "國軍演訓代號「聯勇」116年走入歷史 測考回歸建制兵力、訓期縮短",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "dc9e665bf66181b9e91b3eabd8d195caedd69487d55941599faad46c2cd1e494"
+        "4074442c5c15e0f7514123a2a9f192b5080166e67a1709858c8e05e0882afecf"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [
+        "20261227-taiwan-combined-arms-training-reform"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:52+00:00",
-      "first_seen_at": "2026-12-28T12:35:52+00:00"
-    },
-    {
-      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
-      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/28/56540_russia_reports_drone_attack.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5"
-      ],
-      "observations": [
-        {
-          "input_id": "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56",
-          "version": "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5",
-          "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:51+00:00",
-      "first_seen_at": "2026-12-28T12:35:51+00:00"
-    },
-    {
-      "lead_id": "lead:e7c66dec757cd550602f1f78",
-      "title": "Cuba attack: US history of military interventions in Latin America",
-      "urls": [
-        "https://punchng.com/cuba-attack-us-history-of-military-interventions-in-latin-america/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2f795afa69d33bfe5f5240d9f1e2c5f02c36abb84ebea525844d37603e9ab5d9"
-      ],
-      "observations": [
-        {
-          "input_id": "8ca838c23babc6ad4b0491d2e5eb590e46f81de823604833cefad0e0203aa899",
-          "version": "2f795afa69d33bfe5f5240d9f1e2c5f02c36abb84ebea525844d37603e9ab5d9",
-          "title": "Cuba attack: US history of military interventions in Latin America",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8ca838c23babc6ad4b0491d2e5eb590e46f81de823604833cefad0e0203aa899"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:51+00:00",
-      "first_seen_at": "2026-12-28T12:35:51+00:00"
+      "latest_observed_at": "2026-12-27T11:36:14+00:00",
+      "first_seen_at": "2026-12-27T11:36:14+00:00"
     },
     {
       "lead_id": "lead:80af1b50f7b935ac7741c4fb",
@@ -206,10 +132,10 @@
       "first_seen_at": "2026-12-27T11:36:14+00:00"
     },
     {
-      "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "lead_id": "lead:2314302c3088aebd915bcb83",
+      "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+        "https://www.rnz.co.nz/news/emergencies_local/3372653/it-s-hard-it-s-frustrating-west-melton-fire-evacuees-face-another-night-away"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -217,38 +143,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ede8b60219db5df4d237b26169d8be849251b4c5438bf3709997138589558037"
+        "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b"
       ],
       "observations": [
         {
-          "input_id": "bfdae7bb8b14b7a9eabce3290e0842d20bcb40c756a120310be44d0a3b3d8a0e",
-          "version": "ede8b60219db5df4d237b26169d8be849251b4c5438bf3709997138589558037",
-          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "input_id": "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb",
+          "version": "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b",
+          "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "bfdae7bb8b14b7a9eabce3290e0842d20bcb40c756a120310be44d0a3b3d8a0e"
+        "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "本轮打开半岛电视台具体视频报道失败，未取得可比对正文。",
-      "retry_at": "2026-12-27T23:07:50.571000+00:00",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:23+00:00",
-      "first_seen_at": "2026-12-25T21:16:23+00:00"
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T05:31:39+00:00"
     },
     {
-      "lead_id": "lead:1d692e55833700ea60b133e0",
-      "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+      "lead_id": "lead:448bd46017c508d027834bf6",
+      "title": "A fin de proteger la vida, la salud y las viviendas de las familias peruanas ante el impacto del fenómeno El Niño (FEN), el Ejecutivo asumirá directamente la conducción técnica, la operación y la reparación de los Sistemas Alternativos de Recolección y Evacuación de Aguas de Lluvia (SARE), así como la administración de motobombas y equipos complementarios en los distritos declarados en estado de emergencia.",
       "urls": [
-        "https://punchng.com/security-operatives-foil-plateau-attack-kill-bandit-mutfwang/"
+        "https://elperuano.pe/noticia/311960-los-sare-y-las-motobombas-bajo-control-del-ejecutivo"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -256,38 +182,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446"
+        "db79283e2ee4be25487f135b0befefdbbc188c393c031bf94d8453c58a4f5fbc"
       ],
       "observations": [
         {
-          "input_id": "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f",
-          "version": "b0019955e07c851f72f07066ed1a3efd67279fcbaf0035d1fe2fa8bc50734446",
-          "title": "Security operatives foil Plateau attack, kill bandit – Mutfwang",
+          "input_id": "4290400ff36543785c8afaa57dd7806536f513aef8189c3efb75c643981aace3",
+          "version": "db79283e2ee4be25487f135b0befefdbbc188c393c031bf94d8453c58a4f5fbc",
+          "title": "A fin de proteger la vida, la salud y las viviendas de las familias peruanas ante el impacto del fenómeno El Niño (FEN), el Ejecutivo asumirá directamente la conducción técnica, la operación y la reparación de los Sistemas Alternativos de Recolección y Evacuación de Aguas de Lluvia (SARE), así como la administración de motobombas y equipos complementarios en los distritos declarados en estado de emergencia.",
           "needs_review": true,
-          "decision": "held"
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "33de5905c06ab660b8f352c1a648a503b07c6b6352adeef6eed38ca1689ab71f"
+        "4290400ff36543785c8afaa57dd7806536f513aef8189c3efb75c643981aace3"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "retry_due",
-      "reason": "已读Punch具体正文，州长称有新治安行动及逮捕；域名未登记，未取得已登记替代报道。",
-      "retry_at": "2026-12-28T08:50:29.773000+00:00",
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [
+        "20261226-peru-el-nino-emergency-pump-centralization"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
-      "lead_id": "lead:3702e3b333cf3e79e0f0313b",
-      "title": "Russians Attack Evacuation Vehicle in Zaporizhzhia Region Despite ‘Christmas Truce’",
+      "lead_id": "lead:4a996a66088a0645375f8b00",
+      "title": "Four Injured in Overnight Russian Attack on Zaporizhzhia",
       "urls": [
-        "https://en.lb.ua/news/2026/12/25/56198_russians_attack_evacuation.html"
+        "https://en.lb.ua/news/2026/12/27/56426_four_injured_overnight_russian.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -295,38 +223,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c7f49c347815bf1668604b5722a5605a353e93d5034b25316e24b3f6fafc916d"
+        "6f8de8620a1397cd480ea8459e2656efa08ca63b2e256634cc3e8542a7623528"
       ],
       "observations": [
         {
-          "input_id": "19ee9d508bac1996e447567e112e3c571509ecd27929002313713c2524e1ddde",
-          "version": "c7f49c347815bf1668604b5722a5605a353e93d5034b25316e24b3f6fafc916d",
-          "title": "Russians Attack Evacuation Vehicle in Zaporizhzhia Region Despite ‘Christmas Truce’",
+          "input_id": "4d1f30cbe12a9c20db5e76425e225d975f4fd99956b8d6ca584722d72f52f767",
+          "version": "6f8de8620a1397cd480ea8459e2656efa08ca63b2e256634cc3e8542a7623528",
+          "title": "Four Injured in Overnight Russian Attack on Zaporizhzhia",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "19ee9d508bac1996e447567e112e3c571509ecd27929002313713c2524e1ddde"
+        "4d1f30cbe12a9c20db5e76425e225d975f4fd99956b8d6ca584722d72f52f767"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "实际核读LB于25日转述乌军旅级声明，系具体撤离车辆遇袭主张，区别于停火整体数据。LB未登记，未获已登记来源或官方原文充分支持，不作为确认事实。",
-      "retry_at": "2026-12-27T09:04:47.137000+00:00",
+      "reason": "LB.ua原文打不开；另读AP 27日全国袭击报道，扎波罗热死亡通报不能验证该候选四人受伤或是否同一行动。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
-      "lead_id": "lead:53342f67556d9fd13b63584f",
-      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+      "lead_id": "lead:53060774b824726529cd8603",
+      "title": "Russian Attack Damages House in Kyiv’s Solomianskyi District",
       "urls": [
-        "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
+        "https://en.lb.ua/news/2026/12/27/56458_russian_attack_damages_house.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -334,38 +262,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123"
+        "674f0ae69b7fdc9efb6cb184fbb72e9cf91a58c66cdc3a4085839c755724ad3a"
       ],
       "observations": [
         {
-          "input_id": "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936",
-          "version": "25e31301ec14fea652f2666718c8c791a28726091b3876d5b0758095b11c4123",
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+          "input_id": "0dc2b0cc32788e53542fa4c7d9261c3d443b5545914d6b616b9e046d0236e83c",
+          "version": "674f0ae69b7fdc9efb6cb184fbb72e9cf91a58c66cdc3a4085839c755724ad3a",
+          "title": "Russian Attack Damages House in Kyiv’s Solomianskyi District",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "0cfc8af153f0818f090fca43df1ab1de77691c1e26ed67c9b67fe0e0c3f9d936"
+        "0dc2b0cc32788e53542fa4c7d9261c3d443b5545914d6b616b9e046d0236e83c"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "PBS具体原文访问失败，未取得可比对全文。",
-      "retry_at": "2026-12-27T23:07:50.571000+00:00",
+      "reason": "LB.ua原文打不开；AP及既有基辅报道不足以核对该候选具体房屋受损及日期。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
-      "lead_id": "lead:5ed51607b025531e9a8ac168",
-      "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+      "lead_id": "lead:88d78ac5c1174663c1ca8400",
+      "title": "Airstrikes degrade terrorists, restore normalcy in North-West — NAF chief",
       "urls": [
-        "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade"
+        "https://punchng.com/airstrikes-degrade-terrorists-restore-normalcy-in-north-west-naf-chief/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -373,32 +301,110 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949"
+        "e5e6b76ca36f487e22f97837cf0224719127af5949efd4ed4ef0ad8d80afed8d"
       ],
       "observations": [
         {
-          "input_id": "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1",
-          "version": "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949",
-          "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+          "input_id": "3c8f0533b98f6cadab2da90ec51b5a7625c708451bebd8afad9a59e8fc32a27c",
+          "version": "e5e6b76ca36f487e22f97837cf0224719127af5949efd4ed4ef0ad8d80afed8d",
+          "title": "Airstrikes degrade terrorists, restore normalcy in North-West — NAF chief",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1"
+        "3c8f0533b98f6cadab2da90ec51b5a7625c708451bebd8afad9a59e8fc32a27c"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "PBS具体报道访问失败，未取得古巴民生及制裁增量证据。",
-      "retry_at": "2026-12-27T23:07:50.571000+00:00",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T21:16:22+00:00",
-      "first_seen_at": "2026-12-25T21:16:22+00:00"
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:c8b6a51f74fc12df2e4f6d4f",
+      "title": "Russian Forces Attack Chernihiv Region 18 Times in a Day",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56430_russian_forces_attack_chernihiv.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "adb98da889a8c59a93bcb0ef51ec8eee981a3c50be93bff7710656c40167fecb"
+      ],
+      "observations": [
+        {
+          "input_id": "1ee3ed8cb0e3eea6d8b1c40382b525af25ed3b739953b9e29a0892ffa63bc3de",
+          "version": "adb98da889a8c59a93bcb0ef51ec8eee981a3c50be93bff7710656c40167fecb",
+          "title": "Russian Forces Attack Chernihiv Region 18 Times in a Day",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1ee3ed8cb0e3eea6d8b1c40382b525af25ed3b739953b9e29a0892ffa63bc3de"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
+      "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56454_ukraine_neutralises_nearly_6500.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844"
+      ],
+      "observations": [
+        {
+          "input_id": "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873",
+          "version": "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844",
+          "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua原文打不开；AP 27日引述乌总统不同统计口径，不能证实该候选拦截数量。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
       "lead_id": "lead:166781f735b73bbfb9f01db4",
@@ -557,10 +563,10 @@
       "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:59c6541eda95c27bc40565b0",
-      "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+      "lead_id": "lead:4fe5f0690e25a0fed5d66fe7",
+      "title": "Fachin faz apelo para TSE definir situação de Dallagnol",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss"
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -568,19 +574,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "165e90e0d39d36e6bbc66caf0b8009e4a914c848ed4d226878c37c09c68619b9"
+        "231e5b3b974c8222793c56ca5f74ce03fb71b3caf1592baa8b4059dd56326dda"
       ],
       "observations": [
         {
-          "input_id": "d1d42e4124f54a7a4da65c82c29669c09c99b3f8840a63ecc0de7909a13850d0",
-          "version": "165e90e0d39d36e6bbc66caf0b8009e4a914c848ed4d226878c37c09c68619b9",
-          "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+          "input_id": "35d4da23d9ba0ce36402c65ba7be0bf55d8c2e07d466da540504f99eff0efe6f",
+          "version": "231e5b3b974c8222793c56ca5f74ce03fb71b3caf1592baa8b4059dd56326dda",
+          "title": "Fachin faz apelo para TSE definir situação de Dallagnol",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d1d42e4124f54a7a4da65c82c29669c09c99b3f8840a63ecc0de7909a13850d0"
+        "35d4da23d9ba0ce36402c65ba7be0bf55d8c2e07d466da540504f99eff0efe6f"
       ],
       "channels": [
         "discovery"
@@ -592,14 +598,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:30:02+00:00",
-      "first_seen_at": "2026-12-18T11:30:02+00:00"
+      "latest_observed_at": "2026-12-18T14:56:18+00:00",
+      "first_seen_at": "2026-12-18T14:56:18+00:00"
     },
     {
-      "lead_id": "lead:5d0adf1630e7a242db8d67d8",
-      "title": "Georgia schools to revise textbook portraying October 7 massacre as Hamas ‘revenge’ after parents’ outcry",
+      "lead_id": "lead:514196e1f5509ac2ec198cf4",
+      "title": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, destacó que ampliar la legislatura permitiría debatir proyectos laborales pendientes que son prioritarios frente al fenómeno El Niño 2026-2027, como el que restituye competencias a la Sunafil para fiscalizar a las microempresas. Señaló que recuperar estas facultades es necesario para supervisar las medidas laborales durante la emergencia y proteger los derechos de sus trabajadores.",
       "urls": [
-        "https://www.ynetnews.com/article/skcyzpfb7l"
+        "https://elperuano.pe/noticia/311381-sheput-ampliar-la-legislatura-permitiria-debatir-proyectos-laborales-prioritarios-ante-el-nino"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -607,19 +613,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "054742b21f1d09eedf2a271d0a8c062751e8b9749b799484949c38636d1c45b8"
+        "f6949dca517a716de427998fbf5591acda0fae63be99b625fd35733af3f5cd5b"
       ],
       "observations": [
         {
-          "input_id": "14a4675b477e91f5ac7a658f3cb085c454830d710be95f2ce719be04bf76a1f5",
-          "version": "054742b21f1d09eedf2a271d0a8c062751e8b9749b799484949c38636d1c45b8",
-          "title": "Georgia schools to revise textbook portraying October 7 massacre as Hamas ‘revenge’ after parents’ outcry",
+          "input_id": "eaeb87f366f474900c09de77e212e2f88dccee8c37295eb8796652c735719ac7",
+          "version": "f6949dca517a716de427998fbf5591acda0fae63be99b625fd35733af3f5cd5b",
+          "title": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, destacó que ampliar la legislatura permitiría debatir proyectos laborales pendientes que son prioritarios frente al fenómeno El Niño 2026-2027, como el que restituye competencias a la Sunafil para fiscalizar a las microempresas. Señaló que recuperar estas facultades es necesario para supervisar las medidas laborales durante la emergencia y proteger los derechos de sus trabajadores.",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "14a4675b477e91f5ac7a658f3cb085c454830d710be95f2ce719be04bf76a1f5"
+        "eaeb87f366f474900c09de77e212e2f88dccee8c37295eb8796652c735719ac7"
       ],
       "channels": [
         "discovery"
@@ -631,14 +637,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:30:02+00:00",
-      "first_seen_at": "2026-12-18T11:30:02+00:00"
+      "latest_observed_at": "2026-12-18T14:56:18+00:00",
+      "first_seen_at": "2026-12-18T14:56:18+00:00"
     },
     {
-      "lead_id": "lead:5d3b82daa235803afe012aa2",
-      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+      "lead_id": "lead:514b16eb187b13c2339f0144",
+      "title": "Basic Education to scrap provincial matric pass rate rankings",
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss"
+        "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -646,19 +652,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "517a18ac970fd441cdbb5be602296b3bcfd4d359a7fbcfc5de66367d8b8d6db7"
+        "596af3b3fe2d9a51e89244ff5105f718be871c2b69cba7600acc76cc07565c2c"
       ],
       "observations": [
         {
-          "input_id": "d509e2b1e899c638514ff955447646e33dd49f2e9d26251b1393457ffa81ffef",
-          "version": "517a18ac970fd441cdbb5be602296b3bcfd4d359a7fbcfc5de66367d8b8d6db7",
-          "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+          "input_id": "98d015751cc4197640b6684031216c115382893684473ecc74cfdcc767c86c29",
+          "version": "596af3b3fe2d9a51e89244ff5105f718be871c2b69cba7600acc76cc07565c2c",
+          "title": "Basic Education to scrap provincial matric pass rate rankings",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d509e2b1e899c638514ff955447646e33dd49f2e9d26251b1393457ffa81ffef"
+        "98d015751cc4197640b6684031216c115382893684473ecc74cfdcc767c86c29"
       ],
       "channels": [
         "discovery"
@@ -670,14 +676,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:30:02+00:00",
-      "first_seen_at": "2026-12-18T11:30:02+00:00"
+      "latest_observed_at": "2026-12-18T14:56:18+00:00",
+      "first_seen_at": "2026-12-18T14:56:18+00:00"
     },
     {
-      "lead_id": "lead:62832328eef7e0f6e3d2884c",
-      "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+      "lead_id": "lead:518c3af1f110183f40f2c0c5",
+      "title": "BNS va acţiona guvernul în instanţă, dacă salariul minim pe economie nu va fi majorat de la 1 ianuarie",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss"
+        "https://www.romania-actualitati.ro/stiri/romania/bns-va-actiona-guvernul-in-instanta-daca-salariul-minim-pe-economie-nu-va-fi-majorat-de-la-1-ianuarie-id239312.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -685,19 +691,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f5a3eaa545544b68ec39801e14b61e04b1589682ab590e0aee0a379242a413d5"
+        "459aa83b3a062154a15eee6b32d66ffeefa510663e414c4a6329bde127941e38"
       ],
       "observations": [
         {
-          "input_id": "fb6b61bab33544ee02a40d49b0bf9838ce840e930b5699c5887e8a1d2557d419",
-          "version": "f5a3eaa545544b68ec39801e14b61e04b1589682ab590e0aee0a379242a413d5",
-          "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+          "input_id": "fe4cd93bdae9784b0e3cd8a6fecfa3501cde0cff92c3d130b26381ad5fd4ed68",
+          "version": "459aa83b3a062154a15eee6b32d66ffeefa510663e414c4a6329bde127941e38",
+          "title": "BNS va acţiona guvernul în instanţă, dacă salariul minim pe economie nu va fi majorat de la 1 ianuarie",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "fb6b61bab33544ee02a40d49b0bf9838ce840e930b5699c5887e8a1d2557d419"
+        "fe4cd93bdae9784b0e3cd8a6fecfa3501cde0cff92c3d130b26381ad5fd4ed68"
       ],
       "channels": [
         "discovery"
@@ -709,14 +715,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:30:02+00:00",
-      "first_seen_at": "2026-12-18T11:30:02+00:00"
+      "latest_observed_at": "2026-12-18T14:56:18+00:00",
+      "first_seen_at": "2026-12-18T14:56:18+00:00"
     },
     {
-      "lead_id": "lead:656248d66599a1e720cf068c",
-      "title": "US military strike on boat in the Caribbean kills three people",
+      "lead_id": "lead:524bad144b845b73a8767c7e",
+      "title": "货币市场日报：12月18日",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss"
+        "https://www.cnfin.com/yw-lb/detail/20261218/4511257_1.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -724,58 +730,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "7abd1a0acef5c030eb3f7a0072b5bcd9910dd6e51ed6ff93cc78b056dbd1358c"
+        "de035ee143f81ca35930c06dccaa5ccf072997b9773319f5f5fab13de165a633"
       ],
       "observations": [
         {
-          "input_id": "bb4267e3ed0d9ea01cbc7b1ec16aae32602417bd9620b68530d98f0714cc785b",
-          "version": "7abd1a0acef5c030eb3f7a0072b5bcd9910dd6e51ed6ff93cc78b056dbd1358c",
-          "title": "US military strike on boat in the Caribbean kills three people",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "bb4267e3ed0d9ea01cbc7b1ec16aae32602417bd9620b68530d98f0714cc785b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-19T20:36:16.973290+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:30:02+00:00",
-      "first_seen_at": "2026-12-18T11:30:02+00:00"
-    },
-    {
-      "lead_id": "lead:816b1a3da153cbd8b41668e7",
-      "title": "India mine blast exposes safety lapses as death toll climbs",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d9a98cd62f52316552a44501b738c29f34f1add55a14f2bbc1da4d5ba02ca775"
-      ],
-      "observations": [
-        {
-          "input_id": "544ab0f96ce962640c1500f32095d9c3346f1cdc3f808c0e3426ecef996b6850",
-          "version": "d9a98cd62f52316552a44501b738c29f34f1add55a14f2bbc1da4d5ba02ca775",
-          "title": "India mine blast exposes safety lapses as death toll climbs",
+          "input_id": "9cc0de8b07b187e61176bb6dcf3a88f7955bd069b1bca5df0e38804ba1391494",
+          "version": "de035ee143f81ca35930c06dccaa5ccf072997b9773319f5f5fab13de165a633",
+          "title": "货币市场日报：12月18日",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "544ab0f96ce962640c1500f32095d9c3346f1cdc3f808c0e3426ecef996b6850"
+        "9cc0de8b07b187e61176bb6dcf3a88f7955bd069b1bca5df0e38804ba1391494"
       ],
       "channels": [
         "discovery"
@@ -787,22 +754,61 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:30:02+00:00",
-      "first_seen_at": "2026-12-18T11:30:02+00:00"
+      "latest_observed_at": "2026-12-18T14:56:18+00:00",
+      "first_seen_at": "2026-12-18T14:56:18+00:00"
+    },
+    {
+      "lead_id": "lead:524ca1167990b4f669732cb6",
+      "title": "Nugal: A Dayak tradition rooted in farming, kinship, and faith",
+      "urls": [
+        "https://en.antaranews.com/news/450620/nugal-a-dayak-tradition-rooted-in-farming-kinship-and-faith"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bca5dcc53297d758fcac75b1205159f776dd68beb6ddc373efca5688f0a5045b"
+      ],
+      "observations": [
+        {
+          "input_id": "b1c458a1ac69f71e77b8f82a5cc7b4a739c92a117b68bc8726f741113f4a05d8",
+          "version": "bca5dcc53297d758fcac75b1205159f776dd68beb6ddc373efca5688f0a5045b",
+          "title": "Nugal: A Dayak tradition rooted in farming, kinship, and faith",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "b1c458a1ac69f71e77b8f82a5cc7b4a739c92a117b68bc8726f741113f4a05d8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-18T14:56:18+00:00",
+      "first_seen_at": "2026-12-18T14:56:18+00:00"
     }
   ],
-  "remaining_actionable": 27171,
+  "remaining_actionable": 27168,
   "priority_item_ids": [
-    "lead:49cab7ca0e3b9244c3b15803",
-    "lead:6eb5a205d6086043115b66f2",
-    "lead:7220cd9b3113ad1c97a6c67b",
-    "lead:e7c66dec757cd550602f1f78",
+    "lead:c80896216a8c9b16b68338aa",
+    "lead:1c9f34a4401c8cf3e1718395",
     "lead:80af1b50f7b935ac7741c4fb",
-    "lead:95ce1285f4e54ee9fadadcfa",
-    "lead:1d692e55833700ea60b133e0",
-    "lead:3702e3b333cf3e79e0f0313b",
-    "lead:53342f67556d9fd13b63584f",
-    "lead:5ed51607b025531e9a8ac168",
+    "lead:2314302c3088aebd915bcb83",
+    "lead:448bd46017c508d027834bf6",
+    "lead:4a996a66088a0645375f8b00",
+    "lead:53060774b824726529cd8603",
+    "lead:88d78ac5c1174663c1ca8400",
+    "lead:c8b6a51f74fc12df2e4f6d4f",
+    "lead:ef1b4a14a951df692d8e9a6e",
     "lead:166781f735b73bbfb9f01db4",
     "lead:45c580e31dfa12ef49c9e059",
     "lead:50c0e59277795ea96b71b05f",
@@ -810,12 +816,12 @@
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:59c6541eda95c27bc40565b0",
-    "lead:5d0adf1630e7a242db8d67d8",
-    "lead:5d3b82daa235803afe012aa2",
-    "lead:62832328eef7e0f6e3d2884c",
-    "lead:656248d66599a1e720cf068c",
-    "lead:816b1a3da153cbd8b41668e7"
+    "lead:4fe5f0690e25a0fed5d66fe7",
+    "lead:514196e1f5509ac2ec198cf4",
+    "lead:514b16eb187b13c2339f0144",
+    "lead:518c3af1f110183f40f2c0c5",
+    "lead:524bad144b845b73a8767c7e",
+    "lead:524ca1167990b4f669732cb6"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124893

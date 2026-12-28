@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T13:01:30+00:00",
+  "generated_at": "2026-12-28T13:03:29+00:00",
   "counts": {
-    "held": 74,
+    "held": 63,
     "pending": 26597,
-    "processed": 882,
+    "processed": 883,
     "recheck_due": 218,
-    "retry_due": 335,
-    "update_candidate": 36
+    "retry_due": 346,
+    "update_candidate": 35
   },
   "items": [
-    {
-      "lead_id": "lead:c7d8ee5da737a1b911fb04ce",
-      "title": "Parks closed, trains cancelled as Vic prepares for catastrophic fire danger",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "71b09576b4f93d0fa923cd01380f283e49acbd75b871bdfff2bad576366c3fb4"
-      ],
-      "observations": [
-        {
-          "input_id": "2fc0ab06c1443881194ae42422b1ced6ca0907ab0270d09d30359aa2abfafdd7",
-          "version": "71b09576b4f93d0fa923cd01380f283e49acbd75b871bdfff2bad576366c3fb4",
-          "title": "Parks closed, trains cancelled as Vic prepares for catastrophic fire danger",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2fc0ab06c1443881194ae42422b1ced6ca0907ab0270d09d30359aa2abfafdd7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261228-australia-victoria-south-australia-fire-danger"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-28T03:41:57+00:00",
-      "first_seen_at": "2026-12-28T03:41:57+00:00"
-    },
     {
       "lead_id": "lead:80af1b50f7b935ac7741c4fb",
       "title": "Israeli fire kills 3 more Palestinian in Gaza amid renewed ceasefire violations",
@@ -366,10 +325,10 @@
       "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
-      "lead_id": "lead:166781f735b73bbfb9f01db4",
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "lead_id": "lead:293c55c4442815f641935cdc",
+      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
       "urls": [
-        "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
+        "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -377,38 +336,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5"
+        "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9"
       ],
       "observations": [
         {
-          "input_id": "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497",
-          "version": "1a3dafdd5e0adefc5566f7459bf8bb03613f1a783aa97869ba823275fa4c2bd5",
-          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+          "input_id": "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031",
+          "version": "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9",
+          "title": "Boko Haram attack kills more than 50 Chadian soldiers",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "4845c36139e2d43a501f12b6d7770d57818c5835b4197ea2b28eb839a82a1497"
+        "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "CBC具体URL无法访问；已找到AP/Reuters同主题报道，尚不能核实CBC版本具体增量。",
-      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "reason": "France24具体原文仍无法打开；原事件已包含军方伤亡说法，无法核定此文额外信息。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:45c580e31dfa12ef49c9e059",
-      "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
+      "lead_id": "lead:311845471d7636c7ca296585",
+      "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
       "urls": [
-        "https://en.lb.ua/news/2026/12/25/56118_russian_drone_attacks_man_moped.html"
+        "https://en.lb.ua/news/2026/12/26/56292_57_evacuated_kharkiv_region.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -416,38 +375,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708"
+        "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7"
       ],
       "observations": [
         {
-          "input_id": "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02",
-          "version": "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708",
-          "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
+          "input_id": "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98",
+          "version": "e5401089cb82e212537a2e4beca71ab41f995e20b9a2077bceee3bfb83aa55a7",
+          "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02"
+        "7b9eebc3c8935c91ee9d62adb4f8a9fd13b31e8afc9e2b4052d099705b32cd98"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "已核读LB.ua正文，报道引述赫尔松地方军事管理部门通报；该域名不在当前证据登记名单，且待核对是否应并入停火事件。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "reason": "LB.ua正文已读，报道人道协调中心关于哈尔科夫撤离人数的说法；该域名尚未登记，未找到登记来源或可适用的官方原文支持。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:50c0e59277795ea96b71b05f",
-      "title": "India news: Indian sailors missing after attack off Oman",
+      "lead_id": "lead:42e483b989746bf58876debd",
+      "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
       "urls": [
-        "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"
+        "https://www.rfi.fr/en/africa/20261226-france-condemns-boko-haram-s-deadly-attack-on-soldiers-in-chad"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -455,38 +414,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9"
+        "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9"
       ],
       "observations": [
         {
-          "input_id": "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373",
-          "version": "5ecae2d4ca2ce7796d38bdc9d764e920d88fa32658760476dce97031051b09c9",
-          "title": "India news: Indian sailors missing after attack off Oman",
+          "input_id": "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663",
+          "version": "f301506b69af55f8a2a4f94af03247bcbed3bb04172cc9f7c1667f2053f470a9",
+          "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "10a6bf3af773d0f951d05980732674f97d323acaae0e5bb5808bde1fe8398373"
+        "c8eb6cbce49a77297fb2ce1329c14e038e7db5f83a424bf42e55f20ec5f7b663"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "DW具体直播页不可访问；另找到12月14日及24日不同船舶事件，需核读具体船名及日期后匹配。",
-      "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "reason": "RFI具体原文无法打开；原事件已包含法国谴责，不能确认该来源新增事实。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:546605797797838b4d907eee",
-      "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
+      "lead_id": "lead:b4d8101fb3970310dedef0b2",
+      "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
       "urls": [
-        "https://en.lb.ua/news/2026/12/25/56122_cluster_munitions_found_kyiv.html"
+        "https://en.lb.ua/news/2026/12/26/56288_246_evacuated_sloviansk.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -494,38 +453,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118"
+        "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8"
       ],
       "observations": [
         {
-          "input_id": "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b",
-          "version": "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118",
-          "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
+          "input_id": "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad",
+          "version": "b03bac2f0a6ad4efee5da2a39c0b4a2eb3f405622ff84751d100fc8147a10dd8",
+          "title": "Video 246 Evacuated From Sloviansk and Cherkaske Community in Two Days, Including 45 Children",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b"
+        "d6d602cae6500595ab854f81d74c88849e07a51f8ed1581e9336579a998dd6ad"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "已核读LB.ua正文，明确为12月23日袭击后发现遗留物，不能误写为25日新袭击；该媒体域名未登记，需查对应既有事件及登记来源。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "reason": "已读LB.ua正文并检索到国家警察公告，但LB.ua与npu.gov.ua未列入现行政策登记，其他检索结果均未满足已登记来源条件；先保留候选。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:a58daf7bab36943eb4a46c78",
-      "title": "Kyiv, Moscow trade blame over ceasefire violations",
+      "lead_id": "lead:e48ad05e5a483cd550471564",
+      "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
       "urls": [
-        "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
+        "https://punchng.com/au-condemns-boko-haram-attack-in-chad-calls-for-regional-response/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -533,38 +492,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285"
+        "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56"
       ],
       "observations": [
         {
-          "input_id": "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a",
-          "version": "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285",
-          "title": "Kyiv, Moscow trade blame over ceasefire violations",
+          "input_id": "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa",
+          "version": "2770a9dcbaa2bc4b90261ed9f9a5c3d0d904f9d85386e9d6324f0ede0df35c56",
+          "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a"
+        "eb231fb4025cb6266a704f5fb203c096ba7e03e548412b6aae3467cbbd1072aa"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "France24具体原文打开失败，不能核对是否较现有停火事件有实质新内容。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
+      "reason": "Punch报道已读；已实际核读非盟委员会26日声明，确认谴责及地区协同呼吁；两域名均未登记，限定表述明确但不绕过来源门禁。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:92bf8f6122ce1295eb0906d5",
-      "title": "Mozambique: At Least 72 Dead in Army Massacre of Village Militia in Namuno, Cabo Delgado",
+      "lead_id": "lead:52a14d5813f6d6fac7f51d80",
+      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
       "urls": [
-        "https://allafrica.com/stories/202612180394.html"
+        "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -572,19 +531,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8159500916c600714fae8336108a7eab29d2c6916ac36d932fdcba09aed9c512"
+        "5f4a66fd2aba1adc980bc42354d95bf81f936cad58790f921400361c76b57ec4"
       ],
       "observations": [
         {
-          "input_id": "94a086bfebd94a58e9bcb642940e6fa72407971d78cc873827d7ecf9ff2e7b03",
-          "version": "8159500916c600714fae8336108a7eab29d2c6916ac36d932fdcba09aed9c512",
-          "title": "Mozambique: At Least 72 Dead in Army Massacre of Village Militia in Namuno, Cabo Delgado",
+          "input_id": "bfb34569f218eea297f826b994b587ffe15791e94e60f808d3e138de6c4cf5ea",
+          "version": "5f4a66fd2aba1adc980bc42354d95bf81f936cad58790f921400361c76b57ec4",
+          "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bfb34569f218eea297f826b994b587ffe15791e94e60f808d3e138de6c4cf5ea"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台该具体报道仍无法打开，无法核对新西兰既有山火事件是否出现新事实。",
+      "retry_at": "2026-12-28T13:02:00.088000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T05:41:43+00:00",
+      "first_seen_at": "2026-12-26T05:41:43+00:00"
+    },
+    {
+      "lead_id": "lead:a4d420d9d1fa9d26544a61de",
+      "title": "Dumitru Costin: Prin „ordonanța trenuleț” au grijă să se joace cu aprobarea bugetelor pe tot parcursul anului",
+      "urls": [
+        "https://www.romania-actualitati.ro/stiri/romania/dumitru-costin-prin-ordonanta-trenulet-au-grija-sa-se-joace-cu-aprobarea-bugetelor-pe-tot-parcursul-anului-id239288.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "486109c06ee322a9589440327ce55b9ec5956d514476dac20de28f02dcf49cd1"
+      ],
+      "observations": [
+        {
+          "input_id": "c676f5379445452de14babd143fbfe49d928e0b0c07be14df0e96655c4cc6c05",
+          "version": "486109c06ee322a9589440327ce55b9ec5956d514476dac20de28f02dcf49cd1",
+          "title": "Dumitru Costin: Prin „ordonanța trenuleț” au grijă să se joace cu aprobarea bugetelor pe tot parcursul anului",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "94a086bfebd94a58e9bcb642940e6fa72407971d78cc873827d7ecf9ff2e7b03"
+        "c676f5379445452de14babd143fbfe49d928e0b0c07be14df0e96655c4cc6c05"
       ],
       "channels": [
         "discovery"
@@ -596,14 +594,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T14:56:18+00:00",
-      "first_seen_at": "2026-12-18T14:56:18+00:00"
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T11:29:42+00:00"
     },
     {
-      "lead_id": "lead:96a1f5af89b4b8e79bf6cbc4",
-      "title": "EPL: Man City can attract players despite financial case – Maresca",
+      "lead_id": "lead:a5c0a63eee686e00f4611fc3",
+      "title": "Mudslide in Peruvian Andes causes death and destruction",
       "urls": [
-        "https://punchng.com/epl-man-city-can-attract-players-despite-financial-case-maresca/"
+        "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -611,19 +609,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "055176406c5158eb31f622cc3174c45f2040aae0c8262612250a38f724c84bac"
+        "67cedc3f642b5cd082594f19e3eb37d091da81ffd58b77565c7729b601d41b80"
       ],
       "observations": [
         {
-          "input_id": "95d13bbf9be13c7289706bd27c2764056e51b7b1f277f12a43b4e356fd40aabc",
-          "version": "055176406c5158eb31f622cc3174c45f2040aae0c8262612250a38f724c84bac",
-          "title": "EPL: Man City can attract players despite financial case – Maresca",
+          "input_id": "0eb0cca683e0740d8c4b84758bcfaa91e1b62f422cd001e83e70d1b383a3932e",
+          "version": "67cedc3f642b5cd082594f19e3eb37d091da81ffd58b77565c7729b601d41b80",
+          "title": "Mudslide in Peruvian Andes causes death and destruction",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "95d13bbf9be13c7289706bd27c2764056e51b7b1f277f12a43b4e356fd40aabc"
+        "0eb0cca683e0740d8c4b84758bcfaa91e1b62f422cd001e83e70d1b383a3932e"
       ],
       "channels": [
         "discovery"
@@ -635,14 +633,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T15:17:56+00:00",
-      "first_seen_at": "2026-12-18T14:56:18+00:00"
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T11:29:42+00:00"
     },
     {
-      "lead_id": "lead:9856f1bc19ed61efc156db14",
-      "title": "Can Peruvians force a German energy giant to pay for climate risks?",
+      "lead_id": "lead:a6575a034b57c5da6ff4233f",
+      "title": "131 BGB platoons deployed across nine districts, including Dhaka",
       "urls": [
-        "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf"
+        "https://www.thedailystar.net/news/news/131-bgb-platoons-deployed-across-nine-districts-including-dhaka-4363936"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -650,19 +648,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "716ac38b5f3648482651430f61a636c11810cc946a987bc8421a7d9c75f538da"
+        "5453fb53fbf892b501f307c4c9ca3f91309910b629b52f038ba97b73d0ef9db7"
       ],
       "observations": [
         {
-          "input_id": "687ed81257e2b8676c6ff7737afc258ae18d0944af95e7ad8a821208032e96bf",
-          "version": "716ac38b5f3648482651430f61a636c11810cc946a987bc8421a7d9c75f538da",
-          "title": "Can Peruvians force a German energy giant to pay for climate risks?",
+          "input_id": "b5176c79d4ae8aab2835bd3b8cbb0d61de1bbfeed670a0a0c59682f01e40f4ee",
+          "version": "5453fb53fbf892b501f307c4c9ca3f91309910b629b52f038ba97b73d0ef9db7",
+          "title": "131 BGB platoons deployed across nine districts, including Dhaka",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "687ed81257e2b8676c6ff7737afc258ae18d0944af95e7ad8a821208032e96bf"
+        "b5176c79d4ae8aab2835bd3b8cbb0d61de1bbfeed670a0a0c59682f01e40f4ee"
       ],
       "channels": [
         "discovery"
@@ -674,14 +672,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T14:56:18+00:00",
-      "first_seen_at": "2026-12-18T14:56:18+00:00"
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T11:29:42+00:00"
     },
     {
-      "lead_id": "lead:98817dc7cf618b0a93013030",
-      "title": "Elevii din ultimul an de liceu petrec 6 ore pe zi în fața ecranelor, iar jumătate din acest timp îl dedică rețelelor sociale",
+      "lead_id": "lead:a6b0060eec294fd2f099ed42",
+      "title": "Gambia: Is Barrow's Third Term Another African Misadventure?, By Azu Ishiekwene",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/life-style/elevii-din-ultimul-an-de-liceu-petrec-6-ore-pe-zi-in-fata-ecranelor-iar-jumatate-din-acest-timp-il-dedica-retelelor-sociale-id239314.html"
+        "https://allafrica.com/stories/202612180162.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -689,19 +687,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d916c1b10494b8e36e9ef6b50d7a2fb8e34e64e577727e1afb347a248d14abfc"
+        "6993a74ecab795ccbe18a8290108df29abffebb874d45b8cafdd48cb54cdff1a"
       ],
       "observations": [
         {
-          "input_id": "7484d45ab8ebe86f20882d434224303d0da8dd4a00955492e6778e8e52e8f5ca",
-          "version": "d916c1b10494b8e36e9ef6b50d7a2fb8e34e64e577727e1afb347a248d14abfc",
-          "title": "Elevii din ultimul an de liceu petrec 6 ore pe zi în fața ecranelor, iar jumătate din acest timp îl dedică rețelelor sociale",
+          "input_id": "07e42dced141eac8bb8976fe472b325e20848e0704e49016b617a7de17840148",
+          "version": "6993a74ecab795ccbe18a8290108df29abffebb874d45b8cafdd48cb54cdff1a",
+          "title": "Gambia: Is Barrow's Third Term Another African Misadventure?, By Azu Ishiekwene",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7484d45ab8ebe86f20882d434224303d0da8dd4a00955492e6778e8e52e8f5ca"
+        "07e42dced141eac8bb8976fe472b325e20848e0704e49016b617a7de17840148"
       ],
       "channels": [
         "discovery"
@@ -713,14 +711,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T14:56:18+00:00",
-      "first_seen_at": "2026-12-18T14:56:18+00:00"
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T11:29:42+00:00"
     },
     {
-      "lead_id": "lead:99e9bcc98f1e267e452e2df5",
-      "title": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
+      "lead_id": "lead:a7d4dd5530881b330a91b27e",
+      "title": "Watchdog finds WA Police response to Kalgoorlie tasering inadequate",
       "urls": [
-        "https://www.france24.com/en/tv-shows/paris-des-arts/20261218-a-cultural-stroll-through-paris-with-rapper-oli-and-mentalist-charlie-haid"
+        "https://www.abc.net.au/news/2026-12-18/ccc-review-kalgoorlie-taser-incident-finds-response-inadequate/107517724"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -728,19 +726,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "77e603a57985ac41215d394a6d5ed463da7195c9f4a4e25270b8fc7253f3de55"
+        "ab2f561db522a00073ce4f689c117747f2729e7a95f0146ce2b1a6f309534d2b"
       ],
       "observations": [
         {
-          "input_id": "62c6dd3249a6b1c48c9c637987f7aec65415da6b30616ed0492c4b5565719b50",
-          "version": "77e603a57985ac41215d394a6d5ed463da7195c9f4a4e25270b8fc7253f3de55",
-          "title": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
+          "input_id": "2996cea0d675fb17a8e5a1fb30d663ad388ff21fa503eb07a46db08ad9c0291c",
+          "version": "ab2f561db522a00073ce4f689c117747f2729e7a95f0146ce2b1a6f309534d2b",
+          "title": "Watchdog finds WA Police response to Kalgoorlie tasering inadequate",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "62c6dd3249a6b1c48c9c637987f7aec65415da6b30616ed0492c4b5565719b50"
+        "2996cea0d675fb17a8e5a1fb30d663ad388ff21fa503eb07a46db08ad9c0291c"
       ],
       "channels": [
         "discovery"
@@ -752,14 +750,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T14:56:18+00:00",
-      "first_seen_at": "2026-12-18T14:56:18+00:00"
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T11:29:42+00:00"
     },
     {
-      "lead_id": "lead:99fc5960b37d0a127e6582a2",
-      "title": "Editorial: PSL is posing a serious threat to its Indian counterpart’s status as cricket’s top league",
+      "lead_id": "lead:a7f94f40d39d491c0e480de8",
+      "title": "Angajaţii caselor teritoriale de pensii ameninţă cu proteste",
       "urls": [
-        "https://www.dawn.com/news/2052035/petty-behaviour"
+        "https://www.romania-actualitati.ro/stiri/romania/angajatii-caselor-teritoriale-de-pensii-ameninta-cu-proteste-id239295.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -767,19 +765,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e8807fb78eab7fe70593386beaac9982a2f870055ad8a225c68ab60c395b0fe0"
+        "c82d9f638811aeb99d1a97adcaa106d214cc8c59372e44db0fca4d6c41f746f0"
       ],
       "observations": [
         {
-          "input_id": "ae0799ba732ca8fa23f75e6b59832c5bc27b3b278862df21c008f06a0d839280",
-          "version": "e8807fb78eab7fe70593386beaac9982a2f870055ad8a225c68ab60c395b0fe0",
-          "title": "Editorial: PSL is posing a serious threat to its Indian counterpart’s status as cricket’s top league",
+          "input_id": "221a13f188273731820239161eadd2f6d5b9e2a278f6173d226baa3dbf08f9cb",
+          "version": "c82d9f638811aeb99d1a97adcaa106d214cc8c59372e44db0fca4d6c41f746f0",
+          "title": "Angajaţii caselor teritoriale de pensii ameninţă cu proteste",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "ae0799ba732ca8fa23f75e6b59832c5bc27b3b278862df21c008f06a0d839280"
+        "221a13f188273731820239161eadd2f6d5b9e2a278f6173d226baa3dbf08f9cb"
       ],
       "channels": [
         "discovery"
@@ -791,13 +789,12 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T14:56:18+00:00",
-      "first_seen_at": "2026-12-18T14:56:18+00:00"
+      "latest_observed_at": "2026-12-18T11:29:42+00:00",
+      "first_seen_at": "2026-12-18T11:29:42+00:00"
     }
   ],
-  "remaining_actionable": 27166,
+  "remaining_actionable": 27176,
   "priority_item_ids": [
-    "lead:c7d8ee5da737a1b911fb04ce",
     "lead:80af1b50f7b935ac7741c4fb",
     "lead:2314302c3088aebd915bcb83",
     "lead:448bd46017c508d027834bf6",
@@ -806,20 +803,21 @@
     "lead:88d78ac5c1174663c1ca8400",
     "lead:c8b6a51f74fc12df2e4f6d4f",
     "lead:ef1b4a14a951df692d8e9a6e",
-    "lead:166781f735b73bbfb9f01db4",
-    "lead:45c580e31dfa12ef49c9e059",
-    "lead:50c0e59277795ea96b71b05f",
-    "lead:546605797797838b4d907eee",
-    "lead:a58daf7bab36943eb4a46c78"
+    "lead:293c55c4442815f641935cdc",
+    "lead:311845471d7636c7ca296585",
+    "lead:42e483b989746bf58876debd",
+    "lead:b4d8101fb3970310dedef0b2",
+    "lead:e48ad05e5a483cd550471564",
+    "lead:52a14d5813f6d6fac7f51d80"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:92bf8f6122ce1295eb0906d5",
-    "lead:96a1f5af89b4b8e79bf6cbc4",
-    "lead:9856f1bc19ed61efc156db14",
-    "lead:98817dc7cf618b0a93013030",
-    "lead:99e9bcc98f1e267e452e2df5",
-    "lead:99fc5960b37d0a127e6582a2"
+    "lead:a4d420d9d1fa9d26544a61de",
+    "lead:a5c0a63eee686e00f4611fc3",
+    "lead:a6575a034b57c5da6ff4233f",
+    "lead:a6b0060eec294fd2f099ed42",
+    "lead:a7d4dd5530881b330a91b27e",
+    "lead:a7f94f40d39d491c0e480de8"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124893

@@ -1,15 +1,56 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T00:54:55+00:00",
+  "generated_at": "2026-12-28T00:58:08+00:00",
   "counts": {
-    "held": 72,
-    "pending": 25920,
-    "processed": 840,
-    "recheck_due": 218,
-    "retry_due": 325,
-    "update_candidate": 35
+    "held": 77,
+    "pending": 25915,
+    "processed": 848,
+    "recheck_due": 216,
+    "retry_due": 318,
+    "update_candidate": 36
   },
   "items": [
+    {
+      "lead_id": "lead:df352154a0654232f8376288",
+      "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
+      "urls": [
+        "https://www.aa.com.tr/en/eurasia/putin-says-russia-ready-to-restore-europe-ties-hopes-for-ukraine-peace/4172467"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9"
+      ],
+      "observations": [
+        {
+          "input_id": "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d",
+          "version": "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9",
+          "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261227-russia-putin-europe-relations-peace-statement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-27T15:16:00+00:00",
+      "first_seen_at": "2026-12-27T15:16:00+00:00"
+    },
     {
       "lead_id": "lead:0819e146eefe12457d1a001f",
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
@@ -89,125 +130,6 @@
       "first_seen_at": "2026-12-26T23:37:46+00:00"
     },
     {
-      "lead_id": "lead:be902d84e5564ef084caef7e",
-      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
-      "urls": [
-        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
-      ],
-      "observations": [
-        {
-          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
-          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
-          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T13:00:28.674000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:f8f116bdab1c99a5d2431484",
-      "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56300_cuba_may_acquired_attack_drones.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419"
-      ],
-      "observations": [
-        {
-          "input_id": "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a",
-          "version": "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419",
-          "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB具体文章访问失败，已核读12月25日华盛顿邮报原文：该主张出自匿名了解美国情报人士，未确认实际取得及能力；现有古巴美军训练事件不证明此主张，且原文域名不在当前登记归属来源清单。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:0fdd41b9228431731fb39daa",
-      "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
-      "urls": [
-        "https://www.aa.com.tr/en/russia-ukraine-war/2-killed-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b"
-      ],
-      "observations": [
-        {
-          "input_id": "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139",
-          "version": "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b",
-          "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开AA新版标题链接失败；文章编号与既有停火报道相同，但标题死亡人数从1变2，尚无法核对新增死亡地点与统计范围，不能据此覆盖既有数字。",
-      "retry_at": "2026-12-27T16:56:52.873000+00:00",
-      "related_event_ids": [
-        "20261224-russia-ukraine-christmas-truce"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
       "lead_id": "lead:4c163bc906e71def334e76ba",
       "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
       "urls": [
@@ -239,207 +161,6 @@
       "status": "retry_due",
       "reason": "AA原链接不可访问；已实际核读The Star转引Bernama-Anadolu，确认同一西梅尔顿山火，并报控制率70%，但该域名未登记；需可核读已登记来源或消防部门原稿。",
       "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:5f85572f50cb33bf49062ec7",
-      "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a213ba6d31fce18daf665255ac08c64ca19bb0cf86664f444dfc60e74ae31658"
-      ],
-      "observations": [
-        {
-          "input_id": "9f1fcff8bd32593b7af48fa5e06d9fcfe8a9edf95573aacaad7ea58b7d52c4cc",
-          "version": "a213ba6d31fce18daf665255ac08c64ca19bb0cf86664f444dfc60e74ae31658",
-          "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "9f1fcff8bd32593b7af48fa5e06d9fcfe8a9edf95573aacaad7ea58b7d52c4cc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T22:54:38.745000+00:00",
-      "related_event_ids": [
-        "20261225-israel-nimrodi-military-investigation"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:87a8b2049c33a62b18417665",
-      "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448"
-      ],
-      "observations": [
-        {
-          "input_id": "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e",
-          "version": "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448",
-          "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮打开AA具体原文返回不可访问，无法比较既有港口袭击记录的新进展。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
-      "related_event_ids": [
-        "20261225-yemen-ras-isa-fuel-port-strike"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:bbe016af4513d5f526131f46",
-      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9"
-      ],
-      "observations": [
-        {
-          "input_id": "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239",
-          "version": "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9",
-          "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮打开AA具体原文失败，尚无法核对新的苏丹表态与已收录安理会事件的差异。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
-      "related_event_ids": [
-        "20261225-sudan-ethiopia-unsc-emergency-briefing"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:c1fa666115c642b6263a4868",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985"
-      ],
-      "observations": [
-        {
-          "input_id": "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b",
-          "version": "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮打开半岛电视台原文失败，尚无法核对与已有乍得军方通报是否有新进展。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:f06920c498f2915c4bcec656",
-      "title": "Boko Haram attack kills 56 Chadian soldiers",
-      "urls": [
-        "https://www.ynetnews.com/article/hjlge7tbxg"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03"
-      ],
-      "observations": [
-        {
-          "input_id": "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd",
-          "version": "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03",
-          "title": "Boko Haram attack kills 56 Chadian soldiers",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Ynet具体报道无法访问，不能判断与已有事件是否存在增量。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -565,10 +286,10 @@
       "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
-      "lead_id": "lead:35676d295312426ba0bec7b6",
-      "title": "Fire razes over 50 shops at Benue wood depot",
+      "lead_id": "lead:5ed51607b025531e9a8ac168",
+      "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
       "urls": [
-        "https://punchng.com/fire-razes-over-50-shops-at-benue-wood-depot/"
+        "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -576,38 +297,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "32b6e2b311e8c6871da0aed7309f0052973f704a7a2b08cf03c023b0f95fd264"
+        "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949"
       ],
       "observations": [
         {
-          "input_id": "1d0bf9a622ac1c8e02c84f0d8b5bec8ddc326347d59504fb22db506672208083",
-          "version": "32b6e2b311e8c6871da0aed7309f0052973f704a7a2b08cf03c023b0f95fd264",
-          "title": "Fire razes over 50 shops at Benue wood depot",
+          "input_id": "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1",
+          "version": "839fdc0a4f8abe473014bbd1dd96edb3ef75dcb744922553719e2f7aa1c1b949",
+          "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "1d0bf9a622ac1c8e02c84f0d8b5bec8ddc326347d59504fb22db506672208083"
+        "9cddf8d6fb14ffb9ef385dfa8aab363da5ab8e6fdad6800eefee88f7856226b1"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "PBS具体报道访问失败，未取得古巴民生及制裁增量证据。",
+      "retry_at": "2026-12-27T23:07:50.571000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T18:58:33+00:00",
-      "first_seen_at": "2026-12-12T18:05:26+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T21:16:22+00:00",
+      "first_seen_at": "2026-12-25T21:16:22+00:00"
     },
     {
-      "lead_id": "lead:849771f110c752aee78505ff",
-      "title": "US plays down expectations for Trump and Xi's G20 dinner",
+      "lead_id": "lead:45c580e31dfa12ef49c9e059",
+      "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
       "urls": [
-        "https://www.channelnewsasia.com/world/donald-trump-g20-summit-xi-jinping-6712301"
+        "https://en.lb.ua/news/2026/12/25/56118_russian_drone_attacks_man_moped.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -615,38 +336,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2951c38c7d50c6f519d648de34173c49198512e7954944241dd166ff2ae25ab9"
+        "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708"
       ],
       "observations": [
         {
-          "input_id": "dcdb18731b6db36dcb7f4694d2a6c8b23f9b9baefdd7cbb71fdae0788deb55ef",
-          "version": "2951c38c7d50c6f519d648de34173c49198512e7954944241dd166ff2ae25ab9",
-          "title": "US plays down expectations for Trump and Xi's G20 dinner",
+          "input_id": "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02",
+          "version": "bc693a4c9c75608a5b65725dd14bf6c017eac2dcc5084def04f58bd8afeab708",
+          "title": "Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "dcdb18731b6db36dcb7f4694d2a6c8b23f9b9baefdd7cbb71fdae0788deb55ef"
+        "e5c50722f120dce48d5b31abbc7d450a523f42119d095df3d3bef4f54c8c9a02"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "已核读LB.ua正文，报道引述赫尔松地方军事管理部门通报；该域名不在当前证据登记名单，且待核对是否应并入停火事件。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T18:05:26+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:85bf39103564e12fe138db34",
-      "title": "Despite a sluggish first year, Australia’s social media ban is gaining fans",
+      "lead_id": "lead:546605797797838b4d907eee",
+      "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956"
+        "https://en.lb.ua/news/2026/12/25/56122_cluster_munitions_found_kyiv.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -654,38 +375,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8a0ac3d1f16d4512bf9dd7399342213ab24f245e3e7b7c7a92cd70f02e67d579"
+        "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118"
       ],
       "observations": [
         {
-          "input_id": "698feb48711a2fcec5fe1f112ac93fe8ebae47d72987b5740c6f7b85bdff04cb",
-          "version": "8a0ac3d1f16d4512bf9dd7399342213ab24f245e3e7b7c7a92cd70f02e67d579",
-          "title": "Despite a sluggish first year, Australia’s social media ban is gaining fans",
+          "input_id": "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b",
+          "version": "873107def0a6fb3aaed063759458b02618470079eff58801972b889f3001e118",
+          "title": "Photo Cluster Munitions Found in Kyiv Cemetery After Missile Attack",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "698feb48711a2fcec5fe1f112ac93fe8ebae47d72987b5740c6f7b85bdff04cb"
+        "33ddc4cb80ca6d61d4ebb59c6b7efe37a837d56e419071e0080589cf5863308b"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "已核读LB.ua正文，明确为12月23日袭击后发现遗留物，不能误写为25日新袭击；该媒体域名未登记，需查对应既有事件及登记来源。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T18:05:26+00:00",
-      "first_seen_at": "2026-12-12T18:05:26+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:b435f40448ea505b1b627704",
-      "title": "Superliga: Corvinul Hunedoara - FC Botoșani 2-1",
+      "lead_id": "lead:a58daf7bab36943eb4a46c78",
+      "title": "Kyiv, Moscow trade blame over ceasefire violations",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/sport/superliga-corvinul-hunedoara-fc-botosani-2-1-id238994.html"
+        "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -693,38 +414,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2b5ae48f04cce5e3867274b498032a7b8b083a79fc0c2f399e7cb48a54934cb6"
+        "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285"
       ],
       "observations": [
         {
-          "input_id": "bfe62d3f842dab01bf3977a7320c081f64d8066fd60fe61cdf4750c83f5d3463",
-          "version": "2b5ae48f04cce5e3867274b498032a7b8b083a79fc0c2f399e7cb48a54934cb6",
-          "title": "Superliga: Corvinul Hunedoara - FC Botoșani 2-1",
+          "input_id": "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a",
+          "version": "d8b1b2706510eb8e083773750b4566436f7a71525cb9c6cd00c39c93ada9b285",
+          "title": "Kyiv, Moscow trade blame over ceasefire violations",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "bfe62d3f842dab01bf3977a7320c081f64d8066fd60fe61cdf4750c83f5d3463"
+        "2e715ef6c7d09dfb48fca56ca44df49542ba24fc8c8a7c015f03b54e652cd93a"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "France24具体原文打开失败，不能核对是否较现有停火事件有实质新内容。",
+      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T18:05:26+00:00",
-      "first_seen_at": "2026-12-12T18:05:26+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:cfc2bf8680d29e13b77c8b17",
-      "title": "A mysterious couple climbed to the top of the tech world — then vanished",
+      "lead_id": "lead:be05503d202e2d6d0ae8437d",
+      "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-13/who-is-alice-huang-and-her-husband-nvdia-spy-scandal/107478674"
+        "https://www.aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -732,38 +453,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1999a50751c3a80dbc61b929fe98944ad034b25aba36ed5877a1082816ec675d"
+        "5339b25a860d3e03017c43dbb3111349d52938f6e8dfadc94c44381bbc53ff24"
       ],
       "observations": [
         {
-          "input_id": "d1b3ab32196a70946fc593605b3756fc1209e3b54044717aa4bfbfa4a6ef49d2",
-          "version": "1999a50751c3a80dbc61b929fe98944ad034b25aba36ed5877a1082816ec675d",
-          "title": "A mysterious couple climbed to the top of the tech world — then vanished",
+          "input_id": "81056f799cc0eaa5a2a7aa0a99dec7ddd2518bff501420d10f7c3895aff81685",
+          "version": "5339b25a860d3e03017c43dbb3111349d52938f6e8dfadc94c44381bbc53ff24",
+          "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "d1b3ab32196a70946fc593605b3756fc1209e3b54044717aa4bfbfa4a6ef49d2"
+        "81056f799cc0eaa5a2a7aa0a99dec7ddd2518bff501420d10f7c3895aff81685"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T22:54:38.745000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T18:05:26+00:00",
-      "first_seen_at": "2026-12-12T18:05:26+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
     },
     {
-      "lead_id": "lead:da7ff7dbb95be4124e3335b0",
-      "title": "Anti-Doping headlines sports ministers meeting",
+      "lead_id": "lead:df7188a973ced775bf65cbd0",
+      "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
       "urls": [
-        "https://pina.com.fj/2024/10/30/anti-doping-headlines-sports-ministers-meeting/"
+        "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -771,19 +492,101 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "087d727b91aac0c46d978673cedf3563bc6f3169b9bdde2c34a2f6a4e140142c"
+        "ce93a3f8172f15e5558655cb2a953df9afe44ad00b2cacfa051dd4ae3c0edb97"
       ],
       "observations": [
         {
-          "input_id": "581e87a1042fb4928e38507bc73fb3f12c31cb425013efb47f04069752177db4",
-          "version": "087d727b91aac0c46d978673cedf3563bc6f3169b9bdde2c34a2f6a4e140142c",
-          "title": "Anti-Doping headlines sports ministers meeting",
+          "input_id": "906fd384e26f1d7e3f0ab22ab79d4b9f647fc31f26b381473bae35dab516b4b3",
+          "version": "ce93a3f8172f15e5558655cb2a953df9afe44ad00b2cacfa051dd4ae3c0edb97",
+          "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "906fd384e26f1d7e3f0ab22ab79d4b9f647fc31f26b381473bae35dab516b4b3"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T00:49:09.175000+00:00",
+      "related_event_ids": [
+        "20261225-pakistan-khyber-attack-investigation-arrests"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
+      "lead_id": "lead:503e93268ce62a73731f7869",
+      "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "06d8f000bd5772bda518cb5473915c5c8e8d85973532ab8f89ec339a2c589469"
+      ],
+      "observations": [
+        {
+          "input_id": "58175f9b0e96e16eb485338705d6bbfcd7fb8eca7d8c3f530a960b66661d3180",
+          "version": "06d8f000bd5772bda518cb5473915c5c8e8d85973532ab8f89ec339a2c589469",
+          "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "58175f9b0e96e16eb485338705d6bbfcd7fb8eca7d8c3f530a960b66661d3180"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-27T09:08:42.845000+00:00",
+      "related_event_ids": [
+        "20261224-gaza-rantisi-hospital-fuel-crisis"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-25T05:52:17+00:00",
+      "first_seen_at": "2026-12-25T05:52:17+00:00"
+    },
+    {
+      "lead_id": "lead:741a4e355ce72b5cd5101f8e",
+      "title": "Darker mornings, later starts: How permanent daylight time is changing B.C. ski days",
+      "urls": [
+        "https://www.cbc.ca/news/canada/british-columbia/permanent-daylight-time-ski-9.7459411?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d336a5f36e064d89a8d3a6a44c74dff96b8dd1cc8976e52c82e0b6a9eb61ff15"
+      ],
+      "observations": [
+        {
+          "input_id": "6b89c0ca1db9523f980043d543e76732c7c9284767821fddd1c25c55c8216ef4",
+          "version": "d336a5f36e064d89a8d3a6a44c74dff96b8dd1cc8976e52c82e0b6a9eb61ff15",
+          "title": "Darker mornings, later starts: How permanent daylight time is changing B.C. ski days",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "581e87a1042fb4928e38507bc73fb3f12c31cb425013efb47f04069752177db4"
+        "6b89c0ca1db9523f980043d543e76732c7c9284767821fddd1c25c55c8216ef4"
       ],
       "channels": [
         "discovery"
@@ -795,35 +598,230 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T18:05:26+00:00",
-      "first_seen_at": "2026-12-12T18:05:26+00:00"
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:7457985b9f5d526ba45434e2",
+      "title": "Migrant Day: Govt reaffirms commitment to protect workers' rights",
+      "urls": [
+        "https://en.antaranews.com/news/449707/migrant-day-govt-reaffirms-commitment-to-protect-workers-rights"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ca4415c3eb26b080e82712232ca08a4d7895ddb45cc7c22747aa795301b91c6f"
+      ],
+      "observations": [
+        {
+          "input_id": "35b2c16a8fa4f96c0b29a202c1bc41571cba78f60288b9188d935540d4e44a1a",
+          "version": "ca4415c3eb26b080e82712232ca08a4d7895ddb45cc7c22747aa795301b91c6f",
+          "title": "Migrant Day: Govt reaffirms commitment to protect workers' rights",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "35b2c16a8fa4f96c0b29a202c1bc41571cba78f60288b9188d935540d4e44a1a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:7790c708e824c0877b90fe5b",
+      "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
+      "urls": [
+        "https://www.thedailystar.net/news/world/news/trumps-g20-feature-putin-zoom-dinner-xi-4359551"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c5a1003a835fd3a48d7d9c7411a8f071cd43daf7854bc1a6c15c6ea561558597"
+      ],
+      "observations": [
+        {
+          "input_id": "2e6c2b232882599e2524152a32e639d64fd4433b83ea13a3f61de30de2aaa44c",
+          "version": "c5a1003a835fd3a48d7d9c7411a8f071cd43daf7854bc1a6c15c6ea561558597",
+          "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "2e6c2b232882599e2524152a32e639d64fd4433b83ea13a3f61de30de2aaa44c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:77dd28546f3b0d1622055a4f",
+      "title": "How to enjoy Detty December with ₦50,000, ₦100,000",
+      "urls": [
+        "https://punchng.com/how-to-enjoy-detty-december-with-%e2%82%a650000-%e2%82%a6100000/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d27406c9aab96e9cd2da01b2238974607e2a2dd346805458dcdf9beed2943ced"
+      ],
+      "observations": [
+        {
+          "input_id": "0167367fd471edb7d82494f51ec41d4fa4af715f164088515c7f8c0bdea16e20",
+          "version": "d27406c9aab96e9cd2da01b2238974607e2a2dd346805458dcdf9beed2943ced",
+          "title": "How to enjoy Detty December with ₦50,000, ₦100,000",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "0167367fd471edb7d82494f51ec41d4fa4af715f164088515c7f8c0bdea16e20"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T08:04:43+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:78324769b10dbd16a35ccaa1",
+      "title": "Bike rider dies after crash at Manfeild Stadium in Manawatū",
+      "urls": [
+        "https://www.rnz.co.nz/news/emergencies_local/3189127/bike-rider-dies-after-crash-at-manfeild-stadium-in-manawatu"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "125ef78af401ec581ea2663e22afc12300e05f95e19c1c987fa3f5253d3b2eea"
+      ],
+      "observations": [
+        {
+          "input_id": "d88fc5643e227bc6b88dd0c1061e88f6eacabb2e811ca4dd302ca2be8ea63274",
+          "version": "125ef78af401ec581ea2663e22afc12300e05f95e19c1c987fa3f5253d3b2eea",
+          "title": "Bike rider dies after crash at Manfeild Stadium in Manawatū",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d88fc5643e227bc6b88dd0c1061e88f6eacabb2e811ca4dd302ca2be8ea63274"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
+    },
+    {
+      "lead_id": "lead:7f288cbbba7696175f19dee2",
+      "title": "Govt shut my church for disturbing witches, wizards with prayers – Lagos pastor",
+      "urls": [
+        "https://punchng.com/govt-shut-my-church-for-disturbing-witches-wizards-with-prayers-lagos-pastor/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "56f47965d6d701bb4656fca4cb9c6cec71bad6ce3641bdc24bb6f172b4a04701"
+      ],
+      "observations": [
+        {
+          "input_id": "d03fa57edda95dc89a0211cbc826f83295f87dfb9660c69ba6781b88a85cbf42",
+          "version": "56f47965d6d701bb4656fca4cb9c6cec71bad6ce3641bdc24bb6f172b4a04701",
+          "title": "Govt shut my church for disturbing witches, wizards with prayers – Lagos pastor",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d03fa57edda95dc89a0211cbc826f83295f87dfb9660c69ba6781b88a85cbf42"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-13T07:36:57+00:00",
+      "first_seen_at": "2026-12-13T07:36:57+00:00"
     }
   ],
-  "remaining_actionable": 26478,
+  "remaining_actionable": 26465,
   "priority_item_ids": [
+    "lead:df352154a0654232f8376288",
     "lead:0819e146eefe12457d1a001f",
     "lead:830d8a88a1a3866997a53a6b",
-    "lead:be902d84e5564ef084caef7e",
-    "lead:f8f116bdab1c99a5d2431484",
-    "lead:0fdd41b9228431731fb39daa",
     "lead:4c163bc906e71def334e76ba",
-    "lead:5f85572f50cb33bf49062ec7",
-    "lead:87a8b2049c33a62b18417665",
-    "lead:bbe016af4513d5f526131f46",
-    "lead:c1fa666115c642b6263a4868",
-    "lead:f06920c498f2915c4bcec656",
     "lead:95ce1285f4e54ee9fadadcfa",
     "lead:3702e3b333cf3e79e0f0313b",
-    "lead:53342f67556d9fd13b63584f"
+    "lead:53342f67556d9fd13b63584f",
+    "lead:5ed51607b025531e9a8ac168",
+    "lead:45c580e31dfa12ef49c9e059",
+    "lead:546605797797838b4d907eee",
+    "lead:a58daf7bab36943eb4a46c78",
+    "lead:be05503d202e2d6d0ae8437d",
+    "lead:df7188a973ced775bf65cbd0",
+    "lead:503e93268ce62a73731f7869"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:35676d295312426ba0bec7b6",
-    "lead:849771f110c752aee78505ff",
-    "lead:85bf39103564e12fe138db34",
-    "lead:b435f40448ea505b1b627704",
-    "lead:cfc2bf8680d29e13b77c8b17",
-    "lead:da7ff7dbb95be4124e3335b0"
+    "lead:741a4e355ce72b5cd5101f8e",
+    "lead:7457985b9f5d526ba45434e2",
+    "lead:7790c708e824c0877b90fe5b",
+    "lead:77dd28546f3b0d1622055a4f",
+    "lead:78324769b10dbd16a35ccaa1",
+    "lead:7f288cbbba7696175f19dee2"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124890

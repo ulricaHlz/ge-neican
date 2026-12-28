@@ -1,15 +1,56 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T00:54:55+00:00",
+  "generated_at": "2026-12-28T00:58:08+00:00",
   "counts": {
-    "held": 72,
-    "pending": 25920,
-    "processed": 840,
-    "recheck_due": 218,
-    "retry_due": 325,
-    "update_candidate": 35
+    "held": 77,
+    "pending": 25915,
+    "processed": 848,
+    "recheck_due": 216,
+    "retry_due": 318,
+    "update_candidate": 36
   },
   "entries": [
+    {
+      "lead_id": "lead:df352154a0654232f8376288",
+      "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
+      "urls": [
+        "https://www.aa.com.tr/en/eurasia/putin-says-russia-ready-to-restore-europe-ties-hopes-for-ukraine-peace/4172467"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9"
+      ],
+      "observations": [
+        {
+          "input_id": "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d",
+          "version": "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9",
+          "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261227-russia-putin-europe-relations-peace-statement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-27T15:16:00+00:00",
+      "first_seen_at": "2026-12-27T15:16:00+00:00"
+    },
     {
       "lead_id": "lead:0819e146eefe12457d1a001f",
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
@@ -89,125 +130,6 @@
       "first_seen_at": "2026-12-26T23:37:46+00:00"
     },
     {
-      "lead_id": "lead:be902d84e5564ef084caef7e",
-      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
-      "urls": [
-        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
-      ],
-      "observations": [
-        {
-          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
-          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
-          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T13:00:28.674000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:f8f116bdab1c99a5d2431484",
-      "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56300_cuba_may_acquired_attack_drones.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419"
-      ],
-      "observations": [
-        {
-          "input_id": "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a",
-          "version": "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419",
-          "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB具体文章访问失败，已核读12月25日华盛顿邮报原文：该主张出自匿名了解美国情报人士，未确认实际取得及能力；现有古巴美军训练事件不证明此主张，且原文域名不在当前登记归属来源清单。",
-      "retry_at": "2026-12-27T12:58:33.742000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:0fdd41b9228431731fb39daa",
-      "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
-      "urls": [
-        "https://www.aa.com.tr/en/russia-ukraine-war/2-killed-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b"
-      ],
-      "observations": [
-        {
-          "input_id": "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139",
-          "version": "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b",
-          "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开AA新版标题链接失败；文章编号与既有停火报道相同，但标题死亡人数从1变2，尚无法核对新增死亡地点与统计范围，不能据此覆盖既有数字。",
-      "retry_at": "2026-12-27T16:56:52.873000+00:00",
-      "related_event_ids": [
-        "20261224-russia-ukraine-christmas-truce"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
       "lead_id": "lead:4c163bc906e71def334e76ba",
       "title": "16 houses destroyed, residents evacuated as wildfire burns on New Zealand South Island",
       "urls": [
@@ -239,207 +161,6 @@
       "status": "retry_due",
       "reason": "AA原链接不可访问；已实际核读The Star转引Bernama-Anadolu，确认同一西梅尔顿山火，并报控制率70%，但该域名未登记；需可核读已登记来源或消防部门原稿。",
       "retry_at": "2026-12-27T20:50:27.532000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:5f85572f50cb33bf49062ec7",
-      "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a213ba6d31fce18daf665255ac08c64ca19bb0cf86664f444dfc60e74ae31658"
-      ],
-      "observations": [
-        {
-          "input_id": "9f1fcff8bd32593b7af48fa5e06d9fcfe8a9edf95573aacaad7ea58b7d52c4cc",
-          "version": "a213ba6d31fce18daf665255ac08c64ca19bb0cf86664f444dfc60e74ae31658",
-          "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "9f1fcff8bd32593b7af48fa5e06d9fcfe8a9edf95573aacaad7ea58b7d52c4cc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T22:54:38.745000+00:00",
-      "related_event_ids": [
-        "20261225-israel-nimrodi-military-investigation"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:87a8b2049c33a62b18417665",
-      "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448"
-      ],
-      "observations": [
-        {
-          "input_id": "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e",
-          "version": "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448",
-          "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮打开AA具体原文返回不可访问，无法比较既有港口袭击记录的新进展。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
-      "related_event_ids": [
-        "20261225-yemen-ras-isa-fuel-port-strike"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:bbe016af4513d5f526131f46",
-      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9"
-      ],
-      "observations": [
-        {
-          "input_id": "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239",
-          "version": "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9",
-          "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮打开AA具体原文失败，尚无法核对新的苏丹表态与已收录安理会事件的差异。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
-      "related_event_ids": [
-        "20261225-sudan-ethiopia-unsc-emergency-briefing"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:c1fa666115c642b6263a4868",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985"
-      ],
-      "observations": [
-        {
-          "input_id": "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b",
-          "version": "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮打开半岛电视台原文失败，尚无法核对与已有乍得军方通报是否有新进展。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:36+00:00",
-      "first_seen_at": "2026-12-26T12:32:36+00:00"
-    },
-    {
-      "lead_id": "lead:f06920c498f2915c4bcec656",
-      "title": "Boko Haram attack kills 56 Chadian soldiers",
-      "urls": [
-        "https://www.ynetnews.com/article/hjlge7tbxg"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03"
-      ],
-      "observations": [
-        {
-          "input_id": "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd",
-          "version": "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03",
-          "title": "Boko Haram attack kills 56 Chadian soldiers",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Ynet具体报道无法访问，不能判断与已有事件是否存在增量。",
-      "retry_at": "2026-12-27T22:51:16.275000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -15353,45 +15074,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:916cfe0fb3cc4d3732377065",
-      "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/si-injured-al-attack-barguna-pistol-snatched-4359296"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417"
-      ],
-      "observations": [
-        {
-          "input_id": "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5",
-          "version": "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417",
-          "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "再次访问Daily Star失败，地方案件的影响和责任未核对。",
-      "retry_at": "2026-12-17T12:50:06.837000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-12T23:59:08+00:00",
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
@@ -38446,45 +38128,6 @@
       ],
       "candidate_ids": [
         "aa94897dadf8533615ca981e22a153c982e7e6d852d0e173b0bd2d77935b992e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-27T15:16:00+00:00",
-      "first_seen_at": "2026-12-27T15:16:00+00:00"
-    },
-    {
-      "lead_id": "lead:df352154a0654232f8376288",
-      "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
-      "urls": [
-        "https://www.aa.com.tr/en/eurasia/putin-says-russia-ready-to-restore-europe-ties-hopes-for-ukraine-peace/4172467"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9"
-      ],
-      "observations": [
-        {
-          "input_id": "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d",
-          "version": "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9",
-          "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d"
       ],
       "channels": [
         "discovery"
@@ -737224,45 +736867,6 @@
       "first_seen_at": "2026-12-12T23:59:08+00:00"
     },
     {
-      "lead_id": "lead:8bc1c592ea0136dcd3ae8cea",
-      "title": "Only AL bows to Delhi: Rizvi",
-      "urls": [
-        "https://www.thedailystar.net/news/politics/news/only-al-bows-delhi-rizvi-4359401"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "218fff6c0ddf828d5d2cd7e3ae62d98e84975fb2677108fbbfa9256314a04382"
-      ],
-      "observations": [
-        {
-          "input_id": "39118dfad31051ca08824b9a5c0cf98a8713037f135189629737caf9e8ae27f8",
-          "version": "218fff6c0ddf828d5d2cd7e3ae62d98e84975fb2677108fbbfa9256314a04382",
-          "title": "Only AL bows to Delhi: Rizvi",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "39118dfad31051ca08824b9a5c0cf98a8713037f135189629737caf9e8ae27f8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
       "lead_id": "lead:8c661c49ec7f6809d055149e",
       "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
       "urls": [
@@ -737287,123 +736891,6 @@
       ],
       "candidate_ids": [
         "316b9aa36c46497cd84e07ae593065a8448be6cd2cd79410eec5be7ac296b2b4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:8fb10b9894aa20444017cd48",
-      "title": "News Tubuna stresses need for food security. The Assistant Minister for Agriculture, Waterways and Sugar Industry, Sakiusa Tubuna is urging households to strengthen their food security. December 13, 2026 8:03 am",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/tubuna-stresses-need-for-food-security/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cf50a41fbc347e16a5d00014c712c857b85b69b24c0d41106487f538f3667d1d"
-      ],
-      "observations": [
-        {
-          "input_id": "ae76a654e37757dbd9ac7a8e71db7390f1e30c6023f7fa4ae9f6060c7fe9dc1d",
-          "version": "cf50a41fbc347e16a5d00014c712c857b85b69b24c0d41106487f538f3667d1d",
-          "title": "News Tubuna stresses need for food security. The Assistant Minister for Agriculture, Waterways and Sugar Industry, Sakiusa Tubuna is urging households to strengthen their food security. December 13, 2026 8:03 am",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ae76a654e37757dbd9ac7a8e71db7390f1e30c6023f7fa4ae9f6060c7fe9dc1d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:8fbd1576dc6fc913fe4b4e79",
-      "title": "Busia Governor lauds Community Health Promoters for reducing malaria cases",
-      "urls": [
-        "https://www.kenyanews.go.ke/busia-governor-lauds-community-health-promoters-for-reducing-malaria-cases/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a168f2db0cae6fb5bd1ebac4e4efe57aa5f729a96f0c368ebed08a9474f21226"
-      ],
-      "observations": [
-        {
-          "input_id": "aaf3fe72023a07fe3467a8d2e09066a9d97a76fa505a971aff964409247c2ee8",
-          "version": "a168f2db0cae6fb5bd1ebac4e4efe57aa5f729a96f0c368ebed08a9474f21226",
-          "title": "Busia Governor lauds Community Health Promoters for reducing malaria cases",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "aaf3fe72023a07fe3467a8d2e09066a9d97a76fa505a971aff964409247c2ee8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-12T23:59:08+00:00",
-      "first_seen_at": "2026-12-12T23:59:08+00:00"
-    },
-    {
-      "lead_id": "lead:92dd29f7c726dfb879d15090",
-      "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india/4157030"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a2ed8d2e642d710c204f4871699bdee2b2192217856e8c05f3c35a34d09415ed"
-      ],
-      "observations": [
-        {
-          "input_id": "8431ef0c01e4afd7cbf443fed2ee99c6a1292a4f95b940e0a752216b5c9a5d4f",
-          "version": "a2ed8d2e642d710c204f4871699bdee2b2192217856e8c05f3c35a34d09415ed",
-          "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8431ef0c01e4afd7cbf443fed2ee99c6a1292a4f95b940e0a752216b5c9a5d4f"
       ],
       "channels": [
         "discovery"
@@ -1038231,6 +1037718,45 @@
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
+      "lead_id": "lead:be902d84e5564ef084caef7e",
+      "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
+      "urls": [
+        "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f"
+      ],
+      "observations": [
+        {
+          "input_id": "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584",
+          "version": "370c69bdd95e184733d15d3108827bf90f67ac0ab0f7183db385288414a9ef2f",
+          "title": "Police arrest ADC senatorial candidate over deadly Kebbi campaign attack",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "9bf25003c3948f083fb40ecd05d96c728caab702c624af1cd49d5e024b71d584"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
       "lead_id": "lead:e2d221e4382b7c4a8f927fee",
       "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
       "urls": [
@@ -1038307,6 +1037833,287 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-26T12:32:39+00:00",
       "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:f8f116bdab1c99a5d2431484",
+      "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/26/56300_cuba_may_acquired_attack_drones.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419"
+      ],
+      "observations": [
+        {
+          "input_id": "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a",
+          "version": "640200e64db54479cb050d948b2c4cfa80990e5689b030cc568b753f13089419",
+          "title": "Cuba May Have Acquired Attack Drones From Russia and Iran, Washington Post Reports",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "799052826f44e409bd206ff0453e6d3bc720f6857574d393b4185aea5565d59a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "LB原文已可读取，转述华盛顿邮报匿名消息称可能取得相关无人机；两域名未登记，实际取得与能力仍未确认，需登记来源或可靠替代。",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:0fdd41b9228431731fb39daa",
+      "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+      "urls": [
+        "https://www.aa.com.tr/en/russia-ukraine-war/2-killed-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b"
+      ],
+      "observations": [
+        {
+          "input_id": "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139",
+          "version": "43fd567fdbe099aebc398945c68075b7b2a26d4357e58f9049f145ba1e492b9b",
+          "title": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "f6501f2191e24f21d0dc5d527e1b471e95233d2fb1986f3f7474875af6eec139"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [
+        "20261224-russia-ukraine-christmas-truce"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:5f85572f50cb33bf49062ec7",
+      "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a213ba6d31fce18daf665255ac08c64ca19bb0cf86664f444dfc60e74ae31658"
+      ],
+      "observations": [
+        {
+          "input_id": "9f1fcff8bd32593b7af48fa5e06d9fcfe8a9edf95573aacaad7ea58b7d52c4cc",
+          "version": "a213ba6d31fce18daf665255ac08c64ca19bb0cf86664f444dfc60e74ae31658",
+          "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "9f1fcff8bd32593b7af48fa5e06d9fcfe8a9edf95573aacaad7ea58b7d52c4cc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [
+        "20261225-israel-nimrodi-military-investigation"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:87a8b2049c33a62b18417665",
+      "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448"
+      ],
+      "observations": [
+        {
+          "input_id": "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e",
+          "version": "4177b2407e0f03c61cd882a69b69698d0840f4a490471d646bbe49bb3778b448",
+          "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "a3d9e4f7e53242fdff05bff55cf4bb3642de4e491b8e7e370a8714c9bf28b30e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [
+        "20261225-yemen-ras-isa-fuel-port-strike"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:bbe016af4513d5f526131f46",
+      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
+      "urls": [
+        "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9"
+      ],
+      "observations": [
+        {
+          "input_id": "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239",
+          "version": "ff1cb79c8d8b218bc525e72a88460d3c578c3bc71cd9a1d1c18eb437197f25b9",
+          "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "7427e9236e0be8932a9f69d05630a950c2251d35e23ee647482d2d58e9e1d239"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [
+        "20261225-sudan-ethiopia-unsc-emergency-briefing"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:c1fa666115c642b6263a4868",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985"
+      ],
+      "observations": [
+        {
+          "input_id": "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b",
+          "version": "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985",
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "半岛电视台带RSS参数具体页面返回不可访问；Ynet同源说法及已公开路透事件匹配，但未核读本条原文，不将该版本销账。",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
+    },
+    {
+      "lead_id": "lead:f06920c498f2915c4bcec656",
+      "title": "Boko Haram attack kills 56 Chadian soldiers",
+      "urls": [
+        "https://www.ynetnews.com/article/hjlge7tbxg"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03"
+      ],
+      "observations": [
+        {
+          "input_id": "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd",
+          "version": "368fa223342dac98343668b8a63f1cf007f8eee8c9a7bc2f6bb2d71e13dd6f03",
+          "title": "Boko Haram attack kills 56 Chadian soldiers",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "ddebf13906f0a4a080982a9c56997b03e69972f4aebc2ff399e5356e2793fdbd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:36+00:00",
+      "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
       "lead_id": "lead:310077c08f69712b3c2a5255",
@@ -1049078,6 +1048885,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-17T08:57:01.279000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:916cfe0fb3cc4d3732377065",
+      "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/si-injured-al-attack-barguna-pistol-snatched-4359296"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417"
+      ],
+      "observations": [
+        {
+          "input_id": "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5",
+          "version": "b772ed2b44f7141749f70e8dafd09e58ba30e7eed5964c89f34a49c6fa6a7417",
+          "title": "SI injured in 'AL attack' in Barguna, pistol snatched",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d1b9d2c9d24122a27e5b4e5fb5d1e59baf252334eb97ce53ff9a92d3a09305f5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Daily Star具体网页返回不可访问，不能仅按标题核实袭警指控。",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1062653,6 +1062499,162 @@
       "status": "held",
       "reason": "Daily Star页面打开仅返回导航；定位正文再次失败，域名未登记。",
       "retry_at": "2026-12-28T20:51:25.406000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:8bc1c592ea0136dcd3ae8cea",
+      "title": "Only AL bows to Delhi: Rizvi",
+      "urls": [
+        "https://www.thedailystar.net/news/politics/news/only-al-bows-delhi-rizvi-4359401"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "218fff6c0ddf828d5d2cd7e3ae62d98e84975fb2677108fbbfa9256314a04382"
+      ],
+      "observations": [
+        {
+          "input_id": "39118dfad31051ca08824b9a5c0cf98a8713037f135189629737caf9e8ae27f8",
+          "version": "218fff6c0ddf828d5d2cd7e3ae62d98e84975fb2677108fbbfa9256314a04382",
+          "title": "Only AL bows to Delhi: Rizvi",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "39118dfad31051ca08824b9a5c0cf98a8713037f135189629737caf9e8ae27f8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Daily Star具体链接工具返回不可访问，未核实讲话范围。",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:8fb10b9894aa20444017cd48",
+      "title": "News Tubuna stresses need for food security. The Assistant Minister for Agriculture, Waterways and Sugar Industry, Sakiusa Tubuna is urging households to strengthen their food security. December 13, 2026 8:03 am",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/tubuna-stresses-need-for-food-security/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cf50a41fbc347e16a5d00014c712c857b85b69b24c0d41106487f538f3667d1d"
+      ],
+      "observations": [
+        {
+          "input_id": "ae76a654e37757dbd9ac7a8e71db7390f1e30c6023f7fa4ae9f6060c7fe9dc1d",
+          "version": "cf50a41fbc347e16a5d00014c712c857b85b69b24c0d41106487f538f3667d1d",
+          "title": "News Tubuna stresses need for food security. The Assistant Minister for Agriculture, Waterways and Sugar Industry, Sakiusa Tubuna is urging households to strengthen their food security. December 13, 2026 8:03 am",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "ae76a654e37757dbd9ac7a8e71db7390f1e30c6023f7fa4ae9f6060c7fe9dc1d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:8fbd1576dc6fc913fe4b4e79",
+      "title": "Busia Governor lauds Community Health Promoters for reducing malaria cases",
+      "urls": [
+        "https://www.kenyanews.go.ke/busia-governor-lauds-community-health-promoters-for-reducing-malaria-cases/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a168f2db0cae6fb5bd1ebac4e4efe57aa5f729a96f0c368ebed08a9474f21226"
+      ],
+      "observations": [
+        {
+          "input_id": "aaf3fe72023a07fe3467a8d2e09066a9d97a76fa505a971aff964409247c2ee8",
+          "version": "a168f2db0cae6fb5bd1ebac4e4efe57aa5f729a96f0c368ebed08a9474f21226",
+          "title": "Busia Governor lauds Community Health Promoters for reducing malaria cases",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "aaf3fe72023a07fe3467a8d2e09066a9d97a76fa505a971aff964409247c2ee8"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Kenya News Agency具体网页返回不可访问，无法核对疟疾减少的数字与统计期间。",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-12T23:59:08+00:00",
+      "first_seen_at": "2026-12-12T23:59:08+00:00"
+    },
+    {
+      "lead_id": "lead:92dd29f7c726dfb879d15090",
+      "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india/4157030"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a2ed8d2e642d710c204f4871699bdee2b2192217856e8c05f3c35a34d09415ed"
+      ],
+      "observations": [
+        {
+          "input_id": "8431ef0c01e4afd7cbf443fed2ee99c6a1292a4f95b940e0a752216b5c9a5d4f",
+          "version": "a2ed8d2e642d710c204f4871699bdee2b2192217856e8c05f3c35a34d09415ed",
+          "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "8431ef0c01e4afd7cbf443fed2ee99c6a1292a4f95b940e0a752216b5c9a5d4f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T00:57:05.086000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

@@ -1,0 +1,44 @@
+{
+  "run_id": "20261229-editor-recovery-0625-cuba-ukraine",
+  "input_file": "20261229-editor-recovery-0625-cuba-ukraine.json",
+  "input_hash": "7fc23a8254253a871d9761cfede0ced8a049bb86d9b11e47b17c9e33630d2470",
+  "reviewed_by": "Codex自动模型编辑（编辑失联恢复）",
+  "reviewed_at": "2026-12-28T22:29:45.910785+00:00",
+  "processed_at": "2026-12-28T22:30:59+00:00",
+  "coverage_notes": "有限恢复：实际核读六个具体URL（五个事件组，含两个同事件美古输入）；四篇正文成功，两篇连接失败，失败范围和未核验主张仅留本机。批准2个事件：美古既有事件更新、乌方两地袭击通报合并新增；法国旧待办1项重复关联。仅覆盖本轮有限范围，不称五洲三战区已达标，不从私有音频或聊天上传候选。",
+  "decisions": [
+    {
+      "lead_id": "lead:55a59f43aa04e1602e6687cb",
+      "title": "French PM faces confidence votes amid a bid to ram through 2027 budget",
+      "candidate_ids": [
+        "2a14dc96c11ee29973ab5dad86ef09510c52070cc14a7ce49aae62d024dcdd5a"
+      ],
+      "lead_versions": [
+        "e82cf4d2529a7ab9fc13a80030cf000b4a0ac01820edb6ec590241d77091888f"
+      ],
+      "related_event_id": "20261211-france-lecornu-no-confidence-votes",
+      "reason": "实际读到France24在11日17:24更新的正文，报道当天两项不信任动议未通过及后续49.3预算推进；已有11日事件保留该阶段并已更新14日后续，18日另有预算最终通过事件。此旧输入没有本轮新增进展，关联原事件，不刷新日期。",
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261228-us-cuba-strikes",
+      "title": "法新社经PUNCH报道：古巴宣布与美国断交，否认袭击前后曾进行对话",
+      "decision": "approved",
+      "reason": "古巴宣布断交构成美古危机实质外交升级，沿用28日既有事件并保留双方对谈判的冲突说法。",
+      "approval_file": "editorial-b395d31ee54ae72ee9b9ff1a.json"
+    },
+    {
+      "lead_id": "20261228-ukraine-shostka-barvinkove-civilian-attack-reports",
+      "title": "LB.ua：乌方通报肖斯特卡与巴尔文科韦袭击造成平民死亡",
+      "decision": "approved",
+      "reason": "反映节日停火间隙平民安全风险和两地具体伤亡通报；合并同轮地区进展，避免碎片化。",
+      "approval_file": "editorial-6a9acd5bf7e99b9049818b6e.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

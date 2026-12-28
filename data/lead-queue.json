@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T09:08:12+00:00",
+  "generated_at": "2026-12-28T09:10:36+00:00",
   "counts": {
     "held": 75,
     "pending": 26269,
-    "processed": 871,
+    "processed": 872,
     "recheck_due": 215,
     "retry_due": 331,
-    "update_candidate": 36
+    "update_candidate": 35
   },
   "entries": [
-    {
-      "lead_id": "lead:39f16556fb210f272b002df3",
-      "title": "Heavy rain and strong winds expected from Tropical Low 04U",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7a5e69af98a31d88e390a18e175227a389686c720d1fb02abf500bc05a380bc3"
-      ],
-      "observations": [
-        {
-          "input_id": "49dfafe6995c37b6f835f50cd7b5576d54b927c1f9fea6cd0f7137daa83f9f68",
-          "version": "7a5e69af98a31d88e390a18e175227a389686c720d1fb02abf500bc05a380bc3",
-          "title": "Heavy rain and strong winds expected from Tropical Low 04U",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "49dfafe6995c37b6f835f50cd7b5576d54b927c1f9fea6cd0f7137daa83f9f68"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261227-australia-queensland-cyclone-warning"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-28T03:41:57+00:00",
-      "first_seen_at": "2026-12-28T03:41:57+00:00"
-    },
     {
       "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
       "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
@@ -1048715,6 +1048674,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T03:41:57+00:00",
+      "first_seen_at": "2026-12-28T03:41:57+00:00"
+    },
+    {
+      "lead_id": "lead:39f16556fb210f272b002df3",
+      "title": "Heavy rain and strong winds expected from Tropical Low 04U",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7a5e69af98a31d88e390a18e175227a389686c720d1fb02abf500bc05a380bc3"
+      ],
+      "observations": [
+        {
+          "input_id": "49dfafe6995c37b6f835f50cd7b5576d54b927c1f9fea6cd0f7137daa83f9f68",
+          "version": "7a5e69af98a31d88e390a18e175227a389686c720d1fb02abf500bc05a380bc3",
+          "title": "Heavy rain and strong winds expected from Tropical Low 04U",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "49dfafe6995c37b6f835f50cd7b5576d54b927c1f9fea6cd0f7137daa83f9f68"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T09:09:33.411000+00:00",
+      "related_event_ids": [
+        "20261227-australia-queensland-cyclone-warning"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-28T03:41:57+00:00",
       "first_seen_at": "2026-12-28T03:41:57+00:00"
     },

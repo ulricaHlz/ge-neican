@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T09:08:12+00:00",
+  "generated_at": "2026-12-28T09:10:36+00:00",
   "counts": {
     "held": 75,
     "pending": 26269,
-    "processed": 871,
+    "processed": 872,
     "recheck_due": 215,
     "retry_due": 331,
-    "update_candidate": 36
+    "update_candidate": 35
   },
   "items": [
-    {
-      "lead_id": "lead:39f16556fb210f272b002df3",
-      "title": "Heavy rain and strong winds expected from Tropical Low 04U",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7a5e69af98a31d88e390a18e175227a389686c720d1fb02abf500bc05a380bc3"
-      ],
-      "observations": [
-        {
-          "input_id": "49dfafe6995c37b6f835f50cd7b5576d54b927c1f9fea6cd0f7137daa83f9f68",
-          "version": "7a5e69af98a31d88e390a18e175227a389686c720d1fb02abf500bc05a380bc3",
-          "title": "Heavy rain and strong winds expected from Tropical Low 04U",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "49dfafe6995c37b6f835f50cd7b5576d54b927c1f9fea6cd0f7137daa83f9f68"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261227-australia-queensland-cyclone-warning"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-28T03:41:57+00:00",
-      "first_seen_at": "2026-12-28T03:41:57+00:00"
-    },
     {
       "lead_id": "lead:95ce1285f4e54ee9fadadcfa",
       "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
@@ -563,10 +522,10 @@
       "first_seen_at": "2026-12-25T00:06:08+00:00"
     },
     {
-      "lead_id": "lead:0e6bfb2709d111d3b05e95b2",
-      "title": "Ecuador floods and landslides kill at least 17",
+      "lead_id": "lead:36f578d9ef81998c2f841d17",
+      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
       "urls": [
-        "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf"
+        "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -574,19 +533,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c2ed2e7681ba781d6b5ba25aa19826d6093dd1579a7a252f4fd9d5093480422a"
+        "1149efa2f513a51a3fc24919ffec980454e98c339204b7b07b846a3d7d790f6b"
       ],
       "observations": [
         {
-          "input_id": "f409c400b26f6b09cbd7ec5f5f30671025c766a591f09de0b8a552f920baf439",
-          "version": "c2ed2e7681ba781d6b5ba25aa19826d6093dd1579a7a252f4fd9d5093480422a",
-          "title": "Ecuador floods and landslides kill at least 17",
+          "input_id": "7eb3b62c98d39a003efb0a867628280f13163bfd1010e05a7e19d17b21cb5ada",
+          "version": "1149efa2f513a51a3fc24919ffec980454e98c339204b7b07b846a3d7d790f6b",
+          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7eb3b62c98d39a003efb0a867628280f13163bfd1010e05a7e19d17b21cb5ada"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS具体节目正文访问失败，不能核对有无实质增量。",
+      "retry_at": "2026-12-28T00:49:09.175000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T00:06:08+00:00",
+      "first_seen_at": "2026-12-25T00:06:08+00:00"
+    },
+    {
+      "lead_id": "lead:3b3a2da44c5bcfe4776944d1",
+      "title": "How I manage London’s transport properties — UK-based infrastructure professional",
+      "urls": [
+        "https://punchng.com/how-i-manage-londons-transport-properties-uk-based-infrastructure-professional/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "544bda2557b94133fa1ec9585a55f75fe85a11e61af541f89e4ee57f49309b69"
+      ],
+      "observations": [
+        {
+          "input_id": "34383083abaa4fe1cebde1496023309cb7607ce56b647717a7e2491e45477143",
+          "version": "544bda2557b94133fa1ec9585a55f75fe85a11e61af541f89e4ee57f49309b69",
+          "title": "How I manage London’s transport properties — UK-based infrastructure professional",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f409c400b26f6b09cbd7ec5f5f30671025c766a591f09de0b8a552f920baf439"
+        "34383083abaa4fe1cebde1496023309cb7607ce56b647717a7e2491e45477143"
       ],
       "channels": [
         "discovery"
@@ -602,10 +600,10 @@
       "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
-      "lead_id": "lead:11ba999c5d6c04bcbac24aa6",
-      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+      "lead_id": "lead:3b8f93a20b0aba71ee01191a",
+      "title": "中央企业资产总额首超百万亿元",
       "urls": [
-        "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
+        "https://finance.people.com.cn/n1/2026/1226/c1004-40858213.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +611,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a57fa7bf26db2011d002407deea9ac5d88036ce07a59e27349ecefec1fe7c555"
+        "4127727a1f89ad3e0305d4bb208723c17e80508596b9860b550da98eed731226"
       ],
       "observations": [
         {
-          "input_id": "37bf2d5dfa3b42d6349528c50c8e6f905b8e5c99b74d30a002e9b701bee99fd0",
-          "version": "a57fa7bf26db2011d002407deea9ac5d88036ce07a59e27349ecefec1fe7c555",
-          "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+          "input_id": "8d797fac1a580da1b3e60941bc309e8d0d2f1b6ed23779a659e9a4789542f573",
+          "version": "4127727a1f89ad3e0305d4bb208723c17e80508596b9860b550da98eed731226",
+          "title": "中央企业资产总额首超百万亿元",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "37bf2d5dfa3b42d6349528c50c8e6f905b8e5c99b74d30a002e9b701bee99fd0"
+        "8d797fac1a580da1b3e60941bc309e8d0d2f1b6ed23779a659e9a4789542f573"
       ],
       "channels": [
         "discovery"
@@ -641,10 +639,10 @@
       "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
-      "lead_id": "lead:1201f2588e74e00effb562b5",
-      "title": "Finland condemns suspected violations of its airspace",
+      "lead_id": "lead:3da2700c99ae4c2d631fec7d",
+      "title": "Iran keeps Hormuz open for China",
       "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1882880-20261226.htm"
+        "https://www.dawn.com/news/2053850/iran-keeps-hormuz-open-for-china"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +650,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4d14f1f29f898de55f4cf6927c2c28f5aecb70b8a1ee1bc53cf0d2a3c98a7cf5"
+        "354706d75de1e8e116b92bd0d6c4b08fa36656ced1b543aae6d7f3f428a21a3c"
       ],
       "observations": [
         {
-          "input_id": "8ffc0a67b11d3cb71bf148f4c3fbb52e8061182c6a3e120afc0cc89b1944b694",
-          "version": "4d14f1f29f898de55f4cf6927c2c28f5aecb70b8a1ee1bc53cf0d2a3c98a7cf5",
-          "title": "Finland condemns suspected violations of its airspace",
+          "input_id": "ff025da6f0b2ad04dd39360e964cb6b5ce2a31118f0dacb7b4e1d4ec7d3669b1",
+          "version": "354706d75de1e8e116b92bd0d6c4b08fa36656ced1b543aae6d7f3f428a21a3c",
+          "title": "Iran keeps Hormuz open for China",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "8ffc0a67b11d3cb71bf148f4c3fbb52e8061182c6a3e120afc0cc89b1944b694"
+        "ff025da6f0b2ad04dd39360e964cb6b5ce2a31118f0dacb7b4e1d4ec7d3669b1"
       ],
       "channels": [
         "discovery"
@@ -680,10 +678,10 @@
       "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
-      "lead_id": "lead:1224f75f9e11e2f5534eff9a",
-      "title": "ZI Mamun on three-day fresh remand",
+      "lead_id": "lead:4500097dd1fd9a3d05826304",
+      "title": "Los peces encontrados varados en el litoral peruano no son aptos para el consumo humano, por lo que no es recomendable recogerlos, manipularlos ni consumirlos, debido al riesgo que podrían representar para la salud pública, alertó hoy a la ciudadanía, la Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura (Sanipes).",
       "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/zi-mamun-three-day-fresh-remand-4369711"
+        "https://elperuano.pe/noticia/311924--sanipes-exhorta-a-no-recoger-ni-consumir-los-peces-varados-en-la-playa-por-riesgo-a-la-salud"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +689,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "b08887f919a2d8b056a555f1f51703edf124acdf0e6484421e5817f70d1bd46d"
+        "3acc47e5cdd6c04de74c86d0e4e5e9ed6a9d776c02d31a4d2fa944ee1dc6eae6"
       ],
       "observations": [
         {
-          "input_id": "1233f0211b336b668892edc6f06f91cf237d4d1ec6097d1f96bbd2598c34659e",
-          "version": "b08887f919a2d8b056a555f1f51703edf124acdf0e6484421e5817f70d1bd46d",
-          "title": "ZI Mamun on three-day fresh remand",
+          "input_id": "ce6d50f23cdb97d6d2c2f496517aa2829fb590b6057cdd76b9b3bae2410e96e4",
+          "version": "3acc47e5cdd6c04de74c86d0e4e5e9ed6a9d776c02d31a4d2fa944ee1dc6eae6",
+          "title": "Los peces encontrados varados en el litoral peruano no son aptos para el consumo humano, por lo que no es recomendable recogerlos, manipularlos ni consumirlos, debido al riesgo que podrían representar para la salud pública, alertó hoy a la ciudadanía, la Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura (Sanipes).",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1233f0211b336b668892edc6f06f91cf237d4d1ec6097d1f96bbd2598c34659e"
+        "ce6d50f23cdb97d6d2c2f496517aa2829fb590b6057cdd76b9b3bae2410e96e4"
       ],
       "channels": [
         "discovery"
@@ -719,10 +717,10 @@
       "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
-      "lead_id": "lead:12bc220fa6503fcc8e5f6fb4",
-      "title": "Desire, connection, safety — what audio porn is offering women",
+      "lead_id": "lead:47b561e60121495e3a10398c",
+      "title": "Kidnappers beat us daily, fed us garri at night – Osun victim",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-26/what-audio-porn-is-offering-women/107404916"
+        "https://punchng.com/kidnappers-beat-us-daily-fed-us-garri-at-night-osun-victim/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +728,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cd32bfae0d0659a536fee1e1a34ec626224971ec3c9750550c8194fcb207111d"
+        "23b4818bb6b398f1036e7cfc760f8d4ef23033339914dfbc9e2c3de627353dfb"
       ],
       "observations": [
         {
-          "input_id": "e8195abee2b4f589f01b61df40dd54e7938ded549652dd54772826539546c728",
-          "version": "cd32bfae0d0659a536fee1e1a34ec626224971ec3c9750550c8194fcb207111d",
-          "title": "Desire, connection, safety — what audio porn is offering women",
+          "input_id": "812ded5c7b257143b14da614b0263975ca1c1f65d17c5aa14d81779a351e1528",
+          "version": "23b4818bb6b398f1036e7cfc760f8d4ef23033339914dfbc9e2c3de627353dfb",
+          "title": "Kidnappers beat us daily, fed us garri at night – Osun victim",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "e8195abee2b4f589f01b61df40dd54e7938ded549652dd54772826539546c728"
+        "812ded5c7b257143b14da614b0263975ca1c1f65d17c5aa14d81779a351e1528"
       ],
       "channels": [
         "discovery"
@@ -754,14 +752,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "latest_observed_at": "2026-12-26T03:56:06+00:00",
       "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
-      "lead_id": "lead:1567dcb9cf19e1c71ab64e56",
-      "title": "Fires leave hundreds homeless in two Rohingya camps",
+      "lead_id": "lead:485477bc488419dceee3473d",
+      "title": "Osimhen committed to Galatasaray – Club president",
       "urls": [
-        "https://www.thedailystar.net/news/accidents-and-fires/news/fires-leave-hundreds-homeless-two-rohingya-camps-4369701"
+        "https://punchng.com/osimhen-committed-to-galatasaray-club-president/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +767,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a3c6bbac4ef498ae75bebc4216d36281892a805e5acf19664a846959d2825111"
+        "ecfe464428c79a4ac5dc8c738e12f94e869823f5637ccee1c523b3ec96ae9f22"
       ],
       "observations": [
         {
-          "input_id": "fcd1ade7b1ba0c1ed7d759f47a08fa6c7964bf0fe7952884c98c963d222f73b6",
-          "version": "a3c6bbac4ef498ae75bebc4216d36281892a805e5acf19664a846959d2825111",
-          "title": "Fires leave hundreds homeless in two Rohingya camps",
+          "input_id": "8ce9a408fcfb6d70eaa3b8dbed2241687c5c84427c02f784bbe264e7842d2b3f",
+          "version": "ecfe464428c79a4ac5dc8c738e12f94e869823f5637ccee1c523b3ec96ae9f22",
+          "title": "Osimhen committed to Galatasaray – Club president",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "fcd1ade7b1ba0c1ed7d759f47a08fa6c7964bf0fe7952884c98c963d222f73b6"
+        "8ce9a408fcfb6d70eaa3b8dbed2241687c5c84427c02f784bbe264e7842d2b3f"
       ],
       "channels": [
         "discovery"
@@ -797,9 +795,8 @@
       "first_seen_at": "2026-12-26T03:34:54+00:00"
     }
   ],
-  "remaining_actionable": 26831,
+  "remaining_actionable": 26830,
   "priority_item_ids": [
-    "lead:39f16556fb210f272b002df3",
     "lead:95ce1285f4e54ee9fadadcfa",
     "lead:1d692e55833700ea60b133e0",
     "lead:3702e3b333cf3e79e0f0313b",
@@ -812,16 +809,17 @@
     "lead:a58daf7bab36943eb4a46c78",
     "lead:df7188a973ced775bf65cbd0",
     "lead:503e93268ce62a73731f7869",
-    "lead:1db7dc81b90a68ccd9ea1f5a"
+    "lead:1db7dc81b90a68ccd9ea1f5a",
+    "lead:36f578d9ef81998c2f841d17"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:0e6bfb2709d111d3b05e95b2",
-    "lead:11ba999c5d6c04bcbac24aa6",
-    "lead:1201f2588e74e00effb562b5",
-    "lead:1224f75f9e11e2f5534eff9a",
-    "lead:12bc220fa6503fcc8e5f6fb4",
-    "lead:1567dcb9cf19e1c71ab64e56"
+    "lead:3b3a2da44c5bcfe4776944d1",
+    "lead:3b8f93a20b0aba71ee01191a",
+    "lead:3da2700c99ae4c2d631fec7d",
+    "lead:4500097dd1fd9a3d05826304",
+    "lead:47b561e60121495e3a10398c",
+    "lead:485477bc488419dceee3473d"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124892

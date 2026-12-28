@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:01:45+00:00",
+  "generated_at": "2026-12-28T01:03:17+00:00",
   "counts": {
     "held": 77,
     "pending": 25914,
-    "processed": 850,
-    "recheck_due": 216,
+    "processed": 852,
+    "recheck_due": 215,
     "retry_due": 317,
-    "update_candidate": 36
+    "update_candidate": 35
   },
   "entries": [
-    {
-      "lead_id": "lead:df352154a0654232f8376288",
-      "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
-      "urls": [
-        "https://www.aa.com.tr/en/eurasia/putin-says-russia-ready-to-restore-europe-ties-hopes-for-ukraine-peace/4172467"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9"
-      ],
-      "observations": [
-        {
-          "input_id": "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d",
-          "version": "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9",
-          "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261227-russia-putin-europe-relations-peace-statement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T15:16:00+00:00",
-      "first_seen_at": "2026-12-27T15:16:00+00:00"
-    },
     {
       "lead_id": "lead:0819e146eefe12457d1a001f",
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
@@ -395,45 +354,6 @@
       "status": "retry_due",
       "reason": "France24具体原文打开失败，不能核对是否较现有停火事件有实质新内容。",
       "retry_at": "2026-12-27T22:51:16.275000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-25T12:33:28+00:00",
-      "first_seen_at": "2026-12-25T12:33:28+00:00"
-    },
-    {
-      "lead_id": "lead:be05503d202e2d6d0ae8437d",
-      "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5339b25a860d3e03017c43dbb3111349d52938f6e8dfadc94c44381bbc53ff24"
-      ],
-      "observations": [
-        {
-          "input_id": "81056f799cc0eaa5a2a7aa0a99dec7ddd2518bff501420d10f7c3895aff81685",
-          "version": "5339b25a860d3e03017c43dbb3111349d52938f6e8dfadc94c44381bbc53ff24",
-          "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "81056f799cc0eaa5a2a7aa0a99dec7ddd2518bff501420d10f7c3895aff81685"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-27T22:54:38.745000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1034505,6 +1034425,47 @@
       "first_seen_at": "2026-12-27T15:16:00+00:00"
     },
     {
+      "lead_id": "lead:df352154a0654232f8376288",
+      "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
+      "urls": [
+        "https://www.aa.com.tr/en/eurasia/putin-says-russia-ready-to-restore-europe-ties-hopes-for-ukraine-peace/4172467"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9"
+      ],
+      "observations": [
+        {
+          "input_id": "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d",
+          "version": "5b3e021f6efcefc6e1b76d7861a68ca5af1a5868533676859a69491875d455e9",
+          "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "ad9d87e6c4220e7cc51a2b96f11ab6de0ef89b94e0286ca69014d13819cb9c7d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T01:03:04.456000+00:00",
+      "related_event_ids": [
+        "20261227-russia-putin-europe-relations-peace-statement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-27T15:16:00+00:00",
+      "first_seen_at": "2026-12-27T15:16:00+00:00"
+    },
+    {
       "lead_id": "lead:e96cb7521e80781447c99568",
       "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
       "urls": [
@@ -1039530,6 +1039491,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-28T04:55:36.103000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-25T12:33:28+00:00",
+      "first_seen_at": "2026-12-25T12:33:28+00:00"
+    },
+    {
+      "lead_id": "lead:be05503d202e2d6d0ae8437d",
+      "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5339b25a860d3e03017c43dbb3111349d52938f6e8dfadc94c44381bbc53ff24"
+      ],
+      "observations": [
+        {
+          "input_id": "81056f799cc0eaa5a2a7aa0a99dec7ddd2518bff501420d10f7c3895aff81685",
+          "version": "5339b25a860d3e03017c43dbb3111349d52938f6e8dfadc94c44381bbc53ff24",
+          "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "81056f799cc0eaa5a2a7aa0a99dec7ddd2518bff501420d10f7c3895aff81685"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-29T01:03:04.456000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,

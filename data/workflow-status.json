@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:17:40+00:00",
+  "generated_at": "2026-12-29T22:52:39+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 63,
-      "pending": 28252,
-      "processed": 963,
-      "recheck_due": 228,
+      "pending": 28250,
+      "processed": 962,
+      "recheck_due": 231,
       "retry_due": 377,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-29T22:17:40+00:00",
+    "generated_at": "2026-12-29T22:52:39+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -315,23 +315,15 @@
     "remaining_due": 419
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-0450-humanitarian-20261229205639577.json",
-    "reviewed_at": "2026-12-29T20:56:39.577Z",
+    "audit_file": "data/editorial-runs/20261230-0650-morning-a-225146749.json",
+    "reviewed_at": "2026-12-29T22:51:46.749Z",
     "stored_event_ids": [
-      "20261229-ukraine-zaporizhzhia-governor-strike-report"
+      "20261228-drc-virtus-gemcorp-mine-financing",
+      "20261228-ukraine-shostka-barvinkove-civilian-attack-reports"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "20261229-ethiopia-cerf-drought-allocation",
-        "reason": "Publication gate: editorial-5172986211ca9e8140397bc6.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
-      },
-      {
-        "lead_id": "20261229-yemen-displacement-iom-ocha",
-        "reason": "Publication gate: editorial-b1fe95413d3fbee2bf2907b7.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
-      }
-    ],
-    "rejected_count": 1
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-30",
@@ -354,7 +346,7 @@
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -374,16 +366,16 @@
         "target_gap": 9
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "大洋洲": {
         "new_publications": 1,
@@ -408,12 +400,13 @@
     "俄乌战区": {
       "event_ids": [
         "20261228-russia-smolensk-industrial-damage-claim",
+        "20261228-ukraine-shostka-barvinkove-civilian-attack-reports",
         "20261229-ukraine-air-defence-interceptor-agreements",
         "20261229-ukraine-zaporizhzhia-governor-strike-report"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     },
     "美以伊战区": {
       "event_ids": [],

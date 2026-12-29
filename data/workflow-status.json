@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:49:20+00:00",
+  "generated_at": "2026-12-29T20:51:35+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 50,
-      "pending": 28112,
+      "held": 60,
+      "pending": 28101,
       "processed": 957,
       "recheck_due": 228,
       "retry_due": 377,
-      "update_candidate": 35
+      "update_candidate": 36
     },
-    "generated_at": "2026-12-29T20:49:20+00:00",
+    "generated_at": "2026-12-29T20:51:35+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 435,
+      "open": 445,
       "due": 427,
       "closed": 336
     },
@@ -315,28 +315,54 @@
     "remaining_due": 415
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-0450-diplomacy-20261229204821833.json",
-    "reviewed_at": "2026-12-29T20:48:21.833Z",
+    "audit_file": "data/editorial-runs/20261230-0450-regional-20261229205042616.json",
+    "reviewed_at": "2026-12-29T20:50:42.616Z",
     "stored_event_ids": [
-      "20261228-us-cuba-strikes"
+      "20261229-fiji-referendum-regulations-civil-society",
+      "20261229-taiwan-response-trump-sovereignty-remarks",
+      "20261229-yemen-dawn-offensive-army-summary"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:6b58511e3a816c3879f8587f",
-        "reason": "半岛电视台具体原文无法访问，未核实三国联合声明的准确措辞和范围。"
+        "lead_id": "lead:1367282deba38d7d07bed6ff",
+        "reason": "半岛电视台视频页不可访问，未取得转录，无法确认抗议规模与范围。"
       },
       {
-        "lead_id": "lead:0e4bd75aa556c7e370c8a22c",
-        "reason": "LB.ua具体原文无法访问，未核实制裁警告主体及条件。"
+        "lead_id": "lead:4fe9d796d41a1de646602225",
+        "reason": "半岛电视台视频页不可访问；路透社市场报道另提扎波罗热伤亡，但不能确认视频所指具体行动范围。"
       },
       {
-        "lead_id": "lead:ad4de248a271e9c410dc5cfc",
-        "reason": "半岛电视台英国首相具体原文无法访问；已核读路透社英国驻联合国代表的不同场合讲话，不能据此结清首相原候选。"
+        "lead_id": "lead:80338f8949ed19ddf286a28e",
+        "reason": "Ynet具体网页不可访问，严重暴力指控及主体未核实。"
       },
       {
-        "lead_id": "lead:8606e7340197946496ee1262",
-        "reason": "联合国新闻具体原文不可访问，路透社安理会报道另行更新原事件，未将其冒充联合国原文。"
+        "lead_id": "lead:e113010727ce83294e938e94",
+        "reason": "阿纳多卢具体原文不可访问；原事件有古方立场，但本输入是否存在新增内容不明。"
+      },
+      {
+        "lead_id": "lead:fed7167eb17fe72b94fb7828",
+        "reason": "阿纳多卢具体原文不可访问，不能核实此一具体动机指控。"
+      },
+      {
+        "lead_id": "lead:09593ba62f1f338c1331ac6c",
+        "reason": "El Peruano具体原文不可访问，无法核对人数与救援阶段。"
+      },
+      {
+        "lead_id": "lead:0f4d3ea0fd194df126157c61",
+        "reason": "France24视频页不可访问，未读分析内容。"
+      },
+      {
+        "lead_id": "lead:46d27b1fff0d47dd148de361",
+        "reason": "Dawn具体原文不可访问，无法判断案件与国家政治进程关系。"
+      },
+      {
+        "lead_id": "lead:5eabfa8b5f83411f85559db8",
+        "reason": "CBC具体原文不可访问，涨幅口径不明。"
+      },
+      {
+        "lead_id": "lead:82e643bc9518a68dc3cc1c9a",
+        "reason": "PBS具体原文不可访问，无法核实政府不同官员表态。"
       }
     ],
     "rejected_count": 0
@@ -346,16 +372,16 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 4,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "欧洲": {
         "new_publications": 1,
@@ -394,16 +420,16 @@
         "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,
@@ -429,11 +455,12 @@
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261229-yemen-dawn-offensive-army-summary",
         "20261229-yemen-taiz-icrc-medical-delivery"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     }
   },
   "audio": {

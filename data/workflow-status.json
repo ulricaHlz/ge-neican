@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:50:42+00:00",
+  "generated_at": "2026-12-29T16:54:18+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 42,
-      "pending": 27745,
-      "processed": 944,
+      "held": 46,
+      "pending": 27732,
+      "processed": 955,
       "recheck_due": 229,
-      "retry_due": 380,
+      "retry_due": 378,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-29T16:50:42+00:00",
+    "generated_at": "2026-12-29T16:54:18+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 430,
-      "due": 414,
-      "closed": 332
+      "open": 432,
+      "due": 412,
+      "closed": 334
     },
     "due_items": [
       {
@@ -312,34 +312,51 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 402
+    "remaining_due": 400
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-0050-midnight-a-20261229164950662.json",
-    "reviewed_at": "2026-12-29T16:49:50.662Z",
+    "audit_file": "data/editorial-runs/20261230-0050-midnight-b-20261229165318215.json",
+    "reviewed_at": "2026-12-29T16:53:18.215Z",
     "stored_event_ids": [
-      "20261229-brazil-ibge-unemployment-november",
-      "20261229-nigeria-mtef-fsp-transmitted"
+      "20261228-china-thailand-cambodia-guilin-trilateral",
+      "20261228-us-cuba-strikes"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 4
+    "held": [
+      {
+        "lead_id": "lead:9cf0e12c9de31651ab7c70db",
+        "reason": "视频页仅有居民简短介绍，未取得完整采访转录及住宅损毁范围，不把标题当事实。"
+      },
+      {
+        "lead_id": "lead:adc02ef3cfe061a369e1574a",
+        "reason": "核读阿纳多卢及Times of Israel，警方与家属对救治有分歧；国内执法事件，尚无独立调查结果，复查是否正式立案。"
+      },
+      {
+        "lead_id": "lead:d9cfb7aaa4675bb9f680ea5b",
+        "reason": "CBC访问失败，仅取得转载代理页面片段，未取得加拿大网络安全机构完整报告。"
+      },
+      {
+        "lead_id": "lead:d9db316f663aef52823a7ae3",
+        "reason": "Hiiraan原URL及.net镜像不可访问；CNN转载片段未能核对辞职范围与执法全貌。"
+      }
+    ],
+    "rejected_count": 9
   },
   "daily_coverage": {
     "date": "2026-12-30",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "欧洲": {
         "new_publications": 0,
@@ -358,7 +375,7 @@
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

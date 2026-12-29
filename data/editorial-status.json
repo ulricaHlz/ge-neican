@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:54:18+00:00",
+  "generated_at": "2026-12-29T16:58:02+00:00",
   "counts": {
-    "open": 432,
-    "due": 412,
-    "closed": 334
+    "open": 431,
+    "due": 416,
+    "closed": 335
   },
   "due_items": [
     {
@@ -295,7 +295,7 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 400,
+  "remaining_due": 404,
   "open_items": [
     {
       "lead_id": "lead:2fc7eb775e30e17091975718",
@@ -8761,28 +8761,6 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
-      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
-      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
-      "reason": "LB.ua具体报道打开失败，不能仅据标题核实斯摩棱斯克现场及责任。",
-      "last_reviewed_at": "2026-12-28T12:56:33.071Z",
-      "retry_at": "2026-12-29T00:50:00+08:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://en.lb.ua/news/2026/12/28/56540_russia_reports_drone_attack.html"
-        }
-      ],
-      "lead_versions": [
-        "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5"
-      ],
-      "candidate_ids": [
-        "lead:7220cd9b3113ad1c97a6c67b",
-        "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56"
-      ],
-      "audit_file": "data/editorial-runs/20261228-2050-evening-b.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
       "lead_id": "lead:e7c66dec757cd550602f1f78",
       "title": "Cuba attack: US history of military interventions in Latin America",
       "reason": "Punch历史综述原页不可访问；不据标题填历史节点。",
@@ -9520,7 +9498,7 @@
       "reason": "LB.ua原文返回不可访问；检索到三家转述FNTT的乌克兰媒体，但非登记域名，尚待取得立陶宛原始公告或登记媒体正文。",
       "last_reviewed_at": "2026-12-29T12:55:53.740Z",
       "retry_at": "2026-12-29T16:55:53+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://en.lb.ua/news/2026/12/29/56720_lithuania_detains_five_suspected.html"
@@ -9542,7 +9520,7 @@
       "reason": "LB.ua具体链接不可访问，替代检索未返回可核读报道，停电范围尚不清楚。",
       "last_reviewed_at": "2026-12-29T12:55:53.740Z",
       "retry_at": "2026-12-29T16:55:53+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://en.lb.ua/news/2026/12/29/56722_russian_attack_leaves_derhachi.html"
@@ -9564,7 +9542,7 @@
       "reason": "孟加拉Daily Star具体链接不可访问，尚未核对事件日期、主体和警方通报。",
       "last_reviewed_at": "2026-12-29T12:55:53.740Z",
       "retry_at": "2026-12-29T16:55:53+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.aa.com.tr/en/economy/argentine-president-rejects-preventive-ai-regulation-says-state-intervention-stifles-innovation/4160431"
@@ -9586,7 +9564,7 @@
       "reason": "AA带www及不带www的具体链接均不可访问，尚未获得意大利防长表态全文。",
       "last_reviewed_at": "2026-12-29T12:55:53.740Z",
       "retry_at": "2026-12-29T16:55:53+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.aa.com.tr/en/europe/-any-attack-on-sovereign-nation-is-wrong-italian-defense-minister-on-us-strikes-on-cuba/4174599"
@@ -9608,7 +9586,7 @@
       "reason": "DW具体链接不可访问，尚未核读其核查结论及原视频归属。",
       "last_reviewed_at": "2026-12-29T12:55:53.740Z",
       "retry_at": "2026-12-29T16:55:53+00:00",
-      "due": false,
+      "due": true,
       "sources": [
         {
           "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf"
@@ -12166,6 +12144,13 @@
       "reason": "打开28日国际反应汇总，对照原事件已有外交回应，非新的29日行动，不重复新建。"
     },
     {
+      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
+      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
+      "status": "published",
+      "event_id": "20261228-russia-smolensk-industrial-damage-claim",
+      "reason": "Matching approved input actually stored; public record exists."
+    },
+    {
       "lead_id": "20261226-ukraine-zaporizhzhia-chernihiv-civilian-damage",
       "title": "LB.ua：乌方报告扎波罗热及切尔尼戈夫民用设施受损",
       "status": "published",
@@ -12194,6 +12179,18 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
+        "new_publications": 2,
+        "recent_new_events": 2,
+        "older_backfills": 0,
+        "earlier_event_dates": 2,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 3,
+        "target_gap": 8
+      },
+      "欧洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
@@ -12204,18 +12201,6 @@
         "target_goal": 10,
         "minimum_gap": 4,
         "target_gap": 9
-      },
-      "欧洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
       },
       "美洲": {
         "new_publications": 1,
@@ -12230,16 +12215,16 @@
         "target_gap": 9
       },
       "非洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "大洋洲": {
         "new_publications": 0,

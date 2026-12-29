@@ -1,54 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:54:18+00:00",
+  "generated_at": "2026-12-29T16:58:02+00:00",
   "counts": {
     "held": 46,
     "pending": 27732,
-    "processed": 955,
-    "recheck_due": 229,
-    "retry_due": 378,
+    "processed": 957,
+    "recheck_due": 228,
+    "retry_due": 377,
     "update_candidate": 35
   },
   "entries": [
-    {
-      "lead_id": "lead:2dfb7545272972410cc0454e",
-      "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/iran-says-direct-talks-with-us-meaningless-without-addressing-sanctions/4173462"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b523940bb10b99cd21d40b0946635b197924409911219df47d3e3a494b202542"
-      ],
-      "observations": [
-        {
-          "input_id": "e7a1dbf5f0544d092276219f2d620a8d151f3427109e8f0cab7bcdf1c5413357",
-          "version": "b523940bb10b99cd21d40b0946635b197924409911219df47d3e3a494b202542",
-          "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "e7a1dbf5f0544d092276219f2d620a8d151f3427109e8f0cab7bcdf1c5413357"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-29T12:54:04.058000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:52+00:00",
-      "first_seen_at": "2026-12-28T12:35:52+00:00"
-    },
     {
       "lead_id": "lead:426e7f73dff5465bbf449ca4",
       "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
@@ -126,45 +87,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T12:35:52+00:00",
       "first_seen_at": "2026-12-28T12:35:52+00:00"
-    },
-    {
-      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
-      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/28/56540_russia_reports_drone_attack.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5"
-      ],
-      "observations": [
-        {
-          "input_id": "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56",
-          "version": "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5",
-          "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua具体报道打开失败，不能仅据标题核实斯摩棱斯克现场及责任。",
-      "retry_at": "2026-12-29T12:56:33.071000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:51+00:00",
-      "first_seen_at": "2026-12-28T12:35:51+00:00"
     },
     {
       "lead_id": "lead:e7c66dec757cd550602f1f78",
@@ -1109825,6 +1109747,45 @@
       "first_seen_at": "2026-12-28T12:35:52+00:00"
     },
     {
+      "lead_id": "lead:2dfb7545272972410cc0454e",
+      "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iran-says-direct-talks-with-us-meaningless-without-addressing-sanctions/4173462"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b523940bb10b99cd21d40b0946635b197924409911219df47d3e3a494b202542"
+      ],
+      "observations": [
+        {
+          "input_id": "e7a1dbf5f0544d092276219f2d620a8d151f3427109e8f0cab7bcdf1c5413357",
+          "version": "b523940bb10b99cd21d40b0946635b197924409911219df47d3e3a494b202542",
+          "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "e7a1dbf5f0544d092276219f2d620a8d151f3427109e8f0cab7bcdf1c5413357"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T16:57:07.886000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T12:35:52+00:00",
+      "first_seen_at": "2026-12-28T12:35:52+00:00"
+    },
+    {
       "lead_id": "lead:49cab7ca0e3b9244c3b15803",
       "title": "German politicians denounce US attack on Cuba as violation of international law",
       "urls": [
@@ -1109901,6 +1109862,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T12:35:52+00:00",
       "first_seen_at": "2026-12-27T15:16:00+00:00"
+    },
+    {
+      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
+      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/28/56540_russia_reports_drone_attack.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5"
+      ],
+      "observations": [
+        {
+          "input_id": "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56",
+          "version": "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5",
+          "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T16:57:07.886000+00:00",
+      "related_event_ids": [
+        "20261228-russia-smolensk-industrial-damage-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T12:35:51+00:00",
+      "first_seen_at": "2026-12-28T12:35:51+00:00"
     },
     {
       "lead_id": "lead:0503016264bfb3110b135f44",

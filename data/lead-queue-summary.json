@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:08:17+00:00",
+  "generated_at": "2026-12-29T23:09:29+00:00",
   "counts": {
     "held": 77,
     "pending": 28238,
-    "processed": 971,
+    "processed": 972,
     "recheck_due": 229,
     "retry_due": 367,
-    "update_candidate": 36
+    "update_candidate": 35
   },
   "items": [
-    {
-      "lead_id": "lead:f15eba99b7df5943b558c45d",
-      "title": "News Turaga questions PAP’s loyalty after being dropped Former Justice Minister Siromi Turaga says he was shocked to be left out of the People’s Alliance Party’s candidate list, despite what he describes as his hard work and loyalty to the party. December 29, 2026 5:10 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/turaga-questions-paps-loyalty-after-being-dropped/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b957f6d0b5c5232e0ee08025bfdddbf1300f4147f43511d341e7232e07a791c8"
-      ],
-      "observations": [
-        {
-          "input_id": "da6b27e52c97442008f1b4ea8138052cafe4edb96fcd13f89307362340a70256",
-          "version": "b957f6d0b5c5232e0ee08025bfdddbf1300f4147f43511d341e7232e07a791c8",
-          "title": "News Turaga questions PAP’s loyalty after being dropped Former Justice Minister Siromi Turaga says he was shocked to be left out of the People’s Alliance Party’s candidate list, despite what he describes as his hard work and loyalty to the party. December 29, 2026 5:10 pm",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "da6b27e52c97442008f1b4ea8138052cafe4edb96fcd13f89307362340a70256"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261224-fiji-turaga-resigns-peoples-alliance"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
     {
       "lead_id": "lead:3fb01f5d00fb4629e6f3f093",
       "title": "Two Killed in Massive Russian Drone Attack on Shostka",
@@ -563,10 +522,10 @@
       "first_seen_at": "2026-12-26T14:51:36+00:00"
     },
     {
-      "lead_id": "lead:445c3b44ef5ef26a59331917",
-      "title": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问",
+      "lead_id": "lead:76b5efec788d5f5dbfee92f7",
+      "title": "One Killed in Russian Drone Attack on Kharkiv",
       "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261229/4515401_1.html"
+        "https://en.lb.ua/news/2026/12/26/56322_killed_russian_drone_attack.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -574,19 +533,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "498280eea18b659a25c905bf57e3f8040588368a27586540abfab3cb97b323e9"
+        "f1bed72a2555e6a62a2e2ab7e924fabee00e4728988cca7c322dd5bbbedae6b1"
       ],
       "observations": [
         {
-          "input_id": "061d2cd2c944f02e474b954c961243a7998e49a5d559ba606908baef6b505af0",
-          "version": "498280eea18b659a25c905bf57e3f8040588368a27586540abfab3cb97b323e9",
-          "title": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问",
+          "input_id": "bfa48b92da9d3ac26f79ed14243f28bec68dca67f9a3b94840462e2e7efbcc9f",
+          "version": "f1bed72a2555e6a62a2e2ab7e924fabee00e4728988cca7c322dd5bbbedae6b1",
+          "title": "One Killed in Russian Drone Attack on Kharkiv",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bfa48b92da9d3ac26f79ed14243f28bec68dca67f9a3b94840462e2e7efbcc9f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB正文实际核读，地方军政部门报告袭击后果，新闻室未登记；待登记来源核读，不将初报写成确认。",
+      "retry_at": "2026-12-28T23:04:20.804000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T13:38:02+00:00",
+      "first_seen_at": "2026-12-26T13:38:02+00:00"
+    },
+    {
+      "lead_id": "lead:57fa5c438db19ca3178e02b2",
+      "title": "Jinnah's image and what Pakistan stands for",
+      "urls": [
+        "https://www.dawn.com/news/2054499"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a73e2a2086f059e375235f1aba89a81ff7d18d2e978375377f116fb8f7cfe0a0"
+      ],
+      "observations": [
+        {
+          "input_id": "4c0bc3f450feac6f712605f7e48cee9b0b45f0a0d6812662163b3b8d22c8a54e",
+          "version": "a73e2a2086f059e375235f1aba89a81ff7d18d2e978375377f116fb8f7cfe0a0",
+          "title": "Jinnah's image and what Pakistan stands for",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "061d2cd2c944f02e474b954c961243a7998e49a5d559ba606908baef6b505af0"
+        "4c0bc3f450feac6f712605f7e48cee9b0b45f0a0d6812662163b3b8d22c8a54e"
       ],
       "channels": [
         "discovery"
@@ -602,10 +600,10 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
-      "lead_id": "lead:4677e885db15286fe6349df4",
-      "title": "Former Somali PM Khaire meets IGAD official in Nairobi over political transition",
+      "lead_id": "lead:5869026513f84aa508436203",
+      "title": "PML-N vows to secure victory in remaining Azad Kashmir elections",
       "urls": [
-        "https://www.hiiraan.com/politics4/2026/Dec/207120/former_somali_pm_khaire_meets_igad_official_in_nairobi_over_political_transition.aspx"
+        "https://www.dawn.com/news/2054411/pml-n-vows-to-secure-victory-in-remaining-azad-kashmir-elections"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +611,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4d4cd5f6ab9508e79842de46b4c69c9c8ef4546ab40cadff70af6f8636410ef8"
+        "a838ce20cd3565d2e7899a13bf3844b618bfc2891e55ff44626a6b88d6dfd568"
       ],
       "observations": [
         {
-          "input_id": "48bd30e8404a46f47ee860445932f32630b99bf247f82eb53b8ce68b1431268a",
-          "version": "4d4cd5f6ab9508e79842de46b4c69c9c8ef4546ab40cadff70af6f8636410ef8",
-          "title": "Former Somali PM Khaire meets IGAD official in Nairobi over political transition",
+          "input_id": "bf2833ff58649b92fce224a07eadb0fff793ef798a9d5c051c3e6f56408fabf1",
+          "version": "a838ce20cd3565d2e7899a13bf3844b618bfc2891e55ff44626a6b88d6dfd568",
+          "title": "PML-N vows to secure victory in remaining Azad Kashmir elections",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "48bd30e8404a46f47ee860445932f32630b99bf247f82eb53b8ce68b1431268a"
+        "bf2833ff58649b92fce224a07eadb0fff793ef798a9d5c051c3e6f56408fabf1"
       ],
       "channels": [
         "discovery"
@@ -641,10 +639,10 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
-      "lead_id": "lead:46c4bda64b2c1ebd62c974c7",
-      "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+      "lead_id": "lead:5960e4c355d23d3089121d10",
+      "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
       "urls": [
-        "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show"
+        "https://www.wfp.org/news/eu-and-wfp-pre-position-boats-somalia-strengthen-flood-preparedness-and-humanitarian-access"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +650,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "58dcdd620c1956f709ba61a48a28ead2a7ade67c2805920efcc56a98f1483ada"
+        "fd064c859efd9b250333ada39e48e221e75ebea9aa4b2a4516b71ff2fb48dc8a"
       ],
       "observations": [
         {
-          "input_id": "7c3dbb6e0adaff621cd1527ff5b4fce8c680288416c03feb8e28138323100705",
-          "version": "58dcdd620c1956f709ba61a48a28ead2a7ade67c2805920efcc56a98f1483ada",
-          "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+          "input_id": "5a64cca206ae5ea5204c33de491c1ead0a1956527b10cbc90cfc232dfbbea4c9",
+          "version": "fd064c859efd9b250333ada39e48e221e75ebea9aa4b2a4516b71ff2fb48dc8a",
+          "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7c3dbb6e0adaff621cd1527ff5b4fce8c680288416c03feb8e28138323100705"
+        "5a64cca206ae5ea5204c33de491c1ead0a1956527b10cbc90cfc232dfbbea4c9"
       ],
       "channels": [
         "discovery"
@@ -680,10 +678,10 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
-      "lead_id": "lead:474eda82423598cabe685052",
-      "title": "Mozambique: Maputo National Park Enters Critical Phase of Coastal Dune Restoration",
+      "lead_id": "lead:5a22a460320674df2ca32383",
+      "title": "Photo Russian Drone Destroys Home in Vinnytsia Region",
       "urls": [
-        "https://allafrica.com/stories/202612290238.html"
+        "https://en.lb.ua/news/2026/12/29/56702_russian_drone_destroys_home.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +689,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6510a2ef5fcd701a879ad0c3babfcacd05868dc56f1e36dced9441166f482afb"
+        "f29d65192e28a4f9a2b4e6fd111d4652addf4aff29a22da75e56f5e2c07bb3d8"
       ],
       "observations": [
         {
-          "input_id": "a8bf161d956a9eef3f5ff2fc5e89c7df572e2d5a60d930fa5cfda8af8a6e9a68",
-          "version": "6510a2ef5fcd701a879ad0c3babfcacd05868dc56f1e36dced9441166f482afb",
-          "title": "Mozambique: Maputo National Park Enters Critical Phase of Coastal Dune Restoration",
+          "input_id": "ae59688488c70f5aa9586ab58022972153902746bfb083a343bbb83fbbc58f68",
+          "version": "f29d65192e28a4f9a2b4e6fd111d4652addf4aff29a22da75e56f5e2c07bb3d8",
+          "title": "Photo Russian Drone Destroys Home in Vinnytsia Region",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a8bf161d956a9eef3f5ff2fc5e89c7df572e2d5a60d930fa5cfda8af8a6e9a68"
+        "ae59688488c70f5aa9586ab58022972153902746bfb083a343bbb83fbbc58f68"
       ],
       "channels": [
         "discovery"
@@ -719,10 +717,10 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
-      "lead_id": "lead:47fe7895675fd42345541059",
-      "title": "2027: Nigeria needs election offences task force, says Amupitan",
+      "lead_id": "lead:5a349388e71eb49626d3c5a0",
+      "title": "Russian Attacks Cut Power Across Nine Ukrainian Regions, Kyiv Situation Critical, Energy Ministry Says",
       "urls": [
-        "https://punchng.com/2027-nigeria-needs-election-offences-task-force-says-amupitan/"
+        "https://en.lb.ua/news/2026/12/29/56704_russian_attacks_cut_power_across.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +728,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bceafe1cbb8e47a90f71d79e95a203a03a5fb1a7aa8f80e39812f5e6c6c64061"
+        "bf371b2f2528b6daa882462be694a82a588a63ada4a254006e40a9b9a78634bc"
       ],
       "observations": [
         {
-          "input_id": "53bfbfd12d4222a367d28bdd3189acfaf6b24b592cb7d4b721ce288ae08fb509",
-          "version": "bceafe1cbb8e47a90f71d79e95a203a03a5fb1a7aa8f80e39812f5e6c6c64061",
-          "title": "2027: Nigeria needs election offences task force, says Amupitan",
+          "input_id": "0f5383e5b5d2b04bc1ea0c31c4a83174bfa649ecfb4408685f27dbc17618b759",
+          "version": "bf371b2f2528b6daa882462be694a82a588a63ada4a254006e40a9b9a78634bc",
+          "title": "Russian Attacks Cut Power Across Nine Ukrainian Regions, Kyiv Situation Critical, Energy Ministry Says",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "53bfbfd12d4222a367d28bdd3189acfaf6b24b592cb7d4b721ce288ae08fb509"
+        "0f5383e5b5d2b04bc1ea0c31c4a83174bfa649ecfb4408685f27dbc17618b759"
       ],
       "channels": [
         "discovery"
@@ -758,10 +756,10 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
-      "lead_id": "lead:4954b5d38ff4b56ca19a1aec",
-      "title": "Indonesia taps South Korean expert to boost liver transplants",
+      "lead_id": "lead:5cd48ea0a42ad775a5990a16",
+      "title": "Russia Attacks Ukraine With 169 Drones Overnight, Hitting 23 Locations",
       "urls": [
-        "https://en.antaranews.com/news/451850/indonesia-taps-south-korean-expert-to-boost-liver-transplants"
+        "https://en.lb.ua/news/2026/12/29/56686_russia_attacks_ukraine_169.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +767,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "403b8abf92d6dd61f118897ac4db91333c7f5f785062bcc1a32077f56e7d9f35"
+        "4708d748783fad2beb9ee188f248a0fe7ccc6fd57d4c765c803f08b9d45479ac"
       ],
       "observations": [
         {
-          "input_id": "b6d2681c5cb799a9133cefbaf2c71c4fee84e79604a0f66196ddb98395299cb5",
-          "version": "403b8abf92d6dd61f118897ac4db91333c7f5f785062bcc1a32077f56e7d9f35",
-          "title": "Indonesia taps South Korean expert to boost liver transplants",
+          "input_id": "5b0a3820ebd94a4a980f97e176d1503be5556b53b471fd132ed804859b7710a0",
+          "version": "4708d748783fad2beb9ee188f248a0fe7ccc6fd57d4c765c803f08b9d45479ac",
+          "title": "Russia Attacks Ukraine With 169 Drones Overnight, Hitting 23 Locations",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b6d2681c5cb799a9133cefbaf2c71c4fee84e79604a0f66196ddb98395299cb5"
+        "5b0a3820ebd94a4a980f97e176d1503be5556b53b471fd132ed804859b7710a0"
       ],
       "channels": [
         "discovery"
@@ -797,9 +795,8 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     }
   ],
-  "remaining_actionable": 28850,
+  "remaining_actionable": 28849,
   "priority_item_ids": [
-    "lead:f15eba99b7df5943b558c45d",
     "lead:3fb01f5d00fb4629e6f3f093",
     "lead:444ecd2777ef187f541d11db",
     "lead:e3a17475274ce5d747e53ade",
@@ -812,16 +809,17 @@
     "lead:62ab55c6045e6e9eba62e6ea",
     "lead:1aa1bb981ef0e8b384adf89d",
     "lead:371a2deb9288277972b5133b",
-    "lead:7da3c2a383a1ef491e37c481"
+    "lead:7da3c2a383a1ef491e37c481",
+    "lead:76b5efec788d5f5dbfee92f7"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:445c3b44ef5ef26a59331917",
-    "lead:4677e885db15286fe6349df4",
-    "lead:46c4bda64b2c1ebd62c974c7",
-    "lead:474eda82423598cabe685052",
-    "lead:47fe7895675fd42345541059",
-    "lead:4954b5d38ff4b56ca19a1aec"
+    "lead:57fa5c438db19ca3178e02b2",
+    "lead:5869026513f84aa508436203",
+    "lead:5960e4c355d23d3089121d10",
+    "lead:5a22a460320674df2ca32383",
+    "lead:5a349388e71eb49626d3c5a0",
+    "lead:5cd48ea0a42ad775a5990a16"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124901

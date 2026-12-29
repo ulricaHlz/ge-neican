@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:29:03+00:00",
+  "generated_at": "2026-12-29T00:34:16+00:00",
   "date": "2026-12-29",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 30,
-      "pending": 26919,
-      "processed": 872,
+      "pending": 26915,
+      "processed": 876,
       "recheck_due": 233,
       "retry_due": 379,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-28T23:29:03+00:00",
+    "generated_at": "2026-12-29T00:34:16+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -345,33 +345,23 @@
     "remaining_due": 403
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261229-editor-recovery-0625-cuba-ukraine.json",
-    "reviewed_at": "2026-12-28T22:29:45.910785+00:00",
+    "audit_file": "data/editorial-runs/20261229-editor-recovery-0830-yemen-cuba-ukraine-brb.json",
+    "reviewed_at": "2026-12-29T00:33:07.574084+00:00",
     "stored_event_ids": [
+      "20261209-brazil-brb-control-transfer-legislation",
       "20261228-ukraine-shostka-barvinkove-civilian-attack-reports",
-      "20261228-us-cuba-strikes"
+      "20261228-us-cuba-strikes",
+      "20261228-yemen-taiz-eastern-front-attack-claim"
     ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 1
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-29",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
-      },
-      "欧洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
@@ -383,11 +373,23 @@
         "minimum_gap": 4,
         "target_gap": 9
       },
-      "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+      "欧洲": {
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 4,
+        "target_gap": 9
+      },
+      "美洲": {
+        "new_publications": 1,
+        "recent_new_events": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -440,10 +442,12 @@
       "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261228-yemen-taiz-eastern-front-attack-claim"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     }
   },
   "audio": {

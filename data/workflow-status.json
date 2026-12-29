@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:34:16+00:00",
+  "generated_at": "2026-12-29T00:49:41+00:00",
   "date": "2026-12-29",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 30,
-      "pending": 26915,
-      "processed": 876,
+      "held": 37,
+      "pending": 26905,
+      "processed": 879,
       "recheck_due": 233,
       "retry_due": 379,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-29T00:34:16+00:00",
+    "generated_at": "2026-12-29T00:49:41+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 415,
+      "open": 422,
       "due": 415,
       "closed": 315
     },
@@ -345,40 +345,69 @@
     "remaining_due": 403
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261229-editor-recovery-0830-yemen-cuba-ukraine-brb.json",
-    "reviewed_at": "2026-12-29T00:33:07.574084+00:00",
+    "audit_file": "data/editorial-runs/20261229-0848-priority-finland-cuba-ukraine-gaza.json",
+    "reviewed_at": "2026-12-29T00:49:00.136Z",
     "stored_event_ids": [
-      "20261209-brazil-brb-control-transfer-legislation",
+      "20261223-finland-suspected-russian-missile-intercept",
+      "20261228-gaza-health-ministry-cumulative-death-toll",
       "20261228-ukraine-shostka-barvinkove-civilian-attack-reports",
-      "20261228-us-cuba-strikes",
-      "20261228-yemen-taiz-eastern-front-attack-claim"
+      "20261228-us-cuba-strikes"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:1e68572dc16ed3a34d80825f",
+        "reason": "已实际尝试打开候选具体URL，网页工具返回不可访问；尚未能逐项核读该报道具体内容及核对是否有独立增量，不将标题作证据。"
+      },
+      {
+        "lead_id": "lead:4860bf15f0c31cb94a5f1592",
+        "reason": "已实际尝试打开候选具体URL，网页工具返回不可访问；尚未能逐项核读该报道具体内容及核对是否有独立增量，不将标题作证据。"
+      },
+      {
+        "lead_id": "lead:5d46351084633e841a01688e",
+        "reason": "已实际尝试打开候选具体URL，网页工具返回不可访问；尚未能逐项核读该报道具体内容及核对是否有独立增量，不将标题作证据。"
+      },
+      {
+        "lead_id": "lead:76df90caff0c77c098952b39",
+        "reason": "已实际尝试打开候选具体URL，网页工具返回不可访问；尚未能逐项核读该报道具体内容及核对是否有独立增量，不将标题作证据。"
+      },
+      {
+        "lead_id": "lead:b652014b7e4a6606f76b80e3",
+        "reason": "已实际尝试打开候选具体URL，网页工具返回不可访问；尚未能逐项核读该报道具体内容及核对是否有独立增量，不将标题作证据。"
+      },
+      {
+        "lead_id": "lead:dc2ff2c9076824a757599c44",
+        "reason": "已实际尝试打开候选具体URL，网页工具返回不可访问；尚未能逐项核读该报道具体内容及核对是否有独立增量，不将标题作证据。"
+      },
+      {
+        "lead_id": "lead:f7a26bb91eccf03641012e51",
+        "reason": "已实际尝试打开候选具体URL，网页工具返回不可访问；尚未能逐项核读该报道具体内容及核对是否有独立增量，不将标题作证据。"
+      }
+    ],
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-29",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "欧洲": {
         "new_publications": 1,
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -430,24 +459,30 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261223-finland-suspected-russian-missile-intercept",
+        "20261228-ukraine-shostka-barvinkove-civilian-attack-reports"
+      ],
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 3
     },
     "美以伊战区": {
-      "event_ids": [],
-      "distinct_events": 0,
-      "minimum_goal": 5,
-      "minimum_gap": 5
-    },
-    "胡塞沙特战区": {
       "event_ids": [
-        "20261228-yemen-taiz-eastern-front-attack-claim"
+        "20261228-gaza-health-ministry-cumulative-death-toll"
       ],
       "distinct_events": 1,
       "minimum_goal": 5,
       "minimum_gap": 4
+    },
+    "胡塞沙特战区": {
+      "event_ids": [
+        "20261228-gaza-health-ministry-cumulative-death-toll",
+        "20261228-yemen-taiz-eastern-front-attack-claim"
+      ],
+      "distinct_events": 2,
+      "minimum_goal": 5,
+      "minimum_gap": 3
     }
   },
   "audio": {

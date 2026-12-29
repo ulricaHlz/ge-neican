@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T08:52:22+00:00",
+  "generated_at": "2026-12-29T08:57:44+00:00",
   "date": "2026-12-29",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,18 +9,18 @@
     "counts": {
       "held": 41,
       "pending": 27228,
-      "processed": 931,
-      "recheck_due": 227,
+      "processed": 933,
+      "recheck_due": 225,
       "retry_due": 372,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-29T08:52:22+00:00",
+    "generated_at": "2026-12-29T08:57:44+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 420,
-      "due": 407,
+      "open": 422,
+      "due": 412,
       "closed": 325
     },
     "due_items": [
@@ -342,42 +342,27 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 395
+    "remaining_due": 400
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261229-1650-afternoon-b-085125120.json",
-    "reviewed_at": "2026-12-29T08:51:25.120Z",
+    "audit_file": "data/editorial-runs/20261229-1650-afternoon-c-085648982.json",
+    "reviewed_at": "2026-12-29T08:56:48.982Z",
     "stored_event_ids": [
-      "20261225-china-cotton-output-2026",
-      "20261227-us-california-sikh-temple-police-investigation",
-      "20261228-australia-cash-payment-cyber-resilience",
-      "20261228-us-cuba-strikes",
-      "20261229-south-korea-hormuz-naval-mandate"
+      "20261225-sudan-gallabat-displacement",
+      "20261227-nigeria-zamfara-election-security"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:8068076e9dc4ad8ccf34a2f4",
-        "reason": "France24具体报道无法打开；已有12月25日美古国会争论原事件，但尚不能比对这篇独立报道全部主张。"
+        "lead_id": "20261226-ukraine-zaporizhzhia-chernihiv-civilian-damage",
+        "reason": "Publication gate: editorial-a22e5fda03ca172505bf13b7.json: independent evidence review or eligible attributed report required; military statement must explicitly remain unconfirmed with public uncertainty"
       },
       {
-        "lead_id": "lead:b836d580785635fb17b0f576",
-        "reason": "DW具体报道无法访问，不能核实调查性质及日期。"
-      },
-      {
-        "lead_id": "lead:791a1bb8d082dbaaf1d9fe6d",
-        "reason": "Daily Star具体原文无法访问，羁押死亡原因及官方回应不明。"
-      },
-      {
-        "lead_id": "lead:7b38a8059ca4cb6eeafd61ee",
-        "reason": "Samoa Observer具体原文无法访问，不能核实量刑及案情。"
-      },
-      {
-        "lead_id": "lead:7d51ce439e56d5e37de08a2e",
-        "reason": "PBS具体节目文字无法访问，不能核实评论是否有实质新增事实。"
+        "lead_id": "20261227-ukraine-kyiv-civilian-damage-power",
+        "reason": "Publication gate: editorial-89af93fa05936c1ee2ee6ee8.json: independent evidence review or eligible attributed report required; military statement must explicitly remain unconfirmed with public uncertainty"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-29",
@@ -420,16 +405,16 @@
         "target_gap": 8
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
-        "updated_events": 2,
+        "earlier_event_dates": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "大洋洲": {
         "new_publications": 2,

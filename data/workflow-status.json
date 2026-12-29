@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:56:26+00:00",
+  "generated_at": "2026-12-29T23:05:36+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 75,
-      "pending": 28241,
-      "processed": 965,
-      "recheck_due": 230,
-      "retry_due": 372,
-      "update_candidate": 35
+      "held": 77,
+      "pending": 28238,
+      "processed": 970,
+      "recheck_due": 229,
+      "retry_due": 368,
+      "update_candidate": 36
     },
-    "generated_at": "2026-12-29T22:56:26+00:00",
+    "generated_at": "2026-12-29T23:05:36+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 457,
-      "due": 426,
-      "closed": 338
+      "due": 422,
+      "closed": 341
     },
     "due_items": [
       {
@@ -312,71 +312,36 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 414
+    "remaining_due": 410
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-0650-morning-b-225525062.json",
-    "reviewed_at": "2026-12-29T22:55:25.062Z",
+    "audit_file": "data/editorial-runs/20261230-0650-morning-c-230443326.json",
+    "reviewed_at": "2026-12-29T23:04:43.326Z",
     "stored_event_ids": [
-      "20261228-brazil-crossborder-parcel-tax-assessment",
-      "20261228-gaza-health-ministry-cumulative-death-toll",
-      "20261228-us-cuba-strikes",
-      "20261228-yemen-mocha-saudi-strike-claim",
-      "20261229-israel-attorney-general-incitement-warning",
-      "20261229-nigeria-inec-commissioners-sworn-in"
+      "20261224-fiji-turaga-resigns-peoples-alliance",
+      "20261226-cameroon-lake-chad-military-attack-statement",
+      "20261229-russia-ukraine-planned-pow-exchange"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:7bd0e246e405ee1d143dca04",
-        "reason": "安纳多卢该具体报道原URL访问失败；路透社替代原文证实匿名官员对能力判断的说法，已并入古巴事件，但未核实此条所指候任新闻秘书关于没有迫在眉睫攻击警报的直接原话。"
+        "lead_id": "lead:d5d95177a3aeab21292d1dc2",
+        "reason": "Daily Star该具体文章无法打开，未核读议长指控的上下文。"
       },
       {
-        "lead_id": "lead:37613133f877a26c8159597d",
-        "reason": "El Peruano医疗转运具体页面访问失败；Andina替代报道只列整体海空转运，没有核实这两名婴儿及孕妇的具体转运。"
+        "lead_id": "lead:0819e146eefe12457d1a001f",
+        "reason": "France24原页及GMA转载原页不可访问；检索虽有路透其他报道，未核读匹配该候选的具体伤亡报道。"
       },
       {
-        "lead_id": "lead:bc9a943a102b79ff181bd2ae",
-        "reason": "El Peruano原页及检索结果链接均无法打开；Andina核读到总统另行公布撤离总数，但并非195个紧急状态区的同篇报告，未完成核心数字核对。"
+        "lead_id": "20261227-ukraine-weekly-drone-interception-statement",
+        "reason": "Publication gate: editorial-be4f9cf7aa3e0bfda54968e8.json: display level does not match scores"
       },
       {
-        "lead_id": "lead:db7cdfd795e7c990908e015e",
-        "reason": "PBS具体原页不可访问，未取得可核读同一事件原文。"
-      },
-      {
-        "lead_id": "lead:d77ee63cf6892fffb5694489",
-        "reason": "LB.ua具体原文不可访问，未核实反虚假信息机构具体说法。"
-      },
-      {
-        "lead_id": "lead:f550cd969149b8f6252a3cb5",
-        "reason": "PUNCH原页不可访问，未核实抗议计划的日期、主体和是否实际举行。"
-      },
-      {
-        "lead_id": "lead:426e7f73dff5465bbf449ca4",
-        "reason": "半岛电视台直播页访问失败，路透社其他原文已用于古巴事件，但无法检查此直播页是否有独立新增节点。"
-      },
-      {
-        "lead_id": "lead:6eb5a205d6086043115b66f2",
-        "reason": "半岛电视台具体视频无法访问，未核实讲话完整内容。"
-      },
-      {
-        "lead_id": "lead:826f879836dbdcf6db0e3281",
-        "reason": "PUNCH原页本次可读，但居民、地方政府及警方所报死亡数相互不同，警方未确认责任人。暂缓确切数字及袭击者归属，待警方进一步通报。"
-      },
-      {
-        "lead_id": "lead:47b2e3943a1214240dcb9871",
-        "reason": "Daily Star具体正文仍无法访问，未核实警局事件责任归属。"
-      },
-      {
-        "lead_id": "lead:3222e930a1cddd3ccf7423a3",
-        "reason": "半岛电视台视频页仍不可访问，未核实具体事件对应与内容。"
-      },
-      {
-        "lead_id": "lead:d4dbfba56e4a6ddcd868ca58",
-        "reason": "DW原文打不开，替代Dukagjini仅转引较早报道且未登记，12月30日上诉结果尚未发生或未获证据。"
+        "lead_id": "20261229-australia-darwin-port-arbitration-costs",
+        "reason": "Publication gate: editorial-d569e1f54af545696c023db5.json: display level does not match scores"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-30",
@@ -399,7 +364,7 @@
         "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 3,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -419,10 +384,10 @@
         "target_gap": 8
       },
       "非洲": {
-        "new_publications": 3,
+        "new_publications": 4,
         "recent_new_events": 3,
-        "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "older_backfills": 1,
+        "earlier_event_dates": 4,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -435,7 +400,7 @@
         "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -454,12 +419,13 @@
       "event_ids": [
         "20261228-russia-smolensk-industrial-damage-claim",
         "20261228-ukraine-shostka-barvinkove-civilian-attack-reports",
+        "20261229-russia-ukraine-planned-pow-exchange",
         "20261229-ukraine-air-defence-interceptor-agreements",
         "20261229-ukraine-zaporizhzhia-governor-strike-report"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [

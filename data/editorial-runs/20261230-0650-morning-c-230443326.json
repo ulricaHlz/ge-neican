@@ -1,0 +1,159 @@
+{
+  "run_id": "20261230-0650-morning-c-230443326",
+  "input_file": "20261230-0650-morning-c-230443326.json",
+  "input_hash": "a26b8f7f5617c99d9dc4fdc24de633cb467dafd8e39708d6ded23196b76165e6",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-29T23:04:43.326Z",
+  "processed_at": "2026-12-29T23:05:29+00:00",
+  "coverage_notes": "晨间第三批：本轮总计读取78条队列候选的有界标题元数据，逐项核读首批20项及进一步挑选的到期和新线索；剩余未选中项未作审核，继续保留队列。实际核读FBC、澳ABC、ABC News美联社转载、路透原文及LB.ua周统计。优先同事件合并与补非洲、大洋洲。对未取得来源正文的事项明确暂缓，已被旧事件覆盖的输入关联原事件。",
+  "decisions": [
+    {
+      "lead_id": "lead:d5d95177a3aeab21292d1dc2",
+      "title": "Ousted AL trying to destabilise the country - Says Speaker Hafiz Uddin",
+      "reason": "Daily Star该具体文章无法打开，未核读议长指控的上下文。",
+      "sources": [
+        {
+          "url": "https://www.thedailystar.net/news/politics/news/ousted-al-trying-destabilise-the-country-says-speaker-hafiz-uddin-4372151"
+        }
+      ],
+      "retry_at": "2026-12-30T03:04:43.326Z",
+      "candidate_ids": [
+        "lead:d5d95177a3aeab21292d1dc2",
+        "2f9aa0df778115e1477d5baed8a6d522e0832995658e74c11db094343fc73c80"
+      ],
+      "lead_versions": [
+        "af3f278aec89aa6a1a11b89883f9fde51a72ec6401f2a58f4c93112d8c568367"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:0819e146eefe12457d1a001f",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "reason": "France24原页及GMA转载原页不可访问；检索虽有路透其他报道，未核读匹配该候选的具体伤亡报道。",
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+        }
+      ],
+      "retry_at": "2026-12-30T03:04:43.326Z",
+      "candidate_ids": [
+        "lead:0819e146eefe12457d1a001f",
+        "7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9"
+      ],
+      "lead_versions": [
+        "3e9a12233abacf344c1ad7b08e25108e76e2a678d5a6e7f880c56618c444bf7a"
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:d70dfcc55a4b5468b4333af6",
+      "title": "From Cuban Missile Crisis-Era Missiles to Iranian Drones: What Weapons Does Cuba Have?",
+      "reason": "已核读LB.ua武器背景综述，为既有古巴危机历史与报道汇编，无独立新事件，不复制卡片。",
+      "related_event_id": "20261228-us-cuba-strikes",
+      "sources": [
+        {
+          "url": "https://en.lb.ua/news/2026/12/28/56628_cuban_missile_crisis-era.html"
+        }
+      ],
+      "candidate_ids": [
+        "lead:d70dfcc55a4b5468b4333af6",
+        "de92fbdfc0a1b0c9a1a1205ec0bdb7a8c93126ed3ffe8ff1afbe42ea28dafd02"
+      ],
+      "lead_versions": [
+        "d6367ac62676865f5ddfdf70bcd74ce716bb61f1c9b06b2cf6bae12848402a7f"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:830d8a88a1a3866997a53a6b",
+      "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+      "reason": "PBS及AP原页无法访问，已核读AP具名转载报道，确认是26日原事件，现有公开档已包含以军及真主党回应；无新实质进展。",
+      "related_event_id": "20261226-israel-hezbollah-chief-staff-strike-claim",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
+        }
+      ],
+      "candidate_ids": [
+        "lead:830d8a88a1a3866997a53a6b",
+        "91492ed3c6b591740f7c71bbc8770fdc4c9c073e27be94df76fd1ccf9b03c17f"
+      ],
+      "lead_versions": [
+        "2051e6fc8f9d9389e640a249b25541016484c79881fe0dc665a2e04bc7e61643"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:293c55c4442815f641935cdc",
+      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+      "reason": "France24原页不可访问，替代路透26日原文已核读，核对既有24日原事件已收录其全部核心主张。",
+      "related_event_id": "20261224-chad-lake-chad-military-attack-statement",
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+        }
+      ],
+      "candidate_ids": [
+        "lead:293c55c4442815f641935cdc",
+        "555efe972ff8becbc50bbccd5b2b9781841eb50bdcd14b743ee4b5be063a3031"
+      ],
+      "lead_versions": [
+        "b9212bd5273460077890c61194ac701dfe3b08a8c8b4e54cbe5b5a66739d24a9"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:c1fa666115c642b6263a4868",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "reason": "半岛电视台原页不可访问，替代路透26日原文已核读，核对既有24日原事件已收录核心主张。",
+      "related_event_id": "20261224-chad-lake-chad-military-attack-statement",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+        }
+      ],
+      "candidate_ids": [
+        "lead:c1fa666115c642b6263a4868",
+        "f6cb27f0f83d55a07a966ffa71bbb0918c8b0803aace50914bfc9fa517d36d6b"
+      ],
+      "lead_versions": [
+        "272e8e1e6405758e27e8516c9abd45fbc4d05c897f9a4a45f85abff120713985"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261227-ukraine-weekly-drone-interception-statement",
+      "title": "LB.ua：乌克兰总参谋部公布一周无人机拦截统计",
+      "decision": "held",
+      "reason": "Publication gate: editorial-be4f9cf7aa3e0bfda54968e8.json: display level does not match scores"
+    },
+    {
+      "lead_id": "20261224-fiji-turaga-resigns-peoples-alliance",
+      "title": "FBC News：图拉加退出人民联盟党后加入社会民主自由党",
+      "decision": "approved",
+      "reason": "本轮实际核读具体原文，保留原日期与消息归属。",
+      "approval_file": "editorial-a64d45b0ee4db424776be1fe.json"
+    },
+    {
+      "lead_id": "20261229-australia-darwin-port-arbitration-costs",
+      "title": "澳大利亚ABC：达尔文港租约仲裁案已令澳政府支出逾30万澳元",
+      "decision": "held",
+      "reason": "Publication gate: editorial-d569e1f54af545696c023db5.json: display level does not match scores"
+    },
+    {
+      "lead_id": "20261226-cameroon-lake-chad-military-attack-statement",
+      "title": "美联社：喀麦隆国防部通报乍得湖地区军人遇袭",
+      "decision": "approved",
+      "reason": "本轮实际核读具体原文，保留原日期与消息归属。",
+      "approval_file": "editorial-879049ddd20619758dac1c1b.json"
+    },
+    {
+      "lead_id": "20261229-russia-ukraine-planned-pow-exchange",
+      "title": "美联社、路透社：俄乌拟于12月30日至31日交换战俘，人数报道存在差异",
+      "decision": "approved",
+      "reason": "本轮实际核读具体原文，保留原日期与消息归属。",
+      "approval_file": "editorial-d640fdc2ea38f8509263b492.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

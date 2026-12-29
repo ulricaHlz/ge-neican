@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:58:28+00:00",
+  "generated_at": "2026-12-29T05:00:04+00:00",
   "counts": {
-    "held": 42,
-    "pending": 27237,
-    "processed": 916,
+    "held": 43,
+    "pending": 27235,
+    "processed": 918,
     "recheck_due": 230,
     "retry_due": 373,
-    "update_candidate": 36
+    "update_candidate": 35
   },
   "items": [
     {
@@ -48,47 +48,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-29T02:55:02+00:00",
       "first_seen_at": "2026-12-29T02:55:02+00:00"
-    },
-    {
-      "lead_id": "lead:ca61c7193b37689742cafdb6",
-      "title": "Live: Trump says US 'not finished' in Cuba as UN condemns strikes",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e88ea9cea5baba91fc74d6bbe80d58771017af923e7e20cd70386f305500fce7"
-      ],
-      "observations": [
-        {
-          "input_id": "c1a938f37d99dc012063c32f7e6e31d0722c864e306ac9a259ffe7b07082dce6",
-          "version": "e88ea9cea5baba91fc74d6bbe80d58771017af923e7e20cd70386f305500fce7",
-          "title": "Live: Trump says US 'not finished' in Cuba as UN condemns strikes",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "c1a938f37d99dc012063c32f7e6e31d0722c864e306ac9a259ffe7b07082dce6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261228-us-cuba-strikes"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-28T18:55:52+00:00",
-      "first_seen_at": "2026-12-28T18:55:52+00:00"
     },
     {
       "lead_id": "lead:32a0ff07259f73d6c1c35ebd",
@@ -569,10 +528,10 @@
       "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
-      "lead_id": "lead:aa9e0604d15d162c9b0ede43",
-      "title": "KP Bar Council issues notices over ‘irregularities’ in high court bar polls",
+      "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
+      "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
       "urls": [
-        "https://www.dawn.com/news/2053763/kp-bar-council-issues-notices-over-irregularities-in-high-court-bar-polls"
+        "https://en.lb.ua/news/2026/12/27/56454_ukraine_neutralises_nearly_6500.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -580,38 +539,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3968ae95dd6817fc63a303e32ebfc1038f0f6a5b40b8c3bf09f7bd398f336673"
+        "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844"
       ],
       "observations": [
         {
-          "input_id": "34c45d6b9712b8b0038842baab83230a0dfcc00e5a3f970b9df12042024b07ff",
-          "version": "3968ae95dd6817fc63a303e32ebfc1038f0f6a5b40b8c3bf09f7bd398f336673",
-          "title": "KP Bar Council issues notices over ‘irregularities’ in high court bar polls",
+          "input_id": "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873",
+          "version": "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844",
+          "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
           "needs_review": true,
-          "decision": null
+          "decision": "held"
         }
       ],
       "candidate_ids": [
-        "34c45d6b9712b8b0038842baab83230a0dfcc00e5a3f970b9df12042024b07ff"
+        "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "retry_due",
+      "reason": "LB.ua原文打不开；AP 27日引述乌总统不同统计口径，不能证实该候选拦截数量。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
       "related_event_ids": [],
       "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
-      "lead_id": "lead:b158c9a1e031f5fca92f07a0",
-      "title": "Retirement home fire in southern Brazil kills 13, injures 7: firefighters",
+      "lead_id": "lead:1813bfba9a895a9a2c5a69a8",
+      "title": "Con el objetivo de fortalecer la escena visual local y abrir espacios de aprendizaje prácticos, Icónica Estudio presenta Icónica Lab, su brazo de formación y producción cultural, que este enero inicia su temporada de talleres de verano en Miraflores.",
       "urls": [
-        "https://www.thedailystar.net/news/world/news/retirement-home-fire-southern-brazil-kills-13-injures-7-firefighters-4369796"
+        "https://elperuano.pe/noticia/311939-iconica-lab-presenta-talleres-de-formacion"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -619,19 +578,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "a956a60060f5830b8af35bdb2e9ed0cc85ab8fd8f00c6303827a48ae42b43538"
+        "e0d099316534c4ba1d0bb09e2899ff4c4e580d28eef8e1eaaad31739bd889125"
       ],
       "observations": [
         {
-          "input_id": "37f2453a9f391a26e05b63d7fb24141310dfe9572e8329b99ad61f63f9204ce5",
-          "version": "a956a60060f5830b8af35bdb2e9ed0cc85ab8fd8f00c6303827a48ae42b43538",
-          "title": "Retirement home fire in southern Brazil kills 13, injures 7: firefighters",
+          "input_id": "2f83ecdef4377fa44a3c005f2f60d00c5229f53903107efff230fe4ca727d166",
+          "version": "e0d099316534c4ba1d0bb09e2899ff4c4e580d28eef8e1eaaad31739bd889125",
+          "title": "Con el objetivo de fortalecer la escena visual local y abrir espacios de aprendizaje prácticos, Icónica Estudio presenta Icónica Lab, su brazo de formación y producción cultural, que este enero inicia su temporada de talleres de verano en Miraflores.",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "37f2453a9f391a26e05b63d7fb24141310dfe9572e8329b99ad61f63f9204ce5"
+        "2f83ecdef4377fa44a3c005f2f60d00c5229f53903107efff230fe4ca727d166"
       ],
       "channels": [
         "discovery"
@@ -643,14 +602,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:b2f41e6f5bb5fee2ecd9a448",
-      "title": "Indonesia approves zero export levy for palm oil shipments to EU",
+      "lead_id": "lead:185c8d41669319b1572802f2",
+      "title": "PSL's overseas splurge driven by market reality, says Multan Sultans owner",
       "urls": [
-        "https://en.antaranews.com/news/451490/indonesia-approves-zero-export-levy-for-palm-oil-shipments-to-eu"
+        "https://www.dawn.com/news/2053922/psls-overseas-splurge-driven-by-market-reality-says-multan-sultans-owner"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -658,19 +617,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0f16c98e22813274e12f5572839a9c3c717aec264e0041309ad8b2a190848fdb"
+        "d86f75fa1c8dd8a799b86e7f8f797ec7b88edad8c823854c446c1fc817057943"
       ],
       "observations": [
         {
-          "input_id": "fe27ab4a46fc647216e7981b37b9040b728439c04c5e949a9481a70d56d3462b",
-          "version": "0f16c98e22813274e12f5572839a9c3c717aec264e0041309ad8b2a190848fdb",
-          "title": "Indonesia approves zero export levy for palm oil shipments to EU",
+          "input_id": "9553d37b3bbc2fd5b49fddd47709fe8e5988f67b611edb4b15caf19cb0d164be",
+          "version": "d86f75fa1c8dd8a799b86e7f8f797ec7b88edad8c823854c446c1fc817057943",
+          "title": "PSL's overseas splurge driven by market reality, says Multan Sultans owner",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "fe27ab4a46fc647216e7981b37b9040b728439c04c5e949a9481a70d56d3462b"
+        "9553d37b3bbc2fd5b49fddd47709fe8e5988f67b611edb4b15caf19cb0d164be"
       ],
       "channels": [
         "discovery"
@@ -682,14 +641,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:b32ede898bcdcd6b9765d5e1",
-      "title": "Nine-year-old killed, 3 children injured as ride collapses at Barishal children’s park",
+      "lead_id": "lead:195a747ebd5f4e82053cf522",
+      "title": "Quick hits: The no ball that never was and an MCG slip 'n' slide",
       "urls": [
-        "https://www.thedailystar.net/news/accidents-and-fires/news/nine-year-old-killed-3-children-injured-ride-collapses-barishal-childrens-park-4369811"
+        "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -697,19 +656,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4661acca8e12f3024bf8a6d3d9ff84e14f5cfd97efd5d15007884a47532ef47e"
+        "2571ce3ee0c40e89503d634b4165b474bde8edc2603ee827aa2cb51493276706"
       ],
       "observations": [
         {
-          "input_id": "680050331ff4ffcb0fa4245283599a11f62105e0a313eb76caa032c7f3482c3a",
-          "version": "4661acca8e12f3024bf8a6d3d9ff84e14f5cfd97efd5d15007884a47532ef47e",
-          "title": "Nine-year-old killed, 3 children injured as ride collapses at Barishal children’s park",
+          "input_id": "75c400bcbe35f9dc7b42951a8c18679dc9904984e049cb13f64664efd4d83b2c",
+          "version": "2571ce3ee0c40e89503d634b4165b474bde8edc2603ee827aa2cb51493276706",
+          "title": "Quick hits: The no ball that never was and an MCG slip 'n' slide",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "680050331ff4ffcb0fa4245283599a11f62105e0a313eb76caa032c7f3482c3a"
+        "75c400bcbe35f9dc7b42951a8c18679dc9904984e049cb13f64664efd4d83b2c"
       ],
       "channels": [
         "discovery"
@@ -721,14 +680,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:c664ff4ab00e5aee30f78fb1",
-      "title": "The stone sample pilots of Shilajit",
+      "lead_id": "lead:19f487339ad28850805894ad",
+      "title": "România intră în cursa europeană pentru AI și semiconductori",
       "urls": [
-        "https://www.dawn.com/news/2053701/the-stone-sample-pilots-of-shilajit"
+        "https://www.romania-actualitati.ro/stiri/stiinta-tehnologie/romania-intra-in-cursa-europeana-pentru-ai-si-semiconductori-id239655.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -736,19 +695,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1f61bbd47238607c4ed90f157c3d7b750d8d8755196f35f170d02e94c9dd1537"
+        "60df056ab70f44e51cff59c9e80e733a19fc9157859222f9af54cdc05d225b7f"
       ],
       "observations": [
         {
-          "input_id": "f2cb8b97e3699d492c777547eb7717e2de2b3184437d580dd44015970fb6e76a",
-          "version": "1f61bbd47238607c4ed90f157c3d7b750d8d8755196f35f170d02e94c9dd1537",
-          "title": "The stone sample pilots of Shilajit",
+          "input_id": "0b2e4e8b7c938557f78ff5ea66d9cbb9598457c1939f006232158d04309aa795",
+          "version": "60df056ab70f44e51cff59c9e80e733a19fc9157859222f9af54cdc05d225b7f",
+          "title": "România intră în cursa europeană pentru AI și semiconductori",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f2cb8b97e3699d492c777547eb7717e2de2b3184437d580dd44015970fb6e76a"
+        "0b2e4e8b7c938557f78ff5ea66d9cbb9598457c1939f006232158d04309aa795"
       ],
       "channels": [
         "discovery"
@@ -760,14 +719,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:cccddb8444338d50492ced17",
-      "title": "Azad Kashmir PM, president join Christian community to celebrate Christmas",
+      "lead_id": "lead:1b66184c7059ebce872e4d71",
+      "title": "Baidoa conflict displaces 30,000 people as families face food shortages, destroyed homes and disrupted services",
       "urls": [
-        "https://www.dawn.com/news/2053786/azad-kashmir-pm-president-join-christian-community-to-celebrate-christmas"
+        "https://www.hiiraan.com/news4/2026/Dec/207093/baidoa_conflict_displaces_30000_people_as_families_face_food_shortages_destroyed_homes_and_disrupted_services.aspx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -775,19 +734,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "46d1414f1a50f8909de921e3bbe7f790321de2e7c3e41884ee313f20583f8434"
+        "4e3964e9035ccc2f708834788b1696b68bd1e853650987aae2202e9f305e6882"
       ],
       "observations": [
         {
-          "input_id": "5ea3012119b32c59b4a2e86bfbe625d21f3399597610694181c9eeb696ccf3b4",
-          "version": "46d1414f1a50f8909de921e3bbe7f790321de2e7c3e41884ee313f20583f8434",
-          "title": "Azad Kashmir PM, president join Christian community to celebrate Christmas",
+          "input_id": "0c5418c24b3d625adb57fc758c6aec8f88776e35216a834cd232f18a113cd3f6",
+          "version": "4e3964e9035ccc2f708834788b1696b68bd1e853650987aae2202e9f305e6882",
+          "title": "Baidoa conflict displaces 30,000 people as families face food shortages, destroyed homes and disrupted services",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "5ea3012119b32c59b4a2e86bfbe625d21f3399597610694181c9eeb696ccf3b4"
+        "0c5418c24b3d625adb57fc758c6aec8f88776e35216a834cd232f18a113cd3f6"
       ],
       "channels": [
         "discovery"
@@ -799,14 +758,52 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T05:41:44+00:00",
-      "first_seen_at": "2026-12-26T05:41:44+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:1c922cd69f5d3f1ea05f9cac",
+      "title": "Over 200 flights axed in Japan amid severe blizzard",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1882915-20261226.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2a7102975d3be7eced9fdcc85eb541498836d1979e3951b9e32d5ff40f8957c6"
+      ],
+      "observations": [
+        {
+          "input_id": "a1f33f961b964e1ab61ca72168166f25322a782f560c9b3340dc7586ad1ef2f1",
+          "version": "2a7102975d3be7eced9fdcc85eb541498836d1979e3951b9e32d5ff40f8957c6",
+          "title": "Over 200 flights axed in Japan amid severe blizzard",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "a1f33f961b964e1ab61ca72168166f25322a782f560c9b3340dc7586ad1ef2f1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-26T13:38:02+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     }
   ],
-  "remaining_actionable": 27856,
+  "remaining_actionable": 27853,
   "priority_item_ids": [
     "lead:fa6473e9060a19c3de2b43c3",
-    "lead:ca61c7193b37689742cafdb6",
     "lead:32a0ff07259f73d6c1c35ebd",
     "lead:4bf1a2602cc168e67478cd95",
     "lead:3c948a8773afed657ae788e8",
@@ -818,16 +815,17 @@
     "lead:53060774b824726529cd8603",
     "lead:7e8060ffb024be61b4615c56",
     "lead:88d78ac5c1174663c1ca8400",
-    "lead:c8b6a51f74fc12df2e4f6d4f"
+    "lead:c8b6a51f74fc12df2e4f6d4f",
+    "lead:ef1b4a14a951df692d8e9a6e"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:aa9e0604d15d162c9b0ede43",
-    "lead:b158c9a1e031f5fca92f07a0",
-    "lead:b2f41e6f5bb5fee2ecd9a448",
-    "lead:b32ede898bcdcd6b9765d5e1",
-    "lead:c664ff4ab00e5aee30f78fb1",
-    "lead:cccddb8444338d50492ced17"
+    "lead:1813bfba9a895a9a2c5a69a8",
+    "lead:185c8d41669319b1572802f2",
+    "lead:195a747ebd5f4e82053cf522",
+    "lead:19f487339ad28850805894ad",
+    "lead:1b66184c7059ebce872e4d71",
+    "lead:1c922cd69f5d3f1ea05f9cac"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124897

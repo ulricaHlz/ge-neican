@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T03:27:05+00:00",
+  "generated_at": "2026-12-29T04:48:44+00:00",
   "date": "2026-12-29",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 37,
-      "pending": 27262,
-      "processed": 888,
+      "pending": 27256,
+      "processed": 894,
       "recheck_due": 231,
       "retry_due": 379,
       "update_candidate": 37
     },
-    "generated_at": "2026-12-29T03:27:05+00:00",
+    "generated_at": "2026-12-29T04:48:44+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -345,29 +345,16 @@
     "remaining_due": 398
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261229-0854-priority-followup.json",
-    "reviewed_at": "2026-12-29T00:56:12.355Z",
-    "stored_event_ids": [],
-    "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:a9b7880d5e2acd6b24964420",
-        "reason": "核读PUNCH报道，地方官员与居民提供不同伤亡数字，未取得能厘清核心数字的警方通报或具体可靠补充来源；暂不定稿。"
-      },
-      {
-        "lead_id": "lead:7b3fc7d88c047421aa03db67",
-        "reason": "核读Ynet及其归属Iran International报道，核心严重指控依赖匿名情报来源；未取得印度主管机关公开调查材料或其他登记来源能够核实具体指控，不认定责任。"
-      },
-      {
-        "lead_id": "lead:f6cc48cc1336a21ab5f91089",
-        "reason": "实际打开Daily Star具体报道失败，本轮未取得登记来源全文，无法确认新增情况及归属。"
-      },
-      {
-        "lead_id": "lead:429bddd9353b7a77b649eaaa",
-        "reason": "实际打开Daily Star具体报道失败，尚无可核读登记来源支持具体事件，不能确认指控与时间。"
-      }
+    "audit_file": "data/editorial-runs/20261229-1249-lunch-a-044750307.json",
+    "reviewed_at": "2026-12-29T04:47:50.307Z",
+    "stored_event_ids": [
+      "20261226-nigeria-benue-commissioner-attack-claim",
+      "20261226-peru-piura-flood-police-evacuation",
+      "20261228-us-cuba-strikes"
     ],
-    "rejected_count": 4
+    "approved_not_stored": [],
+    "held": [],
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-29",
@@ -398,28 +385,28 @@
         "target_gap": 9
       },
       "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 1,
         "older_backfills": 1,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "大洋洲": {
         "new_publications": 0,

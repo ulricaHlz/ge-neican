@@ -1,0 +1,95 @@
+{
+  "run_id": "20261230-0450-diplomacy-20261229204821833",
+  "input_file": "20261230-0450-diplomacy-20261229204821833.json",
+  "input_hash": "918f6ba6ece9165079c281f1763007eeb8060039a9e9e9c115f26fce26aab788",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-29T20:48:21.833Z",
+  "processed_at": "2026-12-29T20:49:10+00:00",
+  "coverage_notes": "本轮首批：实际读路透社安理会全文，英法代表表态合并古巴原事件。半岛电视台两项、LB.ua及联合国新闻具体URL读取失败，记录四项暂缓。relay-state最后成功12月9日；当前source_resolution_ids为空。继续其他优先项及轮换待办。",
+  "decisions": [
+    {
+      "lead_id": "lead:6b58511e3a816c3879f8587f",
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "reason": "半岛电视台具体原文无法访问，未核实三国联合声明的准确措辞和范围。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss"
+        }
+      ],
+      "candidate_ids": [
+        "lead:6b58511e3a816c3879f8587f",
+        "8f9c361e5548f6f54d39cdca2f22f4610db109d281aa050eab16daa90daef3b3"
+      ],
+      "lead_versions": [
+        "0daad5bfce046c327d60a7ecaa2f023101450391a5588ddb0ebeb2caaca164a1"
+      ],
+      "retry_at": "2026-12-30T00:48:21.833Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:0e4bd75aa556c7e370c8a22c",
+      "title": "European Commission Threatens Russia With New Sanctions Over Mass Strike Threat",
+      "reason": "LB.ua具体原文无法访问，未核实制裁警告主体及条件。",
+      "sources": [
+        {
+          "url": "https://en.lb.ua/news/2026/12/29/56774_european_commission_threatens.html"
+        }
+      ],
+      "candidate_ids": [
+        "lead:0e4bd75aa556c7e370c8a22c",
+        "86cd5769f00c2c2f80a356bf223ede3070dbeb93d8495bc9fc6eb6d2a5983333"
+      ],
+      "lead_versions": [
+        "8b96f3e70c671d28f9e36a5a9e7e44440784594dcf1fcd794fc40598a8896e40"
+      ],
+      "retry_at": "2026-12-30T00:48:21.833Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:ad4de248a271e9c410dc5cfc",
+      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "reason": "半岛电视台英国首相具体原文无法访问；已核读路透社英国驻联合国代表的不同场合讲话，不能据此结清首相原候选。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
+        }
+      ],
+      "candidate_ids": [
+        "lead:ad4de248a271e9c410dc5cfc",
+        "91b57e9a33628f83cbe59cac418ac3e4f56bedb99caadca638c5d7fcdc669cf3"
+      ],
+      "lead_versions": [
+        "73b6167cccc4b31e994d3ff8ef70087a71ecd22c779e71a0a5b913d4bbf5203d"
+      ],
+      "retry_at": "2026-12-30T00:48:21.833Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:8606e7340197946496ee1262",
+      "title": "Security Council LIVE: US attack on Cuba",
+      "reason": "联合国新闻具体原文不可访问，路透社安理会报道另行更新原事件，未将其冒充联合国原文。",
+      "sources": [
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
+        }
+      ],
+      "candidate_ids": [
+        "lead:8606e7340197946496ee1262",
+        "7706597ccd0d7c7947c91a3ecfe6cdae1e0807475b1f0254779faa090b4d1088"
+      ],
+      "lead_versions": [
+        "1094ec490569fd8e5c183956ce6162fc5afcf93a479edcbc6067fc0ed4561fc5"
+      ],
+      "retry_at": "2026-12-30T00:48:21.833Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261228-us-cuba-strikes",
+      "title": "路透社、半岛电视台：美国对古巴动武，英法在安理会拒绝支持美方行动",
+      "decision": "approved",
+      "reason": "安理会紧急会议上英法公开与美方立场分歧，为既有事件实质外交进展。",
+      "approval_file": "editorial-d6917820565709d4952f88c8.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

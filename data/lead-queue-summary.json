@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:51:35+00:00",
+  "generated_at": "2026-12-29T20:53:55+00:00",
   "counts": {
-    "held": 60,
-    "pending": 28101,
-    "processed": 957,
+    "held": 63,
+    "pending": 28094,
+    "processed": 961,
     "recheck_due": 228,
     "retry_due": 377,
     "update_candidate": 36
@@ -35,45 +35,6 @@
       ],
       "candidate_ids": [
         "09c81eef5f7a4ffebb849acbc6bc9f4d7d63fc153b19310a479dadf22dd8a875"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T19:35:22+00:00",
-      "first_seen_at": "2026-12-29T19:35:22+00:00"
-    },
-    {
-      "lead_id": "lead:b9c8ed958eb3d33b35725bcb",
-      "title": "Turkiye to sell Bangladesh 6 attack helicopters",
-      "urls": [
-        "https://www.dawn.com/news/2054568/turkiye-to-sell-bangladesh-6-attack-helicopters"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ed8149ba59b339e0636445ea070bcd1a04624a43d7c17cc3cbd463ca2ed336af"
-      ],
-      "observations": [
-        {
-          "input_id": "2a5b43085d1ec88be7a9178cc687d428d1aaa927fe52582abc784471c8edda7f",
-          "version": "ed8149ba59b339e0636445ea070bcd1a04624a43d7c17cc3cbd463ca2ed336af",
-          "title": "Turkiye to sell Bangladesh 6 attack helicopters",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2a5b43085d1ec88be7a9178cc687d428d1aaa927fe52582abc784471c8edda7f"
       ],
       "channels": [
         "discovery"
@@ -559,10 +520,10 @@
       "first_seen_at": "2026-12-27T05:31:39+00:00"
     },
     {
-      "lead_id": "lead:023dd4effe370853b40a0feb",
-      "title": "Man jailed for using samurai sword to sever neighbour's finger",
+      "lead_id": "lead:0819e146eefe12457d1a001f",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-08/man-jailed-for-severing-neighhbours-finger-with-samurai-sword/107475202"
+        "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -570,19 +531,214 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9b894586f7b968d2e4e278902c3e59cc07ed678a77bacaeb1fca8b8342b57e5d"
+        "3e9a12233abacf344c1ad7b08e25108e76e2a678d5a6e7f880c56618c444bf7a"
       ],
       "observations": [
         {
-          "input_id": "716a1821c7399e161ebc2efe391458cb6af5d8b1d1b7ca63cb697dfb738dbe0e",
-          "version": "9b894586f7b968d2e4e278902c3e59cc07ed678a77bacaeb1fca8b8342b57e5d",
-          "title": "Man jailed for using samurai sword to sever neighbour's finger",
+          "input_id": "7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9",
+          "version": "3e9a12233abacf344c1ad7b08e25108e76e2a678d5a6e7f880c56618c444bf7a",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24正文访问失败；已有基辅停火结束报道，但不能确认该候选全文有无实质增量。",
+      "retry_at": "2026-12-29T09:07:15.083000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T23:37:46+00:00",
+      "first_seen_at": "2026-12-26T23:37:46+00:00"
+    },
+    {
+      "lead_id": "lead:aa5c33d5da5ec41c3b82af8b",
+      "title": "De la Espriella anuncia la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-espriella-anuncia-muerte-antiguo-cabecilla-frente-36-disidencias-farc-20261208074429.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b17002a2c956519055bebd82d22ee58d159f74dde1d70a0baf315c1d671d33e9"
+      ],
+      "observations": [
+        {
+          "input_id": "98c92a23f5cc983e310ace0ac405a577a4e3844975b342eae9f225a386f3c82b",
+          "version": "b17002a2c956519055bebd82d22ee58d159f74dde1d70a0baf315c1d671d33e9",
+          "title": "De la Espriella anuncia la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "98c92a23f5cc983e310ace0ac405a577a4e3844975b342eae9f225a386f3c82b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读Europa Press 8日原文，未登记该域名；换源检索未取得登记来源具体正文，保留总统声明归属待核。",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:ad943eafd7836f2c0d98e97f",
+      "title": "India's Adani to invest $10.8 bn in AI data centres",
+      "urls": [
+        "https://www.thedailystar.net/news/world/news/indias-adani-invest-108-bn-ai-data-centres-4355526"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8f987fa6c01c4dddba8be8a5cb64aba56449ccf1c011120c2596f79ca6027ca8"
+      ],
+      "observations": [
+        {
+          "input_id": "af4e1d16d25b5ab92c5196d3896528c541d5f7fb51ad0f1f8dcb6e86ccba9840",
+          "version": "8f987fa6c01c4dddba8be8a5cb64aba56449ccf1c011120c2596f79ca6027ca8",
+          "title": "India's Adani to invest $10.8 bn in AI data centres",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "af4e1d16d25b5ab92c5196d3896528c541d5f7fb51ad0f1f8dcb6e86ccba9840"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "原文访问失败；已核读Economic Times转引AFP，域名未登记，仍缺登记来源或企业原文支持具体投资进度。",
+      "retry_at": "2026-12-28T00:54:46.201000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:b1319117bdc71a1f85d7bb3b",
+      "title": "From a ‘honeymoon’ to a ‘game-changing’ policy",
+      "urls": [
+        "https://www.sanews.gov.za/south-africa/honeymoon-game-changing-policy"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "93275bc2f700d472e482c723af6b071ab17fe752c5f7f22dd58684de2fb7d0c6"
+      ],
+      "observations": [
+        {
+          "input_id": "e0ee7b51e243d79a51cc3331e12abb9ff2ac2526d472e4a59fbdad87b768b305",
+          "version": "93275bc2f700d472e482c723af6b071ab17fe752c5f7f22dd58684de2fb7d0c6",
+          "title": "From a ‘honeymoon’ to a ‘game-changing’ policy",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "716a1821c7399e161ebc2efe391458cb6af5d8b1d1b7ca63cb697dfb738dbe0e"
+        "e0ee7b51e243d79a51cc3331e12abb9ff2ac2526d472e4a59fbdad87b768b305"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T12:00:00+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:b207073753a9dd6c2e5265db",
+      "title": "Plateau killings: Elderly woman rescued after three days — Youth group",
+      "urls": [
+        "https://punchng.com/plateau-killings-elderly-woman-rescued-after-three-days-youth-group/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e78bfc1097714e7f0431a3ac103ff52f1a7973412c728b42c11047616954491e"
+      ],
+      "observations": [
+        {
+          "input_id": "cc5704e444d3639a13c0109ef71ff5c98c4848694d064bfdc86c96348f4e1d0d",
+          "version": "e78bfc1097714e7f0431a3ac103ff52f1a7973412c728b42c11047616954491e",
+          "title": "Plateau killings: Elderly woman rescued after three days — Youth group",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "cc5704e444d3639a13c0109ef71ff5c98c4848694d064bfdc86c96348f4e1d0d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
+    },
+    {
+      "lead_id": "lead:b3f3cc78ecafb0081fa04488",
+      "title": "Mikaeel qualifies for Orange Bowl tennis main draw",
+      "urls": [
+        "https://www.dawn.com/news/2049749/mikaeel-qualifies-for-orange-bowl-tennis-main-draw"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a1009e943e95056427e5f234715df37dffac3f9d34336704fa6f07a09a112b69"
+      ],
+      "observations": [
+        {
+          "input_id": "29a34db4096aa132aaf83c1603964e0d85c3746e18c86719deb4a1d716b3cf33",
+          "version": "a1009e943e95056427e5f234715df37dffac3f9d34336704fa6f07a09a112b69",
+          "title": "Mikaeel qualifies for Orange Bowl tennis main draw",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "29a34db4096aa132aaf83c1603964e0d85c3746e18c86719deb4a1d716b3cf33"
       ],
       "channels": [
         "discovery"
@@ -595,13 +751,13 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
     },
     {
-      "lead_id": "lead:04891787dba150fd095dafd8",
-      "title": "Africa: DR Congo and Sudan Wars - What's Blocking Peace and What Might Make Progress Possible",
+      "lead_id": "lead:b43f2fdfc1ea40c3f067c2c3",
+      "title": "GoVeda Launches AI IP Intelligence Agent for Innovators and IP Professionals",
       "urls": [
-        "https://allafrica.com/stories/202612080012.html"
+        "https://en.antaranews.com/news/448335/goveda-launches-ai-ip-intelligence-agent-for-innovators-and-ip-professionals"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -609,58 +765,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "27c84cc971dd18650d56fca88d60d80451c6b203df59047323f77beda277c98c"
+        "a9b493804f3bf9107e344863850e8a16fc055a27776f239a105c3ac7763fce02"
       ],
       "observations": [
         {
-          "input_id": "64dee45814cca424a775d400c4c8d51c504e3f13428cf586464a6a9b8e1dc8c4",
-          "version": "27c84cc971dd18650d56fca88d60d80451c6b203df59047323f77beda277c98c",
-          "title": "Africa: DR Congo and Sudan Wars - What's Blocking Peace and What Might Make Progress Possible",
+          "input_id": "ae4595e130e798ac30539327afbed08c2d04f79ff6444e50410167ac9762a062",
+          "version": "a9b493804f3bf9107e344863850e8a16fc055a27776f239a105c3ac7763fce02",
+          "title": "GoVeda Launches AI IP Intelligence Agent for Innovators and IP Professionals",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "64dee45814cca424a775d400c4c8d51c504e3f13428cf586464a6a9b8e1dc8c4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T09:13:28+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
-    },
-    {
-      "lead_id": "lead:0491f36bae7bd7e0c2bba96a",
-      "title": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
-      "urls": [
-        "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fde62d786023057a7cbcfdbea007d998a55193c1be51255b3c8e949b68b784fa"
-      ],
-      "observations": [
-        {
-          "input_id": "8ed32173ffaa36b06866e9ecadb7402c92ac64c723715e120c0ac92d5c8ce104",
-          "version": "fde62d786023057a7cbcfdbea007d998a55193c1be51255b3c8e949b68b784fa",
-          "title": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8ed32173ffaa36b06866e9ecadb7402c92ac64c723715e120c0ac92d5c8ce104"
+        "ae4595e130e798ac30539327afbed08c2d04f79ff6444e50410167ac9762a062"
       ],
       "channels": [
         "discovery"
@@ -673,130 +790,12 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
-    },
-    {
-      "lead_id": "lead:11bf91b104e7016bf795fe70",
-      "title": "Learning as we go: Fijian Drua coach Byrne",
-      "urls": [
-        "https://pina.com.fj/2023/04/04/learning-as-we-go-fijian-drua-coach-byrne/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f5e94cbc32dfdcca3d2276bc68ce28b6afca0737b3ef538c65b3a0c61802f830"
-      ],
-      "observations": [
-        {
-          "input_id": "b5f9743b926ecb8db467a56b7035d2f105b52d3e18026930c96ab784025a3137",
-          "version": "f5e94cbc32dfdcca3d2276bc68ce28b6afca0737b3ef538c65b3a0c61802f830",
-          "title": "Learning as we go: Fijian Drua coach Byrne",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b5f9743b926ecb8db467a56b7035d2f105b52d3e18026930c96ab784025a3137"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T05:41:16+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
-    },
-    {
-      "lead_id": "lead:13550506bf1ac222377e2a4d",
-      "title": "No change in country’s position on freedoms ranking",
-      "urls": [
-        "https://www.dawn.com/news/2049787/no-change-in-countrys-position-on-freedoms-ranking"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "10fb46b02935b2149422a4ae78b11d13e9b5f06553db7d81364146e7db5b5d28"
-      ],
-      "observations": [
-        {
-          "input_id": "ce511e681e96b9bdcab9291e5a30eac9adabb3f4e7550b38d588fc971f6ff695",
-          "version": "10fb46b02935b2149422a4ae78b11d13e9b5f06553db7d81364146e7db5b5d28",
-          "title": "No change in country’s position on freedoms ranking",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ce511e681e96b9bdcab9291e5a30eac9adabb3f4e7550b38d588fc971f6ff695"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
-    },
-    {
-      "lead_id": "lead:1595545df04729a92454b210",
-      "title": "Over 90 Pindi police officials face departmental action",
-      "urls": [
-        "https://www.dawn.com/news/2049713/over-90-pindi-police-officials-face-departmental-action"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "433140d2183936307a66809fbb77d587df2f7cd813a36b502dc4d5ad273a13c0"
-      ],
-      "observations": [
-        {
-          "input_id": "923ba95f3fa82cef10da3ef55ecabf20aa12e2b3841ec35dd60ddb0ec1c10016",
-          "version": "433140d2183936307a66809fbb77d587df2f7cd813a36b502dc4d5ad273a13c0",
-          "title": "Over 90 Pindi police officials face departmental action",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "923ba95f3fa82cef10da3ef55ecabf20aa12e2b3841ec35dd60ddb0ec1c10016"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T05:41:16+00:00"
+      "first_seen_at": "2026-12-08T07:07:02+00:00"
     }
   ],
-  "remaining_actionable": 28722,
+  "remaining_actionable": 28715,
   "priority_item_ids": [
     "lead:a6e9a94ac1467b9bb95196fb",
-    "lead:b9c8ed958eb3d33b35725bcb",
     "lead:d77ee63cf6892fffb5694489",
     "lead:db7cdfd795e7c990908e015e",
     "lead:f550cd969149b8f6252a3cb5",
@@ -808,16 +807,17 @@
     "lead:47b2e3943a1214240dcb9871",
     "lead:ef1b4a14a951df692d8e9a6e",
     "lead:3222e930a1cddd3ccf7423a3",
-    "lead:1bd15250db5d0c42a1281912"
+    "lead:1bd15250db5d0c42a1281912",
+    "lead:0819e146eefe12457d1a001f"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:023dd4effe370853b40a0feb",
-    "lead:04891787dba150fd095dafd8",
-    "lead:0491f36bae7bd7e0c2bba96a",
-    "lead:11bf91b104e7016bf795fe70",
-    "lead:13550506bf1ac222377e2a4d",
-    "lead:1595545df04729a92454b210"
+    "lead:aa5c33d5da5ec41c3b82af8b",
+    "lead:ad943eafd7836f2c0d98e97f",
+    "lead:b1319117bdc71a1f85d7bb3b",
+    "lead:b207073753a9dd6c2e5265db",
+    "lead:b3f3cc78ecafb0081fa04488",
+    "lead:b43f2fdfc1ea40c3f067c2c3"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124901

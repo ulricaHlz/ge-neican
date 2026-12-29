@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:05:36+00:00",
+  "generated_at": "2026-12-29T23:08:17+00:00",
   "counts": {
     "held": 77,
     "pending": 28238,
-    "processed": 970,
+    "processed": 971,
     "recheck_due": 229,
-    "retry_due": 368,
+    "retry_due": 367,
     "update_candidate": 36
   },
   "entries": [
@@ -171,45 +171,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T18:55:52+00:00",
       "first_seen_at": "2026-12-28T18:55:52+00:00"
-    },
-    {
-      "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
-      "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/27/56454_ukraine_neutralises_nearly_6500.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844"
-      ],
-      "observations": [
-        {
-          "input_id": "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873",
-          "version": "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844",
-          "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua原文打不开；AP 27日引述乌总统不同统计口径，不能证实该候选拦截数量。",
-      "retry_at": "2026-12-28T12:56:28.814000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
       "lead_id": "lead:1bd15250db5d0c42a1281912",
@@ -1132936,6 +1132897,47 @@
       "retry_at": "2026-12-30T08:58:51.770000+00:00",
       "related_event_ids": [
         "20261226-ukraine-zaporizhzhia-chernihiv-civilian-damage"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
+      "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56454_ukraine_neutralises_nearly_6500.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844"
+      ],
+      "observations": [
+        {
+          "input_id": "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873",
+          "version": "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844",
+          "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T23:07:25.277000+00:00",
+      "related_event_ids": [
+        "20261227-ukraine-weekly-drone-interception-statement"
       ],
       "verification": "pending",
       "priority_hint": 2,

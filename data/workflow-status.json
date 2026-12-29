@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:35:43+00:00",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:50:42+00:00",
+  "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
@@ -9,12 +9,12 @@
     "counts": {
       "held": 42,
       "pending": 27745,
-      "processed": 939,
+      "processed": 944,
       "recheck_due": 229,
       "retry_due": 380,
-      "update_candidate": 40
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-29T15:35:43+00:00",
+    "generated_at": "2026-12-29T16:50:42+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -315,89 +315,79 @@
     "remaining_due": 402
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261229-2050-evening-c-1798549484145.json",
-    "reviewed_at": "2026-12-29T13:04:44.145Z",
+    "audit_file": "data/editorial-runs/20261230-0050-midnight-a-20261229164950662.json",
+    "reviewed_at": "2026-12-29T16:49:50.662Z",
     "stored_event_ids": [
-      "20261220-mozambique-niassa-church-abduction",
-      "20261228-fiji-drought-boreholes-commissioning",
+      "20261229-brazil-ibge-unemployment-november",
       "20261229-nigeria-mtef-fsp-transmitted"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:0393c198a01d03605611b375",
-        "reason": "本轮重新打开对华特别委员会、众议院外交委员会完整证词发布页及路透社具体旧链接，均返回不可访问，未取得完整证词，无法核实新分歧，不将旧摘要等同全文。"
-      },
-      {
-        "lead_id": "lead:9fb43be062eeb446def0323b",
-        "reason": "本轮重新打开路透社具体原文返回不可访问，并检索是否有正式撤回草案的后续，未找到可核读的直接文件，不能将拨款进展推断为撤军草案撤回。"
-      }
-    ],
-    "rejected_count": 0
+    "held": [],
+    "rejected_count": 4
   },
   "daily_coverage": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 11,
-        "recent_new_events": 10,
-        "older_backfills": 1,
-        "earlier_event_dates": 8,
-        "updated_events": 4,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "欧洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
-        "older_backfills": 1,
-        "earlier_event_dates": 5,
-        "updated_events": 3,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 4
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "美洲": {
-        "new_publications": 3,
-        "recent_new_events": 2,
-        "older_backfills": 1,
-        "earlier_event_dates": 3,
-        "updated_events": 2,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
-      },
-      "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
-        "older_backfills": 1,
-        "earlier_event_dates": 3,
-        "updated_events": 3,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
-      },
-      "大洋洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 2,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 4,
+        "target_gap": 9
+      },
+      "非洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
+      },
+      "大洋洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,
@@ -408,42 +398,22 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261223-finland-suspected-russian-missile-intercept",
-        "20261226-poland-russian-drone-crash-statement",
-        "20261226-ukraine-zaporizhzhia-chernihiv-civilian-damage",
-        "20261227-ukraine-kyiv-civilian-damage-power",
-        "20261228-ukraine-shostka-barvinkove-civilian-attack-reports",
-        "20261228-ukraine-vinnytsia-civilian-business-attack-claim",
-        "20261229-russia-ukraine-planned-pow-exchange"
-      ],
-      "distinct_events": 7,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [
-        "20261227-gaza-casualty-medics-statements",
-        "20261228-gaza-health-ministry-cumulative-death-toll",
-        "20261228-oman-hormuz-ukmto-two-tanker-reports",
-        "20261228-west-bank-tubas-land-seizure-orders",
-        "20261229-south-korea-hormuz-naval-mandate"
-      ],
-      "distinct_events": 5,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [
-        "20261227-gaza-casualty-medics-statements",
-        "20261228-gaza-health-ministry-cumulative-death-toll",
-        "20261228-yemen-lahj-offensive-statement",
-        "20261228-yemen-mocha-saudi-strike-claim",
-        "20261228-yemen-taiz-eastern-front-attack-claim"
-      ],
-      "distinct_events": 5,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     }
   },
   "audio": {

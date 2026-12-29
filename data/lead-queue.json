@@ -1,54 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:53:55+00:00",
+  "generated_at": "2026-12-29T20:57:23+00:00",
   "counts": {
     "held": 63,
-    "pending": 28094,
-    "processed": 961,
+    "pending": 28093,
+    "processed": 963,
     "recheck_due": 228,
     "retry_due": 377,
-    "update_candidate": 36
+    "update_candidate": 35
   },
   "entries": [
-    {
-      "lead_id": "lead:a6e9a94ac1467b9bb95196fb",
-      "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-      "urls": [
-        "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3144be864ed677cbc0fa06cae41ee707e0d3139837ad8f8a1af7e2bd893034b6"
-      ],
-      "observations": [
-        {
-          "input_id": "09c81eef5f7a4ffebb849acbc6bc9f4d7d63fc153b19310a479dadf22dd8a875",
-          "version": "3144be864ed677cbc0fa06cae41ee707e0d3139837ad8f8a1af7e2bd893034b6",
-          "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "09c81eef5f7a4ffebb849acbc6bc9f4d7d63fc153b19310a479dadf22dd8a875"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T19:35:22+00:00",
-      "first_seen_at": "2026-12-29T19:35:22+00:00"
-    },
     {
       "lead_id": "lead:d77ee63cf6892fffb5694489",
       "title": "Russia Launches Information Attack on Zaporizhzhia Residents, Counter-Disinformation Centre Says",
@@ -165,47 +126,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-29T19:35:22+00:00",
       "first_seen_at": "2026-12-29T19:35:22+00:00"
-    },
-    {
-      "lead_id": "lead:7d9ee7f6bee3963b733c9085",
-      "title": "外交部：台灣就是台灣 與美保持溝通",
-      "urls": [
-        "https://www.cna.com.tw/news/aipl/202612290153.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "906c90d24db72ca72ea75e2e1ac5eac83b18b792ca0f27baf841f698febe8aae"
-      ],
-      "observations": [
-        {
-          "input_id": "c43bec6933a4def6fef0e32d9fab01d2b415058006d9203e36a20516e05a7ccf",
-          "version": "906c90d24db72ca72ea75e2e1ac5eac83b18b792ca0f27baf841f698febe8aae",
-          "title": "外交部：台灣就是台灣 與美保持溝通",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "c43bec6933a4def6fef0e32d9fab01d2b415058006d9203e36a20516e05a7ccf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20261229-taiwan-response-trump-sovereignty-remarks"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-29T11:27:34+00:00",
-      "first_seen_at": "2026-12-29T11:27:34+00:00"
     },
     {
       "lead_id": "lead:426e7f73dff5465bbf449ca4",
@@ -1121961,6 +1121881,45 @@
       "first_seen_at": "2026-12-29T19:35:22+00:00"
     },
     {
+      "lead_id": "lead:a6e9a94ac1467b9bb95196fb",
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+      "urls": [
+        "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3144be864ed677cbc0fa06cae41ee707e0d3139837ad8f8a1af7e2bd893034b6"
+      ],
+      "observations": [
+        {
+          "input_id": "09c81eef5f7a4ffebb849acbc6bc9f4d7d63fc153b19310a479dadf22dd8a875",
+          "version": "3144be864ed677cbc0fa06cae41ee707e0d3139837ad8f8a1af7e2bd893034b6",
+          "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "09c81eef5f7a4ffebb849acbc6bc9f4d7d63fc153b19310a479dadf22dd8a875"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T20:56:39.577000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T19:35:22+00:00",
+      "first_seen_at": "2026-12-29T19:35:22+00:00"
+    },
+    {
       "lead_id": "lead:b9c8ed958eb3d33b35725bcb",
       "title": "Turkiye to sell Bangladesh 6 attack helicopters",
       "urls": [
@@ -1122702,6 +1122661,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:34+00:00",
+      "first_seen_at": "2026-12-29T11:27:34+00:00"
+    },
+    {
+      "lead_id": "lead:7d9ee7f6bee3963b733c9085",
+      "title": "外交部：台灣就是台灣 與美保持溝通",
+      "urls": [
+        "https://www.cna.com.tw/news/aipl/202612290153.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "906c90d24db72ca72ea75e2e1ac5eac83b18b792ca0f27baf841f698febe8aae"
+      ],
+      "observations": [
+        {
+          "input_id": "c43bec6933a4def6fef0e32d9fab01d2b415058006d9203e36a20516e05a7ccf",
+          "version": "906c90d24db72ca72ea75e2e1ac5eac83b18b792ca0f27baf841f698febe8aae",
+          "title": "外交部：台灣就是台灣 與美保持溝通",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "c43bec6933a4def6fef0e32d9fab01d2b415058006d9203e36a20516e05a7ccf"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T20:56:39.577000+00:00",
+      "related_event_ids": [
+        "20261229-taiwan-response-trump-sovereignty-remarks"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-29T11:27:34+00:00",
       "first_seen_at": "2026-12-29T11:27:34+00:00"
     },

@@ -1,0 +1,50 @@
+{
+  "run_id": "20261230-0450-humanitarian-20261229205639577",
+  "input_file": "20261230-0450-humanitarian-20261229205639577.json",
+  "input_hash": "dc2a8cc80c6ddeb30090a0dbdc0dc5e8da74a2e19b05efa5089c9ed412b1c150",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-29T20:56:39.577Z",
+  "processed_at": "2026-12-29T20:57:16+00:00",
+  "coverage_notes": "实际复读OCHA29日及路透社29日具体原文，比较25—29日档，追加非洲旱情拨款、也门人道统计及俄乌当日声明，结清已入库中央社同URL重复。伊朗谈判条件在26日原事件中已有28日实质更新，未重复。加沙洪灾、其他新露出优先项未完成核验交接，保持原队列。",
+  "decisions": [
+    {
+      "lead_id": "lead:7d9ee7f6bee3963b733c9085",
+      "title": "外交部：台灣就是台灣 與美保持溝通",
+      "reason": "与本轮已入库20261229-taiwan-response-trump-sovereignty-remarks为同一篇中央社原文、同一29日回应，无新增事实，排除重复输入。",
+      "sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202612290153.aspx"
+        }
+      ],
+      "related_event_id": "20261229-taiwan-response-trump-sovereignty-remarks",
+      "candidate_ids": [
+        "lead:7d9ee7f6bee3963b733c9085",
+        "c43bec6933a4def6fef0e32d9fab01d2b415058006d9203e36a20516e05a7ccf"
+      ],
+      "lead_versions": [
+        "906c90d24db72ca72ea75e2e1ac5eac83b18b792ca0f27baf841f698febe8aae"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261229-ethiopia-cerf-drought-allocation",
+      "title": "联合国人道协调厅：为埃塞俄比亚旱情应对拨款1000万美元",
+      "decision": "held",
+      "reason": "Publication gate: editorial-5172986211ca9e8140397bc6.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
+    },
+    {
+      "lead_id": "20261229-yemen-displacement-iom-ocha",
+      "title": "联合国人道协调厅：也门自8月初以来流离失所者逾45万人",
+      "decision": "held",
+      "reason": "Publication gate: editorial-b1fe95413d3fbee2bf2907b7.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
+    },
+    {
+      "lead_id": "20261229-ukraine-zaporizhzhia-governor-strike-report",
+      "title": "路透社：扎波罗热州长称俄方袭击造成平民伤亡",
+      "decision": "approved",
+      "reason": "同12月26日损失通报日期不同，采用29日最新州长声明，不混合不同报道的统计。",
+      "approval_file": "editorial-40717c2f834a03f176d51aa7.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

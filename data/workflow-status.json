@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:53:55+00:00",
+  "generated_at": "2026-12-29T20:57:23+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,18 +8,18 @@
   "queue": {
     "counts": {
       "held": 63,
-      "pending": 28094,
-      "processed": 961,
+      "pending": 28093,
+      "processed": 963,
       "recheck_due": 228,
       "retry_due": 377,
-      "update_candidate": 36
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-29T20:53:55+00:00",
+    "generated_at": "2026-12-29T20:57:23+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 448,
+      "open": 450,
       "due": 431,
       "closed": 337
     },
@@ -315,33 +315,23 @@
     "remaining_due": 419
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-0450-followup-20261229205250174.json",
-    "reviewed_at": "2026-12-29T20:52:50.174Z",
+    "audit_file": "data/editorial-runs/20261230-0450-humanitarian-20261229205639577.json",
+    "reviewed_at": "2026-12-29T20:56:39.577Z",
     "stored_event_ids": [
-      "20261228-us-cuba-strikes",
-      "20261229-bangladesh-turkiye-helicopter-contract",
-      "20261229-ukraine-air-defence-interceptor-agreements"
+      "20261229-ukraine-zaporizhzhia-governor-strike-report"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:e15377c7d18c58b0dfe37a36",
-        "reason": "Daily Star具体原文不可访问，事故影响未核实。"
+        "lead_id": "20261229-ethiopia-cerf-drought-allocation",
+        "reason": "Publication gate: editorial-5172986211ca9e8140397bc6.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
       },
       {
-        "lead_id": "lead:e49278223fc3a7239cdc8465",
-        "reason": "France24具体原文不可访问，民调时间、样本及数值未核实。"
-      },
-      {
-        "lead_id": "lead:e7eacdeab88d20da086a1247",
-        "reason": "RNZ原页不可访问，不能以标题冒充核读。"
-      },
-      {
-        "lead_id": "lead:ebaf823340b713dd452a14ca",
-        "reason": "实际核读ACP12月7日预算草案送委员会报道；原文刚果法郎金额标记与汇率换算不一致，且12月15日已有预算会期总结，需核对最终文本，不把草案当最终预算。"
+        "lead_id": "20261229-yemen-displacement-iom-ocha",
+        "reason": "Publication gate: editorial-b1fe95413d3fbee2bf2907b7.json: independent evidence review or eligible attributed report required; attributed report requires an actually-read registered newsroom, research report or official document"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-30",
@@ -360,16 +350,16 @@
         "target_gap": 5
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
         "new_publications": 1,
@@ -418,11 +408,12 @@
     "俄乌战区": {
       "event_ids": [
         "20261228-russia-smolensk-industrial-damage-claim",
-        "20261229-ukraine-air-defence-interceptor-agreements"
+        "20261229-ukraine-air-defence-interceptor-agreements",
+        "20261229-ukraine-zaporizhzhia-governor-strike-report"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "美以伊战区": {
       "event_ids": [],

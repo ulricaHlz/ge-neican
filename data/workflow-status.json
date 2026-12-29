@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:58:02+00:00",
+  "generated_at": "2026-12-29T16:59:37+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -14,12 +14,12 @@
       "retry_due": 377,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-29T16:58:02+00:00",
+    "generated_at": "2026-12-29T16:59:37+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 431,
+      "open": 432,
       "due": 416,
       "closed": 335
     },
@@ -315,16 +315,17 @@
     "remaining_due": 404
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-0050-midnight-c-20261229165707886.json",
-    "reviewed_at": "2026-12-29T16:57:07.886Z",
-    "stored_event_ids": [
-      "20261228-russia-smolensk-industrial-damage-claim",
-      "20261229-ethiopia-sudan-border-explosions-witnesses",
-      "20261229-yemen-taiz-icrc-medical-delivery"
-    ],
+    "audit_file": "data/editorial-runs/20261230-0050-midnight-d-20261229165838314.json",
+    "reviewed_at": "2026-12-29T16:58:38.314Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 1
+    "held": [
+      {
+        "lead_id": "20261228-us-cuba-strikes",
+        "reason": "Publication gate: editorial-8dccd4b600f29d0672b62085.json: source attribution must appear in public title or facts"
+      }
+    ],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-30",

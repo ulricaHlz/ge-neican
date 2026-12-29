@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:29:49+00:00",
+  "generated_at": "2026-12-29T08:48:14+00:00",
   "date": "2026-12-29",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 34,
-      "pending": 27235,
-      "processed": 918,
-      "recheck_due": 230,
-      "retry_due": 382,
+      "held": 36,
+      "pending": 27233,
+      "processed": 925,
+      "recheck_due": 227,
+      "retry_due": 378,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-29T07:29:49+00:00",
+    "generated_at": "2026-12-29T08:48:14+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 423,
-      "due": 417,
-      "closed": 319
+      "open": 421,
+      "due": 413,
+      "closed": 321
     },
     "due_items": [
       {
@@ -342,36 +342,43 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 405
+    "remaining_due": 401
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261229-1258-lunch-f-045917342.json",
-    "reviewed_at": "2026-12-29T04:59:17.342Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261229-1650-afternoon-a-084735573.json",
+    "reviewed_at": "2026-12-29T08:47:35.573Z",
+    "stored_event_ids": [
+      "20261226-china-miit-2027-industrial-priorities",
+      "20261226-peru-arequipa-landslide-evacuation"
+    ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:a1a0d4b92f78f72b38e444f0",
-        "reason": "Hiiraan具体原文再次打开失败；实际核读Ethiopian Business Review 27日访谈，地区主席称50%为净收入，报道指出2019年已有分配公式、法律依据和落实尚待厘清。不能把标题当成新制度生效或收入到账；复查相关原始文件及具体增量。"
+        "lead_id": "lead:79ce5a75408251eccfd6c400",
+        "reason": "实际打开Maritime Executive具体报道失败，尚未确认涉事船舶及事件日期；待查可读原文，不据标题批准。"
+      },
+      {
+        "lead_id": "lead:2314302c3088aebd915bcb83",
+        "reason": "实际打开RNZ具体报道失败，尚未确认撤离范围及最新火情；待查消防原始通报或可读报道。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2026-12-29",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "欧洲": {
         "new_publications": 3,
@@ -390,7 +397,7 @@
         "recent_new_events": 1,
         "older_backfills": 1,
         "earlier_event_dates": 2,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:29:49+00:00",
+  "generated_at": "2026-12-29T08:48:14+00:00",
   "counts": {
-    "held": 34,
-    "pending": 27235,
-    "processed": 918,
-    "recheck_due": 230,
-    "retry_due": 382,
+    "held": 36,
+    "pending": 27233,
+    "processed": 925,
+    "recheck_due": 227,
+    "retry_due": 378,
     "update_candidate": 35
   },
   "entries": [
@@ -89,168 +89,6 @@
       "first_seen_at": "2026-12-28T03:42:01+00:00"
     },
     {
-      "lead_id": "lead:32a0ff07259f73d6c1c35ebd",
-      "title": "Black US lawmakers warn Trump against attack on Cuba, call it ‘illegal’",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/black-us-lawmakers-warn-trump-against-attack-on-cuba-call-it-illegal-/4172818"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f9853f6aa9a195e3e6330fac2f4ef93f6d689d65f019e518183d132346fd9cd8"
-      ],
-      "observations": [
-        {
-          "input_id": "db719db60129a120ea2a0f29b88336a62e198a9a292c06e55b07d7dbeb14422e",
-          "version": "f9853f6aa9a195e3e6330fac2f4ef93f6d689d65f019e518183d132346fd9cd8",
-          "title": "Black US lawmakers warn Trump against attack on Cuba, call it ‘illegal’",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "db719db60129a120ea2a0f29b88336a62e198a9a292c06e55b07d7dbeb14422e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-29T04:56:35.734000+00:00",
-      "related_event_ids": [
-        "20261225-us-cuba-military-training-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
-      "lead_id": "lead:4bf1a2602cc168e67478cd95",
-      "title": "8 Lebanese security personnel injured in grenade attack during Hezbollah protests in Beirut",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f23fa28ab4a01073cd89d681a2a36b4b5b07892502283959fbc5f9aa8f71aaf5"
-      ],
-      "observations": [
-        {
-          "input_id": "64bab593c5ffe66f774f386a1b43051b89f46f3e7599af3583ce414157793185",
-          "version": "f23fa28ab4a01073cd89d681a2a36b4b5b07892502283959fbc5f9aa8f71aaf5",
-          "title": "8 Lebanese security personnel injured in grenade attack during Hezbollah protests in Beirut",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "64bab593c5ffe66f774f386a1b43051b89f46f3e7599af3583ce414157793185"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-29T04:56:35.734000+00:00",
-      "related_event_ids": [
-        "20261226-lebanon-beirut-airport-suspension-announcement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
-      "lead_id": "lead:79ce5a75408251eccfd6c400",
-      "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
-      "urls": [
-        "https://news.maritime-executive.com/article/rare-onboard-video-shows-attack-on-bulker-off-novorossiysk"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b9f69760868bca99bfe007ede2edf396b58845482b471b96dfbb60ef5ac91897"
-      ],
-      "observations": [
-        {
-          "input_id": "331f33006eacdeff4e162457201b23c9268114c42a77a052b2bd58da1f0818ff",
-          "version": "b9f69760868bca99bfe007ede2edf396b58845482b471b96dfbb60ef5ac91897",
-          "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "331f33006eacdeff4e162457201b23c9268114c42a77a052b2bd58da1f0818ff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Maritime Executive具体URL无法访问，不能确定视频对应哪艘船、日期及是否已覆盖。",
-      "retry_at": "2026-12-29T05:00:29.505000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
-      "lead_id": "lead:fb9abd68b83b957ed272473e",
-      "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
-      "urls": [
-        "https://www.cna.com.tw/news/aipl/202612280023.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2b0d432154c2ddcad7adde73ee8345508a1610f4d991112d91532ae62b0046ee"
-      ],
-      "observations": [
-        {
-          "input_id": "15b5d28bb6efa3e732c710a87abe8a9e2b7be741742514a5b419e690eea2a0d1",
-          "version": "2b0d432154c2ddcad7adde73ee8345508a1610f4d991112d91532ae62b0046ee",
-          "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "15b5d28bb6efa3e732c710a87abe8a9e2b7be741742514a5b419e690eea2a0d1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "中央社中文原文及参数变体打不开；实际核读同社英文Focus Taiwan，确有美国务院发言人回应，但英文域名未列入证据政策。",
-      "retry_at": "2026-12-29T05:00:29.505000+00:00",
-      "related_event_ids": [
-        "20261223-taiwan-east-maritime-enforcement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
       "lead_id": "lead:0676edd5ad06f23faa863866",
       "title": "The card or cash dilemma in the cyber attack world",
       "urls": [
@@ -281,45 +119,6 @@
       ],
       "status": "retry_due",
       "reason": "澳大利亚ABC具体文章打不开，不能核定新政策或数据。",
-      "retry_at": "2026-12-29T05:00:29.505000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:41:57+00:00",
-      "first_seen_at": "2026-12-28T03:41:57+00:00"
-    },
-    {
-      "lead_id": "lead:1435159baee5fa544b9cc7c0",
-      "title": "La presidenta de la república, Keiko Fujimori, arribó hoy a Lima con 85 personas evacuadas de Arequipa y aseguró que en las próximas horas los equipos de rescate llegarán hasta quienes permanecen aislados en la zona más crítica del tramo Atico–Ocoña de la carretera Panamericana Sur.",
-      "urls": [
-        "https://elperuano.pe/noticia/311995-presidenta-fujimori-arribo-a-lima-con-85-evacuados-de-arequipa-y-en-las-proximas-horas-se-llegara-a-zona-mas-crit"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a9fbe35afa0bb469829440acebe8b2aa20381db4e102cb6a9c952a2ffe307990"
-      ],
-      "observations": [
-        {
-          "input_id": "62bc005b55e1a3c1973aa9e8add8ace13ad36cfe5f1b5f195b15683fbbc48289",
-          "version": "a9fbe35afa0bb469829440acebe8b2aa20381db4e102cb6a9c952a2ffe307990",
-          "title": "La presidenta de la república, Keiko Fujimori, arribó hoy a Lima con 85 personas evacuadas de Arequipa y aseguró que en las próximas horas los equipos de rescate llegarán hasta quienes permanecen aislados en la zona más crítica del tramo Atico–Ocoña de la carretera Panamericana Sur.",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "62bc005b55e1a3c1973aa9e8add8ace13ad36cfe5f1b5f195b15683fbbc48289"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "El Peruano具体页及变体打不开；已读Andina 27日22:17总统称85名此前已疏散人员转运利马，不能累加进此前440人；Andina域名未登记。",
       "retry_at": "2026-12-29T05:00:29.505000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -483,86 +282,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-27T15:16:10+00:00",
       "first_seen_at": "2026-12-27T15:16:10+00:00"
-    },
-    {
-      "lead_id": "lead:097451bef9d89035381e3557",
-      "title": "News 733,499 Fijians registered to vote in 2027 More than 733,000 voters are now registered to take part in the 2027 General Election and National Referendum, marking a 5.7 percent increase compared to the 2022 General Election. December 27, 2026 6:12 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/733499-fijians-registered-to-vote-in-2027/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "28cd0bc5b2ef58e48d53efd9e1118d9a6c58d176ad81c7241cfa98c726cf011b"
-      ],
-      "observations": [
-        {
-          "input_id": "a709c3ddb0b0498d0a169ec5a42380904eec3f6699680a97ab9523145dac3cd4",
-          "version": "28cd0bc5b2ef58e48d53efd9e1118d9a6c58d176ad81c7241cfa98c726cf011b",
-          "title": "News 733,499 Fijians registered to vote in 2027 More than 733,000 voters are now registered to take part in the 2027 General Election and National Referendum, marking a 5.7 percent increase compared to the 2022 General Election. December 27, 2026 6:12 pm",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a709c3ddb0b0498d0a169ec5a42380904eec3f6699680a97ab9523145dac3cd4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-28T23:09:11.234000+00:00",
-      "related_event_ids": [
-        "20261227-fiji-election-referendum-voter-registration-count"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T11:36:11+00:00"
-    },
-    {
-      "lead_id": "lead:2314302c3088aebd915bcb83",
-      "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
-      "urls": [
-        "https://www.rnz.co.nz/news/emergencies_local/3372653/it-s-hard-it-s-frustrating-west-melton-fire-evacuees-face-another-night-away"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b"
-      ],
-      "observations": [
-        {
-          "input_id": "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb",
-          "version": "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b",
-          "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
-      "retry_at": "2026-12-28T12:56:28.814000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T05:31:39+00:00"
     },
     {
       "lead_id": "lead:448bd46017c508d027834bf6",
@@ -144747,84 +144466,6 @@
       ],
       "candidate_ids": [
         "fafce223f93c71a9a1d1ccbe19471db0751dffe0961718ba63661815e805a579"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
-    },
-    {
-      "lead_id": "lead:832876dfbbabdc1d1d3fdcaa",
-      "title": "RDC : la Belgique exprime sa solidarité après les graves inondations à Kinshasa",
-      "urls": [
-        "https://acp.cd/nation/rdc-la-belgique-exprime-sa-solidarite-apres-les-graves-inondations-a-kinshasa/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bf97124d98bdd9a6eb126bc5d30112c6f12a1e33c8ed5e0970f2e501c698c86b"
-      ],
-      "observations": [
-        {
-          "input_id": "d9dd3d73705d8a78da7189c7a2816fc4b7d7ac8a81b335df6f157eed8d65052a",
-          "version": "bf97124d98bdd9a6eb126bc5d30112c6f12a1e33c8ed5e0970f2e501c698c86b",
-          "title": "RDC : la Belgique exprime sa solidarité après les graves inondations à Kinshasa",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d9dd3d73705d8a78da7189c7a2816fc4b7d7ac8a81b335df6f157eed8d65052a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
-    },
-    {
-      "lead_id": "lead:852b973d1aed2d8eb0abe294",
-      "title": "工业和信息化部：2027年扎实推进产业链供应链自主可控 加快发展新一代智能制造",
-      "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261226/4514213_1.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f7fce18eb2ca705758af7afd7d5dfab94fd46453cf5ea52c3f6d1ab261e64ddc"
-      ],
-      "observations": [
-        {
-          "input_id": "d18355a0b36ab1b4c09b1d9e4d113344db5c96078dda1b0e51b5e7434a0c8ae7",
-          "version": "f7fce18eb2ca705758af7afd7d5dfab94fd46453cf5ea52c3f6d1ab261e64ddc",
-          "title": "工业和信息化部：2027年扎实推进产业链供应链自主可控 加快发展新一代智能制造",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d18355a0b36ab1b4c09b1d9e4d113344db5c96078dda1b0e51b5e7434a0c8ae7"
       ],
       "channels": [
         "discovery"
@@ -1090378,6 +1090019,88 @@
       "first_seen_at": "2026-12-28T03:42:01+00:00"
     },
     {
+      "lead_id": "lead:32a0ff07259f73d6c1c35ebd",
+      "title": "Black US lawmakers warn Trump against attack on Cuba, call it ‘illegal’",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/black-us-lawmakers-warn-trump-against-attack-on-cuba-call-it-illegal-/4172818"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f9853f6aa9a195e3e6330fac2f4ef93f6d689d65f019e518183d132346fd9cd8"
+      ],
+      "observations": [
+        {
+          "input_id": "db719db60129a120ea2a0f29b88336a62e198a9a292c06e55b07d7dbeb14422e",
+          "version": "f9853f6aa9a195e3e6330fac2f4ef93f6d689d65f019e518183d132346fd9cd8",
+          "title": "Black US lawmakers warn Trump against attack on Cuba, call it ‘illegal’",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "db719db60129a120ea2a0f29b88336a62e198a9a292c06e55b07d7dbeb14422e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [
+        "20261225-us-cuba-military-training-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T03:42:01+00:00",
+      "first_seen_at": "2026-12-28T03:42:01+00:00"
+    },
+    {
+      "lead_id": "lead:4bf1a2602cc168e67478cd95",
+      "title": "8 Lebanese security personnel injured in grenade attack during Hezbollah protests in Beirut",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f23fa28ab4a01073cd89d681a2a36b4b5b07892502283959fbc5f9aa8f71aaf5"
+      ],
+      "observations": [
+        {
+          "input_id": "64bab593c5ffe66f774f386a1b43051b89f46f3e7599af3583ce414157793185",
+          "version": "f23fa28ab4a01073cd89d681a2a36b4b5b07892502283959fbc5f9aa8f71aaf5",
+          "title": "8 Lebanese security personnel injured in grenade attack during Hezbollah protests in Beirut",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "64bab593c5ffe66f774f386a1b43051b89f46f3e7599af3583ce414157793185"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [
+        "20261226-lebanon-beirut-airport-suspension-announcement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T03:42:01+00:00",
+      "first_seen_at": "2026-12-28T03:42:01+00:00"
+    },
+    {
       "lead_id": "lead:782156dd7401d1eb613bfb20",
       "title": "Trump warns Iran 'treading on very dangerous territory,' 'overplaying their hand'",
       "urls": [
@@ -1090419,6 +1090142,45 @@
       "first_seen_at": "2026-12-28T03:42:01+00:00"
     },
     {
+      "lead_id": "lead:79ce5a75408251eccfd6c400",
+      "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
+      "urls": [
+        "https://news.maritime-executive.com/article/rare-onboard-video-shows-attack-on-bulker-off-novorossiysk"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b9f69760868bca99bfe007ede2edf396b58845482b471b96dfbb60ef5ac91897"
+      ],
+      "observations": [
+        {
+          "input_id": "331f33006eacdeff4e162457201b23c9268114c42a77a052b2bd58da1f0818ff",
+          "version": "b9f69760868bca99bfe007ede2edf396b58845482b471b96dfbb60ef5ac91897",
+          "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "331f33006eacdeff4e162457201b23c9268114c42a77a052b2bd58da1f0818ff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开Maritime Executive具体报道失败，尚未确认涉事船舶及事件日期；待查可读原文，不据标题批准。",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T03:42:01+00:00",
+      "first_seen_at": "2026-12-28T03:42:01+00:00"
+    },
+    {
       "lead_id": "lead:8e7674cb4a172b7b375a5e19",
       "title": "Hezbollah confirms senior military commander killed in Israeli airstrike south of Beirut",
       "urls": [
@@ -1090456,6 +1090218,88 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T03:42:01+00:00",
       "first_seen_at": "2026-12-28T03:42:01+00:00"
+    },
+    {
+      "lead_id": "lead:fb9abd68b83b957ed272473e",
+      "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
+      "urls": [
+        "https://www.cna.com.tw/news/aipl/202612280023.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2b0d432154c2ddcad7adde73ee8345508a1610f4d991112d91532ae62b0046ee"
+      ],
+      "observations": [
+        {
+          "input_id": "15b5d28bb6efa3e732c710a87abe8a9e2b7be741742514a5b419e690eea2a0d1",
+          "version": "2b0d432154c2ddcad7adde73ee8345508a1610f4d991112d91532ae62b0046ee",
+          "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "15b5d28bb6efa3e732c710a87abe8a9e2b7be741742514a5b419e690eea2a0d1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [
+        "20261223-taiwan-east-maritime-enforcement"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T03:42:01+00:00",
+      "first_seen_at": "2026-12-28T03:42:01+00:00"
+    },
+    {
+      "lead_id": "lead:1435159baee5fa544b9cc7c0",
+      "title": "La presidenta de la república, Keiko Fujimori, arribó hoy a Lima con 85 personas evacuadas de Arequipa y aseguró que en las próximas horas los equipos de rescate llegarán hasta quienes permanecen aislados en la zona más crítica del tramo Atico–Ocoña de la carretera Panamericana Sur.",
+      "urls": [
+        "https://elperuano.pe/noticia/311995-presidenta-fujimori-arribo-a-lima-con-85-evacuados-de-arequipa-y-en-las-proximas-horas-se-llegara-a-zona-mas-crit"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a9fbe35afa0bb469829440acebe8b2aa20381db4e102cb6a9c952a2ffe307990"
+      ],
+      "observations": [
+        {
+          "input_id": "62bc005b55e1a3c1973aa9e8add8ace13ad36cfe5f1b5f195b15683fbbc48289",
+          "version": "a9fbe35afa0bb469829440acebe8b2aa20381db4e102cb6a9c952a2ffe307990",
+          "title": "La presidenta de la república, Keiko Fujimori, arribó hoy a Lima con 85 personas evacuadas de Arequipa y aseguró que en las próximas horas los equipos de rescate llegarán hasta quienes permanecen aislados en la zona más crítica del tramo Atico–Ocoña de la carretera Panamericana Sur.",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "62bc005b55e1a3c1973aa9e8add8ace13ad36cfe5f1b5f195b15683fbbc48289"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [
+        "20261226-peru-arequipa-landslide-evacuation"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T03:41:57+00:00",
+      "first_seen_at": "2026-12-28T03:41:57+00:00"
     },
     {
       "lead_id": "lead:39f16556fb210f272b002df3",
@@ -1091730,6 +1091574,86 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-27T11:36:14+00:00",
       "first_seen_at": "2026-12-27T11:36:14+00:00"
+    },
+    {
+      "lead_id": "lead:097451bef9d89035381e3557",
+      "title": "News 733,499 Fijians registered to vote in 2027 More than 733,000 voters are now registered to take part in the 2027 General Election and National Referendum, marking a 5.7 percent increase compared to the 2022 General Election. December 27, 2026 6:12 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/733499-fijians-registered-to-vote-in-2027/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "28cd0bc5b2ef58e48d53efd9e1118d9a6c58d176ad81c7241cfa98c726cf011b"
+      ],
+      "observations": [
+        {
+          "input_id": "a709c3ddb0b0498d0a169ec5a42380904eec3f6699680a97ab9523145dac3cd4",
+          "version": "28cd0bc5b2ef58e48d53efd9e1118d9a6c58d176ad81c7241cfa98c726cf011b",
+          "title": "News 733,499 Fijians registered to vote in 2027 More than 733,000 voters are now registered to take part in the 2027 General Election and National Referendum, marking a 5.7 percent increase compared to the 2022 General Election. December 27, 2026 6:12 pm",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "a709c3ddb0b0498d0a169ec5a42380904eec3f6699680a97ab9523145dac3cd4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [
+        "20261227-fiji-election-referendum-voter-registration-count"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:2314302c3088aebd915bcb83",
+      "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+      "urls": [
+        "https://www.rnz.co.nz/news/emergencies_local/3372653/it-s-hard-it-s-frustrating-west-melton-fire-evacuees-face-another-night-away"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b"
+      ],
+      "observations": [
+        {
+          "input_id": "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb",
+          "version": "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b",
+          "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "实际打开RNZ具体报道失败，尚未确认撤离范围及最新火情；待查消防原始通报或可读报道。",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T05:31:39+00:00"
     },
     {
       "lead_id": "lead:288edee1544e4d4852787282",
@@ -1094274,6 +1094198,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
+    },
+    {
+      "lead_id": "lead:852b973d1aed2d8eb0abe294",
+      "title": "工业和信息化部：2027年扎实推进产业链供应链自主可控 加快发展新一代智能制造",
+      "urls": [
+        "https://www.cnfin.com/yw-lb/detail/20261226/4514213_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f7fce18eb2ca705758af7afd7d5dfab94fd46453cf5ea52c3f6d1ab261e64ddc"
+      ],
+      "observations": [
+        {
+          "input_id": "d18355a0b36ab1b4c09b1d9e4d113344db5c96078dda1b0e51b5e7434a0c8ae7",
+          "version": "f7fce18eb2ca705758af7afd7d5dfab94fd46453cf5ea52c3f6d1ab261e64ddc",
+          "title": "工业和信息化部：2027年扎实推进产业链供应链自主可控 加快发展新一代智能制造",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d18355a0b36ab1b4c09b1d9e4d113344db5c96078dda1b0e51b5e7434a0c8ae7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [
+        "20261226-china-miit-2027-industrial-priorities"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-26T03:34:54+00:00",
       "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
@@ -1114792,6 +1114757,45 @@
       "priority_reason": "chat_lead",
       "latest_observed_at": null,
       "first_seen_at": null
+    },
+    {
+      "lead_id": "lead:832876dfbbabdc1d1d3fdcaa",
+      "title": "RDC : la Belgique exprime sa solidarité après les graves inondations à Kinshasa",
+      "urls": [
+        "https://acp.cd/nation/rdc-la-belgique-exprime-sa-solidarite-apres-les-graves-inondations-a-kinshasa/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bf97124d98bdd9a6eb126bc5d30112c6f12a1e33c8ed5e0970f2e501c698c86b"
+      ],
+      "observations": [
+        {
+          "input_id": "d9dd3d73705d8a78da7189c7a2816fc4b7d7ac8a81b335df6f157eed8d65052a",
+          "version": "bf97124d98bdd9a6eb126bc5d30112c6f12a1e33c8ed5e0970f2e501c698c86b",
+          "title": "RDC : la Belgique exprime sa solidarité après les graves inondations à Kinshasa",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "d9dd3d73705d8a78da7189c7a2816fc4b7d7ac8a81b335df6f157eed8d65052a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-30T08:47:35.573000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-26T03:34:54+00:00",
+      "first_seen_at": "2026-12-26T03:34:54+00:00"
     },
     {
       "lead_id": "lead:1ff9490f23e13ec7940eeb74",

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:29:49+00:00",
+  "generated_at": "2026-12-29T08:48:14+00:00",
   "counts": {
-    "held": 34,
-    "pending": 27235,
-    "processed": 918,
-    "recheck_due": 230,
-    "retry_due": 382,
+    "held": 36,
+    "pending": 27233,
+    "processed": 925,
+    "recheck_due": 227,
+    "retry_due": 378,
     "update_candidate": 35
   },
   "items": [
@@ -89,168 +89,6 @@
       "first_seen_at": "2026-12-28T03:42:01+00:00"
     },
     {
-      "lead_id": "lead:32a0ff07259f73d6c1c35ebd",
-      "title": "Black US lawmakers warn Trump against attack on Cuba, call it ‘illegal’",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/black-us-lawmakers-warn-trump-against-attack-on-cuba-call-it-illegal-/4172818"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f9853f6aa9a195e3e6330fac2f4ef93f6d689d65f019e518183d132346fd9cd8"
-      ],
-      "observations": [
-        {
-          "input_id": "db719db60129a120ea2a0f29b88336a62e198a9a292c06e55b07d7dbeb14422e",
-          "version": "f9853f6aa9a195e3e6330fac2f4ef93f6d689d65f019e518183d132346fd9cd8",
-          "title": "Black US lawmakers warn Trump against attack on Cuba, call it ‘illegal’",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "db719db60129a120ea2a0f29b88336a62e198a9a292c06e55b07d7dbeb14422e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-29T04:56:35.734000+00:00",
-      "related_event_ids": [
-        "20261225-us-cuba-military-training-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
-      "lead_id": "lead:4bf1a2602cc168e67478cd95",
-      "title": "8 Lebanese security personnel injured in grenade attack during Hezbollah protests in Beirut",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f23fa28ab4a01073cd89d681a2a36b4b5b07892502283959fbc5f9aa8f71aaf5"
-      ],
-      "observations": [
-        {
-          "input_id": "64bab593c5ffe66f774f386a1b43051b89f46f3e7599af3583ce414157793185",
-          "version": "f23fa28ab4a01073cd89d681a2a36b4b5b07892502283959fbc5f9aa8f71aaf5",
-          "title": "8 Lebanese security personnel injured in grenade attack during Hezbollah protests in Beirut",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "64bab593c5ffe66f774f386a1b43051b89f46f3e7599af3583ce414157793185"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-29T04:56:35.734000+00:00",
-      "related_event_ids": [
-        "20261226-lebanon-beirut-airport-suspension-announcement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
-      "lead_id": "lead:79ce5a75408251eccfd6c400",
-      "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
-      "urls": [
-        "https://news.maritime-executive.com/article/rare-onboard-video-shows-attack-on-bulker-off-novorossiysk"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b9f69760868bca99bfe007ede2edf396b58845482b471b96dfbb60ef5ac91897"
-      ],
-      "observations": [
-        {
-          "input_id": "331f33006eacdeff4e162457201b23c9268114c42a77a052b2bd58da1f0818ff",
-          "version": "b9f69760868bca99bfe007ede2edf396b58845482b471b96dfbb60ef5ac91897",
-          "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "331f33006eacdeff4e162457201b23c9268114c42a77a052b2bd58da1f0818ff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Maritime Executive具体URL无法访问，不能确定视频对应哪艘船、日期及是否已覆盖。",
-      "retry_at": "2026-12-29T05:00:29.505000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
-      "lead_id": "lead:fb9abd68b83b957ed272473e",
-      "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
-      "urls": [
-        "https://www.cna.com.tw/news/aipl/202612280023.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2b0d432154c2ddcad7adde73ee8345508a1610f4d991112d91532ae62b0046ee"
-      ],
-      "observations": [
-        {
-          "input_id": "15b5d28bb6efa3e732c710a87abe8a9e2b7be741742514a5b419e690eea2a0d1",
-          "version": "2b0d432154c2ddcad7adde73ee8345508a1610f4d991112d91532ae62b0046ee",
-          "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "15b5d28bb6efa3e732c710a87abe8a9e2b7be741742514a5b419e690eea2a0d1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "中央社中文原文及参数变体打不开；实际核读同社英文Focus Taiwan，确有美国务院发言人回应，但英文域名未列入证据政策。",
-      "retry_at": "2026-12-29T05:00:29.505000+00:00",
-      "related_event_ids": [
-        "20261223-taiwan-east-maritime-enforcement"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
       "lead_id": "lead:0676edd5ad06f23faa863866",
       "title": "The card or cash dilemma in the cyber attack world",
       "urls": [
@@ -281,45 +119,6 @@
       ],
       "status": "retry_due",
       "reason": "澳大利亚ABC具体文章打不开，不能核定新政策或数据。",
-      "retry_at": "2026-12-29T05:00:29.505000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:41:57+00:00",
-      "first_seen_at": "2026-12-28T03:41:57+00:00"
-    },
-    {
-      "lead_id": "lead:1435159baee5fa544b9cc7c0",
-      "title": "La presidenta de la república, Keiko Fujimori, arribó hoy a Lima con 85 personas evacuadas de Arequipa y aseguró que en las próximas horas los equipos de rescate llegarán hasta quienes permanecen aislados en la zona más crítica del tramo Atico–Ocoña de la carretera Panamericana Sur.",
-      "urls": [
-        "https://elperuano.pe/noticia/311995-presidenta-fujimori-arribo-a-lima-con-85-evacuados-de-arequipa-y-en-las-proximas-horas-se-llegara-a-zona-mas-crit"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a9fbe35afa0bb469829440acebe8b2aa20381db4e102cb6a9c952a2ffe307990"
-      ],
-      "observations": [
-        {
-          "input_id": "62bc005b55e1a3c1973aa9e8add8ace13ad36cfe5f1b5f195b15683fbbc48289",
-          "version": "a9fbe35afa0bb469829440acebe8b2aa20381db4e102cb6a9c952a2ffe307990",
-          "title": "La presidenta de la república, Keiko Fujimori, arribó hoy a Lima con 85 personas evacuadas de Arequipa y aseguró que en las próximas horas los equipos de rescate llegarán hasta quienes permanecen aislados en la zona más crítica del tramo Atico–Ocoña de la carretera Panamericana Sur.",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "62bc005b55e1a3c1973aa9e8add8ace13ad36cfe5f1b5f195b15683fbbc48289"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "El Peruano具体页及变体打不开；已读Andina 27日22:17总统称85名此前已疏散人员转运利马，不能累加进此前440人；Andina域名未登记。",
       "retry_at": "2026-12-29T05:00:29.505000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -485,10 +284,10 @@
       "first_seen_at": "2026-12-27T15:16:10+00:00"
     },
     {
-      "lead_id": "lead:097451bef9d89035381e3557",
-      "title": "News 733,499 Fijians registered to vote in 2027 More than 733,000 voters are now registered to take part in the 2027 General Election and National Referendum, marking a 5.7 percent increase compared to the 2022 General Election. December 27, 2026 6:12 pm",
+      "lead_id": "lead:448bd46017c508d027834bf6",
+      "title": "A fin de proteger la vida, la salud y las viviendas de las familias peruanas ante el impacto del fenómeno El Niño (FEN), el Ejecutivo asumirá directamente la conducción técnica, la operación y la reparación de los Sistemas Alternativos de Recolección y Evacuación de Aguas de Lluvia (SARE), así como la administración de motobombas y equipos complementarios en los distritos declarados en estado de emergencia.",
       "urls": [
-        "https://www.fbcnews.com.fj/news/733499-fijians-registered-to-vote-in-2027/"
+        "https://elperuano.pe/noticia/311960-los-sare-y-las-motobombas-bajo-control-del-ejecutivo"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -496,28 +295,147 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "28cd0bc5b2ef58e48d53efd9e1118d9a6c58d176ad81c7241cfa98c726cf011b"
+        "db79283e2ee4be25487f135b0befefdbbc188c393c031bf94d8453c58a4f5fbc"
       ],
       "observations": [
         {
-          "input_id": "a709c3ddb0b0498d0a169ec5a42380904eec3f6699680a97ab9523145dac3cd4",
-          "version": "28cd0bc5b2ef58e48d53efd9e1118d9a6c58d176ad81c7241cfa98c726cf011b",
-          "title": "News 733,499 Fijians registered to vote in 2027 More than 733,000 voters are now registered to take part in the 2027 General Election and National Referendum, marking a 5.7 percent increase compared to the 2022 General Election. December 27, 2026 6:12 pm",
+          "input_id": "4290400ff36543785c8afaa57dd7806536f513aef8189c3efb75c643981aace3",
+          "version": "db79283e2ee4be25487f135b0befefdbbc188c393c031bf94d8453c58a4f5fbc",
+          "title": "A fin de proteger la vida, la salud y las viviendas de las familias peruanas ante el impacto del fenómeno El Niño (FEN), el Ejecutivo asumirá directamente la conducción técnica, la operación y la reparación de los Sistemas Alternativos de Recolección y Evacuación de Aguas de Lluvia (SARE), así como la administración de motobombas y equipos complementarios en los distritos declarados en estado de emergencia.",
           "needs_review": true,
           "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "a709c3ddb0b0498d0a169ec5a42380904eec3f6699680a97ab9523145dac3cd4"
+        "4290400ff36543785c8afaa57dd7806536f513aef8189c3efb75c643981aace3"
       ],
       "channels": [
         "discovery"
       ],
       "status": "recheck_due",
       "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-28T23:09:11.234000+00:00",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
       "related_event_ids": [
-        "20261227-fiji-election-referendum-voter-registration-count"
+        "20261226-peru-el-nino-emergency-pump-centralization"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:4a996a66088a0645375f8b00",
+      "title": "Four Injured in Overnight Russian Attack on Zaporizhzhia",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56426_four_injured_overnight_russian.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6f8de8620a1397cd480ea8459e2656efa08ca63b2e256634cc3e8542a7623528"
+      ],
+      "observations": [
+        {
+          "input_id": "4d1f30cbe12a9c20db5e76425e225d975f4fd99956b8d6ca584722d72f52f767",
+          "version": "6f8de8620a1397cd480ea8459e2656efa08ca63b2e256634cc3e8542a7623528",
+          "title": "Four Injured in Overnight Russian Attack on Zaporizhzhia",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4d1f30cbe12a9c20db5e76425e225d975f4fd99956b8d6ca584722d72f52f767"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua原文打不开；另读AP 27日全国袭击报道，扎波罗热死亡通报不能验证该候选四人受伤或是否同一行动。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:53060774b824726529cd8603",
+      "title": "Russian Attack Damages House in Kyiv’s Solomianskyi District",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56458_russian_attack_damages_house.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "674f0ae69b7fdc9efb6cb184fbb72e9cf91a58c66cdc3a4085839c755724ad3a"
+      ],
+      "observations": [
+        {
+          "input_id": "0dc2b0cc32788e53542fa4c7d9261c3d443b5545914d6b616b9e046d0236e83c",
+          "version": "674f0ae69b7fdc9efb6cb184fbb72e9cf91a58c66cdc3a4085839c755724ad3a",
+          "title": "Russian Attack Damages House in Kyiv’s Solomianskyi District",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0dc2b0cc32788e53542fa4c7d9261c3d443b5545914d6b616b9e046d0236e83c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua原文打不开；AP及既有基辅报道不足以核对该候选具体房屋受损及日期。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:7e8060ffb024be61b4615c56",
+      "title": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
+      "urls": [
+        "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9046cdee24629c54c1acab7e6b13028131dd5097d183c864f2b7e09d23871574"
+      ],
+      "observations": [
+        {
+          "input_id": "9f8b0dadab662f0a9493aa2bec299771d3a02b23a564b04a71a593a33dcdac7e",
+          "version": "9046cdee24629c54c1acab7e6b13028131dd5097d183c864f2b7e09d23871574",
+          "title": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "9f8b0dadab662f0a9493aa2bec299771d3a02b23a564b04a71a593a33dcdac7e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-28T16:52:30.775000+00:00",
+      "related_event_ids": [
+        "20261226-bangladesh-hasina-return-protests"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -526,10 +444,10 @@
       "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
-      "lead_id": "lead:2314302c3088aebd915bcb83",
-      "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+      "lead_id": "lead:88d78ac5c1174663c1ca8400",
+      "title": "Airstrikes degrade terrorists, restore normalcy in North-West — NAF chief",
       "urls": [
-        "https://www.rnz.co.nz/news/emergencies_local/3372653/it-s-hard-it-s-frustrating-west-melton-fire-evacuees-face-another-night-away"
+        "https://punchng.com/airstrikes-degrade-terrorists-restore-normalcy-in-north-west-naf-chief/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -537,19 +455,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b"
+        "e5e6b76ca36f487e22f97837cf0224719127af5949efd4ed4ef0ad8d80afed8d"
       ],
       "observations": [
         {
-          "input_id": "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb",
-          "version": "5fbb93af77d8ed6d17ceca94d9397176d559c04fdd92c54e59e3136255e4040b",
-          "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+          "input_id": "3c8f0533b98f6cadab2da90ec51b5a7625c708451bebd8afad9a59e8fc32a27c",
+          "version": "e5e6b76ca36f487e22f97837cf0224719127af5949efd4ed4ef0ad8d80afed8d",
+          "title": "Airstrikes degrade terrorists, restore normalcy in North-West — NAF chief",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "8d876c9b620306b5938acc7c4ac06fa59cfadd73d55b540829f8b1f50e2560cb"
+        "3c8f0533b98f6cadab2da90ec51b5a7625c708451bebd8afad9a59e8fc32a27c"
       ],
       "channels": [
         "discovery"
@@ -562,13 +480,13 @@
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-27T11:36:11+00:00",
-      "first_seen_at": "2026-12-27T05:31:39+00:00"
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
     },
     {
-      "lead_id": "lead:791a1bb8d082dbaaf1d9fe6d",
-      "title": "Swechchhasebak League man dies in jail custody",
+      "lead_id": "lead:c8b6a51f74fc12df2e4f6d4f",
+      "title": "Russian Forces Attack Chernihiv Region 18 Times in a Day",
       "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/swechchhasebak-league-man-dies-jail-custody-4369606"
+        "https://en.lb.ua/news/2026/12/27/56430_russian_forces_attack_chernihiv.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -576,19 +494,97 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "103d2f6739f94e90340f87f9920aedeebd0cabeecb2905e82e38ec16e4a2372b"
+        "adb98da889a8c59a93bcb0ef51ec8eee981a3c50be93bff7710656c40167fecb"
       ],
       "observations": [
         {
-          "input_id": "f6be38ad6eb2c177b041e7823565492dd5586bc79f2be70a790d28e704b2b3af",
-          "version": "103d2f6739f94e90340f87f9920aedeebd0cabeecb2905e82e38ec16e4a2372b",
-          "title": "Swechchhasebak League man dies in jail custody",
+          "input_id": "1ee3ed8cb0e3eea6d8b1c40382b525af25ed3b739953b9e29a0892ffa63bc3de",
+          "version": "adb98da889a8c59a93bcb0ef51ec8eee981a3c50be93bff7710656c40167fecb",
+          "title": "Russian Forces Attack Chernihiv Region 18 Times in a Day",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1ee3ed8cb0e3eea6d8b1c40382b525af25ed3b739953b9e29a0892ffa63bc3de"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开具体链接返回URL不可访问，未取得正文，无法核准候选主张。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:ef1b4a14a951df692d8e9a6e",
+      "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/27/56454_ukraine_neutralises_nearly_6500.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844"
+      ],
+      "observations": [
+        {
+          "input_id": "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873",
+          "version": "a516fe22d6806b7ac424ee4b1af9a06383515398a599057de3c2d2f981709844",
+          "title": "Ukraine Neutralises Nearly 6,500 Russian Attack Drones in a Week",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4e9f0394c82647efc9515981f58967c156172d29c2c0dea5fb614667fd05c873"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua原文打不开；AP 27日引述乌总统不同统计口径，不能证实该候选拦截数量。",
+      "retry_at": "2026-12-28T12:56:28.814000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T11:36:11+00:00",
+      "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:1db1c1abb1214c676d9116f3",
+      "title": "Morning recap: Calabar stampede kills 19, parents battle to reclaim daughter, other top stories",
+      "urls": [
+        "https://punchng.com/morning-recap-calabar-stampede-kills-19-parents-battle-to-reclaim-daughter-other-top-stories/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e9772f6aeee70c477f7622f45fb9b578b21b7429b851af218ca96418268751e5"
+      ],
+      "observations": [
+        {
+          "input_id": "fbdb9912d0ca36d7c83c37de7ece530aa8f4d942c18545856f21a62e24a77958",
+          "version": "e9772f6aeee70c477f7622f45fb9b578b21b7429b851af218ca96418268751e5",
+          "title": "Morning recap: Calabar stampede kills 19, parents battle to reclaim daughter, other top stories",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f6be38ad6eb2c177b041e7823565492dd5586bc79f2be70a790d28e704b2b3af"
+        "fbdb9912d0ca36d7c83c37de7ece530aa8f4d942c18545856f21a62e24a77958"
       ],
       "channels": [
         "discovery"
@@ -600,14 +596,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:7b38a8059ca4cb6eeafd61ee",
-      "title": "PREMIUM Samoa Court Carpenter given second chance after drug offending 26 December 2026, 11:52AM",
+      "lead_id": "lead:1f0248d4217184fbe6464d40",
+      "title": "MESSAGE DE VOEUX DE LA DIRECTION GENERALE DE LA DETTE PUBLIQUE « DGCP » A SON...",
       "urls": [
-        "https://www.samoaobserver.ws/category/samoa/123779"
+        "https://acp.cd/nation/message-de-voeux-de-la-direction-generale-de-la-dette-publique-dgcp-a-son-excellence-monsieur-le-president-de-la-republique-felix-antoine-tshisekedi-ansi-qua-ensemble-de-la-population-congolaise/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -615,19 +611,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "5aeb21ce1ea29af5ada81d3bb437f8e459b3f5466fdb8300f6470b8e031e1c7a"
+        "6e13bbb6593c50f2ed0a72560645851c699e1702c0268a92b42ccaceb08cef98"
       ],
       "observations": [
         {
-          "input_id": "92c7778f64819d3f95d33f3a72a34a61af29841b6e0a21fce40e67d2bd9bad69",
-          "version": "5aeb21ce1ea29af5ada81d3bb437f8e459b3f5466fdb8300f6470b8e031e1c7a",
-          "title": "PREMIUM Samoa Court Carpenter given second chance after drug offending 26 December 2026, 11:52AM",
+          "input_id": "5817a44dfba0854588c2ef5ec515e33af8c0d1d8277ea0f33a48182b21ab907a",
+          "version": "6e13bbb6593c50f2ed0a72560645851c699e1702c0268a92b42ccaceb08cef98",
+          "title": "MESSAGE DE VOEUX DE LA DIRECTION GENERALE DE LA DETTE PUBLIQUE « DGCP » A SON...",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "92c7778f64819d3f95d33f3a72a34a61af29841b6e0a21fce40e67d2bd9bad69"
+        "5817a44dfba0854588c2ef5ec515e33af8c0d1d8277ea0f33a48182b21ab907a"
       ],
       "channels": [
         "discovery"
@@ -639,14 +635,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:7d51ce439e56d5e37de08a2e",
-      "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+      "lead_id": "lead:21685376b7bc38ff9179152f",
+      "title": "Bangladesh buys Rafale-rival J-10CE: What makes this aircraft special?",
       "urls": [
-        "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027"
+        "https://www.thedailystar.net/star-multimedia/news/bangladesh-buys-rafale-rival-j-10ce-what-makes-aircraft-special-4369851"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -654,19 +650,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "6fdc111737a5e686c79bd4710a918b43a4111a5496849841d4756336666b1c85"
+        "5ba40793cd6b4607e1d0a77093d32af0e8790289653ba8db9a5b5bc4e4762b21"
       ],
       "observations": [
         {
-          "input_id": "fafce223f93c71a9a1d1ccbe19471db0751dffe0961718ba63661815e805a579",
-          "version": "6fdc111737a5e686c79bd4710a918b43a4111a5496849841d4756336666b1c85",
-          "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+          "input_id": "c1b1d88065344f07868b62dfe4c1fecc83f9ea01c86a3304a6898ab03a3401d3",
+          "version": "5ba40793cd6b4607e1d0a77093d32af0e8790289653ba8db9a5b5bc4e4762b21",
+          "title": "Bangladesh buys Rafale-rival J-10CE: What makes this aircraft special?",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "fafce223f93c71a9a1d1ccbe19471db0751dffe0961718ba63661815e805a579"
+        "c1b1d88065344f07868b62dfe4c1fecc83f9ea01c86a3304a6898ab03a3401d3"
       ],
       "channels": [
         "discovery"
@@ -678,14 +674,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:832876dfbbabdc1d1d3fdcaa",
-      "title": "RDC : la Belgique exprime sa solidarité après les graves inondations à Kinshasa",
+      "lead_id": "lead:22d3eea5e6f10c5c2808c84f",
+      "title": "Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them",
       "urls": [
-        "https://acp.cd/nation/rdc-la-belgique-exprime-sa-solidarite-apres-les-graves-inondations-a-kinshasa/"
+        "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -693,19 +689,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "bf97124d98bdd9a6eb126bc5d30112c6f12a1e33c8ed5e0970f2e501c698c86b"
+        "d3025168fb19f5aaf0ce4ad9dc3e62344d1c2011af275cba49c9819fbcb32973"
       ],
       "observations": [
         {
-          "input_id": "d9dd3d73705d8a78da7189c7a2816fc4b7d7ac8a81b335df6f157eed8d65052a",
-          "version": "bf97124d98bdd9a6eb126bc5d30112c6f12a1e33c8ed5e0970f2e501c698c86b",
-          "title": "RDC : la Belgique exprime sa solidarité après les graves inondations à Kinshasa",
+          "input_id": "091cec63142583f91c7acbff1582e858e6c32c3b82e14c78032cb93e47112ecc",
+          "version": "d3025168fb19f5aaf0ce4ad9dc3e62344d1c2011af275cba49c9819fbcb32973",
+          "title": "Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d9dd3d73705d8a78da7189c7a2816fc4b7d7ac8a81b335df6f157eed8d65052a"
+        "091cec63142583f91c7acbff1582e858e6c32c3b82e14c78032cb93e47112ecc"
       ],
       "channels": [
         "discovery"
@@ -717,14 +713,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:852b973d1aed2d8eb0abe294",
-      "title": "工业和信息化部：2027年扎实推进产业链供应链自主可控 加快发展新一代智能制造",
+      "lead_id": "lead:243a965cd253134ab1d0d4bf",
+      "title": "Meet the CEOs behind Nigeria’s top 10 balanced mutual funds returning up to 56%",
       "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261226/4514213_1.html"
+        "https://nairametrics.com/2026/12/26/meet-the-ceos-behind-nigerias-top-10-balanced-mutual-funds-returning-up-to-56/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -732,19 +728,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f7fce18eb2ca705758af7afd7d5dfab94fd46453cf5ea52c3f6d1ab261e64ddc"
+        "5b4b3bca4bd168ea0b6081c6e1696f27a520fa1ec4f682646d8038c45168fb00"
       ],
       "observations": [
         {
-          "input_id": "d18355a0b36ab1b4c09b1d9e4d113344db5c96078dda1b0e51b5e7434a0c8ae7",
-          "version": "f7fce18eb2ca705758af7afd7d5dfab94fd46453cf5ea52c3f6d1ab261e64ddc",
-          "title": "工业和信息化部：2027年扎实推进产业链供应链自主可控 加快发展新一代智能制造",
+          "input_id": "4b12a249ef85e840ae0f61540d4eda605adeb9bc1d6d22f86010e2ae0d068267",
+          "version": "5b4b3bca4bd168ea0b6081c6e1696f27a520fa1ec4f682646d8038c45168fb00",
+          "title": "Meet the CEOs behind Nigeria’s top 10 balanced mutual funds returning up to 56%",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d18355a0b36ab1b4c09b1d9e4d113344db5c96078dda1b0e51b5e7434a0c8ae7"
+        "4b12a249ef85e840ae0f61540d4eda605adeb9bc1d6d22f86010e2ae0d068267"
       ],
       "channels": [
         "discovery"
@@ -756,14 +752,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
     {
-      "lead_id": "lead:8535b8e00d897f65cc782fd3",
-      "title": "2026年全国棉花产量658.4万吨",
+      "lead_id": "lead:2632ad2ea52b727f8d1a95bd",
+      "title": "Entre enero y setiembre de este año el norte fue la macrorregión que más creció en el país (4%); sin embargo, el impacto del fenómeno El Niño (FEN) sobre el agro y pesca moderaría su avance en el último trimestre, previó el Instituto Peruano de Economía (IPE).",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1226/c1004-40858197.html"
+        "https://elperuano.pe/noticia/311934-regiones-se-mantendran-firmes-ante-el-fen"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -771,19 +767,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "10d08ffbd8df8c6a6a1ed46cc2719b76a2fbbea3c20bbca602e07576fe8746e6"
+        "0605436e60d9b4b918527bb7cac4f7070eebb7c3d0fffa0a5680f1db75121db5"
       ],
       "observations": [
         {
-          "input_id": "01b39171768e4f438fe11b89b069c4bde3556b0fb09e0593a48364da2425b050",
-          "version": "10d08ffbd8df8c6a6a1ed46cc2719b76a2fbbea3c20bbca602e07576fe8746e6",
-          "title": "2026年全国棉花产量658.4万吨",
+          "input_id": "1527bca751b90a09b2cff73281233c67b57d5979463378a54966f6968005b865",
+          "version": "0605436e60d9b4b918527bb7cac4f7070eebb7c3d0fffa0a5680f1db75121db5",
+          "title": "Entre enero y setiembre de este año el norte fue la macrorregión que más creció en el país (4%); sin embargo, el impacto del fenómeno El Niño (FEN) sobre el agro y pesca moderaría su avance en el último trimestre, previó el Instituto Peruano de Economía (IPE).",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "01b39171768e4f438fe11b89b069c4bde3556b0fb09e0593a48364da2425b050"
+        "1527bca751b90a09b2cff73281233c67b57d5979463378a54966f6968005b865"
       ],
       "channels": [
         "discovery"
@@ -795,36 +791,36 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T03:34:54+00:00",
-      "first_seen_at": "2026-12-26T03:34:54+00:00"
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
     }
   ],
-  "remaining_actionable": 27862,
+  "remaining_actionable": 27853,
   "priority_item_ids": [
     "lead:fa6473e9060a19c3de2b43c3",
     "lead:11dbc0df5fd974ef20d68a53",
-    "lead:32a0ff07259f73d6c1c35ebd",
-    "lead:4bf1a2602cc168e67478cd95",
-    "lead:79ce5a75408251eccfd6c400",
-    "lead:fb9abd68b83b957ed272473e",
     "lead:0676edd5ad06f23faa863866",
-    "lead:1435159baee5fa544b9cc7c0",
     "lead:61aa113cec3e78b825e9192a",
     "lead:8068076e9dc4ad8ccf34a2f4",
     "lead:3c948a8773afed657ae788e8",
     "lead:b836d580785635fb17b0f576",
-    "lead:097451bef9d89035381e3557",
-    "lead:2314302c3088aebd915bcb83"
+    "lead:448bd46017c508d027834bf6",
+    "lead:4a996a66088a0645375f8b00",
+    "lead:53060774b824726529cd8603",
+    "lead:7e8060ffb024be61b4615c56",
+    "lead:88d78ac5c1174663c1ca8400",
+    "lead:c8b6a51f74fc12df2e4f6d4f",
+    "lead:ef1b4a14a951df692d8e9a6e"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:791a1bb8d082dbaaf1d9fe6d",
-    "lead:7b38a8059ca4cb6eeafd61ee",
-    "lead:7d51ce439e56d5e37de08a2e",
-    "lead:832876dfbbabdc1d1d3fdcaa",
-    "lead:852b973d1aed2d8eb0abe294",
-    "lead:8535b8e00d897f65cc782fd3"
+    "lead:1db1c1abb1214c676d9116f3",
+    "lead:1f0248d4217184fbe6464d40",
+    "lead:21685376b7bc38ff9179152f",
+    "lead:22d3eea5e6f10c5c2808c84f",
+    "lead:243a965cd253134ab1d0d4bf",
+    "lead:2632ad2ea52b727f8d1a95bd"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124897
+  "rotation_cycle": 124898
 }

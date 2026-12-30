@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:04:27+00:00",
+  "generated_at": "2026-12-30T23:07:02+00:00",
   "counts": {
-    "held": 65,
-    "pending": 29497,
-    "processed": 1043,
-    "recheck_due": 245,
-    "retry_due": 394,
+    "held": 63,
+    "pending": 29492,
+    "processed": 1047,
+    "recheck_due": 246,
+    "retry_due": 396,
     "update_candidate": 38
   },
   "entries": [
@@ -1509,6 +1509,45 @@
       "first_seen_at": "2026-12-27T05:31:41+00:00"
     },
     {
+      "lead_id": "lead:0819e146eefe12457d1a001f",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "urls": [
+        "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3e9a12233abacf344c1ad7b08e25108e76e2a678d5a6e7f880c56618c444bf7a"
+      ],
+      "observations": [
+        {
+          "input_id": "7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9",
+          "version": "3e9a12233abacf344c1ad7b08e25108e76e2a678d5a6e7f880c56618c444bf7a",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24原页及GMA转载原页不可访问；检索虽有路透其他报道，未核读匹配该候选的具体伤亡报道。",
+      "retry_at": "2026-12-30T23:04:43.326000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T23:37:46+00:00",
+      "first_seen_at": "2026-12-26T23:37:46+00:00"
+    },
+    {
       "lead_id": "lead:311845471d7636c7ca296585",
       "title": "57 Evacuated in Kharkiv Region During Christmas Truce, Including Three Children",
       "urls": [
@@ -1700,6 +1739,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T12:32:39+00:00",
+      "first_seen_at": "2026-12-26T12:32:39+00:00"
+    },
+    {
+      "lead_id": "lead:b68439e30a6650e69dba76a1",
+      "title": "News Siromi Turaga resigns from People’s Alliance Party Former Attorney-General Siromi Turaga has resigned from the People’s Alliance Party, following his exclusion from the party’s provisional candidate list for the 2027 General Election. December 26, 2026 5:05 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/siromi-turaga-resigns-from-peoples-alliance-party/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9ff6318d0f77c6d2b06308bfb7505b57e801d4dea724066662c76d4c96054a69"
+      ],
+      "observations": [
+        {
+          "input_id": "24ee51d81b3c2c512ca94fbbc73dc0c8d3aad0f15d5de4767339f2ae5800514e",
+          "version": "9ff6318d0f77c6d2b06308bfb7505b57e801d4dea724066662c76d4c96054a69",
+          "title": "News Siromi Turaga resigns from People’s Alliance Party Former Attorney-General Siromi Turaga has resigned from the People’s Alliance Party, following his exclusion from the party’s provisional candidate list for the 2027 General Election. December 26, 2026 5:05 pm",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "24ee51d81b3c2c512ca94fbbc73dc0c8d3aad0f15d5de4767339f2ae5800514e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-30T23:04:43.326000+00:00",
+      "related_event_ids": [
+        "20261224-fiji-turaga-resigns-peoples-alliance"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-26T12:32:39+00:00",
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
@@ -27230,45 +27310,6 @@
       "first_seen_at": "2026-12-30T21:59:42+00:00"
     },
     {
-      "lead_id": "lead:01a4981b8875fd6d84455866",
-      "title": "Como parte de la implementación de la reforma previsional, la Superintendencia de Banca, Seguros y AFP (SBS) estableció las reglas para abrir y administrar las Cuentas Especiales de Aportes por Consumo (CEAC) del Sistema Integral Previsional Peruano (SIPP).",
-      "urls": [
-        "https://elperuano.pe/noticia/312255-compras-con-boleta-electronica-conoce-como-se-convertiran-tus-consumos-en-aportes-para-tu-pension"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d3edbd784ac1a601487306bc4b9bb80934956daf6f3ade8958f3fe9dce2eda2b"
-      ],
-      "observations": [
-        {
-          "input_id": "051c489d17673008146d28feaff1f26ffab3332ee33b16a83985d0737d024d04",
-          "version": "d3edbd784ac1a601487306bc4b9bb80934956daf6f3ade8958f3fe9dce2eda2b",
-          "title": "Como parte de la implementación de la reforma previsional, la Superintendencia de Banca, Seguros y AFP (SBS) estableció las reglas para abrir y administrar las Cuentas Especiales de Aportes por Consumo (CEAC) del Sistema Integral Previsional Peruano (SIPP).",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "051c489d17673008146d28feaff1f26ffab3332ee33b16a83985d0737d024d04"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
       "lead_id": "lead:0561b2df623039279f4c89f2",
       "title": "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
       "urls": [
@@ -28190,45 +28231,6 @@
       ],
       "candidate_ids": [
         "306f0ddc24e895da707104463464f7d412bc2f11a45f946da3b5e46cfb2f1e46"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:1ce82408803a0bf32f639187",
-      "title": "Airports Company board member says temporary mobile control towers were installed where air traffic towers were hit, so flights would not be disrupted",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/iran-says-all-airports-damaged-in-us-israeli-attacks-have-resumed-operations/4176268"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8a49acb0bc3b4bc7e75dcbd85c34ec3fedb5deb0b49657b7cf1b17a3b85446f1"
-      ],
-      "observations": [
-        {
-          "input_id": "3c274096133c11049bf831d7e266060d0e15ddce794b3ed511a5d0f68d54730d",
-          "version": "8a49acb0bc3b4bc7e75dcbd85c34ec3fedb5deb0b49657b7cf1b17a3b85446f1",
-          "title": "Airports Company board member says temporary mobile control towers were installed where air traffic towers were hit, so flights would not be disrupted",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "3c274096133c11049bf831d7e266060d0e15ddce794b3ed511a5d0f68d54730d"
       ],
       "channels": [
         "discovery"
@@ -29360,45 +29362,6 @@
       ],
       "candidate_ids": [
         "2c74c8f3d99b9e9225a11d379eb2675c695a5f46506cdad6b5c04607515f2ede"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:3577099fddf6b070e603ea20",
-      "title": "Iran says all airports damaged in US, Israeli attacks have resumed operations",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/iran-says-all-airports-damaged-in-us-israeli-attacks-have-resumed-operations/4176268"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b569658537be7b7ed7ede4f4fd5c32f0a2c7b6a89cad09baef6c2bdd65a8be66"
-      ],
-      "observations": [
-        {
-          "input_id": "395dd869a9f469f3e3e13eabbde9d0abb8939d402665da117316977ecde519e4",
-          "version": "b569658537be7b7ed7ede4f4fd5c32f0a2c7b6a89cad09baef6c2bdd65a8be66",
-          "title": "Iran says all airports damaged in US, Israeli attacks have resumed operations",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "395dd869a9f469f3e3e13eabbde9d0abb8939d402665da117316977ecde519e4"
       ],
       "channels": [
         "discovery"
@@ -38603,45 +38566,6 @@
       ],
       "candidate_ids": [
         "32343a97ac970e3930dade070af6cb3094ace8a7fa2502a4902d675044c63e4f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:f7c6844f7c8c5fb7c003543d",
-      "title": "En el marco de la implementación de la reforma previsional, la Superintendencia de Banca, Seguros y AFP (SBS) estableció las reglas para abrir y administrar las Cuentas Especiales de Aportes por Consumo (CEAC) del Sistema Integral Previsional Peruano (SIPP).",
-      "urls": [
-        "https://elperuano.pe/noticia/312253-atencion-afp-crearan-cuentas-especiales-para-aportes-por-consumo-a-partir-del-1-de-enero"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "987dc460626ba1bf0228656380e2aa151ac2f4ff33b173742059bbc74f8082cc"
-      ],
-      "observations": [
-        {
-          "input_id": "361f2fb61de25a22b51b2dee25e451b3ad96bb54c0028b21d8829ac5de66c9b9",
-          "version": "987dc460626ba1bf0228656380e2aa151ac2f4ff33b173742059bbc74f8082cc",
-          "title": "En el marco de la implementación de la reforma previsional, la Superintendencia de Banca, Seguros y AFP (SBS) estableció las reglas para abrir y administrar las Cuentas Especiales de Aportes por Consumo (CEAC) del Sistema Integral Previsional Peruano (SIPP).",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "361f2fb61de25a22b51b2dee25e451b3ad96bb54c0028b21d8829ac5de66c9b9"
       ],
       "channels": [
         "discovery"
@@ -140369,6 +140293,45 @@
       "first_seen_at": "2026-12-28T18:55:52+00:00"
     },
     {
+      "lead_id": "lead:d5d95177a3aeab21292d1dc2",
+      "title": "Ousted AL trying to destabilise the country - Says Speaker Hafiz Uddin",
+      "urls": [
+        "https://www.thedailystar.net/news/politics/news/ousted-al-trying-destabilise-the-country-says-speaker-hafiz-uddin-4372151"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "af3f278aec89aa6a1a11b89883f9fde51a72ec6401f2a58f4c93112d8c568367"
+      ],
+      "observations": [
+        {
+          "input_id": "2f9aa0df778115e1477d5baed8a6d522e0832995658e74c11db094343fc73c80",
+          "version": "af3f278aec89aa6a1a11b89883f9fde51a72ec6401f2a58f4c93112d8c568367",
+          "title": "Ousted AL trying to destabilise the country - Says Speaker Hafiz Uddin",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "2f9aa0df778115e1477d5baed8a6d522e0832995658e74c11db094343fc73c80"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star该具体文章无法打开，未核读议长指控的上下文。",
+      "retry_at": "2026-12-30T23:04:43.326000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-28T18:55:52+00:00",
+      "first_seen_at": "2026-12-28T18:55:52+00:00"
+    },
+    {
       "lead_id": "lead:d807d94dadb04bdf7d970efd",
       "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
       "urls": [
@@ -209150,45 +209113,6 @@
       ],
       "candidate_ids": [
         "1fc549f172783617aea05875635bec00620c0c02f29a58d5afb7cab2d32664cf"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
-      "lead_id": "lead:8951048f368ac3193e718df4",
-      "title": "Ablakwa to present exporters' petition on right-hand-drive vehicle ban to Prez Mahama",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/ablakwa-to-present-exporters-petition-on-right-hand-drive-vehicle-ban-to-prez-mahama.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ed2180e0349cbd2244c0f537fa3405493bd935dbe233d18c95f8ef66fc1887c4"
-      ],
-      "observations": [
-        {
-          "input_id": "2ccef04831f4b7af6877cc275a36f4dfde82ee807ef29287d0ae682d6feac964",
-          "version": "ed2180e0349cbd2244c0f537fa3405493bd935dbe233d18c95f8ef66fc1887c4",
-          "title": "Ablakwa to present exporters' petition on right-hand-drive vehicle ban to Prez Mahama",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2ccef04831f4b7af6877cc275a36f4dfde82ee807ef29287d0ae682d6feac964"
       ],
       "channels": [
         "discovery"
@@ -1177712,6 +1177636,47 @@
       "first_seen_at": "2026-12-30T21:59:42+00:00"
     },
     {
+      "lead_id": "lead:3577099fddf6b070e603ea20",
+      "title": "Iran says all airports damaged in US, Israeli attacks have resumed operations",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iran-says-all-airports-damaged-in-us-israeli-attacks-have-resumed-operations/4176268"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b569658537be7b7ed7ede4f4fd5c32f0a2c7b6a89cad09baef6c2bdd65a8be66"
+      ],
+      "observations": [
+        {
+          "input_id": "395dd869a9f469f3e3e13eabbde9d0abb8939d402665da117316977ecde519e4",
+          "version": "b569658537be7b7ed7ede4f4fd5c32f0a2c7b6a89cad09baef6c2bdd65a8be66",
+          "title": "Iran says all airports damaged in US, Israeli attacks have resumed operations",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "395dd869a9f469f3e3e13eabbde9d0abb8939d402665da117316977ecde519e4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T23:06:08.434000+00:00",
+      "related_event_ids": [
+        "20261230-iran-airports-operations-resumed-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
       "lead_id": "lead:604c28cde4eb42e4e4c149d9",
       "title": "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire",
       "urls": [
@@ -1178102,6 +1178067,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:f7c6844f7c8c5fb7c003543d",
+      "title": "En el marco de la implementación de la reforma previsional, la Superintendencia de Banca, Seguros y AFP (SBS) estableció las reglas para abrir y administrar las Cuentas Especiales de Aportes por Consumo (CEAC) del Sistema Integral Previsional Peruano (SIPP).",
+      "urls": [
+        "https://elperuano.pe/noticia/312253-atencion-afp-crearan-cuentas-especiales-para-aportes-por-consumo-a-partir-del-1-de-enero"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "987dc460626ba1bf0228656380e2aa151ac2f4ff33b173742059bbc74f8082cc"
+      ],
+      "observations": [
+        {
+          "input_id": "361f2fb61de25a22b51b2dee25e451b3ad96bb54c0028b21d8829ac5de66c9b9",
+          "version": "987dc460626ba1bf0228656380e2aa151ac2f4ff33b173742059bbc74f8082cc",
+          "title": "En el marco de la implementación de la reforma previsional, la Superintendencia de Banca, Seguros y AFP (SBS) estableció las reglas para abrir y administrar las Cuentas Especiales de Aportes por Consumo (CEAC) del Sistema Integral Previsional Peruano (SIPP).",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "361f2fb61de25a22b51b2dee25e451b3ad96bb54c0028b21d8829ac5de66c9b9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T23:06:08.434000+00:00",
+      "related_event_ids": [
+        "20261230-peru-pension-consumption-account-regulation"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-30T21:59:42+00:00",
       "first_seen_at": "2026-12-30T21:59:42+00:00"
     },
@@ -1185254,45 +1185260,6 @@
       "first_seen_at": "2026-12-27T05:31:39+00:00"
     },
     {
-      "lead_id": "lead:0819e146eefe12457d1a001f",
-      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "urls": [
-        "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3e9a12233abacf344c1ad7b08e25108e76e2a678d5a6e7f880c56618c444bf7a"
-      ],
-      "observations": [
-        {
-          "input_id": "7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9",
-          "version": "3e9a12233abacf344c1ad7b08e25108e76e2a678d5a6e7f880c56618c444bf7a",
-          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "France24原页及GMA转载原页不可访问；检索虽有路透其他报道，未核读匹配该候选的具体伤亡报道。",
-      "retry_at": "2026-12-30T23:04:43.326000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T23:37:46+00:00",
-      "first_seen_at": "2026-12-26T23:37:46+00:00"
-    },
-    {
       "lead_id": "lead:4e9e8b90d72c6a74e3e6506e",
       "title": "Tropical low expected to reach category one off Far North Queensland",
       "urls": [
@@ -1187271,47 +1187238,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T12:32:39+00:00",
-      "first_seen_at": "2026-12-26T12:32:39+00:00"
-    },
-    {
-      "lead_id": "lead:b68439e30a6650e69dba76a1",
-      "title": "News Siromi Turaga resigns from People’s Alliance Party Former Attorney-General Siromi Turaga has resigned from the People’s Alliance Party, following his exclusion from the party’s provisional candidate list for the 2027 General Election. December 26, 2026 5:05 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/siromi-turaga-resigns-from-peoples-alliance-party/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9ff6318d0f77c6d2b06308bfb7505b57e801d4dea724066662c76d4c96054a69"
-      ],
-      "observations": [
-        {
-          "input_id": "24ee51d81b3c2c512ca94fbbc73dc0c8d3aad0f15d5de4767339f2ae5800514e",
-          "version": "9ff6318d0f77c6d2b06308bfb7505b57e801d4dea724066662c76d4c96054a69",
-          "title": "News Siromi Turaga resigns from People’s Alliance Party Former Attorney-General Siromi Turaga has resigned from the People’s Alliance Party, following his exclusion from the party’s provisional candidate list for the 2027 General Election. December 26, 2026 5:05 pm",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "24ee51d81b3c2c512ca94fbbc73dc0c8d3aad0f15d5de4767339f2ae5800514e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-30T23:04:43.326000+00:00",
-      "related_event_ids": [
-        "20261224-fiji-turaga-resigns-peoples-alliance"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-26T12:32:39+00:00",
       "first_seen_at": "2026-12-26T12:32:39+00:00"
     },
@@ -1208347,6 +1208273,45 @@
       "first_seen_at": null
     },
     {
+      "lead_id": "lead:01a4981b8875fd6d84455866",
+      "title": "Como parte de la implementación de la reforma previsional, la Superintendencia de Banca, Seguros y AFP (SBS) estableció las reglas para abrir y administrar las Cuentas Especiales de Aportes por Consumo (CEAC) del Sistema Integral Previsional Peruano (SIPP).",
+      "urls": [
+        "https://elperuano.pe/noticia/312255-compras-con-boleta-electronica-conoce-como-se-convertiran-tus-consumos-en-aportes-para-tu-pension"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d3edbd784ac1a601487306bc4b9bb80934956daf6f3ade8958f3fe9dce2eda2b"
+      ],
+      "observations": [
+        {
+          "input_id": "051c489d17673008146d28feaff1f26ffab3332ee33b16a83985d0737d024d04",
+          "version": "d3edbd784ac1a601487306bc4b9bb80934956daf6f3ade8958f3fe9dce2eda2b",
+          "title": "Como parte de la implementación de la reforma previsional, la Superintendencia de Banca, Seguros y AFP (SBS) estableció las reglas para abrir y administrar las Cuentas Especiales de Aportes por Consumo (CEAC) del Sistema Integral Previsional Peruano (SIPP).",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "051c489d17673008146d28feaff1f26ffab3332ee33b16a83985d0737d024d04"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T23:06:08.434000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
       "lead_id": "lead:042e38146cdd3650aae758b4",
       "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
       "urls": [
@@ -1208417,6 +1208382,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-31T23:03:12.440000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:1ce82408803a0bf32f639187",
+      "title": "Airports Company board member says temporary mobile control towers were installed where air traffic towers were hit, so flights would not be disrupted",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/iran-says-all-airports-damaged-in-us-israeli-attacks-have-resumed-operations/4176268"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8a49acb0bc3b4bc7e75dcbd85c34ec3fedb5deb0b49657b7cf1b17a3b85446f1"
+      ],
+      "observations": [
+        {
+          "input_id": "3c274096133c11049bf831d7e266060d0e15ddce794b3ed511a5d0f68d54730d",
+          "version": "8a49acb0bc3b4bc7e75dcbd85c34ec3fedb5deb0b49657b7cf1b17a3b85446f1",
+          "title": "Airports Company board member says temporary mobile control towers were installed where air traffic towers were hit, so flights would not be disrupted",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "3c274096133c11049bf831d7e266060d0e15ddce794b3ed511a5d0f68d54730d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T23:06:08.434000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -1208776,45 +1208780,6 @@
       "first_seen_at": "2026-12-28T18:55:52+00:00"
     },
     {
-      "lead_id": "lead:d5d95177a3aeab21292d1dc2",
-      "title": "Ousted AL trying to destabilise the country - Says Speaker Hafiz Uddin",
-      "urls": [
-        "https://www.thedailystar.net/news/politics/news/ousted-al-trying-destabilise-the-country-says-speaker-hafiz-uddin-4372151"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "af3f278aec89aa6a1a11b89883f9fde51a72ec6401f2a58f4c93112d8c568367"
-      ],
-      "observations": [
-        {
-          "input_id": "2f9aa0df778115e1477d5baed8a6d522e0832995658e74c11db094343fc73c80",
-          "version": "af3f278aec89aa6a1a11b89883f9fde51a72ec6401f2a58f4c93112d8c568367",
-          "title": "Ousted AL trying to destabilise the country - Says Speaker Hafiz Uddin",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "2f9aa0df778115e1477d5baed8a6d522e0832995658e74c11db094343fc73c80"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Daily Star该具体文章无法打开，未核读议长指控的上下文。",
-      "retry_at": "2026-12-30T23:04:43.326000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-28T18:55:52+00:00",
-      "first_seen_at": "2026-12-28T18:55:52+00:00"
-    },
-    {
       "lead_id": "lead:d70dfcc55a4b5468b4333af6",
       "title": "From Cuban Missile Crisis-Era Missiles to Iranian Drones: What Weapons Does Cuba Have?",
       "urls": [
@@ -1208891,6 +1208856,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-27T15:16:00+00:00",
       "first_seen_at": "2026-12-26T20:04:52+00:00"
+    },
+    {
+      "lead_id": "lead:8951048f368ac3193e718df4",
+      "title": "Ablakwa to present exporters' petition on right-hand-drive vehicle ban to Prez Mahama",
+      "urls": [
+        "https://www.graphic.com.gh/news/general-news/ablakwa-to-present-exporters-petition-on-right-hand-drive-vehicle-ban-to-prez-mahama.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ed2180e0349cbd2244c0f537fa3405493bd935dbe233d18c95f8ef66fc1887c4"
+      ],
+      "observations": [
+        {
+          "input_id": "2ccef04831f4b7af6877cc275a36f4dfde82ee807ef29287d0ae682d6feac964",
+          "version": "ed2180e0349cbd2244c0f537fa3405493bd935dbe233d18c95f8ef66fc1887c4",
+          "title": "Ablakwa to present exporters' petition on right-hand-drive vehicle ban to Prez Mahama",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "2ccef04831f4b7af6877cc275a36f4dfde82ee807ef29287d0ae682d6feac964"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T23:06:08.434000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-26T20:04:54+00:00",
+      "first_seen_at": "2026-12-26T20:04:54+00:00"
     },
     {
       "lead_id": "lead:c80c434b7e4a1bf8f8271af7",

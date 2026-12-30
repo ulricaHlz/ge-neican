@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:17:12+00:00",
+  "generated_at": "2026-12-30T22:53:46+00:00",
   "counts": {
     "open": 462,
-    "due": 450,
-    "closed": 370
+    "due": 449,
+    "closed": 371
   },
   "due_items": [
     {
@@ -295,7 +295,7 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 438,
+  "remaining_due": 437,
   "open_items": [
     {
       "lead_id": "lead:2fc7eb775e30e17091975718",
@@ -6955,28 +6955,6 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
-      "lead_id": "lead:e5cba7ffb8063dc9890a7ba7",
-      "title": "US Air Force tankers land in Florida as tensions rise over Cuba",
-      "reason": "已尝试打开该具体报道，网页工具返回不可访问，未取得可核对全文；不据标题批准。",
-      "last_reviewed_at": "2026-12-26T23:00:25.785Z",
-      "retry_at": "2026-12-27T03:00:25+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.aa.com.tr/en/americas/us-air-force-tankers-land-in-florida-as-tensions-rise-over-cuba/4172064"
-        }
-      ],
-      "lead_versions": [
-        "e3f466efe0edf0c8e17aa7d362221ffc1a59371aca10164118cddb59f6f967af"
-      ],
-      "candidate_ids": [
-        "lead:e5cba7ffb8063dc9890a7ba7",
-        "d51e53cf5d02b3d8c9bd28edb27480b959d28ebee721fcafb57a1fd01a8fe6ff"
-      ],
-      "audit_file": "data/editorial-runs/20261227-0650-morning-c-230025785.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
       "lead_id": "lead:1db7dc81b90a68ccd9ea1f5a",
       "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
       "reason": "DW具体原文访问失败；已核读替代AA 24日普京表态，既有停火阶段已覆盖，但DW全文无法比对是否另有新主张。",
@@ -10659,6 +10637,28 @@
       ],
       "audit_file": "data/editorial-runs/20261231-0450-regional-rotation-b.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:c80c434b7e4a1bf8f8271af7",
+      "title": "Yemeni army says it ‘neutralized’ 987 Houthi fighters in latest operations",
+      "reason": "核读12月25日阿纳多卢报道；29日已有同一发言人另一次战事汇总，二者统计期间及是否重叠不明确，暂不合并数字或另发。",
+      "last_reviewed_at": "2026-12-30T22:52:41.553Z",
+      "retry_at": "2026-12-31T02:52:41+00:00",
+      "due": false,
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-it-neutralized-987-houthi-fighters-in-latest-operations/4171249"
+        }
+      ],
+      "lead_versions": [
+        "56a336939c318b4c10cdf53580963334c83ed14f4dbcfb87ef8f195e2233cf42"
+      ],
+      "candidate_ids": [
+        "lead:c80c434b7e4a1bf8f8271af7",
+        "d33d45ffdd838df64428557fe855b42356a1d07a0fe59cae5f2d38fd7325a777"
+      ],
+      "audit_file": "data/editorial-runs/20261231-0650-morning-rotation-225241553.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "closed_items": [
@@ -12680,6 +12680,12 @@
       "reason": "Matching approved input actually stored; public record exists."
     },
     {
+      "lead_id": "lead:e5cba7ffb8063dc9890a7ba7",
+      "title": "US Air Force tankers land in Florida as tensions rise over Cuba",
+      "status": "excluded",
+      "reason": "核读12月26日行动前军事动向报道，五角大楼未解释目的；现已有12月28日实际事件及后续，不把旧动向当新进展。"
+    },
+    {
       "lead_id": "20261226-poland-russian-drone-crash-statement",
       "title": "阿纳多卢通讯社：波兰提高防空戒备并向东部居民发警报",
       "status": "published",
@@ -13107,7 +13113,7 @@
         "recent_new_events": 4,
         "older_backfills": 1,
         "earlier_event_dates": 5,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

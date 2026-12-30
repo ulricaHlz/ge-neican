@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:17:12+00:00",
+  "generated_at": "2026-12-30T22:53:46+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 67,
-      "pending": 29522,
-      "processed": 1033,
-      "recheck_due": 241,
-      "retry_due": 384,
+      "held": 68,
+      "pending": 29517,
+      "processed": 1036,
+      "recheck_due": 243,
+      "retry_due": 383,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-30T22:17:12+00:00",
+    "generated_at": "2026-12-30T22:53:46+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 462,
-      "due": 450,
-      "closed": 370
+      "due": 449,
+      "closed": 371
     },
     "due_items": [
       {
@@ -312,15 +312,22 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 438
+    "remaining_due": 437
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0450-fiji-dedup-d.json",
-    "reviewed_at": "2026-12-30T20:57:39.150Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261231-0650-morning-rotation-225241553.json",
+    "reviewed_at": "2026-12-30T22:52:41.553Z",
+    "stored_event_ids": [
+      "20261226-china-miit-2027-industrial-priorities"
+    ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 2
+    "held": [
+      {
+        "lead_id": "lead:c80c434b7e4a1bf8f8271af7",
+        "reason": "核读12月25日阿纳多卢报道；29日已有同一发言人另一次战事汇总，二者统计期间及是否重叠不明确，暂不合并数字或另发。"
+      }
+    ],
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-31",
@@ -331,7 +338,7 @@
         "recent_new_events": 4,
         "older_backfills": 1,
         "earlier_event_dates": 5,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

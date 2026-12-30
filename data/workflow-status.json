@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:56:41+00:00",
+  "generated_at": "2026-12-30T13:00:11+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 77,
-      "pending": 28968,
-      "processed": 1010,
+      "held": 79,
+      "pending": 28967,
+      "processed": 1012,
       "recheck_due": 238,
-      "retry_due": 379,
+      "retry_due": 376,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-30T12:56:41+00:00",
+    "generated_at": "2026-12-30T13:00:11+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 467,
-      "due": 465,
-      "closed": 354
+      "open": 466,
+      "due": 462,
+      "closed": 356
     },
     "due_items": [
       {
@@ -312,30 +312,27 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 453
+    "remaining_due": 450
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-2050-evening-b-125545.json",
-    "reviewed_at": "2026-12-30T12:55:45.094Z",
+    "audit_file": "data/editorial-runs/20261230-2050-evening-c-125906.json",
+    "reviewed_at": "2026-12-30T12:59:06.404Z",
     "stored_event_ids": [
       "20261228-us-cuba-strikes",
-      "20261229-russia-ukraine-planned-pow-exchange",
-      "20261229-us-lng-ships-divert-cuba",
-      "20261230-pakistan-di-khan-police-attack",
-      "20261230-saudi-jizan-tanker-ukmto-report"
+      "20261229-lithuania-sanctions-evasion-investigation"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:ee8900affd2db91a9c386382",
-        "reason": "LB.ua具体原文打开失败，替代美联社全文未支持该条敖德萨地区具体伤情，暂不合并未经核实的地方数字。"
+        "lead_id": "lead:4c5bfb24a31aabdde21b1766",
+        "reason": "已实际核读国台办30日官方原文、澳門力報及联合报报道；新华网原页及两替代新华网地址均打开失败。国台办原文域名及这两个媒体域名未在当前证据策略登记，故不绕过门禁。既有12月23日事件已经收录行动及双方立场，新表态待登记来源复查。"
       },
       {
-        "lead_id": "lead:7608c6e2ffbadacb8fbabc9f",
-        "reason": "RNZ原文访问失败；已阅读IPCA官网实际调查结论，但该域名未在当前官方来源登记，替代转载域名亦未登记；严重指控不绕过门禁。"
+        "lead_id": "lead:d467e818c602e88590ee4651",
+        "reason": "DW原页与去参数链接均返回无法访问；搜索发现替代事实核查线索，但尚未取得登记来源的可读正文，现有古巴事件并未采用这些网传视频作为证据，暂不发布未充分核验的更正。"
       }
     ],
-    "rejected_count": 7
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2026-12-30",
@@ -354,16 +351,16 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 9,
-        "recent_new_events": 7,
+        "new_publications": 10,
+        "recent_new_events": 8,
         "older_backfills": 2,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 9,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "美洲": {
         "new_publications": 8,
@@ -414,13 +411,14 @@
         "20261227-ukraine-weekly-drone-interception-statement",
         "20261228-russia-smolensk-industrial-damage-claim",
         "20261228-ukraine-shostka-barvinkove-civilian-attack-reports",
+        "20261229-lithuania-sanctions-evasion-investigation",
         "20261229-russia-ukraine-planned-pow-exchange",
         "20261229-ukraine-air-defence-interceptor-agreements",
         "20261229-ukraine-new-year-truce-attack-warning",
         "20261229-ukraine-zaporizhzhia-governor-strike-report",
         "20261230-ukraine-kyiv-attack-ahead-new-year-truce"
       ],
-      "distinct_events": 8,
+      "distinct_events": 9,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

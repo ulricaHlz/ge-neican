@@ -1,0 +1,64 @@
+{
+  "run_id": "20261230-2050-evening-c-125906",
+  "input_file": "20261230-2050-evening-c-125906.json",
+  "input_hash": "d229efdc8a34ea31c1430c1cc3c352da5a80d2936cc81549bd482b3b3e51cd13",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-30T12:59:06.404Z",
+  "processed_at": "2026-12-30T13:00:03+00:00",
+  "coverage_notes": "首轮20项已全部审核交接，队列刷新后追加四条新露出优先线索：立陶宛制裁调查、意大利防长表态、国台办表态、古巴视频事实核查。其余刷新后未选定低价值回顾、重复古巴报道及地区线索未核读，保留原队列；本轮有界处理结束。中转首尾回执仍为12月9日。五洲与三战区基础目标均达到，未凑数。",
+  "decisions": [
+    {
+      "lead_id": "lead:4c5bfb24a31aabdde21b1766",
+      "title": "国台办：台湾岛以东海域海上交通专项执法行动是正义之举",
+      "reason": "已实际核读国台办30日官方原文、澳門力報及联合报报道；新华网原页及两替代新华网地址均打开失败。国台办原文域名及这两个媒体域名未在当前证据策略登记，故不绕过门禁。既有12月23日事件已经收录行动及双方立场，新表态待登记来源复查。",
+      "source_urls": [
+        "https://www.news.cn/tw/20261230/43695bb446df4ff9ba247c4718cc50ec/c.html",
+        "https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202612/t20261230_12835237.htm",
+        "https://www.exmoo.com/article/269880.html",
+        "https://udn.com/news/story/7331/9970523?from=udn-catehotnews_ch2"
+      ],
+      "candidate_ids": [
+        "lead:4c5bfb24a31aabdde21b1766",
+        "9fbe52e4190175125765f3171889847a02ba7b013c6f690de190f10e043c0941"
+      ],
+      "lead_versions": [
+        "0735db9c8997cc410634fe6e4978b80e3b89c985c48aa047eb05f5c34ff1ad80"
+      ],
+      "retry_at": "2026-12-30T16:59:06.404Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:d467e818c602e88590ee4651",
+      "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+      "reason": "DW原页与去参数链接均返回无法访问；搜索发现替代事实核查线索，但尚未取得登记来源的可读正文，现有古巴事件并未采用这些网传视频作为证据，暂不发布未充分核验的更正。",
+      "source_urls": [
+        "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf",
+        "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775"
+      ],
+      "candidate_ids": [
+        "lead:d467e818c602e88590ee4651",
+        "3a96766726dc50aa50b32945ad8bdae2cb55388b6ad6f55c5d9ea6f1b4fa795e"
+      ],
+      "lead_versions": [
+        "a04859526b84722c9541d7bb57049a3b17c2fcce1e09d75e41bacfdf41cbd6b0"
+      ],
+      "retry_at": "2026-12-30T16:59:06.404Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "20261229-lithuania-sanctions-evasion-investigation",
+      "title": "路透社：立陶宛金融犯罪调查部门称五人涉嫌规避对俄制裁被拘留",
+      "decision": "approved",
+      "reason": "跨境制裁执行及俄乌相关国际安全进展；明确调查阶段。",
+      "approval_file": "editorial-798d997a2c75d12001a3c61d.json"
+    },
+    {
+      "lead_id": "20261228-us-cuba-strikes",
+      "title": "美联社等：美国对古巴动武后，美古对接触谈判说法不一",
+      "decision": "approved",
+      "reason": "核读具体采访转述，补充意大利政府成员的不同外交立场，合并原事件。",
+      "approval_file": "editorial-6e5b88f2901c4ba258cc10d1.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

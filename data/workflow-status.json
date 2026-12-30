@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:27:48+00:00",
+  "generated_at": "2026-12-30T20:51:37+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 72,
+      "held": 65,
       "pending": 29215,
-      "processed": 1022,
-      "recheck_due": 241,
-      "retry_due": 382,
+      "processed": 1026,
+      "recheck_due": 238,
+      "retry_due": 388,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-30T19:27:48+00:00",
+    "generated_at": "2026-12-30T20:51:37+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 465,
-      "due": 457,
-      "closed": 364
+      "open": 464,
+      "due": 450,
+      "closed": 366
     },
     "due_items": [
       {
@@ -312,17 +312,42 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 445
+    "remaining_due": 438
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0050-refreshed-priority-d.json",
-    "reviewed_at": "2026-12-30T16:58:13.624Z",
+    "audit_file": "data/editorial-runs/20261231-0450-credit-recheck-a.json",
+    "reviewed_at": "2026-12-30T20:50:43.467Z",
     "stored_event_ids": [
-      "20261228-us-cuba-strikes"
+      "20261230-eurozone-ecb-november-corporate-credit"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 2
+    "held": [
+      {
+        "lead_id": "lead:9cf0e12c9de31651ab7c70db",
+        "reason": "本轮打开原视频URL失败，未获得完整采访及独立新增事实。"
+      },
+      {
+        "lead_id": "lead:fa6473e9060a19c3de2b43c3",
+        "reason": "本轮原文URL无法访问，无法确认此前版本后的变化；不根据标题判断。"
+      },
+      {
+        "lead_id": "lead:dc2ff2c9076824a757599c44",
+        "reason": "本轮PBS具体报道仍无法打开，无法比较采访新增事实。"
+      },
+      {
+        "lead_id": "lead:f7a26bb91eccf03641012e51",
+        "reason": "本轮法国24台视频具体URL无法访问，未取得正文或转录。"
+      },
+      {
+        "lead_id": "lead:79ce5a75408251eccfd6c400",
+        "reason": "本轮海事媒体原URL无法访问，无法核验事件日期及船舶身份。"
+      },
+      {
+        "lead_id": "lead:8068076e9dc4ad8ccf34a2f4",
+        "reason": "本轮法国24台具体报道URL无法访问，尚无法比较国会声明细节。"
+      }
+    ],
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2026-12-31",
@@ -341,16 +366,16 @@
         "target_gap": 8
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
         "new_publications": 0,

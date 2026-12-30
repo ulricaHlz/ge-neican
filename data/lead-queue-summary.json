@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T13:00:11+00:00",
+  "generated_at": "2026-12-30T15:35:52+00:00",
   "counts": {
-    "held": 79,
+    "held": 68,
     "pending": 28967,
-    "processed": 1012,
-    "recheck_due": 238,
-    "retry_due": 376,
+    "processed": 1011,
+    "recheck_due": 239,
+    "retry_due": 387,
     "update_candidate": 35
   },
   "items": [
@@ -50,6 +50,45 @@
       "first_seen_at": "2026-12-30T12:28:19+00:00"
     },
     {
+      "lead_id": "lead:6cbb545df7183e039b7f283a",
+      "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+      "urls": [
+        "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a79b09f6b8b6883df4beae9a7dfd81bd1a7c33df1682d32c548fa5d1c3d148c5"
+      ],
+      "observations": [
+        {
+          "input_id": "abb101cf92c0609978efe16399287d4943331da696beb150e38228b4dad585a7",
+          "version": "a79b09f6b8b6883df4beae9a7dfd81bd1a7c33df1682d32c548fa5d1c3d148c5",
+          "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "abb101cf92c0609978efe16399287d4943331da696beb150e38228b4dad585a7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24视频页不可访问，尚不能核对法律分析中的具体论点与新增事实。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T12:21:08+00:00",
+      "first_seen_at": "2026-12-29T12:21:08+00:00"
+    },
+    {
       "lead_id": "lead:ac32ef3b2b1ef58e44647a1c",
       "title": "Russian Attack Leaves Derhachi and Surrounding Communities Without Power",
       "urls": [
@@ -87,6 +126,320 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-29T12:21:08+00:00",
       "first_seen_at": "2026-12-29T12:21:08+00:00"
+    },
+    {
+      "lead_id": "lead:d8715dc869ab7d65459016ab",
+      "title": "Flooding in Malaysia forces more than 6,500 people to evacuate",
+      "urls": [
+        "https://www.aa.com.tr/en/asia-pacific/flooding-in-malaysia-forces-more-than-6-500-people-to-evacuate/4174647"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ad0b67781f0bd22651537b8e3daecb1e1206aed53c5396480bc15e002132698e"
+      ],
+      "observations": [
+        {
+          "input_id": "4b2301e785cd5561420332439d76d0260d51c658a68c4f1d60d45895ba227290",
+          "version": "ad0b67781f0bd22651537b8e3daecb1e1206aed53c5396480bc15e002132698e",
+          "title": "Flooding in Malaysia forces more than 6,500 people to evacuate",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4b2301e785cd5561420332439d76d0260d51c658a68c4f1d60d45895ba227290"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [
+        "20261229-malaysia-monsoon-flood-evacuations"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T12:21:08+00:00",
+      "first_seen_at": "2026-12-29T12:21:08+00:00"
+    },
+    {
+      "lead_id": "lead:1330de5b33bb426363a079ab",
+      "title": "Is the US attack on Cuba legal?",
+      "urls": [
+        "https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "045f8689ee333d7c65b8adff37482755768d84336e2262f42715810cfdcfec97"
+      ],
+      "observations": [
+        {
+          "input_id": "bf3bc01271ad742a8f1eb40db99445634b555756f9f8c5ef9e0d5af46ccc18ae",
+          "version": "045f8689ee333d7c65b8adff37482755768d84336e2262f42715810cfdcfec97",
+          "title": "Is the US attack on Cuba legal?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bf3bc01271ad742a8f1eb40db99445634b555756f9f8c5ef9e0d5af46ccc18ae"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "CNA具体报道打不开，不能将标题问题视为新法律裁定。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:2e2204899033c58f9d4ebeaf",
+      "title": "Russian Attack Damages Power Line to Khortytsia Island",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56706_russian_attack_damages_power.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "31c3f456138719a69cb0a50d5435a58605619764e25db4f3e9cfdd1dfc726492"
+      ],
+      "observations": [
+        {
+          "input_id": "ee696cfdb260c8c1d21b216c7ed4844c660918c99c4034d42b828d21710d334c",
+          "version": "31c3f456138719a69cb0a50d5435a58605619764e25db4f3e9cfdd1dfc726492",
+          "title": "Russian Attack Damages Power Line to Khortytsia Island",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ee696cfdb260c8c1d21b216c7ed4844c660918c99c4034d42b828d21710d334c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体链接不可访问，尚无法核对受损输电线路与影响范围。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:645675192f9d56b2e0cf0d91",
+      "title": "Protests in Havana and European Capitals Condemn US Strike as Miami Rally Backs Attack",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56692_protests_havana_european.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c7c37eab3a3bb7cde361f2bf152a2bc15dcb664333b9a68ee76d69244effdbb7"
+      ],
+      "observations": [
+        {
+          "input_id": "5d7d0f95e0f2f574dfe563aa40d117a3953a2c477f273c9da6152be4c3b5d75b",
+          "version": "c7c37eab3a3bb7cde361f2bf152a2bc15dcb664333b9a68ee76d69244effdbb7",
+          "title": "Protests in Havana and European Capitals Condemn US Strike as Miami Rally Backs Attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5d7d0f95e0f2f574dfe563aa40d117a3953a2c477f273c9da6152be4c3b5d75b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体链接不可访问；路透社另有哈瓦那抗议报道，但不能据此核实本条所称各地集会及其新进展。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:96a4f4a69f91374222c8a2e1",
+      "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
+      "urls": [
+        "https://allafrica.com/stories/202612290110.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e2f48446563f1a5d00eb548607e77cc0873413976c63d54281632112f244c278"
+      ],
+      "observations": [
+        {
+          "input_id": "12bd74f4978660fd93cf2ccbfbd806a66be7cdeeffed97a7188c0d258e12d34a",
+          "version": "e2f48446563f1a5d00eb548607e77cc0873413976c63d54281632112f244c278",
+          "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "12bd74f4978660fd93cf2ccbfbd806a66be7cdeeffed97a7188c0d258e12d34a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AllAfrica具体链接不可访问，未取得声明机构及具体正文。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:d6746724beefc3763e950050",
+      "title": "Indonesia condemns use of force between states after US attack on Cuba",
+      "urls": [
+        "https://en.antaranews.com/news/451910/indonesia-condemns-use-of-force-between-states-after-us-attack-on-cuba"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "31060024019b098cafdfadcf939d90bcc328403d3371c1946231ea6e314cc818"
+      ],
+      "observations": [
+        {
+          "input_id": "3f1d88caf252090b66955bd702908a131e5f6045563ad6bb8db39f7aace6845c",
+          "version": "31060024019b098cafdfadcf939d90bcc328403d3371c1946231ea6e314cc818",
+          "title": "Indonesia condemns use of force between states after US attack on Cuba",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3f1d88caf252090b66955bd702908a131e5f6045563ad6bb8db39f7aace6845c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Antara具体链接不可访问，未取得印尼外交部原文，尚无法核对新表态。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
+      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56678_russian_drone_attack_injures_man.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd"
+      ],
+      "observations": [
+        {
+          "input_id": "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632",
+          "version": "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd",
+          "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体链接不可访问；此前已发布基洛沃格勒州遇袭通报，本条是否新事件或旧事件仍不能判定。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:f890b802b18c8ec07a334bf6",
+      "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+      "urls": [
+        "https://allafrica.com/stories/202612290142.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388"
+      ],
+      "observations": [
+        {
+          "input_id": "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056",
+          "version": "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388",
+          "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AllAfrica具体链接不可访问，未取得各国领导人具体表述，不能把综合标题当新增。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
       "lead_id": "lead:fa6473e9060a19c3de2b43c3",
@@ -206,10 +559,10 @@
       "first_seen_at": "2026-12-28T18:55:52+00:00"
     },
     {
-      "lead_id": "lead:bdef0efdd3a55d0eddaa745e",
-      "title": "US Shipping Was Threatened Says Trump Justifying Attack on Cuba",
+      "lead_id": "lead:ef37da07bb080990eb68642c",
+      "title": "让科创种子在这片谷里长成雨林",
       "urls": [
-        "https://news.maritime-executive.com/article/us-shipping-was-threatened-says-trump-justifying-attack-on-cuba"
+        "https://finance.people.com.cn/n1/2026/1214/c1004-40850468.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -217,370 +570,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "aeac02924ee8eac45f40ab7e81aaa84e1d8e58c7853769eaef72a7962fb8c254"
+        "7f05325b7fe80d7226cb3e9ebab9ea9a75862a0a1340826f75148e03c8aead9b"
       ],
       "observations": [
         {
-          "input_id": "922513cdde7f08fb8539707eb4e5bb74155c96452fc26681e63486b46b739a9d",
-          "version": "aeac02924ee8eac45f40ab7e81aaa84e1d8e58c7853769eaef72a7962fb8c254",
-          "title": "US Shipping Was Threatened Says Trump Justifying Attack on Cuba",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "922513cdde7f08fb8539707eb4e5bb74155c96452fc26681e63486b46b739a9d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开候选具体URL时返回不可访问；无法核对正文、日期和是否存在独立增量，保留待换源。",
-      "retry_at": "2026-12-30T00:51:26.916000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T18:55:42+00:00",
-      "first_seen_at": "2026-12-28T18:55:42+00:00"
-    },
-    {
-      "lead_id": "lead:79ce5a75408251eccfd6c400",
-      "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
-      "urls": [
-        "https://news.maritime-executive.com/article/rare-onboard-video-shows-attack-on-bulker-off-novorossiysk"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b9f69760868bca99bfe007ede2edf396b58845482b471b96dfbb60ef5ac91897"
-      ],
-      "observations": [
-        {
-          "input_id": "331f33006eacdeff4e162457201b23c9268114c42a77a052b2bd58da1f0818ff",
-          "version": "b9f69760868bca99bfe007ede2edf396b58845482b471b96dfbb60ef5ac91897",
-          "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "331f33006eacdeff4e162457201b23c9268114c42a77a052b2bd58da1f0818ff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开Maritime Executive具体报道失败，尚未确认涉事船舶及事件日期；待查可读原文，不据标题批准。",
-      "retry_at": "2026-12-30T08:47:35.573000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:42:01+00:00",
-      "first_seen_at": "2026-12-28T03:42:01+00:00"
-    },
-    {
-      "lead_id": "lead:8068076e9dc4ad8ccf34a2f4",
-      "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
-      "urls": [
-        "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e88cfe4bde28d7d82e8808437c3aef47c9f97b5b968d16ba0b98d93e003f54b2"
-      ],
-      "observations": [
-        {
-          "input_id": "e64ee6464c60e43e77f93e43d2fdb044d467ce86fd585542b2656ec6618dd9e1",
-          "version": "e88cfe4bde28d7d82e8808437c3aef47c9f97b5b968d16ba0b98d93e003f54b2",
-          "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "e64ee6464c60e43e77f93e43d2fdb044d467ce86fd585542b2656ec6618dd9e1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "France24具体报道无法打开；已有12月25日美古国会争论原事件，但尚不能比对这篇独立报道全部主张。",
-      "retry_at": "2026-12-30T08:51:25.120000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T03:41:57+00:00",
-      "first_seen_at": "2026-12-28T03:41:57+00:00"
-    },
-    {
-      "lead_id": "lead:101d62e68e03fd516dc9795f",
-      "title": "AL, BCL activists attack police in Ctg’s Bayezid; OC’s vehicle set on fire",
-      "urls": [
-        "https://www.thedailystar.net/news/politics/news/al-bcl-activists-attack-police-ctgs-bayezid-ocs-vehicle-set-fire-4371136"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "62cfaa99b4595bf5db2916bf2b697f119463ba10a406ea87f77980fc3be6b794"
-      ],
-      "observations": [
-        {
-          "input_id": "495ed01dbbdf132646319fd67ec927cbe00c27378ca4059ffd39a917680e88d5",
-          "version": "62cfaa99b4595bf5db2916bf2b697f119463ba10a406ea87f77980fc3be6b794",
-          "title": "AL, BCL activists attack police in Ctg’s Bayezid; OC’s vehicle set on fire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "495ed01dbbdf132646319fd67ec927cbe00c27378ca4059ffd39a917680e88d5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开候选具体URL时返回不可访问；无法核对正文、日期和是否存在独立增量，保留待换源。",
-      "retry_at": "2026-12-30T00:51:26.916000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T20:35:38+00:00",
-      "first_seen_at": "2026-12-27T20:35:38+00:00"
-    },
-    {
-      "lead_id": "lead:f6cc48cc1336a21ab5f91089",
-      "title": "12 police personnel injured in Awami League attack in Faridpur",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/12-police-personnel-injured-awami-league-attack-faridpur-4371126"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a786d8c2e4d8eea8765ff504dbb0d9cb72b94822ff249e4e354c287539575ad0"
-      ],
-      "observations": [
-        {
-          "input_id": "6787367b31e4cd0e43922fdfa9e5387ca245991c62a3372a091eba5b34b8d302",
-          "version": "a786d8c2e4d8eea8765ff504dbb0d9cb72b94822ff249e4e354c287539575ad0",
-          "title": "12 police personnel injured in Awami League attack in Faridpur",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "6787367b31e4cd0e43922fdfa9e5387ca245991c62a3372a091eba5b34b8d302"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开Daily Star具体报道失败，本轮未取得登记来源全文，无法确认新增情况及归属。",
-      "retry_at": "2026-12-30T00:56:12.355000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T20:35:38+00:00",
-      "first_seen_at": "2026-12-27T20:35:38+00:00"
-    },
-    {
-      "lead_id": "lead:7b3fc7d88c047421aa03db67",
-      "title": "IRGC recruited Pakistanis to attack Jews in India",
-      "urls": [
-        "https://www.ynetnews.com/article/sydkio0wmx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2a4dce8889cd2ba1204a7e400725f535365f687c27a35f60b84d4bcf29078edb"
-      ],
-      "observations": [
-        {
-          "input_id": "37d895b89b6353f252e4fd0eb29fa480ca4f3aaf778425a32d0187bc7b0e8a56",
-          "version": "2a4dce8889cd2ba1204a7e400725f535365f687c27a35f60b84d4bcf29078edb",
-          "title": "IRGC recruited Pakistanis to attack Jews in India",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "37d895b89b6353f252e4fd0eb29fa480ca4f3aaf778425a32d0187bc7b0e8a56"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "核读Ynet及其归属Iran International报道，核心严重指控依赖匿名情报来源；未取得印度主管机关公开调查材料或其他登记来源能够核实具体指控，不认定责任。",
-      "retry_at": "2026-12-30T00:56:12.355000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T20:35:37+00:00",
-      "first_seen_at": "2026-12-27T20:35:37+00:00"
-    },
-    {
-      "lead_id": "lead:429bddd9353b7a77b649eaaa",
-      "title": "DB officer killed, five injured in Awami League attack in Jashore: Police",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/db-officer-killed-five-injured-awami-league-attack-jashore-police-4371096"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4e137ab49b9a8bc2a3c95b56ee417d09d99d44d25598bbdca7afbab2b457d519"
-      ],
-      "observations": [
-        {
-          "input_id": "a1a620e21077380c2f4c738eadfd5974d0e2e4464fccdeeaddc9171f882645b7",
-          "version": "4e137ab49b9a8bc2a3c95b56ee417d09d99d44d25598bbdca7afbab2b457d519",
-          "title": "DB officer killed, five injured in Awami League attack in Jashore: Police",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a1a620e21077380c2f4c738eadfd5974d0e2e4464fccdeeaddc9171f882645b7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "实际打开Daily Star具体报道失败，尚无可核读登记来源支持具体事件，不能确认指控与时间。",
-      "retry_at": "2026-12-30T00:56:12.355000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
-    },
-    {
-      "lead_id": "lead:4aafd963d3c8c20c0122e6f1",
-      "title": "Police officer shot, two injured in Awami League attack in Chattogram",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/police-officer-shot-two-injured-awami-league-attack-chattogram-4370981"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "60ce91a68037e3a9babb312907ac5d9b7553a7f37eb36852a28e791c40050077"
-      ],
-      "observations": [
-        {
-          "input_id": "52dcc6b3e561cbf901136e014a4f7c7a5e34e3723ec1168e24bd4c5401b8a639",
-          "version": "60ce91a68037e3a9babb312907ac5d9b7553a7f37eb36852a28e791c40050077",
-          "title": "Police officer shot, two injured in Awami League attack in Chattogram",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "52dcc6b3e561cbf901136e014a4f7c7a5e34e3723ec1168e24bd4c5401b8a639"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "两篇Daily Star原文均无法访问，检索未取得同事件可读具体替代报道；不根据题目确认责任或伤情。",
-      "retry_at": "2026-12-30T04:54:36.712000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
-    },
-    {
-      "lead_id": "lead:a11c77e35391a599af3ed58d",
-      "title": "Awami League activists attack police vehicle escorting Chattogram-6 MP Gias Uddin Quader",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-attack-police-vehicle-escorting-chattogram-6-mp-gias-uddin-quader-4370956"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "636aa260330b2ab1e53769d1f6898c44653e8c1c17c297214e268e995bf23616"
-      ],
-      "observations": [
-        {
-          "input_id": "d8dc475486a695c9431025e97029ca4c7578689264a4ca70aa1ff5924f902405",
-          "version": "636aa260330b2ab1e53769d1f6898c44653e8c1c17c297214e268e995bf23616",
-          "title": "Awami League activists attack police vehicle escorting Chattogram-6 MP Gias Uddin Quader",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d8dc475486a695c9431025e97029ca4c7578689264a4ca70aa1ff5924f902405"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "两篇Daily Star原文均无法访问，检索未取得同事件可读具体替代报道；不根据题目确认责任或伤情。",
-      "retry_at": "2026-12-30T04:54:36.712000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T15:16:10+00:00",
-      "first_seen_at": "2026-12-27T15:16:10+00:00"
-    },
-    {
-      "lead_id": "lead:42589e8e1d345f4afcfbba95",
-      "title": "Metal fragment found lodged in boy's rib was not bullet-like: Forensic expert",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/metal-fragment-found-lodged-boys-rib-was-not-bullet-forensic-expert-4360641"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "88c5d257b6f85928208552f808248b90c6cb70d7d3005a6910f7d31246d55207"
-      ],
-      "observations": [
-        {
-          "input_id": "88e6508a597e1f1a7c96b5523900a55766e23755a077c1808551a93f0fbc3e44",
-          "version": "88c5d257b6f85928208552f808248b90c6cb70d7d3005a6910f7d31246d55207",
-          "title": "Metal fragment found lodged in boy's rib was not bullet-like: Forensic expert",
+          "input_id": "ac8df737eb05b9e315a6aae1cf4b0ef17a1762b5d83c3ca038f027e8c2764638",
+          "version": "7f05325b7fe80d7226cb3e9ebab9ea9a75862a0a1340826f75148e03c8aead9b",
+          "title": "让科创种子在这片谷里长成雨林",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "88e6508a597e1f1a7c96b5523900a55766e23755a077c1808551a93f0fbc3e44"
+        "ac8df737eb05b9e315a6aae1cf4b0ef17a1762b5d83c3ca038f027e8c2764638"
       ],
       "channels": [
         "discovery"
@@ -592,14 +594,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:4366c49f955bf739a8ae95f8",
-      "title": "Chiriile și carburanții, în topul scumpirilor",
+      "lead_id": "lead:f078992bdfcff7eb6cceebbd",
+      "title": "Consolidated Hallmark records over 26% share price appreciation – GCEO",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/economie/chiriile-si-carburantii-in-topul-scumpirilor-id239054.html"
+        "https://punchng.com/consolidated-hallmark-records-over-26-share-price-appreciation-gceo/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -607,19 +609,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9ca8bcb10663d059b774cb0841f65d2cbdd43f256004eee19e1162752c2563c9"
+        "4b0aad9f1f6cd4eb29ecd29cbb08cc64e52ac75c55d56528e02248f48e4fb376"
       ],
       "observations": [
         {
-          "input_id": "1ba8deab3e8e0c401b2e4c44fb2e4500b37661fd867b92d667cb33ffa29b7c70",
-          "version": "9ca8bcb10663d059b774cb0841f65d2cbdd43f256004eee19e1162752c2563c9",
-          "title": "Chiriile și carburanții, în topul scumpirilor",
+          "input_id": "8dc5d4952e686ae56ec59c0836d349c965fc877115e9216f314374f476a0b09a",
+          "version": "4b0aad9f1f6cd4eb29ecd29cbb08cc64e52ac75c55d56528e02248f48e4fb376",
+          "title": "Consolidated Hallmark records over 26% share price appreciation – GCEO",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "1ba8deab3e8e0c401b2e4c44fb2e4500b37661fd867b92d667cb33ffa29b7c70"
+        "8dc5d4952e686ae56ec59c0836d349c965fc877115e9216f314374f476a0b09a"
       ],
       "channels": [
         "discovery"
@@ -631,14 +633,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:43da83f3d58fccb2ea318641",
-      "title": "Third-term agenda threatens nation’s democracy- Prof. Brako",
+      "lead_id": "lead:f1658219ff16a94f12e0ebb4",
+      "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of New York",
       "urls": [
-        "https://www.graphic.com.gh/news/politics/ghana-news-third-term-agenda-threatens-nations-democracy-prof-brako.html"
+        "https://www.pbs.org/newshour/world/pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-new-york"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -646,19 +648,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "53b5f9d3e112c3480dc11ed09e1717568b71c0baa75712b2cb67ebd56e9b31fe"
+        "3a314f7af6f4d0622ef039e078a89cf06ebf3b5ba40e71c0a4fe0f5e738d2544"
       ],
       "observations": [
         {
-          "input_id": "0ef1d09eda5d63782c46f1331187d96dd4035dd8a66ccb484bac93b60c73df7b",
-          "version": "53b5f9d3e112c3480dc11ed09e1717568b71c0baa75712b2cb67ebd56e9b31fe",
-          "title": "Third-term agenda threatens nation’s democracy- Prof. Brako",
+          "input_id": "5a8513045a2e0dede0a1d16c8e72ee68edda56dd4c3ec78ca40c8511579d0f06",
+          "version": "3a314f7af6f4d0622ef039e078a89cf06ebf3b5ba40e71c0a4fe0f5e738d2544",
+          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of New York",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "0ef1d09eda5d63782c46f1331187d96dd4035dd8a66ccb484bac93b60c73df7b"
+        "5a8513045a2e0dede0a1d16c8e72ee68edda56dd4c3ec78ca40c8511579d0f06"
       ],
       "channels": [
         "discovery"
@@ -670,14 +672,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:446b25cd8f405b1da5170a92",
-      "title": "Media Statement: Build on Sundowns Success and All of the Best for the PSG Match",
+      "lead_id": "lead:f23d2d6b99318cb732aedcdc",
+      "title": "El Comando Unificado Pataz (CUPAZ), conformado por personal de las Fuerzas Armadas y la Policía Nacional del Perú, realizó una intervención en el centro poblado de Zarumilla, provincia de Pataz, que permitió detener a ocho personas por su presunta participación en el delito de robo agravado.",
       "urls": [
-        "https://www.parliament.gov.za/press-releases/media-statement-build-sundowns-success-and-all-best-psg-match"
+        "https://elperuano.pe/noticia/310922-comando-unificado-pataz-detiene-a-ocho-personas-por-presunto-robo-agravado-en-zarumilla"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -685,19 +687,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "999ab65ae21bc7fdc7be9420945077606a75ff2b42d0a11c83c5c2a336796af2"
+        "6e48b217d51d75e1845843a24e7117cbce49a15f464a4edf0a3955b5898af062"
       ],
       "observations": [
         {
-          "input_id": "375614f958533f83c7909e45eed2f112d20880842464e997a2ccea5d61e11522",
-          "version": "999ab65ae21bc7fdc7be9420945077606a75ff2b42d0a11c83c5c2a336796af2",
-          "title": "Media Statement: Build on Sundowns Success and All of the Best for the PSG Match",
+          "input_id": "fd747325d2c4275eecbd5ec85192c4add808af2ee47fefc12c87e08f60a1549d",
+          "version": "6e48b217d51d75e1845843a24e7117cbce49a15f464a4edf0a3955b5898af062",
+          "title": "El Comando Unificado Pataz (CUPAZ), conformado por personal de las Fuerzas Armadas y la Policía Nacional del Perú, realizó una intervención en el centro poblado de Zarumilla, provincia de Pataz, que permitió detener a ocho personas por su presunta participación en el delito de robo agravado.",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "375614f958533f83c7909e45eed2f112d20880842464e997a2ccea5d61e11522"
+        "fd747325d2c4275eecbd5ec85192c4add808af2ee47fefc12c87e08f60a1549d"
       ],
       "channels": [
         "discovery"
@@ -709,14 +711,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:457bd8a0e724da72cf3997c0",
-      "title": "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says",
+      "lead_id": "lead:f27c412e0d656e8f983474bc",
+      "title": "Nithya Raman sworn in as Los Angeles mayor after naming 7 women to top posts",
       "urls": [
-        "https://www.cbc.ca/news/world/u-k-burnham-russia-energy-cyberattack-9.7460350?cmp=rss"
+        "https://www.aa.com.tr/en/americas/nithya-raman-sworn-in-as-los-angeles-mayor-after-naming-7-women-to-top-posts/4157735"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -724,19 +726,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9833ee7a7d255b3e9ea36a9b2d4ecbc8fc98f126f3e857b2c6e3a3d1a4af8c3d"
+        "994197fd08956f20ec5a9ccb9e9b94558a90bcd4d0fcc41c2d7a11cb2cb20b53"
       ],
       "observations": [
         {
-          "input_id": "f598d52c34a138227e490b2e2c83d5c75bf7204493300e6f3d1c9f995ae98f86",
-          "version": "9833ee7a7d255b3e9ea36a9b2d4ecbc8fc98f126f3e857b2c6e3a3d1a4af8c3d",
-          "title": "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says",
+          "input_id": "9a8c0a71fe87b7024f31402bb3a7a7a9ff0376bab6a3feeb4aed3d7f246e5d86",
+          "version": "994197fd08956f20ec5a9ccb9e9b94558a90bcd4d0fcc41c2d7a11cb2cb20b53",
+          "title": "Nithya Raman sworn in as Los Angeles mayor after naming 7 women to top posts",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f598d52c34a138227e490b2e2c83d5c75bf7204493300e6f3d1c9f995ae98f86"
+        "9a8c0a71fe87b7024f31402bb3a7a7a9ff0376bab6a3feeb4aed3d7f246e5d86"
       ],
       "channels": [
         "discovery"
@@ -748,14 +750,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     },
     {
-      "lead_id": "lead:472364b32133ffd79c939fa8",
-      "title": "Xi Jinping Warns EU Against ‘De-Sinicising’ Trade at Start of G20 Summit",
+      "lead_id": "lead:f36921f7e7ac63a28e679b38",
+      "title": "Corporate governance: What Nigeria must fix or face a Ueno moment",
       "urls": [
-        "https://en.lb.ua/news/2026/12/14/54420_xi_jinping_warns_eu_against.html"
+        "https://punchng.com/corporate-governance-what-nigeria-must-fix-or-face-a-ueno-moment/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -763,19 +765,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ae0955bfd1681aabe8ac7fefbde9748b0603f57e86cf1e4df120deccc253fecc"
+        "03bb6ca77601f26c12e57f0535f5a4c14667c69ebdb9116fc82fa0bd449f0444"
       ],
       "observations": [
         {
-          "input_id": "a09e4f9012b6ec9cef076b3709f9fe7b0c62686457532d6458844ed6d598ed54",
-          "version": "ae0955bfd1681aabe8ac7fefbde9748b0603f57e86cf1e4df120deccc253fecc",
-          "title": "Xi Jinping Warns EU Against ‘De-Sinicising’ Trade at Start of G20 Summit",
+          "input_id": "3999fd1603bd4b908351aa2230064645a7a5956493d4df8b506b1aeb9259be85",
+          "version": "03bb6ca77601f26c12e57f0535f5a4c14667c69ebdb9116fc82fa0bd449f0444",
+          "title": "Corporate governance: What Nigeria must fix or face a Ueno moment",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a09e4f9012b6ec9cef076b3709f9fe7b0c62686457532d6458844ed6d598ed54"
+        "3999fd1603bd4b908351aa2230064645a7a5956493d4df8b506b1aeb9259be85"
       ],
       "channels": [
         "discovery"
@@ -787,35 +789,35 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-14T12:28:45+00:00",
-      "first_seen_at": "2026-12-14T12:28:45+00:00"
+      "latest_observed_at": "2026-12-14T03:02:56+00:00",
+      "first_seen_at": "2026-12-14T03:02:56+00:00"
     }
   ],
-  "remaining_actionable": 29596,
+  "remaining_actionable": 29608,
   "priority_item_ids": [
     "lead:4e6284315814041f280c2598",
+    "lead:6cbb545df7183e039b7f283a",
     "lead:ac32ef3b2b1ef58e44647a1c",
+    "lead:d8715dc869ab7d65459016ab",
+    "lead:1330de5b33bb426363a079ab",
+    "lead:2e2204899033c58f9d4ebeaf",
+    "lead:645675192f9d56b2e0cf0d91",
+    "lead:96a4f4a69f91374222c8a2e1",
+    "lead:d6746724beefc3763e950050",
+    "lead:d935a2aaf28d0f258190ddf0",
+    "lead:f890b802b18c8ec07a334bf6",
     "lead:fa6473e9060a19c3de2b43c3",
     "lead:dc2ff2c9076824a757599c44",
-    "lead:f7a26bb91eccf03641012e51",
-    "lead:bdef0efdd3a55d0eddaa745e",
-    "lead:79ce5a75408251eccfd6c400",
-    "lead:8068076e9dc4ad8ccf34a2f4",
-    "lead:101d62e68e03fd516dc9795f",
-    "lead:f6cc48cc1336a21ab5f91089",
-    "lead:7b3fc7d88c047421aa03db67",
-    "lead:429bddd9353b7a77b649eaaa",
-    "lead:4aafd963d3c8c20c0122e6f1",
-    "lead:a11c77e35391a599af3ed58d"
+    "lead:f7a26bb91eccf03641012e51"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:42589e8e1d345f4afcfbba95",
-    "lead:4366c49f955bf739a8ae95f8",
-    "lead:43da83f3d58fccb2ea318641",
-    "lead:446b25cd8f405b1da5170a92",
-    "lead:457bd8a0e724da72cf3997c0",
-    "lead:472364b32133ffd79c939fa8"
+    "lead:ef37da07bb080990eb68642c",
+    "lead:f078992bdfcff7eb6cceebbd",
+    "lead:f1658219ff16a94f12e0ebb4",
+    "lead:f23d2d6b99318cb732aedcdc",
+    "lead:f27c412e0d656e8f983474bc",
+    "lead:f36921f7e7ac63a28e679b38"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124905

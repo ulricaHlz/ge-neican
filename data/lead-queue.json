@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T13:00:11+00:00",
+  "generated_at": "2026-12-30T15:35:52+00:00",
   "counts": {
-    "held": 79,
+    "held": 68,
     "pending": 28967,
-    "processed": 1012,
-    "recheck_due": 238,
-    "retry_due": 376,
+    "processed": 1011,
+    "recheck_due": 239,
+    "retry_due": 387,
     "update_candidate": 35
   },
   "entries": [
@@ -50,6 +50,45 @@
       "first_seen_at": "2026-12-30T12:28:19+00:00"
     },
     {
+      "lead_id": "lead:6cbb545df7183e039b7f283a",
+      "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+      "urls": [
+        "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a79b09f6b8b6883df4beae9a7dfd81bd1a7c33df1682d32c548fa5d1c3d148c5"
+      ],
+      "observations": [
+        {
+          "input_id": "abb101cf92c0609978efe16399287d4943331da696beb150e38228b4dad585a7",
+          "version": "a79b09f6b8b6883df4beae9a7dfd81bd1a7c33df1682d32c548fa5d1c3d148c5",
+          "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "abb101cf92c0609978efe16399287d4943331da696beb150e38228b4dad585a7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "France24视频页不可访问，尚不能核对法律分析中的具体论点与新增事实。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T12:21:08+00:00",
+      "first_seen_at": "2026-12-29T12:21:08+00:00"
+    },
+    {
       "lead_id": "lead:ac32ef3b2b1ef58e44647a1c",
       "title": "Russian Attack Leaves Derhachi and Surrounding Communities Without Power",
       "urls": [
@@ -87,6 +126,320 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-29T12:21:08+00:00",
       "first_seen_at": "2026-12-29T12:21:08+00:00"
+    },
+    {
+      "lead_id": "lead:d8715dc869ab7d65459016ab",
+      "title": "Flooding in Malaysia forces more than 6,500 people to evacuate",
+      "urls": [
+        "https://www.aa.com.tr/en/asia-pacific/flooding-in-malaysia-forces-more-than-6-500-people-to-evacuate/4174647"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ad0b67781f0bd22651537b8e3daecb1e1206aed53c5396480bc15e002132698e"
+      ],
+      "observations": [
+        {
+          "input_id": "4b2301e785cd5561420332439d76d0260d51c658a68c4f1d60d45895ba227290",
+          "version": "ad0b67781f0bd22651537b8e3daecb1e1206aed53c5396480bc15e002132698e",
+          "title": "Flooding in Malaysia forces more than 6,500 people to evacuate",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "4b2301e785cd5561420332439d76d0260d51c658a68c4f1d60d45895ba227290"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [
+        "20261229-malaysia-monsoon-flood-evacuations"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T12:21:08+00:00",
+      "first_seen_at": "2026-12-29T12:21:08+00:00"
+    },
+    {
+      "lead_id": "lead:1330de5b33bb426363a079ab",
+      "title": "Is the US attack on Cuba legal?",
+      "urls": [
+        "https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "045f8689ee333d7c65b8adff37482755768d84336e2262f42715810cfdcfec97"
+      ],
+      "observations": [
+        {
+          "input_id": "bf3bc01271ad742a8f1eb40db99445634b555756f9f8c5ef9e0d5af46ccc18ae",
+          "version": "045f8689ee333d7c65b8adff37482755768d84336e2262f42715810cfdcfec97",
+          "title": "Is the US attack on Cuba legal?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bf3bc01271ad742a8f1eb40db99445634b555756f9f8c5ef9e0d5af46ccc18ae"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "CNA具体报道打不开，不能将标题问题视为新法律裁定。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:2e2204899033c58f9d4ebeaf",
+      "title": "Russian Attack Damages Power Line to Khortytsia Island",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56706_russian_attack_damages_power.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "31c3f456138719a69cb0a50d5435a58605619764e25db4f3e9cfdd1dfc726492"
+      ],
+      "observations": [
+        {
+          "input_id": "ee696cfdb260c8c1d21b216c7ed4844c660918c99c4034d42b828d21710d334c",
+          "version": "31c3f456138719a69cb0a50d5435a58605619764e25db4f3e9cfdd1dfc726492",
+          "title": "Russian Attack Damages Power Line to Khortytsia Island",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ee696cfdb260c8c1d21b216c7ed4844c660918c99c4034d42b828d21710d334c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体链接不可访问，尚无法核对受损输电线路与影响范围。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:645675192f9d56b2e0cf0d91",
+      "title": "Protests in Havana and European Capitals Condemn US Strike as Miami Rally Backs Attack",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56692_protests_havana_european.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c7c37eab3a3bb7cde361f2bf152a2bc15dcb664333b9a68ee76d69244effdbb7"
+      ],
+      "observations": [
+        {
+          "input_id": "5d7d0f95e0f2f574dfe563aa40d117a3953a2c477f273c9da6152be4c3b5d75b",
+          "version": "c7c37eab3a3bb7cde361f2bf152a2bc15dcb664333b9a68ee76d69244effdbb7",
+          "title": "Protests in Havana and European Capitals Condemn US Strike as Miami Rally Backs Attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5d7d0f95e0f2f574dfe563aa40d117a3953a2c477f273c9da6152be4c3b5d75b"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体链接不可访问；路透社另有哈瓦那抗议报道，但不能据此核实本条所称各地集会及其新进展。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:96a4f4a69f91374222c8a2e1",
+      "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
+      "urls": [
+        "https://allafrica.com/stories/202612290110.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e2f48446563f1a5d00eb548607e77cc0873413976c63d54281632112f244c278"
+      ],
+      "observations": [
+        {
+          "input_id": "12bd74f4978660fd93cf2ccbfbd806a66be7cdeeffed97a7188c0d258e12d34a",
+          "version": "e2f48446563f1a5d00eb548607e77cc0873413976c63d54281632112f244c278",
+          "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "12bd74f4978660fd93cf2ccbfbd806a66be7cdeeffed97a7188c0d258e12d34a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AllAfrica具体链接不可访问，未取得声明机构及具体正文。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:d6746724beefc3763e950050",
+      "title": "Indonesia condemns use of force between states after US attack on Cuba",
+      "urls": [
+        "https://en.antaranews.com/news/451910/indonesia-condemns-use-of-force-between-states-after-us-attack-on-cuba"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "31060024019b098cafdfadcf939d90bcc328403d3371c1946231ea6e314cc818"
+      ],
+      "observations": [
+        {
+          "input_id": "3f1d88caf252090b66955bd702908a131e5f6045563ad6bb8db39f7aace6845c",
+          "version": "31060024019b098cafdfadcf939d90bcc328403d3371c1946231ea6e314cc818",
+          "title": "Indonesia condemns use of force between states after US attack on Cuba",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "3f1d88caf252090b66955bd702908a131e5f6045563ad6bb8db39f7aace6845c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Antara具体链接不可访问，未取得印尼外交部原文，尚无法核对新表态。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
+      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56678_russian_drone_attack_injures_man.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd"
+      ],
+      "observations": [
+        {
+          "input_id": "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632",
+          "version": "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd",
+          "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体链接不可访问；此前已发布基洛沃格勒州遇袭通报，本条是否新事件或旧事件仍不能判定。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:f890b802b18c8ec07a334bf6",
+      "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+      "urls": [
+        "https://allafrica.com/stories/202612290142.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388"
+      ],
+      "observations": [
+        {
+          "input_id": "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056",
+          "version": "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388",
+          "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "AllAfrica具体链接不可访问，未取得各国领导人具体表述，不能把综合标题当新增。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
       "lead_id": "lead:fa6473e9060a19c3de2b43c3",
@@ -19292,6 +19645,49 @@
       "first_seen_at": "2026-12-08T09:13:28+00:00"
     },
     {
+      "lead_id": "lead:9fb43be062eeb446def0323b",
+      "title": "美国：五角大楼拟定停止援乌及从欧洲撤军的命令草案，特朗普将海外军事部署与政府拨款挂钩",
+      "urls": [
+        "https://truthsocial.com/@realDonaldTrump/117746419851110130",
+        "https://www.aol.com/articles/hegseth-prepares-directive-end-ukraine-support-government-shutdown-233356000.html",
+        "https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekra%C3%AFne",
+        "https://www.straitstimes.com/world/united-states/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat",
+        "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
+      ],
+      "reported_claim": "# 【重大突发快讯｜非日报】\n\n2026年12月8日\n\n## 美国：五角大楼拟定停止援乌及从欧洲撤军的命令草案，特朗普将海外军事部署与政府拨款挂钩\n\n**事件类别：** 政治、军事、俄乌战区\n**实际披露日期：** 美国当地时间12月7日\n**最新交叉核验：** 北京时间12月8日12:36\n\n### 一、最新实质进展\n\n《华尔街日报》《今日美国》及路透社分别取得或查阅了美国国防部长赫格塞思拟定的命令草案。\n\n如果美国国会无法在12月11日拨款期限前达成协议，导致联邦政府停摆，五角大楼拟采取以下措施：\n\n- 暂停对乌克兰的军事援助，包括情报共享、弹药供应及后勤支持。\n- 从欧洲撤回部分美军。\n- 调整国防部资源分配，优先保障美国政府认定的核心国防任务。\n\n特朗普同时公开表示，政府停摆还可能影响美国在亚洲、非洲等地区的军事部署，并特别提及日本和韩国。\n\n**目前命令仍未签署，美国尚未实际启动上述撤军或全面停止援乌措施。** citeturn216837view0turn216837view1turn602859view1\n\n### 二、美国国会为什么可能无法达成协议？\n\n目前争议不仅涉及政府一般性支出，也涉及美国对伊朗军事行动的经费及权限。\n\n| 政治力量 | 当前主要立场 |\n|--------|--------|\n| 众议院共和党 | 推动短期临时拨款，将政府资金延续至2027年3月19日 |\n| 参议院领导层 | 希望通过包含多个政策领域的综合拨款法案 |\n| 民主党 | 要求限制对伊朗军事行动的部分经费及用途 |\n| 特朗普政府 | 要求保障国防经费，并以调整海外军事部署及援助作为谈判压力 |\n\nciteturn602859view1\n\n### 三、与此同时，荷兰宣布追加3.5亿欧元援乌\n\n荷兰国防部12月7日15:05发布正式公告，宣布通过北约乌克兰优先需求清单（PURL）机制，追加3.5亿欧元军事援助。\n\n荷兰两次已公布的PURL援助安排\n\n2025年\n\n**5亿欧元**\n\n本次\n\n**3.5亿欧元**\n\n仅比较上述两笔PURL援助，并非荷兰全部援乌金额。本次资金来自此前已预留的军事援助预算。\n\nPURL机制的特点是由欧洲及其他盟友出资，从美国采购乌克兰急需的军事装备。citeturn602859view0\n\n**欧洲盟友提供资金**\n\n荷兰等国\n\n**北约PURL协调机制**\n\n**采购美国军事装备**\n\n**交付乌克兰**\n\n这也暴露出欧洲援乌体系的一个结构性问题：**即使欧洲愿意承担更多资金，部分军事装备、情报及后勤体系仍依赖美国。** 不过，美国停止政府直接援助是否会影响欧洲出资的PURL项目，目前尚未明确。\n\n### 四、战略影响\n\n此次事件值得关注的并不是美国已经决定全面撤军，而是特朗普政府试图将国内财政谈判与全球安全承诺直接挂钩。\n\n如果相关草案最终执行，可能同时影响俄乌战争、北约安全架构及美国在东亚的同盟关系。但政府停摆并不必然要求美国从海外撤军，具体措施仍受法律、预算及军事安排约束。\n\n**关键观察节点：12月11日美国国会拨款截止期限。**\n\n### 五、原始来源\n\n- url特朗普Truth Social原始声明https://truthsocial.com/@realDonaldTrump/117746419851110130\n- url《华尔街日报》：五角大楼命令草案独家披露https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70\n- url《今日美国》：独立取得的命令草案报道https://www.aol.com/articles/hegseth-prepares-directive-end-ukraine-support-government-shutdown-233356000.html\n- url路透社：美国国会拨款谈判最新进展（《海峡时报》转载）https://www.straitstimes.com/world/united-states/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat\n- url荷兰国防部：3.5亿欧元援乌正式公告https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekra%C3%AFne\n\n**核验边界：** 三家媒体均报告取得或查阅五角大楼草案，但尚未获得",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "09743a7faa5cd95ae92c4b77069058b698b14a98b83d14a258cb115c83b8766b"
+      ],
+      "observations": [
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:7d7031a2-9f90-45c8-895f-15f571d2e369:0e8bda2350824887",
+          "version": "09743a7faa5cd95ae92c4b77069058b698b14a98b83d14a258cb115c83b8766b",
+          "title": "美国：五角大楼拟定停止援乌及从欧洲撤军的命令草案，特朗普将海外军事部署与政府拨款挂钩",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:7d7031a2-9f90-45c8-895f-15f571d2e369:0e8bda2350824887"
+      ],
+      "channels": [
+        "chat"
+      ],
+      "status": "retry_due",
+      "reason": "本轮重新打开路透社具体原文返回不可访问，并检索是否有正式撤回草案的后续，未找到可核读的直接文件，不能将拨款进展推断为撤军草案撤回。",
+      "retry_at": "2026-12-30T13:04:44.145000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T07:35:46+00:00",
+      "first_seen_at": "2026-12-08T07:35:46+00:00"
+    },
+    {
       "lead_id": "lead:e82c90ce9a865d5fde631b26",
       "title": "Torres brothers sweep runoffs, set to lead CNMI government",
       "urls": [
@@ -19567,6 +19963,78 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-07T17:24:59+00:00"
+    },
+    {
+      "lead_id": "lead:0393c198a01d03605611b375",
+      "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
+      "urls": [
+        "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+        "https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/"
+      ],
+      "reported_claim": "# 【重大突发快讯｜非日报】\n\n2026年12月8日\n\n## 美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧\n\n**事件类别：** 科技贸易、国家安全、企业治理\n**实际质询日期：** 12月2日\n**完整证词公布日期：** 美国当地时间12月7日\n**最新媒体更新：** 北京时间12月8日上午\n\n### 一、最新实质进展\n\n美国众议院外交事务委员会及对华特别委员会公布英伟达总法律顾问蒂姆·泰特（Tim Teter）长达183页的闭门宣誓质询记录。\n\n此次披露进一步涉及英伟达对新加坡云计算企业Megaspeed的客户审查、芯片出口合规，以及黄仁勋何时知悉停止供货决定等问题。citeturn806209news0turn429579view0\n\n### 二、四项值得关注的证词\n\n| 调查事项 | 最新披露 |\n|--------|--------|\n| 客户资质审查 | 泰特称，2023年对Megaspeed进行客户审查时，并未发现明显风险信号 |\n| 停止供货 | Megaspeed拒绝英伟达检查其马来西亚设施后，泰特要求将其列入内部禁售名单 |\n| 黄仁勋知情时间 | 泰特称自己立即通知了黄仁勋，与黄仁勋此前关于知情时间的证词存在分歧 |\n| 下游供应商监管 | 英伟达不会自动将内部禁售名单的变化通知所有OEM合作伙伴 |\n\nciteturn956238search12turn429579view0turn806209news5\n\n### 三、为什么OEM监管问题很重要？\n\n**英伟达 NVIDIA**\n\nAI芯片设计及供应商\n\n**OEM服务器制造商**\n\n采购芯片并集成为AI服务器\n\n**云计算企业、数据中心**\n\n采购服务器并提供算力服务\n\n**最终算力使用者**\n\n示意：一般AI硬件产业供应关系，并非对本案实际芯片流向的认定。\n\n美国国会关注的问题，已经从英伟达是否直接向受限制客户销售芯片，扩展至英伟达是否充分了解并监管下游客户。\n\n这可能推动美国未来进一步强化芯片企业、服务器制造商和第三国数据中心的合规责任。但目前尚无相关新法规正式出台。\n\n### 四、事件发展时间线\n\n| 日期 | 实质进展 |\n|--------|--------|\n| 2025年10月 | 据泰特证词，Megaspeed被列入英伟达内部禁售名单 |\n| 2026年11月8日 | 英伟达董事会启动独立调查 |\n| 12月1日 | 黄仁勋接受国会质询 |\n| 12月2日 | 泰特接受国会闭门质询 |\n| 12月4日 | 国会公布黄仁勋完整质询记录 |\n| **12月7日** | **国会公布泰特完整质询记录** |\n| 12月17日 | 美国商务部长卢特尼克预计出席参议院听证会 |\n\n### 五、原始来源\n\n- url美国众议院外交事务委员会：泰特证词及重点摘录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview\n- url美国众议院对华特别委员会：完整证词入口https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview\n- url12月4日公布的黄仁勋质询记录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview\n- url路透社最新交叉核验https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/\n\n**本次新增价值：** 从此前的企业调查、财务内控问题和股东诉讼，进一步获得了关于出口合规机制的具体宣誓证词。\n\n**核验边界：** 已核对国会官方公告、证词摘录及最新媒体报道，尚未逐页审阅183页完整记录。证词分歧不等于已经认定伪证，也不代表英伟",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
+        "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
+        "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
+        "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab"
+      ],
+      "observations": [
+        {
+          "input_id": "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0",
+          "version": "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
+          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+          "needs_review": true,
+          "decision": "held"
+        },
+        {
+          "input_id": "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
+          "version": "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab",
+          "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
+          "needs_review": true,
+          "decision": "held"
+        },
+        {
+          "input_id": "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
+          "version": "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
+          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
+          "needs_review": true,
+          "decision": "held"
+        },
+        {
+          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
+          "version": "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
+          "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
+        "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
+        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
+        "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0"
+      ],
+      "channels": [
+        "chat",
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮重新打开对华特别委员会、众议院外交委员会完整证词发布页及路透社具体旧链接，均返回不可访问，未取得完整证词，无法核实新分歧，不将旧摘要等同全文。",
+      "retry_at": "2026-12-30T13:04:44.145000+00:00",
+      "related_event_ids": [
+        "20261207-nvidia-teter-transcript-release"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-08T06:58:32+00:00",
+      "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
     },
     {
       "lead_id": "lead:8635d247792209da77f33968",
@@ -707618,6 +708086,45 @@
       "first_seen_at": "2026-12-15T04:58:07+00:00"
     },
     {
+      "lead_id": "lead:2bf73ebe3fa6cff263652892",
+      "title": "Cuba ve \"injustificada\" y un acto de \"subordinación\" a EEUU la ruptura de relaciones anunciada por Colombia",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-cuba-ve-injustificada-acto-subordinacion-eeuu-ruptura-relaciones-anunciada-colombia-20261215185311.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7059f0c7f8898cdf0ced88681f87b2ddf738748d013fb473baadd4094107dde9"
+      ],
+      "observations": [
+        {
+          "input_id": "50f03a02f86b20febaa0609a81512cb3f3199a94673ef410d23af49dd622f0c4",
+          "version": "7059f0c7f8898cdf0ced88681f87b2ddf738748d013fb473baadd4094107dde9",
+          "title": "Cuba ve \"injustificada\" y un acto de \"subordinación\" a EEUU la ruptura de relaciones anunciada por Colombia",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "50f03a02f86b20febaa0609a81512cb3f3199a94673ef410d23af49dd622f0c4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读12月15日Europa Press报道，哥伦比亚外交部公告与EFE证实断绝外交关系；古巴方面指责的具体原始表态仍缺登记域名的直接可读来源，暂缓该候选主张。",
+      "retry_at": "2026-12-30T13:01:02.819000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-16T01:52:07+00:00",
+      "first_seen_at": "2026-12-15T19:43:37+00:00"
+    },
+    {
       "lead_id": "lead:2cf266695ba91b7b2ec2ca67",
       "title": "Zelensky says he is ready to step down if Russia ends the war",
       "urls": [
@@ -1158039,45 +1158546,6 @@
       "first_seen_at": "2026-12-29T12:21:08+00:00"
     },
     {
-      "lead_id": "lead:6cbb545df7183e039b7f283a",
-      "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
-      "urls": [
-        "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a79b09f6b8b6883df4beae9a7dfd81bd1a7c33df1682d32c548fa5d1c3d148c5"
-      ],
-      "observations": [
-        {
-          "input_id": "abb101cf92c0609978efe16399287d4943331da696beb150e38228b4dad585a7",
-          "version": "a79b09f6b8b6883df4beae9a7dfd81bd1a7c33df1682d32c548fa5d1c3d148c5",
-          "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "abb101cf92c0609978efe16399287d4943331da696beb150e38228b4dad585a7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "France24视频页不可访问，尚不能核对法律分析中的具体论点与新增事实。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T12:21:08+00:00",
-      "first_seen_at": "2026-12-29T12:21:08+00:00"
-    },
-    {
       "lead_id": "lead:d341af6049cc538564e78aae",
       "title": "‘Any attack on sovereign nation is wrong:’ Italian defense minister on US strikes on Cuba",
       "urls": [
@@ -1158158,125 +1158626,6 @@
       "first_seen_at": "2026-12-29T12:21:08+00:00"
     },
     {
-      "lead_id": "lead:d8715dc869ab7d65459016ab",
-      "title": "Flooding in Malaysia forces more than 6,500 people to evacuate",
-      "urls": [
-        "https://www.aa.com.tr/en/asia-pacific/flooding-in-malaysia-forces-more-than-6-500-people-to-evacuate/4174647"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ad0b67781f0bd22651537b8e3daecb1e1206aed53c5396480bc15e002132698e"
-      ],
-      "observations": [
-        {
-          "input_id": "4b2301e785cd5561420332439d76d0260d51c658a68c4f1d60d45895ba227290",
-          "version": "ad0b67781f0bd22651537b8e3daecb1e1206aed53c5396480bc15e002132698e",
-          "title": "Flooding in Malaysia forces more than 6,500 people to evacuate",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "4b2301e785cd5561420332439d76d0260d51c658a68c4f1d60d45895ba227290"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [
-        "20261229-malaysia-monsoon-flood-evacuations"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T12:21:08+00:00",
-      "first_seen_at": "2026-12-29T12:21:08+00:00"
-    },
-    {
-      "lead_id": "lead:1330de5b33bb426363a079ab",
-      "title": "Is the US attack on Cuba legal?",
-      "urls": [
-        "https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "045f8689ee333d7c65b8adff37482755768d84336e2262f42715810cfdcfec97"
-      ],
-      "observations": [
-        {
-          "input_id": "bf3bc01271ad742a8f1eb40db99445634b555756f9f8c5ef9e0d5af46ccc18ae",
-          "version": "045f8689ee333d7c65b8adff37482755768d84336e2262f42715810cfdcfec97",
-          "title": "Is the US attack on Cuba legal?",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bf3bc01271ad742a8f1eb40db99445634b555756f9f8c5ef9e0d5af46ccc18ae"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "CNA具体报道打不开，不能将标题问题视为新法律裁定。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:2e2204899033c58f9d4ebeaf",
-      "title": "Russian Attack Damages Power Line to Khortytsia Island",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56706_russian_attack_damages_power.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "31c3f456138719a69cb0a50d5435a58605619764e25db4f3e9cfdd1dfc726492"
-      ],
-      "observations": [
-        {
-          "input_id": "ee696cfdb260c8c1d21b216c7ed4844c660918c99c4034d42b828d21710d334c",
-          "version": "31c3f456138719a69cb0a50d5435a58605619764e25db4f3e9cfdd1dfc726492",
-          "title": "Russian Attack Damages Power Line to Khortytsia Island",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ee696cfdb260c8c1d21b216c7ed4844c660918c99c4034d42b828d21710d334c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体链接不可访问，尚无法核对受损输电线路与影响范围。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
       "lead_id": "lead:482bbe97685b311cf92a3b61",
       "title": "News Water crisis sparks travel warning Families are being urged to reconsider non-essential festive travel as the El Niño crisis continues to put pressure on water supplies in several maritime communities. December 29, 2026 5:03 pm",
       "urls": [
@@ -1158318,162 +1158667,6 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
-      "lead_id": "lead:645675192f9d56b2e0cf0d91",
-      "title": "Protests in Havana and European Capitals Condemn US Strike as Miami Rally Backs Attack",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56692_protests_havana_european.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c7c37eab3a3bb7cde361f2bf152a2bc15dcb664333b9a68ee76d69244effdbb7"
-      ],
-      "observations": [
-        {
-          "input_id": "5d7d0f95e0f2f574dfe563aa40d117a3953a2c477f273c9da6152be4c3b5d75b",
-          "version": "c7c37eab3a3bb7cde361f2bf152a2bc15dcb664333b9a68ee76d69244effdbb7",
-          "title": "Protests in Havana and European Capitals Condemn US Strike as Miami Rally Backs Attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5d7d0f95e0f2f574dfe563aa40d117a3953a2c477f273c9da6152be4c3b5d75b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体链接不可访问；路透社另有哈瓦那抗议报道，但不能据此核实本条所称各地集会及其新进展。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:96a4f4a69f91374222c8a2e1",
-      "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
-      "urls": [
-        "https://allafrica.com/stories/202612290110.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e2f48446563f1a5d00eb548607e77cc0873413976c63d54281632112f244c278"
-      ],
-      "observations": [
-        {
-          "input_id": "12bd74f4978660fd93cf2ccbfbd806a66be7cdeeffed97a7188c0d258e12d34a",
-          "version": "e2f48446563f1a5d00eb548607e77cc0873413976c63d54281632112f244c278",
-          "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "12bd74f4978660fd93cf2ccbfbd806a66be7cdeeffed97a7188c0d258e12d34a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "AllAfrica具体链接不可访问，未取得声明机构及具体正文。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:d6746724beefc3763e950050",
-      "title": "Indonesia condemns use of force between states after US attack on Cuba",
-      "urls": [
-        "https://en.antaranews.com/news/451910/indonesia-condemns-use-of-force-between-states-after-us-attack-on-cuba"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "31060024019b098cafdfadcf939d90bcc328403d3371c1946231ea6e314cc818"
-      ],
-      "observations": [
-        {
-          "input_id": "3f1d88caf252090b66955bd702908a131e5f6045563ad6bb8db39f7aace6845c",
-          "version": "31060024019b098cafdfadcf939d90bcc328403d3371c1946231ea6e314cc818",
-          "title": "Indonesia condemns use of force between states after US attack on Cuba",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "3f1d88caf252090b66955bd702908a131e5f6045563ad6bb8db39f7aace6845c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Antara具体链接不可访问，未取得印尼外交部原文，尚无法核对新表态。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
-      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56678_russian_drone_attack_injures_man.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd"
-      ],
-      "observations": [
-        {
-          "input_id": "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632",
-          "version": "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd",
-          "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体链接不可访问；此前已发布基洛沃格勒州遇袭通报，本条是否新事件或旧事件仍不能判定。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
       "lead_id": "lead:f15eba99b7df5943b558c45d",
       "title": "News Turaga questions PAP’s loyalty after being dropped Former Justice Minister Siromi Turaga says he was shocked to be left out of the People’s Alliance Party’s candidate list, despite what he describes as his hard work and loyalty to the party. December 29, 2026 5:10 pm",
       "urls": [
@@ -1158511,45 +1158704,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:f890b802b18c8ec07a334bf6",
-      "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-      "urls": [
-        "https://allafrica.com/stories/202612290142.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388"
-      ],
-      "observations": [
-        {
-          "input_id": "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056",
-          "version": "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388",
-          "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "AllAfrica具体链接不可访问，未取得各国领导人具体表述，不能把综合标题当新增。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-29T11:27:38+00:00",
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
@@ -1184348,49 +1184502,6 @@
       "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:9fb43be062eeb446def0323b",
-      "title": "美国：五角大楼拟定停止援乌及从欧洲撤军的命令草案，特朗普将海外军事部署与政府拨款挂钩",
-      "urls": [
-        "https://truthsocial.com/@realDonaldTrump/117746419851110130",
-        "https://www.aol.com/articles/hegseth-prepares-directive-end-ukraine-support-government-shutdown-233356000.html",
-        "https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekra%C3%AFne",
-        "https://www.straitstimes.com/world/united-states/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat",
-        "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
-      ],
-      "reported_claim": "# 【重大突发快讯｜非日报】\n\n2026年12月8日\n\n## 美国：五角大楼拟定停止援乌及从欧洲撤军的命令草案，特朗普将海外军事部署与政府拨款挂钩\n\n**事件类别：** 政治、军事、俄乌战区\n**实际披露日期：** 美国当地时间12月7日\n**最新交叉核验：** 北京时间12月8日12:36\n\n### 一、最新实质进展\n\n《华尔街日报》《今日美国》及路透社分别取得或查阅了美国国防部长赫格塞思拟定的命令草案。\n\n如果美国国会无法在12月11日拨款期限前达成协议，导致联邦政府停摆，五角大楼拟采取以下措施：\n\n- 暂停对乌克兰的军事援助，包括情报共享、弹药供应及后勤支持。\n- 从欧洲撤回部分美军。\n- 调整国防部资源分配，优先保障美国政府认定的核心国防任务。\n\n特朗普同时公开表示，政府停摆还可能影响美国在亚洲、非洲等地区的军事部署，并特别提及日本和韩国。\n\n**目前命令仍未签署，美国尚未实际启动上述撤军或全面停止援乌措施。** citeturn216837view0turn216837view1turn602859view1\n\n### 二、美国国会为什么可能无法达成协议？\n\n目前争议不仅涉及政府一般性支出，也涉及美国对伊朗军事行动的经费及权限。\n\n| 政治力量 | 当前主要立场 |\n|--------|--------|\n| 众议院共和党 | 推动短期临时拨款，将政府资金延续至2027年3月19日 |\n| 参议院领导层 | 希望通过包含多个政策领域的综合拨款法案 |\n| 民主党 | 要求限制对伊朗军事行动的部分经费及用途 |\n| 特朗普政府 | 要求保障国防经费，并以调整海外军事部署及援助作为谈判压力 |\n\nciteturn602859view1\n\n### 三、与此同时，荷兰宣布追加3.5亿欧元援乌\n\n荷兰国防部12月7日15:05发布正式公告，宣布通过北约乌克兰优先需求清单（PURL）机制，追加3.5亿欧元军事援助。\n\n荷兰两次已公布的PURL援助安排\n\n2025年\n\n**5亿欧元**\n\n本次\n\n**3.5亿欧元**\n\n仅比较上述两笔PURL援助，并非荷兰全部援乌金额。本次资金来自此前已预留的军事援助预算。\n\nPURL机制的特点是由欧洲及其他盟友出资，从美国采购乌克兰急需的军事装备。citeturn602859view0\n\n**欧洲盟友提供资金**\n\n荷兰等国\n\n**北约PURL协调机制**\n\n**采购美国军事装备**\n\n**交付乌克兰**\n\n这也暴露出欧洲援乌体系的一个结构性问题：**即使欧洲愿意承担更多资金，部分军事装备、情报及后勤体系仍依赖美国。** 不过，美国停止政府直接援助是否会影响欧洲出资的PURL项目，目前尚未明确。\n\n### 四、战略影响\n\n此次事件值得关注的并不是美国已经决定全面撤军，而是特朗普政府试图将国内财政谈判与全球安全承诺直接挂钩。\n\n如果相关草案最终执行，可能同时影响俄乌战争、北约安全架构及美国在东亚的同盟关系。但政府停摆并不必然要求美国从海外撤军，具体措施仍受法律、预算及军事安排约束。\n\n**关键观察节点：12月11日美国国会拨款截止期限。**\n\n### 五、原始来源\n\n- url特朗普Truth Social原始声明https://truthsocial.com/@realDonaldTrump/117746419851110130\n- url《华尔街日报》：五角大楼命令草案独家披露https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70\n- url《今日美国》：独立取得的命令草案报道https://www.aol.com/articles/hegseth-prepares-directive-end-ukraine-support-government-shutdown-233356000.html\n- url路透社：美国国会拨款谈判最新进展（《海峡时报》转载）https://www.straitstimes.com/world/united-states/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat\n- url荷兰国防部：3.5亿欧元援乌正式公告https://www.defensie.nl/nieuws/20261207-bijdrage-van-350-miljoen-voor-oekra%C3%AFne\n\n**核验边界：** 三家媒体均报告取得或查阅五角大楼草案，但尚未获得",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "09743a7faa5cd95ae92c4b77069058b698b14a98b83d14a258cb115c83b8766b"
-      ],
-      "observations": [
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:7d7031a2-9f90-45c8-895f-15f571d2e369:0e8bda2350824887",
-          "version": "09743a7faa5cd95ae92c4b77069058b698b14a98b83d14a258cb115c83b8766b",
-          "title": "美国：五角大楼拟定停止援乌及从欧洲撤军的命令草案，特朗普将海外军事部署与政府拨款挂钩",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:7d7031a2-9f90-45c8-895f-15f571d2e369:0e8bda2350824887"
-      ],
-      "channels": [
-        "chat"
-      ],
-      "status": "held",
-      "reason": "本轮重新打开路透社具体原文返回不可访问，并检索是否有正式撤回草案的后续，未找到可核读的直接文件，不能将拨款进展推断为撤军草案撤回。",
-      "retry_at": "2026-12-30T13:04:44.145000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T07:35:46+00:00",
-      "first_seen_at": "2026-12-08T07:35:46+00:00"
-    },
-    {
       "lead_id": "lead:09ba367a96c5dd13171c5cb8",
       "title": "National Assembly Adopts Recommendations to Widen Access to Durban’s Fuel Hub",
       "urls": [
@@ -1185436,78 +1185547,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-08T07:06:59+00:00",
       "first_seen_at": "2026-12-06T11:22:53+00:00"
-    },
-    {
-      "lead_id": "lead:0393c198a01d03605611b375",
-      "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
-      "urls": [
-        "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
-        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
-        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
-        "https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/"
-      ],
-      "reported_claim": "# 【重大突发快讯｜非日报】\n\n2026年12月8日\n\n## 美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧\n\n**事件类别：** 科技贸易、国家安全、企业治理\n**实际质询日期：** 12月2日\n**完整证词公布日期：** 美国当地时间12月7日\n**最新媒体更新：** 北京时间12月8日上午\n\n### 一、最新实质进展\n\n美国众议院外交事务委员会及对华特别委员会公布英伟达总法律顾问蒂姆·泰特（Tim Teter）长达183页的闭门宣誓质询记录。\n\n此次披露进一步涉及英伟达对新加坡云计算企业Megaspeed的客户审查、芯片出口合规，以及黄仁勋何时知悉停止供货决定等问题。citeturn806209news0turn429579view0\n\n### 二、四项值得关注的证词\n\n| 调查事项 | 最新披露 |\n|--------|--------|\n| 客户资质审查 | 泰特称，2023年对Megaspeed进行客户审查时，并未发现明显风险信号 |\n| 停止供货 | Megaspeed拒绝英伟达检查其马来西亚设施后，泰特要求将其列入内部禁售名单 |\n| 黄仁勋知情时间 | 泰特称自己立即通知了黄仁勋，与黄仁勋此前关于知情时间的证词存在分歧 |\n| 下游供应商监管 | 英伟达不会自动将内部禁售名单的变化通知所有OEM合作伙伴 |\n\nciteturn956238search12turn429579view0turn806209news5\n\n### 三、为什么OEM监管问题很重要？\n\n**英伟达 NVIDIA**\n\nAI芯片设计及供应商\n\n**OEM服务器制造商**\n\n采购芯片并集成为AI服务器\n\n**云计算企业、数据中心**\n\n采购服务器并提供算力服务\n\n**最终算力使用者**\n\n示意：一般AI硬件产业供应关系，并非对本案实际芯片流向的认定。\n\n美国国会关注的问题，已经从英伟达是否直接向受限制客户销售芯片，扩展至英伟达是否充分了解并监管下游客户。\n\n这可能推动美国未来进一步强化芯片企业、服务器制造商和第三国数据中心的合规责任。但目前尚无相关新法规正式出台。\n\n### 四、事件发展时间线\n\n| 日期 | 实质进展 |\n|--------|--------|\n| 2025年10月 | 据泰特证词，Megaspeed被列入英伟达内部禁售名单 |\n| 2026年11月8日 | 英伟达董事会启动独立调查 |\n| 12月1日 | 黄仁勋接受国会质询 |\n| 12月2日 | 泰特接受国会闭门质询 |\n| 12月4日 | 国会公布黄仁勋完整质询记录 |\n| **12月7日** | **国会公布泰特完整质询记录** |\n| 12月17日 | 美国商务部长卢特尼克预计出席参议院听证会 |\n\n### 五、原始来源\n\n- url美国众议院外交事务委员会：泰特证词及重点摘录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview\n- url美国众议院对华特别委员会：完整证词入口https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview\n- url12月4日公布的黄仁勋质询记录https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview\n- url路透社最新交叉核验https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/\n\n**本次新增价值：** 从此前的企业调查、财务内控问题和股东诉讼，进一步获得了关于出口合规机制的具体宣誓证词。\n\n**核验边界：** 已核对国会官方公告、证词摘录及最新媒体报道，尚未逐页审阅183页完整记录。证词分歧不等于已经认定伪证，也不代表英伟",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
-        "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
-        "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
-        "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab"
-      ],
-      "observations": [
-        {
-          "input_id": "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0",
-          "version": "5cac464b3298099b3a1b1cca458e28a28d5c294ed1875480ff10fbcc24a0e56f",
-          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
-          "needs_review": false,
-          "decision": "held"
-        },
-        {
-          "input_id": "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
-          "version": "a6b4b35c0f360b9e4511de8e29733b9dcd4fb5bc2872fddb074a5febd1fdd8ab",
-          "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
-          "needs_review": false,
-          "decision": "held"
-        },
-        {
-          "input_id": "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
-          "version": "8cf717fae07e8abd1626ce48a4d5be32290ae1601785196fbe3ff577968fbb44",
-          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
-          "needs_review": false,
-          "decision": "held"
-        },
-        {
-          "input_id": "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
-          "version": "4582a8f9df6d6546e33fa29eaf750a64ebd9488fa166c627c6f37f505714db6c",
-          "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0b9765781a8a79a8b292aed349df3e4f0945f4952d90244ad5035dd96d58865b",
-        "6d06dba83f891210d94457c6b9c7c5076dfca5470641166243376c698f0e8d36",
-        "chat:6b141654-cf04-83ea-a014-bc7ed71eaf3b:b35b3bd0-46e5-4d78-b968-94c2d85ddc5e:77dce9dca67d48e7",
-        "ef6f4eb53047fa80de9687ff9cdf7b689732a222c8fc5b3deeff4ab5dd226be0"
-      ],
-      "channels": [
-        "chat",
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮重新打开对华特别委员会、众议院外交委员会完整证词发布页及路透社具体旧链接，均返回不可访问，未取得完整证词，无法核实新分歧，不将旧摘要等同全文。",
-      "retry_at": "2026-12-30T13:04:44.145000+00:00",
-      "related_event_ids": [
-        "20261207-nvidia-teter-transcript-release"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-08T06:58:32+00:00",
-      "first_seen_at": "2026-12-08T04:28:44.857485+00:00"
     },
     {
       "lead_id": "lead:2ccc5b773e1582299d5e2a4f",
@@ -1189163,45 +1189202,6 @@
       "priority_hint": 0,
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-16T11:31:13+00:00",
-      "first_seen_at": "2026-12-15T19:43:37+00:00"
-    },
-    {
-      "lead_id": "lead:2bf73ebe3fa6cff263652892",
-      "title": "Cuba ve \"injustificada\" y un acto de \"subordinación\" a EEUU la ruptura de relaciones anunciada por Colombia",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-cuba-ve-injustificada-acto-subordinacion-eeuu-ruptura-relaciones-anunciada-colombia-20261215185311.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7059f0c7f8898cdf0ced88681f87b2ddf738748d013fb473baadd4094107dde9"
-      ],
-      "observations": [
-        {
-          "input_id": "50f03a02f86b20febaa0609a81512cb3f3199a94673ef410d23af49dd622f0c4",
-          "version": "7059f0c7f8898cdf0ced88681f87b2ddf738748d013fb473baadd4094107dde9",
-          "title": "Cuba ve \"injustificada\" y un acto de \"subordinación\" a EEUU la ruptura de relaciones anunciada por Colombia",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "50f03a02f86b20febaa0609a81512cb3f3199a94673ef410d23af49dd622f0c4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际核读12月15日Europa Press报道，哥伦比亚外交部公告与EFE证实断绝外交关系；古巴方面指责的具体原始表态仍缺登记域名的直接可读来源，暂缓该候选主张。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-16T01:52:07+00:00",
       "first_seen_at": "2026-12-15T19:43:37+00:00"
     },
     {

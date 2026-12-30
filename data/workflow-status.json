@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T08:53:54+00:00",
+  "generated_at": "2026-12-30T08:56:13+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 79,
-      "pending": 28552,
-      "processed": 986,
+      "held": 81,
+      "pending": 28546,
+      "processed": 990,
       "recheck_due": 239,
       "retry_due": 375,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-30T08:53:54+00:00",
+    "generated_at": "2026-12-30T08:56:13+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 464,
+      "open": 466,
       "due": 447,
       "closed": 353
     },
@@ -315,58 +315,38 @@
     "remaining_due": 435
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-1650-afternoon-a-1798620770483.json",
-    "reviewed_at": "2026-12-30T08:52:50.483Z",
+    "audit_file": "data/editorial-runs/20261230-1650-afternoon-b-1798620932325.json",
+    "reviewed_at": "2026-12-30T08:55:32.325Z",
     "stored_event_ids": [
-      "20261228-us-cuba-strikes"
+      "20261221-gaza-unrwa-distribution-centre-shelling",
+      "20261227-fiji-election-referendum-voter-registration-count",
+      "20261228-iran-hormuz-tanker-mine-claim",
+      "20261229-ecuador-coastal-curfew-el-nino",
+      "20261230-ukraine-kyiv-attack-ahead-new-year-truce"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:00289f3fcb8181c1a14e2c20",
-        "reason": "原文此次打开不可访问；原事件已有同URL，无法判定是否正文变化。"
+        "lead_id": "lead:c22633ed727f57b9ef2f1c0d",
+        "reason": "核读Punch当地居民抗议，污染责任属于指控，缺乏监管检测或企业回应，不能确认核心责任。"
       },
       {
-        "lead_id": "lead:1fb4cf84bf03207b282f48c6",
-        "reason": "原文此次打开不可访问；原档已含朝方对美对韩政策，无法确定新增内容。"
-      },
-      {
-        "lead_id": "lead:bd7ed60f9a1d08cbe4028f27",
-        "reason": "FBC原文此次不可访问；现有档案已含同一项目和容量，待核正文是否有变化。"
-      },
-      {
-        "lead_id": "lead:b84a94a5186c399e8758f483",
-        "reason": "半岛电视台视频页面不可访问；原事件已有断交事实，但未能核读此视频是否含实质增量。"
-      },
-      {
-        "lead_id": "lead:ccc27c0afe1d34bed706aebe",
-        "reason": "半岛电视台视频页面不可访问，未取得具体内容。"
-      },
-      {
-        "lead_id": "lead:cdc6ddf83e540d8a62e01b3d",
-        "reason": "已核读Ynet正文，涉及拟议国会制裁而非已实施；该域名未登记，日期及议案原文仍待核。"
-      },
-      {
-        "lead_id": "lead:76df90caff0c77c098952b39",
-        "reason": "PBS原文不可访问，不能判定是否有独立法律分析增量。"
-      },
-      {
-        "lead_id": "lead:b652014b7e4a6606f76b80e3",
-        "reason": "PBS及France24替代原文均不可访问，现有档案已有相关通报，但未确认本篇是否有实质增量。"
+        "lead_id": "lead:c23411ba995a366c34f86047",
+        "reason": "核读Europa Press及国际特赦组织21日原始报告，两域名未登记；调查范围限特定社区，待登记媒体全文。"
       }
     ],
-    "rejected_count": 5
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-30",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 14,
+        "new_publications": 15,
         "recent_new_events": 14,
-        "older_backfills": 0,
-        "earlier_event_dates": 13,
-        "updated_events": 3,
+        "older_backfills": 1,
+        "earlier_event_dates": 14,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -374,8 +354,8 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 8,
-        "recent_new_events": 6,
+        "new_publications": 9,
+        "recent_new_events": 7,
         "older_backfills": 2,
         "earlier_event_dates": 8,
         "updated_events": 2,
@@ -383,19 +363,19 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "非洲": {
         "new_publications": 6,
@@ -437,9 +417,10 @@
         "20261229-russia-ukraine-planned-pow-exchange",
         "20261229-ukraine-air-defence-interceptor-agreements",
         "20261229-ukraine-new-year-truce-attack-warning",
-        "20261229-ukraine-zaporizhzhia-governor-strike-report"
+        "20261229-ukraine-zaporizhzhia-governor-strike-report",
+        "20261230-ukraine-kyiv-attack-ahead-new-year-truce"
       ],
-      "distinct_events": 7,
+      "distinct_events": 8,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
@@ -447,12 +428,13 @@
       "event_ids": [
         "20261228-gaza-health-ministry-cumulative-death-toll",
         "20261228-gaza-medical-source-casualty-report",
+        "20261228-iran-hormuz-tanker-mine-claim",
         "20261229-arab-league-ramadan-ceasefire-proposal",
         "20261229-hormuz-ukmto-tanker-incident",
         "20261229-israel-attorney-general-incitement-warning",
         "20261229-south-korea-hormuz-naval-mandate"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },

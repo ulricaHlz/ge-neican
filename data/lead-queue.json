@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:53:46+00:00",
+  "generated_at": "2026-12-30T22:56:58+00:00",
   "counts": {
-    "held": 68,
-    "pending": 29517,
-    "processed": 1036,
-    "recheck_due": 243,
-    "retry_due": 383,
-    "update_candidate": 35
+    "held": 65,
+    "pending": 29503,
+    "processed": 1039,
+    "recheck_due": 245,
+    "retry_due": 394,
+    "update_candidate": 36
   },
   "entries": [
     {
-      "lead_id": "lead:05ec5685ea78a7f6a607a656",
-      "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+      "lead_id": "lead:84b751107a757a74ee5cdcbc",
+      "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
       "urls": [
-        "https://www.dawn.com/news/2054772/5-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan"
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,38 +22,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2d3334ab48109d0647ca84f50c505a065239f42f04742a1feb60f068920a8f2f"
+        "d964e04d5c4a124436908138244d8ba0ffd57fc936f8754e6811e064027522b0"
       ],
       "observations": [
         {
-          "input_id": "c4eedf710297bbcd1290011166266f98645cb4f32d52ab45327d9a91556051d4",
-          "version": "2d3334ab48109d0647ca84f50c505a065239f42f04742a1feb60f068920a8f2f",
-          "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+          "input_id": "95d691c8d32840fe7b38f4ef52816fd1f9c7c922137c7229f3a1bea87315f682",
+          "version": "d964e04d5c4a124436908138244d8ba0ffd57fc936f8754e6811e064027522b0",
+          "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "c4eedf710297bbcd1290011166266f98645cb4f32d52ab45327d9a91556051d4"
+        "95d691c8d32840fe7b38f4ef52816fd1f9c7c922137c7229f3a1bea87315f682"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
+      "status": "update_candidate",
       "reason": "",
       "retry_at": null,
-      "related_event_ids": [],
+      "related_event_ids": [
+        "20261230-brazil-caged-november-formal-employment"
+      ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-30T15:59:22+00:00",
+      "first_seen_at": "2026-12-30T15:59:22+00:00"
     },
     {
-      "lead_id": "lead:1386a76143df7fcd98873d7b",
-      "title": "Ukraine war: New Year ceasefire begins after POW swap",
+      "lead_id": "lead:0bc1b2ededbbbe2f274798f4",
+      "title": "'Arrogance, brutality': Iranian supreme leader slams US attack on Cuba",
       "urls": [
-        "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf"
+        "https://www.aa.com.tr/en/world/arrogance-brutality-iranian-supreme-leader-slams-us-attack-on-cuba/4175099"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -61,38 +63,38 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "58f9e6630ee1527438be9b35f70ab7c61e0cd4b163b36453070798d1f9ff4032"
+        "f8ec03037f3fe0062cf58540f158bce6fe637db4d58e6160807f82f664a9235c"
       ],
       "observations": [
         {
-          "input_id": "a04391c63a5af856ae92403b1fa1c36fd55ffccec8cb6b2c12966e45041a201c",
-          "version": "58f9e6630ee1527438be9b35f70ab7c61e0cd4b163b36453070798d1f9ff4032",
-          "title": "Ukraine war: New Year ceasefire begins after POW swap",
+          "input_id": "aa794acbefd5dc6f68f7129d478b8aebc0d4f7a15d87539a84fdaf8c0339ad56",
+          "version": "f8ec03037f3fe0062cf58540f158bce6fe637db4d58e6160807f82f664a9235c",
+          "title": "'Arrogance, brutality': Iranian supreme leader slams US attack on Cuba",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "a04391c63a5af856ae92403b1fa1c36fd55ffccec8cb6b2c12966e45041a201c"
+        "aa794acbefd5dc6f68f7129d478b8aebc0d4f7a15d87539a84fdaf8c0339ad56"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
+      "latest_observed_at": "2026-12-29T22:10:52+00:00",
+      "first_seen_at": "2026-12-29T22:10:52+00:00"
     },
     {
-      "lead_id": "lead:604c28cde4eb42e4e4c149d9",
-      "title": "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire",
+      "lead_id": "lead:7bd0e246e405ee1d143dca04",
+      "title": "Trump had no warning of imminent Cuban attack before ordering strikes, incoming White House press secretary says",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-11-injured-in-israeli-attacks-in-gaza-despite-ceasefire/4176171"
+        "https://www.aa.com.tr/en/americas/trump-had-no-warning-of-imminent-cuban-attack-before-ordering-strikes-incoming-white-house-press-secretary-says/4175062"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -100,461 +102,149 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "46386a0c68f3ab0494b108eba5ac8e8eefabe81f518388b19b84a6617439eea2"
+        "35c3d04701ecc024f6594e2a95b3cb811cf5f46e31addc4768a27d4ef46c7e1c"
       ],
       "observations": [
         {
-          "input_id": "15153b964a5a7defb44b2157728b485ce558b4cbcaac52e4c6b3774f4ece66fb",
-          "version": "46386a0c68f3ab0494b108eba5ac8e8eefabe81f518388b19b84a6617439eea2",
-          "title": "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "15153b964a5a7defb44b2157728b485ce558b4cbcaac52e4c6b3774f4ece66fb"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:7cf8c84ab3b587683be7ffcd",
-      "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6aea17a85ab82af4be542929c5b94c6a93d3c2fec2e7215e7ad84068e342228e"
-      ],
-      "observations": [
-        {
-          "input_id": "bca9f81ae6ea377447dd87108202a7571f5ed19c10610217bf12b4bb67dce7b4",
-          "version": "6aea17a85ab82af4be542929c5b94c6a93d3c2fec2e7215e7ad84068e342228e",
-          "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "bca9f81ae6ea377447dd87108202a7571f5ed19c10610217bf12b4bb67dce7b4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:9c2cfa75ff2e74a48baf44da",
-      "title": "Photo Russian Attack on Zaporizhzhia Leaves One Injured",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/30/56968_russian_attack_zaporizhzhia.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "74f669341c49eeb84e964f6a623e2b75dee4ca794107175d2a020f513659ebdd"
-      ],
-      "observations": [
-        {
-          "input_id": "6516ba9ca210aaf06f06f0775756ced4fd436764fee5ce41bae12469ca9b6dbd",
-          "version": "74f669341c49eeb84e964f6a623e2b75dee4ca794107175d2a020f513659ebdd",
-          "title": "Photo Russian Attack on Zaporizhzhia Leaves One Injured",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "6516ba9ca210aaf06f06f0775756ced4fd436764fee5ce41bae12469ca9b6dbd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:9e62be82c35888a6d5a0d6bc",
-      "title": "New Year's ceasefire between Russia, Ukraine goes into effect",
-      "urls": [
-        "https://www.aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "06dc35d8c3f2cf4a32145ae2cb5f84af0ee97aa394e1a1e035e2dd49d370c02f"
-      ],
-      "observations": [
-        {
-          "input_id": "73c71404f1a8f628700a45754677804303d16d033a6baa8467209aac7a61216e",
-          "version": "06dc35d8c3f2cf4a32145ae2cb5f84af0ee97aa394e1a1e035e2dd49d370c02f",
-          "title": "New Year's ceasefire between Russia, Ukraine goes into effect",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "73c71404f1a8f628700a45754677804303d16d033a6baa8467209aac7a61216e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:9e8df7e74a4637e021e4856f",
-      "title": "Evacuation orders lifted in Hawai'i after brush fire",
-      "urls": [
-        "https://www.rnz.co.nz/news/pacific/3387094/evacuation-orders-lifted-in-hawai-i-after-brush-fire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cdeecfb11c6542f69070e60a0059796021cb11d85744af2fdbdc842576907c20"
-      ],
-      "observations": [
-        {
-          "input_id": "b18cda15f48a932009715015f3a2a90e6df5fa15bd2cfacbb16ef124fefb7635",
-          "version": "cdeecfb11c6542f69070e60a0059796021cb11d85744af2fdbdc842576907c20",
-          "title": "Evacuation orders lifted in Hawai'i after brush fire",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b18cda15f48a932009715015f3a2a90e6df5fa15bd2cfacbb16ef124fefb7635"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:cd92757fd8a45d9381bf6860",
-      "title": "Yemen urges international action to lift Houthi siege of Taiz, sanction group’s leaders",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/yemen-urges-international-action-to-lift-houthi-siege-of-taiz-sanction-group-s-leaders/4176167"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cf8c3e0cd171b2a450a9bf1b518a2efd08c4fa4dd2aecd4810879b03014dafa3"
-      ],
-      "observations": [
-        {
-          "input_id": "e6e0758d59e38299749d526d0d9a5592be040c7d9ba5886fcef85678c8acf3f4",
-          "version": "cf8c3e0cd171b2a450a9bf1b518a2efd08c4fa4dd2aecd4810879b03014dafa3",
-          "title": "Yemen urges international action to lift Houthi siege of Taiz, sanction group’s leaders",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "e6e0758d59e38299749d526d0d9a5592be040c7d9ba5886fcef85678c8acf3f4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:d62f9144f32365ef3e45b540",
-      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3594f7dbab8e8c5d74bd2c67f19dec498465f930c484d31ec7f46f58c21271bd"
-      ],
-      "observations": [
-        {
-          "input_id": "1855a4ee444138e3c241bd4327af089b3f5484bcc3bb35efa0983642e6fa7561",
-          "version": "3594f7dbab8e8c5d74bd2c67f19dec498465f930c484d31ec7f46f58c21271bd",
-          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1855a4ee444138e3c241bd4327af089b3f5484bcc3bb35efa0983642e6fa7561"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:eba11c6593f83eb29f23f425",
-      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-      "urls": [
-        "https://www.channelnewsasia.com/world/cuba-vows-never-kneel-us-in-wake-airstrike-6743576"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a5c457cce5f58505e5307fa0f5ffcab6fbb652ff2fc2d9097e132be268cb4567"
-      ],
-      "observations": [
-        {
-          "input_id": "04b66dff4cc190b8eabf17a9eebaff476636c3bcc962cf5378c91b79a5f5f73c",
-          "version": "a5c457cce5f58505e5307fa0f5ffcab6fbb652ff2fc2d9097e132be268cb4567",
-          "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "04b66dff4cc190b8eabf17a9eebaff476636c3bcc962cf5378c91b79a5f5f73c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:f0f1851148f059b6aa3c51c6",
-      "title": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs",
-      "urls": [
-        "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6ba87d2a84a2ee413b0cd8dce2a884923f9f01ee9919ffccad8bdaab87d1748c"
-      ],
-      "observations": [
-        {
-          "input_id": "040fddc22a8456d4b83eb202a7037a107a8afc4995048cca0900a736c9358307",
-          "version": "6ba87d2a84a2ee413b0cd8dce2a884923f9f01ee9919ffccad8bdaab87d1748c",
-          "title": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "040fddc22a8456d4b83eb202a7037a107a8afc4995048cca0900a736c9358307"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:f79cc5be13f37ac45276bc34",
-      "title": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
-      "urls": [
-        "https://news.maritime-executive.com/article/indian-crew-refuses-to-rejoin-sanctioned-tanker-in-yemen-after-saudi-attack"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8b9454d42d553680a3bc17412f17233d65bba9f2cdb8c2d8db61614c5972816c"
-      ],
-      "observations": [
-        {
-          "input_id": "4f6052f7316e0c02de1d8323d8d79053503bd30f7252774d98296652791254a2",
-          "version": "8b9454d42d553680a3bc17412f17233d65bba9f2cdb8c2d8db61614c5972816c",
-          "title": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4f6052f7316e0c02de1d8323d8d79053503bd30f7252774d98296652791254a2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:fcc17fb31c84dfbe3b7caba4",
-      "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
-      "urls": [
-        "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5322a051ef0114a3c0eb1901561b237e29676f7f21e95ba86f20f06783ea4535"
-      ],
-      "observations": [
-        {
-          "input_id": "4a27436b8875625e82d10218ace753f7d4dddaa6cf7cde1fbac40523b7f7912f",
-          "version": "5322a051ef0114a3c0eb1901561b237e29676f7f21e95ba86f20f06783ea4535",
-          "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "4a27436b8875625e82d10218ace753f7d4dddaa6cf7cde1fbac40523b7f7912f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T21:59:42+00:00",
-      "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:1367282deba38d7d07bed6ff",
-      "title": "Protests erupt across US against attack on Cuba",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "1fb83ef2a76667ea572e12d5da2cdcf85d539b323ad974d48cfdc2aa5c6490d6"
-      ],
-      "observations": [
-        {
-          "input_id": "d440c0e602c839154b68c77c66f6107f513a158b96f933e270defe9383f06407",
-          "version": "1fb83ef2a76667ea572e12d5da2cdcf85d539b323ad974d48cfdc2aa5c6490d6",
-          "title": "Protests erupt across US against attack on Cuba",
+          "input_id": "11416a20672470a897a14cf222829dfa368aa1e78a9e18ba2305a125dea0b2be",
+          "version": "35c3d04701ecc024f6594e2a95b3cb811cf5f46e31addc4768a27d4ef46c7e1c",
+          "title": "Trump had no warning of imminent Cuban attack before ordering strikes, incoming White House press secretary says",
           "needs_review": true,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "d440c0e602c839154b68c77c66f6107f513a158b96f933e270defe9383f06407"
+        "11416a20672470a897a14cf222829dfa368aa1e78a9e18ba2305a125dea0b2be"
       ],
       "channels": [
         "discovery"
       ],
       "status": "retry_due",
-      "reason": "半岛电视台视频页不可访问，未取得转录，无法确认抗议规模与范围。",
-      "retry_at": "2026-12-30T20:50:42.616000+00:00",
+      "reason": "安纳多卢该具体报道原URL访问失败；路透社替代原文证实匿名官员对能力判断的说法，已并入古巴事件，但未核实此条所指候任新闻秘书关于没有迫在眉睫攻击警报的直接原话。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T19:35:28+00:00",
-      "first_seen_at": "2026-12-29T19:35:28+00:00"
+      "latest_observed_at": "2026-12-29T22:10:52+00:00",
+      "first_seen_at": "2026-12-29T22:10:52+00:00"
+    },
+    {
+      "lead_id": "lead:37613133f877a26c8159597d",
+      "title": "El ministro de Defensa, Rafael Belaunde, dispuso en las últimas horas, a través de la Fuerza Aérea del Perú, la evacuación aeromédica de dos bebés y una gestante que habían quedaron varados ante la interrupción de varios tramos de la Panamericana Norte, en la provincia de Talara, Piura, debido a las intensas lluvias.",
+      "urls": [
+        "https://elperuano.pe/noticia/312164-disponen-evacuacion-aeromedica-de-dos-bebes-y-una-gestante-varadas-por-vias-afectadas"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6dfac89707a49ed637a316c546ed84b2c327fab42ef25154f8c5130333e0c3d3"
+      ],
+      "observations": [
+        {
+          "input_id": "7205ad026627bd6178d1ed3ee2b6f7fcb77d76deeb64c90379663757e94d3d2a",
+          "version": "6dfac89707a49ed637a316c546ed84b2c327fab42ef25154f8c5130333e0c3d3",
+          "title": "El ministro de Defensa, Rafael Belaunde, dispuso en las últimas horas, a través de la Fuerza Aérea del Perú, la evacuación aeromédica de dos bebés y una gestante que habían quedaron varados ante la interrupción de varios tramos de la Panamericana Norte, en la provincia de Talara, Piura, debido a las intensas lluvias.",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7205ad026627bd6178d1ed3ee2b6f7fcb77d76deeb64c90379663757e94d3d2a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "El Peruano医疗转运具体页面访问失败；Andina替代报道只列整体海空转运，没有核实这两名婴儿及孕妇的具体转运。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T22:10:50+00:00",
+      "first_seen_at": "2026-12-29T22:10:50+00:00"
+    },
+    {
+      "lead_id": "lead:bc9a943a102b79ff181bd2ae",
+      "title": "La presidenta de la república, Keiko Fujimori, presentó hoy un balance de las acciones que ejecuta el Gobierno por tierra, mar y aire para atender a la población afectada por el fenómeno El Niño, entre las que destacan la evacuación de personas, el traslado de ayuda humanitaria y los trabajos para restablecer la conectividad vial y el abastecimiento de agua.",
+      "urls": [
+        "https://elperuano.pe/noticia/312165-presidenta-fujimori-anuncia-medidas-para-atender-emergencias-por-lluvias-en-diversas-regiones-del-pais"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "15d5f6bed185c25f4476f2df94e5d890ed384dc41eff6b8137cc12a9a6d8af47"
+      ],
+      "observations": [
+        {
+          "input_id": "a9d7dce91dfcf45a1acf0bce28a05b28d8e742db09f05d0d8f687de8584bf696",
+          "version": "15d5f6bed185c25f4476f2df94e5d890ed384dc41eff6b8137cc12a9a6d8af47",
+          "title": "La presidenta de la república, Keiko Fujimori, presentó hoy un balance de las acciones que ejecuta el Gobierno por tierra, mar y aire para atender a la población afectada por el fenómeno El Niño, entre las que destacan la evacuación de personas, el traslado de ayuda humanitaria y los trabajos para restablecer la conectividad vial y el abastecimiento de agua.",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a9d7dce91dfcf45a1acf0bce28a05b28d8e742db09f05d0d8f687de8584bf696"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "El Peruano原页及检索结果链接均无法打开；Andina核读到总统另行公布撤离总数，但并非195个紧急状态区的同篇报告，未完成核心数字核对。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T22:10:50+00:00",
+      "first_seen_at": "2026-12-29T22:10:50+00:00"
+    },
+    {
+      "lead_id": "lead:db7cdfd795e7c990908e015e",
+      "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+      "urls": [
+        "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cafbd9de867b2cf2563497b596504638c800036762b4211ee0e4ae8c36434f29"
+      ],
+      "observations": [
+        {
+          "input_id": "7611388fca9bc9b28c1ae586502c4f2e111edb0999ae6b034474744891992aeb",
+          "version": "cafbd9de867b2cf2563497b596504638c800036762b4211ee0e4ae8c36434f29",
+          "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7611388fca9bc9b28c1ae586502c4f2e111edb0999ae6b034474744891992aeb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS具体原页不可访问，未取得可核读同一事件原文。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T22:10:50+00:00",
+      "first_seen_at": "2026-12-29T19:35:22+00:00"
     },
     {
       "lead_id": "lead:4fe9d796d41a1de646602225",
@@ -986,6 +676,84 @@
       "first_seen_at": "2026-12-29T19:35:22+00:00"
     },
     {
+      "lead_id": "lead:d77ee63cf6892fffb5694489",
+      "title": "Russia Launches Information Attack on Zaporizhzhia Residents, Counter-Disinformation Centre Says",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56742_russia_launches_information.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8e3e8ce2cd2eb352e5d40dc83c026b898364861a4b480613f3e2d2e7946aae50"
+      ],
+      "observations": [
+        {
+          "input_id": "7d67c5ee5a5d1a4b4049d80c39f09e696d2123c71849a3bc6ce80323f21aed54",
+          "version": "8e3e8ce2cd2eb352e5d40dc83c026b898364861a4b480613f3e2d2e7946aae50",
+          "title": "Russia Launches Information Attack on Zaporizhzhia Residents, Counter-Disinformation Centre Says",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7d67c5ee5a5d1a4b4049d80c39f09e696d2123c71849a3bc6ce80323f21aed54"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "LB.ua具体原文不可访问，未核实反虚假信息机构具体说法。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T19:35:22+00:00",
+      "first_seen_at": "2026-12-29T19:35:22+00:00"
+    },
+    {
+      "lead_id": "lead:f550cd969149b8f6252a3cb5",
+      "title": "Falana plans protest at US Embassy over Cuba attack",
+      "urls": [
+        "https://punchng.com/falana-plans-protest-at-us-embassy-over-reported-cuba-attack/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0c6549647ee0c3c1eea7997266b091f64633a7223c09888cc7f2bc6c045f5981"
+      ],
+      "observations": [
+        {
+          "input_id": "98a186a0e5c29a2a0bc826e5e3177aadf4a535f4eb43de2c4a85a2fca928abca",
+          "version": "0c6549647ee0c3c1eea7997266b091f64633a7223c09888cc7f2bc6c045f5981",
+          "title": "Falana plans protest at US Embassy over Cuba attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "98a186a0e5c29a2a0bc826e5e3177aadf4a535f4eb43de2c4a85a2fca928abca"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PUNCH原页不可访问，未核实抗议计划的日期、主体和是否实际举行。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T19:35:22+00:00",
+      "first_seen_at": "2026-12-29T19:35:22+00:00"
+    },
+    {
       "lead_id": "lead:d8513efc6285e31293c0e16b",
       "title": "Two Killed, Five Injured in Russian Attacks on Dnipropetrovsk Region",
       "urls": [
@@ -1025,6 +793,162 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-28T18:55:52+00:00",
       "first_seen_at": "2026-12-28T18:55:52+00:00"
+    },
+    {
+      "lead_id": "lead:426e7f73dff5465bbf449ca4",
+      "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+      "urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3c82ad8fce7767011ef281234e32005358b471832d2e45d0fe45ea50577615fb"
+      ],
+      "observations": [
+        {
+          "input_id": "96dea33301ee5b900220b81c807b2a826cd68b1589cec91659aa4d9af0f8f58f",
+          "version": "3c82ad8fce7767011ef281234e32005358b471832d2e45d0fe45ea50577615fb",
+          "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "96dea33301ee5b900220b81c807b2a826cd68b1589cec91659aa4d9af0f8f58f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台直播页访问失败，路透社其他原文已用于古巴事件，但无法检查此直播页是否有独立新增节点。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T12:35:52+00:00",
+      "first_seen_at": "2026-12-28T12:35:52+00:00"
+    },
+    {
+      "lead_id": "lead:6eb5a205d6086043115b66f2",
+      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "dd5dc85c984227f43aefc202c3065f80260fb7ef59d4e147a093d02f98618af7"
+      ],
+      "observations": [
+        {
+          "input_id": "dc9e665bf66181b9e91b3eabd8d195caedd69487d55941599faad46c2cd1e494",
+          "version": "dd5dc85c984227f43aefc202c3065f80260fb7ef59d4e147a093d02f98618af7",
+          "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "dc9e665bf66181b9e91b3eabd8d195caedd69487d55941599faad46c2cd1e494"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台具体视频无法访问，未核实讲话完整内容。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T12:35:52+00:00",
+      "first_seen_at": "2026-12-28T12:35:52+00:00"
+    },
+    {
+      "lead_id": "lead:826f879836dbdcf6db0e3281",
+      "title": "Gunmen kill 10 in fresh Benue attack",
+      "urls": [
+        "https://punchng.com/gunmen-kill-10-in-fresh-benue-attack/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f2f667ddc3a5184221e69ffe988bdd3ef3c9695420d6d2160ef85f67d03bcce4"
+      ],
+      "observations": [
+        {
+          "input_id": "de34cc7abf597479ef783a504eb8101835abf284a4fe61cd516a64f245fe2422",
+          "version": "f2f667ddc3a5184221e69ffe988bdd3ef3c9695420d6d2160ef85f67d03bcce4",
+          "title": "Gunmen kill 10 in fresh Benue attack",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "de34cc7abf597479ef783a504eb8101835abf284a4fe61cd516a64f245fe2422"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PUNCH原页本次可读，但居民、地方政府及警方所报死亡数相互不同，警方未确认责任人。暂缓确切数字及袭击者归属，待警方进一步通报。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T06:35:49+00:00",
+      "first_seen_at": "2026-12-28T03:41:57+00:00"
+    },
+    {
+      "lead_id": "lead:47b2e3943a1214240dcb9871",
+      "title": "AL, BCL activists attack Fatikchhari Police Station",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/al-bcl-activists-attack-fatikchhari-police-station-4371671"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6f73f63cf0b1ed30ac4c208902d7280884c41e14cfc957103ce8b00f6659558a"
+      ],
+      "observations": [
+        {
+          "input_id": "696552ce3a1e3d8924a07a731d9fd18c798d7b6c48da823b61de723d8e0f76dd",
+          "version": "6f73f63cf0b1ed30ac4c208902d7280884c41e14cfc957103ce8b00f6659558a",
+          "title": "AL, BCL activists attack Fatikchhari Police Station",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "696552ce3a1e3d8924a07a731d9fd18c798d7b6c48da823b61de723d8e0f76dd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "Daily Star具体正文仍无法访问，未核实警局事件责任归属。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T06:05:10+00:00",
+      "first_seen_at": "2026-12-28T06:05:10+00:00"
     },
     {
       "lead_id": "lead:4aafd963d3c8c20c0122e6f1",
@@ -1462,6 +1386,45 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-27T11:36:11+00:00",
       "first_seen_at": "2026-12-27T11:36:11+00:00"
+    },
+    {
+      "lead_id": "lead:3222e930a1cddd3ccf7423a3",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2"
+      ],
+      "observations": [
+        {
+          "input_id": "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2",
+          "version": "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2",
+          "title": "Israel releases footage of deadly airstrike in southern Syria",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频页仍不可访问，未核实具体事件对应与内容。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:41+00:00",
+      "first_seen_at": "2026-12-27T05:31:41+00:00"
     },
     {
       "lead_id": "lead:311845471d7636c7ca296585",
@@ -44408,45 +44371,6 @@
       ],
       "candidate_ids": [
         "2463e33374c04ff84ecb8fb86f426dfbf1c3b2bffc7bf3b029e1cd9f91ef9dfa"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-30T15:59:22+00:00",
-      "first_seen_at": "2026-12-30T15:59:22+00:00"
-    },
-    {
-      "lead_id": "lead:84b751107a757a74ee5cdcbc",
-      "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-      "urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d964e04d5c4a124436908138244d8ba0ffd57fc936f8754e6811e064027522b0"
-      ],
-      "observations": [
-        {
-          "input_id": "95d691c8d32840fe7b38f4ef52816fd1f9c7c922137c7229f3a1bea87315f682",
-          "version": "d964e04d5c4a124436908138244d8ba0ffd57fc936f8754e6811e064027522b0",
-          "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "95d691c8d32840fe7b38f4ef52816fd1f9c7c922137c7229f3a1bea87315f682"
       ],
       "channels": [
         "discovery"
@@ -140550,6 +140474,84 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-28T18:55:52+00:00",
+      "first_seen_at": "2026-12-28T18:55:52+00:00"
+    },
+    {
+      "lead_id": "lead:d4dbfba56e4a6ddcd868ca58",
+      "title": "Egypt: Mada Masr case highlights press freedom crackdown",
+      "urls": [
+        "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "56172ed56302a682f195350350cd4ffa3e5e3edd7960975c82853bacfabeb776"
+      ],
+      "observations": [
+        {
+          "input_id": "5111d2e983399b4cc00779bfc21b2da2d85e19a4230d644d35da86ad37f5720a",
+          "version": "56172ed56302a682f195350350cd4ffa3e5e3edd7960975c82853bacfabeb776",
+          "title": "Egypt: Mada Masr case highlights press freedom crackdown",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5111d2e983399b4cc00779bfc21b2da2d85e19a4230d644d35da86ad37f5720a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "DW原文打不开，替代Dukagjini仅转引较早报道且未登记，12月30日上诉结果尚未发生或未获证据。",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-28T18:55:52+00:00",
+      "first_seen_at": "2026-12-28T18:55:52+00:00"
+    },
+    {
+      "lead_id": "lead:d807d94dadb04bdf7d970efd",
+      "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+      "urls": [
+        "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b8858dda54b39f9c52af296b4a19f662c3b352c670b4e2d04f217343db79276f"
+      ],
+      "observations": [
+        {
+          "input_id": "e5bdd4c91612a2f6993c385723228db44bad5be445c0d96d156fe68c0553ea7a",
+          "version": "b8858dda54b39f9c52af296b4a19f662c3b352c670b4e2d04f217343db79276f",
+          "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "e5bdd4c91612a2f6993c385723228db44bad5be445c0d96d156fe68c0553ea7a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-30T22:55:25.062000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -1177743,6 +1177745,517 @@
       "first_seen_at": null
     },
     {
+      "lead_id": "lead:05ec5685ea78a7f6a607a656",
+      "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+      "urls": [
+        "https://www.dawn.com/news/2054772/5-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2d3334ab48109d0647ca84f50c505a065239f42f04742a1feb60f068920a8f2f"
+      ],
+      "observations": [
+        {
+          "input_id": "c4eedf710297bbcd1290011166266f98645cb4f32d52ab45327d9a91556051d4",
+          "version": "2d3334ab48109d0647ca84f50c505a065239f42f04742a1feb60f068920a8f2f",
+          "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "c4eedf710297bbcd1290011166266f98645cb4f32d52ab45327d9a91556051d4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:1386a76143df7fcd98873d7b",
+      "title": "Ukraine war: New Year ceasefire begins after POW swap",
+      "urls": [
+        "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "58f9e6630ee1527438be9b35f70ab7c61e0cd4b163b36453070798d1f9ff4032"
+      ],
+      "observations": [
+        {
+          "input_id": "a04391c63a5af856ae92403b1fa1c36fd55ffccec8cb6b2c12966e45041a201c",
+          "version": "58f9e6630ee1527438be9b35f70ab7c61e0cd4b163b36453070798d1f9ff4032",
+          "title": "Ukraine war: New Year ceasefire begins after POW swap",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a04391c63a5af856ae92403b1fa1c36fd55ffccec8cb6b2c12966e45041a201c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "DW原页无法访问；已另核读阿纳多卢及乌军停火公告，但DW具体换俘报道范围仍未核读，停火已另行交接。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:604c28cde4eb42e4e4c149d9",
+      "title": "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-11-injured-in-israeli-attacks-in-gaza-despite-ceasefire/4176171"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "46386a0c68f3ab0494b108eba5ac8e8eefabe81f518388b19b84a6617439eea2"
+      ],
+      "observations": [
+        {
+          "input_id": "15153b964a5a7defb44b2157728b485ce558b4cbcaac52e4c6b3774f4ece66fb",
+          "version": "46386a0c68f3ab0494b108eba5ac8e8eefabe81f518388b19b84a6617439eea2",
+          "title": "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "15153b964a5a7defb44b2157728b485ce558b4cbcaac52e4c6b3774f4ece66fb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [
+        "20261230-gaza-medical-source-casualty-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:7cf8c84ab3b587683be7ffcd",
+      "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6aea17a85ab82af4be542929c5b94c6a93d3c2fec2e7215e7ad84068e342228e"
+      ],
+      "observations": [
+        {
+          "input_id": "bca9f81ae6ea377447dd87108202a7571f5ed19c10610217bf12b4bb67dce7b4",
+          "version": "6aea17a85ab82af4be542929c5b94c6a93d3c2fec2e7215e7ad84068e342228e",
+          "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bca9f81ae6ea377447dd87108202a7571f5ed19c10610217bf12b4bb67dce7b4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "ABC原文访问失败；标题为解释稿，未取得具体新事实，不能确认是否与既有古巴事件重叠。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:9c2cfa75ff2e74a48baf44da",
+      "title": "Photo Russian Attack on Zaporizhzhia Leaves One Injured",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/30/56968_russian_attack_zaporizhzhia.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "74f669341c49eeb84e964f6a623e2b75dee4ca794107175d2a020f513659ebdd"
+      ],
+      "observations": [
+        {
+          "input_id": "6516ba9ca210aaf06f06f0775756ced4fd436764fee5ce41bae12469ca9b6dbd",
+          "version": "74f669341c49eeb84e964f6a623e2b75dee4ca794107175d2a020f513659ebdd",
+          "title": "Photo Russian Attack on Zaporizhzhia Leaves One Injured",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "6516ba9ca210aaf06f06f0775756ced4fd436764fee5ce41bae12469ca9b6dbd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "LB.ua原文访问失败；既有扎波罗热事件需核对日期与地点，未能核实该条增量。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:9e62be82c35888a6d5a0d6bc",
+      "title": "New Year's ceasefire between Russia, Ukraine goes into effect",
+      "urls": [
+        "https://www.aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "06dc35d8c3f2cf4a32145ae2cb5f84af0ee97aa394e1a1e035e2dd49d370c02f"
+      ],
+      "observations": [
+        {
+          "input_id": "73c71404f1a8f628700a45754677804303d16d033a6baa8467209aac7a61216e",
+          "version": "06dc35d8c3f2cf4a32145ae2cb5f84af0ee97aa394e1a1e035e2dd49d370c02f",
+          "title": "New Year's ceasefire between Russia, Ukraine goes into effect",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "73c71404f1a8f628700a45754677804303d16d033a6baa8467209aac7a61216e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [
+        "20261230-russia-ukraine-new-year-ceasefire-start"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:9e8df7e74a4637e021e4856f",
+      "title": "Evacuation orders lifted in Hawai'i after brush fire",
+      "urls": [
+        "https://www.rnz.co.nz/news/pacific/3387094/evacuation-orders-lifted-in-hawai-i-after-brush-fire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cdeecfb11c6542f69070e60a0059796021cb11d85744af2fdbdc842576907c20"
+      ],
+      "observations": [
+        {
+          "input_id": "b18cda15f48a932009715015f3a2a90e6df5fa15bd2cfacbb16ef124fefb7635",
+          "version": "cdeecfb11c6542f69070e60a0059796021cb11d85744af2fdbdc842576907c20",
+          "title": "Evacuation orders lifted in Hawai'i after brush fire",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "b18cda15f48a932009715015f3a2a90e6df5fa15bd2cfacbb16ef124fefb7635"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "RNZ原文访问失败，检索RNZ域名受robots阻止；未核准撤离解除具体时间。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:cd92757fd8a45d9381bf6860",
+      "title": "Yemen urges international action to lift Houthi siege of Taiz, sanction group’s leaders",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/yemen-urges-international-action-to-lift-houthi-siege-of-taiz-sanction-group-s-leaders/4176167"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cf8c3e0cd171b2a450a9bf1b518a2efd08c4fa4dd2aecd4810879b03014dafa3"
+      ],
+      "observations": [
+        {
+          "input_id": "e6e0758d59e38299749d526d0d9a5592be040c7d9ba5886fcef85678c8acf3f4",
+          "version": "cf8c3e0cd171b2a450a9bf1b518a2efd08c4fa4dd2aecd4810879b03014dafa3",
+          "title": "Yemen urges international action to lift Houthi siege of Taiz, sanction group’s leaders",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "e6e0758d59e38299749d526d0d9a5592be040c7d9ba5886fcef85678c8acf3f4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:d62f9144f32365ef3e45b540",
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3594f7dbab8e8c5d74bd2c67f19dec498465f930c484d31ec7f46f58c21271bd"
+      ],
+      "observations": [
+        {
+          "input_id": "1855a4ee444138e3c241bd4327af089b3f5484bcc3bb35efa0983642e6fa7561",
+          "version": "3594f7dbab8e8c5d74bd2c67f19dec498465f930c484d31ec7f46f58c21271bd",
+          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1855a4ee444138e3c241bd4327af089b3f5484bcc3bb35efa0983642e6fa7561"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:eba11c6593f83eb29f23f425",
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "urls": [
+        "https://www.channelnewsasia.com/world/cuba-vows-never-kneel-us-in-wake-airstrike-6743576"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a5c457cce5f58505e5307fa0f5ffcab6fbb652ff2fc2d9097e132be268cb4567"
+      ],
+      "observations": [
+        {
+          "input_id": "04b66dff4cc190b8eabf17a9eebaff476636c3bcc962cf5378c91b79a5f5f73c",
+          "version": "a5c457cce5f58505e5307fa0f5ffcab6fbb652ff2fc2d9097e132be268cb4567",
+          "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "04b66dff4cc190b8eabf17a9eebaff476636c3bcc962cf5378c91b79a5f5f73c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "CNA原文经搜索替代入口已打开，尚需对照古巴既有长篇合并稿以避免覆盖和重复，未在本批批准。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:f0f1851148f059b6aa3c51c6",
+      "title": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs",
+      "urls": [
+        "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6ba87d2a84a2ee413b0cd8dce2a884923f9f01ee9919ffccad8bdaab87d1748c"
+      ],
+      "observations": [
+        {
+          "input_id": "040fddc22a8456d4b83eb202a7037a107a8afc4995048cca0900a736c9358307",
+          "version": "6ba87d2a84a2ee413b0cd8dce2a884923f9f01ee9919ffccad8bdaab87d1748c",
+          "title": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "040fddc22a8456d4b83eb202a7037a107a8afc4995048cca0900a736c9358307"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "CBC原文访问失败，尚无具体数据或新增事实可比对。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:f79cc5be13f37ac45276bc34",
+      "title": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
+      "urls": [
+        "https://news.maritime-executive.com/article/indian-crew-refuses-to-rejoin-sanctioned-tanker-in-yemen-after-saudi-attack"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8b9454d42d553680a3bc17412f17233d65bba9f2cdb8c2d8db61614c5972816c"
+      ],
+      "observations": [
+        {
+          "input_id": "4f6052f7316e0c02de1d8323d8d79053503bd30f7252774d98296652791254a2",
+          "version": "8b9454d42d553680a3bc17412f17233d65bba9f2cdb8c2d8db61614c5972816c",
+          "title": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4f6052f7316e0c02de1d8323d8d79053503bd30f7252774d98296652791254a2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Maritime Executive原文访问失败，未核实船员及事件阶段。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
+      "lead_id": "lead:fcc17fb31c84dfbe3b7caba4",
+      "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+      "urls": [
+        "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093?cmp=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5322a051ef0114a3c0eb1901561b237e29676f7f21e95ba86f20f06783ea4535"
+      ],
+      "observations": [
+        {
+          "input_id": "4a27436b8875625e82d10218ace753f7d4dddaa6cf7cde1fbac40523b7f7912f",
+          "version": "5322a051ef0114a3c0eb1901561b237e29676f7f21e95ba86f20f06783ea4535",
+          "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4a27436b8875625e82d10218ace753f7d4dddaa6cf7cde1fbac40523b7f7912f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "CBC原文访问失败；另查半岛电视台关于袭击和跨年停火的报道，既有基辅事件已覆盖部分事实，CBC独立增量未核实。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T21:59:42+00:00",
+      "first_seen_at": "2026-12-30T21:59:42+00:00"
+    },
+    {
       "lead_id": "lead:08bfc403db2998a7b6097dc9",
       "title": "5 killed in attack on Pakistan police vehicle",
       "urls": [
@@ -1179210,84 +1179723,6 @@
       "first_seen_at": "2026-12-30T04:28:02+00:00"
     },
     {
-      "lead_id": "lead:0bc1b2ededbbbe2f274798f4",
-      "title": "'Arrogance, brutality': Iranian supreme leader slams US attack on Cuba",
-      "urls": [
-        "https://www.aa.com.tr/en/world/arrogance-brutality-iranian-supreme-leader-slams-us-attack-on-cuba/4175099"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f8ec03037f3fe0062cf58540f158bce6fe637db4d58e6160807f82f664a9235c"
-      ],
-      "observations": [
-        {
-          "input_id": "aa794acbefd5dc6f68f7129d478b8aebc0d4f7a15d87539a84fdaf8c0339ad56",
-          "version": "f8ec03037f3fe0062cf58540f158bce6fe637db4d58e6160807f82f664a9235c",
-          "title": "'Arrogance, brutality': Iranian supreme leader slams US attack on Cuba",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "aa794acbefd5dc6f68f7129d478b8aebc0d4f7a15d87539a84fdaf8c0339ad56"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T22:10:52+00:00",
-      "first_seen_at": "2026-12-29T22:10:52+00:00"
-    },
-    {
-      "lead_id": "lead:7bd0e246e405ee1d143dca04",
-      "title": "Trump had no warning of imminent Cuban attack before ordering strikes, incoming White House press secretary says",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/trump-had-no-warning-of-imminent-cuban-attack-before-ordering-strikes-incoming-white-house-press-secretary-says/4175062"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "35c3d04701ecc024f6594e2a95b3cb811cf5f46e31addc4768a27d4ef46c7e1c"
-      ],
-      "observations": [
-        {
-          "input_id": "11416a20672470a897a14cf222829dfa368aa1e78a9e18ba2305a125dea0b2be",
-          "version": "35c3d04701ecc024f6594e2a95b3cb811cf5f46e31addc4768a27d4ef46c7e1c",
-          "title": "Trump had no warning of imminent Cuban attack before ordering strikes, incoming White House press secretary says",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "11416a20672470a897a14cf222829dfa368aa1e78a9e18ba2305a125dea0b2be"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "安纳多卢该具体报道原URL访问失败；路透社替代原文证实匿名官员对能力判断的说法，已并入古巴事件，但未核实此条所指候任新闻秘书关于没有迫在眉睫攻击警报的直接原话。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T22:10:52+00:00",
-      "first_seen_at": "2026-12-29T22:10:52+00:00"
-    },
-    {
       "lead_id": "lead:c4a146f750ea52b88d399d8e",
       "title": "Yemen’s Houthis claim 4 attacks on Saudi energy facilities, airport",
       "urls": [
@@ -1179327,84 +1179762,6 @@
       "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-29T22:10:52+00:00",
       "first_seen_at": "2026-12-29T22:10:52+00:00"
-    },
-    {
-      "lead_id": "lead:37613133f877a26c8159597d",
-      "title": "El ministro de Defensa, Rafael Belaunde, dispuso en las últimas horas, a través de la Fuerza Aérea del Perú, la evacuación aeromédica de dos bebés y una gestante que habían quedaron varados ante la interrupción de varios tramos de la Panamericana Norte, en la provincia de Talara, Piura, debido a las intensas lluvias.",
-      "urls": [
-        "https://elperuano.pe/noticia/312164-disponen-evacuacion-aeromedica-de-dos-bebes-y-una-gestante-varadas-por-vias-afectadas"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6dfac89707a49ed637a316c546ed84b2c327fab42ef25154f8c5130333e0c3d3"
-      ],
-      "observations": [
-        {
-          "input_id": "7205ad026627bd6178d1ed3ee2b6f7fcb77d76deeb64c90379663757e94d3d2a",
-          "version": "6dfac89707a49ed637a316c546ed84b2c327fab42ef25154f8c5130333e0c3d3",
-          "title": "El ministro de Defensa, Rafael Belaunde, dispuso en las últimas horas, a través de la Fuerza Aérea del Perú, la evacuación aeromédica de dos bebés y una gestante que habían quedaron varados ante la interrupción de varios tramos de la Panamericana Norte, en la provincia de Talara, Piura, debido a las intensas lluvias.",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7205ad026627bd6178d1ed3ee2b6f7fcb77d76deeb64c90379663757e94d3d2a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "El Peruano医疗转运具体页面访问失败；Andina替代报道只列整体海空转运，没有核实这两名婴儿及孕妇的具体转运。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T22:10:50+00:00",
-      "first_seen_at": "2026-12-29T22:10:50+00:00"
-    },
-    {
-      "lead_id": "lead:bc9a943a102b79ff181bd2ae",
-      "title": "La presidenta de la república, Keiko Fujimori, presentó hoy un balance de las acciones que ejecuta el Gobierno por tierra, mar y aire para atender a la población afectada por el fenómeno El Niño, entre las que destacan la evacuación de personas, el traslado de ayuda humanitaria y los trabajos para restablecer la conectividad vial y el abastecimiento de agua.",
-      "urls": [
-        "https://elperuano.pe/noticia/312165-presidenta-fujimori-anuncia-medidas-para-atender-emergencias-por-lluvias-en-diversas-regiones-del-pais"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "15d5f6bed185c25f4476f2df94e5d890ed384dc41eff6b8137cc12a9a6d8af47"
-      ],
-      "observations": [
-        {
-          "input_id": "a9d7dce91dfcf45a1acf0bce28a05b28d8e742db09f05d0d8f687de8584bf696",
-          "version": "15d5f6bed185c25f4476f2df94e5d890ed384dc41eff6b8137cc12a9a6d8af47",
-          "title": "La presidenta de la república, Keiko Fujimori, presentó hoy un balance de las acciones que ejecuta el Gobierno por tierra, mar y aire para atender a la población afectada por el fenómeno El Niño, entre las que destacan la evacuación de personas, el traslado de ayuda humanitaria y los trabajos para restablecer la conectividad vial y el abastecimiento de agua.",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "a9d7dce91dfcf45a1acf0bce28a05b28d8e742db09f05d0d8f687de8584bf696"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "El Peruano原页及检索结果链接均无法打开；Andina核读到总统另行公布撤离总数，但并非195个紧急状态区的同篇报告，未完成核心数字核对。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T22:10:50+00:00",
-      "first_seen_at": "2026-12-29T22:10:50+00:00"
     },
     {
       "lead_id": "lead:c5d8f82af7077397a5299576",
@@ -1179448,10 +1179805,10 @@
       "first_seen_at": "2026-12-29T22:10:50+00:00"
     },
     {
-      "lead_id": "lead:db7cdfd795e7c990908e015e",
-      "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+      "lead_id": "lead:1367282deba38d7d07bed6ff",
+      "title": "Protests erupt across US against attack on Cuba",
       "urls": [
-        "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -1179459,32 +1179816,32 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cafbd9de867b2cf2563497b596504638c800036762b4211ee0e4ae8c36434f29"
+        "1fb83ef2a76667ea572e12d5da2cdcf85d539b323ad974d48cfdc2aa5c6490d6"
       ],
       "observations": [
         {
-          "input_id": "7611388fca9bc9b28c1ae586502c4f2e111edb0999ae6b034474744891992aeb",
-          "version": "cafbd9de867b2cf2563497b596504638c800036762b4211ee0e4ae8c36434f29",
-          "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+          "input_id": "d440c0e602c839154b68c77c66f6107f513a158b96f933e270defe9383f06407",
+          "version": "1fb83ef2a76667ea572e12d5da2cdcf85d539b323ad974d48cfdc2aa5c6490d6",
+          "title": "Protests erupt across US against attack on Cuba",
           "needs_review": false,
           "decision": "held"
         }
       ],
       "candidate_ids": [
-        "7611388fca9bc9b28c1ae586502c4f2e111edb0999ae6b034474744891992aeb"
+        "d440c0e602c839154b68c77c66f6107f513a158b96f933e270defe9383f06407"
       ],
       "channels": [
         "discovery"
       ],
       "status": "held",
-      "reason": "PBS具体原页不可访问，未取得可核读同一事件原文。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
+      "reason": "半岛电视台视频原页访问失败；未取得视频文字或可靠活动统计，不能确认报道范围。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T22:10:50+00:00",
-      "first_seen_at": "2026-12-29T19:35:22+00:00"
+      "latest_observed_at": "2026-12-29T19:35:28+00:00",
+      "first_seen_at": "2026-12-29T19:35:28+00:00"
     },
     {
       "lead_id": "lead:fed7167eb17fe72b94fb7828",
@@ -1179690,45 +1180047,6 @@
       "first_seen_at": "2026-12-29T19:35:22+00:00"
     },
     {
-      "lead_id": "lead:d77ee63cf6892fffb5694489",
-      "title": "Russia Launches Information Attack on Zaporizhzhia Residents, Counter-Disinformation Centre Says",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56742_russia_launches_information.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8e3e8ce2cd2eb352e5d40dc83c026b898364861a4b480613f3e2d2e7946aae50"
-      ],
-      "observations": [
-        {
-          "input_id": "7d67c5ee5a5d1a4b4049d80c39f09e696d2123c71849a3bc6ce80323f21aed54",
-          "version": "8e3e8ce2cd2eb352e5d40dc83c026b898364861a4b480613f3e2d2e7946aae50",
-          "title": "Russia Launches Information Attack on Zaporizhzhia Residents, Counter-Disinformation Centre Says",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "7d67c5ee5a5d1a4b4049d80c39f09e696d2123c71849a3bc6ce80323f21aed54"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "LB.ua具体原文不可访问，未核实反虚假信息机构具体说法。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T19:35:22+00:00",
-      "first_seen_at": "2026-12-29T19:35:22+00:00"
-    },
-    {
       "lead_id": "lead:ed47ee905b67fdd60d173880",
       "title": "President Mahama to cut sod for Ghana's biggest power plant in January",
       "urls": [
@@ -1179766,45 +1180084,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-29T19:35:22+00:00",
-      "first_seen_at": "2026-12-29T19:35:22+00:00"
-    },
-    {
-      "lead_id": "lead:f550cd969149b8f6252a3cb5",
-      "title": "Falana plans protest at US Embassy over Cuba attack",
-      "urls": [
-        "https://punchng.com/falana-plans-protest-at-us-embassy-over-reported-cuba-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0c6549647ee0c3c1eea7997266b091f64633a7223c09888cc7f2bc6c045f5981"
-      ],
-      "observations": [
-        {
-          "input_id": "98a186a0e5c29a2a0bc826e5e3177aadf4a535f4eb43de2c4a85a2fca928abca",
-          "version": "0c6549647ee0c3c1eea7997266b091f64633a7223c09888cc7f2bc6c045f5981",
-          "title": "Falana plans protest at US Embassy over Cuba attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "98a186a0e5c29a2a0bc826e5e3177aadf4a535f4eb43de2c4a85a2fca928abca"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "PUNCH原页不可访问，未核实抗议计划的日期、主体和是否实际举行。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-29T19:35:22+00:00",
       "first_seen_at": "2026-12-29T19:35:22+00:00"
     },
@@ -1182477,45 +1182756,6 @@
       "first_seen_at": "2026-12-28T12:35:52+00:00"
     },
     {
-      "lead_id": "lead:426e7f73dff5465bbf449ca4",
-      "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
-      "urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3c82ad8fce7767011ef281234e32005358b471832d2e45d0fe45ea50577615fb"
-      ],
-      "observations": [
-        {
-          "input_id": "96dea33301ee5b900220b81c807b2a826cd68b1589cec91659aa4d9af0f8f58f",
-          "version": "3c82ad8fce7767011ef281234e32005358b471832d2e45d0fe45ea50577615fb",
-          "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "96dea33301ee5b900220b81c807b2a826cd68b1589cec91659aa4d9af0f8f58f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台直播页访问失败，路透社其他原文已用于古巴事件，但无法检查此直播页是否有独立新增节点。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:52+00:00",
-      "first_seen_at": "2026-12-28T12:35:52+00:00"
-    },
-    {
       "lead_id": "lead:49cab7ca0e3b9244c3b15803",
       "title": "German politicians denounce US attack on Cuba as violation of international law",
       "urls": [
@@ -1182592,45 +1182832,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T12:35:52+00:00",
       "first_seen_at": "2026-12-27T15:16:00+00:00"
-    },
-    {
-      "lead_id": "lead:6eb5a205d6086043115b66f2",
-      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "dd5dc85c984227f43aefc202c3065f80260fb7ef59d4e147a093d02f98618af7"
-      ],
-      "observations": [
-        {
-          "input_id": "dc9e665bf66181b9e91b3eabd8d195caedd69487d55941599faad46c2cd1e494",
-          "version": "dd5dc85c984227f43aefc202c3065f80260fb7ef59d4e147a093d02f98618af7",
-          "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "dc9e665bf66181b9e91b3eabd8d195caedd69487d55941599faad46c2cd1e494"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台具体视频无法访问，未核实讲话完整内容。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:52+00:00",
-      "first_seen_at": "2026-12-28T12:35:52+00:00"
     },
     {
       "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
@@ -1182711,45 +1182912,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T12:35:51+00:00",
       "first_seen_at": "2026-12-28T12:35:51+00:00"
-    },
-    {
-      "lead_id": "lead:826f879836dbdcf6db0e3281",
-      "title": "Gunmen kill 10 in fresh Benue attack",
-      "urls": [
-        "https://punchng.com/gunmen-kill-10-in-fresh-benue-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f2f667ddc3a5184221e69ffe988bdd3ef3c9695420d6d2160ef85f67d03bcce4"
-      ],
-      "observations": [
-        {
-          "input_id": "de34cc7abf597479ef783a504eb8101835abf284a4fe61cd516a64f245fe2422",
-          "version": "f2f667ddc3a5184221e69ffe988bdd3ef3c9695420d6d2160ef85f67d03bcce4",
-          "title": "Gunmen kill 10 in fresh Benue attack",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "de34cc7abf597479ef783a504eb8101835abf284a4fe61cd516a64f245fe2422"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "PUNCH原页本次可读，但居民、地方政府及警方所报死亡数相互不同，警方未确认责任人。暂缓确切数字及袭击者归属，待警方进一步通报。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T06:35:49+00:00",
-      "first_seen_at": "2026-12-28T03:41:57+00:00"
     },
     {
       "lead_id": "lead:0503016264bfb3110b135f44",
@@ -1182865,45 +1183027,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-29T09:07:15.083000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T06:05:10+00:00",
-      "first_seen_at": "2026-12-28T06:05:10+00:00"
-    },
-    {
-      "lead_id": "lead:47b2e3943a1214240dcb9871",
-      "title": "AL, BCL activists attack Fatikchhari Police Station",
-      "urls": [
-        "https://www.thedailystar.net/news/crime-justice/news/al-bcl-activists-attack-fatikchhari-police-station-4371671"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6f73f63cf0b1ed30ac4c208902d7280884c41e14cfc957103ce8b00f6659558a"
-      ],
-      "observations": [
-        {
-          "input_id": "696552ce3a1e3d8924a07a731d9fd18c798d7b6c48da823b61de723d8e0f76dd",
-          "version": "6f73f63cf0b1ed30ac4c208902d7280884c41e14cfc957103ce8b00f6659558a",
-          "title": "AL, BCL activists attack Fatikchhari Police Station",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "696552ce3a1e3d8924a07a731d9fd18c798d7b6c48da823b61de723d8e0f76dd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "Daily Star具体正文仍无法访问，未核实警局事件责任归属。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1184955,45 +1185078,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T05:31:41+00:00",
-      "first_seen_at": "2026-12-27T05:31:41+00:00"
-    },
-    {
-      "lead_id": "lead:3222e930a1cddd3ccf7423a3",
-      "title": "Israel releases footage of deadly airstrike in southern Syria",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2"
-      ],
-      "observations": [
-        {
-          "input_id": "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2",
-          "version": "0e438d1a19cbedc33c6d1acc255dde1a3cab6535ef9df02732d11343f9652dc2",
-          "title": "Israel releases footage of deadly airstrike in southern Syria",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台视频页仍不可访问，未核实具体事件对应与内容。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-27T05:31:41+00:00",
       "first_seen_at": "2026-12-27T05:31:41+00:00"
     },
@@ -1208684,45 +1208768,6 @@
       "first_seen_at": "2026-12-28T18:55:52+00:00"
     },
     {
-      "lead_id": "lead:d4dbfba56e4a6ddcd868ca58",
-      "title": "Egypt: Mada Masr case highlights press freedom crackdown",
-      "urls": [
-        "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "56172ed56302a682f195350350cd4ffa3e5e3edd7960975c82853bacfabeb776"
-      ],
-      "observations": [
-        {
-          "input_id": "5111d2e983399b4cc00779bfc21b2da2d85e19a4230d644d35da86ad37f5720a",
-          "version": "56172ed56302a682f195350350cd4ffa3e5e3edd7960975c82853bacfabeb776",
-          "title": "Egypt: Mada Masr case highlights press freedom crackdown",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5111d2e983399b4cc00779bfc21b2da2d85e19a4230d644d35da86ad37f5720a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "DW原文打不开，替代Dukagjini仅转引较早报道且未登记，12月30日上诉结果尚未发生或未获证据。",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-28T18:55:52+00:00",
-      "first_seen_at": "2026-12-28T18:55:52+00:00"
-    },
-    {
       "lead_id": "lead:d5d95177a3aeab21292d1dc2",
       "title": "Ousted AL trying to destabilise the country - Says Speaker Hafiz Uddin",
       "urls": [
@@ -1208793,45 +1208838,6 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-30T23:04:43.326000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-28T18:55:52+00:00",
-      "first_seen_at": "2026-12-28T18:55:52+00:00"
-    },
-    {
-      "lead_id": "lead:d807d94dadb04bdf7d970efd",
-      "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
-      "urls": [
-        "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b8858dda54b39f9c52af296b4a19f662c3b352c670b4e2d04f217343db79276f"
-      ],
-      "observations": [
-        {
-          "input_id": "e5bdd4c91612a2f6993c385723228db44bad5be445c0d96d156fe68c0553ea7a",
-          "version": "b8858dda54b39f9c52af296b4a19f662c3b352c670b4e2d04f217343db79276f",
-          "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "e5bdd4c91612a2f6993c385723228db44bad5be445c0d96d156fe68c0553ea7a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-30T22:55:25.062000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

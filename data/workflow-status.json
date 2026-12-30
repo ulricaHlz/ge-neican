@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:53:46+00:00",
+  "generated_at": "2026-12-30T22:56:58+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 68,
-      "pending": 29517,
-      "processed": 1036,
-      "recheck_due": 243,
-      "retry_due": 383,
-      "update_candidate": 35
+      "held": 65,
+      "pending": 29503,
+      "processed": 1039,
+      "recheck_due": 245,
+      "retry_due": 394,
+      "update_candidate": 36
     },
-    "generated_at": "2026-12-30T22:53:46+00:00",
+    "generated_at": "2026-12-30T22:56:58+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 462,
-      "due": 449,
+      "open": 470,
+      "due": 448,
       "closed": 371
     },
     "due_items": [
@@ -312,74 +312,112 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 437
+    "remaining_due": 436
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0650-morning-rotation-225241553.json",
-    "reviewed_at": "2026-12-30T22:52:41.553Z",
+    "audit_file": "data/editorial-runs/20261231-0650-morning-news-225551459.json",
+    "reviewed_at": "2026-12-30T22:55:51.459Z",
     "stored_event_ids": [
-      "20261226-china-miit-2027-industrial-priorities"
+      "20261230-brazil-caged-november-formal-employment",
+      "20261230-gaza-medical-source-casualty-report",
+      "20261230-lebanon-tripoli-israeli-strike-disputed-target",
+      "20261230-nigeria-flng-investment-presidency-statement",
+      "20261230-russia-ukraine-new-year-ceasefire-start",
+      "20261230-russia-us-ukraine-january-talks-proposal",
+      "20261230-yemen-taiz-missile-strike-disputed-responsibility"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:c80c434b7e4a1bf8f8271af7",
-        "reason": "核读12月25日阿纳多卢报道；29日已有同一发言人另一次战事汇总，二者统计期间及是否重叠不明确，暂不合并数字或另发。"
+        "lead_id": "lead:1386a76143df7fcd98873d7b",
+        "reason": "DW原页无法访问；已另核读阿纳多卢及乌军停火公告，但DW具体换俘报道范围仍未核读，停火已另行交接。"
+      },
+      {
+        "lead_id": "lead:7cf8c84ab3b587683be7ffcd",
+        "reason": "ABC原文访问失败；标题为解释稿，未取得具体新事实，不能确认是否与既有古巴事件重叠。"
+      },
+      {
+        "lead_id": "lead:9c2cfa75ff2e74a48baf44da",
+        "reason": "LB.ua原文访问失败；既有扎波罗热事件需核对日期与地点，未能核实该条增量。"
+      },
+      {
+        "lead_id": "lead:9e8df7e74a4637e021e4856f",
+        "reason": "RNZ原文访问失败，检索RNZ域名受robots阻止；未核准撤离解除具体时间。"
+      },
+      {
+        "lead_id": "lead:eba11c6593f83eb29f23f425",
+        "reason": "CNA原文经搜索替代入口已打开，尚需对照古巴既有长篇合并稿以避免覆盖和重复，未在本批批准。"
+      },
+      {
+        "lead_id": "lead:f0f1851148f059b6aa3c51c6",
+        "reason": "CBC原文访问失败，尚无具体数据或新增事实可比对。"
+      },
+      {
+        "lead_id": "lead:f79cc5be13f37ac45276bc34",
+        "reason": "Maritime Executive原文访问失败，未核实船员及事件阶段。"
+      },
+      {
+        "lead_id": "lead:fcc17fb31c84dfbe3b7caba4",
+        "reason": "CBC原文访问失败；另查半岛电视台关于袭击和跨年停火的报道，既有基辅事件已覆盖部分事实，CBC独立增量未核实。"
+      },
+      {
+        "lead_id": "lead:1367282deba38d7d07bed6ff",
+        "reason": "半岛电视台视频原页访问失败；未取得视频文字或可靠活动统计，不能确认报道范围。"
       }
     ],
-    "rejected_count": 4
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-31",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
+        "new_publications": 7,
+        "recent_new_events": 6,
         "older_backfills": 1,
-        "earlier_event_dates": 5,
-        "updated_events": 3,
+        "earlier_event_dates": 7,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "欧洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "大洋洲": {
         "new_publications": 2,
@@ -407,26 +445,32 @@
         "20261229-russia-ukraine-planned-pow-exchange",
         "20261229-ukraine-derhachi-electricity-outage",
         "20261229-ukraine-khortytsia-power-outage",
+        "20261230-russia-ukraine-new-year-ceasefire-start",
+        "20261230-russia-us-ukraine-january-talks-proposal",
         "20261230-ukraine-kyiv-attack-ahead-new-year-truce"
       ],
-      "distinct_events": 5,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
     "美以伊战区": {
-      "event_ids": [],
-      "distinct_events": 0,
-      "minimum_goal": 5,
-      "minimum_gap": 5
-    },
-    "胡塞沙特战区": {
       "event_ids": [
-        "20261230-yemen-dhale-airstrike-claim",
-        "20261230-yemen-taiz-missile-strike-disputed-responsibility"
+        "20261230-gaza-medical-source-casualty-report",
+        "20261230-lebanon-tripoli-israeli-strike-disputed-target"
       ],
       "distinct_events": 2,
       "minimum_goal": 5,
       "minimum_gap": 3
+    },
+    "胡塞沙特战区": {
+      "event_ids": [
+        "20261230-gaza-medical-source-casualty-report",
+        "20261230-yemen-dhale-airstrike-claim",
+        "20261230-yemen-taiz-missile-strike-disputed-responsibility"
+      ],
+      "distinct_events": 3,
+      "minimum_goal": 5,
+      "minimum_gap": 2
     }
   },
   "audio": {

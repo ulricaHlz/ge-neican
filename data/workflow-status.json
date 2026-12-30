@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:59:36+00:00",
+  "generated_at": "2026-12-30T01:04:20+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 73,
-      "pending": 28231,
-      "processed": 977,
-      "recheck_due": 232,
+      "held": 75,
+      "pending": 28226,
+      "processed": 978,
+      "recheck_due": 231,
       "retry_due": 369,
-      "update_candidate": 36
+      "update_candidate": 39
     },
-    "generated_at": "2026-12-30T00:59:36+00:00",
+    "generated_at": "2026-12-30T01:04:20+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 452,
+      "open": 454,
       "due": 429,
       "closed": 352
     },
@@ -315,63 +315,45 @@
     "remaining_due": 417
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-0850-review-b-1798592325641.json",
-    "reviewed_at": "2026-12-30T00:58:45.350Z",
+    "audit_file": "data/editorial-runs/20261230-0850-review-c-1798592607265.json",
+    "reviewed_at": "2026-12-30T01:03:26.724Z",
     "stored_event_ids": [
-      "20261226-ukraine-dnipro-energy-transport-outage",
-      "20261227-fiji-election-referendum-voter-registration-count",
-      "20261229-arab-league-ramadan-ceasefire-proposal",
-      "20261229-interpol-el-paccto-arrests",
-      "20261229-spain-feijoo-investiture-date"
+      "20261228-brazil-eu-reciprocity-law-procedure",
+      "20261229-fiji-first-party-election-nominations",
+      "20261229-ghana-national-service-training-reform",
+      "20261229-ghana-power-plant-procurement",
+      "20261229-hormuz-ukmto-tanker-incident",
+      "20261229-south-korea-hormuz-naval-mandate",
+      "20261230-fiji-sugar-industry-reform-proposals"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:7da3c2a383a1ef491e37c481",
-        "reason": "本轮重开登记Hiiraan具体原文仍不可访问，先前替代域未登记，事件责任亦未确定。"
+        "lead_id": "lead:e090dc4d72d126c4aedd702f",
+        "reason": "本轮实际打开El Peruano具体链接失败，无法核读议会措施具体法律阶段，不能依据标题摘要发布。"
       },
       {
-        "lead_id": "lead:57fa5c438db19ca3178e02b2",
-        "reason": "本轮Dawn具体原文不可访问，标题不能替代实际阅读。"
-      },
-      {
-        "lead_id": "lead:5869026513f84aa508436203",
-        "reason": "本轮Dawn具体原文不可访问，未取得党方表态及选举阶段的完整正文。"
-      },
-      {
-        "lead_id": "lead:5960e4c355d23d3089121d10",
-        "reason": "本轮核读WFP 28日原文，已确认系该机构自身救灾储备公告，但当前wfp.org不在证据登记官方或研究域名中；需登记来源核读，不能借自填官方类型绕过。"
-      },
-      {
-        "lead_id": "lead:5a22a460320674df2ca32383",
-        "reason": "本轮LB 29日具体链接不可访问；无法核对与28日已收录文尼察事件是否同一。"
-      },
-      {
-        "lead_id": "lead:5a349388e71eb49626d3c5a0",
-        "reason": "本轮LB 29日具体链接不可访问；已检索Kyiv Independent有关基辅交通暂停报道但未登记，仍需取得登记来源正文核对九地区范围。"
-      },
-      {
-        "lead_id": "lead:5cd48ea0a42ad775a5990a16",
-        "reason": "本轮LB 29日具体链接不可访问，无法核读统计口径及与既有通报关系。"
+        "lead_id": "lead:e0a30f42dd61eeede3f66303",
+        "reason": "实际核读安哥拉政府古巴声明，但cipra.gov.ao未列于当前官方证据登记域名；需登记来源复核，或作为既有古巴事件的归属补充，不另拆新闻。"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 1
   },
   "daily_coverage": {
     "date": "2026-12-30",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
-        "earlier_event_dates": 7,
-        "updated_events": 2,
+        "earlier_event_dates": 8,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "欧洲": {
         "new_publications": 6,
@@ -386,40 +368,40 @@
         "target_gap": 5
       },
       "美洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "非洲": {
-        "new_publications": 4,
-        "recent_new_events": 3,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 6,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 0,
+        "target_gap": 5
       }
     },
     "unknown_first_publication_count": 113,
@@ -446,11 +428,13 @@
       "event_ids": [
         "20261228-gaza-health-ministry-cumulative-death-toll",
         "20261229-arab-league-ramadan-ceasefire-proposal",
-        "20261229-israel-attorney-general-incitement-warning"
+        "20261229-hormuz-ukmto-tanker-incident",
+        "20261229-israel-attorney-general-incitement-warning",
+        "20261229-south-korea-hormuz-naval-mandate"
       ],
-      "distinct_events": 3,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [

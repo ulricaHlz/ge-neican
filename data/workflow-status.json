@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T04:29:07+00:00",
+  "generated_at": "2026-12-30T04:56:12+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 75,
-      "pending": 28516,
-      "processed": 982,
-      "recheck_due": 231,
-      "retry_due": 369,
-      "update_candidate": 38
+      "held": 71,
+      "pending": 28515,
+      "processed": 975,
+      "recheck_due": 242,
+      "retry_due": 373,
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-30T04:29:07+00:00",
+    "generated_at": "2026-12-30T04:56:12+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 454,
-      "due": 443,
+      "due": 454,
       "closed": 352
     },
     "due_items": [
@@ -312,31 +312,33 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 431
+    "remaining_due": 442
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-0850-dedup-d-1798592736605.json",
-    "reviewed_at": "2026-12-30T01:05:36.605Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20261230-1250-midday-a-1798606511721.json",
+    "reviewed_at": "2026-12-30T04:55:11.721Z",
+    "stored_event_ids": [
+      "20261229-israel-tayibe-police-raid-investigation-call"
+    ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 4
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-30",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 8,
-        "recent_new_events": 8,
+        "new_publications": 9,
+        "recent_new_events": 9,
         "older_backfills": 0,
-        "earlier_event_dates": 8,
+        "earlier_event_dates": 9,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "欧洲": {
         "new_publications": 6,

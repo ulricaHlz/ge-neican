@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:51:37+00:00",
+  "generated_at": "2026-12-30T20:54:32+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 65,
-      "pending": 29215,
-      "processed": 1026,
-      "recheck_due": 238,
+      "held": 67,
+      "pending": 29207,
+      "processed": 1028,
+      "recheck_due": 240,
       "retry_due": 388,
-      "update_candidate": 35
+      "update_candidate": 37
     },
-    "generated_at": "2026-12-30T20:51:37+00:00",
+    "generated_at": "2026-12-30T20:54:32+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 464,
-      "due": 450,
+      "open": 466,
+      "due": 454,
       "closed": 366
     },
     "due_items": [
@@ -312,58 +312,63 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 438
+    "remaining_due": 442
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0450-credit-recheck-a.json",
-    "reviewed_at": "2026-12-30T20:50:43.467Z",
+    "audit_file": "data/editorial-runs/20261231-0450-regional-rotation-b.json",
+    "reviewed_at": "2026-12-30T20:53:27.897Z",
     "stored_event_ids": [
-      "20261230-eurozone-ecb-november-corporate-credit"
+      "20261208-china-dairy-industry-upgrading-guidance",
+      "20261209-us-fed-december-rate-hike",
+      "20261229-nigeria-oyo-local-election-results",
+      "20261230-fiji-banknotes-demonetisation",
+      "20261230-fiji-korea-unicef-drought-assistance",
+      "20261230-yemen-taiz-missile-strike-disputed-responsibility"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:9cf0e12c9de31651ab7c70db",
-        "reason": "本轮打开原视频URL失败，未获得完整采访及独立新增事实。"
+        "lead_id": "lead:101d62e68e03fd516dc9795f",
+        "reason": "本轮Daily Star具体页面无法打开；未核清警方说法及是否存在其他独立证据。"
       },
       {
-        "lead_id": "lead:fa6473e9060a19c3de2b43c3",
-        "reason": "本轮原文URL无法访问，无法确认此前版本后的变化；不根据标题判断。"
+        "lead_id": "lead:f6cc48cc1336a21ab5f91089",
+        "reason": "本轮Daily Star具体页面无法打开；未核清事件主体和日期。"
       },
       {
-        "lead_id": "lead:dc2ff2c9076824a757599c44",
-        "reason": "本轮PBS具体报道仍无法打开，无法比较采访新增事实。"
+        "lead_id": "lead:7b3fc7d88c047421aa03db67",
+        "reason": "核读Ynet转引Iran International报道，后者引匿名情报来源，正文明确印度公开调查未独立证实关联；该来源未登记，严重指控暂不公开。"
       },
       {
-        "lead_id": "lead:f7a26bb91eccf03641012e51",
-        "reason": "本轮法国24台视频具体URL无法访问，未取得正文或转录。"
+        "lead_id": "lead:429bddd9353b7a77b649eaaa",
+        "reason": "本轮Daily Star具体页面无法打开；未核清警方声明及伤亡统计。"
       },
       {
-        "lead_id": "lead:79ce5a75408251eccfd6c400",
-        "reason": "本轮海事媒体原URL无法访问，无法核验事件日期及船舶身份。"
+        "lead_id": "lead:c96116eabd4193b07a7f7b99",
+        "reason": "本轮所罗门广播公司原文无法打开；未能核实会晤有无实质政策行动。"
       },
       {
-        "lead_id": "lead:8068076e9dc4ad8ccf34a2f4",
-        "reason": "本轮法国24台具体报道URL无法访问，尚无法比较国会声明细节。"
+        "lead_id": "lead:cd15cd46805aecdb7572e34b",
+        "reason": "本轮所罗门广播公司原文无法打开；无法确认当地项目规模及进度。"
       }
     ],
-    "rejected_count": 4
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2026-12-31",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "new_publications": 4,
+        "recent_new_events": 3,
+        "older_backfills": 1,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "欧洲": {
         "new_publications": 3,
@@ -382,7 +387,7 @@
         "recent_new_events": 0,
         "older_backfills": 0,
         "earlier_event_dates": 0,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -390,28 +395,28 @@
         "target_gap": 10
       },
       "非洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
       }
     },
     "unknown_first_publication_count": 113,
@@ -440,11 +445,12 @@
     },
     "胡塞沙特战区": {
       "event_ids": [
-        "20261230-yemen-dhale-airstrike-claim"
+        "20261230-yemen-dhale-airstrike-claim",
+        "20261230-yemen-taiz-missile-strike-disputed-responsibility"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     }
   },
   "audio": {

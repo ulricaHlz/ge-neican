@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:21:20+00:00",
+  "generated_at": "2026-12-30T16:51:14+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,17 +9,17 @@
     "counts": {
       "held": 68,
       "pending": 29227,
-      "processed": 1011,
-      "recheck_due": 239,
+      "processed": 1010,
+      "recheck_due": 240,
       "retry_due": 387,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-30T16:21:20+00:00",
+    "generated_at": "2026-12-30T16:51:14+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 466,
+      "open": 467,
       "due": 462,
       "closed": 356
     },
@@ -315,21 +315,14 @@
     "remaining_due": 450
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-2050-evening-c-125906.json",
-    "reviewed_at": "2026-12-30T12:59:06.404Z",
-    "stored_event_ids": [
-      "20261228-us-cuba-strikes",
-      "20261229-lithuania-sanctions-evasion-investigation"
-    ],
+    "audit_file": "data/editorial-runs/20261231-0050-pow-progress-a.json",
+    "reviewed_at": "2026-12-31T00:49:15+08:00",
+    "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:4c5bfb24a31aabdde21b1766",
-        "reason": "已实际核读国台办30日官方原文、澳門力報及联合报报道；新华网原页及两替代新华网地址均打开失败。国台办原文域名及这两个媒体域名未在当前证据策略登记，故不绕过门禁。既有12月23日事件已经收录行动及双方立场，新表态待登记来源复查。"
-      },
-      {
-        "lead_id": "lead:d467e818c602e88590ee4651",
-        "reason": "DW原页与去参数链接均返回无法访问；搜索发现替代事实核查线索，但尚未取得登记来源的可读正文，现有古巴事件并未采用这些网传视频作为证据，暂不发布未充分核验的更正。"
+        "lead_id": "20261229-russia-ukraine-planned-pow-exchange",
+        "reason": "Publication gate: Unsupported editorial change kind"
       }
     ],
     "rejected_count": 0

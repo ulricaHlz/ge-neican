@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:59:15+00:00",
+  "generated_at": "2026-12-30T22:01:16+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 67,
-      "pending": 29207,
+      "pending": 29522,
       "processed": 1033,
       "recheck_due": 241,
       "retry_due": 384,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-30T20:59:15+00:00",
+    "generated_at": "2026-12-30T22:01:16+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -464,14 +464,14 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2026-12-30T19:27:48+00:00",
+    "generated_at": "2026-12-30T22:01:15+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 6,
       "ok": 23,
-      "error": 14,
+      "error": 15,
       "stale": 8,
-      "freshness_unknown": 18,
+      "freshness_unknown": 17,
       "blocked": 4,
       "dated_index": 7
     },
@@ -492,7 +492,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-30T15:59:22+00:00",
+        "last_attempt_at": "2026-12-30T21:59:42+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -512,9 +512,9 @@
         "url": "https://www.abs.gov.au/media-centre/media-releases",
         "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-29T19:35:22+00:00",
-        "retry_after": "2026-12-30T19:35:22+00:00",
-        "consecutive_failures": 11
+        "last_attempt_at": "2026-12-30T21:59:42+00:00",
+        "retry_after": "2026-12-31T21:59:42+00:00",
+        "consecutive_failures": 12
       },
       {
         "source_id": "AU_FM",
@@ -542,7 +542,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-30T15:59:22+00:00",
+        "last_attempt_at": "2026-12-30T21:59:42+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -562,7 +562,7 @@
         "url": "https://acp.cd/",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2026-12-30T15:59:22+00:00",
+        "last_attempt_at": "2026-12-30T21:59:42+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },

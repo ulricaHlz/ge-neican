@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:50:47+00:00",
+  "generated_at": "2026-12-30T12:56:41+00:00",
   "date": "2026-12-30",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 80,
-      "pending": 28980,
-      "processed": 1000,
+      "held": 77,
+      "pending": 28968,
+      "processed": 1010,
       "recheck_due": 238,
-      "retry_due": 374,
+      "retry_due": 379,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-30T12:50:47+00:00",
+    "generated_at": "2026-12-30T12:56:41+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 465,
-      "due": 455,
+      "open": 467,
+      "due": 465,
       "closed": 354
     },
     "due_items": [
@@ -312,31 +312,41 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 443
+    "remaining_due": 453
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261230-2050-evening-a-1248.json",
-    "reviewed_at": "2026-12-30T12:49:41.293Z",
+    "audit_file": "data/editorial-runs/20261230-2050-evening-b-125545.json",
+    "reviewed_at": "2026-12-30T12:55:45.094Z",
     "stored_event_ids": [
-      "20261227-nigeria-zamfara-election-security",
       "20261228-us-cuba-strikes",
-      "20261229-peru-el-nino-disaster-response-expansion",
-      "20261230-ukraine-kyiv-attack-ahead-new-year-truce"
+      "20261229-russia-ukraine-planned-pow-exchange",
+      "20261229-us-lng-ships-divert-cuba",
+      "20261230-pakistan-di-khan-police-attack",
+      "20261230-saudi-jizan-tanker-ukmto-report"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:ee8900affd2db91a9c386382",
+        "reason": "LB.ua具体原文打开失败，替代美联社全文未支持该条敖德萨地区具体伤情，暂不合并未经核实的地方数字。"
+      },
+      {
+        "lead_id": "lead:7608c6e2ffbadacb8fbabc9f",
+        "reason": "RNZ原文访问失败；已阅读IPCA官网实际调查结论，但该域名未在当前官方来源登记，替代转载域名亦未登记；严重指控不绕过门禁。"
+      }
+    ],
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2026-12-30",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 15,
-        "recent_new_events": 14,
+        "new_publications": 16,
+        "recent_new_events": 15,
         "older_backfills": 1,
         "earlier_event_dates": 14,
-        "updated_events": 4,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -356,16 +366,16 @@
         "target_gap": 3
       },
       "美洲": {
-        "new_publications": 7,
-        "recent_new_events": 7,
+        "new_publications": 8,
+        "recent_new_events": 8,
         "older_backfills": 0,
-        "earlier_event_dates": 7,
+        "earlier_event_dates": 8,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 3
+        "target_gap": 2
       },
       "非洲": {
         "new_publications": 7,

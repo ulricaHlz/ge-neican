@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:53:21+00:00",
+  "generated_at": "2026-12-30T16:55:03+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 64,
-      "pending": 29225,
-      "processed": 1010,
-      "recheck_due": 242,
-      "retry_due": 391,
+      "held": 72,
+      "pending": 29215,
+      "processed": 1020,
+      "recheck_due": 241,
+      "retry_due": 384,
       "update_candidate": 35
     },
-    "generated_at": "2026-12-30T16:53:21+00:00",
+    "generated_at": "2026-12-30T16:55:03+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 466,
-      "due": 462,
-      "closed": 357
+      "open": 467,
+      "due": 455,
+      "closed": 362
     },
     "due_items": [
       {
@@ -312,13 +312,14 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 450
+    "remaining_due": 443
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0050-pow-progress-fix.json",
-    "reviewed_at": "2026-12-30T16:52:18.241Z",
+    "audit_file": "data/editorial-runs/20261231-0050-border-diplomatic-c.json",
+    "reviewed_at": "2026-12-30T16:54:56.876Z",
     "stored_event_ids": [
-      "20261229-russia-ukraine-planned-pow-exchange"
+      "20261225-sudan-ethiopia-unsc-emergency-briefing",
+      "20261226-indonesia-denies-turkey-air-defence-transfer"
     ],
     "approved_not_stored": [],
     "held": [],
@@ -329,28 +330,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
+        "earlier_event_dates": 2,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "欧洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 1,
+        "earlier_event_dates": 2,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "美洲": {
         "new_publications": 0,
@@ -369,7 +370,7 @@
         "recent_new_events": 0,
         "older_backfills": 0,
         "earlier_event_dates": 0,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -398,11 +399,14 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
-        "20261229-russia-ukraine-planned-pow-exchange"
+        "20261229-russia-ukraine-planned-pow-exchange",
+        "20261229-ukraine-derhachi-electricity-outage",
+        "20261229-ukraine-khortytsia-power-outage",
+        "20261230-ukraine-kyiv-attack-ahead-new-year-truce"
       ],
-      "distinct_events": 1,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 1
     },
     "美以伊战区": {
       "event_ids": [],
@@ -411,10 +415,12 @@
       "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261230-yemen-dhale-airstrike-claim"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     }
   },
   "audio": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:54:32+00:00",
+  "generated_at": "2026-12-30T20:57:54+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,19 +9,19 @@
     "counts": {
       "held": 67,
       "pending": 29207,
-      "processed": 1028,
-      "recheck_due": 240,
-      "retry_due": 388,
-      "update_candidate": 37
+      "processed": 1033,
+      "recheck_due": 241,
+      "retry_due": 384,
+      "update_candidate": 35
     },
-    "generated_at": "2026-12-30T20:54:32+00:00",
+    "generated_at": "2026-12-30T20:57:54+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 466,
-      "due": 454,
-      "closed": 366
+      "open": 462,
+      "due": 450,
+      "closed": 370
     },
     "due_items": [
       {
@@ -312,87 +312,55 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 442
+    "remaining_due": 438
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0450-regional-rotation-b.json",
-    "reviewed_at": "2026-12-30T20:53:27.897Z",
-    "stored_event_ids": [
-      "20261208-china-dairy-industry-upgrading-guidance",
-      "20261209-us-fed-december-rate-hike",
-      "20261229-nigeria-oyo-local-election-results",
-      "20261230-fiji-banknotes-demonetisation",
-      "20261230-fiji-korea-unicef-drought-assistance",
-      "20261230-yemen-taiz-missile-strike-disputed-responsibility"
-    ],
+    "audit_file": "data/editorial-runs/20261231-0450-fiji-dedup-d.json",
+    "reviewed_at": "2026-12-30T20:57:39.150Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:101d62e68e03fd516dc9795f",
-        "reason": "本轮Daily Star具体页面无法打开；未核清警方说法及是否存在其他独立证据。"
-      },
-      {
-        "lead_id": "lead:f6cc48cc1336a21ab5f91089",
-        "reason": "本轮Daily Star具体页面无法打开；未核清事件主体和日期。"
-      },
-      {
-        "lead_id": "lead:7b3fc7d88c047421aa03db67",
-        "reason": "核读Ynet转引Iran International报道，后者引匿名情报来源，正文明确印度公开调查未独立证实关联；该来源未登记，严重指控暂不公开。"
-      },
-      {
-        "lead_id": "lead:429bddd9353b7a77b649eaaa",
-        "reason": "本轮Daily Star具体页面无法打开；未核清警方声明及伤亡统计。"
-      },
-      {
-        "lead_id": "lead:c96116eabd4193b07a7f7b99",
-        "reason": "本轮所罗门广播公司原文无法打开；未能核实会晤有无实质政策行动。"
-      },
-      {
-        "lead_id": "lead:cd15cd46805aecdb7572e34b",
-        "reason": "本轮所罗门广播公司原文无法打开；无法确认当地项目规模及进度。"
-      }
-    ],
-    "rejected_count": 3
+    "held": [],
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-31",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 4,
-        "recent_new_events": 3,
+        "new_publications": 5,
+        "recent_new_events": 4,
         "older_backfills": 1,
+        "earlier_event_dates": 5,
+        "updated_events": 2,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 1,
+        "target_gap": 6
+      },
+      "欧洲": {
+        "new_publications": 4,
+        "recent_new_events": 4,
+        "older_backfills": 0,
         "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
-      },
-      "欧洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
-        "older_backfills": 0,
-        "earlier_event_dates": 3,
-        "updated_events": 2,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
         "new_publications": 1,
@@ -428,14 +396,15 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261229-eu-commission-russia-sanctions-warning",
         "20261229-russia-ukraine-planned-pow-exchange",
         "20261229-ukraine-derhachi-electricity-outage",
         "20261229-ukraine-khortytsia-power-outage",
         "20261230-ukraine-kyiv-attack-ahead-new-year-truce"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [],

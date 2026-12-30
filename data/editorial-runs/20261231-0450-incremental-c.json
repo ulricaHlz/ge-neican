@@ -1,0 +1,52 @@
+{
+  "run_id": "20261231-0450-incremental-c",
+  "input_file": "20261231-0450-incremental-c.json",
+  "input_hash": "5577038a6b62d887586f621bbca7d91e35bcd049df3280d14ce11ca4d41cab7e",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-30T20:56:50.084Z",
+  "processed_at": "2026-12-30T20:57:43+00:00",
+  "coverage_notes": "首批线上验收后重新读取队列增量；本批核读4条到期线索，3条归属报道，1条重复/无实质进展。仍有未读队列保留原状态，不冒充暂缓。",
+  "decisions": [
+    {
+      "lead_id": "lead:fed7167eb17fe72b94fb7828",
+      "title": "Iran says US attack on Cuba aims to conceal its ‘strategic failures’ against Tehran",
+      "reason": "实际核读AA原文，与12月28日美古事件比较：伊朗议长追加动机评价属于外交言论，原事件已记录其谴责和反对立场，无新的政策行动，不另建卡片。",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/iran-says-us-attack-on-cuba-aims-to-conceal-its-strategic-failures-against-tehran/4174250"
+        }
+      ],
+      "candidate_ids": [
+        "lead:fed7167eb17fe72b94fb7828",
+        "eba81de545dbc2b631af0e4e9fa1a67767c110ef27e75ed0e633b5ac3cf766b2"
+      ],
+      "lead_versions": [
+        "58d5e091e5d776b3f9122478d0dece27d61fa9b79c9befac06610b6fab4434a1"
+      ],
+      "related_event_id": "20261228-us-cuba-strikes",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261229-eu-commission-russia-sanctions-warning",
+      "title": "LB.ua：欧盟委员会发言人称进一步袭击将强化对俄追加制裁决心",
+      "decision": "approved",
+      "reason": "核读29日原文并对照29—30日乌克兰档，欧委会制裁政策回应是不同主体的外交行动；无已通过制裁的证据。",
+      "approval_file": "editorial-6bd96e8988bf80fdfc06c1da.json"
+    },
+    {
+      "lead_id": "20261229-peru-arequipa-maritime-evacuation",
+      "title": "秘鲁官方报纸El Peruano：海军转运阿雷基帕公路塌方受困人员",
+      "decision": "approved",
+      "reason": "核读救援原文，原档为政府拟扩大暴雨紧急状态，主体及救援行动不同，不重复发布政策。",
+      "approval_file": "editorial-5107ed00828fdf12209004c4.json"
+    },
+    {
+      "lead_id": "20261229-bangladesh-mortaza-detention-court",
+      "title": "《黎明报》转引法新社：孟加拉国前议员莫尔塔扎遭拘留，法院准予讯问",
+      "decision": "approved",
+      "reason": "核读正文，前议员司法案件具政治公共性，保留律师异议，不将指控写成既定犯罪。",
+      "approval_file": "editorial-d8c6e011a5bf42eaed7035c5.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

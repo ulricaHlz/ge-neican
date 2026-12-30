@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:56:19+00:00",
+  "generated_at": "2026-12-30T16:58:58+00:00",
   "counts": {
-    "open": 467,
-    "due": 457,
-    "closed": 362
+    "open": 465,
+    "due": 455,
+    "closed": 364
   },
   "due_items": [
     {
@@ -295,7 +295,7 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 445,
+  "remaining_due": 443,
   "open_items": [
     {
       "lead_id": "lead:2fc7eb775e30e17091975718",
@@ -8900,50 +8900,6 @@
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     },
     {
-      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
-      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
-      "reason": "LB.ua具体链接不可访问；此前已发布基洛沃格勒州遇袭通报，本条是否新事件或旧事件仍不能判定。",
-      "last_reviewed_at": "2026-12-29T13:01:02.819Z",
-      "retry_at": "2026-12-29T17:01:02+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://en.lb.ua/news/2026/12/29/56678_russian_drone_attack_injures_man.html"
-        }
-      ],
-      "lead_versions": [
-        "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd"
-      ],
-      "candidate_ids": [
-        "lead:d935a2aaf28d0f258190ddf0",
-        "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632"
-      ],
-      "audit_file": "data/editorial-runs/20261229-2050-evening-b-1798549265806.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:f890b802b18c8ec07a334bf6",
-      "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-      "reason": "AllAfrica具体链接不可访问，未取得各国领导人具体表述，不能把综合标题当新增。",
-      "last_reviewed_at": "2026-12-29T13:01:02.819Z",
-      "retry_at": "2026-12-29T17:01:02+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://allafrica.com/stories/202612290142.html"
-        }
-      ],
-      "lead_versions": [
-        "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388"
-      ],
-      "candidate_ids": [
-        "lead:f890b802b18c8ec07a334bf6",
-        "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056"
-      ],
-      "audit_file": "data/editorial-runs/20261229-2050-evening-b-1798549265806.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
       "lead_id": "lead:0393c198a01d03605611b375",
       "title": "美国：国会公布英伟达总法律顾问完整证词，芯片出口合规调查出现新的证词分歧",
       "reason": "本轮重新打开对华特别委员会、众议院外交委员会完整证词发布页及路透社具体旧链接，均返回不可访问，未取得完整证词，无法核实新分歧，不将旧摘要等同全文。",
@@ -13112,6 +13068,19 @@
       "reason": "实际核读AllAfrica转引Premium Times，非洲民间团体声明于袭击前发布、主要反对拟议动武，不是事后新的国家外交行动。旧背景不作为新增。"
     },
     {
+      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
+      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
+      "status": "excluded",
+      "reason": "原先不可访问的LB.ua 29日具体报道本轮已成功打开，地方当局称局部设施与住宅受损；未提供全国性供电变化、重大政策或战略增量，按单次局部通报不另建卡片，避免凑战区数量。"
+    },
+    {
+      "lead_id": "lead:f890b802b18c8ec07a334bf6",
+      "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+      "status": "published",
+      "event_id": "20261228-us-cuba-strikes",
+      "reason": "Matching approved input actually stored; public record exists."
+    },
+    {
       "lead_id": "20261229-russia-ukraine-planned-pow-exchange",
       "title": "美联社：俄乌30日各释放350名战俘，第二批交换仍待进行",
       "status": "published",
@@ -13175,7 +13144,7 @@
         "recent_new_events": 0,
         "older_backfills": 0,
         "earlier_event_dates": 0,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

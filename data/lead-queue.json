@@ -1,132 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:56:19+00:00",
+  "generated_at": "2026-12-30T16:58:58+00:00",
   "counts": {
     "held": 72,
     "pending": 29215,
-    "processed": 1020,
+    "processed": 1022,
     "recheck_due": 241,
-    "retry_due": 384,
+    "retry_due": 382,
     "update_candidate": 35
   },
   "entries": [
-    {
-      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
-      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56678_russian_drone_attack_injures_man.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd"
-      ],
-      "observations": [
-        {
-          "input_id": "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632",
-          "version": "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd",
-          "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua具体链接不可访问；此前已发布基洛沃格勒州遇袭通报，本条是否新事件或旧事件仍不能判定。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:f890b802b18c8ec07a334bf6",
-      "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-      "urls": [
-        "https://allafrica.com/stories/202612290142.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388"
-      ],
-      "observations": [
-        {
-          "input_id": "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056",
-          "version": "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388",
-          "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "AllAfrica具体链接不可访问，未取得各国领导人具体表述，不能把综合标题当新增。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:71e39a6b74701374fd3b4b39",
-      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f15d296b8ab022874c7477cc36c524e5e692fc6a897edd96d4471e801793e451"
-      ],
-      "observations": [
-        {
-          "input_id": "80e0fd9d51e50baa00cdeb50b4dcbfdfbf5906c58e63e496be9e4f2d2282664f",
-          "version": "f15d296b8ab022874c7477cc36c524e5e692fc6a897edd96d4471e801793e451",
-          "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "80e0fd9d51e50baa00cdeb50b4dcbfdfbf5906c58e63e496be9e4f2d2282664f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-30T16:53:18.215000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:34+00:00",
-      "first_seen_at": "2026-12-29T11:27:34+00:00"
-    },
     {
       "lead_id": "lead:9cf0e12c9de31651ab7c70db",
       "title": "Cubans describe shrapnel falling on homes during US attack",
@@ -401,6 +284,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T18:55:42+00:00",
       "first_seen_at": "2026-12-28T18:55:42+00:00"
+    },
+    {
+      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
+      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/28/56540_russia_reports_drone_attack.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5"
+      ],
+      "observations": [
+        {
+          "input_id": "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56",
+          "version": "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5",
+          "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-30T16:57:07.886000+00:00",
+      "related_event_ids": [
+        "20261228-russia-smolensk-industrial-damage-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T12:35:51+00:00",
+      "first_seen_at": "2026-12-28T12:35:51+00:00"
     },
     {
       "lead_id": "lead:79ce5a75408251eccfd6c400",
@@ -1168852,6 +1168776,45 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
+      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
+      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56678_russian_drone_attack_injures_man.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd"
+      ],
+      "observations": [
+        {
+          "input_id": "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632",
+          "version": "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd",
+          "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T16:58:13.624000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
       "lead_id": "lead:f15eba99b7df5943b558c45d",
       "title": "News Turaga questions PAP’s loyalty after being dropped Former Justice Minister Siromi Turaga says he was shocked to be left out of the People’s Alliance Party’s candidate list, despite what he describes as his hard work and loyalty to the party. December 29, 2026 5:10 pm",
       "urls": [
@@ -1168889,6 +1168852,45 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:f890b802b18c8ec07a334bf6",
+      "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+      "urls": [
+        "https://allafrica.com/stories/202612290142.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388"
+      ],
+      "observations": [
+        {
+          "input_id": "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056",
+          "version": "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388",
+          "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T16:58:13.624000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-29T11:27:38+00:00",
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
@@ -1168963,6 +1168965,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2026-12-30T16:53:18.215000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T11:27:34+00:00",
+      "first_seen_at": "2026-12-29T11:27:34+00:00"
+    },
+    {
+      "lead_id": "lead:71e39a6b74701374fd3b4b39",
+      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f15d296b8ab022874c7477cc36c524e5e692fc6a897edd96d4471e801793e451"
+      ],
+      "observations": [
+        {
+          "input_id": "80e0fd9d51e50baa00cdeb50b4dcbfdfbf5906c58e63e496be9e4f2d2282664f",
+          "version": "f15d296b8ab022874c7477cc36c524e5e692fc6a897edd96d4471e801793e451",
+          "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "80e0fd9d51e50baa00cdeb50b4dcbfdfbf5906c58e63e496be9e4f2d2282664f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2026-12-31T16:58:13.624000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
@@ -1170843,47 +1170884,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T12:35:52+00:00",
       "first_seen_at": "2026-12-28T12:35:52+00:00"
-    },
-    {
-      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
-      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/28/56540_russia_reports_drone_attack.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5"
-      ],
-      "observations": [
-        {
-          "input_id": "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56",
-          "version": "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5",
-          "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-30T16:57:07.886000+00:00",
-      "related_event_ids": [
-        "20261228-russia-smolensk-industrial-damage-claim"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T12:35:51+00:00",
-      "first_seen_at": "2026-12-28T12:35:51+00:00"
     },
     {
       "lead_id": "lead:e7c66dec757cd550602f1f78",

@@ -1,132 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:56:19+00:00",
+  "generated_at": "2026-12-30T16:58:58+00:00",
   "counts": {
     "held": 72,
     "pending": 29215,
-    "processed": 1020,
+    "processed": 1022,
     "recheck_due": 241,
-    "retry_due": 384,
+    "retry_due": 382,
     "update_candidate": 35
   },
   "items": [
-    {
-      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
-      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56678_russian_drone_attack_injures_man.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd"
-      ],
-      "observations": [
-        {
-          "input_id": "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632",
-          "version": "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd",
-          "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua具体链接不可访问；此前已发布基洛沃格勒州遇袭通报，本条是否新事件或旧事件仍不能判定。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:f890b802b18c8ec07a334bf6",
-      "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-      "urls": [
-        "https://allafrica.com/stories/202612290142.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388"
-      ],
-      "observations": [
-        {
-          "input_id": "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056",
-          "version": "47e2a249622db65e115cad4b4cb0748979c62afc73b964d7196d65573cbb2388",
-          "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "72c79f3538c6bac1afb5860909803ac4796ddb30164d16f1d71111a9c44e0056"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "AllAfrica具体链接不可访问，未取得各国领导人具体表述，不能把综合标题当新增。",
-      "retry_at": "2026-12-30T13:01:02.819000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:71e39a6b74701374fd3b4b39",
-      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f15d296b8ab022874c7477cc36c524e5e692fc6a897edd96d4471e801793e451"
-      ],
-      "observations": [
-        {
-          "input_id": "80e0fd9d51e50baa00cdeb50b4dcbfdfbf5906c58e63e496be9e4f2d2282664f",
-          "version": "f15d296b8ab022874c7477cc36c524e5e692fc6a897edd96d4471e801793e451",
-          "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "80e0fd9d51e50baa00cdeb50b4dcbfdfbf5906c58e63e496be9e4f2d2282664f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-30T16:53:18.215000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T11:27:34+00:00",
-      "first_seen_at": "2026-12-29T11:27:34+00:00"
-    },
     {
       "lead_id": "lead:9cf0e12c9de31651ab7c70db",
       "title": "Cubans describe shrapnel falling on homes during US attack",
@@ -403,6 +286,47 @@
       "first_seen_at": "2026-12-28T18:55:42+00:00"
     },
     {
+      "lead_id": "lead:7220cd9b3113ad1c97a6c67b",
+      "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/28/56540_russia_reports_drone_attack.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5"
+      ],
+      "observations": [
+        {
+          "input_id": "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56",
+          "version": "e3244912f80586bb3811ebae86ce515e05dca833bfbf9f52d94d1320f6fbd6f5",
+          "title": "Russia Reports Drone Attack and Possible Fire at Smolensk Missile Plant",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "7f8a5bfb9eaa094b513f3536de6d4e0a90ee3bf9d64d91f41e864ffd88af8f56"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-30T16:57:07.886000+00:00",
+      "related_event_ids": [
+        "20261228-russia-smolensk-industrial-damage-claim"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T12:35:51+00:00",
+      "first_seen_at": "2026-12-28T12:35:51+00:00"
+    },
+    {
       "lead_id": "lead:79ce5a75408251eccfd6c400",
       "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
       "urls": [
@@ -559,10 +483,10 @@
       "first_seen_at": "2026-12-27T20:35:38+00:00"
     },
     {
-      "lead_id": "lead:4ceb0557524d0e25d3efa7c1",
-      "title": "Two Killed in Shelling in Kharkiv Region Over Past Day",
+      "lead_id": "lead:7b3fc7d88c047421aa03db67",
+      "title": "IRGC recruited Pakistanis to attack Jews in India",
       "urls": [
-        "https://en.lb.ua/news/2026/12/08/53412_two_killed_shelling_kharkiv.html"
+        "https://www.ynetnews.com/article/sydkio0wmx"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -570,19 +494,97 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3a77fefb52c6b9cc29c2fb90337e9105dd11a1ffeac1453e8a7c25603e63d6d2"
+        "2a4dce8889cd2ba1204a7e400725f535365f687c27a35f60b84d4bcf29078edb"
       ],
       "observations": [
         {
-          "input_id": "420c03d8c6138dcd32fc493cfbfd4674313754d1ce727a6aeab725d1b221cac7",
-          "version": "3a77fefb52c6b9cc29c2fb90337e9105dd11a1ffeac1453e8a7c25603e63d6d2",
-          "title": "Two Killed in Shelling in Kharkiv Region Over Past Day",
+          "input_id": "37d895b89b6353f252e4fd0eb29fa480ca4f3aaf778425a32d0187bc7b0e8a56",
+          "version": "2a4dce8889cd2ba1204a7e400725f535365f687c27a35f60b84d4bcf29078edb",
+          "title": "IRGC recruited Pakistanis to attack Jews in India",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "37d895b89b6353f252e4fd0eb29fa480ca4f3aaf778425a32d0187bc7b0e8a56"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读Ynet及其归属Iran International报道，核心严重指控依赖匿名情报来源；未取得印度主管机关公开调查材料或其他登记来源能够核实具体指控，不认定责任。",
+      "retry_at": "2026-12-30T00:56:12.355000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T20:35:37+00:00",
+      "first_seen_at": "2026-12-27T20:35:37+00:00"
+    },
+    {
+      "lead_id": "lead:429bddd9353b7a77b649eaaa",
+      "title": "DB officer killed, five injured in Awami League attack in Jashore: Police",
+      "urls": [
+        "https://www.thedailystar.net/news/crime-justice/news/db-officer-killed-five-injured-awami-league-attack-jashore-police-4371096"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4e137ab49b9a8bc2a3c95b56ee417d09d99d44d25598bbdca7afbab2b457d519"
+      ],
+      "observations": [
+        {
+          "input_id": "a1a620e21077380c2f4c738eadfd5974d0e2e4464fccdeeaddc9171f882645b7",
+          "version": "4e137ab49b9a8bc2a3c95b56ee417d09d99d44d25598bbdca7afbab2b457d519",
+          "title": "DB officer killed, five injured in Awami League attack in Jashore: Police",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "a1a620e21077380c2f4c738eadfd5974d0e2e4464fccdeeaddc9171f882645b7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际打开Daily Star具体报道失败，尚无可核读登记来源支持具体事件，不能确认指控与时间。",
+      "retry_at": "2026-12-30T00:56:12.355000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T15:16:10+00:00",
+      "first_seen_at": "2026-12-27T15:16:10+00:00"
+    },
+    {
+      "lead_id": "lead:c96116eabd4193b07a7f7b99",
+      "title": "MASI pays courtesy visit to PM Wale",
+      "urls": [
+        "https://www.sibconline.com.sb/masi-pays-courtesy-visit-to-pm-wale/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "20119d3913f61df1df25ec4c702eb1d239cba519c144a555e10e94b9bc562235"
+      ],
+      "observations": [
+        {
+          "input_id": "fa1acd4c6ae58dfc1988d37eed9c66ef20f25ebd010acefdb0ffc500680b346f",
+          "version": "20119d3913f61df1df25ec4c702eb1d239cba519c144a555e10e94b9bc562235",
+          "title": "MASI pays courtesy visit to PM Wale",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "420c03d8c6138dcd32fc493cfbfd4674313754d1ce727a6aeab725d1b221cac7"
+        "fa1acd4c6ae58dfc1988d37eed9c66ef20f25ebd010acefdb0ffc500680b346f"
       ],
       "channels": [
         "discovery"
@@ -598,10 +600,10 @@
       "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:540649433889fde2bca8dd9b",
-      "title": "Former staffer to premier Jacinta Allan fronts Big Build royal commission",
+      "lead_id": "lead:cb2f85076879e4e766aa3d58",
+      "title": "我国提出到2030年乳制品产业全面提质升级",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-08/royal-commission-big-build-tuesday-dec-8/107475600"
+        "https://finance.people.com.cn/n1/2026/1208/c1004-40847783.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -609,19 +611,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "98162b97eeafa55261ac82159e61f8b29ccd3368bbeb85338b572884c04d1f38"
+        "d5669bdda52f048f7876e687eb5e7e2dd068100d01b6f8a40f51c3fef9c0c77c"
       ],
       "observations": [
         {
-          "input_id": "70f71f2197a79348fc00b7dd43aef3826e6137a3625b369e5fe44e26c1c99383",
-          "version": "98162b97eeafa55261ac82159e61f8b29ccd3368bbeb85338b572884c04d1f38",
-          "title": "Former staffer to premier Jacinta Allan fronts Big Build royal commission",
+          "input_id": "4cadbdc6cbbd1ba7fc980da61d2ee9a12668ba59a17d48dac87e1a19bd5e75c8",
+          "version": "d5669bdda52f048f7876e687eb5e7e2dd068100d01b6f8a40f51c3fef9c0c77c",
+          "title": "我国提出到2030年乳制品产业全面提质升级",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "70f71f2197a79348fc00b7dd43aef3826e6137a3625b369e5fe44e26c1c99383"
+        "4cadbdc6cbbd1ba7fc980da61d2ee9a12668ba59a17d48dac87e1a19bd5e75c8"
       ],
       "channels": [
         "discovery"
@@ -637,10 +639,10 @@
       "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:54a4a65d0f4cb132f2dc3074",
-      "title": "MP Bonunga tells Canadian legislators of hardship facing Temotu Pele communities",
+      "lead_id": "lead:cbf475b5281e5f088d5c40de",
+      "title": "Ex-South Africa football star found dead with stab wounds",
       "urls": [
-        "https://www.sibconline.com.sb/mp-bonunga-tells-canadian-legislators-of-hardship-facing-temotu-pele-communities/"
+        "https://punchng.com/ex-south-africa-football-star-found-dead-with-stab-wounds/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -648,19 +650,58 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f472eb900571de637e57e0039632880c72e6e9469f6efa4135a9c118f30e7ebb"
+        "1e4791847bc002c40eb6b48b40899d518a151389cf1a3e62de9b8c235339eb6d"
       ],
       "observations": [
         {
-          "input_id": "7b2ac9bcf307b50a7922ac67703e84ab3dd37af892f4400f2fb066422ef74aa9",
-          "version": "f472eb900571de637e57e0039632880c72e6e9469f6efa4135a9c118f30e7ebb",
-          "title": "MP Bonunga tells Canadian legislators of hardship facing Temotu Pele communities",
+          "input_id": "8c1c6dece2c3b94879a2e78d1550e9ba90bcbb839b219ca48a650ef81e6da5dd",
+          "version": "1e4791847bc002c40eb6b48b40899d518a151389cf1a3e62de9b8c235339eb6d",
+          "title": "Ex-South Africa football star found dead with stab wounds",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7b2ac9bcf307b50a7922ac67703e84ab3dd37af892f4400f2fb066422ef74aa9"
+        "8c1c6dece2c3b94879a2e78d1550e9ba90bcbb839b219ca48a650ef81e6da5dd"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T08:07:17+00:00",
+      "first_seen_at": "2026-12-08T07:50:28+00:00"
+    },
+    {
+      "lead_id": "lead:cd15cd46805aecdb7572e34b",
+      "title": "Star Point Accommodation and Tours Looks to Expand as Tourism Opportunities Grow in Tulagi",
+      "urls": [
+        "https://www.sibconline.com.sb/star-point-accommodation-and-tours-looks-to-expand-as-tourism-opportunities-grow-in-tulagi/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6750342b483129add453c85dffa89dfe8ade07923ea9f8dc5f47915a52b3e079"
+      ],
+      "observations": [
+        {
+          "input_id": "802f036847c226db4ca033537c591f16717b60ac52b1bd3a6f9e4800406579c7",
+          "version": "6750342b483129add453c85dffa89dfe8ade07923ea9f8dc5f47915a52b3e079",
+          "title": "Star Point Accommodation and Tours Looks to Expand as Tourism Opportunities Grow in Tulagi",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "802f036847c226db4ca033537c591f16717b60ac52b1bd3a6f9e4800406579c7"
       ],
       "channels": [
         "discovery"
@@ -676,10 +717,10 @@
       "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:5ae9936f1ee56c02a92a3421",
-      "title": "Blinken’s meets with the Marshall Islands President, FSM President and Palau President",
+      "lead_id": "lead:cf877bdb4a5cf83fe6319b79",
+      "title": "Iași: Patru persoane, rănite după răsturnarea unui autoturism la Țigănași",
       "urls": [
-        "https://pina.com.fj/2022/10/03/blinkens-meets-with-the-marshall-islands-president-fsm-president-and-palau-president/"
+        "https://www.romania-actualitati.ro/stiri/romania/iasi-patru-persoane-ranite-dupa-rasturnarea-unui-autoturism-la-tiganasi-id238720.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -687,19 +728,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "1cf4cfbe42b860ff8600c06c0b22c531c7b53988370bee5bb2c3373991a800c6"
+        "dd1f86f873597a79d15fa644f476ee2e2b36311ff7ebc716dc92beb4511d0120"
       ],
       "observations": [
         {
-          "input_id": "fac8ec3207124e039cd7b56603b4956e9130bd56d0a3f2f1727b6cd7459c015f",
-          "version": "1cf4cfbe42b860ff8600c06c0b22c531c7b53988370bee5bb2c3373991a800c6",
-          "title": "Blinken’s meets with the Marshall Islands President, FSM President and Palau President",
+          "input_id": "156175019a824b3bd15eb23573e896387a6918c69fe89489d9b67c8c24c823b6",
+          "version": "dd1f86f873597a79d15fa644f476ee2e2b36311ff7ebc716dc92beb4511d0120",
+          "title": "Iași: Patru persoane, rănite după răsturnarea unui autoturism la Țigănași",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "fac8ec3207124e039cd7b56603b4956e9130bd56d0a3f2f1727b6cd7459c015f"
+        "156175019a824b3bd15eb23573e896387a6918c69fe89489d9b67c8c24c823b6"
       ],
       "channels": [
         "discovery"
@@ -715,10 +756,10 @@
       "first_seen_at": "2026-12-08T07:50:28+00:00"
     },
     {
-      "lead_id": "lead:5e9a0d60e1bf8832d9d79069",
-      "title": "'Duterte drugs killings turned on and off like water'",
+      "lead_id": "lead:d1c43ff94bb8650546112936",
+      "title": "Nigeria declared Ebola-free after no new cases",
       "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1880655-20261208.htm"
+        "https://news.rthk.hk/rthk/en/component/k2/1880661-20261208.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -726,58 +767,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f2cd0d407e10ec1b295797b36deb6fbb3d8ffce8d9cc17f5abb7990a18e97360"
+        "1a240c88993ff3e99026965fe59557ecf897241c782d0ecdea8b13070e9d94ff"
       ],
       "observations": [
         {
-          "input_id": "f39d4ef0fe2c5d0d6aed0b6aabe17d0f42eec043e041c9a3f7d78d8cd18b2eae",
-          "version": "f2cd0d407e10ec1b295797b36deb6fbb3d8ffce8d9cc17f5abb7990a18e97360",
-          "title": "'Duterte drugs killings turned on and off like water'",
+          "input_id": "d78d6c0d969ccd624ca734d76b6a13fec594eecfdc649290c80325ddfaf93622",
+          "version": "1a240c88993ff3e99026965fe59557ecf897241c782d0ecdea8b13070e9d94ff",
+          "title": "Nigeria declared Ebola-free after no new cases",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "f39d4ef0fe2c5d0d6aed0b6aabe17d0f42eec043e041c9a3f7d78d8cd18b2eae"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:50:28+00:00",
-      "first_seen_at": "2026-12-08T07:50:28+00:00"
-    },
-    {
-      "lead_id": "lead:5f89544dffc6a0e13835b54b",
-      "title": "$97 million for 20 Maila houses: Was it tendered, and who got it?",
-      "urls": [
-        "https://www.sibconline.com.sb/97-million-for-20-maila-houses-was-it-tendered-and-who-got-it/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c2a70225353011ac387183387882bd80d854a1a839efb4217a788f07f88fb7d1"
-      ],
-      "observations": [
-        {
-          "input_id": "642835d6efe78b9e750e3b4f5621cda3b3a7a7b823651f706670ce098cbf9be6",
-          "version": "c2a70225353011ac387183387882bd80d854a1a839efb4217a788f07f88fb7d1",
-          "title": "$97 million for 20 Maila houses: Was it tendered, and who got it?",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "642835d6efe78b9e750e3b4f5621cda3b3a7a7b823651f706670ce098cbf9be6"
+        "d78d6c0d969ccd624ca734d76b6a13fec594eecfdc649290c80325ddfaf93622"
       ],
       "channels": [
         "discovery"
@@ -793,11 +795,8 @@
       "first_seen_at": "2026-12-08T07:50:28+00:00"
     }
   ],
-  "remaining_actionable": 29855,
+  "remaining_actionable": 29853,
   "priority_item_ids": [
-    "lead:d935a2aaf28d0f258190ddf0",
-    "lead:f890b802b18c8ec07a334bf6",
-    "lead:71e39a6b74701374fd3b4b39",
     "lead:9cf0e12c9de31651ab7c70db",
     "lead:adc02ef3cfe061a369e1574a",
     "lead:cf948f6b92cef011720d596d",
@@ -805,19 +804,22 @@
     "lead:dc2ff2c9076824a757599c44",
     "lead:f7a26bb91eccf03641012e51",
     "lead:bdef0efdd3a55d0eddaa745e",
+    "lead:7220cd9b3113ad1c97a6c67b",
     "lead:79ce5a75408251eccfd6c400",
     "lead:8068076e9dc4ad8ccf34a2f4",
     "lead:101d62e68e03fd516dc9795f",
-    "lead:f6cc48cc1336a21ab5f91089"
+    "lead:f6cc48cc1336a21ab5f91089",
+    "lead:7b3fc7d88c047421aa03db67",
+    "lead:429bddd9353b7a77b649eaaa"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:4ceb0557524d0e25d3efa7c1",
-    "lead:540649433889fde2bca8dd9b",
-    "lead:54a4a65d0f4cb132f2dc3074",
-    "lead:5ae9936f1ee56c02a92a3421",
-    "lead:5e9a0d60e1bf8832d9d79069",
-    "lead:5f89544dffc6a0e13835b54b"
+    "lead:c96116eabd4193b07a7f7b99",
+    "lead:cb2f85076879e4e766aa3d58",
+    "lead:cbf475b5281e5f088d5c40de",
+    "lead:cd15cd46805aecdb7572e34b",
+    "lead:cf877bdb4a5cf83fe6319b79",
+    "lead:d1c43ff94bb8650546112936"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124906

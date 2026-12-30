@@ -1,0 +1,56 @@
+{
+  "run_id": "20261231-0050-refreshed-priority-d",
+  "input_file": "20261231-0050-refreshed-priority-d.json",
+  "input_hash": "785b969ed378265ae2c7c8e221be6e77b7e3f94923ba9b26c0957e7df6ca8447",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-30T16:58:13.624Z",
+  "processed_at": "2026-12-30T16:58:50+00:00",
+  "coverage_notes": "首批及轮换审核后再读队列，核读新露出优先项三条；未核读其余新露出线索保留原队列，非已审或暂缓。两路中转仍为12月9日，无无链接待办。",
+  "decisions": [
+    {
+      "lead_id": "lead:d935a2aaf28d0f258190ddf0",
+      "title": "Russian Drone Attack Injures Man in Kirovohrad Region",
+      "candidate_ids": [
+        "lead:d935a2aaf28d0f258190ddf0",
+        "b75d7b35da8d922f2d9d9a728a016374e93c56d5d1bdfe12a67c89f1a8c4b632"
+      ],
+      "lead_versions": [
+        "cd55a26579709c1bbb9fa8d84e076daf3bfc2f6919b96960bb7e24f170e859cd"
+      ],
+      "reason": "原先不可访问的LB.ua 29日具体报道本轮已成功打开，地方当局称局部设施与住宅受损；未提供全国性供电变化、重大政策或战略增量，按单次局部通报不另建卡片，避免凑战区数量。",
+      "sources": [
+        {
+          "url": "https://en.lb.ua/news/2026/12/29/56678_russian_drone_attack_injures_man.html"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:71e39a6b74701374fd3b4b39",
+      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "candidate_ids": [
+        "lead:71e39a6b74701374fd3b4b39",
+        "80e0fd9d51e50baa00cdeb50b4dcbfdfbf5906c58e63e496be9e4f2d2282664f"
+      ],
+      "lead_versions": [
+        "f15d296b8ab022874c7477cc36c524e5e692fc6a897edd96d4471e801793e451"
+      ],
+      "reason": "已实际核读半岛电视台29日正文。伊朗外长、议长及外交部谴责表态与原古巴事件既有正文重合，其余官员社交媒体评论未体现新的国家决策，不重复更新。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
+        }
+      ],
+      "related_event_id": "20261228-us-cuba-strikes",
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261228-us-cuba-strikes",
+      "title": "美联社等：美国对古巴动武后，美古对接触谈判说法不一",
+      "decision": "approved",
+      "reason": "补充南非明确要求联合国采取行动的官方立场，保留原事件日期。",
+      "approval_file": "editorial-2241f23e125412bf95178985.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

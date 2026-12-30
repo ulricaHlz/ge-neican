@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:56:58+00:00",
+  "generated_at": "2026-12-30T23:04:27+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 65,
-      "pending": 29503,
-      "processed": 1039,
+      "pending": 29497,
+      "processed": 1043,
       "recheck_due": 245,
       "retry_due": 394,
-      "update_candidate": 36
+      "update_candidate": 38
     },
-    "generated_at": "2026-12-30T22:56:58+00:00",
+    "generated_at": "2026-12-30T23:04:27+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -315,56 +315,20 @@
     "remaining_due": 436
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0650-morning-news-225551459.json",
-    "reviewed_at": "2026-12-30T22:55:51.459Z",
+    "audit_file": "data/editorial-runs/20261231-0650-morning-supplement-230312440.json",
+    "reviewed_at": "2026-12-30T23:03:12.440Z",
     "stored_event_ids": [
-      "20261230-brazil-caged-november-formal-employment",
-      "20261230-gaza-medical-source-casualty-report",
-      "20261230-lebanon-tripoli-israeli-strike-disputed-target",
-      "20261230-nigeria-flng-investment-presidency-statement",
-      "20261230-russia-ukraine-new-year-ceasefire-start",
-      "20261230-russia-us-ukraine-january-talks-proposal",
-      "20261230-yemen-taiz-missile-strike-disputed-responsibility"
+      "20261218-fiji-drought-disaster-extension",
+      "20261218-unifil-security-council-withdrawal-resolution",
+      "20261230-france-pm-cyberattacks-ai-response",
+      "20261230-nigeria-inec-election-materials-distribution",
+      "20261230-us-porcupine-act-taiwan-signed",
+      "20261230-yemen-plc-china-humanitarian-meeting",
+      "20261231-fiji-hiv-response-workforce",
+      "20261231-fiji-rooftop-solar-regulatory-proposal"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:1386a76143df7fcd98873d7b",
-        "reason": "DW原页无法访问；已另核读阿纳多卢及乌军停火公告，但DW具体换俘报道范围仍未核读，停火已另行交接。"
-      },
-      {
-        "lead_id": "lead:7cf8c84ab3b587683be7ffcd",
-        "reason": "ABC原文访问失败；标题为解释稿，未取得具体新事实，不能确认是否与既有古巴事件重叠。"
-      },
-      {
-        "lead_id": "lead:9c2cfa75ff2e74a48baf44da",
-        "reason": "LB.ua原文访问失败；既有扎波罗热事件需核对日期与地点，未能核实该条增量。"
-      },
-      {
-        "lead_id": "lead:9e8df7e74a4637e021e4856f",
-        "reason": "RNZ原文访问失败，检索RNZ域名受robots阻止；未核准撤离解除具体时间。"
-      },
-      {
-        "lead_id": "lead:eba11c6593f83eb29f23f425",
-        "reason": "CNA原文经搜索替代入口已打开，尚需对照古巴既有长篇合并稿以避免覆盖和重复，未在本批批准。"
-      },
-      {
-        "lead_id": "lead:f0f1851148f059b6aa3c51c6",
-        "reason": "CBC原文访问失败，尚无具体数据或新增事实可比对。"
-      },
-      {
-        "lead_id": "lead:f79cc5be13f37ac45276bc34",
-        "reason": "Maritime Executive原文访问失败，未核实船员及事件阶段。"
-      },
-      {
-        "lead_id": "lead:fcc17fb31c84dfbe3b7caba4",
-        "reason": "CBC原文访问失败；另查半岛电视台关于袭击和跨年停火的报道，既有基辅事件已覆盖部分事实，CBC独立增量未核实。"
-      },
-      {
-        "lead_id": "lead:1367282deba38d7d07bed6ff",
-        "reason": "半岛电视台视频原页访问失败；未取得视频文字或可靠活动统计，不能确认报道范围。"
-      }
-    ],
+    "held": [],
     "rejected_count": 1
   },
   "daily_coverage": {
@@ -372,28 +336,28 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
+        "new_publications": 9,
+        "recent_new_events": 8,
         "older_backfills": 1,
-        "earlier_event_dates": 7,
-        "updated_events": 4,
+        "earlier_event_dates": 9,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 2
       },
       "欧洲": {
-        "new_publications": 6,
-        "recent_new_events": 6,
+        "new_publications": 7,
+        "recent_new_events": 7,
         "older_backfills": 0,
-        "earlier_event_dates": 6,
+        "earlier_event_dates": 7,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 4
+        "target_gap": 3
       },
       "美洲": {
         "new_publications": 2,
@@ -408,28 +372,28 @@
         "target_gap": 8
       },
       "非洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
+        "older_backfills": 0,
+        "earlier_event_dates": 3,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 2,
+        "target_gap": 7
+      },
+      "大洋洲": {
+        "new_publications": 4,
+        "recent_new_events": 4,
         "older_backfills": 0,
         "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
-      },
-      "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
-        "older_backfills": 0,
-        "earlier_event_dates": 2,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 1,
+        "target_gap": 6
       }
     },
     "unknown_first_publication_count": 113,
@@ -455,22 +419,24 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20261218-unifil-security-council-withdrawal-resolution",
         "20261230-gaza-medical-source-casualty-report",
         "20261230-lebanon-tripoli-israeli-strike-disputed-target"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "胡塞沙特战区": {
       "event_ids": [
         "20261230-gaza-medical-source-casualty-report",
         "20261230-yemen-dhale-airstrike-claim",
+        "20261230-yemen-plc-china-humanitarian-meeting",
         "20261230-yemen-taiz-missile-strike-disputed-responsibility"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     }
   },
   "audio": {

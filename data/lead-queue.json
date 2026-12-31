@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:34:25+00:00",
+  "generated_at": "2026-12-31T20:32:43+00:00",
   "counts": {
     "held": 34,
-    "pending": 30534,
-    "processed": 1058,
+    "pending": 30533,
+    "processed": 1059,
     "recheck_due": 274,
     "retry_due": 423,
     "update_candidate": 35
@@ -477,45 +477,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-31T12:40:44+00:00",
       "first_seen_at": "2026-12-31T12:40:44+00:00"
-    },
-    {
-      "lead_id": "lead:05f11c00d465fad52c24eb8d",
-      "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8a15b1cd2543ea93886454a657f104ae46d2a04d8a63c539b06769aab1092699"
-      ],
-      "observations": [
-        {
-          "input_id": "2c2040cd84b3d16e7007cb3f3705043e8fe8bd9d0f51c23ecbcd0bb9500ad4bc",
-          "version": "8a15b1cd2543ea93886454a657f104ae46d2a04d8a63c539b06769aab1092699",
-          "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "2c2040cd84b3d16e7007cb3f3705043e8fe8bd9d0f51c23ecbcd0bb9500ad4bc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-31T12:40:23+00:00",
-      "first_seen_at": "2026-12-31T12:40:23+00:00"
     },
     {
       "lead_id": "lead:0ebb0b7df06bcdcf69c9d020",
@@ -1220287,6 +1220248,7 @@
       "reason": "",
       "retry_at": "2027-01-01T17:27:06.568076+00:00",
       "related_event_ids": [
+        "20261229-russia-ukraine-planned-pow-exchange",
         "20261230-russia-ukraine-new-year-ceasefire-start"
       ],
       "verification": "pending",
@@ -1220376,6 +1220338,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-31T12:40:44+00:00",
       "first_seen_at": "2026-12-31T12:40:44+00:00"
+    },
+    {
+      "lead_id": "lead:05f11c00d465fad52c24eb8d",
+      "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8a15b1cd2543ea93886454a657f104ae46d2a04d8a63c539b06769aab1092699"
+      ],
+      "observations": [
+        {
+          "input_id": "2c2040cd84b3d16e7007cb3f3705043e8fe8bd9d0f51c23ecbcd0bb9500ad4bc",
+          "version": "8a15b1cd2543ea93886454a657f104ae46d2a04d8a63c539b06769aab1092699",
+          "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "2c2040cd84b3d16e7007cb3f3705043e8fe8bd9d0f51c23ecbcd0bb9500ad4bc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-01T20:31:14.305593+00:00",
+      "related_event_ids": [
+        "20261231-gaza-medical-evacuation-year-review"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T12:40:23+00:00",
+      "first_seen_at": "2026-12-31T12:40:23+00:00"
     },
     {
       "lead_id": "lead:4cb32edfe6066472ad70367b",

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T07:32:59+00:00",
+  "generated_at": "2026-12-31T11:31:12+00:00",
   "counts": {
-    "held": 56,
+    "held": 46,
     "pending": 29913,
-    "processed": 1078,
-    "recheck_due": 250,
-    "retry_due": 401,
+    "processed": 1074,
+    "recheck_due": 254,
+    "retry_due": 411,
     "update_candidate": 35
   },
   "items": [
@@ -126,6 +126,88 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-31T06:03:50+00:00",
       "first_seen_at": "2026-12-31T04:32:32+00:00"
+    },
+    {
+      "lead_id": "lead:00289f3fcb8181c1a14e2c20",
+      "title": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "94f11c0239286917d0d6baa0e98240fa4ecdbdcf86c5103646d475a86f8b5566"
+      ],
+      "observations": [
+        {
+          "input_id": "4af526e140e373a7aae52eb7a18e9d3fefde3e65443c1aa5a0122c38504fc956",
+          "version": "94f11c0239286917d0d6baa0e98240fa4ecdbdcf86c5103646d475a86f8b5566",
+          "title": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4af526e140e373a7aae52eb7a18e9d3fefde3e65443c1aa5a0122c38504fc956"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "原文此次打开不可访问；原事件已有同URL，无法判定是否正文变化。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [
+        "20261230-saudi-jizan-tanker-ukmto-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-30T06:03:39+00:00",
+      "first_seen_at": "2026-12-30T06:03:39+00:00"
+    },
+    {
+      "lead_id": "lead:1fb4cf84bf03207b282f48c6",
+      "title": "North Korea’s Kim retains ‘good feelings’ toward Trump, warns against hostile US policy",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/north-korea-s-kim-retains-good-feelings-toward-trump-warns-against-hostile-us-policy/4175184"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4e27c55c7af3ddc05e3654d9b9953d9e0035b4fa6738e53cbe6339a0c612d69f"
+      ],
+      "observations": [
+        {
+          "input_id": "0e88c7fa42c4a8c7efbc5cf132cb3cc7c5e90ee8efbd3d48d29b2d14b7f047da",
+          "version": "4e27c55c7af3ddc05e3654d9b9953d9e0035b4fa6738e53cbe6339a0c612d69f",
+          "title": "North Korea’s Kim retains ‘good feelings’ toward Trump, warns against hostile US policy",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0e88c7fa42c4a8c7efbc5cf132cb3cc7c5e90ee8efbd3d48d29b2d14b7f047da"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "原文此次打开不可访问；原档已含朝方对美对韩政策，无法确定新增内容。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [
+        "20261229-north-korea-kim-assembly-us-korea-policy"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-30T06:03:39+00:00",
+      "first_seen_at": "2026-12-30T06:03:39+00:00"
     },
     {
       "lead_id": "lead:14fbc617fb93977bbd08e21b",
@@ -280,6 +362,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T04:28:03+00:00",
+      "first_seen_at": "2026-12-30T04:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:bd7ed60f9a1d08cbe4028f27",
+      "title": "News EFL signs deal for major solar project Energy Fiji Limited has signed a Memorandum of Understanding with Aurora Energy Pte Limited for a proposed solar power and battery storage project between Lautoka and Ba. December 30, 2026 3:07 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/efl-signs-deal-for-major-solar-project/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "02b3693c686d05fe99b9682799148ec34c555c88d056ca19b24fdb0f8fcd94d3"
+      ],
+      "observations": [
+        {
+          "input_id": "638e9e38a11f0524d483108858e16ecc54c8839ce277defded976746bf5fb5b1",
+          "version": "02b3693c686d05fe99b9682799148ec34c555c88d056ca19b24fdb0f8fcd94d3",
+          "title": "News EFL signs deal for major solar project Energy Fiji Limited has signed a Memorandum of Understanding with Aurora Energy Pte Limited for a proposed solar power and battery storage project between Lautoka and Ba. December 30, 2026 3:07 pm",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "638e9e38a11f0524d483108858e16ecc54c8839ce277defded976746bf5fb5b1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "FBC原文此次不可访问；现有档案已含同一项目和容量，待核正文是否有变化。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [
+        "20261230-fiji-solar-storage-mou"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-30T04:28:03+00:00",
       "first_seen_at": "2026-12-30T04:28:03+00:00"
     },
@@ -442,10 +565,10 @@
       "first_seen_at": "2026-12-29T02:55:08+00:00"
     },
     {
-      "lead_id": "lead:966cd1dd55346d54fe3df278",
-      "title": "美媒：卫星图像显示美军空袭致古巴至少8栋建筑损毁",
+      "lead_id": "lead:1a59845bffd4a20d3e0ce14f",
+      "title": "Sindh PAC recommends blacklisting of Dar-ul-Sukun amid Rs691m scam",
       "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20261229/4515073_1.html"
+        "https://www.dawn.com/news/2052002/sindh-pac-recommends-blacklisting-of-dar-ul-sukun-amid-rs691m-scam"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -453,143 +576,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4d6284017791d9f2ff3daa2e8d0b4be65d19c227b5f87465b08b6e09e1a69fc1"
+        "29a2dce0937001aa5b2aea6f6e0fe6086ee26b366c56b817913550d211029cda"
       ],
       "observations": [
         {
-          "input_id": "6c5106bab20613ac71415712f5c8b4d92f12e9264e2af3afe7386c04a5adc29c",
-          "version": "4d6284017791d9f2ff3daa2e8d0b4be65d19c227b5f87465b08b6e09e1a69fc1",
-          "title": "美媒：卫星图像显示美军空袭致古巴至少8栋建筑损毁",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "6c5106bab20613ac71415712f5c8b4d92f12e9264e2af3afe7386c04a5adc29c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-31T05:03:06.077000+00:00",
-      "related_event_ids": [
-        "20261228-us-cuba-strikes"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T02:55:08+00:00",
-      "first_seen_at": "2026-12-29T02:55:08+00:00"
-    },
-    {
-      "lead_id": "lead:00633464e72cd19133af498c",
-      "title": "Israeli attacks kill 1 Palestinian, injure 2 in Gaza despite ceasefire",
-      "urls": [
-        "https://aa.com.tr/en/middle-east/israeli-attacks-kill-1-palestinian-injure-2-in-gaza-despite-ceasefire/4173231"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "23d03eae88f69fb89356f79d5a206c9a159d520248d572e13dc1ff76a0a6aabc"
-      ],
-      "observations": [
-        {
-          "input_id": "1c514d7568a2a77a00717c2bbab1d296fc01c72f654a43803d6c0d1bc6056c44",
-          "version": "23d03eae88f69fb89356f79d5a206c9a159d520248d572e13dc1ff76a0a6aabc",
-          "title": "Israeli attacks kill 1 Palestinian, injure 2 in Gaza despite ceasefire",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "1c514d7568a2a77a00717c2bbab1d296fc01c72f654a43803d6c0d1bc6056c44"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-31T05:03:06.077000+00:00",
-      "related_event_ids": [
-        "20261228-gaza-health-ministry-cumulative-death-toll",
-        "20261228-gaza-medical-source-casualty-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T02:55:02+00:00",
-      "first_seen_at": "2026-12-29T02:55:02+00:00"
-    },
-    {
-      "lead_id": "lead:05bcce22b835d9af0e6936ee",
-      "title": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
-      "urls": [
-        "https://punchng.com/trump-warns-cuba-of-crippling-devastating-attack-if-it-retaliates/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "af655e8b3a626d07c064b765a3f8f13d58a92061123ac47ab6e5c8519bb3fd29"
-      ],
-      "observations": [
-        {
-          "input_id": "5082e71d94dcca6e40ba4e3a69f2f39785bfd0bfde7f89a3eb63cb9a8075019b",
-          "version": "af655e8b3a626d07c064b765a3f8f13d58a92061123ac47ab6e5c8519bb3fd29",
-          "title": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "5082e71d94dcca6e40ba4e3a69f2f39785bfd0bfde7f89a3eb63cb9a8075019b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2026-12-31T04:58:32.397000+00:00",
-      "related_event_ids": [
-        "20261228-us-cuba-strikes"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T18:55:52+00:00",
-      "first_seen_at": "2026-12-28T18:55:52+00:00"
-    },
-    {
-      "lead_id": "lead:9f723cf7e34937725fe8b853",
-      "title": "Sunyanimanhene outlines 10-year development agenda",
-      "urls": [
-        "https://www.graphic.com.gh/news/general-news/ghana-news-sunyanimanhene-outlines-10-year-development-agenda.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6b0b275b50cd679b4b02013c37154fa166011cba3040f3a06c27ad7e88e81613"
-      ],
-      "observations": [
-        {
-          "input_id": "7961b0e91650db517b01ab66001d2945290971333d5337ba59d71e2e2666e723",
-          "version": "6b0b275b50cd679b4b02013c37154fa166011cba3040f3a06c27ad7e88e81613",
-          "title": "Sunyanimanhene outlines 10-year development agenda",
+          "input_id": "aaf5b6ad7a8fe398b363c964b592b3fa09a47d99dd76204a8c640f0fb8151f25",
+          "version": "29a2dce0937001aa5b2aea6f6e0fe6086ee26b366c56b817913550d211029cda",
+          "title": "Sindh PAC recommends blacklisting of Dar-ul-Sukun amid Rs691m scam",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "7961b0e91650db517b01ab66001d2945290971333d5337ba59d71e2e2666e723"
+        "aaf5b6ad7a8fe398b363c964b592b3fa09a47d99dd76204a8c640f0fb8151f25"
       ],
       "channels": [
         "discovery"
@@ -601,14 +600,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:29:42+00:00",
-      "first_seen_at": "2026-12-18T11:29:42+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:9fbfaaf77993848a728559a8",
-      "title": "AI fear as Tsinghua postdoc beats encryption puzzle",
+      "lead_id": "lead:24621fa18e740680f06b3708",
+      "title": "Planning minister eyes $100bn export target",
       "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1882022-20261218.htm"
+        "https://www.dawn.com/news/2052030"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -616,19 +615,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "ed5d028026c169fadc1c63db47d57efc6074d129c4785e2e57618755a6c5d9f3"
+        "05172bad9945e026afd82bb2fa385f4eb306c5f9f720e20390325c33944d90d0"
       ],
       "observations": [
         {
-          "input_id": "8f358f7f0e47b797903271ad5b8198ccd89231b1a67eda5b512e03a8fd5b8c7b",
-          "version": "ed5d028026c169fadc1c63db47d57efc6074d129c4785e2e57618755a6c5d9f3",
-          "title": "AI fear as Tsinghua postdoc beats encryption puzzle",
+          "input_id": "1dd6a35b56c644ef8ddcc207d0fe65850ef733ac103b582540d505c816b17df5",
+          "version": "05172bad9945e026afd82bb2fa385f4eb306c5f9f720e20390325c33944d90d0",
+          "title": "Planning minister eyes $100bn export target",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "8f358f7f0e47b797903271ad5b8198ccd89231b1a67eda5b512e03a8fd5b8c7b"
+        "1dd6a35b56c644ef8ddcc207d0fe65850ef733ac103b582540d505c816b17df5"
       ],
       "channels": [
         "discovery"
@@ -640,14 +639,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:29:42+00:00",
-      "first_seen_at": "2026-12-18T11:29:42+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:a02c27e78ccd5a9aa7b26829",
-      "title": "Four oil tankers hit mines, explode in Strait of Hormuz – Iran says",
+      "lead_id": "lead:24a01da86b0b0b9f65f518e5",
+      "title": "Lawyer questions witness accounts in alleged netball antisemitism case",
       "urls": [
-        "https://punchng.com/four-oil-tankers-hit-mines-explode-in-strait-of-hormuz-iran-says/"
+        "https://www.abc.net.au/news/2026-12-18/nsw-alleged-netball-antisemtism-court-jody-scarcella/107516300"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -655,19 +654,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "3ec708f6d739785e630477391e914d70719596c59d1fa5a9c70d2a37ca1afaad"
+        "5660648d1190fda6ab4c8d478fc927b427d699a9ad9c786b74ec398691ba286a"
       ],
       "observations": [
         {
-          "input_id": "d2eff9598ffa8979e71574b2317031577eafe040b6f36ea7a87538c5bd1d3004",
-          "version": "3ec708f6d739785e630477391e914d70719596c59d1fa5a9c70d2a37ca1afaad",
-          "title": "Four oil tankers hit mines, explode in Strait of Hormuz – Iran says",
+          "input_id": "045996ade4957ec16aad90b1562d21e594a5d76fd4e0d5ff4bea9a136d85c0c8",
+          "version": "5660648d1190fda6ab4c8d478fc927b427d699a9ad9c786b74ec398691ba286a",
+          "title": "Lawyer questions witness accounts in alleged netball antisemitism case",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "d2eff9598ffa8979e71574b2317031577eafe040b6f36ea7a87538c5bd1d3004"
+        "045996ade4957ec16aad90b1562d21e594a5d76fd4e0d5ff4bea9a136d85c0c8"
       ],
       "channels": [
         "discovery"
@@ -679,14 +678,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:29:42+00:00",
-      "first_seen_at": "2026-12-18T11:29:42+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:a039aafde2642ad1553d2c6f",
-      "title": "Trump suggests US-China trade truce will be extended past January deadline",
+      "lead_id": "lead:26ba9e182289c6a520927026",
+      "title": "Eisenkot, Zelensky agree to meet 'soon' in phone call",
       "urls": [
-        "https://www.thedailystar.net/news/world/news/trump-suggests-us-china-trade-truce-will-be-extended-past-january-deadline-4363961"
+        "https://news.rthk.hk/rthk/en/component/k2/1881966-20261218.htm"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -694,19 +693,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "814a74c2c722de242ef59fdbd265ee764ddec3b8ae4ba58eb12be5eb38558472"
+        "1715dce5de564d8b4ad314596f28a73e1172bf8c8484f9635e73beef7fede6f0"
       ],
       "observations": [
         {
-          "input_id": "e382593b3a2a25e1bfe72d7746ee6eef0663df1ae92da1ebf217ccb9f218a169",
-          "version": "814a74c2c722de242ef59fdbd265ee764ddec3b8ae4ba58eb12be5eb38558472",
-          "title": "Trump suggests US-China trade truce will be extended past January deadline",
+          "input_id": "9649462fa8b7a7286dd89d852781a9ac1ec4e0b295b0e73f9fa692dab487f4d5",
+          "version": "1715dce5de564d8b4ad314596f28a73e1172bf8c8484f9635e73beef7fede6f0",
+          "title": "Eisenkot, Zelensky agree to meet 'soon' in phone call",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "e382593b3a2a25e1bfe72d7746ee6eef0663df1ae92da1ebf217ccb9f218a169"
+        "9649462fa8b7a7286dd89d852781a9ac1ec4e0b295b0e73f9fa692dab487f4d5"
       ],
       "channels": [
         "discovery"
@@ -718,14 +717,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:29:42+00:00",
-      "first_seen_at": "2026-12-18T11:29:42+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:a04ab88836df8199cc966dde",
-      "title": "Canada suspends visas for residents of DR Congo, South Sudan, Uganda over Ebola",
+      "lead_id": "lead:2a81d7f2ded90906ba23041a",
+      "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
       "urls": [
-        "https://punchng.com/canada-suspends-visas-for-residents-of-dr-congo-south-sudan-uganda-over-ebola/"
+        "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -733,19 +732,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "2561e9ebf69ac93951aaf8711d64259cd60836ab6791ceaa658bfa389f16d135"
+        "c12cfb654792fa86358b9de0f9efb446decea79a0511e746d10f238f61771fdb"
       ],
       "observations": [
         {
-          "input_id": "a11017fa932b92294de9c45a9f6dc436b54160c50642ff8d3b37d45a6d817edf",
-          "version": "2561e9ebf69ac93951aaf8711d64259cd60836ab6791ceaa658bfa389f16d135",
-          "title": "Canada suspends visas for residents of DR Congo, South Sudan, Uganda over Ebola",
+          "input_id": "cf493ce65c6989c4676f1ba157afef8c75fbb3a1f14ceb88725d6e899044b566",
+          "version": "c12cfb654792fa86358b9de0f9efb446decea79a0511e746d10f238f61771fdb",
+          "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a11017fa932b92294de9c45a9f6dc436b54160c50642ff8d3b37d45a6d817edf"
+        "cf493ce65c6989c4676f1ba157afef8c75fbb3a1f14ceb88725d6e899044b566"
       ],
       "channels": [
         "discovery"
@@ -757,14 +756,14 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:29:42+00:00",
-      "first_seen_at": "2026-12-18T11:29:42+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     },
     {
-      "lead_id": "lead:a1e2ea4391c874ffe1056622",
-      "title": "Alocaţiile pentru copii şi indemnizaţiile persoanelor cu dizabilităţi s-ar putea majora în 2027",
+      "lead_id": "lead:2b48ca59cb845c0252d6ec75",
+      "title": "Retail fresh milk price raised by Rs10 a litre in Karachi",
       "urls": [
-        "https://www.romania-actualitati.ro/stiri/romania/alocatiile-pentru-copii-si-indemnizatiile-persoanelor-cu-dizabilitati-s-ar-putea-majora-in-2027-id239289.html"
+        "https://www.dawn.com/news/2052009/retail-fresh-milk-price-raised-by-rs10-a-litre-in-karachi"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -772,19 +771,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cde81965b40add6d1110f79cdf39d408a5537c155eadef01f4a2c86c2ae0e2f0"
+        "d6ef151d508147e4a8d9c0cd1fa3689b4b604b8239b2c355880656591e2c5140"
       ],
       "observations": [
         {
-          "input_id": "a853725f75fcce485b56fae36d990aa30c2f64252221661c9ccd4e5b3d036f42",
-          "version": "cde81965b40add6d1110f79cdf39d408a5537c155eadef01f4a2c86c2ae0e2f0",
-          "title": "Alocaţiile pentru copii şi indemnizaţiile persoanelor cu dizabilităţi s-ar putea majora în 2027",
+          "input_id": "f14d364e7b7c95f5de1da4105d3cb3937c387e0aaea293774e9d50efa7054c61",
+          "version": "d6ef151d508147e4a8d9c0cd1fa3689b4b604b8239b2c355880656591e2c5140",
+          "title": "Retail fresh milk price raised by Rs10 a litre in Karachi",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a853725f75fcce485b56fae36d990aa30c2f64252221661c9ccd4e5b3d036f42"
+        "f14d364e7b7c95f5de1da4105d3cb3937c387e0aaea293774e9d50efa7054c61"
       ],
       "channels": [
         "discovery"
@@ -796,36 +795,36 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-18T11:29:42+00:00",
-      "first_seen_at": "2026-12-18T11:29:42+00:00"
+      "latest_observed_at": "2026-12-18T05:07:23+00:00",
+      "first_seen_at": "2026-12-18T05:07:23+00:00"
     }
   ],
-  "remaining_actionable": 30579,
+  "remaining_actionable": 30593,
   "priority_item_ids": [
     "lead:0b2d8569f563914daaf200c5",
     "lead:9a489305b0c5290367e96583",
     "lead:99be6e47c4fa19e2235c64c4",
+    "lead:00289f3fcb8181c1a14e2c20",
+    "lead:1fb4cf84bf03207b282f48c6",
     "lead:14fbc617fb93977bbd08e21b",
     "lead:656e498f063faefef42523c1",
     "lead:9355789b3c0a52de9c520976",
     "lead:943e885d7e0ab248c5a5e470",
+    "lead:bd7ed60f9a1d08cbe4028f27",
     "lead:45a00b46b9937c07a9311335",
     "lead:ce0ec2efba3a5f135169bc6a",
     "lead:1d873f86a29f29173ed9f753",
-    "lead:6c200acd5421f371afe49b2c",
-    "lead:966cd1dd55346d54fe3df278",
-    "lead:00633464e72cd19133af498c",
-    "lead:05bcce22b835d9af0e6936ee"
+    "lead:6c200acd5421f371afe49b2c"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:9f723cf7e34937725fe8b853",
-    "lead:9fbfaaf77993848a728559a8",
-    "lead:a02c27e78ccd5a9aa7b26829",
-    "lead:a039aafde2642ad1553d2c6f",
-    "lead:a04ab88836df8199cc966dde",
-    "lead:a1e2ea4391c874ffe1056622"
+    "lead:1a59845bffd4a20d3e0ce14f",
+    "lead:24621fa18e740680f06b3708",
+    "lead:24a01da86b0b0b9f65f518e5",
+    "lead:26ba9e182289c6a520927026",
+    "lead:2a81d7f2ded90906ba23041a",
+    "lead:2b48ca59cb845c0252d6ec75"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124909
+  "rotation_cycle": 124910
 }

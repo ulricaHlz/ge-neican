@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T07:32:59+00:00",
+  "generated_at": "2026-12-31T11:31:12+00:00",
   "counts": {
-    "held": 56,
+    "held": 46,
     "pending": 29913,
-    "processed": 1078,
-    "recheck_due": 250,
-    "retry_due": 401,
+    "processed": 1074,
+    "recheck_due": 254,
+    "retry_due": 411,
     "update_candidate": 35
   },
   "entries": [
@@ -126,6 +126,88 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-31T06:03:50+00:00",
       "first_seen_at": "2026-12-31T04:32:32+00:00"
+    },
+    {
+      "lead_id": "lead:00289f3fcb8181c1a14e2c20",
+      "title": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "94f11c0239286917d0d6baa0e98240fa4ecdbdcf86c5103646d475a86f8b5566"
+      ],
+      "observations": [
+        {
+          "input_id": "4af526e140e373a7aae52eb7a18e9d3fefde3e65443c1aa5a0122c38504fc956",
+          "version": "94f11c0239286917d0d6baa0e98240fa4ecdbdcf86c5103646d475a86f8b5566",
+          "title": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4af526e140e373a7aae52eb7a18e9d3fefde3e65443c1aa5a0122c38504fc956"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "原文此次打开不可访问；原事件已有同URL，无法判定是否正文变化。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [
+        "20261230-saudi-jizan-tanker-ukmto-report"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-30T06:03:39+00:00",
+      "first_seen_at": "2026-12-30T06:03:39+00:00"
+    },
+    {
+      "lead_id": "lead:1fb4cf84bf03207b282f48c6",
+      "title": "North Korea’s Kim retains ‘good feelings’ toward Trump, warns against hostile US policy",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/north-korea-s-kim-retains-good-feelings-toward-trump-warns-against-hostile-us-policy/4175184"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4e27c55c7af3ddc05e3654d9b9953d9e0035b4fa6738e53cbe6339a0c612d69f"
+      ],
+      "observations": [
+        {
+          "input_id": "0e88c7fa42c4a8c7efbc5cf132cb3cc7c5e90ee8efbd3d48d29b2d14b7f047da",
+          "version": "4e27c55c7af3ddc05e3654d9b9953d9e0035b4fa6738e53cbe6339a0c612d69f",
+          "title": "North Korea’s Kim retains ‘good feelings’ toward Trump, warns against hostile US policy",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0e88c7fa42c4a8c7efbc5cf132cb3cc7c5e90ee8efbd3d48d29b2d14b7f047da"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "原文此次打开不可访问；原档已含朝方对美对韩政策，无法确定新增内容。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [
+        "20261229-north-korea-kim-assembly-us-korea-policy"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-30T06:03:39+00:00",
+      "first_seen_at": "2026-12-30T06:03:39+00:00"
     },
     {
       "lead_id": "lead:14fbc617fb93977bbd08e21b",
@@ -280,6 +362,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T04:28:03+00:00",
+      "first_seen_at": "2026-12-30T04:28:03+00:00"
+    },
+    {
+      "lead_id": "lead:bd7ed60f9a1d08cbe4028f27",
+      "title": "News EFL signs deal for major solar project Energy Fiji Limited has signed a Memorandum of Understanding with Aurora Energy Pte Limited for a proposed solar power and battery storage project between Lautoka and Ba. December 30, 2026 3:07 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/efl-signs-deal-for-major-solar-project/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "02b3693c686d05fe99b9682799148ec34c555c88d056ca19b24fdb0f8fcd94d3"
+      ],
+      "observations": [
+        {
+          "input_id": "638e9e38a11f0524d483108858e16ecc54c8839ce277defded976746bf5fb5b1",
+          "version": "02b3693c686d05fe99b9682799148ec34c555c88d056ca19b24fdb0f8fcd94d3",
+          "title": "News EFL signs deal for major solar project Energy Fiji Limited has signed a Memorandum of Understanding with Aurora Energy Pte Limited for a proposed solar power and battery storage project between Lautoka and Ba. December 30, 2026 3:07 pm",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "638e9e38a11f0524d483108858e16ecc54c8839ce277defded976746bf5fb5b1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "FBC原文此次不可访问；现有档案已含同一项目和容量，待核正文是否有变化。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [
+        "20261230-fiji-solar-storage-mou"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-30T04:28:03+00:00",
       "first_seen_at": "2026-12-30T04:28:03+00:00"
     },
@@ -525,6 +648,164 @@
       "first_seen_at": "2026-12-29T02:55:02+00:00"
     },
     {
+      "lead_id": "lead:b84a94a5186c399e8758f483",
+      "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "80b0247dca84418ebd35e4ae52e2ed2d910925945c4d30d6671042f1a4fa41e1"
+      ],
+      "observations": [
+        {
+          "input_id": "4999246279fb75c6bc8ce08727d683064968463cde95fe24cba2ad1c4db90abc",
+          "version": "80b0247dca84418ebd35e4ae52e2ed2d910925945c4d30d6671042f1a4fa41e1",
+          "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4999246279fb75c6bc8ce08727d683064968463cde95fe24cba2ad1c4db90abc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频页面不可访问；原事件已有断交事实，但未能核读此视频是否含实质增量。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T02:55:02+00:00",
+      "first_seen_at": "2026-12-29T02:55:02+00:00"
+    },
+    {
+      "lead_id": "lead:ccc27c0afe1d34bed706aebe",
+      "title": "Why did the US attack Cuba?",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "9ef91eae7c55274b04e14937e47bba96080aa058cb028bc4704f3e7ebf97ea00"
+      ],
+      "observations": [
+        {
+          "input_id": "1c8b12704424b7c6416dfc58e5a69ec882ae167abcd76aff41b3f1b69bf9f5a2",
+          "version": "9ef91eae7c55274b04e14937e47bba96080aa058cb028bc4704f3e7ebf97ea00",
+          "title": "Why did the US attack Cuba?",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "1c8b12704424b7c6416dfc58e5a69ec882ae167abcd76aff41b3f1b69bf9f5a2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频页面不可访问，未取得具体内容。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T02:55:02+00:00",
+      "first_seen_at": "2026-12-29T02:55:02+00:00"
+    },
+    {
+      "lead_id": "lead:cdc6ddf83e540d8a62e01b3d",
+      "title": "US lawmakers weigh sanctions on Netanyahu and 3 former ministers",
+      "urls": [
+        "https://www.ynetnews.com/article/bjyvwnggql"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "03940332eb5ec60d24411858282a23caff894d2e49f1f6153e171875b4dad7c4"
+      ],
+      "observations": [
+        {
+          "input_id": "de7bc984ffa2fba56f0da6b10939c1007a31c0268eed07ae164c41646cf70137",
+          "version": "03940332eb5ec60d24411858282a23caff894d2e49f1f6153e171875b4dad7c4",
+          "title": "US lawmakers weigh sanctions on Netanyahu and 3 former ministers",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "de7bc984ffa2fba56f0da6b10939c1007a31c0268eed07ae164c41646cf70137"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "已核读Ynet正文，涉及拟议国会制裁而非已实施；该域名未登记，日期及议案原文仍待核。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T02:55:02+00:00",
+      "first_seen_at": "2026-12-29T02:55:02+00:00"
+    },
+    {
+      "lead_id": "lead:ffe0f2c9bc1d7a17dfafdd5f",
+      "title": "Cuba will strike US if necessary, envoy to Iran warns after attack on Havana",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/cuba-will-strike-us-if-necessary-envoy-to-iran-warns-after-attack-on-havana/4173987"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ef371a15af25496ee20c8e9dceaf548ff3b1c9b2aa8896cb6010b56f73554f6a"
+      ],
+      "observations": [
+        {
+          "input_id": "5c238652c0e560a5b06fc7b9403e08c6290305e81a90e0a9e3c49a04240410d0",
+          "version": "ef371a15af25496ee20c8e9dceaf548ff3b1c9b2aa8896cb6010b56f73554f6a",
+          "title": "Cuba will strike US if necessary, envoy to Iran warns after attack on Havana",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "5c238652c0e560a5b06fc7b9403e08c6290305e81a90e0a9e3c49a04240410d0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [
+        "20261228-us-cuba-strikes"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T02:55:02+00:00",
+      "first_seen_at": "2026-12-29T02:55:02+00:00"
+    },
+    {
       "lead_id": "lead:05bcce22b835d9af0e6936ee",
       "title": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
       "urls": [
@@ -642,6 +923,123 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T18:55:52+00:00",
       "first_seen_at": "2026-12-28T18:55:52+00:00"
+    },
+    {
+      "lead_id": "lead:76df90caff0c77c098952b39",
+      "title": "Here's why experts say the U.S. attack on Cuba violates international law",
+      "urls": [
+        "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f2429725e9b78c6f0aa9b0cceaed1d44c0f9af7aef7e026b505f2fc03ec6355b"
+      ],
+      "observations": [
+        {
+          "input_id": "453c7d03300e855eb8cb80e09e44f6e6e5593baa787d97d3e96d79fb17c7b011",
+          "version": "f2429725e9b78c6f0aa9b0cceaed1d44c0f9af7aef7e026b505f2fc03ec6355b",
+          "title": "Here's why experts say the U.S. attack on Cuba violates international law",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "453c7d03300e855eb8cb80e09e44f6e6e5593baa787d97d3e96d79fb17c7b011"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS原文不可访问，不能判定是否有独立法律分析增量。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T18:55:52+00:00",
+      "first_seen_at": "2026-12-28T18:55:52+00:00"
+    },
+    {
+      "lead_id": "lead:b652014b7e4a6606f76b80e3",
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
+      "urls": [
+        "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e8d1a217368c57976ffb8bb0a9ad9f7519cab7c000d52c46ea1b4fa25252c933"
+      ],
+      "observations": [
+        {
+          "input_id": "79be238111ff2e4492417e060d9ea341b42b7db296ea6b2fe60bbd50ec2f4a3f",
+          "version": "e8d1a217368c57976ffb8bb0a9ad9f7519cab7c000d52c46ea1b4fa25252c933",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "79be238111ff2e4492417e060d9ea341b42b7db296ea6b2fe60bbd50ec2f4a3f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS及France24替代原文均不可访问，现有档案已有相关通报，但未确认本篇是否有实质增量。",
+      "retry_at": "2026-12-31T08:52:50.483000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T18:55:52+00:00",
+      "first_seen_at": "2026-12-28T18:55:52+00:00"
+    },
+    {
+      "lead_id": "lead:55bcca808205bad3ae1b77a0",
+      "title": "US Congress reacts to Trump’s military attack on Cuba",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8359f70ebbd52eb4e8d34d45f4be3a17d3c3825c3a4645d763c7f5f954efaa74"
+      ],
+      "observations": [
+        {
+          "input_id": "fa5c26c31163a73d73782a29423ffd95ca1aa748e373bcb12407b0cfe905f4b4",
+          "version": "8359f70ebbd52eb4e8d34d45f4be3a17d3c3825c3a4645d763c7f5f954efaa74",
+          "title": "US Congress reacts to Trump’s military attack on Cuba",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "fa5c26c31163a73d73782a29423ffd95ca1aa748e373bcb12407b0cfe905f4b4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-31T08:59:15.341000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-28T18:55:42+00:00",
+      "first_seen_at": "2026-12-28T18:55:42+00:00"
     },
     {
       "lead_id": "lead:426e7f73dff5465bbf449ca4",
@@ -798,6 +1196,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-28T06:05:10+00:00",
       "first_seen_at": "2026-12-28T06:05:10+00:00"
+    },
+    {
+      "lead_id": "lead:a9b7880d5e2acd6b24964420",
+      "title": "Eight killed in fresh Benue attack",
+      "urls": [
+        "https://punchng.com/eight-killed-in-fresh-benue-attack/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bd6a197e5016948021e4c6cc7d9a884386ae4e824266ed325144a4fcd669a0dc"
+      ],
+      "observations": [
+        {
+          "input_id": "af323e208bba4bd74a2c7b20a1424ae7186a1bfe5a1bd888477a6fc1cbffccac",
+          "version": "bd6a197e5016948021e4c6cc7d9a884386ae4e824266ed325144a4fcd669a0dc",
+          "title": "Eight killed in fresh Benue attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "af323e208bba4bd74a2c7b20a1424ae7186a1bfe5a1bd888477a6fc1cbffccac"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-31T08:59:15.341000+00:00",
+      "related_event_ids": [
+        "20261226-nigeria-benue-otukpo-community-attack"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T20:35:38+00:00",
+      "first_seen_at": "2026-12-27T20:35:38+00:00"
     },
     {
       "lead_id": "lead:4aafd963d3c8c20c0122e6f1",
@@ -8192,6 +8631,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-22T00:31:29+00:00",
+      "first_seen_at": "2026-12-22T00:31:29+00:00"
+    },
+    {
+      "lead_id": "lead:c59cd16f7181259d7f8fcac0",
+      "title": "Israeli shells hit UN warehouse in Gaza",
+      "urls": [
+        "https://news.rthk.hk/rthk/en/component/k2/1882387-20261222.htm"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d3c10bb1fd8d6499f2b148a478256b0a5310cf67e4f8f59579d709be0a387778"
+      ],
+      "observations": [
+        {
+          "input_id": "83cf951ed639600c771bc5484f6eb01859596a094a835723870cb32472cb0dff",
+          "version": "d3c10bb1fd8d6499f2b148a478256b0a5310cf67e4f8f59579d709be0a387778",
+          "title": "Israeli shells hit UN warehouse in Gaza",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "83cf951ed639600c771bc5484f6eb01859596a094a835723870cb32472cb0dff"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-31T08:55:32.325000+00:00",
+      "related_event_ids": [
+        "20261221-gaza-unrwa-distribution-centre-shelling"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2026-12-22T00:31:29+00:00",
       "first_seen_at": "2026-12-22T00:31:29+00:00"
     },
@@ -443759,6 +444239,45 @@
       "first_seen_at": "2026-12-22T00:31:29+00:00"
     },
     {
+      "lead_id": "lead:c22633ed727f57b9ef2f1c0d",
+      "title": "Protesting Ogun communities accuse Chinese, Indian firms of polluting river",
+      "urls": [
+        "https://punchng.com/protesting-ogun-communities-accuse-chinese-indian-firms-of-polluting-river/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "54f5afd81c766960448f766069c207941fe6ed8a90fcf02d31d2b563489f4fcb"
+      ],
+      "observations": [
+        {
+          "input_id": "340b9262ef45da52ed5860b5ae5ebfe3be00e81f271bdcd93379eda924184437",
+          "version": "54f5afd81c766960448f766069c207941fe6ed8a90fcf02d31d2b563489f4fcb",
+          "title": "Protesting Ogun communities accuse Chinese, Indian firms of polluting river",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "340b9262ef45da52ed5860b5ae5ebfe3be00e81f271bdcd93379eda924184437"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读Punch当地居民抗议，污染责任属于指控，缺乏监管检测或企业回应，不能确认核心责任。",
+      "retry_at": "2026-12-31T08:55:32.325000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-22T00:41:24+00:00",
+      "first_seen_at": "2026-12-22T00:31:29+00:00"
+    },
+    {
       "lead_id": "lead:1d59b4a7cbd142734abfea51",
       "title": "Jetour gets recognition",
       "urls": [
@@ -455139,6 +455658,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-22T00:31:29+00:00",
+      "first_seen_at": "2026-12-22T00:31:29+00:00"
+    },
+    {
+      "lead_id": "lead:c23411ba995a366c34f86047",
+      "title": "Amnistía Internacional denuncia que los talibán están expulsando a la minoría hazara de Kabul",
+      "urls": [
+        "https://www.europapress.es/internacional/noticia-amnistia-denuncia-taliban-estan-expulsando-minoria-hazara-kabul-20261221160418.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ebf173def194d83249ffc424af13316017859342eae50b4eb1199a52c541bfd8"
+      ],
+      "observations": [
+        {
+          "input_id": "5b0091974a5cf90bb4acfb1233b1f73f4073530358a1cdc7163a2f2000da0752",
+          "version": "ebf173def194d83249ffc424af13316017859342eae50b4eb1199a52c541bfd8",
+          "title": "Amnistía Internacional denuncia que los talibán están expulsando a la minoría hazara de Kabul",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5b0091974a5cf90bb4acfb1233b1f73f4073530358a1cdc7163a2f2000da0752"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "核读Europa Press及国际特赦组织21日原始报告，两域名未登记；调查范围限特定社区，待登记媒体全文。",
+      "retry_at": "2026-12-31T08:55:32.325000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -1196516,88 +1197074,6 @@
       "first_seen_at": "2026-12-30T06:03:54+00:00"
     },
     {
-      "lead_id": "lead:00289f3fcb8181c1a14e2c20",
-      "title": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "94f11c0239286917d0d6baa0e98240fa4ecdbdcf86c5103646d475a86f8b5566"
-      ],
-      "observations": [
-        {
-          "input_id": "4af526e140e373a7aae52eb7a18e9d3fefde3e65443c1aa5a0122c38504fc956",
-          "version": "94f11c0239286917d0d6baa0e98240fa4ecdbdcf86c5103646d475a86f8b5566",
-          "title": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4af526e140e373a7aae52eb7a18e9d3fefde3e65443c1aa5a0122c38504fc956"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "原文此次打开不可访问；原事件已有同URL，无法判定是否正文变化。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [
-        "20261230-saudi-jizan-tanker-ukmto-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-30T06:03:39+00:00",
-      "first_seen_at": "2026-12-30T06:03:39+00:00"
-    },
-    {
-      "lead_id": "lead:1fb4cf84bf03207b282f48c6",
-      "title": "North Korea’s Kim retains ‘good feelings’ toward Trump, warns against hostile US policy",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/north-korea-s-kim-retains-good-feelings-toward-trump-warns-against-hostile-us-policy/4175184"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4e27c55c7af3ddc05e3654d9b9953d9e0035b4fa6738e53cbe6339a0c612d69f"
-      ],
-      "observations": [
-        {
-          "input_id": "0e88c7fa42c4a8c7efbc5cf132cb3cc7c5e90ee8efbd3d48d29b2d14b7f047da",
-          "version": "4e27c55c7af3ddc05e3654d9b9953d9e0035b4fa6738e53cbe6339a0c612d69f",
-          "title": "North Korea’s Kim retains ‘good feelings’ toward Trump, warns against hostile US policy",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0e88c7fa42c4a8c7efbc5cf132cb3cc7c5e90ee8efbd3d48d29b2d14b7f047da"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "原文此次打开不可访问；原档已含朝方对美对韩政策，无法确定新增内容。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [
-        "20261229-north-korea-kim-assembly-us-korea-policy"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-30T06:03:39+00:00",
-      "first_seen_at": "2026-12-30T06:03:39+00:00"
-    },
-    {
       "lead_id": "lead:20da61fe60e9bc590a8a06e4",
       "title": "Fijian Election FEO receives first official election nominations The Social Democratic Liberal Party has become the first political party to submit its official list of candidates for the 2027 election. December 30, 2026 10:03 am",
       "urls": [
@@ -1196631,47 +1197107,6 @@
       "retry_at": "2026-12-31T04:55:11.721000+00:00",
       "related_event_ids": [
         "20261229-fiji-first-party-election-nominations"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-30T04:28:03+00:00",
-      "first_seen_at": "2026-12-30T04:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:bd7ed60f9a1d08cbe4028f27",
-      "title": "News EFL signs deal for major solar project Energy Fiji Limited has signed a Memorandum of Understanding with Aurora Energy Pte Limited for a proposed solar power and battery storage project between Lautoka and Ba. December 30, 2026 3:07 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/efl-signs-deal-for-major-solar-project/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "02b3693c686d05fe99b9682799148ec34c555c88d056ca19b24fdb0f8fcd94d3"
-      ],
-      "observations": [
-        {
-          "input_id": "638e9e38a11f0524d483108858e16ecc54c8839ce277defded976746bf5fb5b1",
-          "version": "02b3693c686d05fe99b9682799148ec34c555c88d056ca19b24fdb0f8fcd94d3",
-          "title": "News EFL signs deal for major solar project Energy Fiji Limited has signed a Memorandum of Understanding with Aurora Energy Pte Limited for a proposed solar power and battery storage project between Lautoka and Ba. December 30, 2026 3:07 pm",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "638e9e38a11f0524d483108858e16ecc54c8839ce277defded976746bf5fb5b1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "FBC原文此次不可访问；现有档案已含同一项目和容量，待核正文是否有变化。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [
-        "20261230-fiji-solar-storage-mou"
       ],
       "verification": "pending",
       "priority_hint": 2,
@@ -1199431,123 +1199866,6 @@
       "first_seen_at": "2026-12-29T02:55:02+00:00"
     },
     {
-      "lead_id": "lead:b84a94a5186c399e8758f483",
-      "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "80b0247dca84418ebd35e4ae52e2ed2d910925945c4d30d6671042f1a4fa41e1"
-      ],
-      "observations": [
-        {
-          "input_id": "4999246279fb75c6bc8ce08727d683064968463cde95fe24cba2ad1c4db90abc",
-          "version": "80b0247dca84418ebd35e4ae52e2ed2d910925945c4d30d6671042f1a4fa41e1",
-          "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4999246279fb75c6bc8ce08727d683064968463cde95fe24cba2ad1c4db90abc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台视频页面不可访问；原事件已有断交事实，但未能核读此视频是否含实质增量。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T02:55:02+00:00",
-      "first_seen_at": "2026-12-29T02:55:02+00:00"
-    },
-    {
-      "lead_id": "lead:ccc27c0afe1d34bed706aebe",
-      "title": "Why did the US attack Cuba?",
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9ef91eae7c55274b04e14937e47bba96080aa058cb028bc4704f3e7ebf97ea00"
-      ],
-      "observations": [
-        {
-          "input_id": "1c8b12704424b7c6416dfc58e5a69ec882ae167abcd76aff41b3f1b69bf9f5a2",
-          "version": "9ef91eae7c55274b04e14937e47bba96080aa058cb028bc4704f3e7ebf97ea00",
-          "title": "Why did the US attack Cuba?",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "1c8b12704424b7c6416dfc58e5a69ec882ae167abcd76aff41b3f1b69bf9f5a2"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "半岛电视台视频页面不可访问，未取得具体内容。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T02:55:02+00:00",
-      "first_seen_at": "2026-12-29T02:55:02+00:00"
-    },
-    {
-      "lead_id": "lead:cdc6ddf83e540d8a62e01b3d",
-      "title": "US lawmakers weigh sanctions on Netanyahu and 3 former ministers",
-      "urls": [
-        "https://www.ynetnews.com/article/bjyvwnggql"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "03940332eb5ec60d24411858282a23caff894d2e49f1f6153e171875b4dad7c4"
-      ],
-      "observations": [
-        {
-          "input_id": "de7bc984ffa2fba56f0da6b10939c1007a31c0268eed07ae164c41646cf70137",
-          "version": "03940332eb5ec60d24411858282a23caff894d2e49f1f6153e171875b4dad7c4",
-          "title": "US lawmakers weigh sanctions on Netanyahu and 3 former ministers",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "de7bc984ffa2fba56f0da6b10939c1007a31c0268eed07ae164c41646cf70137"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "已核读Ynet正文，涉及拟议国会制裁而非已实施；该域名未登记，日期及议案原文仍待核。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T02:55:02+00:00",
-      "first_seen_at": "2026-12-29T02:55:02+00:00"
-    },
-    {
       "lead_id": "lead:eceaba5ca9c7427a4d94dcc1",
       "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions",
       "urls": [
@@ -1199621,47 +1199939,6 @@
       "reason": "本轮原文URL无法访问，无法确认此前版本后的变化；不根据标题判断。",
       "retry_at": "2026-12-31T20:50:43.467000+00:00",
       "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-29T02:55:02+00:00",
-      "first_seen_at": "2026-12-29T02:55:02+00:00"
-    },
-    {
-      "lead_id": "lead:ffe0f2c9bc1d7a17dfafdd5f",
-      "title": "Cuba will strike US if necessary, envoy to Iran warns after attack on Havana",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/cuba-will-strike-us-if-necessary-envoy-to-iran-warns-after-attack-on-havana/4173987"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ef371a15af25496ee20c8e9dceaf548ff3b1c9b2aa8896cb6010b56f73554f6a"
-      ],
-      "observations": [
-        {
-          "input_id": "5c238652c0e560a5b06fc7b9403e08c6290305e81a90e0a9e3c49a04240410d0",
-          "version": "ef371a15af25496ee20c8e9dceaf548ff3b1c9b2aa8896cb6010b56f73554f6a",
-          "title": "Cuba will strike US if necessary, envoy to Iran warns after attack on Havana",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "5c238652c0e560a5b06fc7b9403e08c6290305e81a90e0a9e3c49a04240410d0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [
-        "20261228-us-cuba-strikes"
-      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -1199829,45 +1200106,6 @@
       "first_seen_at": "2026-12-28T18:55:52+00:00"
     },
     {
-      "lead_id": "lead:76df90caff0c77c098952b39",
-      "title": "Here's why experts say the U.S. attack on Cuba violates international law",
-      "urls": [
-        "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f2429725e9b78c6f0aa9b0cceaed1d44c0f9af7aef7e026b505f2fc03ec6355b"
-      ],
-      "observations": [
-        {
-          "input_id": "453c7d03300e855eb8cb80e09e44f6e6e5593baa787d97d3e96d79fb17c7b011",
-          "version": "f2429725e9b78c6f0aa9b0cceaed1d44c0f9af7aef7e026b505f2fc03ec6355b",
-          "title": "Here's why experts say the U.S. attack on Cuba violates international law",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "453c7d03300e855eb8cb80e09e44f6e6e5593baa787d97d3e96d79fb17c7b011"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "PBS原文不可访问，不能判定是否有独立法律分析增量。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T18:55:52+00:00",
-      "first_seen_at": "2026-12-28T18:55:52+00:00"
-    },
-    {
       "lead_id": "lead:9eed9867ffd270cdfa9bc0b9",
       "title": "One Injured in Russian Attack on Kropyvnytskyi",
       "urls": [
@@ -1199902,45 +1200140,6 @@
       "related_event_ids": [
         "20261228-ukraine-shostka-barvinkove-civilian-attack-reports"
       ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T18:55:52+00:00",
-      "first_seen_at": "2026-12-28T18:55:52+00:00"
-    },
-    {
-      "lead_id": "lead:b652014b7e4a6606f76b80e3",
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
-      "urls": [
-        "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "e8d1a217368c57976ffb8bb0a9ad9f7519cab7c000d52c46ea1b4fa25252c933"
-      ],
-      "observations": [
-        {
-          "input_id": "79be238111ff2e4492417e060d9ea341b42b7db296ea6b2fe60bbd50ec2f4a3f",
-          "version": "e8d1a217368c57976ffb8bb0a9ad9f7519cab7c000d52c46ea1b4fa25252c933",
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "79be238111ff2e4492417e060d9ea341b42b7db296ea6b2fe60bbd50ec2f4a3f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "PBS及France24替代原文均不可访问，现有档案已有相关通报，但未确认本篇是否有实质增量。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -1200181,45 +1200380,6 @@
       "related_event_ids": [
         "20261228-yemen-taiz-eastern-front-attack-claim"
       ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-28T18:55:42+00:00",
-      "first_seen_at": "2026-12-28T18:55:42+00:00"
-    },
-    {
-      "lead_id": "lead:55bcca808205bad3ae1b77a0",
-      "title": "US Congress reacts to Trump’s military attack on Cuba",
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8359f70ebbd52eb4e8d34d45f4be3a17d3c3825c3a4645d763c7f5f954efaa74"
-      ],
-      "observations": [
-        {
-          "input_id": "fa5c26c31163a73d73782a29423ffd95ca1aa748e373bcb12407b0cfe905f4b4",
-          "version": "8359f70ebbd52eb4e8d34d45f4be3a17d3c3825c3a4645d763c7f5f954efaa74",
-          "title": "US Congress reacts to Trump’s military attack on Cuba",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "fa5c26c31163a73d73782a29423ffd95ca1aa748e373bcb12407b0cfe905f4b4"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-31T08:59:15.341000+00:00",
-      "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -1201624,47 +1201784,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-27T20:35:38+00:00",
-      "first_seen_at": "2026-12-27T20:35:38+00:00"
-    },
-    {
-      "lead_id": "lead:a9b7880d5e2acd6b24964420",
-      "title": "Eight killed in fresh Benue attack",
-      "urls": [
-        "https://punchng.com/eight-killed-in-fresh-benue-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bd6a197e5016948021e4c6cc7d9a884386ae4e824266ed325144a4fcd669a0dc"
-      ],
-      "observations": [
-        {
-          "input_id": "af323e208bba4bd74a2c7b20a1424ae7186a1bfe5a1bd888477a6fc1cbffccac",
-          "version": "bd6a197e5016948021e4c6cc7d9a884386ae4e824266ed325144a4fcd669a0dc",
-          "title": "Eight killed in fresh Benue attack",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "af323e208bba4bd74a2c7b20a1424ae7186a1bfe5a1bd888477a6fc1cbffccac"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-31T08:59:15.341000+00:00",
-      "related_event_ids": [
-        "20261226-nigeria-benue-otukpo-community-attack"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-27T20:35:38+00:00",
       "first_seen_at": "2026-12-27T20:35:38+00:00"
     },
@@ -1207358,47 +1207477,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-24T11:22:54+00:00",
       "first_seen_at": "2026-12-24T11:22:54+00:00"
-    },
-    {
-      "lead_id": "lead:c59cd16f7181259d7f8fcac0",
-      "title": "Israeli shells hit UN warehouse in Gaza",
-      "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1882387-20261222.htm"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d3c10bb1fd8d6499f2b148a478256b0a5310cf67e4f8f59579d709be0a387778"
-      ],
-      "observations": [
-        {
-          "input_id": "83cf951ed639600c771bc5484f6eb01859596a094a835723870cb32472cb0dff",
-          "version": "d3c10bb1fd8d6499f2b148a478256b0a5310cf67e4f8f59579d709be0a387778",
-          "title": "Israeli shells hit UN warehouse in Gaza",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "83cf951ed639600c771bc5484f6eb01859596a094a835723870cb32472cb0dff"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-31T08:55:32.325000+00:00",
-      "related_event_ids": [
-        "20261221-gaza-unrwa-distribution-centre-shelling"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-22T00:31:29+00:00",
-      "first_seen_at": "2026-12-22T00:31:29+00:00"
     },
     {
       "lead_id": "lead:f4875013623d3f26bc8069f3",
@@ -1227752,45 +1227830,6 @@
       "first_seen_at": "2026-12-22T19:13:06+00:00"
     },
     {
-      "lead_id": "lead:c22633ed727f57b9ef2f1c0d",
-      "title": "Protesting Ogun communities accuse Chinese, Indian firms of polluting river",
-      "urls": [
-        "https://punchng.com/protesting-ogun-communities-accuse-chinese-indian-firms-of-polluting-river/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "54f5afd81c766960448f766069c207941fe6ed8a90fcf02d31d2b563489f4fcb"
-      ],
-      "observations": [
-        {
-          "input_id": "340b9262ef45da52ed5860b5ae5ebfe3be00e81f271bdcd93379eda924184437",
-          "version": "54f5afd81c766960448f766069c207941fe6ed8a90fcf02d31d2b563489f4fcb",
-          "title": "Protesting Ogun communities accuse Chinese, Indian firms of polluting river",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "340b9262ef45da52ed5860b5ae5ebfe3be00e81f271bdcd93379eda924184437"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读Punch当地居民抗议，污染责任属于指控，缺乏监管检测或企业回应，不能确认核心责任。",
-      "retry_at": "2026-12-31T08:55:32.325000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-22T00:41:24+00:00",
-      "first_seen_at": "2026-12-22T00:31:29+00:00"
-    },
-    {
       "lead_id": "lead:c1b6ff30c109373aa2a1ca62",
       "title": "Adamawa, Taraba Customs Area ccommand hands over N34.8m to EFCC, stolen Toyota hilux, suspect to police",
       "urls": [
@@ -1227860,45 +1227899,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-31T08:55:32.325000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-22T00:31:29+00:00",
-      "first_seen_at": "2026-12-22T00:31:29+00:00"
-    },
-    {
-      "lead_id": "lead:c23411ba995a366c34f86047",
-      "title": "Amnistía Internacional denuncia que los talibán están expulsando a la minoría hazara de Kabul",
-      "urls": [
-        "https://www.europapress.es/internacional/noticia-amnistia-denuncia-taliban-estan-expulsando-minoria-hazara-kabul-20261221160418.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ebf173def194d83249ffc424af13316017859342eae50b4eb1199a52c541bfd8"
-      ],
-      "observations": [
-        {
-          "input_id": "5b0091974a5cf90bb4acfb1233b1f73f4073530358a1cdc7163a2f2000da0752",
-          "version": "ebf173def194d83249ffc424af13316017859342eae50b4eb1199a52c541bfd8",
-          "title": "Amnistía Internacional denuncia que los talibán están expulsando a la minoría hazara de Kabul",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5b0091974a5cf90bb4acfb1233b1f73f4073530358a1cdc7163a2f2000da0752"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "核读Europa Press及国际特赦组织21日原始报告，两域名未登记；调查范围限特定社区，待登记媒体全文。",
       "retry_at": "2026-12-31T08:55:32.325000+00:00",
       "related_event_ids": [],
       "verification": "pending",

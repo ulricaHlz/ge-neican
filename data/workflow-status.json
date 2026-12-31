@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:50:43+00:00",
+  "generated_at": "2026-12-31T00:54:49+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 64,
-      "pending": 29490,
-      "processed": 1053,
-      "recheck_due": 246,
-      "retry_due": 393,
-      "update_candidate": 36
+      "held": 71,
+      "pending": 29483,
+      "processed": 1063,
+      "recheck_due": 244,
+      "retry_due": 384,
+      "update_candidate": 37
     },
-    "generated_at": "2026-12-31T00:50:43+00:00",
+    "generated_at": "2026-12-31T00:54:49+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 468,
-      "due": 451,
-      "closed": 373
+      "open": 466,
+      "due": 442,
+      "closed": 377
     },
     "due_items": [
       {
@@ -312,32 +312,57 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 439
+    "remaining_due": 430
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0850-latam-4956133.json",
-    "reviewed_at": "2026-12-31T00:49:56.133Z",
+    "audit_file": "data/editorial-runs/20261231-0850-rotation-5347785.json",
+    "reviewed_at": "2026-12-31T00:53:47.785Z",
     "stored_event_ids": [
-      "20261230-ecuador-el-nino-financial-relief-law",
-      "20261230-ecuador-youth-reconstruction-program",
-      "20261230-egypt-petroleum-export-annual-report"
+      "20261228-us-cuba-strikes",
+      "20261229-canada-sherritt-cuba-license",
+      "20261230-australia-election-donation-reform-effective",
+      "20261231-israel-iran-security-alert-report"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:37613133f877a26c8159597d",
-        "reason": "El Peruano具体医疗转运原页本轮再次无法打开；同日总统救援报道只确认一名婴儿转运，未核清两名婴儿和孕妇的完整情况。"
+        "lead_id": "lead:db7cdfd795e7c990908e015e",
+        "reason": "PBS原页及AP原稿打开失败；已核读WRAL转引AP称撤离令解除，但该转载域名未登记，不能冒称读到AP原页。"
+      },
+      {
+        "lead_id": "lead:4fe9d796d41a1de646602225",
+        "reason": "半岛电视台视频不可访问；路透社已刊扎波罗热州长通报，未能确认该视频涵盖完全相同地点与时段。"
+      },
+      {
+        "lead_id": "lead:0f4d3ea0fd194df126157c61",
+        "reason": "France24视频不可访问，未能核读内容并区分新证据与既有分析。"
+      },
+      {
+        "lead_id": "lead:82e643bc9518a68dc3cc1c9a",
+        "reason": "PBS具体原文不可访问，原事件已有美方威胁判断与授权争议，但尚未读到该报道是否有独立材料。"
+      },
+      {
+        "lead_id": "lead:8606e7340197946496ee1262",
+        "reason": "联合国新闻直播原页不可访问；既有原事件有安理会会议结果，未取得该直播其他实质内容。"
+      },
+      {
+        "lead_id": "lead:43c7f258a719c9a1aa6510c9",
+        "reason": "BBC Mundo原页不可访问，未能核定评论或事实报道性质。"
+      },
+      {
+        "lead_id": "lead:45908d0801bebe7effac5bc3",
+        "reason": "RNZ原页不可访问且站点搜索被robots阻止，未取得同一事故的具体可读报道。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 9
   },
   "daily_coverage": {
     "date": "2026-12-31",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 10,
-        "recent_new_events": 9,
+        "new_publications": 11,
+        "recent_new_events": 10,
         "older_backfills": 1,
         "earlier_event_dates": 10,
         "updated_events": 5,
@@ -345,7 +370,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 1
+        "target_gap": 0
       },
       "欧洲": {
         "new_publications": 7,
@@ -360,16 +385,16 @@
         "target_gap": 3
       },
       "美洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
+        "new_publications": 6,
+        "recent_new_events": 6,
         "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "非洲": {
         "new_publications": 6,
@@ -384,16 +409,16 @@
         "target_gap": 4
       },
       "大洋洲": {
-        "new_publications": 4,
-        "recent_new_events": 4,
+        "new_publications": 5,
+        "recent_new_events": 5,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       }
     },
     "unknown_first_publication_count": 113,
@@ -422,11 +447,12 @@
         "20261218-unifil-security-council-withdrawal-resolution",
         "20261230-gaza-medical-source-casualty-report",
         "20261230-iran-airports-operations-resumed-claim",
-        "20261230-lebanon-tripoli-israeli-strike-disputed-target"
+        "20261230-lebanon-tripoli-israeli-strike-disputed-target",
+        "20261231-israel-iran-security-alert-report"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [

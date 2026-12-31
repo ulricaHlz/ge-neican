@@ -519,49 +519,6 @@
       ]
     },
     {
-      "event_id": "20261227-us-somalia-remittance-ban-proposal",
-      "time": "2026-12-27",
-      "region": "非洲",
-      "category": "经济",
-      "title": "路透社：特朗普称拟禁止美国向索马里汇款",
-      "facts": "路透社27日报道，特朗普在社交媒体表示拟通过即将发布的行政命令禁止从美国向索马里的汇款。他关于资金流向犯罪及极端组织的指控未提供证据；尚未公布正式命令、实施日期或豁免范围。",
-      "verification": "B",
-      "immediate_score": 78,
-      "longitudinal_score": 80,
-      "display_level": "A",
-      "sources": [
-        {
-          "name": "路透社",
-          "url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/"
-        }
-      ],
-      "editorial_review": {
-        "value_rationale": "可能影响索马里侨汇及跨境资金流动，政策尚未生效。",
-        "material_uncertainty": false,
-        "claim_status": "attributed_report",
-        "claim_type": "policy_announcement",
-        "attribution": "路透社",
-        "source_checks": [
-          {
-            "url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/",
-            "read_at": "2026-12-27T20:50:42.812Z",
-            "read_status": "read",
-            "supports_claim": true,
-            "original_origin": "路透社",
-            "source_kind": "news_media"
-          }
-        ]
-      },
-      "published_at": "2026-12-27T20:51:31+00:00",
-      "updates": [
-        {
-          "at": "2026-12-27T20:50:42.812Z",
-          "kind": "new_record",
-          "note": "来源及关键事实经编辑审核后入库。"
-        }
-      ]
-    },
-    {
       "event_id": "20261227-israel-central-bank-governor-resignation",
       "title": "路透社：以色列央行行长宣布将于2027年3月提前离任",
       "time": "2026-12-27",
@@ -1626,6 +1583,72 @@
           "note": "来源及关键事实经编辑审核后入库。"
         }
       ],
+      "change_kind": "substantive_update"
+    },
+    {
+      "event_id": "20261227-us-somalia-remittance-ban-proposal",
+      "time": "2026-12-27",
+      "region": "非洲",
+      "category": "经济",
+      "title": "路透社：美国正式签署限制向索马里汇款的行政命令",
+      "facts": "路透社27日报道，特朗普在社交媒体表示拟通过即将发布的行政命令禁止从美国向索马里的汇款。他关于资金流向犯罪及极端组织的指控未提供证据；尚未公布正式命令、实施日期或豁免范围。\n\n白宫30日公布已签署行政命令，路透社同日报道：限制从美国、经美国或由美国人士向索马里直接或间接汇款；美国政府公务及获授权的人道援助、商业活动等有例外，财政部可进一步许可。索马里灾害管理机构负责人此前警告，限制可能影响居民重要收入来源。美方关于汇款普遍支持极端组织的说法并无独立证据；实际执行与人道影响仍待观察。",
+      "verification": "B",
+      "immediate_score": 88,
+      "longitudinal_score": 86,
+      "display_level": "A",
+      "sources": [
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/"
+        },
+        {
+          "name": "白宫行政命令",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+        }
+      ],
+      "editorial_review": {
+        "value_rationale": "从提议转为正式签署，涉及索马里跨境汇款与人道影响",
+        "material_uncertainty": false,
+        "claim_status": "attributed_report",
+        "claim_type": "signed_document",
+        "attribution": "路透社",
+        "source_checks": [
+          {
+            "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/",
+            "read_at": "2026-12-31T04:53:24.242Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "路透社Kanishka Singh；白宫命令",
+            "source_kind": "news_media"
+          },
+          {
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+            "read_at": "2026-12-31T04:53:24.242Z",
+            "read_status": "read",
+            "supports_claim": true,
+            "original_origin": "美国白宫行政命令",
+            "source_kind": "official"
+          }
+        ]
+      },
+      "published_at": "2026-12-27T20:51:31+00:00",
+      "updates": [
+        {
+          "at": "2026-12-27T20:50:42.812Z",
+          "kind": "new_record",
+          "note": "来源及关键事实经编辑审核后入库。"
+        },
+        {
+          "at": "2026-12-31T04:53:24.242Z",
+          "kind": "substantive_update",
+          "note": "来源及关键事实经编辑审核后入库。"
+        }
+      ],
+      "uncertainty": "具体许可证和实际人道影响尚待观察。",
       "change_kind": "substantive_update"
     }
   ]

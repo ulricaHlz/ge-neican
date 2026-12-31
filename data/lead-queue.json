@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:54:49+00:00",
+  "generated_at": "2026-12-31T03:28:36+00:00",
   "counts": {
-    "held": 71,
+    "held": 60,
     "pending": 29483,
-    "processed": 1063,
-    "recheck_due": 244,
-    "retry_due": 384,
+    "processed": 1062,
+    "recheck_due": 245,
+    "retry_due": 395,
     "update_candidate": 37
   },
   "entries": [
@@ -924,6 +924,45 @@
       "first_seen_at": "2026-12-27T05:31:41+00:00"
     },
     {
+      "lead_id": "lead:1bd15250db5d0c42a1281912",
+      "title": "Hackers 'retrieve information' in attack on police system",
+      "urls": [
+        "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86"
+      ],
+      "observations": [
+        {
+          "input_id": "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551",
+          "version": "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86",
+          "title": "Hackers 'retrieve information' in attack on police system",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮重开RNZ具体链接仍不可访问；此前替代1News未登记。需警方正式公告或登记来源正文。",
+      "retry_at": "2026-12-31T00:56:08.073000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-27T05:31:39+00:00",
+      "first_seen_at": "2026-12-27T05:31:39+00:00"
+    },
+    {
       "lead_id": "lead:0819e146eefe12457d1a001f",
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "urls": [
@@ -961,6 +1000,125 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-26T23:37:46+00:00",
       "first_seen_at": "2026-12-26T23:37:46+00:00"
+    },
+    {
+      "lead_id": "lead:cae7de75d5af8111b26c352b",
+      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+      "urls": [
+        "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "5f89ab7a33fc01bc07796f651a60ab126e29fc8f8fcd517d1b91b7ea6599b5e8"
+      ],
+      "observations": [
+        {
+          "input_id": "d1e143f3cc9cdcb966cec170aa9ae6099730ff3d24d79af92a171a03438ef60d",
+          "version": "5f89ab7a33fc01bc07796f651a60ab126e29fc8f8fcd517d1b91b7ea6599b5e8",
+          "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d1e143f3cc9cdcb966cec170aa9ae6099730ff3d24d79af92a171a03438ef60d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮France24具体链接仍不可访问，无法确认全文及是否有独立实质增量。需登记来源可读正文。",
+      "retry_at": "2026-12-31T00:56:08.073000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T20:04:54+00:00",
+      "first_seen_at": "2026-12-26T20:04:54+00:00"
+    },
+    {
+      "lead_id": "lead:e75f950c203b6b6b0f11e4d7",
+      "title": "Attack on Energy Facility Cuts Power to Dnipro and Parts of Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/26/56372_attack_energy_facility_cuts.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bdb996dd2c31a090f2dc7198e4eea699c5996f9a003d0851e1f4fea97e1fbc36"
+      ],
+      "observations": [
+        {
+          "input_id": "a01f2864d989f82316bc83f1c24aad763a311d2dd2425891e7255b61c429a243",
+          "version": "bdb996dd2c31a090f2dc7198e4eea699c5996f9a003d0851e1f4fea97e1fbc36",
+          "title": "Attack on Energy Facility Cuts Power to Dnipro and Parts of Region",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "a01f2864d989f82316bc83f1c24aad763a311d2dd2425891e7255b61c429a243"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-31T00:58:45.350000+00:00",
+      "related_event_ids": [
+        "20261226-ukraine-dnipro-energy-transport-outage"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T20:04:54+00:00",
+      "first_seen_at": "2026-12-26T20:04:54+00:00"
+    },
+    {
+      "lead_id": "lead:7da3c2a383a1ef491e37c481",
+      "title": "Mother and daughter killed in suspected airstrike near Elwak in Gedo region",
+      "urls": [
+        "https://www.hiiraan.com/security4/2026/Dec/207097/mother_and_daughter_killed_in_suspected_airstrike_near_elwak_in_gedo_region.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "aad455a44614131ff0984915c2e1d46ab5db90d165feb5b9241fd9af318ca17b"
+      ],
+      "observations": [
+        {
+          "input_id": "bc1be8d4fc5da1db97d0130ab2172589952af23ae6eb14ee20daf857cc8d8d75",
+          "version": "aad455a44614131ff0984915c2e1d46ab5db90d165feb5b9241fd9af318ca17b",
+          "title": "Mother and daughter killed in suspected airstrike near Elwak in Gedo region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bc1be8d4fc5da1db97d0130ab2172589952af23ae6eb14ee20daf857cc8d8d75"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮重开登记Hiiraan具体原文仍不可访问，先前替代域未登记，事件责任亦未确定。",
+      "retry_at": "2026-12-31T00:58:45.350000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-26T14:51:36+00:00",
+      "first_seen_at": "2026-12-26T14:51:36+00:00"
     },
     {
       "lead_id": "lead:311845471d7636c7ca296585",
@@ -107026,6 +107184,84 @@
       "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
+      "lead_id": "lead:57fa5c438db19ca3178e02b2",
+      "title": "Jinnah's image and what Pakistan stands for",
+      "urls": [
+        "https://www.dawn.com/news/2054499"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a73e2a2086f059e375235f1aba89a81ff7d18d2e978375377f116fb8f7cfe0a0"
+      ],
+      "observations": [
+        {
+          "input_id": "4c0bc3f450feac6f712605f7e48cee9b0b45f0a0d6812662163b3b8d22c8a54e",
+          "version": "a73e2a2086f059e375235f1aba89a81ff7d18d2e978375377f116fb8f7cfe0a0",
+          "title": "Jinnah's image and what Pakistan stands for",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4c0bc3f450feac6f712605f7e48cee9b0b45f0a0d6812662163b3b8d22c8a54e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮Dawn具体原文不可访问，标题不能替代实际阅读。",
+      "retry_at": "2026-12-31T00:58:45.350000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:5869026513f84aa508436203",
+      "title": "PML-N vows to secure victory in remaining Azad Kashmir elections",
+      "urls": [
+        "https://www.dawn.com/news/2054411/pml-n-vows-to-secure-victory-in-remaining-azad-kashmir-elections"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a838ce20cd3565d2e7899a13bf3844b618bfc2891e55ff44626a6b88d6dfd568"
+      ],
+      "observations": [
+        {
+          "input_id": "bf2833ff58649b92fce224a07eadb0fff793ef798a9d5c051c3e6f56408fabf1",
+          "version": "a838ce20cd3565d2e7899a13bf3844b618bfc2891e55ff44626a6b88d6dfd568",
+          "title": "PML-N vows to secure victory in remaining Azad Kashmir elections",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "bf2833ff58649b92fce224a07eadb0fff793ef798a9d5c051c3e6f56408fabf1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮Dawn具体原文不可访问，未取得党方表态及选举阶段的完整正文。",
+      "retry_at": "2026-12-31T00:58:45.350000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
       "lead_id": "lead:5943ba151a56267889978aa8",
       "title": "Con la finalidad de impulsar la formalización y el comercio hidrobiológico en el sector pesca y acuicultura, la Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura (Sanipes), entidad adscrita al Ministerio de la Producción (Produce), otorgó 2,294 habilitaciones sanitarias a infraestructuras pesqueras y acuícolas durante 2026.",
       "urls": [
@@ -107063,6 +107299,162 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-29T11:27:38+00:00",
       "first_seen_at": "2026-12-29T02:55:08+00:00"
+    },
+    {
+      "lead_id": "lead:5960e4c355d23d3089121d10",
+      "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
+      "urls": [
+        "https://www.wfp.org/news/eu-and-wfp-pre-position-boats-somalia-strengthen-flood-preparedness-and-humanitarian-access"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "fd064c859efd9b250333ada39e48e221e75ebea9aa4b2a4516b71ff2fb48dc8a"
+      ],
+      "observations": [
+        {
+          "input_id": "5a64cca206ae5ea5204c33de491c1ead0a1956527b10cbc90cfc232dfbbea4c9",
+          "version": "fd064c859efd9b250333ada39e48e221e75ebea9aa4b2a4516b71ff2fb48dc8a",
+          "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5a64cca206ae5ea5204c33de491c1ead0a1956527b10cbc90cfc232dfbbea4c9"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮核读WFP 28日原文，已确认系该机构自身救灾储备公告，但当前wfp.org不在证据登记官方或研究域名中；需登记来源核读，不能借自填官方类型绕过。",
+      "retry_at": "2026-12-31T00:58:45.350000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:5a22a460320674df2ca32383",
+      "title": "Photo Russian Drone Destroys Home in Vinnytsia Region",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56702_russian_drone_destroys_home.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "f29d65192e28a4f9a2b4e6fd111d4652addf4aff29a22da75e56f5e2c07bb3d8"
+      ],
+      "observations": [
+        {
+          "input_id": "ae59688488c70f5aa9586ab58022972153902746bfb083a343bbb83fbbc58f68",
+          "version": "f29d65192e28a4f9a2b4e6fd111d4652addf4aff29a22da75e56f5e2c07bb3d8",
+          "title": "Photo Russian Drone Destroys Home in Vinnytsia Region",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "ae59688488c70f5aa9586ab58022972153902746bfb083a343bbb83fbbc58f68"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮LB 29日具体链接不可访问；无法核对与28日已收录文尼察事件是否同一。",
+      "retry_at": "2026-12-31T00:58:45.350000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:5a349388e71eb49626d3c5a0",
+      "title": "Russian Attacks Cut Power Across Nine Ukrainian Regions, Kyiv Situation Critical, Energy Ministry Says",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56704_russian_attacks_cut_power_across.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "bf371b2f2528b6daa882462be694a82a588a63ada4a254006e40a9b9a78634bc"
+      ],
+      "observations": [
+        {
+          "input_id": "0f5383e5b5d2b04bc1ea0c31c4a83174bfa649ecfb4408685f27dbc17618b759",
+          "version": "bf371b2f2528b6daa882462be694a82a588a63ada4a254006e40a9b9a78634bc",
+          "title": "Russian Attacks Cut Power Across Nine Ukrainian Regions, Kyiv Situation Critical, Energy Ministry Says",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "0f5383e5b5d2b04bc1ea0c31c4a83174bfa649ecfb4408685f27dbc17618b759"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮LB 29日具体链接不可访问；已检索Kyiv Independent有关基辅交通暂停报道但未登记，仍需取得登记来源正文核对九地区范围。",
+      "retry_at": "2026-12-31T00:58:45.350000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:5cd48ea0a42ad775a5990a16",
+      "title": "Russia Attacks Ukraine With 169 Drones Overnight, Hitting 23 Locations",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/29/56686_russia_attacks_ukraine_169.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4708d748783fad2beb9ee188f248a0fe7ccc6fd57d4c765c803f08b9d45479ac"
+      ],
+      "observations": [
+        {
+          "input_id": "5b0a3820ebd94a4a980f97e176d1503be5556b53b471fd132ed804859b7710a0",
+          "version": "4708d748783fad2beb9ee188f248a0fe7ccc6fd57d4c765c803f08b9d45479ac",
+          "title": "Russia Attacks Ukraine With 169 Drones Overnight, Hitting 23 Locations",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "5b0a3820ebd94a4a980f97e176d1503be5556b53b471fd132ed804859b7710a0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮LB 29日具体链接不可访问，无法核读统计口径及与既有通报关系。",
+      "retry_at": "2026-12-31T00:58:45.350000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T11:27:38+00:00"
     },
     {
       "lead_id": "lead:5d7d260b32a5ba44d6e016ae",
@@ -113420,6 +113812,45 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-29T11:27:38+00:00",
       "first_seen_at": "2026-12-29T11:27:38+00:00"
+    },
+    {
+      "lead_id": "lead:e090dc4d72d126c4aedd702f",
+      "title": "Con el propósito de proteger la salud de la población y contribuir a mejorar la calidad de los servicios sanitarios en el país, la Comisión de Salud de la Cámara de Diputados, que preside Miguel Huamán Cornejo (Partido del Buen Gobierno), desarrolló una agenda legislativa y de fiscalización orientada a fortalecer la atención médica, garantizar el acceso oportuno a los servicios de salud y atender las principales problemáticas sanitarias del país.",
+      "urls": [
+        "https://elperuano.pe/noticia/312053-legislan-en-proteccion-de-la-poblacion-expuesta-a-metales-pesados-y-para-mejorar-la-atencion-sanitaria"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "684c0e7f83fd3532f6afdea388ac54718265c449dc9c0cf9a0667bd8b0fb3e82"
+      ],
+      "observations": [
+        {
+          "input_id": "4da1fbd1def29f30c14df4a13e3cbba2d036368dbd0b7130bc10c35eec268fc6",
+          "version": "684c0e7f83fd3532f6afdea388ac54718265c449dc9c0cf9a0667bd8b0fb3e82",
+          "title": "Con el propósito de proteger la salud de la población y contribuir a mejorar la calidad de los servicios sanitarios en el país, la Comisión de Salud de la Cámara de Diputados, que preside Miguel Huamán Cornejo (Partido del Buen Gobierno), desarrolló una agenda legislativa y de fiscalización orientada a fortalecer la atención médica, garantizar el acceso oportuno a los servicios de salud y atender las principales problemáticas sanitarias del país.",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "4da1fbd1def29f30c14df4a13e3cbba2d036368dbd0b7130bc10c35eec268fc6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "本轮实际打开El Peruano具体链接失败，无法核读议会措施具体法律阶段，不能依据标题摘要发布。",
+      "retry_at": "2026-12-31T01:03:26.724000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-29T11:27:38+00:00",
+      "first_seen_at": "2026-12-29T02:55:08+00:00"
     },
     {
       "lead_id": "lead:e1135d4871b2fb4412026993",
@@ -127649,6 +128080,45 @@
       "status": "pending",
       "reason": "",
       "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-29T02:55:08+00:00",
+      "first_seen_at": "2026-12-29T02:55:08+00:00"
+    },
+    {
+      "lead_id": "lead:e0a30f42dd61eeede3f66303",
+      "title": "SITUAÇÃO EM CUBA Comunicado do Governo da República de Angola",
+      "urls": [
+        "https://cipra.gov.ao/noticias/3391/governo/situacao-em-cuba/comunicado-do-governo-da-republica-de-angola"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "7777e134b165e858c7c2c030efe913d98be1844de69e485dd122467b8949bcd5"
+      ],
+      "observations": [
+        {
+          "input_id": "34e0b394b4b87ccc0ed5a2b02d0bb7a980ce1aae4cdf7e68656485c30a68faf6",
+          "version": "7777e134b165e858c7c2c030efe913d98be1844de69e485dd122467b8949bcd5",
+          "title": "SITUAÇÃO EM CUBA Comunicado do Governo da República de Angola",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "34e0b394b4b87ccc0ed5a2b02d0bb7a980ce1aae4cdf7e68656485c30a68faf6"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "实际核读安哥拉政府古巴声明，但cipra.gov.ao未列于当前官方证据登记域名；需登记来源复核，或作为既有古巴事件的归属补充，不另拆新闻。",
+      "retry_at": "2026-12-31T01:03:26.724000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,
@@ -1184954,45 +1185424,6 @@
       "first_seen_at": "2026-12-26T12:32:36+00:00"
     },
     {
-      "lead_id": "lead:1bd15250db5d0c42a1281912",
-      "title": "Hackers 'retrieve information' in attack on police system",
-      "urls": [
-        "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86"
-      ],
-      "observations": [
-        {
-          "input_id": "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551",
-          "version": "ff168e75c32d96554da852517ac923f450ea36b2b293cce9e93d9205288fbe86",
-          "title": "Hackers 'retrieve information' in attack on police system",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "8bf9dbe08d8b28c6cbc78de2b6b350e142f1e64fd972fb9f6a2fb27101629551"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮重开RNZ具体链接仍不可访问；此前替代1News未登记。需警方正式公告或登记来源正文。",
-      "retry_at": "2026-12-31T00:56:08.073000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-27T05:31:39+00:00",
-      "first_seen_at": "2026-12-27T05:31:39+00:00"
-    },
-    {
       "lead_id": "lead:39591a0376fa045f4d8610b9",
       "title": "Bunnings email raises possibility data breach is larger than first thought",
       "urls": [
@@ -1185670,45 +1186101,6 @@
       "first_seen_at": "2026-12-26T20:04:54+00:00"
     },
     {
-      "lead_id": "lead:cae7de75d5af8111b26c352b",
-      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-      "urls": [
-        "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "5f89ab7a33fc01bc07796f651a60ab126e29fc8f8fcd517d1b91b7ea6599b5e8"
-      ],
-      "observations": [
-        {
-          "input_id": "d1e143f3cc9cdcb966cec170aa9ae6099730ff3d24d79af92a171a03438ef60d",
-          "version": "5f89ab7a33fc01bc07796f651a60ab126e29fc8f8fcd517d1b91b7ea6599b5e8",
-          "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "d1e143f3cc9cdcb966cec170aa9ae6099730ff3d24d79af92a171a03438ef60d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮France24具体链接仍不可访问，无法确认全文及是否有独立实质增量。需登记来源可读正文。",
-      "retry_at": "2026-12-31T00:56:08.073000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
       "lead_id": "lead:d75bec5e585c87a608d04a33",
       "title": "Rivne Region Hit by Another Mass Attack, Buildings Damaged (Updated)",
       "urls": [
@@ -1185741,47 +1186133,6 @@
       "reason": "",
       "retry_at": "2026-12-31T00:56:08.073000+00:00",
       "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T20:04:54+00:00",
-      "first_seen_at": "2026-12-26T20:04:54+00:00"
-    },
-    {
-      "lead_id": "lead:e75f950c203b6b6b0f11e4d7",
-      "title": "Attack on Energy Facility Cuts Power to Dnipro and Parts of Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/26/56372_attack_energy_facility_cuts.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bdb996dd2c31a090f2dc7198e4eea699c5996f9a003d0851e1f4fea97e1fbc36"
-      ],
-      "observations": [
-        {
-          "input_id": "a01f2864d989f82316bc83f1c24aad763a311d2dd2425891e7255b61c429a243",
-          "version": "bdb996dd2c31a090f2dc7198e4eea699c5996f9a003d0851e1f4fea97e1fbc36",
-          "title": "Attack on Energy Facility Cuts Power to Dnipro and Parts of Region",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "a01f2864d989f82316bc83f1c24aad763a311d2dd2425891e7255b61c429a243"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2026-12-31T00:58:45.350000+00:00",
-      "related_event_ids": [
-        "20261226-ukraine-dnipro-energy-transport-outage"
-      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
@@ -1186260,45 +1186611,6 @@
       ],
       "status": "processed",
       "reason": "",
-      "retry_at": "2026-12-31T00:58:45.350000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-26T14:51:36+00:00",
-      "first_seen_at": "2026-12-26T14:51:36+00:00"
-    },
-    {
-      "lead_id": "lead:7da3c2a383a1ef491e37c481",
-      "title": "Mother and daughter killed in suspected airstrike near Elwak in Gedo region",
-      "urls": [
-        "https://www.hiiraan.com/security4/2026/Dec/207097/mother_and_daughter_killed_in_suspected_airstrike_near_elwak_in_gedo_region.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "aad455a44614131ff0984915c2e1d46ab5db90d165feb5b9241fd9af318ca17b"
-      ],
-      "observations": [
-        {
-          "input_id": "bc1be8d4fc5da1db97d0130ab2172589952af23ae6eb14ee20daf857cc8d8d75",
-          "version": "aad455a44614131ff0984915c2e1d46ab5db90d165feb5b9241fd9af318ca17b",
-          "title": "Mother and daughter killed in suspected airstrike near Elwak in Gedo region",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bc1be8d4fc5da1db97d0130ab2172589952af23ae6eb14ee20daf857cc8d8d75"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮重开登记Hiiraan具体原文仍不可访问，先前替代域未登记，事件责任亦未确定。",
       "retry_at": "2026-12-31T00:58:45.350000+00:00",
       "related_event_ids": [],
       "verification": "pending",
@@ -1208201,318 +1208513,6 @@
       "priority_reason": "routine",
       "latest_observed_at": "2026-12-30T21:59:42+00:00",
       "first_seen_at": "2026-12-30T21:59:42+00:00"
-    },
-    {
-      "lead_id": "lead:57fa5c438db19ca3178e02b2",
-      "title": "Jinnah's image and what Pakistan stands for",
-      "urls": [
-        "https://www.dawn.com/news/2054499"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a73e2a2086f059e375235f1aba89a81ff7d18d2e978375377f116fb8f7cfe0a0"
-      ],
-      "observations": [
-        {
-          "input_id": "4c0bc3f450feac6f712605f7e48cee9b0b45f0a0d6812662163b3b8d22c8a54e",
-          "version": "a73e2a2086f059e375235f1aba89a81ff7d18d2e978375377f116fb8f7cfe0a0",
-          "title": "Jinnah's image and what Pakistan stands for",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4c0bc3f450feac6f712605f7e48cee9b0b45f0a0d6812662163b3b8d22c8a54e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮Dawn具体原文不可访问，标题不能替代实际阅读。",
-      "retry_at": "2026-12-31T00:58:45.350000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:5869026513f84aa508436203",
-      "title": "PML-N vows to secure victory in remaining Azad Kashmir elections",
-      "urls": [
-        "https://www.dawn.com/news/2054411/pml-n-vows-to-secure-victory-in-remaining-azad-kashmir-elections"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "a838ce20cd3565d2e7899a13bf3844b618bfc2891e55ff44626a6b88d6dfd568"
-      ],
-      "observations": [
-        {
-          "input_id": "bf2833ff58649b92fce224a07eadb0fff793ef798a9d5c051c3e6f56408fabf1",
-          "version": "a838ce20cd3565d2e7899a13bf3844b618bfc2891e55ff44626a6b88d6dfd568",
-          "title": "PML-N vows to secure victory in remaining Azad Kashmir elections",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "bf2833ff58649b92fce224a07eadb0fff793ef798a9d5c051c3e6f56408fabf1"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮Dawn具体原文不可访问，未取得党方表态及选举阶段的完整正文。",
-      "retry_at": "2026-12-31T00:58:45.350000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:5960e4c355d23d3089121d10",
-      "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-      "urls": [
-        "https://www.wfp.org/news/eu-and-wfp-pre-position-boats-somalia-strengthen-flood-preparedness-and-humanitarian-access"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "fd064c859efd9b250333ada39e48e221e75ebea9aa4b2a4516b71ff2fb48dc8a"
-      ],
-      "observations": [
-        {
-          "input_id": "5a64cca206ae5ea5204c33de491c1ead0a1956527b10cbc90cfc232dfbbea4c9",
-          "version": "fd064c859efd9b250333ada39e48e221e75ebea9aa4b2a4516b71ff2fb48dc8a",
-          "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5a64cca206ae5ea5204c33de491c1ead0a1956527b10cbc90cfc232dfbbea4c9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮核读WFP 28日原文，已确认系该机构自身救灾储备公告，但当前wfp.org不在证据登记官方或研究域名中；需登记来源核读，不能借自填官方类型绕过。",
-      "retry_at": "2026-12-31T00:58:45.350000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:5a22a460320674df2ca32383",
-      "title": "Photo Russian Drone Destroys Home in Vinnytsia Region",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56702_russian_drone_destroys_home.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "f29d65192e28a4f9a2b4e6fd111d4652addf4aff29a22da75e56f5e2c07bb3d8"
-      ],
-      "observations": [
-        {
-          "input_id": "ae59688488c70f5aa9586ab58022972153902746bfb083a343bbb83fbbc58f68",
-          "version": "f29d65192e28a4f9a2b4e6fd111d4652addf4aff29a22da75e56f5e2c07bb3d8",
-          "title": "Photo Russian Drone Destroys Home in Vinnytsia Region",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "ae59688488c70f5aa9586ab58022972153902746bfb083a343bbb83fbbc58f68"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮LB 29日具体链接不可访问；无法核对与28日已收录文尼察事件是否同一。",
-      "retry_at": "2026-12-31T00:58:45.350000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:5a349388e71eb49626d3c5a0",
-      "title": "Russian Attacks Cut Power Across Nine Ukrainian Regions, Kyiv Situation Critical, Energy Ministry Says",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56704_russian_attacks_cut_power_across.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "bf371b2f2528b6daa882462be694a82a588a63ada4a254006e40a9b9a78634bc"
-      ],
-      "observations": [
-        {
-          "input_id": "0f5383e5b5d2b04bc1ea0c31c4a83174bfa649ecfb4408685f27dbc17618b759",
-          "version": "bf371b2f2528b6daa882462be694a82a588a63ada4a254006e40a9b9a78634bc",
-          "title": "Russian Attacks Cut Power Across Nine Ukrainian Regions, Kyiv Situation Critical, Energy Ministry Says",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0f5383e5b5d2b04bc1ea0c31c4a83174bfa649ecfb4408685f27dbc17618b759"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮LB 29日具体链接不可访问；已检索Kyiv Independent有关基辅交通暂停报道但未登记，仍需取得登记来源正文核对九地区范围。",
-      "retry_at": "2026-12-31T00:58:45.350000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:5cd48ea0a42ad775a5990a16",
-      "title": "Russia Attacks Ukraine With 169 Drones Overnight, Hitting 23 Locations",
-      "urls": [
-        "https://en.lb.ua/news/2026/12/29/56686_russia_attacks_ukraine_169.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4708d748783fad2beb9ee188f248a0fe7ccc6fd57d4c765c803f08b9d45479ac"
-      ],
-      "observations": [
-        {
-          "input_id": "5b0a3820ebd94a4a980f97e176d1503be5556b53b471fd132ed804859b7710a0",
-          "version": "4708d748783fad2beb9ee188f248a0fe7ccc6fd57d4c765c803f08b9d45479ac",
-          "title": "Russia Attacks Ukraine With 169 Drones Overnight, Hitting 23 Locations",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "5b0a3820ebd94a4a980f97e176d1503be5556b53b471fd132ed804859b7710a0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮LB 29日具体链接不可访问，无法核读统计口径及与既有通报关系。",
-      "retry_at": "2026-12-31T00:58:45.350000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T11:27:38+00:00"
-    },
-    {
-      "lead_id": "lead:e090dc4d72d126c4aedd702f",
-      "title": "Con el propósito de proteger la salud de la población y contribuir a mejorar la calidad de los servicios sanitarios en el país, la Comisión de Salud de la Cámara de Diputados, que preside Miguel Huamán Cornejo (Partido del Buen Gobierno), desarrolló una agenda legislativa y de fiscalización orientada a fortalecer la atención médica, garantizar el acceso oportuno a los servicios de salud y atender las principales problemáticas sanitarias del país.",
-      "urls": [
-        "https://elperuano.pe/noticia/312053-legislan-en-proteccion-de-la-poblacion-expuesta-a-metales-pesados-y-para-mejorar-la-atencion-sanitaria"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "684c0e7f83fd3532f6afdea388ac54718265c449dc9c0cf9a0667bd8b0fb3e82"
-      ],
-      "observations": [
-        {
-          "input_id": "4da1fbd1def29f30c14df4a13e3cbba2d036368dbd0b7130bc10c35eec268fc6",
-          "version": "684c0e7f83fd3532f6afdea388ac54718265c449dc9c0cf9a0667bd8b0fb3e82",
-          "title": "Con el propósito de proteger la salud de la población y contribuir a mejorar la calidad de los servicios sanitarios en el país, la Comisión de Salud de la Cámara de Diputados, que preside Miguel Huamán Cornejo (Partido del Buen Gobierno), desarrolló una agenda legislativa y de fiscalización orientada a fortalecer la atención médica, garantizar el acceso oportuno a los servicios de salud y atender las principales problemáticas sanitarias del país.",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4da1fbd1def29f30c14df4a13e3cbba2d036368dbd0b7130bc10c35eec268fc6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "本轮实际打开El Peruano具体链接失败，无法核读议会措施具体法律阶段，不能依据标题摘要发布。",
-      "retry_at": "2026-12-31T01:03:26.724000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-29T11:27:38+00:00",
-      "first_seen_at": "2026-12-29T02:55:08+00:00"
-    },
-    {
-      "lead_id": "lead:e0a30f42dd61eeede3f66303",
-      "title": "SITUAÇÃO EM CUBA Comunicado do Governo da República de Angola",
-      "urls": [
-        "https://cipra.gov.ao/noticias/3391/governo/situacao-em-cuba/comunicado-do-governo-da-republica-de-angola"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "7777e134b165e858c7c2c030efe913d98be1844de69e485dd122467b8949bcd5"
-      ],
-      "observations": [
-        {
-          "input_id": "34e0b394b4b87ccc0ed5a2b02d0bb7a980ce1aae4cdf7e68656485c30a68faf6",
-          "version": "7777e134b165e858c7c2c030efe913d98be1844de69e485dd122467b8949bcd5",
-          "title": "SITUAÇÃO EM CUBA Comunicado do Governo da República de Angola",
-          "needs_review": false,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "34e0b394b4b87ccc0ed5a2b02d0bb7a980ce1aae4cdf7e68656485c30a68faf6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "held",
-      "reason": "实际核读安哥拉政府古巴声明，但cipra.gov.ao未列于当前官方证据登记域名；需登记来源复核，或作为既有古巴事件的归属补充，不另拆新闻。",
-      "retry_at": "2026-12-31T01:03:26.724000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-29T02:55:08+00:00",
-      "first_seen_at": "2026-12-29T02:55:08+00:00"
     },
     {
       "lead_id": "lead:ca61c7193b37689742cafdb6",

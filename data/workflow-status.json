@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:34:04+00:00",
+  "generated_at": "2026-12-31T00:50:43+00:00",
   "date": "2026-12-31",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 63,
+      "held": 64,
       "pending": 29490,
-      "processed": 1051,
+      "processed": 1053,
       "recheck_due": 246,
-      "retry_due": 395,
-      "update_candidate": 37
+      "retry_due": 393,
+      "update_candidate": 36
     },
-    "generated_at": "2026-12-30T23:34:04+00:00",
+    "generated_at": "2026-12-31T00:50:43+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 469,
-      "due": 447,
-      "closed": 372
+      "open": 468,
+      "due": 451,
+      "closed": 373
     },
     "due_items": [
       {
@@ -312,17 +312,24 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 435
+    "remaining_due": 439
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20261231-0650-morning-recheck-230813478.json",
-    "reviewed_at": "2026-12-30T23:08:13.478Z",
+    "audit_file": "data/editorial-runs/20261231-0850-latam-4956133.json",
+    "reviewed_at": "2026-12-31T00:49:56.133Z",
     "stored_event_ids": [
-      "20261228-us-cuba-strikes"
+      "20261230-ecuador-el-nino-financial-relief-law",
+      "20261230-ecuador-youth-reconstruction-program",
+      "20261230-egypt-petroleum-export-annual-report"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 4
+    "held": [
+      {
+        "lead_id": "lead:37613133f877a26c8159597d",
+        "reason": "El Peruano具体医疗转运原页本轮再次无法打开；同日总统救援报道只确认一名婴儿转运，未核清两名婴儿和孕妇的完整情况。"
+      }
+    ],
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2026-12-31",
@@ -353,28 +360,28 @@
         "target_gap": 3
       },
       "美洲": {
-        "new_publications": 3,
-        "recent_new_events": 3,
-        "older_backfills": 0,
-        "earlier_event_dates": 3,
-        "updated_events": 2,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
-      },
-      "非洲": {
         "new_publications": 5,
         "recent_new_events": 5,
         "older_backfills": 0,
         "earlier_event_dates": 5,
-        "updated_events": 1,
+        "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
         "target_gap": 5
+      },
+      "非洲": {
+        "new_publications": 6,
+        "recent_new_events": 6,
+        "older_backfills": 0,
+        "earlier_event_dates": 6,
+        "updated_events": 1,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "大洋洲": {
         "new_publications": 4,

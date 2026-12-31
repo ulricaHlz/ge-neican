@@ -1,0 +1,90 @@
+{
+  "run_id": "20261231-0850-latam-4956133",
+  "input_file": "20261231-0850-latam-4956133.json",
+  "input_hash": "bac12ac1a71002862f721c18a5981adf235f42c70295d5092eb8f9fe6bb96984",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2026-12-31T00:49:56.133Z",
+  "processed_at": "2026-12-31T00:50:35+00:00",
+  "coverage_notes": "08:50补漏。首轮读取relay-state两路最后成功12月9日，未见08:30日报交接；直接核读拉美地区媒体及新华社。美洲3/5、大洋洲4/5为提交前程序值；本批不预报入库或上线。摘要source_resolution_ids为空。后续继续战区、旧待办及台海。",
+  "decisions": [
+    {
+      "lead_id": "lead:37613133f877a26c8159597d",
+      "title": "El ministro de Defensa, Rafael Belaunde, dispuso en las últimas horas, a través de la Fuerza Aérea del Perú, la evacuación aeromédica de dos bebés y una gestante que habían quedaron varados ante la interrupción de varios tramos de la Panamericana Norte, en la provincia de Talara, Piura, debido a las intensas lluvias.",
+      "reason": "El Peruano具体医疗转运原页本轮再次无法打开；同日总统救援报道只确认一名婴儿转运，未核清两名婴儿和孕妇的完整情况。",
+      "candidate_ids": [
+        "lead:37613133f877a26c8159597d",
+        "7205ad026627bd6178d1ed3ee2b6f7fcb77d76deeb64c90379663757e94d3d2a"
+      ],
+      "lead_versions": [
+        "6dfac89707a49ed637a316c546ed84b2c327fab42ef25154f8c5130333e0c3d3"
+      ],
+      "sources": [
+        {
+          "url": "https://elperuano.pe/noticia/312164-disponen-evacuacion-aeromedica-de-dos-bebes-y-una-gestante-varadas-por-vias-afectadas"
+        }
+      ],
+      "retry_at": "2026-12-31T04:49:56.133Z",
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:b376f77843fb547c85d35fad",
+      "title": "Trump formally notifies Congress of US strikes on Cuban naval shipyard",
+      "reason": "同一具体URL及总统致函国会、事后通报不等于授权的事实已存在12月28日原事件最新正文；本次原页打开失败，不冒称重新核读。",
+      "related_event_id": "20261228-us-cuba-strikes",
+      "candidate_ids": [
+        "lead:b376f77843fb547c85d35fad",
+        "cf557f7b3224ae8d96d57f6271cba7c2738b65825d36366051c388118b449451"
+      ],
+      "lead_versions": [
+        "438248b8573df7b0baa9a187003eb3719ae386030cf25e3dd8d74da159f9b542"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/americas/trump-formally-notifies-congress-of-us-strikes-on-cuban-naval-shipyard/4176317"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:bc9a943a102b79ff181bd2ae",
+      "title": "La presidenta de la república, Keiko Fujimori, presentó hoy un balance de las acciones que ejecuta el Gobierno por tierra, mar y aire para atender a la población afectada por el fenómeno El Niño, entre las que destacan la evacuación de personas, el traslado de ayuda humanitaria y los trabajos para restablecer la conectividad vial y el abastecimiento de agua.",
+      "reason": "本轮实际读原文，174至195个区、空海转运和供水抢修均已载入原事件；无新阶段，URL仅www差异。",
+      "related_event_id": "20261229-peru-el-nino-disaster-response-expansion",
+      "candidate_ids": [
+        "lead:bc9a943a102b79ff181bd2ae",
+        "a9d7dce91dfcf45a1acf0bce28a05b28d8e742db09f05d0d8f687de8584bf696"
+      ],
+      "lead_versions": [
+        "15d5f6bed185c25f4476f2df94e5d890ed384dc41eff6b8137cc12a9a6d8af47"
+      ],
+      "sources": [
+        {
+          "url": "https://elperuano.pe/noticia/312165-presidenta-fujimori-anuncia-medidas-para-atender-emergencias-por-lluvias-en-diversas-regiones-del-pais"
+        }
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261230-ecuador-el-nino-financial-relief-law",
+      "title": "Primicias：厄瓜多尔厄尔尼诺灾民金融纾困法公布生效",
+      "decision": "approved",
+      "reason": "核读12月30日17:02具体报道；明确公布生效而非此前议会表决，和既有宵禁事件不是同一行动。",
+      "approval_file": "editorial-a443062da70db2be73155f5a.json"
+    },
+    {
+      "lead_id": "20261230-ecuador-youth-reconstruction-program",
+      "title": "Primicias：厄瓜多尔总统宣布2027年拟扩展青年灾后重建计划",
+      "decision": "approved",
+      "reason": "核读12月30日08:13具名编辑部报道；就业与重建政策独立于当天金融纾困法。",
+      "approval_file": "editorial-9f26628ad40d7167406ca0a5.json"
+    },
+    {
+      "lead_id": "20261230-egypt-petroleum-export-annual-report",
+      "title": "新华社：埃及石油部门2026年出口额同比增长53.4%",
+      "decision": "approved",
+      "reason": "实际读新华社完整稿及埃及国家信息服务报告，均为同一部门数据，不计两独立原始来源。",
+      "approval_file": "editorial-cecab90d83ca820662a91635.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

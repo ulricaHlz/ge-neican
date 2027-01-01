@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:30:22+00:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:48:29+00:00",
+  "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
       "held": 27,
-      "pending": 31382,
-      "processed": 1113,
-      "recheck_due": 290,
+      "pending": 31379,
+      "processed": 1118,
+      "recheck_due": 288,
       "retry_due": 450,
       "update_candidate": 35
     },
-    "generated_at": "2027-01-01T15:30:22+00:00",
+    "generated_at": "2027-01-01T16:48:29+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -311,80 +311,81 @@
     "remaining_due": 466
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270101-2050-evening-d-130303260.json",
-    "reviewed_at": "2027-01-01T13:03:03.260Z",
+    "audit_file": "data/editorial-runs/20270102-0050-midnight-a-164734670.json",
+    "reviewed_at": "2027-01-01T16:47:34.670Z",
     "stored_event_ids": [
-      "20261214-stellantis-north-american-factory-production-cuts",
-      "20261228-us-cuba-strikes",
-      "20270101-ghana-foreign-ministry-annual-evacuation-report"
+      "20261214-brazil-raoni-official-mourning",
+      "20261214-dubai-evtol-operational-test",
+      "20261215-fiji-kava-industry-policy-instruments",
+      "20261228-us-cuba-strikes"
     ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 4
+    "rejected_count": 2
   },
   "daily_coverage": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 15,
-        "recent_new_events": 10,
-        "older_backfills": 5,
-        "earlier_event_dates": 13,
-        "updated_events": 5,
+        "new_publications": 1,
+        "recent_new_events": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 1,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 0
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "欧洲": {
-        "new_publications": 7,
-        "recent_new_events": 5,
-        "older_backfills": 2,
-        "earlier_event_dates": 4,
-        "updated_events": 3,
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
+        "minimum_gap": 5,
+        "target_gap": 10
       },
       "美洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
+        "new_publications": 1,
+        "recent_new_events": 0,
         "older_backfills": 1,
-        "earlier_event_dates": 6,
-        "updated_events": 2,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
-      },
-      "非洲": {
-        "new_publications": 7,
-        "recent_new_events": 6,
-        "older_backfills": 1,
-        "earlier_event_dates": 5,
-        "updated_events": 1,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 4
-      },
-      "大洋洲": {
-        "new_publications": 5,
-        "recent_new_events": 5,
-        "older_backfills": 0,
         "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 0,
-        "target_gap": 5
+        "minimum_gap": 5,
+        "target_gap": 10
+      },
+      "非洲": {
+        "new_publications": 0,
+        "recent_new_events": 0,
+        "older_backfills": 0,
+        "earlier_event_dates": 0,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
+      },
+      "大洋洲": {
+        "new_publications": 1,
+        "recent_new_events": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 1,
+        "updated_events": 0,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 5,
+        "target_gap": 10
       }
     },
     "unknown_first_publication_count": 113,
@@ -395,38 +396,22 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [
-        "20261218-sweden-ukraine-military-fund-package",
-        "20261229-russia-ukraine-planned-pow-exchange",
-        "20261229-zelensky-frontline-ceasefire-baltic-aid-interview",
-        "20261230-russia-ukraine-new-year-ceasefire-start"
-      ],
-      "distinct_events": 4,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 5
     },
     "美以伊战区": {
-      "event_ids": [
-        "20261231-gaza-city-shati-tuffah-injury-reports",
-        "20261231-gaza-medical-evacuation-year-review",
-        "20261231-iran-araghchi-warning-new-us-strikes",
-        "20261231-west-bank-duma-assault-local-report",
-        "20270101-iran-plans-regional-ministers-meeting"
-      ],
-      "distinct_events": 5,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 0
+      "minimum_gap": 5
     },
     "胡塞沙特战区": {
-      "event_ids": [
-        "20261229-yemen-dawn-offensive-army-summary",
-        "20261230-yemen-taiz-missile-strike-disputed-responsibility",
-        "20261231-saudi-coalition-red-sea-mine-claim",
-        "20261231-saudi-riyadh-interception-claim"
-      ],
-      "distinct_events": 4,
+      "event_ids": [],
+      "distinct_events": 0,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 5
     }
   },
   "audio": {

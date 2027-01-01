@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:51:33+00:00",
+  "generated_at": "2027-01-01T20:55:02+00:00",
   "counts": {
     "held": 44,
-    "pending": 31646,
-    "processed": 1135,
+    "pending": 31645,
+    "processed": 1136,
     "recheck_due": 283,
-    "retry_due": 442,
-    "update_candidate": 34
+    "retry_due": 441,
+    "update_candidate": 35
   },
   "items": [
     {
@@ -89,6 +89,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-31T12:40:23+00:00",
       "first_seen_at": "2026-12-31T12:40:23+00:00"
+    },
+    {
+      "lead_id": "lead:5e1136e60bc9e99d8ff34643",
+      "title": "16 days to election, INEC says logistics 99% ready",
+      "urls": [
+        "https://punchng.com/16-days-to-election-inec-says-logistics-99-ready/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "75b4989003a667a20e65c70d7178ca5eee1b845cd74ed5c86163bc62b7ed0008"
+      ],
+      "observations": [
+        {
+          "input_id": "dfe26c1afdea7fb0e016823608e3a48016be80b86d67d09bcfa0fbdd00cceea7",
+          "version": "75b4989003a667a20e65c70d7178ca5eee1b845cd74ed5c86163bc62b7ed0008",
+          "title": "16 days to election, INEC says logistics 99% ready",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "dfe26c1afdea7fb0e016823608e3a48016be80b86d67d09bcfa0fbdd00cceea7"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261230-nigeria-inec-election-materials-distribution"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-31T04:32:33+00:00",
+      "first_seen_at": "2026-12-31T04:32:33+00:00"
     },
     {
       "lead_id": "lead:2d4f9b7021171478f9c71752",
@@ -524,10 +565,10 @@
       "first_seen_at": "2026-12-30T12:28:20+00:00"
     },
     {
-      "lead_id": "lead:ee8900affd2db91a9c386382",
-      "title": "Russian Attack Sparks Fires and Injures Two in Odesa Region",
+      "lead_id": "lead:aa0c1ccf78e76d5e34423859",
+      "title": "Bloquean la autopista del aeropuerto de Beirut en medio de las protestas de Hezbolá pese al despliegue militar",
       "urls": [
-        "https://en.lb.ua/news/2026/12/30/56812_russian_attack_sparks_fires.html"
+        "https://www.europapress.es/internacional/noticia-bloquean-autopista-aeropuerto-beirut-medio-protestas-hezbola-pese-despliegue-militar-20261209110435.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -535,58 +576,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "8111595d7f54eb7593e804c7a1748326ae6bcb19670e876ab6f128f2d184352c"
+        "c6632619920769a479afcbf0f8942ad4d91db12a9149b0f9caa750979082fdc4"
       ],
       "observations": [
         {
-          "input_id": "9f8767f515a54f6a68b83bd62ad13c390a881e4667465dda34b3cd5ff160d582",
-          "version": "8111595d7f54eb7593e804c7a1748326ae6bcb19670e876ab6f128f2d184352c",
-          "title": "Russian Attack Sparks Fires and Injures Two in Odesa Region",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "9f8767f515a54f6a68b83bd62ad13c390a881e4667465dda34b3cd5ff160d582"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "LB.ua具体原文打开失败，替代美联社全文未支持该条敖德萨地区具体伤情，暂不合并未经核实的地方数字。",
-      "retry_at": "2026-12-31T12:55:45.094000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T12:28:20+00:00",
-      "first_seen_at": "2026-12-30T12:28:20+00:00"
-    },
-    {
-      "lead_id": "lead:9fa24fa4302d017110f34995",
-      "title": "Editorial: State must act against Reko Diq attackers and address Balochistan grievances",
-      "urls": [
-        "https://www.dawn.com/news/2050027"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "08efa374d9c9387c8550c74483252a44ff1770c2e8aa7293b2d7d3b6cb0adc70"
-      ],
-      "observations": [
-        {
-          "input_id": "aa16c20e5714421d548d217f4c2cfb8eff985993567e2e423c824afa47bddcca",
-          "version": "08efa374d9c9387c8550c74483252a44ff1770c2e8aa7293b2d7d3b6cb0adc70",
-          "title": "Editorial: State must act against Reko Diq attackers and address Balochistan grievances",
+          "input_id": "64aeb6703c8d602de70d8d5b88aa8d6dce46d2de725d47e55873bf128cf47409",
+          "version": "c6632619920769a479afcbf0f8942ad4d91db12a9149b0f9caa750979082fdc4",
+          "title": "Bloquean la autopista del aeropuerto de Beirut en medio de las protestas de Hezbolá pese al despliegue militar",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "aa16c20e5714421d548d217f4c2cfb8eff985993567e2e423c824afa47bddcca"
+        "64aeb6703c8d602de70d8d5b88aa8d6dce46d2de725d47e55873bf128cf47409"
       ],
       "channels": [
         "discovery"
@@ -602,10 +604,10 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:9fe37b3c1d66391747874001",
-      "title": "KP govt prioritises law and order: Kundi",
+      "lead_id": "lead:ac1bd66a64876fa304097a7e",
+      "title": "Education Ministry to distribute certified eclipse glasses to pupils",
       "urls": [
-        "https://www.dawn.com/news/2049930/kp-govt-prioritises-law-and-order-kundi"
+        "https://www.graphic.com.gh/news/general-news/ghana-news-education-ministry-to-distribute-certified-eclipse-glasses-to-pupils.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,19 +615,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0ab12a1701cdf1842a0a06dba351f6d845a7816454659ac104f7aeb3a48174f0"
+        "e9e1a74c4c6aab2b1b2096d9f53d9f0dcb3eefc04fce56b9dc78d51ce50acede"
       ],
       "observations": [
         {
-          "input_id": "2926da20df551c455910975f1f6d44f9b4b6d1fc593ae804c06e2fc3a84a359f",
-          "version": "0ab12a1701cdf1842a0a06dba351f6d845a7816454659ac104f7aeb3a48174f0",
-          "title": "KP govt prioritises law and order: Kundi",
+          "input_id": "67dd7af830075c961dcbf86f705b89f2f5364f834f9f3c222341974d50cbef06",
+          "version": "e9e1a74c4c6aab2b1b2096d9f53d9f0dcb3eefc04fce56b9dc78d51ce50acede",
+          "title": "Education Ministry to distribute certified eclipse glasses to pupils",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "2926da20df551c455910975f1f6d44f9b4b6d1fc593ae804c06e2fc3a84a359f"
+        "67dd7af830075c961dcbf86f705b89f2f5364f834f9f3c222341974d50cbef06"
       ],
       "channels": [
         "discovery"
@@ -641,10 +643,10 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:a07d44aaa26181d4bebca74d",
-      "title": "Indonesian Army deploys 1,100 troops to flood-hit Bener Meriah",
+      "lead_id": "lead:acfbf957f9051e44a0f849f3",
+      "title": "Sezonul de schi din Poiana Brașov se deschide săptămâna viitoare",
       "urls": [
-        "https://en.antaranews.com/news/448811/indonesian-army-deploys-1100-troops-to-flood-hit-bener-meriah"
+        "https://www.romania-actualitati.ro/stiri/romania/sezonul-de-schi-din-poiana-brasov-se-deschide-saptamana-viitoare-id238785.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -652,19 +654,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "151d710ec43f92d61d7f046332d6b369f65f52caadc465cbaffcd1ee7bc1be66"
+        "3b51cebd52e03bdebd21ccad96a65f7785cb2116b1d99aa52de8ffd8fe598a38"
       ],
       "observations": [
         {
-          "input_id": "55136f469bbc8953da20124bb0a32e53790268a8b11fea4631bb731ecc9b7d2f",
-          "version": "151d710ec43f92d61d7f046332d6b369f65f52caadc465cbaffcd1ee7bc1be66",
-          "title": "Indonesian Army deploys 1,100 troops to flood-hit Bener Meriah",
+          "input_id": "98954a8d51cc46021ffd630504a467d327f6341a0f399fa9ca927c99a4700811",
+          "version": "3b51cebd52e03bdebd21ccad96a65f7785cb2116b1d99aa52de8ffd8fe598a38",
+          "title": "Sezonul de schi din Poiana Brașov se deschide săptămâna viitoare",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "55136f469bbc8953da20124bb0a32e53790268a8b11fea4631bb731ecc9b7d2f"
+        "98954a8d51cc46021ffd630504a467d327f6341a0f399fa9ca927c99a4700811"
       ],
       "channels": [
         "discovery"
@@ -680,10 +682,10 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:a18c8a2bb13363ca64d8b18a",
-      "title": "Israel im Umbruch: Netanjahu droht Machtverlust",
+      "lead_id": "lead:ad064684fb253e53f93bac29",
+      "title": "Security Minister launches National Cyber Action Plan",
       "urls": [
-        "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html"
+        "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -691,19 +693,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "17776fede592231e50812dd697d9fc0040ddcc25d59e9ab6bf390dd9ca73b4c7"
+        "1d6488170a420205121b23d50841070c8985addabcc1e39f5d6c4dd5d40d4972"
       ],
       "observations": [
         {
-          "input_id": "96b0b9776905c77470bbe40d7254603a1ec42727758c12b5aea7be661f8993da",
-          "version": "17776fede592231e50812dd697d9fc0040ddcc25d59e9ab6bf390dd9ca73b4c7",
-          "title": "Israel im Umbruch: Netanjahu droht Machtverlust",
+          "input_id": "ed0d468e475f8ec22c8ad7f8525c5a31b200e967787c8b98fb459ca333dc6533",
+          "version": "1d6488170a420205121b23d50841070c8985addabcc1e39f5d6c4dd5d40d4972",
+          "title": "Security Minister launches National Cyber Action Plan",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "96b0b9776905c77470bbe40d7254603a1ec42727758c12b5aea7be661f8993da"
+        "ed0d468e475f8ec22c8ad7f8525c5a31b200e967787c8b98fb459ca333dc6533"
       ],
       "channels": [
         "discovery"
@@ -719,10 +721,10 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:a3a6fae018439ced5a07d5d8",
-      "title": "Have you had a new baby this Christmas? Don’t miss out on your Child Benefit",
+      "lead_id": "lead:aff441866b2b5fdea5ecb798",
+      "title": "Common Fund, other statutory funds irregularities fall by 40%",
       "urls": [
-        "https://www.gov.uk/government/news/have-you-had-a-new-baby-this-christmas-dont-miss-out-on-your-child-benefit"
+        "https://www.graphic.com.gh/news/general-news/ghana-news-common-fund-other-statutory-funds-irregularities-fall-by-40.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -730,19 +732,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "cf7d1ccffb04137fc0a5a06fb57baa4613e1d73516802c6c7e617f874c94cdca"
+        "65cebb9e3e4853fd2055b15b78db53ce48aae72d82833b858a369eac0161ef16"
       ],
       "observations": [
         {
-          "input_id": "6a5160f8dc5595e193b1e64aefb54fd7cf48f347cabe16bf12bf616b9f4d8eec",
-          "version": "cf7d1ccffb04137fc0a5a06fb57baa4613e1d73516802c6c7e617f874c94cdca",
-          "title": "Have you had a new baby this Christmas? Don’t miss out on your Child Benefit",
+          "input_id": "6d630d0b27a3797cf34e52245d124b627571a2b5a4763c31a0dfce326313ac14",
+          "version": "65cebb9e3e4853fd2055b15b78db53ce48aae72d82833b858a369eac0161ef16",
+          "title": "Common Fund, other statutory funds irregularities fall by 40%",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "6a5160f8dc5595e193b1e64aefb54fd7cf48f347cabe16bf12bf616b9f4d8eec"
+        "6d630d0b27a3797cf34e52245d124b627571a2b5a4763c31a0dfce326313ac14"
       ],
       "channels": [
         "discovery"
@@ -758,10 +760,10 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     },
     {
-      "lead_id": "lead:a4441caf7bf5dcd5c44ae62a",
-      "title": "UHS seeks employees’ assets details as MDCAT scam widens",
+      "lead_id": "lead:b041d4ca993b8d555d7997b8",
+      "title": "Dangote Group plans $68 billion investment across Africa by 2030",
       "urls": [
-        "https://www.dawn.com/news/2050002/uhs-seeks-employees-assets-details-as-mdcat-scam-widens"
+        "https://nairametrics.com/2026/12/09/dangote-group-plans-68-billion-investment-across-africa-by-2030/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -769,19 +771,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d8471e2c02d933f6c3b778e85cdc5d6cae235be20294f5263d39159b5a535b2b"
+        "8d97295c96ca7df719133096c087ba1fb635944c6b25a029d06743ae027faa0b"
       ],
       "observations": [
         {
-          "input_id": "35cf38d6874a52fe44fc5f77dbfcb65e0d980626bc290ada32fcfb169e1fb88c",
-          "version": "d8471e2c02d933f6c3b778e85cdc5d6cae235be20294f5263d39159b5a535b2b",
-          "title": "UHS seeks employees’ assets details as MDCAT scam widens",
+          "input_id": "29d42d1841e3159b32bade9a8136f726324fd91840c2c1baf074e0129ab9f8ad",
+          "version": "8d97295c96ca7df719133096c087ba1fb635944c6b25a029d06743ae027faa0b",
+          "title": "Dangote Group plans $68 billion investment across Africa by 2030",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "35cf38d6874a52fe44fc5f77dbfcb65e0d980626bc290ada32fcfb169e1fb88c"
+        "29d42d1841e3159b32bade9a8136f726324fd91840c2c1baf074e0129ab9f8ad"
       ],
       "channels": [
         "discovery"
@@ -797,10 +799,11 @@
       "first_seen_at": "2026-12-09T11:06:54+00:00"
     }
   ],
-  "remaining_actionable": 32385,
+  "remaining_actionable": 32384,
   "priority_item_ids": [
     "lead:84d591469f79e202a3ef51af",
     "lead:05f11c00d465fad52c24eb8d",
+    "lead:5e1136e60bc9e99d8ff34643",
     "lead:2d4f9b7021171478f9c71752",
     "lead:3056267a29bf061fd5e8262c",
     "lead:542fcb9286e0f078795b4c1d",
@@ -811,17 +814,16 @@
     "lead:c063896d1ba49398b89b2fa1",
     "lead:ded5f03a40f508ab24453dd9",
     "lead:e6863c1e7126a460f84a7502",
-    "lead:e7447b96066831548afaf184",
-    "lead:ee8900affd2db91a9c386382"
+    "lead:e7447b96066831548afaf184"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:9fa24fa4302d017110f34995",
-    "lead:9fe37b3c1d66391747874001",
-    "lead:a07d44aaa26181d4bebca74d",
-    "lead:a18c8a2bb13363ca64d8b18a",
-    "lead:a3a6fae018439ced5a07d5d8",
-    "lead:a4441caf7bf5dcd5c44ae62a"
+    "lead:aa0c1ccf78e76d5e34423859",
+    "lead:ac1bd66a64876fa304097a7e",
+    "lead:acfbf957f9051e44a0f849f3",
+    "lead:ad064684fb253e53f93bac29",
+    "lead:aff441866b2b5fdea5ecb798",
+    "lead:b041d4ca993b8d555d7997b8"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124919

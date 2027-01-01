@@ -1,34 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:51:33+00:00",
+  "generated_at": "2027-01-01T20:55:02+00:00",
   "counts": {
-    "open": 498,
+    "open": 497,
     "due": 482,
-    "closed": 387
+    "closed": 388
   },
   "due_items": [
-    {
-      "lead_id": "lead:b7f7f53e67bf716f8e2bd61f",
-      "title": "Colombia registra en diciembre 13 ataques con explosivos en medio del intento de atentado al presidente",
-      "reason": "核读Europa Press 12月10日正文，涉及多起袭击统计及总统事件；现有原档涵盖总统事件及El Tarra事件。全国13次的统计口径需核对具体出处，且媒体域名未登记；不将聚合数字重复发布。",
-      "last_reviewed_at": "2026-12-13T04:49:39.932Z",
-      "retry_at": "2026-12-13T08:49:39+00:00",
-      "due": true,
-      "sources": [
-        {
-          "url": "https://www.europapress.es/internacional/noticia-colombia-registra-diciembre-trece-ataques-explosivos-medio-intento-atentado-espriella-20261210130902.html"
-        }
-      ],
-      "lead_versions": [
-        "e41cdc63523d8197c6fd6e8f95955f7ca1ea6c093b11a467c5c426ed978a36ae"
-      ],
-      "candidate_ids": [
-        "lead:b7f7f53e67bf716f8e2bd61f",
-        "6cef8b1458a8b85c8f7ac14f13b9ad500818be820d84dfd48f7b878f350a3f2f"
-      ],
-      "audit_file": "data/editorial-runs/20261213-1250-rotation-044939932.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
     {
       "lead_id": "lead:b955650eb8ecf346fc6369a2",
       "title": "Former All Black Akira Ioane in violent altercation in Japan",
@@ -289,6 +267,29 @@
       ],
       "audit_file": "data/editorial-runs/20261213-2050-evening-a-125156427.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:9332ee34529caea727b35d28",
+      "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
+      "reason": "CBC具体文章返回不可访问，不能核读新增内容。",
+      "last_reviewed_at": "2026-12-13T12:51:56.427Z",
+      "retry_at": "2026-12-13T16:51:56+00:00",
+      "due": true,
+      "sources": [
+        {
+          "name": "www.cbc.ca",
+          "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss"
+        }
+      ],
+      "lead_versions": [
+        "eb656dbc92615c08b0ffba7adbe8f8203def1ae7560c56cb2b1a3f969fec93be"
+      ],
+      "candidate_ids": [
+        "lead:9332ee34529caea727b35d28",
+        "99e4a67ce2933a12461b1d13970e396b078546f4e1adbd6c12dfef9e9a269dff"
+      ],
+      "audit_file": "data/editorial-runs/20261213-2050-evening-a-125156427.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
   "remaining_due": 470,
@@ -299,16 +300,16 @@
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 5,
-        "recent_new_events": 3,
+        "new_publications": 6,
+        "recent_new_events": 4,
         "older_backfills": 2,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 2,
-        "target_gap": 7
+        "minimum_gap": 1,
+        "target_gap": 6
       },
       "欧洲": {
         "new_publications": 2,
@@ -339,7 +340,7 @@
         "recent_new_events": 0,
         "older_backfills": 1,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

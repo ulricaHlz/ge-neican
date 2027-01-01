@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:48:11+00:00",
+  "generated_at": "2027-01-01T20:51:33+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 32,
-      "pending": 31662,
-      "processed": 1128,
-      "recheck_due": 286,
+      "held": 44,
+      "pending": 31646,
+      "processed": 1135,
+      "recheck_due": 283,
       "retry_due": 442,
       "update_candidate": 34
     },
-    "generated_at": "2027-01-01T20:48:11+00:00",
+    "generated_at": "2027-01-01T20:51:33+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 486,
-      "due": 480,
+      "open": 498,
+      "due": 482,
       "closed": 387
     },
     "due_items": [
@@ -308,41 +308,90 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 468
+    "remaining_due": 470
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0450-dawn-a-204700548.json",
-    "reviewed_at": "2027-01-01T20:47:00.548Z",
+    "audit_file": "data/editorial-runs/20270102-0450-dawn-b-205040170.json",
+    "reviewed_at": "2027-01-01T20:50:40.170Z",
     "stored_event_ids": [
-      "20270101-lebanon-south-strike-nna-report",
-      "20270101-venezuela-machado-election-protest-call"
+      "20261230-russia-ukraine-new-year-ceasefire-start",
+      "20270101-gaza-new-year-strikes-casualty-report"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:58cf62e27b5303b4043d98e2",
+        "reason": "Ynet具体URL不可访问，未核实匿名官员表态和使馆撤离范围。"
+      },
+      {
+        "lead_id": "lead:7b1a05efde7791fdd641f15b",
+        "reason": "半岛电视台具体原文不可访问，不能核实是否与既有西岸事件重复。"
+      },
+      {
+        "lead_id": "lead:03b34343bceb9fdc2e6f8a72",
+        "reason": "CBC原文不可访问；另核读AP并更新同一停火事件，未读CBC细节。"
+      },
+      {
+        "lead_id": "lead:69bc98d87a9092cd046771ad",
+        "reason": "PBS原文不可访问；另核读AP并更新停火原档，未读PBS细节。"
+      },
+      {
+        "lead_id": "lead:08a5455ddf52c08c68648d80",
+        "reason": "Punch原文不可访问，检索未得可核读替代，尚无法核实日期和同事件关系。"
+      },
+      {
+        "lead_id": "lead:6da5d08afdef058d4cb37d41",
+        "reason": "France24具体页面不可访问；AP另行核读，不能断言本候选无新内容。"
+      },
+      {
+        "lead_id": "lead:7dea971b6e6131e4262958e5",
+        "reason": "LB.ua无法打开；Interfax具体报道已读，但域名未登记，待官方原文或登记媒体。"
+      },
+      {
+        "lead_id": "lead:8183b047b933268658afa675",
+        "reason": "ABC具体报道不可访问，尚无法核实正文及重大性。"
+      },
+      {
+        "lead_id": "lead:d639399f3120d2ff61982430",
+        "reason": "LB.ua原文及检索结果打开失败；已查到TVP报道检索结果但未核读全文，待合并12月26日波兰无人机事件。"
+      },
+      {
+        "lead_id": "lead:89748a17b9cb388bf80fdc02",
+        "reason": "RNZ具体URL不可访问，域名robots阻塞。"
+      },
+      {
+        "lead_id": "lead:8e098003a21836d8cd0bcb27",
+        "reason": "CBC具体URL不可访问，未核读。"
+      },
+      {
+        "lead_id": "lead:0f0baf4cee107a6bf13635d5",
+        "reason": "已核读Punch转引AFP；停火及换俘多已覆盖，1月7日拟换俘人数需对照原档后决定增量。"
+      }
+    ],
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2027-01-02",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 4,
-        "recent_new_events": 2,
+        "new_publications": 5,
+        "recent_new_events": 3,
         "older_backfills": 2,
-        "earlier_event_dates": 4,
+        "earlier_event_dates": 5,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "欧洲": {
         "new_publications": 2,
         "recent_new_events": 2,
         "older_backfills": 0,
         "earlier_event_dates": 2,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -395,12 +444,13 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261230-russia-ukraine-new-year-ceasefire-start",
         "20261230-ukraine-zaporizhzhia-local-damage-report",
         "20270101-eu-russian-lng-import-ban-long-term"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "美以伊战区": {
       "event_ids": [
@@ -412,10 +462,12 @@
       "minimum_gap": 3
     },
     "胡塞沙特战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20270101-gaza-new-year-strikes-casualty-report"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     }
   },
   "audio": {

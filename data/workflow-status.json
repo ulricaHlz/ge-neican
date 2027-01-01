@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T16:53:46+00:00",
+  "generated_at": "2027-01-01T16:56:33+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 30,
+      "held": 32,
       "pending": 31375,
-      "processed": 1130,
-      "recheck_due": 283,
-      "retry_due": 443,
-      "update_candidate": 36
+      "processed": 1133,
+      "recheck_due": 281,
+      "retry_due": 442,
+      "update_candidate": 34
     },
-    "generated_at": "2027-01-01T16:53:46+00:00",
+    "generated_at": "2027-01-01T16:56:33+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 485,
-      "due": 471,
-      "closed": 386
+      "open": 486,
+      "due": 470,
+      "closed": 387
     },
     "due_items": [
       {
@@ -308,17 +308,24 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 459
+    "remaining_due": 458
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0050-midnight-c-165237336.json",
-    "reviewed_at": "2027-01-01T16:52:37.336Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20270102-0050-midnight-d-165525691.json",
+    "reviewed_at": "2027-01-01T16:55:25.691Z",
+    "stored_event_ids": [
+      "20261229-nigeria-benue-igblagidi-attack",
+      "20270101-eu-russian-lng-import-ban-long-term"
+    ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:25571f49a8e2a80af6ba70d0",
-        "reason": "CBC原页不可访问，替代检索受robots.txt阻塞，未取得具体正文，不能核定是否与公开事件重复。"
+        "lead_id": "lead:6a956588bda65a4520de70e5",
+        "reason": "本轮实际打开具体原文失败；公开原档已含AP及双方通报的两批换俘，但未读此来源全文，不能判定其有无额外细节。"
+      },
+      {
+        "lead_id": "lead:f9a69693706f5321b026dee5",
+        "reason": "本轮实际打开具体原文失败；公开原档已含AP及双方通报的两批换俘，但未读此来源全文，不能判定其有无额外细节。"
       }
     ],
     "rejected_count": 2
@@ -340,16 +347,16 @@
         "target_gap": 9
       },
       "欧洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "美洲": {
         "new_publications": 1,
@@ -364,10 +371,10 @@
         "target_gap": 10
       },
       "非洲": {
-        "new_publications": 0,
+        "new_publications": 1,
         "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "older_backfills": 1,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -397,11 +404,12 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
-        "20261230-ukraine-zaporizhzhia-local-damage-report"
+        "20261230-ukraine-zaporizhzhia-local-damage-report",
+        "20270101-eu-russian-lng-import-ban-long-term"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     },
     "美以伊战区": {
       "event_ids": [

@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T16:51:41+00:00",
+  "generated_at": "2027-01-01T16:53:46+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 29,
-      "pending": 31377,
-      "processed": 1128,
+      "held": 30,
+      "pending": 31375,
+      "processed": 1130,
       "recheck_due": 283,
-      "retry_due": 444,
+      "retry_due": 443,
       "update_candidate": 36
     },
-    "generated_at": "2027-01-01T16:51:41+00:00",
+    "generated_at": "2027-01-01T16:53:46+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 485,
-      "due": 472,
+      "due": 471,
       "closed": 386
     },
     "due_items": [
@@ -308,31 +308,20 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 460
+    "remaining_due": 459
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0050-midnight-b-165034826.json",
-    "reviewed_at": "2027-01-01T16:50:34.826Z",
-    "stored_event_ids": [
-      "20261229-yemen-voyager-haven-crew-repatriation-request",
-      "20261230-pakistan-di-khan-police-attack",
-      "20261230-taiwan-east-coast-guard-routine-patrol",
-      "20261230-ukraine-zaporizhzhia-local-damage-report",
-      "20270101-fiji-election-state-resource-campaign-warning",
-      "20270101-lebanon-unifil-withdrawal-start"
-    ],
+    "audit_file": "data/editorial-runs/20270102-0050-midnight-c-165237336.json",
+    "reviewed_at": "2027-01-01T16:52:37.336Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:1386a76143df7fcd98873d7b",
-        "reason": "DW原文再次返回不可访问；AFP原文已另核读但不能证明DW直播页其余内容，已发布停火与换俘；待具体原页可用。"
-      },
-      {
-        "lead_id": "lead:9e8df7e74a4637e021e4856f",
-        "reason": "RNZ具体URL不可访问，补检索返回robots.txt阻塞，未取得解除疏散命令正文。"
+        "lead_id": "lead:25571f49a8e2a80af6ba70d0",
+        "reason": "CBC原页不可访问，替代检索受robots.txt阻塞，未取得具体正文，不能核定是否与公开事件重复。"
       }
     ],
-    "rejected_count": 7
+    "rejected_count": 2
   },
   "daily_coverage": {
     "date": "2027-01-02",

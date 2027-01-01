@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:36:45+00:00",
+  "generated_at": "2027-01-01T20:48:11+00:00",
   "counts": {
     "held": 32,
-    "pending": 31663,
+    "pending": 31662,
     "processed": 1128,
-    "recheck_due": 285,
+    "recheck_due": 286,
     "retry_due": 442,
     "update_candidate": 34
   },
@@ -74,45 +74,6 @@
       ],
       "candidate_ids": [
         "e99145226f3a690d01db422a5e312bfe3b4ae2e0cfaf9da96b5d81f78ae0daf9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-01T19:35:34+00:00",
-      "first_seen_at": "2027-01-01T19:35:34+00:00"
-    },
-    {
-      "lead_id": "lead:59f1115a80c5a810a184edc4",
-      "title": "Israeli airstrikes, shelling hit southern Lebanon on New Year’s Day",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/israeli-airstrikes-shelling-hit-southern-lebanon-on-new-year-s-day/4178182"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2a73c626987c4e3f2bd1e2c9a1e2d789d5ccc0dd46f19bb5036448f8edfac518"
-      ],
-      "observations": [
-        {
-          "input_id": "12558a8e41d11b667adfad67b3a933d90788749844d381e18a6f33fe20112c6d",
-          "version": "2a73c626987c4e3f2bd1e2c9a1e2d789d5ccc0dd46f19bb5036448f8edfac518",
-          "title": "Israeli airstrikes, shelling hit southern Lebanon on New Year’s Day",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "12558a8e41d11b667adfad67b3a933d90788749844d381e18a6f33fe20112c6d"
       ],
       "channels": [
         "discovery"
@@ -600,6 +561,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-31T12:40:44+00:00",
       "first_seen_at": "2026-12-31T12:40:44+00:00"
+    },
+    {
+      "lead_id": "lead:05f11c00d465fad52c24eb8d",
+      "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8a15b1cd2543ea93886454a657f104ae46d2a04d8a63c539b06769aab1092699"
+      ],
+      "observations": [
+        {
+          "input_id": "2c2040cd84b3d16e7007cb3f3705043e8fe8bd9d0f51c23ecbcd0bb9500ad4bc",
+          "version": "8a15b1cd2543ea93886454a657f104ae46d2a04d8a63c539b06769aab1092699",
+          "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "2c2040cd84b3d16e7007cb3f3705043e8fe8bd9d0f51c23ecbcd0bb9500ad4bc"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-01T20:31:14.305593+00:00",
+      "related_event_ids": [
+        "20261231-gaza-medical-evacuation-year-review"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T12:40:23+00:00",
+      "first_seen_at": "2026-12-31T12:40:23+00:00"
     },
     {
       "lead_id": "lead:2d4f9b7021171478f9c71752",
@@ -1265433,6 +1265435,45 @@
       "first_seen_at": null
     },
     {
+      "lead_id": "lead:59f1115a80c5a810a184edc4",
+      "title": "Israeli airstrikes, shelling hit southern Lebanon on New Year’s Day",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/israeli-airstrikes-shelling-hit-southern-lebanon-on-new-year-s-day/4178182"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2a73c626987c4e3f2bd1e2c9a1e2d789d5ccc0dd46f19bb5036448f8edfac518"
+      ],
+      "observations": [
+        {
+          "input_id": "12558a8e41d11b667adfad67b3a933d90788749844d381e18a6f33fe20112c6d",
+          "version": "2a73c626987c4e3f2bd1e2c9a1e2d789d5ccc0dd46f19bb5036448f8edfac518",
+          "title": "Israeli airstrikes, shelling hit southern Lebanon on New Year’s Day",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "12558a8e41d11b667adfad67b3a933d90788749844d381e18a6f33fe20112c6d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-02T20:47:00.548000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2027-01-01T19:35:34+00:00",
+      "first_seen_at": "2027-01-01T19:35:34+00:00"
+    },
+    {
       "lead_id": "lead:19ffe487ea062b127ba9df6f",
       "title": "From Havana: Cuba on edge amid fears of another US attack",
       "urls": [
@@ -1267854,47 +1267895,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-31T12:40:44+00:00",
       "first_seen_at": "2026-12-31T12:40:44+00:00"
-    },
-    {
-      "lead_id": "lead:05f11c00d465fad52c24eb8d",
-      "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8a15b1cd2543ea93886454a657f104ae46d2a04d8a63c539b06769aab1092699"
-      ],
-      "observations": [
-        {
-          "input_id": "2c2040cd84b3d16e7007cb3f3705043e8fe8bd9d0f51c23ecbcd0bb9500ad4bc",
-          "version": "8a15b1cd2543ea93886454a657f104ae46d2a04d8a63c539b06769aab1092699",
-          "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
-          "needs_review": false,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "2c2040cd84b3d16e7007cb3f3705043e8fe8bd9d0f51c23ecbcd0bb9500ad4bc"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "processed",
-      "reason": "",
-      "retry_at": "2027-01-01T20:31:14.305593+00:00",
-      "related_event_ids": [
-        "20261231-gaza-medical-evacuation-year-review"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-31T12:40:23+00:00",
-      "first_seen_at": "2026-12-31T12:40:23+00:00"
     },
     {
       "lead_id": "lead:0ebb0b7df06bcdcf69c9d020",

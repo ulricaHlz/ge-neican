@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:36:45+00:00",
+  "generated_at": "2027-01-01T20:48:11+00:00",
   "counts": {
     "held": 32,
-    "pending": 31663,
+    "pending": 31662,
     "processed": 1128,
-    "recheck_due": 285,
+    "recheck_due": 286,
     "retry_due": 442,
     "update_candidate": 34
   },
@@ -74,45 +74,6 @@
       ],
       "candidate_ids": [
         "e99145226f3a690d01db422a5e312bfe3b4ae2e0cfaf9da96b5d81f78ae0daf9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-01T19:35:34+00:00",
-      "first_seen_at": "2027-01-01T19:35:34+00:00"
-    },
-    {
-      "lead_id": "lead:59f1115a80c5a810a184edc4",
-      "title": "Israeli airstrikes, shelling hit southern Lebanon on New Year’s Day",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/israeli-airstrikes-shelling-hit-southern-lebanon-on-new-year-s-day/4178182"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "2a73c626987c4e3f2bd1e2c9a1e2d789d5ccc0dd46f19bb5036448f8edfac518"
-      ],
-      "observations": [
-        {
-          "input_id": "12558a8e41d11b667adfad67b3a933d90788749844d381e18a6f33fe20112c6d",
-          "version": "2a73c626987c4e3f2bd1e2c9a1e2d789d5ccc0dd46f19bb5036448f8edfac518",
-          "title": "Israeli airstrikes, shelling hit southern Lebanon on New Year’s Day",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "12558a8e41d11b667adfad67b3a933d90788749844d381e18a6f33fe20112c6d"
       ],
       "channels": [
         "discovery"
@@ -563,10 +524,10 @@
       "first_seen_at": "2026-12-31T12:40:44+00:00"
     },
     {
-      "lead_id": "lead:89748a17b9cb388bf80fdc02",
-      "title": "New Zealand patient made complaint about doctor under investigation in Australia",
+      "lead_id": "lead:84d591469f79e202a3ef51af",
+      "title": "US Monitors Second 48-Hour Ceasefire Between Ukraine and Russia",
       "urls": [
-        "https://www.rnz.co.nz/news/health/3120692/new-zealand-patient-made-complaint-about-doctor-under-investigation-in-australia"
+        "https://en.lb.ua/news/2026/12/31/57008_us_monitors_second_48-hour.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -574,19 +535,214 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "37cfcd5516d7daaf8a513be4def475d33cd3ab57458b525bd51c7d439df1d69c"
+        "2e2d7f44171d23d136b2bc0abcc9a3e0cc6b940ff7bf8ce9acd7d92cf5703918"
       ],
       "observations": [
         {
-          "input_id": "bd6d64b67aab7d8efd90bc8867a43dc7ab3e296b3b2fc4fa4b110f9736638fa5",
-          "version": "37cfcd5516d7daaf8a513be4def475d33cd3ab57458b525bd51c7d439df1d69c",
-          "title": "New Zealand patient made complaint about doctor under investigation in Australia",
+          "input_id": "47027eadc0e95721471d2926a47f4f2641b0c886562417a9cf9163e1b871b99e",
+          "version": "2e2d7f44171d23d136b2bc0abcc9a3e0cc6b940ff7bf8ce9acd7d92cf5703918",
+          "title": "US Monitors Second 48-Hour Ceasefire Between Ukraine and Russia",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "47027eadc0e95721471d2926a47f4f2641b0c886562417a9cf9163e1b871b99e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-01T17:27:06.568076+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T12:40:44+00:00",
+      "first_seen_at": "2026-12-31T12:40:44+00:00"
+    },
+    {
+      "lead_id": "lead:90acd836f84ac8f673cdc520",
+      "title": "达拉特旗厚植民生沃土 兜牢百姓“幸福线”",
+      "urls": [
+        "https://www.cnfin.com/hg-lb/detail/20261209/4506572_1.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "3fee46548245121aef2b7e8a10db7d234fad2ff9dd1aad4e5d5c4349d3cc6e53"
+      ],
+      "observations": [
+        {
+          "input_id": "d77681cfec2397f941bd548985c5826ed671e4a6c0086ac3e8e57835b9c2d784",
+          "version": "3fee46548245121aef2b7e8a10db7d234fad2ff9dd1aad4e5d5c4349d3cc6e53",
+          "title": "达拉特旗厚植民生沃土 兜牢百姓“幸福线”",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "bd6d64b67aab7d8efd90bc8867a43dc7ab3e296b3b2fc4fa4b110f9736638fa5"
+        "d77681cfec2397f941bd548985c5826ed671e4a6c0086ac3e8e57835b9c2d784"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
+    },
+    {
+      "lead_id": "lead:919cfe48670dce6ce452949b",
+      "title": "NFF appoints Edibi as head of refereeing unit",
+      "urls": [
+        "https://punchng.com/nff-appoints-edibi-as-head-of-refereeing-unit/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "53f6eee7f91b8e0c91072007762dc38d875681fb152b393a14c8802352dd69b0"
+      ],
+      "observations": [
+        {
+          "input_id": "b60e952f4c955f6177982ef5e65c1b91b4b117e938727bc07d61fe6a1604b46d",
+          "version": "53f6eee7f91b8e0c91072007762dc38d875681fb152b393a14c8802352dd69b0",
+          "title": "NFF appoints Edibi as head of refereeing unit",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "b60e952f4c955f6177982ef5e65c1b91b4b117e938727bc07d61fe6a1604b46d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
+    },
+    {
+      "lead_id": "lead:93f8c30040ec9ad576bd038a",
+      "title": "News Fiji steps up yacht monitoring Close to 600 yachts are expected to visit Fiji during the peak season, with authorities turning to a new digital system to strengthen monitoring and speed up clearance processes. December 9, 2026 10:10 am",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/fiji-steps-up-yacht-monitoring/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1fcf3fddab1ea5ebac6ca74c1c40df8c6cfd6e0903ecdf23e0bc0f2a68c21788"
+      ],
+      "observations": [
+        {
+          "input_id": "f504900976fa536b037ba56eda12623c5ac2498cbc2a8a39f3c96c872c5f8e5a",
+          "version": "1fcf3fddab1ea5ebac6ca74c1c40df8c6cfd6e0903ecdf23e0bc0f2a68c21788",
+          "title": "News Fiji steps up yacht monitoring Close to 600 yachts are expected to visit Fiji during the peak season, with authorities turning to a new digital system to strengthen monitoring and speed up clearance processes. December 9, 2026 10:10 am",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "f504900976fa536b037ba56eda12623c5ac2498cbc2a8a39f3c96c872c5f8e5a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
+    },
+    {
+      "lead_id": "lead:95896b8e18a1e9299499f329",
+      "title": "Pacific Islands need more than Climate Finance — They need the capacity to use it",
+      "urls": [
+        "https://pina.com.fj/2026/08/31/pacific-islands-need-more-than-climate-finance-they-need-the-capacity-to-use-it/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a71bf228f8a67ce920d0995aa6ea6d98016c5dcff3c3ada9ff9de223e183789b"
+      ],
+      "observations": [
+        {
+          "input_id": "16602184769275b1d42ddc3d87b711779df235e9971c65207443ae7cdddfdf3f",
+          "version": "a71bf228f8a67ce920d0995aa6ea6d98016c5dcff3c3ada9ff9de223e183789b",
+          "title": "Pacific Islands need more than Climate Finance — They need the capacity to use it",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "16602184769275b1d42ddc3d87b711779df235e9971c65207443ae7cdddfdf3f"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-09T03:05:39+00:00",
+      "first_seen_at": "2026-12-09T03:05:39+00:00"
+    },
+    {
+      "lead_id": "lead:9678674475dd01a2ad994aed",
+      "title": "'You've been heard' - budget boost backed for South Dunedin stormwater upgrades",
+      "urls": [
+        "https://www.rnz.co.nz/news/regional/3119886/you-ve-been-heard-budget-boost-backed-for-south-dunedin-stormwater-upgrades"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "12bd14a2cecd6fe12b241c137c2c8576e1c54b09e259428bfc3e37c074f85839"
+      ],
+      "observations": [
+        {
+          "input_id": "7520a5448577da34fbd1439aa45c53f66480dac3395e49ce1fda5b143964b8db",
+          "version": "12bd14a2cecd6fe12b241c137c2c8576e1c54b09e259428bfc3e37c074f85839",
+          "title": "'You've been heard' - budget boost backed for South Dunedin stormwater upgrades",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "7520a5448577da34fbd1439aa45c53f66480dac3395e49ce1fda5b143964b8db"
       ],
       "channels": [
         "discovery"
@@ -602,10 +758,10 @@
       "first_seen_at": "2026-12-09T03:05:39+00:00"
     },
     {
-      "lead_id": "lead:8afac820e67eaa89117032c6",
-      "title": "Mad Max director George Miller quits AFI to create new film body",
+      "lead_id": "lead:96f60f2fe62efb8b0a75ef0d",
+      "title": "Africa: Nigeria at the G20 - Africa's place in the global balance of power",
       "urls": [
-        "https://www.abc.net.au/news/2026-12-09/george-miller-aacta-afi/107478418"
+        "https://allafrica.com/stories/202612080342.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -613,175 +769,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "11ab5aaa6717b0bd4b715782bfd9a4600b350376f12a98e45be615494c8643b8"
+        "f6c3a7de34e0328db46d7f369379f374ca7d093f9ea968d9a7c49d780f25da56"
       ],
       "observations": [
         {
-          "input_id": "b2c86440032084878ef159e548c9d6798d4c18561a5414d0b8a323eac188889b",
-          "version": "11ab5aaa6717b0bd4b715782bfd9a4600b350376f12a98e45be615494c8643b8",
-          "title": "Mad Max director George Miller quits AFI to create new film body",
+          "input_id": "18f22dc14eb1018faa1f4648fc1c4b42f725eb80157125a7d3f728fb8ef40fdf",
+          "version": "f6c3a7de34e0328db46d7f369379f374ca7d093f9ea968d9a7c49d780f25da56",
+          "title": "Africa: Nigeria at the G20 - Africa's place in the global balance of power",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b2c86440032084878ef159e548c9d6798d4c18561a5414d0b8a323eac188889b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:8c49dee79db55aad988345e4",
-      "title": "“今年我们农场跟着生猪调控的导向走，把精力放在内部产能优化上，逐步淘汰了一批生产性能差的低效能繁母猪。生产效率提上来之后，目前猪场已经实现小幅盈利。",
-      "urls": [
-        "https://finance.people.com.cn/n1/2026/1209/c1004-40848183.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "ef5188ba649b1655bd3d362089563a3b913d1d2c92d3bc30cb3410c0e4cca42c"
-      ],
-      "observations": [
-        {
-          "input_id": "b8a6937421b5317d2e058c48ddff859bc81b196c0d14e8657883866dab02738d",
-          "version": "ef5188ba649b1655bd3d362089563a3b913d1d2c92d3bc30cb3410c0e4cca42c",
-          "title": "“今年我们农场跟着生猪调控的导向走，把精力放在内部产能优化上，逐步淘汰了一批生产性能差的低效能繁母猪。生产效率提上来之后，目前猪场已经实现小幅盈利。",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b8a6937421b5317d2e058c48ddff859bc81b196c0d14e8657883866dab02738d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:8c84fc13c4320677b9eff8d5",
-      "title": "News Lautoka woman wins $20K prize A Lautoka woman has struck gold after winning the $20,000 grand prize from Fiji Gold’s Strike Gold promotion. December 9, 2026 12:00 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/lautoka-woman-wins-20k-prize/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9381907d0fb9b1098bf0ca857ef89058ca24b5721515d13ab3cf8bfee016f3e5"
-      ],
-      "observations": [
-        {
-          "input_id": "48d4f3c776aa7641c3854804e66ea66cfb6978cc3c1f2dcc0a928b085712efb6",
-          "version": "9381907d0fb9b1098bf0ca857ef89058ca24b5721515d13ab3cf8bfee016f3e5",
-          "title": "News Lautoka woman wins $20K prize A Lautoka woman has struck gold after winning the $20,000 grand prize from Fiji Gold’s Strike Gold promotion. December 9, 2026 12:00 pm",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "48d4f3c776aa7641c3854804e66ea66cfb6978cc3c1f2dcc0a928b085712efb6"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:8c9f7db2995352c1deb47b05",
-      "title": "Indonesia urges unconditional respect for humanitarian law",
-      "urls": [
-        "https://en.antaranews.com/news/448595/indonesia-urges-unconditional-respect-for-humanitarian-law"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c3659dee674cc1ae62e693cd1e28a4808f612c73e44702126d71fc60a2dc2d8d"
-      ],
-      "observations": [
-        {
-          "input_id": "8757ce88e939adf1ab8c4ff17b261aadc130cf1264759714f1dc39ca1afbb3a5",
-          "version": "c3659dee674cc1ae62e693cd1e28a4808f612c73e44702126d71fc60a2dc2d8d",
-          "title": "Indonesia urges unconditional respect for humanitarian law",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "8757ce88e939adf1ab8c4ff17b261aadc130cf1264759714f1dc39ca1afbb3a5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-09T03:05:39+00:00",
-      "first_seen_at": "2026-12-09T03:05:39+00:00"
-    },
-    {
-      "lead_id": "lead:8e098003a21836d8cd0bcb27",
-      "title": "This Spotify user received a message from his 'audio twin' — because they were already friends",
-      "urls": [
-        "https://www.cbc.ca/news/canada/ottawa/ottawa-spotify-wrapped-audio-twin-friends-9.7453165?cmp=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "9ae6d1c122f1546445bb484f6d728aef0f40e904617a6d98866ff8c5e7f72add"
-      ],
-      "observations": [
-        {
-          "input_id": "58d46fbc9dc92539e612956b9a29c596546ca50747d0a7a12038cb89f654bbb3",
-          "version": "9ae6d1c122f1546445bb484f6d728aef0f40e904617a6d98866ff8c5e7f72add",
-          "title": "This Spotify user received a message from his 'audio twin' — because they were already friends",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "58d46fbc9dc92539e612956b9a29c596546ca50747d0a7a12038cb89f654bbb3"
+        "18f22dc14eb1018faa1f4648fc1c4b42f725eb80157125a7d3f728fb8ef40fdf"
       ],
       "channels": [
         "discovery"
@@ -801,7 +801,6 @@
   "priority_item_ids": [
     "lead:03764864df771ebad0303eba",
     "lead:58cf62e27b5303b4043d98e2",
-    "lead:59f1115a80c5a810a184edc4",
     "lead:7b1a05efde7791fdd641f15b",
     "lead:03b34343bceb9fdc2e6f8a72",
     "lead:08a5455ddf52c08c68648d80",
@@ -812,17 +811,18 @@
     "lead:d639399f3120d2ff61982430",
     "lead:3f37a3bd650841fd19b455fe",
     "lead:0f0baf4cee107a6bf13635d5",
-    "lead:6980d29213f9abc88edd9ea1"
+    "lead:6980d29213f9abc88edd9ea1",
+    "lead:84d591469f79e202a3ef51af"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:89748a17b9cb388bf80fdc02",
-    "lead:8afac820e67eaa89117032c6",
-    "lead:8c49dee79db55aad988345e4",
-    "lead:8c84fc13c4320677b9eff8d5",
-    "lead:8c9f7db2995352c1deb47b05",
-    "lead:8e098003a21836d8cd0bcb27"
+    "lead:90acd836f84ac8f673cdc520",
+    "lead:919cfe48670dce6ce452949b",
+    "lead:93f8c30040ec9ad576bd038a",
+    "lead:95896b8e18a1e9299499f329",
+    "lead:9678674475dd01a2ad994aed",
+    "lead:96f60f2fe62efb8b0a75ef0d"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124918
+  "rotation_cycle": 124919
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:36:45+00:00",
+  "generated_at": "2027-01-01T20:48:11+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 32,
-      "pending": 31663,
+      "pending": 31662,
       "processed": 1128,
-      "recheck_due": 285,
+      "recheck_due": 286,
       "retry_due": 442,
       "update_candidate": 34
     },
-    "generated_at": "2027-01-01T19:36:45+00:00",
+    "generated_at": "2027-01-01T20:48:11+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -311,40 +311,31 @@
     "remaining_due": 468
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0050-midnight-d-165525691.json",
-    "reviewed_at": "2027-01-01T16:55:25.691Z",
+    "audit_file": "data/editorial-runs/20270102-0450-dawn-a-204700548.json",
+    "reviewed_at": "2027-01-01T20:47:00.548Z",
     "stored_event_ids": [
-      "20261229-nigeria-benue-igblagidi-attack",
-      "20270101-eu-russian-lng-import-ban-long-term"
+      "20270101-lebanon-south-strike-nna-report",
+      "20270101-venezuela-machado-election-protest-call"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:6a956588bda65a4520de70e5",
-        "reason": "本轮实际打开具体原文失败；公开原档已含AP及双方通报的两批换俘，但未读此来源全文，不能判定其有无额外细节。"
-      },
-      {
-        "lead_id": "lead:f9a69693706f5321b026dee5",
-        "reason": "本轮实际打开具体原文失败；公开原档已含AP及双方通报的两批换俘，但未读此来源全文，不能判定其有无额外细节。"
-      }
-    ],
-    "rejected_count": 2
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2027-01-02",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 3,
-        "recent_new_events": 1,
+        "new_publications": 4,
+        "recent_new_events": 2,
         "older_backfills": 2,
-        "earlier_event_dates": 3,
+        "earlier_event_dates": 4,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "欧洲": {
         "new_publications": 2,
@@ -359,16 +350,16 @@
         "target_gap": 8
       },
       "美洲": {
-        "new_publications": 1,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 1,
         "older_backfills": 1,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "非洲": {
         "new_publications": 1,
@@ -413,11 +404,12 @@
     },
     "美以伊战区": {
       "event_ids": [
+        "20270101-lebanon-south-strike-nna-report",
         "20270101-lebanon-unifil-withdrawal-start"
       ],
-      "distinct_events": 1,
+      "distinct_events": 2,
       "minimum_goal": 5,
-      "minimum_gap": 4
+      "minimum_gap": 3
     },
     "胡塞沙特战区": {
       "event_ids": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:41:19+00:00",
+  "generated_at": "2027-01-01T12:53:23+00:00",
   "date": "2027-01-01",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,19 +8,19 @@
   "queue": {
     "counts": {
       "held": 18,
-      "pending": 31407,
+      "pending": 31405,
       "processed": 1095,
       "recheck_due": 291,
       "retry_due": 452,
-      "update_candidate": 34
+      "update_candidate": 36
     },
-    "generated_at": "2027-01-01T12:41:19+00:00",
+    "generated_at": "2027-01-01T12:53:23+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
       "open": 481,
-      "due": 468,
+      "due": 480,
       "closed": 381
     },
     "due_items": [
@@ -309,38 +309,20 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 456
+    "remaining_due": 468
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270101-1701-backlog-c.json",
-    "reviewed_at": "2027-01-01T17:01:44+08:00",
+    "audit_file": "data/editorial-runs/20270101-2050-evening-a-125231995.json",
+    "reviewed_at": "2027-01-01T12:52:31.995Z",
     "stored_event_ids": [
-      "20261231-sudan-gadarif-aljazeera-journalist-death"
+      "20261229-russia-ukraine-planned-pow-exchange",
+      "20261229-yemen-dawn-offensive-army-summary",
+      "20270101-australia-gambling-advertising-rules",
+      "20270101-nigeria-local-procurement-expansion"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:cf6cd9cb5540c1436431d296",
-        "reason": "France24具体节目链接打开失败，未核读内容，不以标题判断。"
-      },
-      {
-        "lead_id": "lead:d2064c4ea0e39875cf65ca0a",
-        "reason": "已核读Europa Press 12月17日报道，但该域名未在当前可靠来源登记中；本轮搜索未取得欧洲议会对应原始决议或已登记可靠媒体具体原文。须继续溯源。"
-      },
-      {
-        "lead_id": "lead:e86bf5c23a13ce99509c3de2",
-        "reason": "The Daily Star具体文章访问失败；未能逐项比对古巴总统说法与既有公开事件，保留原线索。"
-      },
-      {
-        "lead_id": "lead:f0f1851148f059b6aa3c51c6",
-        "reason": "CBC具体文章访问失败，经济数据及因果归属无法核读，不能以摘要发布。"
-      },
-      {
-        "lead_id": "lead:fcc17fb31c84dfbe3b7caba4",
-        "reason": "CBC具体原文访问失败，无法判断是否含停火事件未覆盖的实质事实。"
-      }
-    ],
-    "rejected_count": 13
+    "held": [],
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2027-01-01",
@@ -383,28 +365,28 @@
         "target_gap": 7
       },
       "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
         "earlier_event_dates": 5,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
         "earlier_event_dates": 1,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       }
     },
     "unknown_first_publication_count": 113,

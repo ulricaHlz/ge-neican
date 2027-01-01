@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:41:19+00:00",
+  "generated_at": "2027-01-01T12:53:23+00:00",
   "counts": {
     "held": 18,
-    "pending": 31407,
+    "pending": 31405,
     "processed": 1095,
     "recheck_due": 291,
     "retry_due": 452,
-    "update_candidate": 34
+    "update_candidate": 36
   },
   "entries": [
     {
@@ -124,6 +124,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2027-01-01T12:40:18+00:00",
+      "first_seen_at": "2027-01-01T12:40:18+00:00"
+    },
+    {
+      "lead_id": "lead:8849e6076048a23a4b8854e1",
+      "title": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/yemeni-army-says-at-least-120-houthi-fighters-killed-in-taiz-amid-efforts-to-lift-siege/4177937"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "023458e533d165863302b4ec8f2c38a0857832a906e43f3914631eb4e3117e23"
+      ],
+      "observations": [
+        {
+          "input_id": "d6380ab65a299fe2d11bb92b09ef6f32d14676b95d15d41fc6b86f11087c0deb",
+          "version": "023458e533d165863302b4ec8f2c38a0857832a906e43f3914631eb4e3117e23",
+          "title": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d6380ab65a299fe2d11bb92b09ef6f32d14676b95d15d41fc6b86f11087c0deb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261229-yemen-dawn-offensive-army-summary"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2027-01-01T12:40:18+00:00",
       "first_seen_at": "2027-01-01T12:40:18+00:00"
     },
@@ -594,6 +635,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2027-01-01T12:39:56+00:00",
       "first_seen_at": "2027-01-01T12:39:56+00:00"
+    },
+    {
+      "lead_id": "lead:acb68cad1d30cd6a5183f893",
+      "title": "Russia, Ukraine complete 1,400-prisoner swap with release of 700 more servicemen, Moscow says",
+      "urls": [
+        "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-complete-1-400-prisoner-swap-with-release-of-700-more-servicemen-moscow-says/4176891"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b002e32f92aa94723486a8a1a4b159a65b30ea6ed6ffcbfe736f6645fcf04414"
+      ],
+      "observations": [
+        {
+          "input_id": "0ed617e7fb5aac840055859c18936b62fd8da6b87078a71867d72bdad8d28c80",
+          "version": "b002e32f92aa94723486a8a1a4b159a65b30ea6ed6ffcbfe736f6645fcf04414",
+          "title": "Russia, Ukraine complete 1,400-prisoner swap with release of 700 more servicemen, Moscow says",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "0ed617e7fb5aac840055859c18936b62fd8da6b87078a71867d72bdad8d28c80"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261229-russia-ukraine-planned-pow-exchange"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-31T12:40:23+00:00",
+      "first_seen_at": "2026-12-31T12:40:23+00:00"
     },
     {
       "lead_id": "lead:1386a76143df7fcd98873d7b",
@@ -31905,45 +31987,6 @@
       ],
       "candidate_ids": [
         "22343384b4acaa0d872165ecbd9f93cbd1c57324e86186342f2d93e4a621261f"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2027-01-01T12:40:18+00:00",
-      "first_seen_at": "2027-01-01T12:40:18+00:00"
-    },
-    {
-      "lead_id": "lead:8849e6076048a23a4b8854e1",
-      "title": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/yemeni-army-says-at-least-120-houthi-fighters-killed-in-taiz-amid-efforts-to-lift-siege/4177937"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "023458e533d165863302b4ec8f2c38a0857832a906e43f3914631eb4e3117e23"
-      ],
-      "observations": [
-        {
-          "input_id": "d6380ab65a299fe2d11bb92b09ef6f32d14676b95d15d41fc6b86f11087c0deb",
-          "version": "023458e533d165863302b4ec8f2c38a0857832a906e43f3914631eb4e3117e23",
-          "title": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d6380ab65a299fe2d11bb92b09ef6f32d14676b95d15d41fc6b86f11087c0deb"
       ],
       "channels": [
         "discovery"
@@ -88377,45 +88420,6 @@
       ],
       "candidate_ids": [
         "fae5706d0982f20384f4126cfd2897b04e9c7378abf984f987b15faf1e90274a"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-31T12:40:23+00:00",
-      "first_seen_at": "2026-12-31T12:40:23+00:00"
-    },
-    {
-      "lead_id": "lead:acb68cad1d30cd6a5183f893",
-      "title": "Russia, Ukraine complete 1,400-prisoner swap with release of 700 more servicemen, Moscow says",
-      "urls": [
-        "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-complete-1-400-prisoner-swap-with-release-of-700-more-servicemen-moscow-says/4176891"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b002e32f92aa94723486a8a1a4b159a65b30ea6ed6ffcbfe736f6645fcf04414"
-      ],
-      "observations": [
-        {
-          "input_id": "0ed617e7fb5aac840055859c18936b62fd8da6b87078a71867d72bdad8d28c80",
-          "version": "b002e32f92aa94723486a8a1a4b159a65b30ea6ed6ffcbfe736f6645fcf04414",
-          "title": "Russia, Ukraine complete 1,400-prisoner swap with release of 700 more servicemen, Moscow says",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "0ed617e7fb5aac840055859c18936b62fd8da6b87078a71867d72bdad8d28c80"
       ],
       "channels": [
         "discovery"
@@ -1259693,7 +1259697,8 @@
       "reason": "",
       "retry_at": "2027-01-01T00:59:08.292000+00:00",
       "related_event_ids": [
-        "20261230-australia-election-donation-reform-effective"
+        "20261230-australia-election-donation-reform-effective",
+        "20270101-australia-gambling-advertising-rules"
       ],
       "verification": "pending",
       "priority_hint": 2,

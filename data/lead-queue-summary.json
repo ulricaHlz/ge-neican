@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:41:19+00:00",
+  "generated_at": "2027-01-01T12:53:23+00:00",
   "counts": {
     "held": 18,
-    "pending": 31407,
+    "pending": 31405,
     "processed": 1095,
     "recheck_due": 291,
     "retry_due": 452,
-    "update_candidate": 34
+    "update_candidate": 36
   },
   "items": [
     {
@@ -124,6 +124,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2027-01-01T12:40:18+00:00",
+      "first_seen_at": "2027-01-01T12:40:18+00:00"
+    },
+    {
+      "lead_id": "lead:8849e6076048a23a4b8854e1",
+      "title": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/yemeni-army-says-at-least-120-houthi-fighters-killed-in-taiz-amid-efforts-to-lift-siege/4177937"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "023458e533d165863302b4ec8f2c38a0857832a906e43f3914631eb4e3117e23"
+      ],
+      "observations": [
+        {
+          "input_id": "d6380ab65a299fe2d11bb92b09ef6f32d14676b95d15d41fc6b86f11087c0deb",
+          "version": "023458e533d165863302b4ec8f2c38a0857832a906e43f3914631eb4e3117e23",
+          "title": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "d6380ab65a299fe2d11bb92b09ef6f32d14676b95d15d41fc6b86f11087c0deb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261229-yemen-dawn-offensive-army-summary"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2027-01-01T12:40:18+00:00",
       "first_seen_at": "2027-01-01T12:40:18+00:00"
     },
@@ -518,45 +559,6 @@
       "first_seen_at": "2027-01-01T07:28:41+00:00"
     },
     {
-      "lead_id": "lead:af455a1a583c1931c3f7701c",
-      "title": "Zelensky: Ukraine Would Accept Front-Line Ceasefire and Aid Baltic States if Russia Attacks",
-      "urls": [
-        "https://en.lb.ua/news/2027/01/01/57108_zelensky_ukraine_accept.html"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4c6e657d13589ca3625c7ad96c500c5892fa29e00597cc8642d8107e4a27d4b8"
-      ],
-      "observations": [
-        {
-          "input_id": "223414490585c7d88cfb84449ee0774e2f7078de2a3ab9984dd2791b93335148",
-          "version": "4c6e657d13589ca3625c7ad96c500c5892fa29e00597cc8642d8107e4a27d4b8",
-          "title": "Zelensky: Ukraine Would Accept Front-Line Ceasefire and Aid Baltic States if Russia Attacks",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "223414490585c7d88cfb84449ee0774e2f7078de2a3ab9984dd2791b93335148"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-01T12:39:56+00:00",
-      "first_seen_at": "2027-01-01T12:39:56+00:00"
-    },
-    {
       "lead_id": "lead:e8f84b2e377ad514f0999f7b",
       "title": "Indonesia bags over US$300 billion in investment commitments: Prabowo",
       "urls": [
@@ -796,6 +798,7 @@
     "lead:19ffe487ea062b127ba9df6f",
     "lead:4ea57a77dfd1afb68f010a03",
     "lead:871eb69495e3aa7ecf899c8d",
+    "lead:8849e6076048a23a4b8854e1",
     "lead:8ba78502003d662108241b5b",
     "lead:d1a92e400ed0d80b2ce22364",
     "lead:e1a9580056c232ea0f3ccf43",
@@ -805,8 +808,7 @@
     "lead:5c0f08b25f3cea48f7ba3b5d",
     "lead:778f085dff14b7bc2899f31a",
     "lead:784b3ffc84ccfc5b29d0a21a",
-    "lead:8183b047b933268658afa675",
-    "lead:af455a1a583c1931c3f7701c"
+    "lead:8183b047b933268658afa675"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [

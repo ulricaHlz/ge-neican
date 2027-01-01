@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T13:02:41+00:00",
+  "generated_at": "2027-01-01T13:04:17+00:00",
   "date": "2027-01-01",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 27,
-      "pending": 31384,
-      "processed": 1107,
-      "recheck_due": 291,
+      "pending": 31382,
+      "processed": 1113,
+      "recheck_due": 290,
       "retry_due": 450,
-      "update_candidate": 38
+      "update_candidate": 35
     },
-    "generated_at": "2027-01-01T13:02:41+00:00",
+    "generated_at": "2027-01-01T13:04:17+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -311,14 +311,16 @@
     "remaining_due": 466
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270101-2050-evening-fix-130039176.json",
-    "reviewed_at": "2027-01-01T13:00:39.176Z",
+    "audit_file": "data/editorial-runs/20270101-2050-evening-d-130303260.json",
+    "reviewed_at": "2027-01-01T13:03:03.260Z",
     "stored_event_ids": [
-      "20261231-us-cuba-communist-control-act-memorandum"
+      "20261214-stellantis-north-american-factory-production-cuts",
+      "20261228-us-cuba-strikes",
+      "20270101-ghana-foreign-ministry-annual-evacuation-report"
     ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 0
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2027-01-01",
@@ -349,10 +351,10 @@
         "target_gap": 5
       },
       "美洲": {
-        "new_publications": 5,
+        "new_publications": 6,
         "recent_new_events": 5,
-        "older_backfills": 0,
-        "earlier_event_dates": 5,
+        "older_backfills": 1,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -361,8 +363,8 @@
         "target_gap": 5
       },
       "非洲": {
-        "new_publications": 6,
-        "recent_new_events": 5,
+        "new_publications": 7,
+        "recent_new_events": 6,
         "older_backfills": 1,
         "earlier_event_dates": 5,
         "updated_events": 1,
@@ -370,7 +372,7 @@
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 4
       },
       "大洋洲": {
         "new_publications": 5,

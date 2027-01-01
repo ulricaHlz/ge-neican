@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T04:53:38+00:00",
+  "generated_at": "2027-01-01T04:55:45+00:00",
   "counts": {
-    "held": 5,
-    "pending": 30915,
-    "processed": 1064,
+    "held": 6,
+    "pending": 30914,
+    "processed": 1065,
     "recheck_due": 296,
-    "retry_due": 457,
+    "retry_due": 456,
     "update_candidate": 35
   },
   "entries": [
@@ -22402,45 +22402,6 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-10T19:31:59+00:00",
-      "first_seen_at": "2026-12-10T19:31:59+00:00"
-    },
-    {
-      "lead_id": "lead:dd7efdbc98c8497a7b3d5218",
-      "title": "Baidoa needs a ceasefire, not a contest of claims",
-      "urls": [
-        "https://www.hiiraan.com/op4/2026/Dec/206969/baidoa_needs_a_ceasefire_not_a_contest_of_claims.aspx"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c359b8f2131a14f208d662ae796484d5176d69c3cb50cd5866e3d5c0b60c596d"
-      ],
-      "observations": [
-        {
-          "input_id": "679e328c94bffd7d915aaa59c4f233d5524224483ad27b40e4f2877905d5f530",
-          "version": "c359b8f2131a14f208d662ae796484d5176d69c3cb50cd5866e3d5c0b60c596d",
-          "title": "Baidoa needs a ceasefire, not a contest of claims",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "679e328c94bffd7d915aaa59c4f233d5524224483ad27b40e4f2877905d5f530"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "Hiiraan .com原文及.net镜像打开均失败；镜像检索结果显示专家评论而非新官方行动，但未核读全文，暂不能据摘要结清；现有IGAD停火倡议已收录。",
-      "retry_at": "2026-12-14T04:49:39.932000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-10T19:31:59+00:00",
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },
@@ -467508,45 +467469,6 @@
       ],
       "candidate_ids": [
         "3c99f6035543857a11732c484c1a1e161d8c46b73f5d8c72d3962af2bb4a28c9"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-22T11:25:24+00:00",
-      "first_seen_at": "2026-12-22T11:25:24+00:00"
-    },
-    {
-      "lead_id": "lead:db4b1d83365221d502cb588e",
-      "title": "Tanker catches fire after projectile strike off UAE coast: UK maritime agency",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-uae-coast-uk-maritime-agency/4167069"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "196345b5155fae3c482d66e9c48a2e14ae2d5ff435c99278bfa29279a1faa12d"
-      ],
-      "observations": [
-        {
-          "input_id": "311987407217896930c369d8a56e0008b726e3403e48a807cc7660d42aa3271e",
-          "version": "196345b5155fae3c482d66e9c48a2e14ae2d5ff435c99278bfa29279a1faa12d",
-          "title": "Tanker catches fire after projectile strike off UAE coast: UK maritime agency",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "311987407217896930c369d8a56e0008b726e3403e48a807cc7660d42aa3271e"
       ],
       "channels": [
         "discovery"
@@ -1248552,6 +1248474,47 @@
       "first_seen_at": "2026-12-22T11:25:24+00:00"
     },
     {
+      "lead_id": "lead:db4b1d83365221d502cb588e",
+      "title": "Tanker catches fire after projectile strike off UAE coast: UK maritime agency",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-uae-coast-uk-maritime-agency/4167069"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "196345b5155fae3c482d66e9c48a2e14ae2d5ff435c99278bfa29279a1faa12d"
+      ],
+      "observations": [
+        {
+          "input_id": "311987407217896930c369d8a56e0008b726e3403e48a807cc7660d42aa3271e",
+          "version": "196345b5155fae3c482d66e9c48a2e14ae2d5ff435c99278bfa29279a1faa12d",
+          "title": "Tanker catches fire after projectile strike off UAE coast: UK maritime agency",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "311987407217896930c369d8a56e0008b726e3403e48a807cc7660d42aa3271e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-02T04:54:45.459000+00:00",
+      "related_event_ids": [
+        "20261222-uae-khor-fakkan-tanker-incident"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-22T11:25:24+00:00",
+      "first_seen_at": "2026-12-22T11:25:24+00:00"
+    },
+    {
       "lead_id": "lead:db4f8a0534e05e268a46ad9a",
       "title": "India prohibits foreigners from participating in protests",
       "urls": [
@@ -1259267,6 +1259230,45 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-10T19:31:59+00:00",
+      "first_seen_at": "2026-12-10T19:31:59+00:00"
+    },
+    {
+      "lead_id": "lead:dd7efdbc98c8497a7b3d5218",
+      "title": "Baidoa needs a ceasefire, not a contest of claims",
+      "urls": [
+        "https://www.hiiraan.com/op4/2026/Dec/206969/baidoa_needs_a_ceasefire_not_a_contest_of_claims.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c359b8f2131a14f208d662ae796484d5176d69c3cb50cd5866e3d5c0b60c596d"
+      ],
+      "observations": [
+        {
+          "input_id": "679e328c94bffd7d915aaa59c4f233d5524224483ad27b40e4f2877905d5f530",
+          "version": "c359b8f2131a14f208d662ae796484d5176d69c3cb50cd5866e3d5c0b60c596d",
+          "title": "Baidoa needs a ceasefire, not a contest of claims",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "679e328c94bffd7d915aaa59c4f233d5524224483ad27b40e4f2877905d5f530"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "本轮两域名实际打开仍返回不可访问；新检索结果虽包含完整署名评论文本，但具体页无法访问，不能按原文核读结清。已见同主题IGAD正式停火倡议，非另一个新官方行动；不重复发布。",
+      "retry_at": "2027-01-02T04:54:45.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-10T19:31:59+00:00",
       "first_seen_at": "2026-12-10T19:31:59+00:00"
     },

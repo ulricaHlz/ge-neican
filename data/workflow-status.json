@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:58:37+00:00",
+  "generated_at": "2027-01-01T09:03:36+00:00",
   "date": "2027-01-01",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 13,
-      "pending": 31162,
-      "processed": 1081,
-      "recheck_due": 294,
-      "retry_due": 456,
-      "update_candidate": 39
+      "held": 18,
+      "pending": 31155,
+      "processed": 1095,
+      "recheck_due": 291,
+      "retry_due": 452,
+      "update_candidate": 34
     },
-    "generated_at": "2027-01-01T08:58:37+00:00",
+    "generated_at": "2027-01-01T09:03:36+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 480,
-      "due": 472,
-      "closed": 380
+      "open": 481,
+      "due": 468,
+      "closed": 381
     },
     "due_items": [
       {
@@ -309,52 +309,38 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 460
+    "remaining_due": 456
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270101-1656-world-b.json",
-    "reviewed_at": "2027-01-01T16:55:55+08:00",
+    "audit_file": "data/editorial-runs/20270101-1701-backlog-c.json",
+    "reviewed_at": "2027-01-01T17:01:44+08:00",
     "stored_event_ids": [
-      "20261217-fiji-constitution-referendum-bill",
-      "20261230-russia-ukraine-new-year-ceasefire-start",
-      "20261231-saudi-riyadh-interception-claim",
-      "20261231-us-refined-copper-tariff-announcement",
-      "20270101-australia-sheep-goat-eid-mandate",
-      "20270101-iran-plans-regional-ministers-meeting",
-      "20270101-uk-generational-tobacco-sales-ban"
+      "20261231-sudan-gadarif-aljazeera-journalist-death"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:3afbf57cc9fb030a2417f42f",
-        "reason": "军闻社原URL打开失败；未独立取得该具体通报，不能确认统计口径；继续溯源，常态活动不自动作为新事件。"
+        "lead_id": "lead:cf6cd9cb5540c1436431d296",
+        "reason": "France24具体节目链接打开失败，未核读内容，不以标题判断。"
       },
       {
-        "lead_id": "lead:94370f4d2f513e26329b1496",
-        "reason": "Ynet原URL无法访问；标题为美国政界分析，未核读具体内容，不能据此判断实质进展。"
+        "lead_id": "lead:d2064c4ea0e39875cf65ca0a",
+        "reason": "已核读Europa Press 12月17日报道，但该域名未在当前可靠来源登记中；本轮搜索未取得欧洲议会对应原始决议或已登记可靠媒体具体原文。须继续溯源。"
       },
       {
-        "lead_id": "lead:5522ca56fd804e8ec3f56339",
-        "reason": "Dawn具体URL访问失败，未能确认事件责任及日期，不能从标题发布。"
+        "lead_id": "lead:e86bf5c23a13ce99509c3de2",
+        "reason": "The Daily Star具体文章访问失败；未能逐项比对古巴总统说法与既有公开事件，保留原线索。"
       },
       {
-        "lead_id": "lead:8353f5cd3f4dc266b90c0d00",
-        "reason": "Dawn具体URL访问失败，医院调查结论和报道事实未读到。"
+        "lead_id": "lead:f0f1851148f059b6aa3c51c6",
+        "reason": "CBC具体文章访问失败，经济数据及因果归属无法核读，不能以摘要发布。"
       },
       {
-        "lead_id": "lead:8db1f0a33ca59235be795539",
-        "reason": "Dawn具体URL访问失败；已定位既有20261231-sudan-gadarif-aljazeera-journalist-death，但须确认此版本是否带来新事实，未将未读原文直接去重。"
-      },
-      {
-        "lead_id": "lead:cdfa1eb16df433d2acf9c45f",
-        "reason": "Punch页面仅提供视频访谈简介，未取得具体访谈原文，不能把标题所述评价当作事实。"
-      },
-      {
-        "lead_id": "lead:8e7bd30b87d0fbd7e583013e",
-        "reason": "France24具体视频URL不可读，尚无法准确比对与已有古巴总统声明的增量。"
+        "lead_id": "lead:fcc17fb31c84dfbe3b7caba4",
+        "reason": "CBC具体原文访问失败，无法判断是否含停火事件未覆盖的实质事实。"
       }
     ],
-    "rejected_count": 3
+    "rejected_count": 13
   },
   "daily_coverage": {
     "date": "2027-01-01",

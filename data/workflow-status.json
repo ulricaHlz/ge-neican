@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T04:51:07+00:00",
+  "generated_at": "2027-01-01T04:53:38+00:00",
   "date": "2027-01-01",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 6,
-      "pending": 30929,
-      "processed": 1057,
-      "recheck_due": 294,
-      "retry_due": 451,
+      "held": 5,
+      "pending": 30915,
+      "processed": 1064,
+      "recheck_due": 296,
+      "retry_due": 457,
       "update_candidate": 35
     },
-    "generated_at": "2027-01-01T04:51:07+00:00",
+    "generated_at": "2027-01-01T04:53:38+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 469,
+      "open": 474,
       "due": 468,
       "closed": 379
     },
@@ -315,37 +315,58 @@
     "remaining_due": 456
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270101-1250-rotation-045006315.json",
-    "reviewed_at": "2027-01-01T04:50:06.315Z",
+    "audit_file": "data/editorial-runs/20270101-1250-priority-045225355.json",
+    "reviewed_at": "2027-01-01T04:52:25.355Z",
     "stored_event_ids": [
-      "20261221-india-foreigner-protest-rule-amendment",
-      "20261221-iran-uae-un-complaint-plan",
-      "20261222-asml-match-act-supply-warning"
+      "20261226-indonesia-denies-turkey-air-defence-transfer",
+      "20261230-fiji-referendum-ballot-printing",
+      "20261230-yemen-taiz-missile-strike-disputed-responsibility",
+      "20261231-colombia-president-offensive-statement",
+      "20261231-iran-araghchi-warning-new-us-strikes",
+      "20261231-pakistan-ispr-security-operations-report",
+      "20261231-saudi-coalition-red-sea-mine-claim",
+      "20261231-us-canada-auto-tariffs-35-announcement"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "20261222-uae-khor-fakkan-tanker-incident",
-        "reason": "Publication gate: editorial-73860553c872a33a38534f8d.json: independent evidence review or eligible attributed report required; military statement must explicitly remain unconfirmed with public uncertainty"
+        "lead_id": "lead:0d0a24b9c2e186b67728827b",
+        "reason": "候选具体原页返回不可访问；另查到DW与美联社转载报道的同一交换，已发布原事件覆盖两天交换结果及停火时间。尚不能从该候选具体正文确认是否含独有新事实，不重复发，待复查。"
+      },
+      {
+        "lead_id": "lead:0bf823642c36b7254f91cecb",
+        "reason": "候选具体原页返回不可访问；另查到DW与美联社转载报道的同一交换，已发布原事件覆盖两天交换结果及停火时间。尚不能从该候选具体正文确认是否含独有新事实，不重复发，待复查。"
+      },
+      {
+        "lead_id": "lead:35ed15d3c6132d98f3b30a04",
+        "reason": "候选具体原页返回不可访问；另查到DW与美联社转载报道的同一交换，已发布原事件覆盖两天交换结果及停火时间。尚不能从该候选具体正文确认是否含独有新事实，不重复发，待复查。"
+      },
+      {
+        "lead_id": "lead:9c8a603ab2c940344ec38450",
+        "reason": "France24视频原页不可访问；搜索结果不同伤亡数字与撤离说法不能确认其统计时点，未获具体视频转录。"
+      },
+      {
+        "lead_id": "lead:b1ccc9e3bc61be9f3a72cf60",
+        "reason": "DW具体原页不可访问；替代检索未取得同篇完整正文，不能核定是否超出已收录哈瓦那事件的实质新进展。"
       }
     ],
-    "rejected_count": 2
+    "rejected_count": 4
   },
   "daily_coverage": {
     "date": "2027-01-01",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 9,
-        "recent_new_events": 5,
+        "new_publications": 12,
+        "recent_new_events": 8,
         "older_backfills": 4,
-        "earlier_event_dates": 9,
-        "updated_events": 1,
+        "earlier_event_dates": 12,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 5
+        "target_gap": 2
       },
       "欧洲": {
         "new_publications": 2,
@@ -360,16 +381,16 @@
         "target_gap": 10
       },
       "美洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 2,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "非洲": {
         "new_publications": 0,
@@ -384,16 +405,16 @@
         "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
+        "new_publications": 1,
+        "recent_new_events": 1,
         "older_backfills": 0,
-        "earlier_event_dates": 0,
+        "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,
@@ -417,19 +438,22 @@
       "event_ids": [
         "20261231-gaza-city-shati-tuffah-injury-reports",
         "20261231-gaza-medical-evacuation-year-review",
+        "20261231-iran-araghchi-warning-new-us-strikes",
         "20261231-west-bank-duma-assault-local-report"
+      ],
+      "distinct_events": 4,
+      "minimum_goal": 5,
+      "minimum_gap": 1
+    },
+    "胡塞沙特战区": {
+      "event_ids": [
+        "20261229-yemen-dawn-offensive-army-summary",
+        "20261230-yemen-taiz-missile-strike-disputed-responsibility",
+        "20261231-saudi-coalition-red-sea-mine-claim"
       ],
       "distinct_events": 3,
       "minimum_goal": 5,
       "minimum_gap": 2
-    },
-    "胡塞沙特战区": {
-      "event_ids": [
-        "20261229-yemen-dawn-offensive-army-summary"
-      ],
-      "distinct_events": 1,
-      "minimum_goal": 5,
-      "minimum_gap": 4
     }
   },
   "audio": {

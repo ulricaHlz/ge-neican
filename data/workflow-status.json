@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T22:23:23+00:00",
+  "generated_at": "2027-01-01T22:49:48+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 43,
-      "pending": 31773,
-      "processed": 1136,
+      "pending": 31767,
+      "processed": 1142,
       "recheck_due": 283,
       "retry_due": 441,
       "update_candidate": 35
     },
-    "generated_at": "2027-01-01T22:23:23+00:00",
+    "generated_at": "2027-01-01T22:49:48+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -312,43 +312,46 @@
     "remaining_due": 472
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0450-dawn-c-205417655.json",
-    "reviewed_at": "2027-01-01T20:54:17.655Z",
+    "audit_file": "data/editorial-runs/20270102-0650-morning-a-224902797.json",
+    "reviewed_at": "2027-01-01T22:49:02.797Z",
     "stored_event_ids": [
-      "20261230-nigeria-inec-election-materials-distribution",
-      "20270101-yemen-amran-factory-housing-strike-claim"
+      "20261230-russia-ukraine-new-year-ceasefire-start",
+      "20270101-gaza-new-year-strikes-casualty-report",
+      "20270101-south-korea-2026-export-record",
+      "20270101-syria-tartous-security-plot-statement",
+      "20270101-uk-iran-staff-withdrawal"
     ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 1
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2027-01-02",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 6,
-        "recent_new_events": 4,
+        "new_publications": 8,
+        "recent_new_events": 6,
         "older_backfills": 2,
-        "earlier_event_dates": 6,
-        "updated_events": 2,
+        "earlier_event_dates": 8,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 4
       },
       "欧洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "美洲": {
         "new_publications": 2,
@@ -407,11 +410,12 @@
     "美以伊战区": {
       "event_ids": [
         "20270101-lebanon-south-strike-nna-report",
-        "20270101-lebanon-unifil-withdrawal-start"
+        "20270101-lebanon-unifil-withdrawal-start",
+        "20270101-uk-iran-staff-withdrawal"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     },
     "胡塞沙特战区": {
       "event_ids": [

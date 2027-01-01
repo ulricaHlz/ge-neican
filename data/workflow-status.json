@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T16:48:29+00:00",
+  "generated_at": "2027-01-01T16:51:41+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 27,
-      "pending": 31379,
-      "processed": 1118,
-      "recheck_due": 288,
-      "retry_due": 450,
-      "update_candidate": 35
+      "held": 29,
+      "pending": 31377,
+      "processed": 1128,
+      "recheck_due": 283,
+      "retry_due": 444,
+      "update_candidate": 36
     },
-    "generated_at": "2027-01-01T16:48:29+00:00",
+    "generated_at": "2027-01-01T16:51:41+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 489,
-      "due": 478,
-      "closed": 382
+      "open": 485,
+      "due": 472,
+      "closed": 386
     },
     "due_items": [
       {
@@ -308,48 +308,59 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 466
+    "remaining_due": 460
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0050-midnight-a-164734670.json",
-    "reviewed_at": "2027-01-01T16:47:34.670Z",
+    "audit_file": "data/editorial-runs/20270102-0050-midnight-b-165034826.json",
+    "reviewed_at": "2027-01-01T16:50:34.826Z",
     "stored_event_ids": [
-      "20261214-brazil-raoni-official-mourning",
-      "20261214-dubai-evtol-operational-test",
-      "20261215-fiji-kava-industry-policy-instruments",
-      "20261228-us-cuba-strikes"
+      "20261229-yemen-voyager-haven-crew-repatriation-request",
+      "20261230-pakistan-di-khan-police-attack",
+      "20261230-taiwan-east-coast-guard-routine-patrol",
+      "20261230-ukraine-zaporizhzhia-local-damage-report",
+      "20270101-fiji-election-state-resource-campaign-warning",
+      "20270101-lebanon-unifil-withdrawal-start"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 2
+    "held": [
+      {
+        "lead_id": "lead:1386a76143df7fcd98873d7b",
+        "reason": "DW原文再次返回不可访问；AFP原文已另核读但不能证明DW直播页其余内容，已发布停火与换俘；待具体原页可用。"
+      },
+      {
+        "lead_id": "lead:9e8df7e74a4637e021e4856f",
+        "reason": "RNZ具体URL不可访问，补检索返回robots.txt阻塞，未取得解除疏散命令正文。"
+      }
+    ],
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2027-01-02",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
+        "new_publications": 3,
+        "recent_new_events": 1,
+        "older_backfills": 2,
+        "earlier_event_dates": 3,
+        "updated_events": 2,
+        "history_enriched_events": 0,
+        "minimum_goal": 5,
+        "target_goal": 10,
+        "minimum_gap": 4,
+        "target_gap": 9
+      },
+      "欧洲": {
         "new_publications": 1,
-        "recent_new_events": 0,
-        "older_backfills": 1,
+        "recent_new_events": 1,
+        "older_backfills": 0,
         "earlier_event_dates": 1,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
-      },
-      "欧洲": {
-        "new_publications": 0,
-        "recent_new_events": 0,
-        "older_backfills": 0,
-        "earlier_event_dates": 0,
-        "updated_events": 0,
-        "history_enriched_events": 0,
-        "minimum_goal": 5,
-        "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "美洲": {
         "new_publications": 1,
@@ -376,16 +387,16 @@
         "target_gap": 10
       },
       "大洋洲": {
-        "new_publications": 1,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 1,
         "older_backfills": 1,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 0,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       }
     },
     "unknown_first_publication_count": 113,
@@ -396,16 +407,20 @@
   },
   "theaters": {
     "俄乌战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20261230-ukraine-zaporizhzhia-local-damage-report"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     },
     "美以伊战区": {
-      "event_ids": [],
-      "distinct_events": 0,
+      "event_ids": [
+        "20270101-lebanon-unifil-withdrawal-start"
+      ],
+      "distinct_events": 1,
       "minimum_goal": 5,
-      "minimum_gap": 5
+      "minimum_gap": 4
     },
     "胡塞沙特战区": {
       "event_ids": [],

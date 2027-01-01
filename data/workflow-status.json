@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:56:18+00:00",
+  "generated_at": "2027-01-01T08:58:37+00:00",
   "date": "2027-01-01",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 6,
-      "pending": 31178,
-      "processed": 1076,
+      "held": 13,
+      "pending": 31162,
+      "processed": 1081,
       "recheck_due": 294,
       "retry_due": 456,
-      "update_candidate": 35
+      "update_candidate": 39
     },
-    "generated_at": "2027-01-01T08:56:18+00:00",
+    "generated_at": "2027-01-01T08:58:37+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 473,
+      "open": 480,
       "due": 472,
       "closed": 380
     },
@@ -312,56 +312,89 @@
     "remaining_due": 460
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270101-1654-africa-a.json",
-    "reviewed_at": "2027-01-01T16:54:50+08:00",
+    "audit_file": "data/editorial-runs/20270101-1656-world-b.json",
+    "reviewed_at": "2027-01-01T16:55:55+08:00",
     "stored_event_ids": [
-      "20261217-ghana-au-chairship-priorities",
-      "20261231-drc-frn-humanitarian-pause",
-      "20261231-nigeria-recalls-un-envoy-cuba"
+      "20261217-fiji-constitution-referendum-bill",
+      "20261230-russia-ukraine-new-year-ceasefire-start",
+      "20261231-saudi-riyadh-interception-claim",
+      "20261231-us-refined-copper-tariff-announcement",
+      "20270101-australia-sheep-goat-eid-mandate",
+      "20270101-iran-plans-regional-ministers-meeting",
+      "20270101-uk-generational-tobacco-sales-ban"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:3afbf57cc9fb030a2417f42f",
+        "reason": "军闻社原URL打开失败；未独立取得该具体通报，不能确认统计口径；继续溯源，常态活动不自动作为新事件。"
+      },
+      {
+        "lead_id": "lead:94370f4d2f513e26329b1496",
+        "reason": "Ynet原URL无法访问；标题为美国政界分析，未核读具体内容，不能据此判断实质进展。"
+      },
+      {
+        "lead_id": "lead:5522ca56fd804e8ec3f56339",
+        "reason": "Dawn具体URL访问失败，未能确认事件责任及日期，不能从标题发布。"
+      },
+      {
+        "lead_id": "lead:8353f5cd3f4dc266b90c0d00",
+        "reason": "Dawn具体URL访问失败，医院调查结论和报道事实未读到。"
+      },
+      {
+        "lead_id": "lead:8db1f0a33ca59235be795539",
+        "reason": "Dawn具体URL访问失败；已定位既有20261231-sudan-gadarif-aljazeera-journalist-death，但须确认此版本是否带来新事实，未将未读原文直接去重。"
+      },
+      {
+        "lead_id": "lead:cdfa1eb16df433d2acf9c45f",
+        "reason": "Punch页面仅提供视频访谈简介，未取得具体访谈原文，不能把标题所述评价当作事实。"
+      },
+      {
+        "lead_id": "lead:8e7bd30b87d0fbd7e583013e",
+        "reason": "France24具体视频URL不可读，尚无法准确比对与已有古巴总统声明的增量。"
+      }
+    ],
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2027-01-01",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 13,
-        "recent_new_events": 8,
+        "new_publications": 14,
+        "recent_new_events": 9,
         "older_backfills": 5,
         "earlier_event_dates": 13,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
         "minimum_gap": 0,
-        "target_gap": 2
+        "target_gap": 1
       },
       "欧洲": {
-        "new_publications": 3,
-        "recent_new_events": 1,
+        "new_publications": 4,
+        "recent_new_events": 2,
         "older_backfills": 2,
         "earlier_event_dates": 3,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       },
       "美洲": {
-        "new_publications": 2,
-        "recent_new_events": 2,
+        "new_publications": 3,
+        "recent_new_events": 3,
         "older_backfills": 0,
-        "earlier_event_dates": 2,
+        "earlier_event_dates": 3,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       },
       "非洲": {
         "new_publications": 5,
@@ -376,16 +409,16 @@
         "target_gap": 6
       },
       "大洋洲": {
-        "new_publications": 1,
-        "recent_new_events": 1,
+        "new_publications": 2,
+        "recent_new_events": 2,
         "older_backfills": 0,
         "earlier_event_dates": 1,
-        "updated_events": 0,
+        "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 4,
-        "target_gap": 9
+        "minimum_gap": 3,
+        "target_gap": 8
       }
     },
     "unknown_first_publication_count": 113,
@@ -410,21 +443,23 @@
         "20261231-gaza-city-shati-tuffah-injury-reports",
         "20261231-gaza-medical-evacuation-year-review",
         "20261231-iran-araghchi-warning-new-us-strikes",
-        "20261231-west-bank-duma-assault-local-report"
+        "20261231-west-bank-duma-assault-local-report",
+        "20270101-iran-plans-regional-ministers-meeting"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [
         "20261229-yemen-dawn-offensive-army-summary",
         "20261230-yemen-taiz-missile-strike-disputed-responsibility",
-        "20261231-saudi-coalition-red-sea-mine-claim"
+        "20261231-saudi-coalition-red-sea-mine-claim",
+        "20261231-saudi-riyadh-interception-claim"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     }
   },
   "audio": {

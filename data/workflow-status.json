@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T22:49:48+00:00",
+  "generated_at": "2027-01-01T22:56:59+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 43,
-      "pending": 31767,
-      "processed": 1142,
-      "recheck_due": 283,
+      "held": 49,
+      "pending": 31757,
+      "processed": 1150,
+      "recheck_due": 280,
       "retry_due": 441,
-      "update_candidate": 35
+      "update_candidate": 34
     },
-    "generated_at": "2027-01-01T22:49:48+00:00",
+    "generated_at": "2027-01-01T22:56:59+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 497,
+      "open": 510,
       "due": 484,
       "closed": 388
     },
@@ -312,18 +312,67 @@
     "remaining_due": 472
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0650-morning-a-224902797.json",
-    "reviewed_at": "2027-01-01T22:49:02.797Z",
+    "audit_file": "data/editorial-runs/20270102-0650-morning-b-225551439.json",
+    "reviewed_at": "2027-01-01T22:55:51.439Z",
     "stored_event_ids": [
-      "20261230-russia-ukraine-new-year-ceasefire-start",
-      "20270101-gaza-new-year-strikes-casualty-report",
-      "20270101-south-korea-2026-export-record",
-      "20270101-syria-tartous-security-plot-statement",
-      "20270101-uk-iran-staff-withdrawal"
+      "20261231-uganda-first-oil-launch-date"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:961990dd6f4b2fec779040a4",
+        "reason": "原阿纳多卢通讯社具体报道未能打开；相关报道中仍有特朗普未作决定的表态，暂不能核定授权进展。"
+      },
+      {
+        "lead_id": "lead:d38b45e50342fad70068ba1d",
+        "reason": "澳大利亚ABC具体原文访问失败，未核清报道涉及的事件与日期。"
+      },
+      {
+        "lead_id": "lead:8bff6c6e250156e582a12277",
+        "reason": "France24具体节目页面及原档半岛电视台替代链接本轮均未成功访问正文；疑同刚果（金）人道暂停协议，不能仅凭标题确认重复。"
+      },
+      {
+        "lead_id": "lead:2d4f9b7021171478f9c71752",
+        "reason": "已核读AllAfrica转载，系较早尼日利亚外交回应；与后续召回联合国代表相关但并非完全同一行动，原Premium Times具体链接未找到且转载站未登记，暂缓。"
+      },
+      {
+        "lead_id": "lead:87308639fd5e2f903900d826",
+        "reason": "原阿纳多卢通讯社页面只显示导航未显示正文；尚不能核清油轮事件范围及不同报道的船舶数量。"
+      },
+      {
+        "lead_id": "lead:89d1716dfc910477af57a8bb",
+        "reason": "已核读阿纳多卢通讯社1月1日联军说法；原12月31日拦截档也包含海上行动，新通报未明确行动日期，尚无法判断是否同一行动，不另计事件。"
+      },
+      {
+        "lead_id": "20270101-colombia-la-guajira-military-operation",
+        "reason": "Publication gate: editorial-e848f2b0a899cb48f374666f.json: review record required"
+      },
+      {
+        "lead_id": "20261231-lebanon-new-year-protests-security-statement",
+        "reason": "Publication gate: editorial-57dfd09d494177615c03cda1.json: review record required"
+      },
+      {
+        "lead_id": "20261231-us-zeldin-acting-un-ambassador",
+        "reason": "Publication gate: editorial-eb6861353f3101a9405d383c.json: review record required"
+      },
+      {
+        "lead_id": "20261231-fiji-december-economic-review",
+        "reason": "Publication gate: editorial-01bc476a8db084ee4280ea17.json: review record required"
+      },
+      {
+        "lead_id": "20261230-ethiopia-rejects-arab-league-sudan-resolution",
+        "reason": "Publication gate: editorial-8634082d9bb95e1d746a1235.json: review record required"
+      },
+      {
+        "lead_id": "20261227-us-somalia-remittance-ban-proposal",
+        "reason": "Publication gate: editorial-fb3626127c5b55957170a2ce.json: review record required"
+      },
+      {
+        "lead_id": "20261207-romania-q3-gdp",
+        "reason": "Publication gate: editorial-37d28e794846613a22f6ad40.json: review record required"
+      }
+    ],
+    "rejected_count": 8
   },
   "daily_coverage": {
     "date": "2027-01-02",
@@ -366,16 +415,16 @@
         "target_gap": 9
       },
       "非洲": {
-        "new_publications": 1,
-        "recent_new_events": 0,
+        "new_publications": 2,
+        "recent_new_events": 1,
         "older_backfills": 1,
-        "earlier_event_dates": 1,
+        "earlier_event_dates": 2,
         "updated_events": 1,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 5,
-        "target_gap": 10
+        "minimum_gap": 4,
+        "target_gap": 9
       },
       "大洋洲": {
         "new_publications": 2,

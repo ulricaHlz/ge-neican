@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T01:01:24+00:00",
+  "generated_at": "2027-01-02T01:03:41+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -9,12 +9,12 @@
     "counts": {
       "held": 59,
       "pending": 31743,
-      "processed": 1162,
-      "recheck_due": 278,
+      "processed": 1170,
+      "recheck_due": 272,
       "retry_due": 433,
-      "update_candidate": 36
+      "update_candidate": 34
     },
-    "generated_at": "2027-01-02T01:01:24+00:00",
+    "generated_at": "2027-01-02T01:03:41+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -312,29 +312,12 @@
     "remaining_due": 475
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0850-rotation-completion-010020801.json",
-    "reviewed_at": "2027-01-02T01:00:20.801Z",
+    "audit_file": "data/editorial-runs/20270102-0850-refreshed-dedupe-010250739.json",
+    "reviewed_at": "2027-01-02T01:02:50.739Z",
     "stored_event_ids": [],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:14fbc617fb93977bbd08e21b",
-        "reason": "RNZ具体URL不可访问，无法核实撤离范围及日期。"
-      },
-      {
-        "lead_id": "lead:656e498f063faefef42523c1",
-        "reason": "DW具体URL不可访问，无法确认旧基辅袭击报道是否有增量。"
-      },
-      {
-        "lead_id": "lead:e6d7dc23431aac5c66668a16",
-        "reason": "联合国新闻原URL不可访问；找到12月7日转载及较新OCHA综述，尚未核读原稿或完成三地事件比对。"
-      },
-      {
-        "lead_id": "lead:efd7eaf1bf18b7dbc59267c3",
-        "reason": "France24具体URL不可访问，无法核定报道日期、发言背景及英国政策阶段。"
-      }
-    ],
-    "rejected_count": 6
+    "held": [],
+    "rejected_count": 8
   },
   "daily_coverage": {
     "date": "2027-01-02",

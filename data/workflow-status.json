@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T08:59:07+00:00",
+  "generated_at": "2027-01-02T09:05:06+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 67,
-      "pending": 31962,
-      "processed": 1172,
-      "recheck_due": 285,
+      "held": 62,
+      "pending": 31961,
+      "processed": 1180,
+      "recheck_due": 282,
       "retry_due": 438,
-      "update_candidate": 35
+      "update_candidate": 36
     },
-    "generated_at": "2027-01-02T08:59:07+00:00",
+    "generated_at": "2027-01-02T09:05:06+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 516,
-      "due": 507,
-      "closed": 399
+      "open": 511,
+      "due": 502,
+      "closed": 404
     },
     "due_items": [
       {
@@ -120,33 +120,6 @@
         "candidate_ids": [
           "lead:6d7ef07e6a2943ef91aa450e",
           "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
-        ],
-        "audit_file": "data/editorial-runs/20261212-1659-regional-due-c.json",
-        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-      },
-      {
-        "lead_id": "lead:6e1437647a9d742e16e13cc1",
-        "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
-        "reason": "复核联合国苏丹11月22日声明，仅能证实办公场所受损，未指认埃塞俄比亚；原RFI归属主张仍缺可读证据。",
-        "last_reviewed_at": "2026-12-12T08:59:51.195Z",
-        "retry_at": "2026-12-13T08:59:51+00:00",
-        "due": true,
-        "sources": [
-          {
-            "name": "核查链接",
-            "url": "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
-          },
-          {
-            "name": "核查链接",
-            "url": "https://sudan.un.org/en/326492-statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-drone"
-          }
-        ],
-        "lead_versions": [
-          "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
-        ],
-        "candidate_ids": [
-          "lead:6e1437647a9d742e16e13cc1",
-          "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
         ],
         "audit_file": "data/editorial-runs/20261212-1659-regional-due-c.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
@@ -307,57 +280,44 @@
         ],
         "audit_file": "data/editorial-runs/20261213-2050-evening-a-125156427.json",
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+      },
+      {
+        "lead_id": "lead:b3fa62f9189edab7cdfaa201",
+        "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
+        "reason": "Daily Star具体网页返回不可访问，未取得家属说法完整正文。",
+        "last_reviewed_at": "2026-12-13T12:51:56.427Z",
+        "retry_at": "2026-12-13T16:51:56+00:00",
+        "due": true,
+        "sources": [
+          {
+            "name": "www.thedailystar.net",
+            "url": "https://www.thedailystar.net/news/crime-justice/news/houthi-attack-2-bangladeshis-killed-ksa-families-say-4358606"
+          }
+        ],
+        "lead_versions": [
+          "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66"
+        ],
+        "candidate_ids": [
+          "lead:b3fa62f9189edab7cdfaa201",
+          "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210"
+        ],
+        "audit_file": "data/editorial-runs/20261213-2050-evening-a-125156427.json",
+        "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 495
+    "remaining_due": 490
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-1650-rotation-close-1798880302113.json",
-    "reviewed_at": "2027-01-02T08:58:22.112Z",
+    "audit_file": "data/editorial-runs/20270102-1650-refresh-1798880630788.json",
+    "reviewed_at": "2027-01-02T09:03:50.788Z",
     "stored_event_ids": [
-      "20261230-ghana-cooperative-mining-implementation",
-      "20270101-unicef-executive-board-2027-membership"
+      "20261122-sudan-khartoum-un-premises-damage-statement",
+      "20261223-fiji-sita-border-modernisation-agreement",
+      "20270102-us-israel-resume-iran-strikes"
     ],
     "approved_not_stored": [],
-    "held": [
-      {
-        "lead_id": "lead:3cbb19a1e09abc071858ce74",
-        "reason": "Dawn原URL与短链接均返回不可访问；检索找到同篇正文摘录，区卫生官员未裁定死因，尸检及调查未结束。待可读原文及正式调查结论。"
-      },
-      {
-        "lead_id": "lead:7703037d63a0ac36fc8b5096",
-        "reason": "半岛电视台具体URL含及不含RSS参数均无法打开；已核读路透及ABC同事件，现档已有核心事实，尚不能判断该特定候选有无增量。"
-      },
-      {
-        "lead_id": "lead:0d0a24b9c2e186b67728827b",
-        "reason": "PBS具体页返回不可访问；替代检索读到法新社1月1日停火与交换报道，现档已有停火信息，不能确认此输入的独立新增内容。"
-      },
-      {
-        "lead_id": "lead:c26ebc16c12a845586282bab",
-        "reason": "Daily Star具体页返回不可访问；替代检索返回部分原文，Dawn已核读同主题，尚不能核定此版本完整范围。"
-      },
-      {
-        "lead_id": "lead:0bf823642c36b7254f91cecb",
-        "reason": "France24具体URL不可访问；替代AFP 1月1日可读，不能确认该候选第一天交换批次及标题的阶段差异。"
-      },
-      {
-        "lead_id": "lead:9c8a603ab2c940344ec38450",
-        "reason": "France24视频页不可访问；检索到1月2日Hindustan Times、Tribune后续救援报道，但原视频的日期及统计阶段未核清，先保留。"
-      },
-      {
-        "lead_id": "lead:35ed15d3c6132d98f3b30a04",
-        "reason": "CBC具体页返回不可访问；另查AFP同类报道，不能确认该输入所涉交换批次与是否含新进展。"
-      },
-      {
-        "lead_id": "lead:b1ccc9e3bc61be9f3a72cf60",
-        "reason": "DW具体页返回不可访问；另查题名未取得可读具体现场报道，不能判断新进展。"
-      },
-      {
-        "lead_id": "lead:cc13aa3abe647ba4eed9fa67",
-        "reason": "实际核读LB.ua称媒体援引匿名消息认为入围；DIU官网active-projects页面仍显示获选公司TBD，未取得官方结果，待核对名单与阶段。"
-      }
-    ],
-    "rejected_count": 5
+    "held": [],
+    "rejected_count": 7
   },
   "daily_coverage": {
     "date": "2027-01-02",
@@ -400,10 +360,10 @@
         "target_gap": 6
       },
       "非洲": {
-        "new_publications": 6,
+        "new_publications": 7,
         "recent_new_events": 5,
-        "older_backfills": 1,
-        "earlier_event_dates": 6,
+        "older_backfills": 2,
+        "earlier_event_dates": 7,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -412,10 +372,10 @@
         "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 5,
+        "new_publications": 6,
         "recent_new_events": 3,
-        "older_backfills": 2,
-        "earlier_event_dates": 4,
+        "older_backfills": 3,
+        "earlier_event_dates": 5,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,

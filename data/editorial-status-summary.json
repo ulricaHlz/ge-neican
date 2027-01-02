@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T08:59:07+00:00",
+  "generated_at": "2027-01-02T09:05:06+00:00",
   "counts": {
-    "open": 516,
-    "due": 507,
-    "closed": 399
+    "open": 511,
+    "due": 502,
+    "closed": 404
   },
   "due_items": [
     {
@@ -103,33 +103,6 @@
       "candidate_ids": [
         "lead:6d7ef07e6a2943ef91aa450e",
         "8cb2f92fad1bd2bb471b8cece339d5511e25e72e728f45fb641b824a7451b07d"
-      ],
-      "audit_file": "data/editorial-runs/20261212-1659-regional-due-c.json",
-      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
-    },
-    {
-      "lead_id": "lead:6e1437647a9d742e16e13cc1",
-      "title": "UN condemns drone strikes in Khartoum suspected to have come from Ethiopia",
-      "reason": "复核联合国苏丹11月22日声明，仅能证实办公场所受损，未指认埃塞俄比亚；原RFI归属主张仍缺可读证据。",
-      "last_reviewed_at": "2026-12-12T08:59:51.195Z",
-      "retry_at": "2026-12-13T08:59:51+00:00",
-      "due": true,
-      "sources": [
-        {
-          "name": "核查链接",
-          "url": "https://www.rfi.fr/en/africa/20261123-un-condemns-drone-strikes-in-khartoum-suspected-to-have-come-from-ethiopia"
-        },
-        {
-          "name": "核查链接",
-          "url": "https://sudan.un.org/en/326492-statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-drone"
-        }
-      ],
-      "lead_versions": [
-        "a832b6e89d9b1bb621742e86dd1fb41b0160c0466012ca81f2a2da818f93a9df"
-      ],
-      "candidate_ids": [
-        "lead:6e1437647a9d742e16e13cc1",
-        "bac686a30e8a604c922e9fa61267d80184d7f14f39971adef2a8040329500abd"
       ],
       "audit_file": "data/editorial-runs/20261212-1659-regional-due-c.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
@@ -290,9 +263,32 @@
       ],
       "audit_file": "data/editorial-runs/20261213-2050-evening-a-125156427.json",
       "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
+    },
+    {
+      "lead_id": "lead:b3fa62f9189edab7cdfaa201",
+      "title": "Houthi Attack: 2 Bangladeshis killed in KSA, families say",
+      "reason": "Daily Star具体网页返回不可访问，未取得家属说法完整正文。",
+      "last_reviewed_at": "2026-12-13T12:51:56.427Z",
+      "retry_at": "2026-12-13T16:51:56+00:00",
+      "due": true,
+      "sources": [
+        {
+          "name": "www.thedailystar.net",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/houthi-attack-2-bangladeshis-killed-ksa-families-say-4358606"
+        }
+      ],
+      "lead_versions": [
+        "eab0740aaa1a266bc7df67cdbd9d611209d534515212c21202f799f18749df66"
+      ],
+      "candidate_ids": [
+        "lead:b3fa62f9189edab7cdfaa201",
+        "aaacc2a5c500463f8584b318cfd550f5abb9f09958cbdac73ab061567783f210"
+      ],
+      "audit_file": "data/editorial-runs/20261213-2050-evening-a-125156427.json",
+      "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
     }
   ],
-  "remaining_due": 495,
+  "remaining_due": 490,
   "model_calls": 0,
   "notice": "Work status only. No source read, factual approval or deployment verification is implied.",
   "daily_coverage": {
@@ -336,10 +332,10 @@
         "target_gap": 6
       },
       "非洲": {
-        "new_publications": 6,
+        "new_publications": 7,
         "recent_new_events": 5,
-        "older_backfills": 1,
-        "earlier_event_dates": 6,
+        "older_backfills": 2,
+        "earlier_event_dates": 7,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -348,10 +344,10 @@
         "target_gap": 5
       },
       "大洋洲": {
-        "new_publications": 5,
+        "new_publications": 6,
         "recent_new_events": 3,
-        "older_backfills": 2,
-        "earlier_event_dates": 4,
+        "older_backfills": 3,
+        "earlier_event_dates": 5,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,

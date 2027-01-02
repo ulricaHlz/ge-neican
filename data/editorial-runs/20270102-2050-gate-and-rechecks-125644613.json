@@ -1,0 +1,91 @@
+{
+  "run_id": "20270102-2050-gate-and-rechecks-125644613",
+  "input_file": "20270102-2050-gate-and-rechecks-125644613.json",
+  "input_hash": "a603fed3f2aff6ab9ca058bbe7e1ecc86f15eebabc98e3e9fbdb4161dfef2227",
+  "reviewed_by": "自动模型编辑",
+  "reviewed_at": "2027-01-02T12:56:44.613Z",
+  "processed_at": "2027-01-02T12:57:34+00:00",
+  "coverage_notes": [
+    "按第三批程序实际门禁反馈修正两项来源归属字段；保留原始核读时间、事实及证据等级。",
+    "结束前刷新队列，核读3个重复项与1个既有审批待定位项。乌军总参官网新统计未在登记官方域名，未找到已登记媒体同一新统计，保持待核验，不改变门禁。",
+    "三战区另检索：也门AA旧稿已覆盖，俄乌跨年统计与原档差异待登记来源；未把旧闻算作新增。"
+  ],
+  "decisions": [
+    {
+      "lead_id": "lead:95d26e38b035b4b92a3b2a52",
+      "title": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems",
+      "candidate_ids": [
+        "lead:95d26e38b035b4b92a3b2a52",
+        "8dc9656656edaa8bf5390ea212ab1dffa7dea1d4acfe244fa3bcfbe0d3ad7360"
+      ],
+      "lead_versions": [
+        "b25301bd2f47b508b32709bc14e86b27d87888a840b6648cf75a26cf6e206a26"
+      ],
+      "reason": "Dawn原文实际核读，内容是12月31日土耳其国防部声明，队列已有批准记录；未找到原归档事件ID，先不重复建卡，需定位原publication回执后销账。",
+      "retry_at": "2027-01-02T16:56:44.613Z",
+      "sources": [
+        {
+          "url": "https://www.dawn.com/news/2054979/turkiye-says-us-must-lift-sanctions-restrictions-after-removal-of-russian-made-s-400-systems"
+        }
+      ],
+      "decision": "held"
+    },
+    {
+      "lead_id": "lead:754a5cccc13d73bcc655eeeb",
+      "title": "News Over 2.5 million litres delivered as El Niño persists More than 2.5 million litres of water have been delivered to maritime communities in the Western Division as prolonged El Niño conditions continue to put pressure on limited water sources. January 2, 2027 5:02 pm",
+      "reason": "本轮已实际核读同一FBC报道且第二批已入库；比较同URL与原档，无新数据。",
+      "related_event_id": "20270102-fiji-western-maritime-water-deliveries",
+      "candidate_ids": [
+        "lead:754a5cccc13d73bcc655eeeb",
+        "50051ae208e3d2d592ae32b6e7814693ba073b6d1386d84e3a4fed17f438e1c5"
+      ],
+      "lead_versions": [
+        "987cb2dcb53c178e08fb4081d5307004a3bc48004cf9218d108d9824145c4f94"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:8e7bd30b87d0fbd7e583013e",
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "reason": "France24直接打开失败；改检索同题AFP稿，GMA具体正文与已有古巴总统广播声明相符，未出现新政策。",
+      "related_event_id": "20261228-us-cuba-strikes",
+      "candidate_ids": [
+        "lead:8e7bd30b87d0fbd7e583013e",
+        "07872a07d6f06783bff522bb51c709a7fa7cb5838213a70f425122bf93fc076e"
+      ],
+      "lead_versions": [
+        "6c4817e1afdc691afb34f671bf040896b755a0ddd7255a05a5185899f6778e47"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "lead:73ee5a8f7f5c5f96fd9f6cb7",
+      "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
+      "reason": "实际重新打开AA报道，12月31日政府军声明及胡塞否认已分别在29日行动汇总与30日责任争议档案保留，无后续变化。",
+      "related_event_id": "20261229-yemen-dawn-offensive-army-summary",
+      "candidate_ids": [
+        "lead:73ee5a8f7f5c5f96fd9f6cb7",
+        "bc91589b3b4d39ed60c66661551359f229c9384392d558488ce7b64a47477b85"
+      ],
+      "lead_versions": [
+        "c11edb4cbb0d36a10e90329929f6b389344e944c5d46dcd50f43deb1dae977dc"
+      ],
+      "decision": "rejected"
+    },
+    {
+      "lead_id": "20261220-mozambique-niassa-church-abduction",
+      "title": "Punch（法新社）：莫桑比克警方公布尼亚萨省绑架事件后续情况",
+      "decision": "approved",
+      "reason": "警方具名后续回应是实质增量，不能与教会同源转载混计为独立调查。",
+      "approval_file": "editorial-fbfb2e2be7e23712284fa193.json"
+    },
+    {
+      "lead_id": "20261224-peru-techo-propio-construction-grants",
+      "title": "El Peruano：秘鲁启动第二轮自有土地住房建设补助申请",
+      "decision": "approved",
+      "reason": "原事件发生12月24日，作为历史补录，不能计作今日新增。",
+      "approval_file": "editorial-10afb5b6bb09e18e74ce7904.json"
+    }
+  ],
+  "publication": "not_yet_verified"
+}

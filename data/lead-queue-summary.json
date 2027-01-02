@@ -1,214 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T12:55:56+00:00",
+  "generated_at": "2027-01-02T12:57:46+00:00",
   "counts": {
-    "held": 68,
-    "pending": 32246,
-    "processed": 1190,
-    "recheck_due": 282,
-    "retry_due": 436,
+    "held": 69,
+    "pending": 32243,
+    "processed": 1195,
+    "recheck_due": 280,
+    "retry_due": 435,
     "update_candidate": 36
   },
   "items": [
-    {
-      "lead_id": "lead:888ef116df8c5fa339e3e1af",
-      "title": "Suspected Islamists kill 34 in Mozambique attack",
-      "urls": [
-        "https://punchng.com/suspected-islamists-kill-34-in-mozambique-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8fa1759489b06586827a3626713ab9825e00a614eec3ef8870d7fbaaa5129ce5"
-      ],
-      "observations": [
-        {
-          "input_id": "d874d85be95469b0af17836edeef5ba5fe8953a85ae9d32120f3a5b8877ac89d",
-          "version": "8fa1759489b06586827a3626713ab9825e00a614eec3ef8870d7fbaaa5129ce5",
-          "title": "Suspected Islamists kill 34 in Mozambique attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d874d85be95469b0af17836edeef5ba5fe8953a85ae9d32120f3a5b8877ac89d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-02T12:29:36+00:00",
-      "first_seen_at": "2027-01-02T12:29:36+00:00"
-    },
-    {
-      "lead_id": "lead:754a5cccc13d73bcc655eeeb",
-      "title": "News Over 2.5 million litres delivered as El Niño persists More than 2.5 million litres of water have been delivered to maritime communities in the Western Division as prolonged El Niño conditions continue to put pressure on limited water sources. January 2, 2027 5:02 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/over-2-5-million-litres-delivered-as-el-nino-persists/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "987cb2dcb53c178e08fb4081d5307004a3bc48004cf9218d108d9824145c4f94"
-      ],
-      "observations": [
-        {
-          "input_id": "50051ae208e3d2d592ae32b6e7814693ba073b6d1386d84e3a4fed17f438e1c5",
-          "version": "987cb2dcb53c178e08fb4081d5307004a3bc48004cf9218d108d9824145c4f94",
-          "title": "News Over 2.5 million litres delivered as El Niño persists More than 2.5 million litres of water have been delivered to maritime communities in the Western Division as prolonged El Niño conditions continue to put pressure on limited water sources. January 2, 2027 5:02 pm",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "50051ae208e3d2d592ae32b6e7814693ba073b6d1386d84e3a4fed17f438e1c5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20270102-fiji-western-maritime-water-deliveries"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2027-01-02T05:55:08+00:00",
-      "first_seen_at": "2027-01-02T05:55:08+00:00"
-    },
-    {
-      "lead_id": "lead:8e7bd30b87d0fbd7e583013e",
-      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-      "urls": [
-        "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6c4817e1afdc691afb34f671bf040896b755a0ddd7255a05a5185899f6778e47"
-      ],
-      "observations": [
-        {
-          "input_id": "07872a07d6f06783bff522bb51c709a7fa7cb5838213a70f425122bf93fc076e",
-          "version": "6c4817e1afdc691afb34f671bf040896b755a0ddd7255a05a5185899f6778e47",
-          "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "07872a07d6f06783bff522bb51c709a7fa7cb5838213a70f425122bf93fc076e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "France24具体视频URL不可读，尚无法准确比对与已有古巴总统声明的增量。",
-      "retry_at": "2027-01-02T16:55:55+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-31T12:40:44+00:00",
-      "first_seen_at": "2026-12-31T12:40:44+00:00"
-    },
-    {
-      "lead_id": "lead:95d26e38b035b4b92a3b2a52",
-      "title": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems",
-      "urls": [
-        "https://www.dawn.com/news/2054979/turkiye-says-us-must-lift-sanctions-restrictions-after-removal-of-russian-made-s-400-systems"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b25301bd2f47b508b32709bc14e86b27d87888a840b6648cf75a26cf6e206a26"
-      ],
-      "observations": [
-        {
-          "input_id": "8dc9656656edaa8bf5390ea212ab1dffa7dea1d4acfe244fa3bcfbe0d3ad7360",
-          "version": "b25301bd2f47b508b32709bc14e86b27d87888a840b6648cf75a26cf6e206a26",
-          "title": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "8dc9656656edaa8bf5390ea212ab1dffa7dea1d4acfe244fa3bcfbe0d3ad7360"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2027-01-02T04:56:55.759000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-31T12:40:44+00:00",
-      "first_seen_at": "2026-12-31T12:40:44+00:00"
-    },
-    {
-      "lead_id": "lead:73ee5a8f7f5c5f96fd9f6cb7",
-      "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/yemeni-army-says-airstrikes-killed-at-least-142-houthi-fighters-in-taiz/4176881"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c11edb4cbb0d36a10e90329929f6b389344e944c5d46dcd50f43deb1dae977dc"
-      ],
-      "observations": [
-        {
-          "input_id": "bc91589b3b4d39ed60c66661551359f229c9384392d558488ce7b64a47477b85",
-          "version": "c11edb4cbb0d36a10e90329929f6b389344e944c5d46dcd50f43deb1dae977dc",
-          "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "bc91589b3b4d39ed60c66661551359f229c9384392d558488ce7b64a47477b85"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2027-01-02T04:56:55.759000+00:00",
-      "related_event_ids": [
-        "20261230-yemen-taiz-missile-strike-disputed-responsibility"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-31T12:40:23+00:00",
-      "first_seen_at": "2026-12-31T12:40:23+00:00"
-    },
     {
       "lead_id": "lead:91cd4b0f3403f28ab21fbcfd",
       "title": "Türkiye says lifting of sanctions, resolving legal hurdles for F-35 procurement to proceed simultaneously",
@@ -569,10 +370,10 @@
       "first_seen_at": "2026-12-29T22:10:52+00:00"
     },
     {
-      "lead_id": "lead:142696853c2ef1e034a426dd",
-      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "lead_id": "lead:37613133f877a26c8159597d",
+      "title": "El ministro de Defensa, Rafael Belaunde, dispuso en las últimas horas, a través de la Fuerza Aérea del Perú, la evacuación aeromédica de dos bebés y una gestante que habían quedaron varados ante la interrupción de varios tramos de la Panamericana Norte, en la provincia de Talara, Piura, debido a las intensas lluvias.",
       "urls": [
-        "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss"
+        "https://elperuano.pe/noticia/312164-disponen-evacuacion-aeromedica-de-dos-bebes-y-una-gestante-varadas-por-vias-afectadas"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -580,19 +381,216 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "57e203469abf557af9a3bad2e461618ca2f9a0a4b4c34c7b66180970c55ce035"
+        "6dfac89707a49ed637a316c546ed84b2c327fab42ef25154f8c5130333e0c3d3"
       ],
       "observations": [
         {
-          "input_id": "a9ba4b365782df8fa2e16f01143eb6b0c8ce58d4d3d5dbbc1c975256c2ad5bfa",
-          "version": "57e203469abf557af9a3bad2e461618ca2f9a0a4b4c34c7b66180970c55ce035",
-          "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+          "input_id": "7205ad026627bd6178d1ed3ee2b6f7fcb77d76deeb64c90379663757e94d3d2a",
+          "version": "6dfac89707a49ed637a316c546ed84b2c327fab42ef25154f8c5130333e0c3d3",
+          "title": "El ministro de Defensa, Rafael Belaunde, dispuso en las últimas horas, a través de la Fuerza Aérea del Perú, la evacuación aeromédica de dos bebés y una gestante que habían quedaron varados ante la interrupción de varios tramos de la Panamericana Norte, en la provincia de Talara, Piura, debido a las intensas lluvias.",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7205ad026627bd6178d1ed3ee2b6f7fcb77d76deeb64c90379663757e94d3d2a"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "El Peruano具体医疗转运原页本轮再次无法打开；同日总统救援报道只确认一名婴儿转运，未核清两名婴儿和孕妇的完整情况。",
+      "retry_at": "2027-01-01T00:49:56.133000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T22:10:50+00:00",
+      "first_seen_at": "2026-12-29T22:10:50+00:00"
+    },
+    {
+      "lead_id": "lead:db7cdfd795e7c990908e015e",
+      "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+      "urls": [
+        "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "cafbd9de867b2cf2563497b596504638c800036762b4211ee0e4ae8c36434f29"
+      ],
+      "observations": [
+        {
+          "input_id": "7611388fca9bc9b28c1ae586502c4f2e111edb0999ae6b034474744891992aeb",
+          "version": "cafbd9de867b2cf2563497b596504638c800036762b4211ee0e4ae8c36434f29",
+          "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7611388fca9bc9b28c1ae586502c4f2e111edb0999ae6b034474744891992aeb"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "PBS原页及AP原稿打开失败；已核读WRAL转引AP称撤离令解除，但该转载域名未登记，不能冒称读到AP原页。",
+      "retry_at": "2027-01-01T00:53:47.785000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T22:10:50+00:00",
+      "first_seen_at": "2026-12-29T19:35:22+00:00"
+    },
+    {
+      "lead_id": "lead:1367282deba38d7d07bed6ff",
+      "title": "Protests erupt across US against attack on Cuba",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "1fb83ef2a76667ea572e12d5da2cdcf85d539b323ad974d48cfdc2aa5c6490d6"
+      ],
+      "observations": [
+        {
+          "input_id": "d440c0e602c839154b68c77c66f6107f513a158b96f933e270defe9383f06407",
+          "version": "1fb83ef2a76667ea572e12d5da2cdcf85d539b323ad974d48cfdc2aa5c6490d6",
+          "title": "Protests erupt across US against attack on Cuba",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "d440c0e602c839154b68c77c66f6107f513a158b96f933e270defe9383f06407"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频原页访问失败；未取得视频文字或可靠活动统计，不能确认报道范围。",
+      "retry_at": "2026-12-31T22:55:51.459000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T19:35:28+00:00",
+      "first_seen_at": "2026-12-29T19:35:28+00:00"
+    },
+    {
+      "lead_id": "lead:4fe9d796d41a1de646602225",
+      "title": "Russian attack on Ukraine kills three people",
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8f2ff90cfc3ffd855748cda4a97673154945ea1df680ca567fe2b3b42877fd83"
+      ],
+      "observations": [
+        {
+          "input_id": "7b003c80da622efb269c0f6903aeab6ebce531ae9d8acf2b1c536a6b4e7902f0",
+          "version": "8f2ff90cfc3ffd855748cda4a97673154945ea1df680ca567fe2b3b42877fd83",
+          "title": "Russian attack on Ukraine kills three people",
+          "needs_review": true,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "7b003c80da622efb269c0f6903aeab6ebce531ae9d8acf2b1c536a6b4e7902f0"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "retry_due",
+      "reason": "半岛电视台视频不可访问；路透社已刊扎波罗热州长通报，未能确认该视频涵盖完全相同地点与时段。",
+      "retry_at": "2027-01-01T00:53:47.785000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T19:35:28+00:00",
+      "first_seen_at": "2026-12-29T19:35:28+00:00"
+    },
+    {
+      "lead_id": "lead:09593ba62f1f338c1331ac6c",
+      "title": "El buque multipropósito B. A. P. Paita, de la Marina de Guerra del Perú, llegó esta madrugada al puerto de Matarani, en Arequipa, con más de 280 personas evacuadas de Atico, donde permanecían varadas debido a los derrumbes registrados en la carretera Panamericana Sur.",
+      "urls": [
+        "https://elperuano.pe/noticia/312111-b-a-p-paita-llego-esta-madrugada-a-matarani-con-mas-de-280-personas-varadas-en-arequipa"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "a3178e3efda17aaded698c304b970ae0d23f55a3812fe2f3dbd37a400ee87418"
+      ],
+      "observations": [
+        {
+          "input_id": "370d0c370aa679f585bbefc6c4d702422581569b8c6d843b407b68f09f8074d2",
+          "version": "a3178e3efda17aaded698c304b970ae0d23f55a3812fe2f3dbd37a400ee87418",
+          "title": "El buque multipropósito B. A. P. Paita, de la Marina de Guerra del Perú, llegó esta madrugada al puerto de Matarani, en Arequipa, con más de 280 personas evacuadas de Atico, donde permanecían varadas debido a los derrumbes registrados en la carretera Panamericana Sur.",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "370d0c370aa679f585bbefc6c4d702422581569b8c6d843b407b68f09f8074d2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-31T20:56:50.084000+00:00",
+      "related_event_ids": [
+        "20261229-peru-arequipa-maritime-evacuation"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-29T19:35:22+00:00",
+      "first_seen_at": "2026-12-29T19:35:22+00:00"
+    },
+    {
+      "lead_id": "lead:b9f3e037818a749f2f367bf5",
+      "title": "Australian fashion retailer Supre hit by cyberattack affecting over 32,000 customers",
+      "urls": [
+        "https://www.aa.com.tr/en/asia-pacific/australian-fashion-retailer-supre-hit-by-cyberattack-affecting-over-32-000-customers/4170529"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8e2c57c185ceede50c5564c8fa11830a189a4362d3bf7107e6fa782de9c6ed12"
+      ],
+      "observations": [
+        {
+          "input_id": "e9f15041c64dd98c4de0ec11110fc337a91df8a0e562f0dffdea1b39ac68547e",
+          "version": "8e2c57c185ceede50c5564c8fa11830a189a4362d3bf7107e6fa782de9c6ed12",
+          "title": "Australian fashion retailer Supre hit by cyberattack affecting over 32,000 customers",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a9ba4b365782df8fa2e16f01143eb6b0c8ce58d4d3d5dbbc1c975256c2ad5bfa"
+        "e9f15041c64dd98c4de0ec11110fc337a91df8a0e562f0dffdea1b39ac68547e"
       ],
       "channels": [
         "discovery"
@@ -608,10 +606,10 @@
       "first_seen_at": "2026-12-25T05:52:17+00:00"
     },
     {
-      "lead_id": "lead:15715ac5079cbbbb8e941695",
-      "title": "中国农业银行成功向特定对象发行A股股票",
+      "lead_id": "lead:ba755de5478d8bedded7d2c5",
+      "title": "China shares lab findings on MERS cases: WHO",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1225/c1004-40857930.html"
+        "https://www.channelnewsasia.com/east-asia/china-shares-lab-findings-mers-cases-who-6736211"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -619,19 +617,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "0ffd987d4c5b54fc1835de493fb6363b6a0ea0a902c1c5a066035d85fbe2568d"
+        "818a9041fb8260c4c44a47901828604c4eb57b14d6dca562edf183500c8a0d3c"
       ],
       "observations": [
         {
-          "input_id": "b9d899f779b40df4f20c4df38e5f2d04157be64a9e91d4621fdef64078523af3",
-          "version": "0ffd987d4c5b54fc1835de493fb6363b6a0ea0a902c1c5a066035d85fbe2568d",
-          "title": "中国农业银行成功向特定对象发行A股股票",
+          "input_id": "e4ab72e44faab4fe95fe82891491dcc5e19dc9a7785a468abd22501906612de6",
+          "version": "818a9041fb8260c4c44a47901828604c4eb57b14d6dca562edf183500c8a0d3c",
+          "title": "China shares lab findings on MERS cases: WHO",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b9d899f779b40df4f20c4df38e5f2d04157be64a9e91d4621fdef64078523af3"
+        "e4ab72e44faab4fe95fe82891491dcc5e19dc9a7785a468abd22501906612de6"
       ],
       "channels": [
         "discovery"
@@ -647,10 +645,10 @@
       "first_seen_at": "2026-12-25T05:52:17+00:00"
     },
     {
-      "lead_id": "lead:162aeb716729386146c7c6ef",
-      "title": "Gaza’s Christians celebrate Christmas amid pain of war and hope for peace",
+      "lead_id": "lead:bc0b645a790846d78566aef9",
+      "title": "Second phase of UP polls on February 4",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/gaza-s-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/4170533"
+        "https://www.thedailystar.net/news/politics/election/news/second-phase-polls-february-4-4369231"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -658,19 +656,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "df34bee50ebc84733b5974fec6295a4eb56abda3620ce4a4997b978c97d9ea61"
+        "cab60a9fed7b5b2e6331ab95030860e80e659750cfae78fc7a25d94314483098"
       ],
       "observations": [
         {
-          "input_id": "74fe9a57234316ae41ef31e69051b117aea6d0d15dc23ec97162f7b27f00e3b9",
-          "version": "df34bee50ebc84733b5974fec6295a4eb56abda3620ce4a4997b978c97d9ea61",
-          "title": "Gaza’s Christians celebrate Christmas amid pain of war and hope for peace",
+          "input_id": "1eb8e8855bff16096a4d140d15a878f38999575b3ee1ea8e618cbfc260602a9a",
+          "version": "cab60a9fed7b5b2e6331ab95030860e80e659750cfae78fc7a25d94314483098",
+          "title": "Second phase of UP polls on February 4",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "74fe9a57234316ae41ef31e69051b117aea6d0d15dc23ec97162f7b27f00e3b9"
+        "1eb8e8855bff16096a4d140d15a878f38999575b3ee1ea8e618cbfc260602a9a"
       ],
       "channels": [
         "discovery"
@@ -686,10 +684,10 @@
       "first_seen_at": "2026-12-25T05:52:17+00:00"
     },
     {
-      "lead_id": "lead:16d5af30e3ee42504ec5d71c",
-      "title": "Delay in snow clearance disrupts life in KP's Rumbur Valley",
+      "lead_id": "lead:bc3b30428c4a767924753a12",
+      "title": "Who will reign supreme in our Christmas quiz tournament?",
       "urls": [
-        "https://www.dawn.com/news/2053546/delay-in-snow-clearance-disrupts-life-in-kps-rumbur-valley"
+        "https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -697,19 +695,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "202480c134766b826fc42ff1cc048946a9ac184bf8bee22604864f0a9cd666ec"
+        "0d489d1d984180b481e028bddf01db5098234a183f46b9f1cb2ff441fda74d22"
       ],
       "observations": [
         {
-          "input_id": "b41e48e84599abf94f507e35540dfcfdc86d3cc258e7921975b8574f5328ec2b",
-          "version": "202480c134766b826fc42ff1cc048946a9ac184bf8bee22604864f0a9cd666ec",
-          "title": "Delay in snow clearance disrupts life in KP's Rumbur Valley",
+          "input_id": "85456bce0ec40b3549de53d6492469599066536f0348c275ecd44bd8587d4332",
+          "version": "0d489d1d984180b481e028bddf01db5098234a183f46b9f1cb2ff441fda74d22",
+          "title": "Who will reign supreme in our Christmas quiz tournament?",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b41e48e84599abf94f507e35540dfcfdc86d3cc258e7921975b8574f5328ec2b"
+        "85456bce0ec40b3549de53d6492469599066536f0348c275ecd44bd8587d4332"
       ],
       "channels": [
         "discovery"
@@ -725,10 +723,10 @@
       "first_seen_at": "2026-12-25T05:52:17+00:00"
     },
     {
-      "lead_id": "lead:16e7192354ff2f40fac6530f",
-      "title": "Editorial: The Afghan Taliban are either too powerless to act against terrorist groups or too stubborn to care",
+      "lead_id": "lead:be3d85a558d1e34308e7cdad",
+      "title": "Christmas travel: Nigerians seek return of 50% subsidy",
       "urls": [
-        "https://www.dawn.com/news/2053637"
+        "https://punchng.com/christmas-travel-nigerians-seek-return-of-50-subsidy/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -736,19 +734,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "e683d389421c461121bfe943761e2e6b9175cfde26db1d2c55040060701eba10"
+        "c52e7ef526215cfcd16f3e47379653388a500e97919895056945e4f468aaf822"
       ],
       "observations": [
         {
-          "input_id": "621dd1b9f38917562b21ef5e9854a25fdc2bfbbc8955bfa12fd5154388d9e755",
-          "version": "e683d389421c461121bfe943761e2e6b9175cfde26db1d2c55040060701eba10",
-          "title": "Editorial: The Afghan Taliban are either too powerless to act against terrorist groups or too stubborn to care",
+          "input_id": "4eff137bcdb760a4495d1e235f1660f0fd24f7d6a73436b900a329719f059822",
+          "version": "c52e7ef526215cfcd16f3e47379653388a500e97919895056945e4f468aaf822",
+          "title": "Christmas travel: Nigerians seek return of 50% subsidy",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "621dd1b9f38917562b21ef5e9854a25fdc2bfbbc8955bfa12fd5154388d9e755"
+        "4eff137bcdb760a4495d1e235f1660f0fd24f7d6a73436b900a329719f059822"
       ],
       "channels": [
         "discovery"
@@ -764,10 +762,10 @@
       "first_seen_at": "2026-12-25T05:52:17+00:00"
     },
     {
-      "lead_id": "lead:190362c8f013a8930571760a",
-      "title": "No plot will be deleted without prior alternate allotment: CDA",
+      "lead_id": "lead:bfb86719f4a54c7332888c3c",
+      "title": "UK designates 155 more defence-linked sites as ‘anti-drone zones’",
       "urls": [
-        "https://www.dawn.com/news/2053532/no-plot-will-be-deleted-without-prior-alternate-allotment-cda"
+        "https://www.dawn.com/news/2053603/uk-designates-155-more-defence-linked-sites-as-anti-drone-zones"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -775,19 +773,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9be03045864fa5086013a645e69fc4e84f34121ca0a7eaf0a2676d0a99f0ad51"
+        "363d47f219aebb822070d550af8edd4d7d2161e1efe2af0b2cc585ff5b3a2abc"
       ],
       "observations": [
         {
-          "input_id": "2954fa928686b1160c6c45f1feb7206c75e25fd0c9d8d6ebdab766feb141efe6",
-          "version": "9be03045864fa5086013a645e69fc4e84f34121ca0a7eaf0a2676d0a99f0ad51",
-          "title": "No plot will be deleted without prior alternate allotment: CDA",
+          "input_id": "af79e791c2d6f1e31042bc395a30674ec6adc443938a5ce28412db39d739aa3e",
+          "version": "363d47f219aebb822070d550af8edd4d7d2161e1efe2af0b2cc585ff5b3a2abc",
+          "title": "UK designates 155 more defence-linked sites as ‘anti-drone zones’",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "2954fa928686b1160c6c45f1feb7206c75e25fd0c9d8d6ebdab766feb141efe6"
+        "af79e791c2d6f1e31042bc395a30674ec6adc443938a5ce28412db39d739aa3e"
       ],
       "channels": [
         "discovery"
@@ -803,13 +801,8 @@
       "first_seen_at": "2026-12-25T05:52:17+00:00"
     }
   ],
-  "remaining_actionable": 32980,
+  "remaining_actionable": 32974,
   "priority_item_ids": [
-    "lead:888ef116df8c5fa339e3e1af",
-    "lead:754a5cccc13d73bcc655eeeb",
-    "lead:8e7bd30b87d0fbd7e583013e",
-    "lead:95d26e38b035b4b92a3b2a52",
-    "lead:73ee5a8f7f5c5f96fd9f6cb7",
     "lead:91cd4b0f3403f28ab21fbcfd",
     "lead:4333410a1a2a548045f3e71a",
     "lead:99be6e47c4fa19e2235c64c4",
@@ -818,16 +811,21 @@
     "lead:fcc17fb31c84dfbe3b7caba4",
     "lead:45a00b46b9937c07a9311335",
     "lead:ce0ec2efba3a5f135169bc6a",
-    "lead:7bd0e246e405ee1d143dca04"
+    "lead:7bd0e246e405ee1d143dca04",
+    "lead:37613133f877a26c8159597d",
+    "lead:db7cdfd795e7c990908e015e",
+    "lead:1367282deba38d7d07bed6ff",
+    "lead:4fe9d796d41a1de646602225",
+    "lead:09593ba62f1f338c1331ac6c"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:142696853c2ef1e034a426dd",
-    "lead:15715ac5079cbbbb8e941695",
-    "lead:162aeb716729386146c7c6ef",
-    "lead:16d5af30e3ee42504ec5d71c",
-    "lead:16e7192354ff2f40fac6530f",
-    "lead:190362c8f013a8930571760a"
+    "lead:b9f3e037818a749f2f367bf5",
+    "lead:ba755de5478d8bedded7d2c5",
+    "lead:bc0b645a790846d78566aef9",
+    "lead:bc3b30428c4a767924753a12",
+    "lead:be3d85a558d1e34308e7cdad",
+    "lead:bfb86719f4a54c7332888c3c"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124923

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T12:55:56+00:00",
+  "generated_at": "2027-01-02T12:57:46+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 68,
-      "pending": 32246,
-      "processed": 1190,
-      "recheck_due": 282,
-      "retry_due": 436,
+      "held": 69,
+      "pending": 32243,
+      "processed": 1195,
+      "recheck_due": 280,
+      "retry_due": 435,
       "update_candidate": 36
     },
-    "generated_at": "2027-01-02T12:55:56+00:00",
+    "generated_at": "2027-01-02T12:57:46+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 517,
-      "due": 500,
-      "closed": 405
+      "open": 515,
+      "due": 499,
+      "closed": 408
     },
     "due_items": [
       {
@@ -305,52 +305,23 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 488
+    "remaining_due": 487
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-2050-followups-125444497.json",
-    "reviewed_at": "2027-01-02T12:54:44.497Z",
+    "audit_file": "data/editorial-runs/20270102-2050-gate-and-rechecks-125644613.json",
+    "reviewed_at": "2027-01-02T12:56:44.613Z",
     "stored_event_ids": [
-      "20270102-gulf-port-shipping-suspensions",
-      "20270102-saudi-iran-missile-interception-statement",
-      "20270102-us-israel-resume-iran-strikes"
+      "20261220-mozambique-niassa-church-abduction",
+      "20261224-peru-techo-propio-construction-grants"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:0c0921a9b1f21a349f49de6b",
-        "reason": "LB.ua原文直接访问失败；Interfax替代报道尚未满足登记来源门禁，需地区当局原文或已登记媒体具体报道。"
-      },
-      {
-        "lead_id": "lead:210bbe72efb548ed28f0fd55",
-        "reason": "LB.ua原文直接访问失败；已核读乌军总参谋部全国总统计原文，但不能据此证实该线索特定局部说法，另按原事件核验总统计。"
-      },
-      {
-        "lead_id": "lead:a36397a8d4527e8c9481e5c6",
-        "reason": "LB.ua直接访问失败，需乌外长完整原声明或登记媒体具体报道。"
-      },
-      {
-        "lead_id": "lead:c06848da21e33ffce23af5cf",
-        "reason": "France24具体视频页访问错误；原档已有冲突警报背景，尚不能核定此版本是否含新事实。"
-      },
-      {
-        "lead_id": "lead:cdfa1eb16df433d2acf9c45f",
-        "reason": "Punch页面仅视频访谈简介，未取得完整讲话内容，需核读原访谈或完整报道。"
-      },
-      {
-        "lead_id": "lead:b018b99e9903f36ebd216516",
-        "reason": "RTHK实际核读报道，主要军事说法已涵盖于美以伊原事件；最高领导人情况仍不确定，待取得明确后续通报，不据单方战果作判断。"
-      },
-      {
-        "lead_id": "20261220-mozambique-niassa-church-abduction",
-        "reason": "Publication gate: editorial-06a474f79843f0df85844438.json: source attribution must appear in public title or facts"
-      },
-      {
-        "lead_id": "20261224-peru-techo-propio-construction-grants",
-        "reason": "Publication gate: editorial-ebc1389b32095840a52bf64b.json: independent evidence review or eligible attributed report required; source attribution must appear in public title or facts"
+        "lead_id": "lead:95d26e38b035b4b92a3b2a52",
+        "reason": "Dawn原文实际核读，内容是12月31日土耳其国防部声明，队列已有批准记录；未找到原归档事件ID，先不重复建卡，需定位原publication回执后销账。"
       }
     ],
-    "rejected_count": 8
+    "rejected_count": 3
   },
   "daily_coverage": {
     "date": "2027-01-02",
@@ -381,10 +352,10 @@
         "target_gap": 5
       },
       "美洲": {
-        "new_publications": 6,
+        "new_publications": 7,
         "recent_new_events": 5,
-        "older_backfills": 1,
-        "earlier_event_dates": 6,
+        "older_backfills": 2,
+        "earlier_event_dates": 7,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -397,7 +368,7 @@
         "recent_new_events": 5,
         "older_backfills": 2,
         "earlier_event_dates": 7,
-        "updated_events": 4,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,

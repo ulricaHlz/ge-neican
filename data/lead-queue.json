@@ -1,214 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T12:55:56+00:00",
+  "generated_at": "2027-01-02T12:57:46+00:00",
   "counts": {
-    "held": 68,
-    "pending": 32246,
-    "processed": 1190,
-    "recheck_due": 282,
-    "retry_due": 436,
+    "held": 69,
+    "pending": 32243,
+    "processed": 1195,
+    "recheck_due": 280,
+    "retry_due": 435,
     "update_candidate": 36
   },
   "entries": [
-    {
-      "lead_id": "lead:888ef116df8c5fa339e3e1af",
-      "title": "Suspected Islamists kill 34 in Mozambique attack",
-      "urls": [
-        "https://punchng.com/suspected-islamists-kill-34-in-mozambique-attack/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "8fa1759489b06586827a3626713ab9825e00a614eec3ef8870d7fbaaa5129ce5"
-      ],
-      "observations": [
-        {
-          "input_id": "d874d85be95469b0af17836edeef5ba5fe8953a85ae9d32120f3a5b8877ac89d",
-          "version": "8fa1759489b06586827a3626713ab9825e00a614eec3ef8870d7fbaaa5129ce5",
-          "title": "Suspected Islamists kill 34 in Mozambique attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "d874d85be95469b0af17836edeef5ba5fe8953a85ae9d32120f3a5b8877ac89d"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-02T12:29:36+00:00",
-      "first_seen_at": "2027-01-02T12:29:36+00:00"
-    },
-    {
-      "lead_id": "lead:754a5cccc13d73bcc655eeeb",
-      "title": "News Over 2.5 million litres delivered as El Niño persists More than 2.5 million litres of water have been delivered to maritime communities in the Western Division as prolonged El Niño conditions continue to put pressure on limited water sources. January 2, 2027 5:02 pm",
-      "urls": [
-        "https://www.fbcnews.com.fj/news/over-2-5-million-litres-delivered-as-el-nino-persists/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "987cb2dcb53c178e08fb4081d5307004a3bc48004cf9218d108d9824145c4f94"
-      ],
-      "observations": [
-        {
-          "input_id": "50051ae208e3d2d592ae32b6e7814693ba073b6d1386d84e3a4fed17f438e1c5",
-          "version": "987cb2dcb53c178e08fb4081d5307004a3bc48004cf9218d108d9824145c4f94",
-          "title": "News Over 2.5 million litres delivered as El Niño persists More than 2.5 million litres of water have been delivered to maritime communities in the Western Division as prolonged El Niño conditions continue to put pressure on limited water sources. January 2, 2027 5:02 pm",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "50051ae208e3d2d592ae32b6e7814693ba073b6d1386d84e3a4fed17f438e1c5"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20270102-fiji-western-maritime-water-deliveries"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2027-01-02T05:55:08+00:00",
-      "first_seen_at": "2027-01-02T05:55:08+00:00"
-    },
-    {
-      "lead_id": "lead:8e7bd30b87d0fbd7e583013e",
-      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-      "urls": [
-        "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "6c4817e1afdc691afb34f671bf040896b755a0ddd7255a05a5185899f6778e47"
-      ],
-      "observations": [
-        {
-          "input_id": "07872a07d6f06783bff522bb51c709a7fa7cb5838213a70f425122bf93fc076e",
-          "version": "6c4817e1afdc691afb34f671bf040896b755a0ddd7255a05a5185899f6778e47",
-          "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "07872a07d6f06783bff522bb51c709a7fa7cb5838213a70f425122bf93fc076e"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "France24具体视频URL不可读，尚无法准确比对与已有古巴总统声明的增量。",
-      "retry_at": "2027-01-02T16:55:55+08:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-31T12:40:44+00:00",
-      "first_seen_at": "2026-12-31T12:40:44+00:00"
-    },
-    {
-      "lead_id": "lead:95d26e38b035b4b92a3b2a52",
-      "title": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems",
-      "urls": [
-        "https://www.dawn.com/news/2054979/turkiye-says-us-must-lift-sanctions-restrictions-after-removal-of-russian-made-s-400-systems"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "b25301bd2f47b508b32709bc14e86b27d87888a840b6648cf75a26cf6e206a26"
-      ],
-      "observations": [
-        {
-          "input_id": "8dc9656656edaa8bf5390ea212ab1dffa7dea1d4acfe244fa3bcfbe0d3ad7360",
-          "version": "b25301bd2f47b508b32709bc14e86b27d87888a840b6648cf75a26cf6e206a26",
-          "title": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "8dc9656656edaa8bf5390ea212ab1dffa7dea1d4acfe244fa3bcfbe0d3ad7360"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2027-01-02T04:56:55.759000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-31T12:40:44+00:00",
-      "first_seen_at": "2026-12-31T12:40:44+00:00"
-    },
-    {
-      "lead_id": "lead:73ee5a8f7f5c5f96fd9f6cb7",
-      "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/yemeni-army-says-airstrikes-killed-at-least-142-houthi-fighters-in-taiz/4176881"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c11edb4cbb0d36a10e90329929f6b389344e944c5d46dcd50f43deb1dae977dc"
-      ],
-      "observations": [
-        {
-          "input_id": "bc91589b3b4d39ed60c66661551359f229c9384392d558488ce7b64a47477b85",
-          "version": "c11edb4cbb0d36a10e90329929f6b389344e944c5d46dcd50f43deb1dae977dc",
-          "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
-          "needs_review": true,
-          "decision": "approved"
-        }
-      ],
-      "candidate_ids": [
-        "bc91589b3b4d39ed60c66661551359f229c9384392d558488ce7b64a47477b85"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "recheck_due",
-      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
-      "retry_at": "2027-01-02T04:56:55.759000+00:00",
-      "related_event_ids": [
-        "20261230-yemen-taiz-missile-strike-disputed-responsibility"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-31T12:40:23+00:00",
-      "first_seen_at": "2026-12-31T12:40:23+00:00"
-    },
     {
       "lead_id": "lead:91cd4b0f3403f28ab21fbcfd",
       "title": "Türkiye says lifting of sanctions, resolving legal hurdles for F-35 procurement to proceed simultaneously",
@@ -3968,6 +3769,47 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-25T21:16:22+00:00",
       "first_seen_at": "2026-12-25T21:16:22+00:00"
+    },
+    {
+      "lead_id": "lead:c0fc737abcdee37b9397154b",
+      "title": "El Ministerio de Vivienda, Construcción y Saneamiento (MVCS) realizó la segunda convocatoria del presente año del programa Techo Propio en la modalidad Construcción de Vivienda en Sitio Propio con el fin de otorgar 2,689 Bonos Familiares Habitacionales en el ámbito nacional.",
+      "urls": [
+        "https://elperuano.pe/noticia/311879-entregaran-2689-bonos-para-construir-viviendas"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "87c41727f8dec8ac8d5c57ef1542f0221c4436adcdda9e2161a733e5de199bce"
+      ],
+      "observations": [
+        {
+          "input_id": "574dfbff1425cc8b7a0bac0b1c16e4001f466168aac8907c2c346f238fa3b609",
+          "version": "87c41727f8dec8ac8d5c57ef1542f0221c4436adcdda9e2161a733e5de199bce",
+          "title": "El Ministerio de Vivienda, Construcción y Saneamiento (MVCS) realizó la segunda convocatoria del presente año del programa Techo Propio en la modalidad Construcción de Vivienda en Sitio Propio con el fin de otorgar 2,689 Bonos Familiares Habitacionales en el ámbito nacional.",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "574dfbff1425cc8b7a0bac0b1c16e4001f466168aac8907c2c346f238fa3b609"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "update_candidate",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [
+        "20261224-peru-techo-propio-construction-grants"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-25T15:39:03+00:00",
+      "first_seen_at": "2026-12-25T15:39:03+00:00"
     },
     {
       "lead_id": "lead:166781f735b73bbfb9f01db4",
@@ -364206,45 +364048,6 @@
       "first_seen_at": "2026-12-25T15:39:03+00:00"
     },
     {
-      "lead_id": "lead:c0fc737abcdee37b9397154b",
-      "title": "El Ministerio de Vivienda, Construcción y Saneamiento (MVCS) realizó la segunda convocatoria del presente año del programa Techo Propio en la modalidad Construcción de Vivienda en Sitio Propio con el fin de otorgar 2,689 Bonos Familiares Habitacionales en el ámbito nacional.",
-      "urls": [
-        "https://elperuano.pe/noticia/311879-entregaran-2689-bonos-para-construir-viviendas"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "87c41727f8dec8ac8d5c57ef1542f0221c4436adcdda9e2161a733e5de199bce"
-      ],
-      "observations": [
-        {
-          "input_id": "574dfbff1425cc8b7a0bac0b1c16e4001f466168aac8907c2c346f238fa3b609",
-          "version": "87c41727f8dec8ac8d5c57ef1542f0221c4436adcdda9e2161a733e5de199bce",
-          "title": "El Ministerio de Vivienda, Construcción y Saneamiento (MVCS) realizó la segunda convocatoria del presente año del programa Techo Propio en la modalidad Construcción de Vivienda en Sitio Propio con el fin de otorgar 2,689 Bonos Familiares Habitacionales en el ámbito nacional.",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "574dfbff1425cc8b7a0bac0b1c16e4001f466168aac8907c2c346f238fa3b609"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-25T15:39:03+00:00",
-      "first_seen_at": "2026-12-25T15:39:03+00:00"
-    },
-    {
       "lead_id": "lead:c153d4c857d1f9b0521b2559",
       "title": "Hoy viernes 25 de diciembre, feriado nacional por Navidad, los trabajadores de los sectores público y privado formal tienen derecho al descanso remunerado. Sin embargo, quienes deban cumplir labores durante esta fecha tienen derecho a una compensación económica adicional o a un descanso sustitutorio, precisó el laboralista César Puntriano Rosas.",
       "urls": [
@@ -396834,45 +396637,6 @@
       ],
       "candidate_ids": [
         "c3b68322cdf205f4d88cc072b097903686b7dbe8dfcd7059a90f6df0b684b666"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-24T18:40:27+00:00",
-      "first_seen_at": "2026-12-24T18:40:27+00:00"
-    },
-    {
-      "lead_id": "lead:75a03acb6a3b14416b952c33",
-      "title": "El Ministerio de Vivienda, Construcción y Saneamiento aprobó la segunda convocatoria a nivel nacional del Programa Techo Propio para el año 2026, destinada al otorgamiento de hasta 2,689 Bonos Familiares Habitacionales en la modalidad de Construcción de Viviendas en Sitio Propio.",
-      "urls": [
-        "https://elperuano.pe/noticia/311812-techo-propio-abre-segunda-convocatoria-para-otorgar-hasta-2689-bonos-para-construir-en-sitio-propio"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d95e8f7e49c3bdd8c8f5165edd1c078a39fd72e1c26a5280718cf25afb6d0d6d"
-      ],
-      "observations": [
-        {
-          "input_id": "b5ad974b306df08d4bbe6d662f08c2affdb6317a89f3a4743183dca8ebce8a96",
-          "version": "d95e8f7e49c3bdd8c8f5165edd1c078a39fd72e1c26a5280718cf25afb6d0d6d",
-          "title": "El Ministerio de Vivienda, Construcción y Saneamiento aprobó la segunda convocatoria a nivel nacional del Programa Techo Propio para el año 2026, destinada al otorgamiento de hasta 2,689 Bonos Familiares Habitacionales en la modalidad de Construcción de Viviendas en Sitio Propio.",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b5ad974b306df08d4bbe6d662f08c2affdb6317a89f3a4743183dca8ebce8a96"
       ],
       "channels": [
         "discovery"
@@ -1288059,6 +1287823,47 @@
       "first_seen_at": "2027-01-02T12:29:36+00:00"
     },
     {
+      "lead_id": "lead:888ef116df8c5fa339e3e1af",
+      "title": "Suspected Islamists kill 34 in Mozambique attack",
+      "urls": [
+        "https://punchng.com/suspected-islamists-kill-34-in-mozambique-attack/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8fa1759489b06586827a3626713ab9825e00a614eec3ef8870d7fbaaa5129ce5"
+      ],
+      "observations": [
+        {
+          "input_id": "d874d85be95469b0af17836edeef5ba5fe8953a85ae9d32120f3a5b8877ac89d",
+          "version": "8fa1759489b06586827a3626713ab9825e00a614eec3ef8870d7fbaaa5129ce5",
+          "title": "Suspected Islamists kill 34 in Mozambique attack",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "d874d85be95469b0af17836edeef5ba5fe8953a85ae9d32120f3a5b8877ac89d"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-03T12:56:44.613000+00:00",
+      "related_event_ids": [
+        "20261220-mozambique-niassa-church-abduction"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2027-01-02T12:29:36+00:00",
+      "first_seen_at": "2027-01-02T12:29:36+00:00"
+    },
+    {
       "lead_id": "lead:9f9aeb4f1a9486897c3f529e",
       "title": "Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'",
       "urls": [
@@ -1288331,6 +1288136,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
+      "latest_observed_at": "2027-01-02T05:55:08+00:00",
+      "first_seen_at": "2027-01-02T05:55:08+00:00"
+    },
+    {
+      "lead_id": "lead:754a5cccc13d73bcc655eeeb",
+      "title": "News Over 2.5 million litres delivered as El Niño persists More than 2.5 million litres of water have been delivered to maritime communities in the Western Division as prolonged El Niño conditions continue to put pressure on limited water sources. January 2, 2027 5:02 pm",
+      "urls": [
+        "https://www.fbcnews.com.fj/news/over-2-5-million-litres-delivered-as-el-nino-persists/"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "987cb2dcb53c178e08fb4081d5307004a3bc48004cf9218d108d9824145c4f94"
+      ],
+      "observations": [
+        {
+          "input_id": "50051ae208e3d2d592ae32b6e7814693ba073b6d1386d84e3a4fed17f438e1c5",
+          "version": "987cb2dcb53c178e08fb4081d5307004a3bc48004cf9218d108d9824145c4f94",
+          "title": "News Over 2.5 million litres delivered as El Niño persists More than 2.5 million litres of water have been delivered to maritime communities in the Western Division as prolonged El Niño conditions continue to put pressure on limited water sources. January 2, 2027 5:02 pm",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "50051ae208e3d2d592ae32b6e7814693ba073b6d1386d84e3a4fed17f438e1c5"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-03T12:56:44.613000+00:00",
+      "related_event_ids": [
+        "20270102-fiji-western-maritime-water-deliveries"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
       "latest_observed_at": "2027-01-02T05:55:08+00:00",
       "first_seen_at": "2027-01-02T05:55:08+00:00"
     },
@@ -1292422,6 +1292268,84 @@
       "first_seen_at": "2026-12-31T12:40:44+00:00"
     },
     {
+      "lead_id": "lead:8e7bd30b87d0fbd7e583013e",
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "urls": [
+        "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "6c4817e1afdc691afb34f671bf040896b755a0ddd7255a05a5185899f6778e47"
+      ],
+      "observations": [
+        {
+          "input_id": "07872a07d6f06783bff522bb51c709a7fa7cb5838213a70f425122bf93fc076e",
+          "version": "6c4817e1afdc691afb34f671bf040896b755a0ddd7255a05a5185899f6778e47",
+          "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "07872a07d6f06783bff522bb51c709a7fa7cb5838213a70f425122bf93fc076e"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-03T12:56:44.613000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T12:40:44+00:00",
+      "first_seen_at": "2026-12-31T12:40:44+00:00"
+    },
+    {
+      "lead_id": "lead:95d26e38b035b4b92a3b2a52",
+      "title": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems",
+      "urls": [
+        "https://www.dawn.com/news/2054979/turkiye-says-us-must-lift-sanctions-restrictions-after-removal-of-russian-made-s-400-systems"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "b25301bd2f47b508b32709bc14e86b27d87888a840b6648cf75a26cf6e206a26"
+      ],
+      "observations": [
+        {
+          "input_id": "8dc9656656edaa8bf5390ea212ab1dffa7dea1d4acfe244fa3bcfbe0d3ad7360",
+          "version": "b25301bd2f47b508b32709bc14e86b27d87888a840b6648cf75a26cf6e206a26",
+          "title": "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems",
+          "needs_review": false,
+          "decision": "held"
+        }
+      ],
+      "candidate_ids": [
+        "8dc9656656edaa8bf5390ea212ab1dffa7dea1d4acfe244fa3bcfbe0d3ad7360"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "held",
+      "reason": "Dawn原文实际核读，内容是12月31日土耳其国防部声明，队列已有批准记录；未找到原归档事件ID，先不重复建卡，需定位原publication回执后销账。",
+      "retry_at": "2027-01-03T12:56:44.613000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T12:40:44+00:00",
+      "first_seen_at": "2026-12-31T12:40:44+00:00"
+    },
+    {
       "lead_id": "lead:05f11c00d465fad52c24eb8d",
       "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
       "urls": [
@@ -1292578,6 +1292502,47 @@
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-31T12:40:23+00:00",
+      "first_seen_at": "2026-12-31T12:40:23+00:00"
+    },
+    {
+      "lead_id": "lead:73ee5a8f7f5c5f96fd9f6cb7",
+      "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/yemeni-army-says-airstrikes-killed-at-least-142-houthi-fighters-in-taiz/4176881"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c11edb4cbb0d36a10e90329929f6b389344e944c5d46dcd50f43deb1dae977dc"
+      ],
+      "observations": [
+        {
+          "input_id": "bc91589b3b4d39ed60c66661551359f229c9384392d558488ce7b64a47477b85",
+          "version": "c11edb4cbb0d36a10e90329929f6b389344e944c5d46dcd50f43deb1dae977dc",
+          "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
+          "needs_review": false,
+          "decision": "rejected"
+        }
+      ],
+      "candidate_ids": [
+        "bc91589b3b4d39ed60c66661551359f229c9384392d558488ce7b64a47477b85"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-03T12:56:44.613000+00:00",
+      "related_event_ids": [
+        "20261230-yemen-taiz-missile-strike-disputed-responsibility"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
       "latest_observed_at": "2026-12-31T12:40:23+00:00",
       "first_seen_at": "2026-12-31T12:40:23+00:00"
     },
@@ -1324864,6 +1324829,45 @@
       "status": "processed",
       "reason": "",
       "retry_at": "2027-01-03T12:54:44.497000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-24T18:40:27+00:00",
+      "first_seen_at": "2026-12-24T18:40:27+00:00"
+    },
+    {
+      "lead_id": "lead:75a03acb6a3b14416b952c33",
+      "title": "El Ministerio de Vivienda, Construcción y Saneamiento aprobó la segunda convocatoria a nivel nacional del Programa Techo Propio para el año 2026, destinada al otorgamiento de hasta 2,689 Bonos Familiares Habitacionales en la modalidad de Construcción de Viviendas en Sitio Propio.",
+      "urls": [
+        "https://elperuano.pe/noticia/311812-techo-propio-abre-segunda-convocatoria-para-otorgar-hasta-2689-bonos-para-construir-en-sitio-propio"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d95e8f7e49c3bdd8c8f5165edd1c078a39fd72e1c26a5280718cf25afb6d0d6d"
+      ],
+      "observations": [
+        {
+          "input_id": "b5ad974b306df08d4bbe6d662f08c2affdb6317a89f3a4743183dca8ebce8a96",
+          "version": "d95e8f7e49c3bdd8c8f5165edd1c078a39fd72e1c26a5280718cf25afb6d0d6d",
+          "title": "El Ministerio de Vivienda, Construcción y Saneamiento aprobó la segunda convocatoria a nivel nacional del Programa Techo Propio para el año 2026, destinada al otorgamiento de hasta 2,689 Bonos Familiares Habitacionales en la modalidad de Construcción de Viviendas en Sitio Propio.",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "b5ad974b306df08d4bbe6d662f08c2affdb6317a89f3a4743183dca8ebce8a96"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-03T12:56:44.613000+00:00",
       "related_event_ids": [],
       "verification": "pending",
       "priority_hint": 0,

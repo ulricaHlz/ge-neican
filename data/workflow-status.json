@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T08:53:16+00:00",
+  "generated_at": "2027-01-02T08:56:21+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 65,
-      "pending": 31970,
-      "processed": 1169,
-      "recheck_due": 284,
-      "retry_due": 436,
+      "held": 58,
+      "pending": 31969,
+      "processed": 1165,
+      "recheck_due": 289,
+      "retry_due": 443,
       "update_candidate": 35
     },
-    "generated_at": "2027-01-02T08:53:16+00:00",
+    "generated_at": "2027-01-02T08:56:21+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -312,12 +312,17 @@
     "remaining_due": 500
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-1650-duplicate-first-1798879947091.json",
-    "reviewed_at": "2027-01-02T08:52:27.091Z",
-    "stored_event_ids": [],
+    "audit_file": "data/editorial-runs/20270102-1650-afternoon-policy-1798880121422.json",
+    "reviewed_at": "2027-01-02T08:55:20.232Z",
+    "stored_event_ids": [
+      "20261229-ecuador-coastal-curfew-el-nino",
+      "20261230-germany-federal-prosecutor-sabotage-investigation",
+      "20261231-saudi-riyadh-interception-claim",
+      "20270102-australia-iran-conflict-consular-response"
+    ],
     "approved_not_stored": [],
     "held": [],
-    "rejected_count": 3
+    "rejected_count": 0
   },
   "daily_coverage": {
     "date": "2027-01-02",
@@ -328,7 +333,7 @@
         "recent_new_events": 10,
         "older_backfills": 2,
         "earlier_event_dates": 10,
-        "updated_events": 5,
+        "updated_events": 6,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -336,23 +341,23 @@
         "target_gap": 0
       },
       "欧洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 2,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "美洲": {
         "new_publications": 5,
         "recent_new_events": 4,
         "older_backfills": 1,
         "earlier_event_dates": 5,
-        "updated_events": 2,
+        "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -372,16 +377,16 @@
         "target_gap": 6
       },
       "大洋洲": {
-        "new_publications": 4,
-        "recent_new_events": 2,
+        "new_publications": 5,
+        "recent_new_events": 3,
         "older_backfills": 2,
         "earlier_event_dates": 4,
         "updated_events": 3,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 3,
-        "target_gap": 8
+        "minimum_gap": 2,
+        "target_gap": 7
       }
     },
     "unknown_first_publication_count": 113,
@@ -393,14 +398,15 @@
   "theaters": {
     "俄乌战区": {
       "event_ids": [
+        "20261230-germany-federal-prosecutor-sabotage-investigation",
         "20261230-russia-ukraine-new-year-ceasefire-start",
         "20261230-ukraine-kyiv-attack-ahead-new-year-truce",
         "20261230-ukraine-zaporizhzhia-local-damage-report",
         "20270101-eu-russian-lng-import-ban-long-term"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     },
     "美以伊战区": {
       "event_ids": [
@@ -408,22 +414,24 @@
         "20270101-lebanon-south-strike-nna-report",
         "20270101-lebanon-unifil-withdrawal-start",
         "20270101-uk-iran-staff-withdrawal",
+        "20270102-australia-iran-conflict-consular-response",
         "20270102-saudi-iran-missile-interception-statement",
         "20270102-us-israel-resume-iran-strikes"
       ],
-      "distinct_events": 6,
+      "distinct_events": 7,
       "minimum_goal": 5,
       "minimum_gap": 0
     },
     "胡塞沙特战区": {
       "event_ids": [
         "20261229-yemen-dawn-offensive-army-summary",
+        "20261231-saudi-riyadh-interception-claim",
         "20270101-gaza-new-year-strikes-casualty-report",
         "20270101-yemen-amran-factory-housing-strike-claim"
       ],
-      "distinct_events": 3,
+      "distinct_events": 4,
       "minimum_goal": 5,
-      "minimum_gap": 2
+      "minimum_gap": 1
     }
   },
   "audio": {

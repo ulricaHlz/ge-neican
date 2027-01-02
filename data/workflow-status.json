@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T08:56:21+00:00",
+  "generated_at": "2027-01-02T08:59:07+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 58,
-      "pending": 31969,
-      "processed": 1165,
-      "recheck_due": 289,
-      "retry_due": 443,
+      "held": 67,
+      "pending": 31962,
+      "processed": 1172,
+      "recheck_due": 285,
+      "retry_due": 438,
       "update_candidate": 35
     },
-    "generated_at": "2027-01-02T08:56:21+00:00",
+    "generated_at": "2027-01-02T08:59:07+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 512,
-      "due": 512,
+      "open": 516,
+      "due": 507,
       "closed": 399
     },
     "due_items": [
@@ -309,30 +309,65 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 500
+    "remaining_due": 495
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-1650-afternoon-policy-1798880121422.json",
-    "reviewed_at": "2027-01-02T08:55:20.232Z",
+    "audit_file": "data/editorial-runs/20270102-1650-rotation-close-1798880302113.json",
+    "reviewed_at": "2027-01-02T08:58:22.112Z",
     "stored_event_ids": [
-      "20261229-ecuador-coastal-curfew-el-nino",
-      "20261230-germany-federal-prosecutor-sabotage-investigation",
-      "20261231-saudi-riyadh-interception-claim",
-      "20270102-australia-iran-conflict-consular-response"
+      "20261230-ghana-cooperative-mining-implementation",
+      "20270101-unicef-executive-board-2027-membership"
     ],
     "approved_not_stored": [],
-    "held": [],
-    "rejected_count": 0
+    "held": [
+      {
+        "lead_id": "lead:3cbb19a1e09abc071858ce74",
+        "reason": "Dawn原URL与短链接均返回不可访问；检索找到同篇正文摘录，区卫生官员未裁定死因，尸检及调查未结束。待可读原文及正式调查结论。"
+      },
+      {
+        "lead_id": "lead:7703037d63a0ac36fc8b5096",
+        "reason": "半岛电视台具体URL含及不含RSS参数均无法打开；已核读路透及ABC同事件，现档已有核心事实，尚不能判断该特定候选有无增量。"
+      },
+      {
+        "lead_id": "lead:0d0a24b9c2e186b67728827b",
+        "reason": "PBS具体页返回不可访问；替代检索读到法新社1月1日停火与交换报道，现档已有停火信息，不能确认此输入的独立新增内容。"
+      },
+      {
+        "lead_id": "lead:c26ebc16c12a845586282bab",
+        "reason": "Daily Star具体页返回不可访问；替代检索返回部分原文，Dawn已核读同主题，尚不能核定此版本完整范围。"
+      },
+      {
+        "lead_id": "lead:0bf823642c36b7254f91cecb",
+        "reason": "France24具体URL不可访问；替代AFP 1月1日可读，不能确认该候选第一天交换批次及标题的阶段差异。"
+      },
+      {
+        "lead_id": "lead:9c8a603ab2c940344ec38450",
+        "reason": "France24视频页不可访问；检索到1月2日Hindustan Times、Tribune后续救援报道，但原视频的日期及统计阶段未核清，先保留。"
+      },
+      {
+        "lead_id": "lead:35ed15d3c6132d98f3b30a04",
+        "reason": "CBC具体页返回不可访问；另查AFP同类报道，不能确认该输入所涉交换批次与是否含新进展。"
+      },
+      {
+        "lead_id": "lead:b1ccc9e3bc61be9f3a72cf60",
+        "reason": "DW具体页返回不可访问；另查题名未取得可读具体现场报道，不能判断新进展。"
+      },
+      {
+        "lead_id": "lead:cc13aa3abe647ba4eed9fa67",
+        "reason": "实际核读LB.ua称媒体援引匿名消息认为入围；DIU官网active-projects页面仍显示获选公司TBD，未取得官方结果，待核对名单与阶段。"
+      }
+    ],
+    "rejected_count": 5
   },
   "daily_coverage": {
     "date": "2027-01-02",
     "timezone": "Asia/Singapore",
     "regions": {
       "亚洲": {
-        "new_publications": 12,
-        "recent_new_events": 10,
+        "new_publications": 13,
+        "recent_new_events": 11,
         "older_backfills": 2,
-        "earlier_event_dates": 10,
+        "earlier_event_dates": 11,
         "updated_events": 6,
         "history_enriched_events": 0,
         "minimum_goal": 5,
@@ -365,16 +400,16 @@
         "target_gap": 6
       },
       "非洲": {
-        "new_publications": 5,
-        "recent_new_events": 4,
+        "new_publications": 6,
+        "recent_new_events": 5,
         "older_backfills": 1,
-        "earlier_event_dates": 5,
+        "earlier_event_dates": 6,
         "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
-        "minimum_gap": 1,
-        "target_gap": 6
+        "minimum_gap": 0,
+        "target_gap": 5
       },
       "大洋洲": {
         "new_publications": 5,
@@ -427,11 +462,12 @@
         "20261229-yemen-dawn-offensive-army-summary",
         "20261231-saudi-riyadh-interception-claim",
         "20270101-gaza-new-year-strikes-casualty-report",
+        "20270101-unicef-executive-board-2027-membership",
         "20270101-yemen-amran-factory-housing-strike-claim"
       ],
-      "distinct_events": 4,
+      "distinct_events": 5,
       "minimum_goal": 5,
-      "minimum_gap": 1
+      "minimum_gap": 0
     }
   },
   "audio": {

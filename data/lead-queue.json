@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T12:31:07+00:00",
+  "generated_at": "2027-01-02T12:48:35+00:00",
   "counts": {
     "held": 62,
-    "pending": 32261,
-    "processed": 1178,
+    "pending": 32260,
+    "processed": 1180,
     "recheck_due": 282,
     "retry_due": 438,
-    "update_candidate": 37
+    "update_candidate": 36
   },
   "entries": [
     {
@@ -35,45 +35,6 @@
       ],
       "candidate_ids": [
         "a4d3b20d1bfb7337ed66258abcb37a1305fe941eb393fc366f47e1c1bbcbb285"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-02T12:29:37+00:00",
-      "first_seen_at": "2027-01-02T12:29:37+00:00"
-    },
-    {
-      "lead_id": "lead:92a347f56cf7658865214043",
-      "title": "IAEA seeks information from Iran following reported attack on nuclear facility",
-      "urls": [
-        "https://www.aa.com.tr/en/middle-east/iaea-seeks-information-from-iran-following-reported-attack-on-nuclear-facility/4179301"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "660eea8ad330bd12353f5241ce2a18f482fd65b8f61e50e247d1b47e082bbad6"
-      ],
-      "observations": [
-        {
-          "input_id": "b9b77ae1ec3e47dff40226500e3beee7d10a12b4a98c5b1598dbc2abf209ac37",
-          "version": "660eea8ad330bd12353f5241ce2a18f482fd65b8f61e50e247d1b47e082bbad6",
-          "title": "IAEA seeks information from Iran following reported attack on nuclear facility",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "b9b77ae1ec3e47dff40226500e3beee7d10a12b4a98c5b1598dbc2abf209ac37"
       ],
       "channels": [
         "discovery"
@@ -204,48 +165,6 @@
       "priority_reason": "material_development_hint",
       "latest_observed_at": "2027-01-02T12:29:36+00:00",
       "first_seen_at": "2027-01-02T12:29:36+00:00"
-    },
-    {
-      "lead_id": "lead:9f9aeb4f1a9486897c3f529e",
-      "title": "Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'",
-      "urls": [
-        "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d83f6d4e9df6c0f2b467b9867437a4d21eed21c8920faffb31441843dc2407e3"
-      ],
-      "observations": [
-        {
-          "input_id": "1f5d195e782fc7f1301b2e72ec49b23ca602966db51b027d61f691ca845e226c",
-          "version": "d83f6d4e9df6c0f2b467b9867437a4d21eed21c8920faffb31441843dc2407e3",
-          "title": "Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1f5d195e782fc7f1301b2e72ec49b23ca602966db51b027d61f691ca845e226c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20270102-australia-iran-conflict-consular-response",
-        "20270102-us-israel-resume-iran-strikes"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2027-01-02T12:29:36+00:00",
-      "first_seen_at": "2027-01-02T04:29:59+00:00"
     },
     {
       "lead_id": "lead:a36397a8d4527e8c9481e5c6",
@@ -1288606,6 +1288525,87 @@
       "priority_reason": "correction_hint",
       "latest_observed_at": null,
       "first_seen_at": null
+    },
+    {
+      "lead_id": "lead:92a347f56cf7658865214043",
+      "title": "IAEA seeks information from Iran following reported attack on nuclear facility",
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/iaea-seeks-information-from-iran-following-reported-attack-on-nuclear-facility/4179301"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "660eea8ad330bd12353f5241ce2a18f482fd65b8f61e50e247d1b47e082bbad6"
+      ],
+      "observations": [
+        {
+          "input_id": "b9b77ae1ec3e47dff40226500e3beee7d10a12b4a98c5b1598dbc2abf209ac37",
+          "version": "660eea8ad330bd12353f5241ce2a18f482fd65b8f61e50e247d1b47e082bbad6",
+          "title": "IAEA seeks information from Iran following reported attack on nuclear facility",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "b9b77ae1ec3e47dff40226500e3beee7d10a12b4a98c5b1598dbc2abf209ac37"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-03T12:47:23.994000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2027-01-02T12:29:37+00:00",
+      "first_seen_at": "2027-01-02T12:29:37+00:00"
+    },
+    {
+      "lead_id": "lead:9f9aeb4f1a9486897c3f529e",
+      "title": "Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'",
+      "urls": [
+        "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d83f6d4e9df6c0f2b467b9867437a4d21eed21c8920faffb31441843dc2407e3"
+      ],
+      "observations": [
+        {
+          "input_id": "1f5d195e782fc7f1301b2e72ec49b23ca602966db51b027d61f691ca845e226c",
+          "version": "d83f6d4e9df6c0f2b467b9867437a4d21eed21c8920faffb31441843dc2407e3",
+          "title": "Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'",
+          "needs_review": false,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "1f5d195e782fc7f1301b2e72ec49b23ca602966db51b027d61f691ca845e226c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "processed",
+      "reason": "",
+      "retry_at": "2027-01-03T12:47:23.994000+00:00",
+      "related_event_ids": [
+        "20270102-australia-iran-conflict-consular-response",
+        "20270102-us-israel-resume-iran-strikes"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2027-01-02T12:29:36+00:00",
+      "first_seen_at": "2027-01-02T04:29:59+00:00"
     },
     {
       "lead_id": "lead:3cbb19a1e09abc071858ce74",

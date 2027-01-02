@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T00:59:34+00:00",
+  "generated_at": "2027-01-02T01:01:24+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 55,
-      "pending": 31748,
-      "processed": 1156,
+      "held": 59,
+      "pending": 31743,
+      "processed": 1162,
       "recheck_due": 278,
-      "retry_due": 438,
+      "retry_due": 433,
       "update_candidate": 36
     },
-    "generated_at": "2027-01-02T00:59:34+00:00",
+    "generated_at": "2027-01-02T01:01:24+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 505,
-      "due": 492,
-      "closed": 396
+      "open": 504,
+      "due": 487,
+      "closed": 398
     },
     "due_items": [
       {
@@ -309,46 +309,32 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 480
+    "remaining_due": 475
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-0850-regional-backlog-005830822.json",
-    "reviewed_at": "2027-01-02T00:58:30.822Z",
-    "stored_event_ids": [
-      "20261221-fiji-nauru-retirement-savings-mou",
-      "20261229-fiji-first-party-election-nominations",
-      "20261230-ukraine-kyiv-attack-ahead-new-year-truce",
-      "20270101-norway-municipal-tourism-levy",
-      "20270101-sierra-leone-2027-employment-priorities"
-    ],
+    "audit_file": "data/editorial-runs/20270102-0850-rotation-completion-010020801.json",
+    "reviewed_at": "2027-01-02T01:00:20.801Z",
+    "stored_event_ids": [],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:0e56bab41d5bdce65d75fcf4",
-        "reason": "FBC原文访问失败；日档已包含55份工党提名，尚不能确认该URL此次是否有新增。"
+        "lead_id": "lead:14fbc617fb93977bbd08e21b",
+        "reason": "RNZ具体URL不可访问，无法核实撤离范围及日期。"
       },
       {
-        "lead_id": "lead:76e2fb0edcf6bd83a0ab3afe",
-        "reason": "CBC具体报道URL不可访问，无法确认该版是否有新进展。"
+        "lead_id": "lead:656e498f063faefef42523c1",
+        "reason": "DW具体URL不可访问，无法确认旧基辅袭击报道是否有增量。"
       },
       {
-        "lead_id": "lead:b100eacdf333dda3cd64648c",
-        "reason": "AllAfrica具体URL不可访问，无法复查旧稿是否有实质新增。"
+        "lead_id": "lead:e6d7dc23431aac5c66668a16",
+        "reason": "联合国新闻原URL不可访问；找到12月7日转载及较新OCHA综述，尚未核读原稿或完成三地事件比对。"
       },
       {
-        "lead_id": "lead:c063896d1ba49398b89b2fa1",
-        "reason": "France24具体URL不可访问；原基辅袭击事件已存在，但不能确认该版新增。"
-      },
-      {
-        "lead_id": "lead:4e6284315814041f280c2598",
-        "reason": "半岛电视台具体专题URL不可访问，不能确认是否包含新的人道事实。"
-      },
-      {
-        "lead_id": "lead:4c5bfb24a31aabdde21b1766",
-        "reason": "新华社12月30日原文已读，确认为国台办对12月23日至26日专项行动的回应；尚未比对现有台海行动对应原事件完整记录，避免重复建档。"
+        "lead_id": "lead:efd7eaf1bf18b7dbc59267c3",
+        "reason": "France24具体URL不可访问，无法核定报道日期、发言背景及英国政策阶段。"
       }
     ],
-    "rejected_count": 1
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2027-01-02",

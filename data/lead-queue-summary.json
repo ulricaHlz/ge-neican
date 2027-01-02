@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T04:31:08+00:00",
+  "generated_at": "2027-01-02T04:49:30+00:00",
   "counts": {
-    "held": 60,
-    "pending": 31933,
-    "processed": 1170,
-    "recheck_due": 272,
+    "held": 65,
+    "pending": 31928,
+    "processed": 1166,
+    "recheck_due": 277,
     "retry_due": 433,
-    "update_candidate": 35
+    "update_candidate": 34
   },
   "items": [
     {
-      "lead_id": "lead:1dcecbf563b1edb892018735",
-      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "lead_id": "lead:f1a257d094367d9aae1b74c1",
+      "title": "Türkiye's KAAN retracts landing gear, hits 15,000 feet in test flight",
       "urls": [
-        "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        "https://www.aa.com.tr/en/turkiye/turkiyes-kaan-retracts-landing-gear-hits-15-000-feet-in-test-flight/4177573"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -22,32 +22,34 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "d1348ab15dbf5a570601c1ecd95a61499d369b767f1d51e3ec09799bc0afc971"
+        "f1a5d330e39b5079f8b60ffed5b6f64550f32cefa3068e4a457d752ffcb46373"
       ],
       "observations": [
         {
-          "input_id": "44e80630de199c7faaef78daef4904735aabcfcd40db1e76993cbbf137613742",
-          "version": "d1348ab15dbf5a570601c1ecd95a61499d369b767f1d51e3ec09799bc0afc971",
-          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "input_id": "369ad4e216a3299576e19d8cca3922373e23b003070839dc9f5c130cf70f2706",
+          "version": "f1a5d330e39b5079f8b60ffed5b6f64550f32cefa3068e4a457d752ffcb46373",
+          "title": "Türkiye's KAAN retracts landing gear, hits 15,000 feet in test flight",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "44e80630de199c7faaef78daef4904735aabcfcd40db1e76993cbbf137613742"
+        "369ad4e216a3299576e19d8cca3922373e23b003070839dc9f5c130cf70f2706"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T04:36:38.958837+00:00",
+      "related_event_ids": [
+        "20261231-turkiye-kaan-landing-gear-test-flight"
+      ],
       "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-02T04:29:59+00:00",
-      "first_seen_at": "2027-01-02T04:29:59+00:00"
+      "priority_hint": 3,
+      "priority_reason": "correction_hint",
+      "latest_observed_at": "2027-01-01T01:21:54+00:00",
+      "first_seen_at": "2027-01-01T01:21:54+00:00"
     },
     {
       "lead_id": "lead:212cbcf631d66a3c6f91ec17",
@@ -74,45 +76,6 @@
       ],
       "candidate_ids": [
         "bf7462af1c465bd10dbcf9a702b7dcfecfa9bdd941a65d5a03137104b7c0f8a0"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-02T04:29:59+00:00",
-      "first_seen_at": "2027-01-02T04:29:59+00:00"
-    },
-    {
-      "lead_id": "lead:27cec3ae90104f645de395f4",
-      "title": "Iran fires missiles after new joint US-Israeli attack",
-      "urls": [
-        "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "dbe59db5e7a972e0d88e116607a6939a10d31d978a7167601431e001a2d0c3a8"
-      ],
-      "observations": [
-        {
-          "input_id": "a54c7725cb83c457accb09d8a714cbf45d5036e82213c66652f27e106c472724",
-          "version": "dbe59db5e7a972e0d88e116607a6939a10d31d978a7167601431e001a2d0c3a8",
-          "title": "Iran fires missiles after new joint US-Israeli attack",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "a54c7725cb83c457accb09d8a714cbf45d5036e82213c66652f27e106c472724"
       ],
       "channels": [
         "discovery"
@@ -206,86 +169,6 @@
       "first_seen_at": "2027-01-02T04:29:59+00:00"
     },
     {
-      "lead_id": "lead:6f9e3618cb40996cf7cc50d7",
-      "title": "FG threatens sanctions over diversion of unspent budget",
-      "urls": [
-        "https://punchng.com/fg-threatens-sanctions-over-diversion-of-unspent-budget/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "3c4fb36ec4345ab21466419348961a56daf1ec2df17c2316d59d709c10c4674b"
-      ],
-      "observations": [
-        {
-          "input_id": "73dcedebcd3716aceeeabf1baa19844e640d7a643e5e9970e85c80842b9ab60b",
-          "version": "3c4fb36ec4345ab21466419348961a56daf1ec2df17c2316d59d709c10c4674b",
-          "title": "FG threatens sanctions over diversion of unspent budget",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "73dcedebcd3716aceeeabf1baa19844e640d7a643e5e9970e85c80842b9ab60b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-02T04:29:59+00:00",
-      "first_seen_at": "2027-01-02T04:29:59+00:00"
-    },
-    {
-      "lead_id": "lead:9f9aeb4f1a9486897c3f529e",
-      "title": "Live: Trump says Iran strikes 'not over', Eisenkot warns of lengthy operation",
-      "urls": [
-        "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d775fadf5ed2b97e20c9b21cf409ba2e828f3bc724fc1f4edcd7fe4a77ea928b"
-      ],
-      "observations": [
-        {
-          "input_id": "1f5d195e782fc7f1301b2e72ec49b23ca602966db51b027d61f691ca845e226c",
-          "version": "d775fadf5ed2b97e20c9b21cf409ba2e828f3bc724fc1f4edcd7fe4a77ea928b",
-          "title": "Live: Trump says Iran strikes 'not over', Eisenkot warns of lengthy operation",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1f5d195e782fc7f1301b2e72ec49b23ca602966db51b027d61f691ca845e226c"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20270102-us-israel-resume-iran-strikes"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2027-01-02T04:29:59+00:00",
-      "first_seen_at": "2027-01-02T04:29:59+00:00"
-    },
-    {
       "lead_id": "lead:b2871065bbb5daabc3306df7",
       "title": "中共機艦臺海周邊活動 國軍嚴密監控應處 （軍聞社記者王進福臺北2日電）國防部今日表示，至上午6時止，偵獲共艦5艘，持續在臺海周邊活動；另於基隆西北空域偵獲中共空飄氣球1顆。 國防部強調，國軍運用任務機、艦及岸置飛彈系統嚴密監控與應處。 【國防訊息】 民國116年01月02日",
       "urls": [
@@ -364,10 +247,10 @@
       "first_seen_at": "2027-01-02T04:29:59+00:00"
     },
     {
-      "lead_id": "lead:eb6b221d2c1b50a722b25bcb",
-      "title": "伊朗外交部敦促地区国家不要协助美以袭击伊朗",
+      "lead_id": "lead:ee470ffb3f791fce2773d870",
+      "title": "Israeli occupiers injure 2 Palestinians in attack near Nablus in West Bank",
       "urls": [
-        "https://www.cnfin.com/hg-lb/detail/20270102/4516893_1.html"
+        "https://aa.com.tr/en/middle-east/israeli-occupiers-injure-2-palestinians-in-attack-near-nablus-in-west-bank/4177469"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -375,38 +258,40 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "564b4e625f77243372c189805b14463ce2a317d0a18dd2c318a1c5d054b4d3c5"
+        "e56fe36c1cb6ee5d3c8fb105a1f5600831b4aceff6ed51df4c099172610d7ddf"
       ],
       "observations": [
         {
-          "input_id": "01afcfac2e1cd92ac55f3cbe318519b538d5d33888ae59e55722a7037ed7ea72",
-          "version": "564b4e625f77243372c189805b14463ce2a317d0a18dd2c318a1c5d054b4d3c5",
-          "title": "伊朗外交部敦促地区国家不要协助美以袭击伊朗",
+          "input_id": "c42a5645e143bd948b6af1e1e28d8e9e9d3433e7ab24bfe75a6278eefb1f033f",
+          "version": "e56fe36c1cb6ee5d3c8fb105a1f5600831b4aceff6ed51df4c099172610d7ddf",
+          "title": "Israeli occupiers injure 2 Palestinians in attack near Nablus in West Bank",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "01afcfac2e1cd92ac55f3cbe318519b538d5d33888ae59e55722a7037ed7ea72"
+        "c42a5645e143bd948b6af1e1e28d8e9e9d3433e7ab24bfe75a6278eefb1f033f"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T04:36:38.958837+00:00",
+      "related_event_ids": [
+        "20261231-west-bank-duma-assault-local-report"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-02T04:29:59+00:00",
-      "first_seen_at": "2027-01-02T04:29:59+00:00"
+      "latest_observed_at": "2027-01-01T01:21:54+00:00",
+      "first_seen_at": "2027-01-01T01:21:54+00:00"
     },
     {
-      "lead_id": "lead:ff0c26fb26e6ddf1be93d772",
-      "title": "Israel, region under attack as Iran responds",
+      "lead_id": "lead:eec3266d285caa77e1ceed5d",
+      "title": "Swedish PM: Russian Attacks Around Ceasefire Show Moscow Does Not Want Peace",
       "urls": [
-        "https://news.rthk.hk/rthk/en/component/k2/1883750-20270102.htm"
+        "https://en.lb.ua/news/2026/12/31/57078_swedish_pm_russian_attacks.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -414,32 +299,75 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "de239f0a4d366e169245134cd7d49713cf762ef8477c7449aac017f5ae66a49f"
+        "af6e3b4a4d3753de91aca1cc6818c99ce1400e21f1b7207854d42b8f9a2b1352"
       ],
       "observations": [
         {
-          "input_id": "7e9ce2e86e436b3df27ad804848138cb85224159db370f81775107f7fbd4f71b",
-          "version": "de239f0a4d366e169245134cd7d49713cf762ef8477c7449aac017f5ae66a49f",
-          "title": "Israel, region under attack as Iran responds",
+          "input_id": "e9929ceac0da0b693cd7e3ea1666c36269aeb24b118e5b0eeef371d076ab5844",
+          "version": "af6e3b4a4d3753de91aca1cc6818c99ce1400e21f1b7207854d42b8f9a2b1352",
+          "title": "Swedish PM: Russian Attacks Around Ceasefire Show Moscow Does Not Want Peace",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "7e9ce2e86e436b3df27ad804848138cb85224159db370f81775107f7fbd4f71b"
+        "e9929ceac0da0b693cd7e3ea1666c36269aeb24b118e5b0eeef371d076ab5844"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T04:36:38.958837+00:00",
+      "related_event_ids": [
+        "20261218-sweden-ukraine-military-fund-package"
+      ],
       "verification": "pending",
       "priority_hint": 2,
       "priority_reason": "material_development_hint",
-      "latest_observed_at": "2027-01-02T04:29:59+00:00",
-      "first_seen_at": "2027-01-02T04:29:59+00:00"
+      "latest_observed_at": "2026-12-31T22:28:27+00:00",
+      "first_seen_at": "2026-12-31T22:28:27+00:00"
+    },
+    {
+      "lead_id": "lead:45204424a084dce74248c557",
+      "title": "林宜瑾辭立委 綠營短時間少8席將強化內部動員",
+      "urls": [
+        "https://www.cna.com.tw/news/aipl/202612310290.aspx"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "87432a9e6fddd3ef8145c6c94efb62d7b06ba828e64a77da593a1fdffa494cb8"
+      ],
+      "observations": [
+        {
+          "input_id": "96b5d25dbfbcf936ae51feedc6979545dd5cba9eae8aeae5571cb1d61dba1f68",
+          "version": "87432a9e6fddd3ef8145c6c94efb62d7b06ba828e64a77da593a1fdffa494cb8",
+          "title": "林宜瑾辭立委 綠營短時間少8席將強化內部動員",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "96b5d25dbfbcf936ae51feedc6979545dd5cba9eae8aeae5571cb1d61dba1f68"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T04:36:38.958837+00:00",
+      "related_event_ids": [
+        "20261231-taiwan-dpp-legislative-vacancies"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "existing_event_followup",
+      "latest_observed_at": "2026-12-31T12:40:23+00:00",
+      "first_seen_at": "2026-12-31T12:40:23+00:00"
     },
     {
       "lead_id": "lead:9355789b3c0a52de9c520976",
@@ -561,10 +489,10 @@
       "first_seen_at": "2026-12-30T04:28:03+00:00"
     },
     {
-      "lead_id": "lead:4dbe03fc57947410856320c8",
-      "title": "Escucha BBC Mundo | Los consejos de una neurocientífica para \"deshabituar\" el cerebro y evitar situaciones dañinas",
+      "lead_id": "lead:45a00b46b9937c07a9311335",
+      "title": "Arab man dies of heart attack during Israeli police raid on his home in Tayibe",
       "urls": [
-        "https://www.bbc.com/mundo/watch/cr5yyjyd31w3o?at_medium=RSS&at_campaign=rss"
+        "https://aa.com.tr/en/middle-east/arab-man-dies-of-heart-attack-during-israeli-police-raid-on-his-home-in-tayibe/4174530"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -572,19 +500,99 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "632e2108bcebff0181135a4e092736d13913241420c9d65d36e907980c4687e4"
+        "b363956e358de02fb42e99fc07392c5a092375a59604abea3c3bdaf9796edbad"
       ],
       "observations": [
         {
-          "input_id": "5e416492393b651920046594cb19483d433c5fa2a4852c721a0911660f9e05ec",
-          "version": "632e2108bcebff0181135a4e092736d13913241420c9d65d36e907980c4687e4",
-          "title": "Escucha BBC Mundo | Los consejos de una neurocientífica para \"deshabituar\" el cerebro y evitar situaciones dañinas",
+          "input_id": "6fbed03fcc5c00ecba375e4f8e47a2cd8f4e6ee507cb38b35f810408948ba0f4",
+          "version": "b363956e358de02fb42e99fc07392c5a092375a59604abea3c3bdaf9796edbad",
+          "title": "Arab man dies of heart attack during Israeli police raid on his home in Tayibe",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "6fbed03fcc5c00ecba375e4f8e47a2cd8f4e6ee507cb38b35f810408948ba0f4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-31T04:55:11.721000+00:00",
+      "related_event_ids": [
+        "20261229-israel-tayibe-police-raid-investigation-call"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T04:28:02+00:00",
+      "first_seen_at": "2026-12-29T11:27:34+00:00"
+    },
+    {
+      "lead_id": "lead:ce0ec2efba3a5f135169bc6a",
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "69e9185bd9fb492ae0f141a2f26c4c427bb28bf5a29912cb27d04eff050788da"
+      ],
+      "observations": [
+        {
+          "input_id": "97d3a714470f6f52452f2fbc018930b62d80054988e153b9171b66f79d0e496c",
+          "version": "69e9185bd9fb492ae0f141a2f26c4c427bb28bf5a29912cb27d04eff050788da",
+          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "97d3a714470f6f52452f2fbc018930b62d80054988e153b9171b66f79d0e496c"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2026-12-31T04:58:32.397000+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-30T04:28:02+00:00",
+      "first_seen_at": "2026-12-30T04:28:02+00:00"
+    },
+    {
+      "lead_id": "lead:759e504716e8cf4cc9e73244",
+      "title": "El Poder Judicial, presidido por Janet Tello Gilardi,alcanzó un nuevo hito en su compromiso con la integridad y aplicación deprácticas éticas de prevención al recibir la ampliación del Certificado ISO37001:2025 por la implementación del Sistema de Gestión Antisoborno, en laSecretaría General de la Corte Suprema.",
+      "urls": [
+        "https://elperuano.pe/noticia/312349-corte-suprema-amplia-certificacion-iso-37001-de-su-sistema-de-gestion-antisoborno"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "2bb3e5d5ee4f93345b294e2f04aef2da77cfe893a73ac05f04482342d1c3ce25"
+      ],
+      "observations": [
+        {
+          "input_id": "bed48b51c22e42266ef58dd7a08ef2a37f37bef19f5bbde722301c228bbfaab2",
+          "version": "2bb3e5d5ee4f93345b294e2f04aef2da77cfe893a73ac05f04482342d1c3ce25",
+          "title": "El Poder Judicial, presidido por Janet Tello Gilardi,alcanzó un nuevo hito en su compromiso con la integridad y aplicación deprácticas éticas de prevención al recibir la ampliación del Certificado ISO37001:2025 por la implementación del Sistema de Gestión Antisoborno, en laSecretaría General de la Corte Suprema.",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "5e416492393b651920046594cb19483d433c5fa2a4852c721a0911660f9e05ec"
+        "bed48b51c22e42266ef58dd7a08ef2a37f37bef19f5bbde722301c228bbfaab2"
       ],
       "channels": [
         "discovery"
@@ -600,10 +608,10 @@
       "first_seen_at": "2026-12-31T16:18:33+00:00"
     },
     {
-      "lead_id": "lead:4e1cd5bc42ac41a230a1b445",
-      "title": "【新华解读】期货经纪业务迎新规 手续费竞争和客户分类将进一步规范",
+      "lead_id": "lead:7600182f8decd05b62eec044",
+      "title": "Madagascar: Children with autism left without adequate support",
       "urls": [
-        "https://www.cnfin.com/yw-lb/detail/20261231/4516728_1.html"
+        "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -611,19 +619,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "fda85ecc70dada41d4add384f190300d4402cf66f729adfdcb9a2008613eede4"
+        "308bb201eae5e2c801fba112cbd60c4353c4674c2f83f264ce90156b5762bd4d"
       ],
       "observations": [
         {
-          "input_id": "76f92b24faefb11f0da59a2400b62b79565e221fc53e53aae1a17898e5507082",
-          "version": "fda85ecc70dada41d4add384f190300d4402cf66f729adfdcb9a2008613eede4",
-          "title": "【新华解读】期货经纪业务迎新规 手续费竞争和客户分类将进一步规范",
+          "input_id": "b8fda59fd0bb7a7d72f1ee302bdd100d303370d3d47a27c55a4019f60c2f3e7d",
+          "version": "308bb201eae5e2c801fba112cbd60c4353c4674c2f83f264ce90156b5762bd4d",
+          "title": "Madagascar: Children with autism left without adequate support",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "76f92b24faefb11f0da59a2400b62b79565e221fc53e53aae1a17898e5507082"
+        "b8fda59fd0bb7a7d72f1ee302bdd100d303370d3d47a27c55a4019f60c2f3e7d"
       ],
       "channels": [
         "discovery"
@@ -639,10 +647,10 @@
       "first_seen_at": "2026-12-31T16:18:33+00:00"
     },
     {
-      "lead_id": "lead:52a8e87213f64899af394d5a",
-      "title": "Ghana needs cheaper power, govt should rather consider investing in 2000mw solar power - Bawumia",
+      "lead_id": "lead:76373f0c8bb18ab30f90beb0",
+      "title": "Military deploys more troops to Nigeria-Niger border over expelled Arabs",
       "urls": [
-        "https://www.graphic.com.gh/news/politics/ghana-needs-cheaper-power-govt-should-rather-consider-investing-in-2000mw-solar-power.html"
+        "https://punchng.com/army-deploys-more-troops-to-nigeria-niger-border-over-expelled-arabs/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -650,19 +658,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c999403018d1087c2fc37e8467fb9945abdb568f9e5ee2e0645c980e4bd5c070"
+        "f1f9a4df19a6e533fb8cbf9a719bad512cfc046fa243ee8c855b066e640fa9a7"
       ],
       "observations": [
         {
-          "input_id": "91eae90e80a246a18ff0e325260afb12ab90c1579ebe8bcac0465ff634446e68",
-          "version": "c999403018d1087c2fc37e8467fb9945abdb568f9e5ee2e0645c980e4bd5c070",
-          "title": "Ghana needs cheaper power, govt should rather consider investing in 2000mw solar power - Bawumia",
+          "input_id": "fd7077d237b2c30e247f1610df389ba36b0f40918068b2c504dac2fa10d40c27",
+          "version": "f1f9a4df19a6e533fb8cbf9a719bad512cfc046fa243ee8c855b066e640fa9a7",
+          "title": "Military deploys more troops to Nigeria-Niger border over expelled Arabs",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "91eae90e80a246a18ff0e325260afb12ab90c1579ebe8bcac0465ff634446e68"
+        "fd7077d237b2c30e247f1610df389ba36b0f40918068b2c504dac2fa10d40c27"
       ],
       "channels": [
         "discovery"
@@ -678,10 +686,10 @@
       "first_seen_at": "2026-12-31T16:18:33+00:00"
     },
     {
-      "lead_id": "lead:554c013600bf58673ec9a98a",
-      "title": "Kamal Ahmed appointed Star acting editor",
+      "lead_id": "lead:763894cea5cdbfd3134b44d4",
+      "title": "Khaleda Zia taught countrymen to stand with their heads high: President",
       "urls": [
-        "https://www.thedailystar.net/news/news/kamal-ahmed-appointed-star-acting-editor-4374691"
+        "https://www.thedailystar.net/news/news/khaleda-zia-taught-countrymen-stand-their-heads-high-president-4374621"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -689,19 +697,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f572636fc8e9d72b38e4e149e1493cf8766ba17c0b69c5372c30b0820af8446f"
+        "ea4e51e98bd60741746854bfd8ad4449a48430decf90d8c0841f9131e5139915"
       ],
       "observations": [
         {
-          "input_id": "a724842b305744ba6846fef650a8e35f761249ddfc617d6a1e633f99112d397a",
-          "version": "f572636fc8e9d72b38e4e149e1493cf8766ba17c0b69c5372c30b0820af8446f",
-          "title": "Kamal Ahmed appointed Star acting editor",
+          "input_id": "7097566bff50a02f13124768ece33b1f6a505029f0db08575a8a61fc3224d072",
+          "version": "ea4e51e98bd60741746854bfd8ad4449a48430decf90d8c0841f9131e5139915",
+          "title": "Khaleda Zia taught countrymen to stand with their heads high: President",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "a724842b305744ba6846fef650a8e35f761249ddfc617d6a1e633f99112d397a"
+        "7097566bff50a02f13124768ece33b1f6a505029f0db08575a8a61fc3224d072"
       ],
       "channels": [
         "discovery"
@@ -717,10 +725,10 @@
       "first_seen_at": "2026-12-31T16:18:33+00:00"
     },
     {
-      "lead_id": "lead:591f03f06f3f43cddb2a95b6",
-      "title": "LASERC issues 23 electricity licences covering 97.7MW in Lagos in 2026",
+      "lead_id": "lead:7726392fcd9ba5be3659fe98",
+      "title": "Președintele Nicușor Dan: După 20 de ani, este neîndoielnic că românii o duc mult mai bine decât o duceau înainte",
       "urls": [
-        "https://nairametrics.com/2026/12/31/laserc-issues-23-electricity-licences-covering-97-7mw-in-lagos-in-2026/"
+        "https://www.romania-actualitati.ro/stiri/politica/presedintele-nicusor-dan-dupa-20-de-ani-este-neindoielnic-ca-romanii-o-duc-mult-mai-bine-decat-o-duceau-inainte-id239858.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -728,19 +736,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "4d79086b70f5cbb187454d950fc86dcf7f22b323a1944fe6ec87ab6cea3c8296"
+        "a14f0f211b04e91f1aa520bc9646b5d146a0f971476201a88cbc255676d140d9"
       ],
       "observations": [
         {
-          "input_id": "caac286f981661ae874c1e235d57fa5245e8a2b2a21c47c59aecac5e6aa33e6f",
-          "version": "4d79086b70f5cbb187454d950fc86dcf7f22b323a1944fe6ec87ab6cea3c8296",
-          "title": "LASERC issues 23 electricity licences covering 97.7MW in Lagos in 2026",
+          "input_id": "7b079c8d1c19a487272d307ae7721be1410cb24d728b1e16bd8d112804cbca3d",
+          "version": "a14f0f211b04e91f1aa520bc9646b5d146a0f971476201a88cbc255676d140d9",
+          "title": "Președintele Nicușor Dan: După 20 de ani, este neîndoielnic că românii o duc mult mai bine decât o duceau înainte",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "caac286f981661ae874c1e235d57fa5245e8a2b2a21c47c59aecac5e6aa33e6f"
+        "7b079c8d1c19a487272d307ae7721be1410cb24d728b1e16bd8d112804cbca3d"
       ],
       "channels": [
         "discovery"
@@ -756,10 +764,10 @@
       "first_seen_at": "2026-12-31T16:18:33+00:00"
     },
     {
-      "lead_id": "lead:5991ac442813421b055691b7",
-      "title": "Four journalists beaten in Rajshahi; Jubo Dal rejects allegations",
+      "lead_id": "lead:7a47b33354e2ac45b2d3090c",
+      "title": "2026: Customs generate N12.3bn revenue, seize N2.5bn contraband in Kwara",
       "urls": [
-        "https://www.thedailystar.net/news/news/four-journalists-beaten-rajshahi-jubo-dal-rejects-allegations-4374671"
+        "https://punchng.com/2026-customs-generate-n12-3bn-revenue-seize-n2-5bn-contraband-in-kwara/"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -767,19 +775,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "c1b8e428fba3e046234e41c9c119bcaca91ac95394ee31d7d6384172a5fcbc07"
+        "c1062e3c72d20a2a232b5dd6b1795cb9ab600e4f4c8aae93e7b674475efe12d5"
       ],
       "observations": [
         {
-          "input_id": "589fb70e607f09ce40a4d9230e444a3f5d17d85d5b2f34b2ff5b0b4b8e235710",
-          "version": "c1b8e428fba3e046234e41c9c119bcaca91ac95394ee31d7d6384172a5fcbc07",
-          "title": "Four journalists beaten in Rajshahi; Jubo Dal rejects allegations",
+          "input_id": "81863ca52bbfcaad477a944d4f87cb5b87811c345f9ea2114ee99d7269e3efa7",
+          "version": "c1062e3c72d20a2a232b5dd6b1795cb9ab600e4f4c8aae93e7b674475efe12d5",
+          "title": "2026: Customs generate N12.3bn revenue, seize N2.5bn contraband in Kwara",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "589fb70e607f09ce40a4d9230e444a3f5d17d85d5b2f34b2ff5b0b4b8e235710"
+        "81863ca52bbfcaad477a944d4f87cb5b87811c345f9ea2114ee99d7269e3efa7"
       ],
       "channels": [
         "discovery"
@@ -795,31 +803,31 @@
       "first_seen_at": "2026-12-31T16:18:33+00:00"
     }
   ],
-  "remaining_actionable": 32653,
+  "remaining_actionable": 32652,
   "priority_item_ids": [
-    "lead:1dcecbf563b1edb892018735",
+    "lead:f1a257d094367d9aae1b74c1",
     "lead:212cbcf631d66a3c6f91ec17",
-    "lead:27cec3ae90104f645de395f4",
     "lead:3499170ab7356f06a98346f7",
     "lead:4782cd8219b3f9cc28054f09",
-    "lead:6f9e3618cb40996cf7cc50d7",
-    "lead:9f9aeb4f1a9486897c3f529e",
     "lead:b2871065bbb5daabc3306df7",
     "lead:e7dc3ab95850deb95eabb239",
-    "lead:eb6b221d2c1b50a722b25bcb",
-    "lead:ff0c26fb26e6ddf1be93d772",
+    "lead:ee470ffb3f791fce2773d870",
+    "lead:eec3266d285caa77e1ceed5d",
+    "lead:45204424a084dce74248c557",
     "lead:9355789b3c0a52de9c520976",
     "lead:943e885d7e0ab248c5a5e470",
-    "lead:bd7ed60f9a1d08cbe4028f27"
+    "lead:bd7ed60f9a1d08cbe4028f27",
+    "lead:45a00b46b9937c07a9311335",
+    "lead:ce0ec2efba3a5f135169bc6a"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:4dbe03fc57947410856320c8",
-    "lead:4e1cd5bc42ac41a230a1b445",
-    "lead:52a8e87213f64899af394d5a",
-    "lead:554c013600bf58673ec9a98a",
-    "lead:591f03f06f3f43cddb2a95b6",
-    "lead:5991ac442813421b055691b7"
+    "lead:759e504716e8cf4cc9e73244",
+    "lead:7600182f8decd05b62eec044",
+    "lead:76373f0c8bb18ab30f90beb0",
+    "lead:763894cea5cdbfd3134b44d4",
+    "lead:7726392fcd9ba5be3659fe98",
+    "lead:7a47b33354e2ac45b2d3090c"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
   "rotation_cycle": 124921

@@ -1,56 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T23:36:36+00:00",
+  "generated_at": "2027-01-02T00:56:31+00:00",
   "counts": {
     "held": 49,
     "pending": 31750,
-    "processed": 1160,
-    "recheck_due": 274,
+    "processed": 1154,
+    "recheck_due": 282,
     "retry_due": 441,
-    "update_candidate": 37
+    "update_candidate": 35
   },
   "items": [
-    {
-      "lead_id": "lead:fea02c2f40c483ddab47ded9",
-      "title": "Somalia concludes historic UN Security Council term",
-      "urls": [
-        "https://www.aa.com.tr/en/africa/somalia-concludes-historic-un-security-council-term/4178212"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "c8750c5dc44cdea521c1cb986607349a191e4ab35dbc41df4995994328bcf717"
-      ],
-      "observations": [
-        {
-          "input_id": "31bc26d255dbaa5ebf1490e31865cae09fbbdd8ff8a382b102f8e2a7a0285365",
-          "version": "c8750c5dc44cdea521c1cb986607349a191e4ab35dbc41df4995994328bcf717",
-          "title": "Somalia concludes historic UN Security Council term",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "31bc26d255dbaa5ebf1490e31865cae09fbbdd8ff8a382b102f8e2a7a0285365"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [
-        "20270101-zimbabwe-unsc-membership-start"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2027-01-01T19:35:34+00:00",
-      "first_seen_at": "2027-01-01T19:35:34+00:00"
-    },
     {
       "lead_id": "lead:0e56bab41d5bdce65d75fcf4",
       "title": "News FLP submits 55 nominations for General election The Fiji Labour Party has submitted 55 candidate nominations for the 2027 General Election. January 1, 2027 5:04 pm",
@@ -93,10 +52,10 @@
       "first_seen_at": "2027-01-01T07:28:41+00:00"
     },
     {
-      "lead_id": "lead:4774fe523ab36f0f8f9b07cc",
-      "title": "News El Niño threatens to push food prices higher Food prices are expected to remain high in the first half of 2027, with inflation standing at 11.4 percent in December. December 31, 2026 5:00 pm",
+      "lead_id": "lead:2726c96850b58d4c5583bba6",
+      "title": "96 Clashes Reported on Front Line Despite Ceasefire",
       "urls": [
-        "https://www.fbcnews.com.fj/news/el-nino-threatens-to-push-food-prices-higher/"
+        "https://en.lb.ua/news/2026/12/31/57082_96_clashes_reported_front_line.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -104,34 +63,235 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "f7e9fcc3727de9b98ad365151b40af76c3df137d285946a628e8b61292621ca0"
+        "5b70d19139144146ca590eeb1fd9ff03f703330da1e732faaee8324062fb2845"
       ],
       "observations": [
         {
-          "input_id": "2ece62a17b36fc3e073803a76a451768e72bde94eb42c0644b9b4cb1769aeeed",
-          "version": "f7e9fcc3727de9b98ad365151b40af76c3df137d285946a628e8b61292621ca0",
-          "title": "News El Niño threatens to push food prices higher Food prices are expected to remain high in the first half of 2027, with inflation standing at 11.4 percent in December. December 31, 2026 5:00 pm",
+          "input_id": "25fa5d4ac4c8538d6a96ecf75d8368b5e9957e6345961df1e6de2746643a1a0b",
+          "version": "5b70d19139144146ca590eeb1fd9ff03f703330da1e732faaee8324062fb2845",
+          "title": "96 Clashes Reported on Front Line Despite Ceasefire",
           "needs_review": true,
-          "decision": null
+          "decision": "approved"
         }
       ],
       "candidate_ids": [
-        "2ece62a17b36fc3e073803a76a451768e72bde94eb42c0644b9b4cb1769aeeed"
+        "25fa5d4ac4c8538d6a96ecf75d8368b5e9957e6345961df1e6de2746643a1a0b"
       ],
       "channels": [
         "discovery"
       ],
-      "status": "update_candidate",
-      "reason": "",
-      "retry_at": null,
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T00:37:50.273875+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T22:28:27+00:00",
+      "first_seen_at": "2026-12-31T22:28:27+00:00"
+    },
+    {
+      "lead_id": "lead:dc2aeca5645e76578d4e5387",
+      "title": "En respuesta a las lluvias intensas que soportó Piura la noche de ayer y la madrugada de hoy, el Ministerio del Interior (Mininter) desplegó agentes de la Policía Nacional del Perú (PNP) en las zonas más afectadas para brindar auxilio y evacuar aproximadamente a 250 personas.",
+      "urls": [
+        "https://elperuano.pe/noticia/312364-piura-policia-de-salvataje-evacuo-a-250-personas-que-quedaron-aisladas-por-las-lluvias-intensas"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "c383be1000d232393b53c5a8e93dcbc4b0156615c0cca0c8aaccd7f83f787827"
+      ],
+      "observations": [
+        {
+          "input_id": "540adae12db2aa1055b86067fae92fe73bfc2f56a0897204383418973b427436",
+          "version": "c383be1000d232393b53c5a8e93dcbc4b0156615c0cca0c8aaccd7f83f787827",
+          "title": "En respuesta a las lluvias intensas que soportó Piura la noche de ayer y la madrugada de hoy, el Ministerio del Interior (Mininter) desplegó agentes de la Policía Nacional del Perú (PNP) en las zonas más afectadas para brindar auxilio y evacuar aproximadamente a 250 personas.",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "540adae12db2aa1055b86067fae92fe73bfc2f56a0897204383418973b427436"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T00:37:50.273875+00:00",
       "related_event_ids": [
-        "20261231-fiji-december-economic-review"
+        "20261223-peru-piura-rain-flood-response"
       ],
       "verification": "pending",
       "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-31T06:04:00+00:00",
-      "first_seen_at": "2026-12-31T06:04:00+00:00"
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T22:28:27+00:00",
+      "first_seen_at": "2026-12-31T22:28:27+00:00"
+    },
+    {
+      "lead_id": "lead:fec752219cec08f2135461dc",
+      "title": "General Staff: Russia Has Violated Ceasefire 3,940 Times",
+      "urls": [
+        "https://en.lb.ua/news/2026/12/31/57072_general_staff_russia_has.html"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "d1950046de4fc892c51a659c00bf8870c439e342a575ad10b4b1d72d841e9dad"
+      ],
+      "observations": [
+        {
+          "input_id": "3d8e2ca1fe64ef6ee1f58875eec5019e0c7d2f2fb970698a49c7255d5b9d01e1",
+          "version": "d1950046de4fc892c51a659c00bf8870c439e342a575ad10b4b1d72d841e9dad",
+          "title": "General Staff: Russia Has Violated Ceasefire 3,940 Times",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "3d8e2ca1fe64ef6ee1f58875eec5019e0c7d2f2fb970698a49c7255d5b9d01e1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T00:37:50.273875+00:00",
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T22:28:27+00:00",
+      "first_seen_at": "2026-12-31T22:28:27+00:00"
+    },
+    {
+      "lead_id": "lead:0696ea497ceaa33f60af9fab",
+      "title": "Trump says US working to evacuate Americans stranded in Cuba",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/trump-says-us-working-to-evacuate-americans-stranded-in-cuba/4177441"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "17462a27efe5198b1eaba4c2b8c6e999601691d2db75c57c9af48c585abf6f17"
+      ],
+      "observations": [
+        {
+          "input_id": "c24bf87130f55a32387f906308b6cf947d1436f5bb42a23ee2226c5a1309c9e2",
+          "version": "17462a27efe5198b1eaba4c2b8c6e999601691d2db75c57c9af48c585abf6f17",
+          "title": "Trump says US working to evacuate Americans stranded in Cuba",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "c24bf87130f55a32387f906308b6cf947d1436f5bb42a23ee2226c5a1309c9e2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T00:37:50.273875+00:00",
+      "related_event_ids": [
+        "20261228-us-cuba-strikes"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T22:28:26+00:00",
+      "first_seen_at": "2026-12-31T22:28:26+00:00"
+    },
+    {
+      "lead_id": "lead:0ed8c5cae58b486558db2950",
+      "title": "Canada not arranging evacuation flights from Cuba after US military strikes: Report",
+      "urls": [
+        "https://www.aa.com.tr/en/americas/canada-not-arranging-evacuation-flights-from-cuba-after-us-military-strikes-report/4177478"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "4ff7dd17680459cb54a945d31dbf25337f800b0ae03221fcba2b19e69258c03c"
+      ],
+      "observations": [
+        {
+          "input_id": "9a1480639b9ced5210927f7e8f05da38ca7b18919cda1bcf93a1b61d718caef1",
+          "version": "4ff7dd17680459cb54a945d31dbf25337f800b0ae03221fcba2b19e69258c03c",
+          "title": "Canada not arranging evacuation flights from Cuba after US military strikes: Report",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "9a1480639b9ced5210927f7e8f05da38ca7b18919cda1bcf93a1b61d718caef1"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T00:37:50.273875+00:00",
+      "related_event_ids": [
+        "20261228-us-cuba-strikes"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T22:28:26+00:00",
+      "first_seen_at": "2026-12-31T22:28:26+00:00"
+    },
+    {
+      "lead_id": "lead:a736ae1d8d511b06becab237",
+      "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
+      "urls": [
+        "https://aa.com.tr/en/middle-east/yemeni-army-says-airstrikes-killed-at-least-142-houthi-fighters-in-taiz/4176881"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "414a6bcce6d152549a8e8e8d8f0a05611428a383324b41f5b987b77a769082ab"
+      ],
+      "observations": [
+        {
+          "input_id": "5e39ee881a10c194194370a6a1398026fff21fe06b3fe9c959457781964162a2",
+          "version": "414a6bcce6d152549a8e8e8d8f0a05611428a383324b41f5b987b77a769082ab",
+          "title": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
+          "needs_review": true,
+          "decision": "approved"
+        }
+      ],
+      "candidate_ids": [
+        "5e39ee881a10c194194370a6a1398026fff21fe06b3fe9c959457781964162a2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "recheck_due",
+      "reason": "Same URL may change without title changes; bounded 24-hour recheck.",
+      "retry_at": "2027-01-02T00:37:50.273875+00:00",
+      "related_event_ids": [
+        "20261229-yemen-dawn-offensive-army-summary"
+      ],
+      "verification": "pending",
+      "priority_hint": 2,
+      "priority_reason": "material_development_hint",
+      "latest_observed_at": "2026-12-31T22:28:26+00:00",
+      "first_seen_at": "2026-12-31T22:28:26+00:00"
     },
     {
       "lead_id": "lead:76e2fb0edcf6bd83a0ab3afe",
@@ -407,10 +567,10 @@
       "first_seen_at": "2026-12-30T12:28:19+00:00"
     },
     {
-      "lead_id": "lead:00289f3fcb8181c1a14e2c20",
-      "title": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
+      "lead_id": "lead:32971e04e81c1ca13f294bf1",
+      "title": "More Than 2,700 Healthcare Facilities Damaged or Destroyed in Ukraine Since Start of War",
       "urls": [
-        "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190"
+        "https://en.lb.ua/news/2026/12/08/53394_more_than_2700_healthcare.html"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -418,335 +578,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "94f11c0239286917d0d6baa0e98240fa4ecdbdcf86c5103646d475a86f8b5566"
+        "ce92d7df240af79ef9367334d05bee224c66332805dec7b64a6fb3fc42036916"
       ],
       "observations": [
         {
-          "input_id": "4af526e140e373a7aae52eb7a18e9d3fefde3e65443c1aa5a0122c38504fc956",
-          "version": "94f11c0239286917d0d6baa0e98240fa4ecdbdcf86c5103646d475a86f8b5566",
-          "title": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "4af526e140e373a7aae52eb7a18e9d3fefde3e65443c1aa5a0122c38504fc956"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "原文此次打开不可访问；原事件已有同URL，无法判定是否正文变化。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [
-        "20261230-saudi-jizan-tanker-ukmto-report"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-30T06:03:39+00:00",
-      "first_seen_at": "2026-12-30T06:03:39+00:00"
-    },
-    {
-      "lead_id": "lead:1fb4cf84bf03207b282f48c6",
-      "title": "North Korea’s Kim retains ‘good feelings’ toward Trump, warns against hostile US policy",
-      "urls": [
-        "https://www.aa.com.tr/en/americas/north-korea-s-kim-retains-good-feelings-toward-trump-warns-against-hostile-us-policy/4175184"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "4e27c55c7af3ddc05e3654d9b9953d9e0035b4fa6738e53cbe6339a0c612d69f"
-      ],
-      "observations": [
-        {
-          "input_id": "0e88c7fa42c4a8c7efbc5cf132cb3cc7c5e90ee8efbd3d48d29b2d14b7f047da",
-          "version": "4e27c55c7af3ddc05e3654d9b9953d9e0035b4fa6738e53cbe6339a0c612d69f",
-          "title": "North Korea’s Kim retains ‘good feelings’ toward Trump, warns against hostile US policy",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "0e88c7fa42c4a8c7efbc5cf132cb3cc7c5e90ee8efbd3d48d29b2d14b7f047da"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "原文此次打开不可访问；原档已含朝方对美对韩政策，无法确定新增内容。",
-      "retry_at": "2026-12-31T08:52:50.483000+00:00",
-      "related_event_ids": [
-        "20261229-north-korea-kim-assembly-us-korea-policy"
-      ],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "existing_event_followup",
-      "latest_observed_at": "2026-12-30T06:03:39+00:00",
-      "first_seen_at": "2026-12-30T06:03:39+00:00"
-    },
-    {
-      "lead_id": "lead:14fbc617fb93977bbd08e21b",
-      "title": "Hundreds of homes evacuated as Hawaii battles large brush fire",
-      "urls": [
-        "https://www.rnz.co.nz/news/pacific/3383287/hundreds-of-homes-evacuated-as-hawaii-battles-large-brush-fire"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "700dfba5ffc8a336c5066e65bea64be18050bf29e8d4723d7c154802e518fa0c"
-      ],
-      "observations": [
-        {
-          "input_id": "41ee9f2127948648f09df85dde00c0d3f38934da3986f51ecc47aa6005fab996",
-          "version": "700dfba5ffc8a336c5066e65bea64be18050bf29e8d4723d7c154802e518fa0c",
-          "title": "Hundreds of homes evacuated as Hawaii battles large brush fire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "41ee9f2127948648f09df85dde00c0d3f38934da3986f51ecc47aa6005fab996"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "RNZ具体原文不可访问，另检索同题及AP/Reuters未返回可核读匹配报道，疏散范围与日期未能核准。",
-      "retry_at": "2026-12-31T04:58:32.397000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T04:28:03+00:00",
-      "first_seen_at": "2026-12-30T04:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:656e498f063faefef42523c1",
-      "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-      "urls": [
-        "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "61c153867315214dcad9543a2e913ec22c3ed2d61146bb10946919422560e0c0"
-      ],
-      "observations": [
-        {
-          "input_id": "184f332ed22763cdc2f8c7050fbfddb29292afa10fff174730fdc132e1580ac7",
-          "version": "61c153867315214dcad9543a2e913ec22c3ed2d61146bb10946919422560e0c0",
-          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "184f332ed22763cdc2f8c7050fbfddb29292afa10fff174730fdc132e1580ac7"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "DW具体原文不可访问；已核读AFP替代正文，但afp.com不在本轮登记媒体名单，尚未取得已登记媒体具体同事件原文。",
-      "retry_at": "2026-12-31T04:58:32.397000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 2,
-      "priority_reason": "material_development_hint",
-      "latest_observed_at": "2026-12-30T04:28:03+00:00",
-      "first_seen_at": "2026-12-30T04:28:03+00:00"
-    },
-    {
-      "lead_id": "lead:e396b26aff039ca3878dec32",
-      "title": "New Banksy graffiti pays tribute to Michael Caine",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-08/bansky-unveils-michael-caine-tribute/107473418"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "00187302047b30fed5af9ec759804c8b5e0c3bad3ac0e4bfc152faf24db07867"
-      ],
-      "observations": [
-        {
-          "input_id": "b7c45ff2fa3d5e0924ab8edd6a47d11371c9e5256a7110f49f100b27bb364afd",
-          "version": "00187302047b30fed5af9ec759804c8b5e0c3bad3ac0e4bfc152faf24db07867",
-          "title": "New Banksy graffiti pays tribute to Michael Caine",
+          "input_id": "7820c02f0d66af374f86faaabedb184ddcdc82766715583ef3c12b6dbe3a85d7",
+          "version": "ce92d7df240af79ef9367334d05bee224c66332805dec7b64a6fb3fc42036916",
+          "title": "More Than 2,700 Healthcare Facilities Damaged or Destroyed in Ukraine Since Start of War",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "b7c45ff2fa3d5e0924ab8edd6a47d11371c9e5256a7110f49f100b27bb364afd"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T02:35:44+00:00",
-      "first_seen_at": "2026-12-08T02:35:44+00:00"
-    },
-    {
-      "lead_id": "lead:e5cdcdd81efc8ba8f0d3e469",
-      "title": "Dezi Freeman's wife expected to give evidence at coronial inquest",
-      "urls": [
-        "https://www.abc.net.au/news/2026-12-08/dezi-freemans-wife-coronial-inquest/107473892"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "d683c8b31068acd4a3c82b1a5cab903b40c01e1880f05721625eedbe206685d5"
-      ],
-      "observations": [
-        {
-          "input_id": "ab708b44f805b586a6e9997e970a00e217585ef345f7fcccf38b3e27b5bdd72b",
-          "version": "d683c8b31068acd4a3c82b1a5cab903b40c01e1880f05721625eedbe206685d5",
-          "title": "Dezi Freeman's wife expected to give evidence at coronial inquest",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "ab708b44f805b586a6e9997e970a00e217585ef345f7fcccf38b3e27b5bdd72b"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T02:35:44+00:00",
-      "first_seen_at": "2026-12-08T02:35:44+00:00"
-    },
-    {
-      "lead_id": "lead:e6d7dc23431aac5c66668a16",
-      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-      "urls": [
-        "https://news.un.org/feed/view/en/story/2026/12/1168951"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465"
-      ],
-      "observations": [
-        {
-          "input_id": "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8",
-          "version": "cf03141d751d38d9edb57c76fc163308e598faace33f2bceb2b2c2fd8d6aa465",
-          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-          "needs_review": true,
-          "decision": "held"
-        }
-      ],
-      "candidate_ids": [
-        "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "retry_due",
-      "reason": "本轮重新打开联合国简报原文仍返回不可访问；不能把其他日期数据代入，保持分项证据缺口。",
-      "retry_at": "2026-12-27T23:03:43.064000+00:00",
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:07:02+00:00",
-      "first_seen_at": "2026-12-08T02:35:44+00:00"
-    },
-    {
-      "lead_id": "lead:e91458f76870a06517943548",
-      "title": "Argentina celebrate successful gold hunt at HSBC Canada Sevens",
-      "urls": [
-        "https://pina.com.fj/2023/03/07/argentina-celebrate-successful-gold-hunt-at-hsbc-canada-sevens/"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "290ed84e1f3e8bf22045dbb746bf6c892842632acb00858bf719ba68bd3912eb"
-      ],
-      "observations": [
-        {
-          "input_id": "67f0192441ad694cd29590b2ef96d844b04560ad295247ece401cd77102ca498",
-          "version": "290ed84e1f3e8bf22045dbb746bf6c892842632acb00858bf719ba68bd3912eb",
-          "title": "Argentina celebrate successful gold hunt at HSBC Canada Sevens",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "67f0192441ad694cd29590b2ef96d844b04560ad295247ece401cd77102ca498"
-      ],
-      "channels": [
-        "discovery"
-      ],
-      "status": "pending",
-      "reason": "",
-      "retry_at": null,
-      "related_event_ids": [],
-      "verification": "pending",
-      "priority_hint": 0,
-      "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T02:35:44+00:00",
-      "first_seen_at": "2026-12-08T02:35:44+00:00"
-    },
-    {
-      "lead_id": "lead:efd7eaf1bf18b7dbc59267c3",
-      "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
-      "urls": [
-        "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles"
-      ],
-      "reported_claim": "",
-      "source_resolution": "url_available",
-      "reported_sources": [],
-      "unresolved_citations": [],
-      "source_resolution_inputs": [],
-      "versions": [
-        "106fa7f768416dde3097de4f72f89ed2cbacc3357b75d992028c03a1951413e3"
-      ],
-      "observations": [
-        {
-          "input_id": "1bf142550cc4c17a82ea97023aadfb789101ca616f2aadc9b8aec2b954920d65",
-          "version": "106fa7f768416dde3097de4f72f89ed2cbacc3357b75d992028c03a1951413e3",
-          "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
-          "needs_review": true,
-          "decision": null
-        }
-      ],
-      "candidate_ids": [
-        "1bf142550cc4c17a82ea97023aadfb789101ca616f2aadc9b8aec2b954920d65"
+        "7820c02f0d66af374f86faaabedb184ddcdc82766715583ef3c12b6dbe3a85d7"
       ],
       "channels": [
         "discovery"
@@ -762,10 +606,10 @@
       "first_seen_at": "2026-12-08T02:35:44+00:00"
     },
     {
-      "lead_id": "lead:f04e921523f8da0b19ddb500",
-      "title": "2027: Shettima woos Ndigbo for Tinubu, attacks Atiku, Obi",
+      "lead_id": "lead:32e7a62b6247c97113c6dd6b",
+      "title": "The Taylor Swift pregnancy discourse is finally here",
       "urls": [
-        "https://punchng.com/2027-shettima-woos-ndigbo-for-tinubu-attacks-atiku-obi/"
+        "https://www.rnz.co.nz/life/relationships/family/the-taylor-swift-pregnancy-discourse-is-finally-here"
       ],
       "reported_claim": "",
       "source_resolution": "url_available",
@@ -773,19 +617,19 @@
       "unresolved_citations": [],
       "source_resolution_inputs": [],
       "versions": [
-        "9896fd77c87757a18639f7bb828e8821b95345842c031f4b41e609350d8fa635"
+        "0c696ae2914415e1c82b8c11f1f91b2f49323ce287b803ccef6d7758b13167d4"
       ],
       "observations": [
         {
-          "input_id": "2f53adf0b9b827a5350e916828170abe728d2f76617f2303bf48cda0c2278fc4",
-          "version": "9896fd77c87757a18639f7bb828e8821b95345842c031f4b41e609350d8fa635",
-          "title": "2027: Shettima woos Ndigbo for Tinubu, attacks Atiku, Obi",
+          "input_id": "7b171c52eb90ffb41692787118efeff2d96efa23e459bdb40bc5cbf46749c3b5",
+          "version": "0c696ae2914415e1c82b8c11f1f91b2f49323ce287b803ccef6d7758b13167d4",
+          "title": "The Taylor Swift pregnancy discourse is finally here",
           "needs_review": true,
           "decision": null
         }
       ],
       "candidate_ids": [
-        "2f53adf0b9b827a5350e916828170abe728d2f76617f2303bf48cda0c2278fc4"
+        "7b171c52eb90ffb41692787118efeff2d96efa23e459bdb40bc5cbf46749c3b5"
       ],
       "channels": [
         "discovery"
@@ -797,36 +641,192 @@
       "verification": "pending",
       "priority_hint": 0,
       "priority_reason": "routine",
-      "latest_observed_at": "2026-12-08T07:50:28+00:00",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
+    },
+    {
+      "lead_id": "lead:34359ae03b138cc4ebd38007",
+      "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "370629bfafe774e44d6a0bf446f30a00db8acd8211b7b342b49fceae55f949fe"
+      ],
+      "observations": [
+        {
+          "input_id": "e8b98d4cc6216848598007e69ac07f08f639b1fe26d2b67d574e1a10142172a4",
+          "version": "370629bfafe774e44d6a0bf446f30a00db8acd8211b7b342b49fceae55f949fe",
+          "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "e8b98d4cc6216848598007e69ac07f08f639b1fe26d2b67d574e1a10142172a4"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:06:59+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
+    },
+    {
+      "lead_id": "lead:34f32cf06516f255c5e62d83",
+      "title": "How Joplin rebuilt stronger and safer after devastating tornado",
+      "urls": [
+        "https://www.pbs.org/newshour/show/how-joplin-rebuilt-stronger-and-safer-after-devastating-tornado"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "ab777ee2327657a4500d63600f8877c18972ac2f74ceb16ddff687d1d0921f22"
+      ],
+      "observations": [
+        {
+          "input_id": "0930b3ff095254799686632c0213a11b22fd57e436196542bc07fc4dbd757afe",
+          "version": "ab777ee2327657a4500d63600f8877c18972ac2f74ceb16ddff687d1d0921f22",
+          "title": "How Joplin rebuilt stronger and safer after devastating tornado",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "0930b3ff095254799686632c0213a11b22fd57e436196542bc07fc4dbd757afe"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
+    },
+    {
+      "lead_id": "lead:35e54372f05d073ae097f624",
+      "title": "Margaret River's summer rush brings bed shortage and simmering frustrations",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-08/margaret-river-overflow-camp-backpackers/107472160"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "8d3306b164e9955d123fce197caeb3517edaafc6c6cc4ff6ee52bffdf799cf6d"
+      ],
+      "observations": [
+        {
+          "input_id": "0ff300429c34bd18e56ea04eae2e36e9374c87110f7e0bf0f4a5e90040522b32",
+          "version": "8d3306b164e9955d123fce197caeb3517edaafc6c6cc4ff6ee52bffdf799cf6d",
+          "title": "Margaret River's summer rush brings bed shortage and simmering frustrations",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "0ff300429c34bd18e56ea04eae2e36e9374c87110f7e0bf0f4a5e90040522b32"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T02:35:44+00:00",
+      "first_seen_at": "2026-12-08T02:35:44+00:00"
+    },
+    {
+      "lead_id": "lead:37b13056caeac966d0778759",
+      "title": "Poultry businesses share bird flu biosecurity grant",
+      "urls": [
+        "https://www.rnz.co.nz/news/business/3083494/poultry-businesses-share-bird-flu-biosecurity-grant"
+      ],
+      "reported_claim": "",
+      "source_resolution": "url_available",
+      "reported_sources": [],
+      "unresolved_citations": [],
+      "source_resolution_inputs": [],
+      "versions": [
+        "e854237e291ec2ad63f9d49642709d536579547de8310fe086820488c81597f6"
+      ],
+      "observations": [
+        {
+          "input_id": "8be1081dc7256edb6722a00aab45eca21c3fb1b15ca4330b59cd17e5ca90bcc2",
+          "version": "e854237e291ec2ad63f9d49642709d536579547de8310fe086820488c81597f6",
+          "title": "Poultry businesses share bird flu biosecurity grant",
+          "needs_review": true,
+          "decision": null
+        }
+      ],
+      "candidate_ids": [
+        "8be1081dc7256edb6722a00aab45eca21c3fb1b15ca4330b59cd17e5ca90bcc2"
+      ],
+      "channels": [
+        "discovery"
+      ],
+      "status": "pending",
+      "reason": "",
+      "retry_at": null,
+      "related_event_ids": [],
+      "verification": "pending",
+      "priority_hint": 0,
+      "priority_reason": "routine",
+      "latest_observed_at": "2026-12-08T07:07:02+00:00",
       "first_seen_at": "2026-12-08T02:35:44+00:00"
     }
   ],
-  "remaining_actionable": 32482,
+  "remaining_actionable": 32488,
   "priority_item_ids": [
-    "lead:fea02c2f40c483ddab47ded9",
     "lead:0e56bab41d5bdce65d75fcf4",
-    "lead:4774fe523ab36f0f8f9b07cc",
+    "lead:2726c96850b58d4c5583bba6",
+    "lead:dc2aeca5645e76578d4e5387",
+    "lead:fec752219cec08f2135461dc",
+    "lead:0696ea497ceaa33f60af9fab",
+    "lead:0ed8c5cae58b486558db2950",
+    "lead:a736ae1d8d511b06becab237",
     "lead:76e2fb0edcf6bd83a0ab3afe",
     "lead:b100eacdf333dda3cd64648c",
     "lead:c063896d1ba49398b89b2fa1",
     "lead:e6863c1e7126a460f84a7502",
     "lead:ee8900affd2db91a9c386382",
     "lead:4c5bfb24a31aabdde21b1766",
-    "lead:4e6284315814041f280c2598",
-    "lead:00289f3fcb8181c1a14e2c20",
-    "lead:1fb4cf84bf03207b282f48c6",
-    "lead:14fbc617fb93977bbd08e21b",
-    "lead:656e498f063faefef42523c1"
+    "lead:4e6284315814041f280c2598"
   ],
   "source_resolution_ids": [],
   "backlog_rotation_ids": [
-    "lead:e396b26aff039ca3878dec32",
-    "lead:e5cdcdd81efc8ba8f0d3e469",
-    "lead:e6d7dc23431aac5c66668a16",
-    "lead:e91458f76870a06517943548",
-    "lead:efd7eaf1bf18b7dbc59267c3",
-    "lead:f04e921523f8da0b19ddb500"
+    "lead:32971e04e81c1ca13f294bf1",
+    "lead:32e7a62b6247c97113c6dd6b",
+    "lead:34359ae03b138cc4ebd38007",
+    "lead:34f32cf06516f255c5e62d83",
+    "lead:35e54372f05d073ae097f624",
+    "lead:37b13056caeac966d0778759"
   ],
   "selection_policy": "Important/correction hints and newest observations first; up to three slots for source URL resolution; one third reserved for four-hour backlog rotation. Selection is not review or approval.",
-  "rotation_cycle": 124919
+  "rotation_cycle": 124920
 }

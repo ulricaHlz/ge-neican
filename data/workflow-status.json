@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T04:49:30+00:00",
+  "generated_at": "2027-01-02T04:51:50+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
   "model_calls": 0,
   "queue": {
     "counts": {
-      "held": 65,
-      "pending": 31928,
-      "processed": 1166,
-      "recheck_due": 277,
-      "retry_due": 433,
-      "update_candidate": 34
+      "held": 71,
+      "pending": 31916,
+      "processed": 1171,
+      "recheck_due": 280,
+      "retry_due": 430,
+      "update_candidate": 35
     },
-    "generated_at": "2027-01-02T04:49:30+00:00",
+    "generated_at": "2027-01-02T04:51:50+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
     "counts": {
-      "open": 509,
-      "due": 493,
-      "closed": 398
+      "open": 512,
+      "due": 490,
+      "closed": 399
     },
     "due_items": [
       {
@@ -309,38 +309,44 @@
         "notice": "Unverified editorial work. A published parent event does not prove this follow-up claim."
       }
     ],
-    "remaining_due": 481
+    "remaining_due": 478
   },
   "latest_editorial": {
-    "audit_file": "data/editorial-runs/20270102-1250-midday-iran-044847070.json",
-    "reviewed_at": "2027-01-02T04:48:47.070Z",
+    "audit_file": "data/editorial-runs/20270102-1250-regional-045107867.json",
+    "reviewed_at": "2027-01-02T04:51:07.867Z",
     "stored_event_ids": [
-      "20270102-us-israel-resume-iran-strikes"
+      "20261229-ghana-power-plant-procurement",
+      "20261229-peru-el-nino-disaster-response-expansion",
+      "20261229-yemen-dawn-offensive-army-summary"
     ],
     "approved_not_stored": [],
     "held": [
       {
-        "lead_id": "lead:1dcecbf563b1edb892018735",
-        "reason": "半岛电视台具体RSS URL返回不可访问，须换源核清停火结束后的具体行动与原事件区别。"
+        "lead_id": "lead:3499170ab7356f06a98346f7",
+        "reason": "CNA具体报道URL不可访问；同事件已有档案，但不能确认该报道有无实质增量。"
       },
       {
-        "lead_id": "lead:27cec3ae90104f645de395f4",
-        "reason": "半岛电视台具体RSS URL返回不可访问；本轮ABC另有反击报道，但该线索全文未核清，暂不关闭。"
+        "lead_id": "lead:4782cd8219b3f9cc28054f09",
+        "reason": "Daily Star具体URL不可访问，ABC直播另有国会反应，但尚不能核定该条报道范围。"
       },
       {
-        "lead_id": "lead:ff0c26fb26e6ddf1be93d772",
-        "reason": "香港电台具体URL返回不可访问，未核准其报道的新增范围。"
+        "lead_id": "lead:b2871065bbb5daabc3306df7",
+        "reason": "军闻社具体公告不可访问；未核清统计期及与已有台海日常追踪的变化。"
       },
       {
-        "lead_id": "lead:6f9e3618cb40996cf7cc50d7",
-        "reason": "Punch具体URL返回不可访问，待核预算政策主体及适用范围。"
+        "lead_id": "lead:9355789b3c0a52de9c520976",
+        "reason": "PBS具体视频页仍不可访问；旧跨年前袭击与当前停火档案范围不同，未取得节目正文。"
       },
       {
-        "lead_id": "lead:eb6b221d2c1b50a722b25bcb",
-        "reason": "新华财经具体URL返回不可访问，尚未核读外交声明完整措辞。"
+        "lead_id": "lead:943e885d7e0ab248c5a5e470",
+        "reason": "PBS访谈页仍不可访问，未获得美方谈判具体条件原文。"
+      },
+      {
+        "lead_id": "lead:4dbe03fc57947410856320c8",
+        "reason": "BBC Mundo具体视频页不可访问，未核读正文，不按标题直接排除。"
       }
     ],
-    "rejected_count": 0
+    "rejected_count": 6
   },
   "daily_coverage": {
     "date": "2027-01-02",
@@ -351,7 +357,7 @@
         "recent_new_events": 9,
         "older_backfills": 2,
         "earlier_event_dates": 10,
-        "updated_events": 4,
+        "updated_events": 5,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -387,7 +393,7 @@
         "recent_new_events": 3,
         "older_backfills": 1,
         "earlier_event_dates": 4,
-        "updated_events": 3,
+        "updated_events": 4,
         "history_enriched_events": 0,
         "minimum_goal": 5,
         "target_goal": 10,
@@ -439,12 +445,13 @@
     },
     "胡塞沙特战区": {
       "event_ids": [
+        "20261229-yemen-dawn-offensive-army-summary",
         "20270101-gaza-new-year-strikes-casualty-report",
         "20270101-yemen-amran-factory-housing-strike-claim"
       ],
-      "distinct_events": 2,
+      "distinct_events": 3,
       "minimum_goal": 5,
-      "minimum_gap": 3
+      "minimum_gap": 2
     }
   },
   "audio": {

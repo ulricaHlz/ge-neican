@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T11:28:35+00:00",
+  "generated_at": "2027-01-02T12:31:07+00:00",
   "date": "2027-01-02",
   "timezone": "Asia/Singapore",
   "revision": null,
@@ -8,13 +8,13 @@
   "queue": {
     "counts": {
       "held": 62,
-      "pending": 31961,
-      "processed": 1180,
+      "pending": 32261,
+      "processed": 1178,
       "recheck_due": 282,
       "retry_due": 438,
-      "update_candidate": 36
+      "update_candidate": 37
     },
-    "generated_at": "2027-01-02T11:28:35+00:00",
+    "generated_at": "2027-01-02T12:31:07+00:00",
     "evidence_file": "data/lead-queue-summary.json"
   },
   "editorial": {
@@ -472,13 +472,13 @@
   },
   "source_health": {
     "evidence_file": "data/source-health.json",
-    "generated_at": "2027-01-02T11:28:34+00:00",
+    "generated_at": "2027-01-02T12:31:07+00:00",
     "counts": {
       "manual_pending": 4,
       "empty": 6,
-      "ok": 21,
-      "error": 13,
-      "stale": 9,
+      "ok": 23,
+      "error": 12,
+      "stale": 8,
       "freshness_unknown": 19,
       "blocked": 4,
       "dated_index": 8
@@ -500,7 +500,7 @@
         "url": "https://cipra.gov.ao/noticias",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2027-01-02T05:55:08+00:00",
+        "last_attempt_at": "2027-01-02T12:29:36+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -550,7 +550,7 @@
         "url": "https://www.thedailystar.net/news",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2027-01-02T05:55:08+00:00",
+        "last_attempt_at": "2027-01-02T12:29:36+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -570,7 +570,7 @@
         "url": "https://acp.cd/",
         "error": null,
         "environment": "GitHub Actions",
-        "last_attempt_at": "2027-01-02T05:55:08+00:00",
+        "last_attempt_at": "2027-01-02T12:29:36+00:00",
         "retry_after": null,
         "consecutive_failures": 0
       },
@@ -605,7 +605,7 @@
         "consecutive_failures": 0
       }
     ],
-    "remaining_attention": 43,
+    "remaining_attention": 41,
     "notice": "Latest recorded checks, not permanent availability. Unknown date is not current; candidates are not verified news."
   },
   "deployment": {
